@@ -363,3 +363,11 @@ body.lbopen{overflow:hidden}
 .knob:hover circle{fill:var(--c)}
 .knob:hover path{stroke:var(--panel)}
 .plot.sel .u:not(.on) .knob{opacity:.25}
+
+.srh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+h2.hnow{margin-bottom:18px!important}
+
+/* home: story list sits right beside the introduction; wider left margin */
+.ov{padding-left:40px;padding-right:28px}
+@media (min-width:900px){.ovintro{grid-template-columns:minmax(0,62ch) minmax(280px,460px);justify-content:start;gap:12px 40px}}

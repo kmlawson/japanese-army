@@ -1,4 +1,4 @@
-# Where the divisions went
+# Fronts and Formations: The Imperial Japanese Army
 Open `site/index.html`. No build tools or server needed to read it.
 
 After editing data: `python3 scripts/validate.py && node scripts/build.js`. Cross-check notes go to `research/build-warnings.txt`.
