@@ -371,3 +371,6 @@ h2.hnow{margin-bottom:18px!important}
 /* home: story list sits right beside the introduction; wider left margin */
 .ov{padding-left:40px;padding-right:28px}
 @media (min-width:900px){.ovintro{grid-template-columns:minmax(0,62ch) minmax(280px,460px);justify-content:start;gap:12px 40px}}
+
+/* mobile: play button and time bar directly under the map, side panel below them */
+@media(max-width:760px){.mapmain{display:contents}.mapv>*{order:0}.mapbox{order:1}.tbar{order:2;position:static}.mside{order:3}}
