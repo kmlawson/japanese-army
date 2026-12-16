@@ -12,6 +12,7 @@
 <body>
 <header class="top">
   <a class="brand" href="#overview"><b>Fronts and Formations</b><span>The Imperial Japanese Army, 1871–1945</span></a>
+  <button class="navbtn" id="navbtn" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰ Menu</button>
   <nav id="nav" aria-label="Views">
     <a href="#overview">Big picture</a><a href="#flow">Every division</a><a href="#map">Map</a><a href="#battles">Battles</a><a href="#campaigns">Campaigns</a><a href="#kwantung">Kwantung Army</a><a href="#china">China armies</a><a href="#sizes">Unit types</a><a href="#units">Units</a><a href="#armies">Armies</a><a href="#lists">More forces</a><a href="#about">Sources</a>
   </nav>
@@ -29,5 +30,10 @@
 <script src="navy.js"></script>
 <script src="battles.js"></script>
 <script src="app.js"></script>
+<script>/* phones: the page links open from a menu button */
+(()=>{const b=document.getElementById('navbtn'),t=document.querySelector('.top'),set=o=>{t.classList.toggle('navopen',o);b.setAttribute('aria-expanded',o)};
+b.onclick=e=>{e.stopPropagation();set(!t.classList.contains('navopen'))};
+document.getElementById('nav').addEventListener('click',()=>set(false));addEventListener('hashchange',()=>set(false));
+document.addEventListener('click',e=>{if(!t.contains(e.target))set(false)})})();</script>
 </body>
 </html>
