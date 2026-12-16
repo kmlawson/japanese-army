@@ -1,0 +1,165 @@
+{
+ "id": "d110",
+ "name": "110th Division",
+ "ja": "第110師団",
+ "callsign": "鷺 Sagi (Heron)",
+ "kind": "division",
+ "cohort": "wartime37",
+ "home": "Himeji",
+ "raised": "1938-06-16",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "At Luoyang, Henan, at the surrender",
+ "tag": "Guarded the Beijing-Hankou line, then took Luoyang",
+ "stays": [
+  {
+   "from": "1938-06-16",
+   "th": "JPN",
+   "army": "district",
+   "place": "Himeji",
+   "note": "Raised by the 10th Division’s depot."
+  },
+  {
+   "from": "1938-07-14",
+   "th": "NCH",
+   "army": "nca",
+   "place": "Baoding, Hebei",
+   "note": "Guarded the Beijing-Hankou railway and fought Communist bases in Hebei. JA says only near Beijing and along the railway [[ja:第110師団 (日本軍)]]; Baoding is a map compromise. The Chinese atlas shows the 110th Division at Qingfengdian near Zhengding in the winter 1939 anti-'mopping-up' map (October-December 1939) and part of it in central Hebei in May-June 1942 [[bk:zh-atlas:107; bk:zh-atlas:189]]."
+  },
+  {
+   "from": "1944-03",
+   "th": "NCH",
+   "army": "a12",
+   "place": "Baoding, Hebei",
+   "note": "Assigned to 12th Army for Ichi-Go; stayed on the railway until the offensive opened in April. Chinese sources say it set out from Shijiazhuang and assembled north of the Yellow River at Zhengzhou for the offensive [[bk:guo-zhengmian:p1249]]; the Chinese order of battle lists it under 12th Army with the 27th and 37th Divisions [[bk:hsu-chang:417]]."
+  },
+  {
+   "from": "1944-04-20",
+   "th": "NCH",
+   "army": "a12",
+   "place": "Zhengzhou",
+   "note": "Crossed the Yellow River with 12th Army after the offensive opened on 17-20 April [[ja:大陸打通作戦]]. On the morning of 19 April a battalion of its 163rd Infantry took the Hanwangcheng strongpoint on the Mangshan bridgehead to clear the right flank; it then pushed on to Mixian (taken 24 April, with a regiment of the 37th Division) and Hulao Pass (25 April) [[bk:guo-zhengmian:p1252;bk:guo-zhengmian:p1253]]. It was then drawn into the fight against the Chinese 13th Army around Mixian and Dengfeng, and left only part of its force to watch Luoyang while the main force pursued south of the river [[bk:guo-zhengmian:p1254;bk:guo-zhengmian:p1255]]."
+  },
+  {
+   "from": "1944-05-25",
+   "th": "NCH",
+   "army": "a12",
+   "place": "Luoyang, Henan",
+   "note": "Luoyang fell on 25 May; the division stayed on as its garrison."
+  },
+  {
+   "from": "1945-03-11",
+   "th": "NCH",
+   "army": "a12",
+   "place": "Laohekou",
+   "note": "Took part in the Laohekou operation with the 115th Division, the 3rd Tank Division and the 4th Cavalry Brigade, begun on 11 March; Laohekou was fully occupied on 8 April [[bk:hayashi-kogun:147]]. EN dates the attack to 22 March [[en:Battle of West Henan–North Hubei]]; JA dates the airfield-wrecking work to April [[ja:第110師団 (日本軍)]]. Chinese accounts give 21 March as the start under 12th Army (Takamori Takashi), with the 110th attacking Luoning on 23 March and moving on Neixiang [[bk:hsu-chang:455;bk:hsu-chang:456;bk:hsu-chang:457]]."
+  },
+  {
+   "from": "1945-04-10",
+   "th": "NCH",
+   "army": "a12",
+   "place": "Luoyang, Henan",
+   "note": "Back at Luoyang after the operation; the return date is inferred (Laohekou town fell on 8 April). It was assembled at Luoyang at the surrender, to give itself up to the 1st War Area [[bk:hsu-chang:567]]."
+  }
+ ],
+ "regiments": [
+  "110th Infantry (Okayama)",
+  "139th Infantry (Himeji)",
+  "163rd Infantry (Matsue)"
+ ],
+ "regimentNote": "The 140th Infantry went to the 71st Division in Manchuria in spring 1942.",
+ "commanders": [
+  {
+   "name": "Kuwaki Takaaki",
+   "ja": "桑木崇明",
+   "from": "1938-06-18"
+  },
+  {
+   "name": "Iinuma Mamoru",
+   "ja": "飯沼守",
+   "from": "1939-12-01"
+  },
+  {
+   "name": "Hayashi Yoshitaro",
+   "ja": "林芳太郎",
+   "from": "1942-08-01"
+  },
+  {
+   "name": "Kimura Tsunehiro",
+   "ja": "木村経広",
+   "from": "1944-07-18"
+  }
+ ],
+ "strengthNote": "Ness: in the May 1943 reorganisation it was among the divisions of about 14,000 men [[bk:ness-1:145]]. Its field artillery regiment was disbanded in June 1943, leaving a composite battery; guns were partly restored and a 583-man mountain artillery battalion was added in mid-1945 [[bk:ness-1:276]]. By 1945 its officers called it a 'B' (regular) formation, because North China troops had grown so poor [[bk:ness-1:70]].",
+ "summary": "Raised at Himeji in 1938, the division spent almost six years protecting the railway south of Beijing and raiding Communist base areas. In 1944 it helped to capture Luoyang and stayed in Henan to the end.",
+ "story": [
+  {
+   "date": "1938-07-14",
+   "title": "Lands at Tanggu",
+   "text": "The division took over security duty around Beijing and Tianjin, later moving south along the railway."
+  },
+  {
+   "date": "1938-09",
+   "title": "War against the base areas",
+   "text": "It took part in an autumn offensive on the Communist Shanxi-Chahar-Hebei base. Years of such operations failed to destroy it."
+  },
+  {
+   "date": "1942-05-07",
+   "title": "Reduced to three regiments",
+   "text": "A brigade headquarters and the 140th Infantry were sent to the new 71st Division."
+  },
+  {
+   "date": "1944-05-25",
+   "title": "Luoyang",
+   "text": "The city fell in the first phase of Ichi-Go. The division then became its garrison."
+  },
+  {
+   "date": "1945-04",
+   "title": "Laohekou",
+   "text": "It attacked on the northern side of the drive against the Laohekou airfield, then returned to Luoyang."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:110th Division (Imperial Japanese Army)",
+  "ja:第110師団 (日本軍)",
+  "ja:北支那方面軍",
+  "ja:第12軍 (日本軍)",
+  "ja:大陸打通作戦",
+  "en:Operation Ichi-Go",
+  "en:Battle of West Henan–North Hubei",
+  "en:Battle of Wuhan",
+  "bk:peattie-battle:392",
+  "bk:peattie-battle:393",
+  "bk:peattie-battle:438",
+  "bk:vandeven-war:184",
+  "bk:ness-1:145",
+  "bk:ness-1:276",
+  "bk:ness-1:70",
+  "bk:hayashi-kogun:147",
+  "bk:zh-atlas:107",
+  "bk:zh-atlas:189",
+  "bk:guo-zhengmian:p1249",
+  "bk:guo-zhengmian:p1252",
+  "bk:guo-zhengmian:p1253",
+  "bk:guo-zhengmian:p1254",
+  "bk:guo-zhengmian:p1255",
+  "bk:hsu-chang:417",
+  "bk:hsu-chang:455",
+  "bk:hsu-chang:457",
+  "bk:hsu-chang:567"
+ ],
+ "uncertain": [
+  "EN dates its formation and landing to 1937; JA and the colours ceremony show 1938. EN’s day for the landing is kept with the year corrected.",
+  "EN places it at Suzhou Creek in Shanghai in December 1937, before the division existed; omitted.",
+  "EN translates the call sign as Eagle (鷲); JA has 鷺, heron.",
+  "EN dates for the moves to Baoding and Shijiazhuang (January and April 1938) are also impossible; the real dates are unknown.",
+  "EN dates the capture of Luoyang to March 1944 [[en:110th Division (Imperial Japanese Army)]]; the city fell on 25 May [[ja:大陸打通作戦]], so the map holds the division in Hebei until the offensive opens. Whether the whole division went to Laohekou is not clear; EN also has part of it fighting far to the north on 5 April.",
+  "Peattie says three divisions and a cavalry brigade of 12th Army, 60,000 men, destroyed the Laohekou airbase 'from early March to early April' 1945 [[bk:peattie-battle:438]]; EN gives 22 March for the attack [[en:Battle of West Henan–North Hubei]], which is kept.",
+  "Peattie's Ichi-go summary gives the first phase (Keikan) as mid-April to late May 1944 with 12th Army's four infantry divisions, a tank division and two brigades [[bk:peattie-battle:392]]; van de Ven has the Japanese attacking Luoyang on 23 May and holding it two days later [[bk:vandeven-war:184]]. This fits the 25 May date used.",
+  "The 110th Division named in Peattie and van de Ven's Ichi-go pages is the Chinese 110th Division, not this unit [[bk:peattie-battle:390]].",
+  "The Laohekou stay now starts on 11 March 1945, the opening of the operation in Hayashi, who names the 110th and 115th Divisions as the core of 12th Army's force and has Laohekou fully occupied on 8 April [[bk:hayashi-kogun:147]]. Peattie also says 'early March' [[bk:peattie-battle:438]]. The earlier start of 22 March from EN [[en:Battle of West Henan–North Hubei]] is kept as the other reading; the stay start is a departure date, not an arrival date.",
+  "The Chinese atlas puts the 110th in Hebei at Qingfengdian (near Zhengding) in October-December 1939 [[bk:zh-atlas:107]] and a part of it in central Hebei in May-June 1942 [[bk:zh-atlas:189]], consistent with the long Hebei stay; the atlas gives no exact place for the division's base.",
+  "Start of the 1945 Henan–Hubei offensive: Hayashi says 11 March [[bk:hayashi-kogun:147]], EN 22 March [[en:Battle of West Henan–North Hubei]], and the Chinese official history opens the narrative on 21 March with the 110th at Luoning on 23 March [[bk:hsu-chang:455;bk:hsu-chang:457]]; the 11 March start is kept as the army's wider start, with the 110th in action from about the 21st. The stay's August 1945 return to Luoyang is from the surrender order [[bk:hsu-chang:567]]."
+ ]
+}

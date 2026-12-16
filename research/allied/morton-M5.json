@@ -1,0 +1,332 @@
+{
+ "agent": "M5",
+ "confirm": [
+  {
+   "id": "al-abda-command",
+   "from": "1942-01-10",
+   "src": [
+    "bk:morton-strategy:161",
+    "bk:morton-strategy:163",
+    "bk:morton-strategy:168",
+    "bk:morton-strategy:176",
+    "bk:morton-strategy:177"
+   ],
+   "note": "The governments approved the ABDA directive on 10 January 1942. The area took in Burma, Malaya, the Netherlands Indies and the Philippines, with Brett as deputy. Burma was taken out of ABDA on 21 February, and Wavell turned command over to the Dutch on 25 February."
+  },
+  {
+   "id": "al-us-cbi",
+   "from": "1942-03-04",
+   "src": [
+    "bk:morton-strategy:270",
+    "bk:morton-strategy:161"
+   ],
+   "note": "Morton calls Stilwell commander of US Army forces in China, Burma and India in spring 1942, dealing with Chiang Kai-shek at Chungking. China was a separate theater under Chiang, outside ABDA. Morton gives none of the row's exact dates."
+  },
+  {
+   "id": "al-us-7af",
+   "from": "1943-11-13",
+   "src": [
+    "bk:morton-strategy:470",
+    "bk:morton-strategy:567"
+   ],
+   "note": "Morton lists the Seventh Air Force as the Central Pacific's land-based air for the Gilberts. The Ellice Islands were the staging group for aircraft going into the Gilberts."
+  },
+  {
+   "id": "al-us-5af",
+   "from": "1943-10-01",
+   "src": [
+    "bk:morton-strategy:576",
+    "bk:morton-strategy:577",
+    "bk:morton-strategy:403"
+   ],
+   "note": "Morton confirms Kenney's air force raided Rabaul at every chance during the Bougainville landing in November 1943 (27 B-24s and 58 P-38s on 5 November). It reported to USAFFE for administration. Morton gives no October start."
+  },
+  {
+   "id": "al-us-pacfleet",
+   "from": "1941-12-17",
+   "src": [
+    "bk:morton-strategy:256"
+   ],
+   "note": "Morton says a unified command was set up in the Hawaiian area on 17 December 1941, ten days after the Japanese attack."
+  },
+  {
+   "id": "al-us-7infdiv",
+   "from": "1943-05-11",
+   "src": [
+    "bk:morton-strategy:430",
+    "bk:morton-strategy:431"
+   ],
+   "note": "The landing was to be made by the 7th Division under Rockwell, with Maj. Gen. Albert E. Brown ashore. Kinkaid relieved Brown on 16 May and put Maj. Gen. Eugene Landrum in his place. The island was secured about two weeks later."
+  },
+  {
+   "id": "al-us-tf51",
+   "from": "1943-05-11",
+   "src": [
+    "bk:morton-strategy:430"
+   ],
+   "note": "Rear Adm. Rockwell led the amphibious phase for Kinkaid, who commanded the whole North Pacific operation."
+  }
+ ],
+ "correct": [
+  {
+   "id": "al-us-comsopac",
+   "from": "1942-07-29",
+   "set": {
+    "approx": true,
+    "place": "Nouméa, New Caledonia (Ghormley aboard USS Argonne)"
+   },
+   "note": "Why: Morton says Harmon's Army headquarters opened at Nouméa on 29 July 1942 and that Ghormley 'soon' moved his own headquarters, aboard the Argonne, to Nouméa. The move date is not given, so the start is only approximate. Morton confirms Halsey took over from Ghormley on 18 October. An earlier Auckland row and a Halsey row are added.",
+   "src": [
+    "bk:morton-strategy:261",
+    "bk:morton-strategy:343"
+   ]
+  }
+ ],
+ "flag": [
+  {
+   "id": "al-us-13af",
+   "from": "1943-01-01",
+   "note": "Morton says the Thirteenth Air Force was activated in January 1943 under Twining only to give administrative control over Army air units. Operational control stayed with the naval commander of aircraft, South Pacific, and Air Command, Solomons. Morton does not say it was based on Guadalcanal. The row puts the headquarters there and credits it with Operation Ke combat strength, which Morton does not support.",
+   "src": [
+    "bk:morton-strategy:263",
+    "bk:morton-strategy:403"
+   ]
+  }
+ ],
+ "drop": [],
+ "units": [
+  {
+   "id": "us-comsopac",
+   "name": "South Pacific Area command (Adm Ghormley, then Adm Halsey)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "fleet",
+   "rows": [
+    {
+     "from": "1942-05-21",
+     "to": "1942-07-28",
+     "place": "Auckland, New Zealand",
+     "ll": [
+      174.76,
+      -36.85
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Vice Adm. Ghormley was named commander of the South Pacific Area on 13 April 1942 while in London. He reached Auckland, the site of his headquarters, on 21 May but did not take command for about two months. He met MacArthur in Melbourne on 8 July. Morton does not date his move to Nouméa.",
+     "src": [
+      "bk:morton-strategy:256",
+      "bk:morton-strategy:257",
+      "bk:morton-strategy:306"
+     ]
+    },
+    {
+     "from": "1942-10-18",
+     "to": "1943-03-31",
+     "place": "Nouméa, New Caledonia",
+     "ll": [
+      166.45,
+      -22.27
+     ],
+     "q": "sure",
+     "r": 80,
+     "note": "On 18 October 1942 Vice Adm. Halsey reached Nouméa and took over the South Pacific from Ghormley. He was promoted full admiral soon after and set up his headquarters ashore at Nouméa, close to Harmon and McCain. In March 1943 he was named commander of the new Third Fleet. The boundary with MacArthur's area had moved west to longitude 159 east on 1 August 1942.",
+     "src": [
+      "bk:morton-strategy:343",
+      "bk:morton-strategy:344",
+      "bk:morton-strategy:356",
+      "bk:morton-strategy:313",
+      "bk:morton-strategy:403"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-poa",
+   "name": "Pacific Ocean Areas (CINCPOA, Adm Nimitz)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "fleet",
+   "rows": [
+    {
+     "from": "1942-05-08",
+     "to": "1943-12-31",
+     "place": "Pearl Harbor, Oahu",
+     "ll": [
+      202.05,
+      21.35
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "The Joint Chiefs set up the Southwest Pacific and Pacific Ocean Areas by directives dated 30 March 1942, which the President approved that day. Adm. Nimitz was Commander in Chief, Pacific Ocean Areas, and took command on 8 May 1942. He ran the Central and North Pacific himself and the South Pacific through Ghormley, and he also commanded the Pacific Fleet. Morton places Nimitz and his staff at Pearl Harbor but gives no end date for the row.",
+     "src": [
+      "bk:morton-strategy:249",
+      "bk:morton-strategy:256",
+      "bk:morton-strategy:246",
+      "bk:morton-strategy:251"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-usafispa",
+   "name": "U.S. Army Forces in the South Pacific Area (USAFISPA, Maj Gen Harmon)",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1942-07-26",
+     "to": "1942-07-28",
+     "place": "Suva, Fiji",
+     "ll": [
+      178.44,
+      -18.14
+     ],
+     "q": "sure",
+     "r": 30,
+     "note": "The War Department created USAFISPA on 7 July 1942 and chose Maj. Gen. Millard Harmon, with Twining as chief of staff. Harmon left Washington on 16 July, reached Hawaii on the 22nd and Suva on the 26th, and took command by radio from there.",
+     "src": [
+      "bk:morton-strategy:260",
+      "bk:morton-strategy:261"
+     ]
+    },
+    {
+     "from": "1942-07-29",
+     "to": "1943-01-31",
+     "place": "Nouméa, New Caledonia",
+     "ll": [
+      166.45,
+      -22.27
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Harmon's headquarters opened at Nouméa on 29 July 1942, near McCain and Ghormley. He had no operational control at first. He took over supply and administration of Army forces on 15 October, and the Thirteenth Air Force was activated in January 1943. The end date is approximate.",
+     "src": [
+      "bk:morton-strategy:261",
+      "bk:morton-strategy:262",
+      "bk:morton-strategy:263"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-7af",
+   "name": "Seventh Air Force",
+   "nation": "US",
+   "branch": "air",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1942-05-18",
+     "to": "1942-06-30",
+     "place": "Oahu, Hawaii",
+     "ll": [
+      202.08,
+      21.33
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "The Seventh Air Force under Maj. Gen. Clarence Tinker was placed on special alert on 18 May 1942 and searched for the Japanese fleet before Midway. By the end of the month it had 44 B-17s, 4 B-18s and 101 P-40s in commission. Morton names no airfield.",
+     "src": [
+      "bk:morton-strategy:282"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-11af",
+   "name": "Eleventh Air Force",
+   "nation": "US",
+   "branch": "air",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1942-09-13",
+     "to": "1943-01-14",
+     "place": "Adak Island, Aleutians",
+     "ll": [
+      183.36,
+      51.87
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "At the time of Midway the Eleventh Air Force under Brig. Gen. William Butler and about 30,000 troops guarded Alaska. Its planes came under the control of Adm. Theobald, which led to friction. Army troops from Alaska took Adak on 30 August 1942, and about two weeks later the first Adak-based planes hit Kiska.",
+     "src": [
+      "bk:morton-strategy:421",
+      "bk:morton-strategy:423"
+     ]
+    },
+    {
+     "from": "1943-02-28",
+     "to": "1943-08-15",
+     "place": "Amchitka Island, Aleutians",
+     "ll": [
+      179.1,
+      51.5
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "American troops landed on Amchitka without a fight by mid-January 1943 and began an airfield. Before the end of February fighters based there were flying over Kiska. The Eleventh Air Force stepped up its Kiska raids in the spring and in July dropped 424 tons of bombs on the island. Kiska was invaded on 15 August 1943.",
+     "src": [
+      "bk:morton-strategy:428",
+      "bk:morton-strategy:429",
+      "bk:morton-strategy:432"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-10af",
+   "name": "Tenth Air Force",
+   "nation": "US",
+   "branch": "air",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1942-02-25",
+     "to": "1942-07-03",
+     "place": "India (American air force being organised; city not named)",
+     "ll": [
+      77.21,
+      28.61
+     ],
+     "q": "approx",
+     "r": 300,
+     "note": "When Wavell gave up ABDA on 25 February 1942, Morton says General Brereton had already gone to India to organise an American air force. Morton names neither the Tenth Air Force nor a city. New Delhi is shown only as a rough point.",
+     "src": [
+      "bk:morton-strategy:177"
+     ]
+    }
+   ]
+  }
+ ],
+ "open": [
+  "Morton does not mention the American Volunteer Group, the Fourteenth Air Force or the Hump airlift, and says almost nothing about the China-Burma-India Theater. The AVG, 14th AF and CBI rows cannot be checked against Morton. Only Stilwell's title in spring 1942 (p. 270) and China as a separate theater under Chiang (p. 161) are in the book.",
+  "Morton does not describe the Tenth Air Force by name (only Brereton's move to India, p. 177), so the Tenth AF row of 4 July 1942 cannot be checked. It also gives no headquarters city for Brereton in India.",
+  "Morton says the Eleventh Air Force existed (Butler, p. 421) but gives no base for it in 1942 before Adak, so no row before Adak was made. The Anchorage area would lie outside the map in any case.",
+  "The date of Ghormley's formal assumption of command is not given by Morton ('did not assume command for two months' after 13 April, p. 256). The Auckland row is therefore approximate.",
+  "Morton does not give the end date of Halsey's term as South Pacific commander; the new Halsey row ends 31 March 1943, when Morton has him heading the new Third Fleet (p. 403). The South Pacific Area command name in the merged data ('Adm Ghormley') should read 'Ghormley, then Halsey'.",
+  "Morton does not name a headquarters city for the Seventh Air Force on Oahu, or a date for its arrival at Aslito Field on Saipan (the existing 1944 row is outside Morton's text).",
+  "Morton p. 415 says MacArthur's forces seized Woodlark and Kiriwina between 23 and 25 June 1943, but p. 503 gives the landings as 30 June, with advance parties earlier. The existing Leatherback row (30 June) agrees with p. 503.",
+  "Printed page numbers: p0430 (printed 407) and p0431 (408) are readable; p0204 and p0287 have no running header (181 and 264 inferred, as M1 also noted).",
+  "battles/guadalcanal: 'About 10,900 men of the 1st Marine Division came ashore east of the Lunga River' (Aug phase) — Morton says 17,000 men of the 1st Marine Division (reinforced) took Tulagi, the small islands and the Lunga airstrip; the two counts may cover different areas [[bk:morton-strategy:325]]",
+  "battles/guadalcanal: Oct 16-26 phase says 'Two nights of attacks' and 'About 3,000 men were killed' — Morton says the Japanese assault ran three days, 23-26 October, was held by the Marines and the Army's 164th Infantry, and cost Maruyama at least 2,000 men [[bk:morton-strategy:345]]",
+  "battles/guadalcanal: the October phases never name an American Army unit before 'Army divisions had replaced the Marines' (Dec phase) — Morton says the 164th Infantry of the Americal Division (formed in May 1942) left New Caledonia 8 October, landed at Lunga Point about 13 October and held part of the perimeter, the 184th Infantry landed 12 November, and Patch took control ashore on 9 December [[bk:morton-strategy:342]] [[bk:morton-strategy:350]] [[bk:morton-strategy:367]]",
+  "battles/papua: force row says two regiments of the 32nd Division 'were brought to the north coast by air and boat in October' (Dunnigan) — Morton says two regiments of the 32d Division reached Port Moresby by air at the end of September, and by mid-November two regiments stood ready with the Australians against the Buna beachhead [[bk:morton-strategy:337]] [[bk:morton-strategy:350]]",
+  "battles/papua: Milne Force row says 'US engineers and anti-aircraft' — Morton says only that a combined Australian-American garrison held the airfield and repulsed the landing in less than a week; it names no American unit [[bk:morton-strategy:329]]",
+  "battles/newgeorgia: 'On 2 July the 43rd Division landed at Zanana Beach, about six miles east of Munda' — Morton gives the same date but says the main landing was on the southern coast 'west of Munda Point' (probably Morton's slip, since Zanana lies east) [[bk:morton-strategy:507]]",
+  "battles/newgeorgia: 'Wickham Anchorage on Vangunu from 30 June to 3 July' — Morton says the anchorage was secure by 4 July, after the first landing went to the wrong beach and re-embarked [[bk:morton-strategy:506]]",
+  "battles/newgeorgia: 'Major General Griswold took field command in mid-July' and the force row 'XIV Corps on New Georgia' — Morton says the New Georgia Occupation Force was formed under Maj. Gen. Hester of the 43d Division (with a Marine Raider regiment, a defense battalion and Fijian commandos), Griswold took it over at 2400 on 15 July under Harmon as Halsey's deputy for ground operations, and Brig. Gen. Hodge replaced Hester at the 43d Division on 29 July [[bk:morton-strategy:504]] [[bk:morton-strategy:509]] [[bk:morton-strategy:511]]",
+  "battles/newgeorgia: 'On 27 October the New Zealand 8th Brigade Group took Mono and Stirling in the Treasury Islands' — Morton says the Treasury Islands were seized on 27 October by New Zealand and American troops, the same day Marines landed on Choiseul as a feint [[bk:morton-strategy:575]]",
+  "battles/newgeorgia: Torokina strength 'about 62,000' (March 1944) — Morton gives 44,000 men inside the perimeter when XIV Corps took over from I Marine Amphibious Corps on 15 December 1943, with the Americal Division replacing the 3d Marine Division from the end of that month; this is a different date, not a clash [[bk:morton-strategy:578]]",
+  "battles/attu: 'The Americans really did land on Amchitka on 12 January 1943 and had a field there by mid-February' — Morton says troops had landed unopposed by mid-January and fighters based there were flying over Kiska before the end of February [[bk:morton-strategy:428]]",
+  "battles/tarawa: 'Garrison on Betio about 4,600: 2,601 fighting troops and about 2,000 workers' — Morton says about 4,800 men, more than half of them effective combat troops [[bk:morton-strategy:572]]",
+  "battles/tarawa: phase 9 says I-175 sank Liscome Bay 'killing 701 men' and the Makin force row says the Navy lost 752 dead — Morton says 642 men went down with the carrier; its Makin ground losses (66 killed, 152 wounded) match the page [[bk:morton-strategy:573]]",
+  "battles/tarawa: force row 'Fifth Fleet and V Amphibious Corps' names Spruance, Turner and Holland Smith only — Morton adds that Rear Adm. Hill commanded the Southern Attack Force (2d Marine Division, Tarawa) and Turner the Northern Attack Force (Makin) [[bk:morton-strategy:570]] [[bk:morton-strategy:571]]",
+  "battles/marshalls: phase 5 says the Eniwetok attack was 'planned for May' — Morton says the 1 September 1943 Joint Chiefs directive made Eniwetok, Kusaie and Wake objectives to be taken with or just after the central atolls (Kwajalein, Wotje, Maloelap), with Jaluit and Mille only neutralised, and the Marshalls date slipped from 1 January to 31 January 1944 [[bk:morton-strategy:524]] [[bk:morton-strategy:525]] [[bk:morton-strategy:527]]",
+  "battles/philippines: 'heavy guns on the tip of Bataan joined in from 14 April' — Morton says the Bataan-based bombardment of Corregidor ran 27 days, 9 April to 6 May [[bk:morton-strategy:266]]",
+  "battles/philippines: 'Kawaguchi Detachment landed on Cebu on 10 April and the Kawamura Detachment ... on Panay on 16 April' — Morton gives 19 April (a detachment from Borneo took Cebu) and 20 April (one from Malaya took Panay) [[bk:morton-strategy:266]]",
+  "battles/philippines: 4th Marines row gives Corregidor strength as 3,891 — Morton says about 10,000 soldiers, marines and sailors were on Corregidor, with 600 casualties since 9 April; the two counts may use different cut-offs [[bk:morton-strategy:266]]",
+  "battles/philippines: the 1944-45 phases (Leyte, Lingayen, Manila, Eighth Army on 26 December) cannot be checked, since Morton does not narrate those operations (only a note that Sixth Army was ALAMO Force, p. 408)."
+ ]
+}

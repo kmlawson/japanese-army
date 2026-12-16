@@ -1,0 +1,1722 @@
+{
+ "id": "ichigo",
+ "title": "Operation Ichi-Go",
+ "ja": "大陸打通作戦",
+ "from": "1944-04-17",
+ "to": "1945-01-30",
+ "place": "Henan, Hunan, Guangxi and Guangdong, China",
+ "group": "china",
+ "events": [
+  "ichigo1",
+  "ichigo2",
+  "ichigo3"
+ ],
+ "lead": "Ichi-Go was the largest operation the Japanese army ever carried out. From 17 April 1944 about 500,000 men moved down the Beijing to Hankou railway, took Changsha and Hengyang, overran the American airfields at Guilin and Liuzhou and met the garrison of Indochina on 10 December. The army meant to take the bases where B-29 bombers might be placed and to open a land route from Korea to Saigon. It won every battle. But the Marianas had fallen in July, the bombers flew from there, and the corridor was too long to hold. About 100,000 Japanese died, most of them not in battle.",
+ "why": [
+  "By early 1944 Allied submarines were damaging Japanese shipping. A land route from Korea to Saigon would carry some goods, and the railway would give the thinning China forces more mobility. The plan was drawn by Hattori Takushiro, chief of the operations section at Imperial Headquarters. It had four aims: join the north and south by the Beijing to Hankou line, take the airfields in southwest China that B-29s might use, break the Nationalist army, and give Japan a victory to report [[ja:大陸打通作戦]]. After the raid on Hsinchu on Taiwan in November 1943 the army feared bombers from China, and Hirohito approved the plan on 24 January 1944 [[en:Operation Ichi-Go]].",
+  "Not everyone agreed. Some on the 11th Army staff thought Chongqing and Chengdu were the better targets, and others doubted the army could be fed. Tojo, Chief of the Army General Staff, approved the plan but told the planners to destroy the airfields and not get greedy, while Hattori kept to the land route [[ja:大陸打通作戦]]. China Expeditionary Army had fallen from over 900,000 men to 620,000 because divisions had been sent to the Pacific. Ichi-Go took twenty divisions, about 80 percent of what was left, and from then on no more went out of China [[bk:drea-imperial:243]] [[bk:drea-imperial:244]].",
+  "On the Chinese side, the economy had been weakening since 1941 and the army lived on forced requisitions. Chiang Kai-shek's best troops were with Stilwell in Burma or held back against the Communists, and the Chinese first thought the northern attack was a feint [[en:Operation Ichi-Go]]."
+ ],
+ "facts": [
+  {
+   "label": "Japanese force",
+   "value": "About 500,000 men, 100,000 horses, 1,500 guns, 800 tanks and 15,000 vehicles (English article); twenty divisions, 80 percent of China Expeditionary Army (Drea)",
+   "src": [
+    "en:Operation Ichi-Go",
+    "bk:drea-imperial:244"
+   ]
+  },
+  {
+   "label": "Distance",
+   "value": "About 2,400 km of operations, from the Yellow River to Indochina",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "label": "Henan phase",
+   "value": "17 April to 25 May: Luoyang fell on 25 May; 43 Chinese divisions in the First War Zone, 60 percent badly hurt",
+   "src": [
+    "en:Operation Ichi-Go",
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "label": "Changsha",
+   "value": "Taken 18 June 1944 after three Japanese failures in 1939, 1941 and 1942",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go"
+   ]
+  },
+  {
+   "label": "Hengyang",
+   "value": "Held from about 26 June to 8 August. Japanese casualties 19,380 (Japanese article)",
+   "src": [
+    "ja:大陸打通作戦",
+    "ja:衡陽の戦い"
+   ]
+  },
+  {
+   "label": "Guilin and Liuzhou",
+   "value": "Both taken by 10 November; the Americans had destroyed the airfields first",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Battle of Guilin–Liuzhou"
+   ]
+  },
+  {
+   "label": "Link-up with Indochina",
+   "value": "10 December 1944 at Suilu",
+   "src": [
+    "ja:大陸打通作戦",
+    "ja:第11軍 (日本軍)"
+   ]
+  },
+  {
+   "label": "Japanese dead",
+   "value": "About 100,000 from combat and illness; 11,742 are given as killed in action",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "ichigo",
+   "title": "From the Yellow River to Indochina",
+   "labels": [
+    {
+     "n": "Yellow River",
+     "at": [
+      113.2,
+      35.0
+     ],
+     "k": "sea",
+     "side": "t"
+    },
+    {
+     "n": "Kaifeng",
+     "at": [
+      114.3,
+      34.8
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Zhengzhou",
+     "at": [
+      113.65,
+      34.72
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Xuchang",
+     "at": [
+      113.85,
+      34.03
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Luoyang",
+     "at": [
+      112.45,
+      34.62
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Lushi",
+     "at": [
+      111.05,
+      34.05
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Lingbao",
+     "at": [
+      110.87,
+      34.52
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Queshan",
+     "at": [
+      114.02,
+      32.8
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Xinyang",
+     "at": [
+      114.07,
+      32.13
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Wuhan",
+     "at": [
+      114.3,
+      30.6
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Yangtze",
+     "at": [
+      113.0,
+      30.1
+     ],
+     "k": "sea",
+     "side": "t"
+    },
+    {
+     "n": "Yueyang",
+     "at": [
+      113.13,
+      29.37
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Changsha",
+     "at": [
+      112.97,
+      28.2
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Xiang River",
+     "at": [
+      112.2,
+      27.6
+     ],
+     "k": "sea",
+     "side": "t"
+    },
+    {
+     "n": "Hengyang",
+     "at": [
+      112.6,
+      26.9
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Lingling",
+     "at": [
+      111.6,
+      26.23
+     ],
+     "k": "air",
+     "side": "l"
+    },
+    {
+     "n": "Suichuan airfield",
+     "at": [
+      114.5,
+      26.33
+     ],
+     "k": "air",
+     "side": "r"
+    },
+    {
+     "n": "Ganzhou",
+     "at": [
+      114.93,
+      25.83
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Quanxian",
+     "at": [
+      111.07,
+      25.93
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Xing'an",
+     "at": [
+      110.67,
+      25.62
+     ],
+     "k": "point",
+     "side": "l"
+    },
+    {
+     "n": "Guilin",
+     "at": [
+      110.28,
+      25.28
+     ],
+     "k": "air",
+     "side": "l"
+    },
+    {
+     "n": "Liuzhou",
+     "at": [
+      109.4,
+      24.33
+     ],
+     "k": "air",
+     "side": "l"
+    },
+    {
+     "n": "Dushan",
+     "at": [
+      107.55,
+      25.83
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Nanning",
+     "at": [
+      108.37,
+      22.82
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Suilu",
+     "at": [
+      106.9,
+      22.25
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "To Hanoi",
+     "at": [
+      106.3,
+      21.65
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Shaoguan",
+     "at": [
+      113.6,
+      24.8
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Guangzhou",
+     "at": [
+      113.26,
+      23.13
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Zhaoqing",
+     "at": [
+      112.47,
+      23.05
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Wuzhou",
+     "at": [
+      111.3,
+      23.48
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Wuxuan",
+     "at": [
+      109.65,
+      23.6
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Zhijiang",
+     "at": [
+      109.68,
+      27.45
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Beijing to Hankou railway",
+     "at": [
+      113.9,
+      33.4
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Guangzhou to Hankou railway",
+     "at": [
+      113.3,
+      25.5
+     ],
+     "k": "point",
+     "side": "r"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      0,
+      10
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       113.65,
+       34.75
+      ],
+      [
+       114.07,
+       32.13
+      ],
+      [
+       114.3,
+       30.6
+      ],
+      [
+       112.97,
+       28.2
+      ],
+      [
+       110.28,
+       25.28
+      ],
+      [
+       108.37,
+       22.82
+      ],
+      [
+       106.3,
+       21.65
+      ]
+     ],
+     "label": "The corridor to Indochina"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       114.3,
+       34.85
+      ],
+      [
+       113.65,
+       34.75
+      ],
+      [
+       113.85,
+       34.03
+      ]
+     ],
+     "label": "37th Division, Zhengzhou to Xuchang"
+    },
+    {
+     "p": [
+      1,
+      2
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.0,
+       35.0
+      ],
+      [
+       113.4,
+       34.78
+      ]
+     ],
+     "label": "Rail crossing, 14 Apr"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.85,
+       34.03
+      ],
+      [
+       113.2,
+       34.4
+      ],
+      [
+       112.45,
+       34.62
+      ]
+     ],
+     "label": "Luoyang, 25 May"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.85,
+       34.03
+      ],
+      [
+       112.4,
+       34.05
+      ],
+      [
+       111.05,
+       34.05
+      ]
+     ],
+     "label": "37th Division to Lushi, 20 May"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.65,
+       34.75
+      ],
+      [
+       113.85,
+       33.9
+      ],
+      [
+       114.02,
+       32.8
+      ]
+     ],
+     "label": "27th Division to Queshan, 9 May"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       114.3,
+       30.6
+      ],
+      [
+       114.07,
+       32.1
+      ],
+      [
+       114.02,
+       32.8
+      ]
+     ],
+     "label": "11th Army from Wuhan"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       111.67,
+       35.2
+      ],
+      [
+       110.87,
+       34.52
+      ]
+     ],
+     "label": "1st Army, 69th Division"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.13,
+       29.37
+      ],
+      [
+       113.0,
+       28.6
+      ],
+      [
+       112.97,
+       28.22
+      ]
+     ],
+     "label": "11th Army, 27 May to 18 Jun"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       112.6,
+       29.2
+      ],
+      [
+       112.75,
+       28.6
+      ],
+      [
+       112.9,
+       28.22
+      ]
+     ],
+     "label": "Western column"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.7,
+       29.1
+      ],
+      [
+       113.5,
+       28.6
+      ],
+      [
+       113.05,
+       28.22
+      ]
+     ],
+     "label": "Eastern column"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       112.97,
+       28.2
+      ],
+      [
+       113.0,
+       27.4
+      ],
+      [
+       112.62,
+       26.95
+      ]
+     ],
+     "label": "68th and 116th, 26 Jun"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       112.4,
+       27.5
+      ],
+      [
+       112.55,
+       27.0
+      ]
+     ],
+     "label": "40th and 58th"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.15,
+       26.8
+      ],
+      [
+       112.68,
+       26.88
+      ]
+     ],
+     "label": "13th (part)"
+    },
+    {
+     "p": [
+      4,
+      5
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       111.7,
+       26.5
+      ],
+      [
+       112.4,
+       26.85
+      ]
+     ],
+     "label": "Chinese relief: 62nd Army"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       112.6,
+       26.9
+      ],
+      [
+       111.6,
+       26.23
+      ]
+     ],
+     "label": "3rd Division, Lingling, 6 Sep"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       111.6,
+       26.23
+      ],
+      [
+       111.07,
+       25.93
+      ],
+      [
+       110.67,
+       25.62
+      ]
+     ],
+     "label": "Halted at Xing'an"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.26,
+       23.13
+      ],
+      [
+       112.47,
+       23.05
+      ],
+      [
+       111.3,
+       23.48
+      ],
+      [
+       110.1,
+       23.4
+      ],
+      [
+       109.65,
+       23.6
+      ]
+     ],
+     "label": "23rd Army, 104th Division"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       111.07,
+       25.93
+      ],
+      [
+       110.28,
+       25.28
+      ]
+     ],
+     "label": "Guilin, 10 Nov"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       110.28,
+       25.28
+      ],
+      [
+       109.4,
+       24.33
+      ]
+     ],
+     "label": "Liuzhou, 10 Nov"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "move",
+     "pts": [
+      [
+       109.4,
+       24.4
+      ],
+      [
+       108.6,
+       24.8
+      ]
+     ],
+     "label": "Guangxi army withdraws"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       109.4,
+       24.33
+      ],
+      [
+       108.37,
+       22.82
+      ]
+     ],
+     "label": "Nanning, retaken"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       109.4,
+       24.33
+      ],
+      [
+       108.4,
+       24.9
+      ],
+      [
+       107.55,
+       25.83
+      ]
+     ],
+     "label": "3rd and 13th to Dushan, 2 Dec"
+    },
+    {
+     "p": [
+      10
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       108.37,
+       22.82
+      ],
+      [
+       107.5,
+       22.4
+      ],
+      [
+       106.9,
+       22.25
+      ]
+     ],
+     "label": "37th Division, 10 Dec"
+    },
+    {
+     "p": [
+      10
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       106.35,
+       21.55
+      ],
+      [
+       106.9,
+       22.25
+      ]
+     ],
+     "label": "Ichinomiya Detachment from Indochina"
+    },
+    {
+     "p": [
+      11
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       112.6,
+       26.9
+      ],
+      [
+       113.2,
+       25.5
+      ],
+      [
+       113.6,
+       24.8
+      ]
+     ],
+     "label": "40th Division, Jan 1945"
+    },
+    {
+     "p": [
+      11
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.26,
+       23.13
+      ],
+      [
+       113.6,
+       24.8
+      ]
+     ],
+     "label": "104th Division from the south"
+    },
+    {
+     "p": [
+      11
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.65,
+       26.8
+      ],
+      [
+       114.5,
+       26.33
+      ]
+     ],
+     "label": "27th Division, Suichuan, 30 Jan"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1944-01-24",
+   "to": "1944-04-16",
+   "title": "The plan and the force",
+   "at": [
+    114.3,
+    30.6
+   ],
+   "units": [],
+   "text": "Hattori Takushiro planned the operation, and Hirohito approved it on 24 January 1944. About 500,000 men of China Expeditionary Army under Hata Shunroku were to move, with 800 tanks, 1,500 guns and eight months of fuel, according to the English article. The Japanese article counts 17 infantry divisions, one tank division and six brigades. Repairs on the Yellow River rail bridge, using Kwantung Army stocks, were finished by the end of March. The Chinese expected only a local attack. They detected 30,000 Japanese in the north, and they ignored French intelligence from Indochina that the aim was a rail corridor. Some officers doubted the army could be fed. The Chinese official history gives the Japanese force for the Henan phase as over 150,000 men from four divisions, four brigades, a tank division and a cavalry brigade, under the North China Front Army. It lists the First War Area under Jiang Dingwen with Tang Enbo as deputy, with the 15th, 19th, 28th, 31st, 36th, 38th and 39th Army Groups and the 4th Army Group, and says the plan was a decisive battle near Songshan [[bk:hsu-chang:416]] [[bk:hsu-chang:417]] [[bk:hsu-chang:418]].",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go",
+    "bk:hsu-chang:416",
+    "bk:hsu-chang:417",
+    "bk:hsu-chang:418"
+   ]
+  },
+  {
+   "from": "1944-04-14",
+   "to": "1944-04-30",
+   "title": "Across the Yellow River to Xuchang",
+   "at": [
+    113.8,
+    34.4
+   ],
+   "units": [
+    "d37",
+    "d62",
+    "d110",
+    "t3"
+   ],
+   "text": "On 14 April the 12th Army under Uchiyama Eitaro began crossing the Yellow River by train. It had the 37th, 62nd and 110th Divisions, the 7th Independent Mixed Brigade and the 3rd Tank Division. A company of the 227th Infantry crossed the new river at Zhongmu on the night of 17 April and took Zhengzhou on the 19th. The main body attacked Chinese 85th Army positions on the 20th, and the 225th Infantry destroyed the 23rd Division at Mixian. Chiang Kai-shek ordered Xuchang held on 26 April. The 37th Division attacked on the 30th and took it the next day. The New 29th Division's commander Lu Gongliang died there. Senshi Sosho puts Chinese losses in this battle at 2,432 killed and 858 captured against 50 Japanese dead. Hsu and Chang have the Japanese 37th Division and the 7th Brigade crossing at Zhongmu before dawn on 18 April, and say Zhengzhou (Zheng County) fell on 22 April, Xuchang on 1 May, and Mi County on 24 April. The Chinese 85th Corps held Mangshantou, and the 28th Army Group fought around Xuchang and Weishi [[bk:hsu-chang:418]] [[bk:hsu-chang:419]].",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go",
+    "bk:hsu-chang:418",
+    "bk:hsu-chang:419"
+   ]
+  },
+  {
+   "from": "1944-05-01",
+   "to": "1944-05-25",
+   "title": "Luoyang and the railway opened",
+   "at": [
+    112.8,
+    34.4
+   ],
+   "units": [
+    "d27",
+    "d37",
+    "d63",
+    "d110",
+    "t3",
+    "d69"
+   ],
+   "text": "The 27th Division, put under the 11th Army, crossed the Yellow River on 24 April and came down the railway to Queshan on 9 May, joining the northern and southern halves of the line. The 37th Division's 226th Infantry took the supply base at Lushi on 20 May; Tang Enbo called it the worst blow of the operation. At Luoyang the 63rd Division and 9th Independent Infantry Brigade tried alone from 19 May and failed. The main body, with the tank division, took the city from 23 to 25 May. Chinese 36th Army Group commander Li Jiayu was killed. The Japanese count 32,390 Chinese bodies and 7,800 prisoners for the whole Beijing to Hankou operation. The 1st Army crossed from Shanxi, and its 69th Division was held up at Lingbao in June. The Chinese history puts the fall of Luoyang on the night of 25 May, after the 15th Corps and the 94th Division fought for every inch, and the loss of Lushi on 20 May. It says the 1st Corps crossed the Yellow River at Nancun and Bailang on 9 May, and that Lingbao fell on 10 June and was retaken on 15 June [[bk:hsu-chang:419]] [[bk:hsu-chang:420]] [[bk:hsu-chang:421]].",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go",
+    "bk:hsu-chang:419",
+    "bk:hsu-chang:420",
+    "bk:hsu-chang:421"
+   ]
+  },
+  {
+   "from": "1944-05-27",
+   "to": "1944-06-18",
+   "title": "Changsha again",
+   "at": [
+    112.98,
+    28.22
+   ],
+   "units": [
+    "d34",
+    "d58",
+    "d116",
+    "d40",
+    "d3",
+    "d13",
+    "d68"
+   ],
+   "text": "The 11th Army under Yokoyama Isamu began on 27 May, Navy Day. It had eight divisions and a brigade of its own, plus three that came from Henan, over 360,000 men by the Japanese article. Its staff cared more about catching the Chinese field army than taking the city, so only three divisions were set against Changsha. Xue Yue's Ninth War Zone had 29 divisions, about 400,000 men, and used the 4th Army's three divisions at Changsha. The 34th, 58th and 116th Divisions began the attack on 16 June. Heavy howitzers brought in by water opened fire on the 18th and the Chinese withdrew at night. The Chinese main body would not give battle, so the army's real aim was not met. Hsu and Chang say the Japanese began on 26 May, not 27 May, and took Tongcheng on 29 May. They put the Chinese 72nd, 20th, 37th, 73rd and 99th Corps in the way, and say the Chinese 44th Corps held Liuyang for nine days until 14 June. They say the Chinese defenders at Changsha broke out toward Yongfeng on 18 June, and that the Chinese 4th Army under Ou Chen held the Changsha sector [[bk:hsu-chang:424]] [[bk:hsu-chang:425]].",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go",
+    "ja:第34師団 (日本軍)",
+    "bk:hsu-chang:423",
+    "bk:hsu-chang:424",
+    "bk:hsu-chang:425"
+   ]
+  },
+  {
+   "from": "1944-06-22",
+   "to": "1944-07-11",
+   "title": "Hengyang: the first two assaults",
+   "at": [
+    112.6,
+    26.9
+   ],
+   "units": [
+    "d68",
+    "d116"
+   ],
+   "text": "The army meant to take Hengyang in two days with the 68th and 116th Divisions, about 30,000 men. Aircraft bombed the city on 22 June, and fighting began the next day on the Lei River. The airfield fell by night attack. The city did not. Fang Xianjue's 10th Army had about 16,000 men, four divisions on paper but only seven regiments, in fish ponds, lotus fields and hills. A mortar round hit the 68th Division's command post and wounded the division commander and chief of staff. The first general attack stalled by 2 July. The Japanese were short of guns, food and shells. A second attack from 11 July failed with many officers lost. The Chinese official history says the Japanese reached the edge of Hengyang on 23 June and met the 10th Corps there. It lists the relief forces: the 20th, 26th, 37th and 44th Corps east of the Xiang, the 100th, 79th and 62nd Corps west of it, and the 46th Corps, brought from the Fourth War Area, as the general reserve. The 100th Corps was drawn into the city after Yongfeng [[bk:hsu-chang:425]] [[bk:hsu-chang:426]].",
+   "src": [
+    "ja:衡陽の戦い",
+    "en:Battle of Hengyang",
+    "ja:大陸打通作戦",
+    "bk:hsu-chang:425",
+    "bk:hsu-chang:426"
+   ]
+  },
+  {
+   "from": "1944-07-12",
+   "to": "1944-08-08",
+   "title": "Hengyang: the third assault and the surrender",
+   "at": [
+    112.6,
+    26.9
+   ],
+   "units": [
+    "d58",
+    "d40",
+    "d13",
+    "d68",
+    "d116"
+   ],
+   "text": "China Expeditionary Army sent its chief of staff, Matsui Takuro, to the front to tell Yokoyama to put his force on the city. The 58th, 40th, part of the 13th and heavy artillery were sent, and by August the army had five heavy guns and about 50 field and mountain guns. A truck road to the front allowed shells to be stored. The third attack began on 4 August. Chiang's relief armies came forward in pieces and did not arrive. The 10th Army fired its last mortar shells on 6 August and Fang gave up on 8 August. The Japanese article gives Japanese losses of 19,380, including 390 officers killed, and Chinese losses of over 7,000. Hsu and Chang say the 10th Corps under Fang Xianjue fought for 48 days and that the 46th Corps was committed on 7 August but was halted at Wulipai on 8 August, the day Hengyang fell [[bk:hsu-chang:426]].",
+   "src": [
+    "ja:大陸打通作戦",
+    "ja:衡陽の戦い",
+    "en:Battle of Hengyang",
+    "bk:hsu-chang:426"
+   ]
+  },
+  {
+   "from": "1944-08-09",
+   "to": "1944-10-31",
+   "title": "A pause, a new command and Lingling",
+   "at": [
+    111.6,
+    26.2
+   ],
+   "units": [
+    "d3",
+    "d58",
+    "d34"
+   ],
+   "text": "After Hengyang, Imperial Headquarters wanted the 11th Army rested and rebuilt, and sent 100,000 replacements. In late August the 6th Area Army under Okamura Yasuji was created to direct it, and Ness has it organized on 23 August. The 11th Army, now supplied by its new road, kept moving. The 3rd Division took the Lingling airfield on 6 September. Saipan had fallen and headquarters thought the aim was gone, but Hattori argued for going on to take the airfields for the Philippine fight. The stop order issued in October at Xing'an was lifted. In October the Americans blew up their Guilin and Liuzhou fields and left.",
+   "src": [
+    "ja:大陸打通作戦",
+    "bk:ness-1:53",
+    "ja:第3師団 (日本軍)"
+   ]
+  },
+  {
+   "from": "1944-09-16",
+   "to": "1944-11-06",
+   "title": "The 23rd Army comes up from Guangdong",
+   "at": [
+    110.5,
+    23.4
+   ],
+   "units": [
+    "d104",
+    "d22"
+   ],
+   "text": "From Guangdong the 23rd Army, which the English article names under Tanaka Hisakazu, sent the 104th Division west. It took Zhaoqing on 16 September, Wuxuan on 4 November and Xiangxian on 6 November, then turned back east. The 22nd Division, which had been assigned to the 23rd Army at Guangzhou since February, moved on Nanning. The English article names the 11th and 23rd Armies, with 160,000 men and some 150 aircraft, for the final attack on Guilin and Liuzhou. Of the Chinese, it says the 170,000 troops in northern Guangxi were largely unwilling to fight. The Chinese history says that by early September the new Japanese 6th Area Army under Okamura had the 11th, 23rd and 34th Armies, and that the Chinese 93rd Corps abandoned Huangshaho and Quanxian on 11 to 14 September before it had assembled. It lists the 27th and 35th Army Groups and the 64th Corps moving into Guangxi [[bk:hsu-chang:429]].",
+   "src": [
+    "ja:第104師団 (日本軍)",
+    "en:Battle of Guilin–Liuzhou",
+    "en:Operation Ichi-Go",
+    "bk:hsu-chang:429"
+   ]
+  },
+  {
+   "from": "1944-11-01",
+   "to": "1944-11-11",
+   "title": "Guilin and Liuzhou",
+   "at": [
+    110.0,
+    24.8
+   ],
+   "units": [
+    "d13",
+    "d58",
+    "d3",
+    "d34"
+   ],
+   "text": "The 6th Area Army set 3 November, Meiji Day, for the new advance and planned to take Guilin and then Liuzhou. The 11th Army went for both at once and had them by 10 November. The 58th Division stormed Guilin on the 10th, and the 13th and 3rd reached its airfields in early November. About 20,000 Chinese troops, remnants from Hengyang, were at Guilin. The 131st Division's commander Kan Weiyong refused to leave and died in the city. The Japanese claimed 5,665 killed and 13,151 taken. At Liuzhou General Bai Chongxi's main body drew back without a fight. Fuel was now so short that pursuit stopped. Hsu and Chang say Guilin was defended by the 131st Division and the 170th Division of the 46th Corps, that the city's positions fell on 5 November and that the Chinese were ordered to break out on 11 November, when the division commander Kan Weiyong was killed. They give 11 November as the fall of Guilin, not 10 November [[bk:hsu-chang:430]] [[bk:hsu-chang:431]].",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Battle of Guilin–Liuzhou",
+    "ja:第58師団 (日本軍)",
+    "bk:hsu-chang:430",
+    "bk:hsu-chang:431"
+   ]
+  },
+  {
+   "from": "1944-11-12",
+   "to": "1944-12-05",
+   "title": "Nanning and Dushan",
+   "at": [
+    108.4,
+    24.2
+   ],
+   "units": [
+    "d22",
+    "d37",
+    "d3",
+    "d13"
+   ],
+   "text": "The 22nd Division retook Nanning, and the 37th Division, having moved down from Hunan, arrived there on 24 November. The 3rd and 13th Divisions went northwest into Guizhou and reached Dushan on 2 December, the farthest point of the operation, about 300 miles from Chongqing. On 27 November American bombers hit the town of Liuzhai by mistake, killing nearly 1,000 men of the Chinese Fourth War Zone headquarters and over 10,000 refugees, according to the English article. The 8th War Zone in Guizhou, with five armies, was moved to meet the Japanese. The advance then stopped for want of men and supplies. The Chinese history says Yishan fell on 15 November, Nandan on 28 November, and that Chiang pulled the 94th and 87th Corps from the Sixth War Area and the 29th, 98th, 9th, 13th and 57th Corps from the First and Eighth to cover Guiyang [[bk:hsu-chang:432]].",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Battle of Guilin–Liuzhou",
+    "en:Operation Ichi-Go",
+    "ja:第37師団 (日本軍)",
+    "bk:hsu-chang:432"
+   ]
+  },
+  {
+   "from": "1944-12-06",
+   "to": "1944-12-10",
+   "title": "The link-up at Suilu",
+   "at": [
+    106.9,
+    22.25
+   ],
+   "units": [
+    "d37",
+    "d21",
+    "d22"
+   ],
+   "text": "On 10 December the 37th Division met the Ichinomiya Detachment of the 21st Division, which had come up from Indochina, at Suilu. The Japanese article says this made Ichi-Go a success on paper. The 22nd and 37th Divisions were then sent into Indochina and put under the garrison army there. On the map a rail line now ran from Pusan to Rangoon, but in fact it was a chain of points. The Beijing to Hankou railway was too long to guard against Chinese raiders and never worked properly.",
+   "src": [
+    "ja:大陸打通作戦",
+    "ja:第11軍 (日本軍)"
+   ]
+  },
+  {
+   "from": "1945-01-03",
+   "to": "1945-02-01",
+   "title": "The southern railway and the end",
+   "at": [
+    113.2,
+    25.4
+   ],
+   "units": [
+    "d40",
+    "d104",
+    "d27",
+    "d3",
+    "d13",
+    "d34"
+   ],
+   "text": "The last section was the Guangzhou to Hankou line. The 40th Division sent four parties in plain clothes from 3 January, and its main body followed from the 18th. It met the 104th Division from the south on 27 January and held the line almost without loss. On 30 January the 27th Division took the Suichuan airfield. The 40th and 27th then went to Guangdong to guard against a landing. After Okinawa, on 18 April, the 3rd, 13th and 34th Divisions were put under China Expeditionary Army and ordered toward Nanjing. The army's last offensives, at Zhijiang and Laohekou, came in spring, and Zhijiang ended in a Chinese victory.",
+   "src": [
+    "ja:大陸打通作戦",
+    "ja:第11軍 (日本軍)",
+    "ja:第40師団 (日本軍)"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": null,
+   "name": "China Expeditionary Army",
+   "role": "Planned and directed Ichi-Go; the 6th Area Army controlled the southern forces from late August 1944",
+   "strength": "About 500,000 men in Ichi-Go",
+   "commander": "Hata Shunroku; Okamura Yasuji at 6th Area Army",
+   "fate": "Held the new line until the surrender",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "6th Area Army, 20th Army and 34th Army",
+   "role": "The 6th Area Army was organized on 23 August 1944 to run the Hunan-Guangxi operation; the 20th Army, brought from Manchuria, joined it on 27 September and led the January 1945 drive on the Canton-Hankou railway; the 34th Army was built around the 39th Division",
+   "strength": "Not given",
+   "commander": "Gen. Okabe Naosaburo (6th Area Army); Lt. Gen. Banzai Kazuyoshi (20th Army); Lt. Gen. Sano Tadayoshi (34th Army)",
+   "fate": "The 20th and 23rd Armies met on 27 January 1945, reopening the railway",
+   "src": [
+    "bk:hayashi-kogun:89"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "12th Army (North China)",
+   "role": "Henan phase: Zhengzhou, Xuchang, Luoyang",
+   "strength": "Four divisions, a tank division and brigades",
+   "commander": "Uchiyama Eitaro",
+   "fate": "Stayed in Henan; Laohekou offensive in 1945",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "unit": "d37",
+   "name": "37th Division",
+   "role": "Zhengzhou, Xuchang and Lushi; then Hunan and Nanning; met the Indochina force",
+   "strength": "One regiment advanced 500 km in 20 days",
+   "commander": "Not given",
+   "fate": "Surrendered in Thailand",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go"
+   ]
+  },
+  {
+   "unit": "d62",
+   "name": "62nd Division",
+   "role": "Henan operation; held back at Xuchang to meet the Chinese relief force",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Left for Okinawa in August; destroyed there",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "unit": "d110",
+   "name": "110th Division",
+   "role": "Henan operation, then Luoyang garrison",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "At Luoyang at the surrender",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "unit": "d63",
+   "name": "63rd Division",
+   "role": "First attack on Luoyang with the 9th Independent Infantry Brigade",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Went to Manchuria in 1945",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "unit": "t3",
+   "name": "3rd Tank Division",
+   "role": "Henan phase and Luoyang",
+   "strength": "255 tanks, a third out of service after the Henan phase",
+   "commander": "Not given",
+   "fate": "Stayed in North China",
+   "src": [
+    "en:Operation Ichi-Go",
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "unit": "d69",
+   "name": "69th Division",
+   "role": "1st Army's crossing at Lingbao in June",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Went to Shanghai in 1945",
+   "src": [
+    "en:Operation Ichi-Go"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "11th Army",
+   "role": "The main drive: Changsha, Hengyang, Guilin and Liuzhou",
+   "strength": "Over 360,000 with the three Henan divisions (Japanese article)",
+   "commander": "Yokoyama Isamu, then Kozuki Yoshio from 22 November",
+   "fate": "Left Guangxi in 1945",
+   "src": [
+    "ja:大陸打通作戦",
+    "ja:第11軍 (日本軍)"
+   ]
+  },
+  {
+   "unit": "d27",
+   "name": "27th Division",
+   "role": "Crossed the Yellow River on 24 April, reached Queshan on 9 May; later Suichuan",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Near Nanchang at the surrender",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "unit": "d34",
+   "name": "34th Division",
+   "role": "Attacked Yuelu Mountain and Changsha, then Hengyang",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Marched to Jiujiang in the summer of 1945",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "unit": "d58",
+   "name": "58th Division",
+   "role": "Changsha, third attack on Hengyang, Guilin on 10 November",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Rearguard in Guangxi after the surrender",
+   "src": [
+    "ja:大陸打通作戦",
+    "ja:衡陽の戦い"
+   ]
+  },
+  {
+   "unit": "d68",
+   "name": "68th Division",
+   "role": "Hengyang from the south from 22 or 26 June",
+   "strength": "With the 116th, about 30,000 at the start",
+   "commander": "Sakuma Tamehito; Tsutsumi Mikio from 11 July",
+   "fate": "Surrendered at Changning",
+   "src": [
+    "ja:衡陽の戦い",
+    "en:Battle of Hengyang"
+   ]
+  },
+  {
+   "unit": "d116",
+   "name": "116th Division",
+   "role": "Hengyang from the west",
+   "strength": "See 68th Division",
+   "commander": "Iwanaga",
+   "fate": "At Hengyang at the surrender",
+   "src": [
+    "ja:衡陽の戦い",
+    "en:Battle of Hengyang"
+   ]
+  },
+  {
+   "unit": "d40",
+   "name": "40th Division",
+   "role": "Northwest side at Hengyang; the southern railway in 1945",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Guarded Guangdong in 1945",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "unit": "d13",
+   "name": "13th Division",
+   "role": "Part at Hengyang; Guilin airfields; Dushan",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Marched back to Nanjing in 1945",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Battle of Hengyang"
+   ]
+  },
+  {
+   "unit": "d3",
+   "name": "3rd Division",
+   "role": "Lingling airfield, Guilin, Dushan",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "At Zhenjiang at the surrender",
+   "src": [
+    "ja:大陸打通作戦",
+    "bk:ness-1:53"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "23rd Army",
+   "role": "Zhaoqing, Wuxuan, Nanning",
+   "strength": "Not given",
+   "commander": "Tanaka Hisakazu",
+   "fate": "Guarded the Guangdong coast",
+   "src": [
+    "en:Battle of Guilin–Liuzhou",
+    "bk:ness-1:53"
+   ]
+  },
+  {
+   "unit": "d104",
+   "name": "104th Division",
+   "role": "Zhaoqing, Wuxuan and Xiangxian, then north to meet the 40th",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "At Haifeng at the surrender",
+   "src": [
+    "ja:第104師団 (日本軍)"
+   ]
+  },
+  {
+   "unit": "d22",
+   "name": "22nd Division",
+   "role": "Retook Nanning; moved to Indochina",
+   "strength": "Casualties: 149 killed and 250 dead of wounds or illness (English article)",
+   "commander": "Not given",
+   "fate": "Surrendered in Thailand",
+   "src": [
+    "en:Battle of Guilin–Liuzhou",
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "unit": "d21",
+   "name": "Ichinomiya Detachment (21st Division)",
+   "role": "Came north from Indochina to Suilu",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Not given",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "5th Air Army and 2nd China Expeditionary Fleet",
+   "role": "Air cover and river support",
+   "strength": "About 250 aircraft in China, fewer than 150 by July",
+   "commander": "Not given",
+   "fate": "Allied air power grew from 520 planes in May to 750 in July",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Battle of Guilin–Liuzhou"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "First War Zone",
+   "role": "Defended Henan; Hsu and Chang list the 15th, 19th, 28th, 31st, 36th, 38th and 39th Army Groups, the 4th Army Group and the 2nd Cavalry Corps",
+   "strength": "43 divisions in the Beijing to Hankou operation",
+   "commander": "Jiang Dingwen; deputy Tang Enbo",
+   "fate": "60 percent of divisions badly hurt, only 15 percent unharmed",
+   "src": [
+    "en:Operation Ichi-Go",
+    "bk:hsu-chang:418"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "Ninth War Zone and the 10th Army",
+   "role": "Defended Changsha and Hengyang; Hsu and Chang list the 27th, 30th and 24th Army Groups, Ou Chen's 4th Army, Li Yutang's 62nd and 10th Corps and the 20th, 37th, 44th, 58th, 72nd, 73rd, 79th, 99th and 100th Corps",
+   "strength": "About 400,000 in 29 divisions; the 10th Army about 16,000 at Hengyang",
+   "commander": "Xue Yue; Fang Xianjue at Hengyang",
+   "fate": "10th Army surrendered on 8 August",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Battle of Hengyang",
+    "bk:hsu-chang:423",
+    "bk:hsu-chang:424"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "Fourth War Zone and Guangxi troops",
+   "role": "Guangxi: Guilin and Liuzhou; Hsu and Chang name the 31st, 46th, 93rd and 64th Corps, the 16th, 27th and 35th Army Groups and the 97th Corps",
+   "strength": "170,000 in northern Guangxi, mostly unwilling to fight (English article)",
+   "commander": "Zhang Fakui; Bai Chongxi",
+   "fate": "Withdrew, 8th War Zone moved up in late November",
+   "src": [
+    "en:Battle of Guilin–Liuzhou",
+    "en:Operation Ichi-Go",
+    "bk:hsu-chang:429",
+    "bk:hsu-chang:430",
+    "bk:hsu-chang:431"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "U.S. 14th Air Force and Chinese-American Composite Wing",
+   "role": "Bombed Japanese supply lines, air-dropped to Hengyang",
+   "strength": "Not given",
+   "commander": "Claire Chennault",
+   "fate": "Destroyed the Guangxi fields and left in October",
+   "src": [
+    "en:Battle of Hengyang",
+    "ja:大陸打通作戦"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "Hunger, disease and the long march",
+   "text": [
+    "The army lived off the country. By the time it reached Guilin and Liuzhou, the Japanese article says, food was so short that it could not go on without forcibly taking it from the people along the way, truck fuel had run out, and rifles and ammunition were scarce while only replacement men arrived. Both armies lived off the land, and the local people carried the burden. Drea says unarmed replacements went forward with orders to pick up the rifles of dead men, and men from Korea and Manchuria shared weapons until they got captured Chinese ones [[ja:大陸打通作戦]] [[bk:drea-imperial:244]] [[bk:drea-service:11]].",
+    "The Americans controlled the air, so units moved at night, and the 22nd and 37th Divisions went on foot to Indochina [[ja:大陸打通作戦]]. In the Henan phase, which was the easy one, a Japanese staff report in June said 1 percent of the men had been killed, 3 percent wounded and 5 percent had fallen ill [[en:Operation Ichi-Go]]. Hengyang was worse. The 10th Army learned from a prisoner that almost 30 percent of the Japanese suspected cholera, and it was one reason the Japanese were eager to end the siege. That figure comes from Chinese memoirs and is not confirmed by any Japanese source here [[en:Battle of Hengyang]].",
+    "The Japanese article says 100,000 Japanese died in all and that deaths in battle were 11,742, with deaths from disease and wounds higher. It does not break the rest down. Most of the dead were therefore not killed in action."
+   ],
+   "src": [
+    "ja:大陸打通作戦",
+    "bk:drea-imperial:244",
+    "bk:drea-service:11",
+    "en:Operation Ichi-Go",
+    "en:Battle of Hengyang"
+   ]
+  },
+  {
+   "title": "What the airfields were worth",
+   "text": [
+    "Ichi-Go took the American fields at Guilin and Liuzhou, but the Americans had blown them up in October and withdrawn. The B-29s at Chengdu were moved to the Marianas, from which they could reach Japan from Saipan and Tinian as well [[ja:大陸打通作戦]] [[en:Operation Ichi-Go]]. The army then made the Laohekou attack in 1945 to take the fields that had been built further inland, and the attack on Zhijiang, which the Chinese won [[ja:大陸打通作戦]].",
+    "The Japanese air force in China had about 250 aircraft and fell to 150 by July 1944, while the Allied total rose from 520 in May to 750 in July. A fighter group with the new Type 4 fighter flew from September for a month and gave local relief [[ja:大陸打通作戦]]. The English article says the operation made the Japanese hold a longer front and thinned their lines, leaving them open to later counterattack."
+   ],
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go",
+    "en:Battle of Guilin–Liuzhou"
+   ]
+  },
+  {
+   "title": "Civilians and the wounded",
+   "text": [
+    "Chinese civilians fared badly on both sides. In Henan, a drought and famine in 1942 had been followed by army requisitions, and villagers beat and stripped retreating soldiers [[ja:大陸打通作戦]] [[en:Operation Ichi-Go]]. Before the siege of Hengyang, Fang Xianjue evacuated the city, and 32,000 volunteers stayed; 3,174 of them were killed. The English article says napalm burned the rice buried underground, and the defenders ate burnt rice, then rats and cats [[en:Battle of Hengyang]]. The English article says Japanese troops who broke into a field hospital on 7 August killed over 1,000 badly wounded Chinese [[en:Battle of Hengyang]].",
+    "Most civilians left Guilin weeks before the attack. The English article says that by 24 November the Japanese held 75 counties of Guangxi, and that 215,000 civilians were killed in reprisals and crossfire. This is a claim and is not confirmed in any other source here [[en:Battle of Guilin–Liuzhou]]. In North China Okamura issued orders after the Luoyang victory not to burn, kill or rape, and the 110th Division's area was safe for people at night. Chinese veterans later treated that division well [[ja:大陸打通作戦]]."
+   ],
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go",
+    "en:Battle of Hengyang",
+    "en:Battle of Guilin–Liuzhou"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Hattori Takushiro",
+   "ja": "服部卓四郎",
+   "who": "Chief of the operations section; planned Ichi-Go and pressed to continue after Saipan fell",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "name": "Okamura Yasuji",
+   "ja": "岡村寧次",
+   "who": "Commanded the North China Area Army, then the 6th Area Army from late August 1944",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "name": "Yokoyama Isamu",
+   "ja": "横山勇",
+   "who": "Commanded the 11th Army from December 1942 to November 1944; led it at Changsha, Hengyang and Guilin",
+   "src": [
+    "ja:第11軍 (日本軍)",
+    "ja:衡陽の戦い"
+   ]
+  },
+  {
+   "name": "Uchiyama Eitaro",
+   "ja": "内山英太郎",
+   "who": "Commanded the 12th Army in the Henan phase",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "name": "Xue Yue",
+   "ja": "薛岳",
+   "who": "Chinese Ninth War Zone commander who had defended Changsha in 1939, 1941 and 1942",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go"
+   ]
+  },
+  {
+   "name": "Fang Xianjue",
+   "ja": "方先覚",
+   "who": "Chinese 10th Army commander at Hengyang; surrendered on 8 August, freed by Dai Li's men in December",
+   "src": [
+    "ja:衡陽の戦い",
+    "en:Battle of Hengyang"
+   ]
+  },
+  {
+   "name": "Bai Chongxi",
+   "ja": "白崇禧",
+   "who": "Guangxi general whose forces left Guilin and Liuzhou without a major battle",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Battle of Guilin–Liuzhou"
+   ]
+  }
+ ],
+ "differ": [
+  "Dates: the English article gives 19 April to 31 December 1944; the Japanese article 17 April to 10 December 1944 in the text (January 1945 in its box); Drea mid-April 1944 to early February 1945. This page runs from 17 April 1944 to 30 January 1945, the day Suichuan fell.",
+  "Force: both articles give about 500,000 men and about 800 tanks. The Japanese article says 17 infantry divisions, one tank division and six brigades; Drea says twenty divisions. Aircraft: 200 bombers (English article), 240 aircraft (Drea), under 250 aircraft (Japanese article).",
+  "Hengyang defenders: about 17,000 (Japanese article) or 16,275 (English article, citing a Hengyang historian). Start: Chinese accounts date the first fighting to 23 June (the Lei River), the Japanese article's attack to 26 June, and the Japanese article on Hengyang bombing to 22 June. The events list says 47 days; the Japanese article says 40.",
+  "Hengyang losses: Japanese casualties 19,380 (Japanese article) or 19,000 (a Japanese source in the English article); the 10th Army's own report says more than 25,000, and a postwar Chinese claim says 48,000 to 60,000. Chinese losses: over 7,000, two thirds of the army (Japanese article), or over 11,000 dead (the 10th Army's report).",
+  "Changsha 1944: Japanese article, the 4th Army's three divisions, attack from 16 June; English article, three understrength divisions under Zhang Deneng and three days, 10,000 men against 30,000. Both give 18 June for the fall. The English article says 200,000 Japanese in the Hunan phase; the Japanese article 360,000 in the 11th Army.",
+  "Henan losses: Senshi Sosho puts Chinese losses to Luoyang at about 37,500 killed and 15,000 captured (English article); the Japanese article gives 32,390 bodies and 7,800 prisoners for the whole Beijing to Hankou operation. Tang Enbo reported 58,036 casualties in two army groups alone.",
+  "Chinese losses overall: 750,000 casualties (Cox and the Japanese article); 500,000 to 600,000 (a Western estimate); the Chinese Ministry reported 366,354 combat casualties in 1944 and 210,734 after the war. Chinese strength is 1,000,000 (Japanese article, Western claim) against 300,000, 286,000 and at least 100,000 in the three regions (Chinese claim).",
+  "Who went to Hengyang in July: the Japanese article says China Expeditionary Army sent its chief of staff, Matsui Takuro, to the 11th Army; the English article says it sent its director of operations to Changsha.",
+  "Japanese dead: 100,000 from combat and illness (Japanese and English articles); the Japanese article names only 11,742 as killed in action.",
+  "Start of the Henan phase and the 23rd Army: Hayashi says IGHQ decided on Operation 1 on 24 January 1944, that the Peiping-Hankow (Henan) operation began on 18 April and that the north and central China fronts linked on 9 May [[bk:hayashi-kogun:88]]. This page starts on 17 April, with the first company crossing at Zhongmu. Hayashi also says the 11th Army began its advance on 27 May and the 23rd Army on 27 June [[bk:hayashi-kogun:88]], whereas this page has the 23rd Army moving from Guangdong from 16 September. Hayashi names the 23rd Army's commander Tanaka Kyuichi, the same man this page calls Tanaka Hisakazu after the English article.",
+  "The command structure after Hengyang: Hayashi says the 6th Area Army was organized on 23 August 1944 under General Okabe Naosaburo, with the 11th Army (Yokoyama; 3rd, 13th, 34th, 40th, 58th and 116th Divisions), the 23rd Army (22nd and 104th Divisions), the 34th Army (Sano Tadayoshi, around the 39th Division) and the 27th, 64th and 68th Divisions under direct control; the 20th Army (Banzai Kazuyoshi, brought from Manchuria on 27 September) took the 27th, 64th, 68th and 116th Divisions [[bk:hayashi-kogun:89]]. The page's force rows list the 6th Area Army only under the China Expeditionary Army and have no row for the 20th or 34th Army.",
+  "Late phases: Hayashi says Kweilin and Liuchow were taken on 10 November, Nanning on 24 November, Tushan (Dushan) on 2 December, that part of the Southern Army crossed the Indochina frontier on 28 November, and that contact was made on 10 December; the 23rd Army began the winter operation on 14 January 1945, the 20th Army on 15 January, the two met between Lokhong and Shaochow on 27 January, and Suichuan fell on the night of 28 January [[bk:hayashi-kogun:89]]. This page's end date is 30 January.",
+  "After Ichi-Go: Hayashi says Japanese forces in China at the end of 1944 were 25 infantry divisions, one tank division, 10 independent mixed brigades and 11 independent infantry brigades, and that on 18 April 1945 the China Expeditionary Army was ordered to move the 3rd, 13th, 27th and 34th Divisions, 'the pick of the Japanese forces in China', to the lower Yangtze around Shanghai and Hangzhou, with the 6th Army headquarters brought from Manchuria [[bk:hayashi-kogun:145]], [[bk:hayashi-kogun:146]]. The page's force rows give the final locations of those divisions (Zhenjiang, Nanjing, Nanchang, Jiujiang) without the order.",
+  "Zhengzhou: the Japanese article has the 227th Infantry taking Zhengzhou on 19 April [[ja:大陸打通作戦]], while the Chinese official history has Zheng County fall on 22 April after the first crossing at Zhongmu before dawn on 18 April [[bk:hsu-chang:418]] [[bk:hsu-chang:419]].",
+  "Start of the Hunan phase: the Chinese official history gives 26 May for the Japanese start in three columns, one day before the Japanese 27 May [[bk:hsu-chang:424]].",
+  "The Hengyang siege: the Chinese official history says the 10th Corps held for 48 days and that the Japanese reached the city on 23 June [[bk:hsu-chang:425]] [[bk:hsu-chang:426]], which sits between the Japanese article's 40 days and the events list's 47 days.",
+  "The fall of Guilin: the Chinese official history says 11 November, after the first Japanese attacks from 29 October. This page follows the Japanese article's 10 November [[bk:hsu-chang:431]] [[ja:大陸打通作戦]].",
+  "Japanese command: the Chinese official history says the 6th Area Army was commanded by Okamura, with the 11th, 23rd and 34th Armies by early September and the 20th Army added later [[bk:hsu-chang:429]]. Hayashi names Okabe Naosaburo as its commander [[bk:hayashi-kogun:89]]."
+ ],
+ "sources": [
+  "ja:大陸打通作戦",
+  "en:Operation Ichi-Go",
+  "ja:衡陽の戦い",
+  "en:Battle of Hengyang",
+  "en:Battle of Guilin–Liuzhou",
+  "ja:第11軍 (日本軍)",
+  "en:Battle of South Henan",
+  "bk:drea-imperial",
+  "bk:drea-service",
+  "bk:ness-1",
+  "ja:第104師団 (日本軍)",
+  "ja:第37師団 (日本軍)",
+  "bk:hayashi-kogun",
+  "bk:hsu-chang"
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "x-ichiki",
+ "name": "Ichiki Detachment",
+ "ja": "一木支隊",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "Asahikawa, Hokkaido (28th Infantry)",
+ "raised": "1942-05",
+ "ended": "1943-03",
+ "fate": "merged",
+ "fateNote": "Survivors returned to Asahikawa and the 7th Division",
+ "tag": "Meant for Midway, destroyed at the Tenaru",
+ "stays": [
+  {
+   "from": "1942-05",
+   "th": "JPN",
+   "army": "ihq",
+   "place": "Hokkaido",
+   "note": "Formed from the 7th Division to occupy Midway. Hayashi says Ichiki was ordered early in May to take Midway with a force built around one infantry regiment, the landing planned for 7 June together with the 2nd Combined Special Naval Landing Force [[bk:hayashi-kogun:55]]."
+  },
+  {
+   "from": "1942-06",
+   "th": "CPA",
+   "army": "ihq",
+   "place": "Midway convoy → Guam",
+   "note": "Turned back after the naval defeat and waited at Guam. After Midway the detachment fell back on Guam and passed from the Combined Fleet to direct Imperial Headquarters control [[bk:hayashi-kogun:55]]."
+  },
+  {
+   "from": "1942-08-19",
+   "th": "NGS",
+   "army": "a17",
+   "place": "Guadalcanal",
+   "note": "First echelon annihilated on 21 August; the second fought under Kawaguchi. Hayashi and Rottman both put the landing on the night of 18 August, and Rottman says the force of about 2,000 was built around the 2nd Battalion, 28th Infantry, with about 800 killed on 21 August [[bk:hayashi-kogun:59; bk:rottman-usmc:280]]. Imperial Headquarters had ordered it to join 17th Army on 10 August [[bk:hayashi-kogun:58]]."
+  },
+  {
+   "from": "1943-02",
+   "th": "NGS",
+   "army": "a17",
+   "place": "Bougainville",
+   "note": "Survivors evacuated from Guadalcanal."
+  }
+ ],
+ "regiments": [
+  "28th Infantry (Asahikawa)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Ichiki Kiyonao",
+   "ja": "一木清直",
+   "from": "1942-05"
+  },
+  {
+   "name": "Matsuda Norihiro",
+   "ja": "松田教寛",
+   "from": "1943-01-21"
+  }
+ ],
+ "strengthNote": "About 2,300–2,500 men; 917 in the first echelon, of whom about 800 were killed. EN says only 140 returned to Japan.",
+ "summary": "A regiment trained for the northern winter was chosen to land on Midway. After that defeat it was the nearest army unit when the Americans landed on Guadalcanal. Its commander attacked with a third of his force and was destroyed in one night.",
+ "story": [
+  {
+   "date": "1942-05",
+   "title": "Picked for Midway",
+   "text": "The 28th Infantry was taken from the 7th Division for the landing on the atoll."
+  },
+  {
+   "date": "1942-06",
+   "title": "Invasion cancelled",
+   "text": "The loss of the Japanese carriers ended the plan and the troops went to Guam."
+  },
+  {
+   "date": "1942-08-19",
+   "title": "Landing at Taivu Point",
+   "text": "Destroyers put Ichiki and 916 men ashore about 35 km east of the American airfield."
+  },
+  {
+   "date": "1942-08-21",
+   "title": "Battle of the Tenaru",
+   "text": "A night attack on dug-in Marines failed and the survivors were surrounded after daybreak. Ichiki died."
+  },
+  {
+   "date": "1942-09-13",
+   "title": "Edson's Ridge",
+   "text": "The second echelon, renamed the Kuma Battalion, attacked from the east without success."
+  },
+  {
+   "date": "1943-02",
+   "title": "Evacuated",
+   "text": "The survivors left Guadalcanal with the rear of the withdrawal and went home by way of Bougainville."
+  },
+  {
+   "date": "1944-01-31",
+   "title": "New colours",
+   "text": "The rebuilt regiment received replacement colours at the Imperial Palace and spent the rest of the war in eastern Hokkaido."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d7",
+  "date": "1942-05"
+ },
+ "mergeTo": {
+  "unit": "d7",
+  "date": "1943-03"
+ },
+ "sources": [
+  "ja:歩兵第28連隊",
+  "ja:第7師団 (日本軍)",
+  "en:7th Division (Imperial Japanese Army)",
+  "en:Battle of the Tenaru",
+  "en:Guadalcanal campaign",
+  "en:Battle of Edson's Ridge",
+  "bk:hayashi-kogun:55",
+  "bk:hayashi-kogun:58",
+  "bk:hayashi-kogun:59",
+  "bk:hayashi-kogun:225",
+  "bk:rottman-usmc:280"
+ ],
+ "uncertain": [
+  "The formation month (May 1942) and the return month (March 1943) are inferred; the cache gives neither.",
+  "JA dates the landing to 16 August and another JA page to the 18th; EN gives 01:00 on 19 August, used here.",
+  "EN pages differ on whether Ichiki's ships were near Guam or already sailing for Japan when ordered south.",
+  "The stays end on Bougainville in February 1943 with no Japan stay, because the cache gives no date for the return. JA says only that the regiment came back to Asahikawa by way of Bougainville [[ja:歩兵第28連隊]]. The 1944 colours story falls after this page's end date (the regiment then served as part of the 7th Division).",
+  "Landing date: this page's 19 August (01:00, EN) is the same night that Hayashi and Rottman call the night of 18 August [[bk:hayashi-kogun:59; bk:rottman-usmc:280]]; JA's 16 and 18 August remain as noted.",
+  "Strength and composition: Rottman has about 2,000 troops built around the 2nd Battalion, 28th Infantry, reinforced with light artillery and engineers [[bk:rottman-usmc:280]]; Hayashi says the detachment centred on one infantry regiment [[bk:hayashi-kogun:55]]; this page's first echelon is 917 men. Rottman's 2,000 is probably the whole intended force and 917 the part landed first.",
+  "Second echelon: Hayashi says the remainder of the Ichiki Detachment and part of the Kawaguchi Detachment were attacked by aircraft on 28 August en route and 'never heard from again', and that only about 100 men of the Ichiki Detachment's remainder joined the Kawaguchi attack of 13 September [[bk:hayashi-kogun:59]]. The story entry for 13 September (Kuma Battalion) rests on EN and may overstate the second echelon.",
+  "Hayashi's biographical digest has Ichiki commanding the 28th Infantry from July 1941 and killed as a major general in August 1942 [[bk:hayashi-kogun:225]]; the commander entry above starts at the detachment's formation in May 1942."
+ ],
+ "weak": [
+  [
+   "1942-08-22",
+   "1943-03",
+   "First echelon annihilated on 21 August (about 800 of 917 killed); only survivors and later drafts remained"
+  ]
+ ]
+}

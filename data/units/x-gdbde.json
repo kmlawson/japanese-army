@@ -1,0 +1,102 @@
+{
+ "id": "x-gdbde",
+ "name": "Guards Mixed Brigade",
+ "ja": "近衛混成旅団",
+ "callsign": null,
+ "kind": "brigade",
+ "cohort": "detached",
+ "home": "Tokyo",
+ "raised": "1939",
+ "ended": "1943-06",
+ "fate": "converted",
+ "fateNote": "Returned to Tokyo in April 1941; became the core of the 1st Guards Division, June 1943",
+ "tag": "The Guards' first campaign of the China war",
+ "stays": [
+  {
+   "from": "1939-11",
+   "th": "SCH",
+   "army": "a21",
+   "place": "Guangdong → Nanning",
+   "note": "First Guards infantry sent to the China war. Hayashi dates the opening of the Nanning offensive to November 1939 [[bk:hayashi-kogun:13]]. The Chinese atlas map of the South Guangxi campaign shows a Guards Brigade (近卫旅) advancing east of Nanning towards Gantang alongside the 18th Division, facing the Chinese 99th Army [[bk:zh-atlas:131]]."
+  },
+  {
+   "from": "1940-02-09",
+   "th": "SCH",
+   "army": "a22",
+   "place": "Nanning–Qinzhou, Guangxi",
+   "note": "Held the road to the coast and the border with Indochina."
+  },
+  {
+   "from": "1940-10",
+   "th": "IDC",
+   "army": "a22",
+   "place": "Northern French Indochina",
+   "note": "Moved in as the Guangxi front was evacuated (the evacuation ran 30 Sep to 27 Oct)."
+  },
+  {
+   "from": "1941-04",
+   "th": "JPN",
+   "army": "district",
+   "place": "Tokyo",
+   "note": "Returned to Japan; it never rejoined the Guards Division and became the core of the 1st Guards Division in 1943."
+  }
+ ],
+ "regiments": [
+  "1st Guards Infantry",
+  "2nd Guards Infantry"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Sakurada Takeshi",
+   "ja": "桜田武",
+   "from": "1939"
+  }
+ ],
+ "strengthNote": "Japanese figures: 29 killed and 147 wounded up to January 1940; 37 killed and 139 wounded in the evacuation of Qinzhou–Nanning.",
+ "summary": "The Guards had been kept at home until this brigade was mobilised in 1939. It fought in the long struggle round Nanning and then took part in the occupation of northern Indochina. It went home in 1941 and its regiments later served in the Tokyo-based 1st Guards Division.",
+ "story": [
+  {
+   "date": "1939",
+   "title": "Mobilised",
+   "text": "The divisional commander told the emperor that his men wanted to go to the front, and a mixed brigade was formed."
+  },
+  {
+   "date": "1940-03-01",
+   "title": "Jiangnan operation",
+   "text": "Over five weeks it lost 21 killed and 44 wounded in fighting south of the river at Nanning."
+  },
+  {
+   "date": "1940-09-30",
+   "title": "Leaving Guangxi",
+   "text": "It covered the evacuation of the Qinzhou–Nanning area and then joined the troops in Indochina."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "gd2",
+  "date": "1939-11"
+ },
+ "mergeTo": {
+  "unit": "gd1",
+  "date": "1943-06"
+ },
+ "sources": [
+  "ja:近衛師団",
+  "en:Imperial Guard (Japan)",
+  "ja:第21軍 (日本軍)",
+  "ja:第22軍 (日本軍)",
+  "en:Battle of South Guangxi",
+  "bk:zh-atlas:131",
+  "bk:hayashi-kogun:13",
+  "bk:hayashi-kogun:225"
+ ],
+ "uncertain": [
+  "The expected return to the Guards Division conflicts with the cache: EN says the brigade went to Tokyo in April 1941 without rejoining. JA says its 1st and 2nd Guards regiments were sent home and later formed part of the 1st Guards Division (1943). No merge is recorded.",
+  "The cache gives only the year 1939 for mobilisation; November is inferred from the Nanning campaign.",
+  "The date of entry into Indochina (October 1940) is EN's.",
+  "The Indochina stay is coded to the 22nd Army because JA puts the brigade under it for the move [[ja:第22軍 (日本軍)]] [[ja:近衛師団]]. The army was disbanded on 9 November 1940 in EN [[en:Twenty-Second Army (Japan)]], and the JA 22nd Army page is not clear on the date. The Qinzhou-Nanning evacuation overlaps the start of this stay, so October 1940 is approximate.",
+  "The brigade is kept on the map until the 1st Guards Division was raised in June 1943, which both EN and Ness describe as built from it [[en:Imperial Guard (Japan)]] [[bk:ness-1:130]].",
+  "Hayashi's biography of Iida Shojiro lists him as commanding the Imperial Guard Division from October 1939 [[bk:hayashi-kogun:225]]; the brigade was not under the division in China, which is consistent with the note above that it never rejoined it."
+ ]
+}

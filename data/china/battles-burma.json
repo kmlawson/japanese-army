@@ -1,0 +1,1132 @@
+{
+ "group": "burma",
+ "units": [
+  {
+   "id": "c-d49",
+   "name": "49th Division",
+   "zh": "第四十九師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a6",
+   "rows": [
+    {
+     "from": "1942-02-15",
+     "to": "1942-04-24",
+     "place": "Kengtung area, Shan States",
+     "ll": [
+      99.6,
+      21.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "burma2",
+     "note": "Moved into the Kengtung region with the rest of the 6th Army and met the Japanese 56th Division's eastern column.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1942-04-25",
+     "to": "1942-05-11",
+     "place": "Retreat Kunhing-Taku-Kunmeng toward the Salween, eastern Shan States",
+     "ll": [
+      99.2,
+      21.0
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d56"
+     ],
+     "ev": "burma2",
+     "note": "Fell back after Loilem was abandoned on 24 April; reached Dagao on 8 May.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1942-05-12",
+     "to": "1942-05-31",
+     "place": "Nanzhi, Yunnan, east of the Salween",
+     "ll": [
+      100.0,
+      22.0
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "burma2",
+     "note": "Withdrew east of the Salween on 12 May to Nanzhi.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Division of the 6th Army in the first Chinese Expeditionary Force; held the far eastern (Kengtung) flank in 1942.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-d93",
+   "name": "93rd Division",
+   "zh": "第九十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a6",
+   "rows": [
+    {
+     "from": "1942-02-15",
+     "to": "1942-04-24",
+     "place": "Kengtung area, Shan States",
+     "ll": [
+      99.6,
+      21.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "burma2",
+     "note": "With the other 6th Army divisions in the Kengtung region.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1942-04-25",
+     "to": "1942-05-11",
+     "place": "Retreat Kunhing-Taku-Kunmeng toward the Salween, eastern Shan States",
+     "ll": [
+      99.2,
+      21.0
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d56"
+     ],
+     "ev": "burma2",
+     "note": "Retreated with the 6th Army.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1942-05-12",
+     "to": "1942-05-31",
+     "place": "Dalo (Daluo) on the Burma-Yunnan border, Xishuangbanna",
+     "ll": [
+      100.3,
+      21.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "burma2",
+     "note": "Acted as rear guard and was last to leave Burma, at the Dalo border area.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1944-05-11",
+     "to": "1945-01-20",
+     "place": "Salween front, western Yunnan",
+     "ll": [
+      98.8,
+      24.7
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Listed in the Y Force order of battle directly under the HQ (no army); the sources give no sector.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Division of the 6th Army; rear guard of the eastern retreat in 1942.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-td55",
+   "name": "Provisional 55th Division",
+   "zh": "暫編第五十五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a6",
+   "rows": [
+    {
+     "from": "1942-02-15",
+     "to": "1942-04-24",
+     "place": "Kengtung area, Shan States",
+     "ll": [
+      99.6,
+      21.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "burma2",
+     "note": "Part of the 6th Army in the Kengtung region.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1942-04-25",
+     "to": "1942-05-11",
+     "place": "Mong Hsat area on the Burma-Thai border",
+     "ll": [
+      99.3,
+      20.6
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d56"
+     ],
+     "ev": "burma2",
+     "note": "Its vanguard reached Mong Hsat on 8 May and deployed along the Burma-Thai border.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1942-05-12",
+     "to": "1942-05-31",
+     "place": "Dongli, near Xishuangbanna, Yunnan",
+     "ll": [
+      100.2,
+      22.0
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "burma2",
+     "note": "Withdrew to Dongli inside Yunnan.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Provisional division of the 6th Army in the 1942 expedition.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-nd28",
+   "name": "New 28th Division",
+   "zh": "新編第二十八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a66",
+   "rows": [
+    {
+     "from": "1942-04-29",
+     "to": "1942-05-05",
+     "place": "Lashio, then retreat along the Burma Road to the Huitong Bridge",
+     "ll": [
+      98.4,
+      23.6
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "d56"
+     ],
+     "ev": "burma2",
+     "note": "With the 66th Army when the Japanese took Lashio on 29 April; retreated via Wanding and Longling to the Salween by 4-5 May.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Division of the 66th Army, which covered the Hsipaw-Lashio line in April 1942.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-d29n",
+   "name": "New 29th Division",
+   "zh": "新編第二十九師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a66",
+   "rows": [
+    {
+     "from": "1942-04-29",
+     "to": "1942-05-05",
+     "place": "Lashio, then retreat along the Burma Road to the Huitong Bridge",
+     "ll": [
+      98.4,
+      23.6
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "d56"
+     ],
+     "ev": "burma2",
+     "note": "With the 66th Army when the Japanese took Lashio on 29 April; retreated via Wanding and Longling to the Salween by 4-5 May.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-a5",
+   "name": "5th Army",
+   "zh": "第五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-03-31",
+     "to": "1942-04-26",
+     "place": "Pyinmana to Kyaukse, central Burma",
+     "ll": [
+      96.2,
+      20.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "burma2",
+     "note": "After the Toungoo fight the army fell back north through the Pyinmana-Kyaukse area; headquarters left Kyaukse for Mandalay on 26 April.",
+     "src": [
+      "zh:中国远征军",
+      "en:Japanese conquest of Burma"
+     ]
+    },
+    {
+     "from": "1942-04-27",
+     "to": "1942-05-11",
+     "place": "Mandalay and west of the Irrawaddy, then north to Kasa",
+     "ll": [
+      95.8,
+      23.0
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "d56"
+     ],
+     "ev": "burma2",
+     "note": "Crossed the Irrawaddy by 1 May; met the Japanese 56th Division pursuit at Kasa on 9 May and turned into the Hukawng route.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1944-09-08",
+     "to": "1944-10-05",
+     "place": "Longling front, east of the Salween",
+     "ll": [
+      98.8,
+      24.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d56",
+      "d2"
+     ],
+     "ev": "salween",
+     "note": "Its 200th Division was at Longling in this window; the army is listed in the Y Force order of battle under the 11th Army Group.",
+     "src": [
+      "zh:中国远征军",
+      "ja:断作戦"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-d96",
+   "name": "96th Division",
+   "zh": "第九十六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a5",
+   "rows": [
+    {
+     "from": "1942-03-31",
+     "to": "1942-05-11",
+     "place": "Pyinmana (Pinmana), then Mandalay and the Irrawaddy",
+     "ll": [
+      96.3,
+      20.8
+     ],
+     "q": "approx",
+     "r": 120,
+     "ev": "burma2",
+     "note": "Its 288th Regiment fought at Pinmana in April 1942; the division moved to Mandalay on 26 April and then withdrew north toward Mogaung.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-n22",
+   "name": "New 22nd Division",
+   "zh": "新編第二十二師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a5",
+   "rows": [
+    {
+     "from": "1942-03-31",
+     "to": "1942-05-11",
+     "place": "Kyaukse, Mandalay and the Irrawaddy retreat",
+     "ll": [
+      96.2,
+      21.4
+     ],
+     "q": "approx",
+     "r": 120,
+     "ev": "burma2",
+     "note": "Fell back with the 5th Army from Toungoo toward Kyaukse and Mandalay, then west of the Irrawaddy.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-d36",
+   "name": "36th Division",
+   "zh": "第三十六師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-06-10",
+     "to": "1944-11-03",
+     "place": "Longling, Burma Road",
+     "ll": [
+      98.7,
+      24.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Named by the 'Flying Tiger' honours as one of the divisions that retook Longling.",
+     "src": [
+      "en:Battle of Northern Burma and Western Yunnan",
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:中国远征军",
+    "en:Battle of Northern Burma and Western Yunnan"
+   ]
+  },
+  {
+   "id": "c-d87",
+   "name": "87th Division",
+   "zh": "第八十七師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a71",
+   "rows": [
+    {
+     "from": "1944-06-10",
+     "to": "1944-06-28",
+     "place": "Longling, north of the town",
+     "ll": [
+      98.7,
+      24.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "The 71st Army's 87th and 88th Divisions attacked Longling from 10 June against the Japanese 56th Division.",
+     "src": [
+      "ja:断作戦"
+     ]
+    },
+    {
+     "from": "1944-06-29",
+     "to": "1944-11-03",
+     "place": "Longling, Burma Road",
+     "ll": [
+      98.7,
+      24.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d56",
+      "d2"
+     ],
+     "ev": "salween",
+     "note": "Remained in the Longling fight until the town fell on 3 November.",
+     "src": [
+      "en:Battle of Northern Burma and Western Yunnan",
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:中国远征军",
+    "ja:断作戦"
+   ]
+  },
+  {
+   "id": "c-d88",
+   "name": "88th Division",
+   "zh": "第八十八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a71",
+   "rows": [
+    {
+     "from": "1944-06-10",
+     "to": "1944-06-28",
+     "place": "Longling, north of the town",
+     "ll": [
+      98.7,
+      24.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "The 71st Army's 87th and 88th Divisions attacked Longling from 10 June against the Japanese 56th Division.",
+     "src": [
+      "ja:断作戦"
+     ]
+    },
+    {
+     "from": "1944-06-29",
+     "to": "1944-11-03",
+     "place": "Longling, Burma Road",
+     "ll": [
+      98.7,
+      24.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d56",
+      "d2"
+     ],
+     "ev": "salween",
+     "note": "Remained in the Longling fight until the town fell on 3 November.",
+     "src": [
+      "en:Battle of Northern Burma and Western Yunnan",
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:中国远征军",
+    "ja:断作戦"
+   ]
+  },
+  {
+   "id": "c-nd28",
+   "name": "New 28th Division",
+   "zh": "新編第二十八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a71",
+   "rows": [
+    {
+     "from": "1944-06-04",
+     "to": "1944-06-30",
+     "place": "Lameng (Songshan), west of the Salween",
+     "ll": [
+      98.9,
+      24.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Captured Lameng's outskirts on 4 June and invested Songshan; five assaults failed with heavy losses before the 8th Army took over on 1 July.",
+     "src": [
+      "zh:中国远征军",
+      "en:Battle of Mount Song"
+     ]
+    }
+   ],
+   "note": "Division of the 71st Army; first to attack Lameng (Songshan) in June 1944.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-a2",
+   "name": "2nd Army",
+   "zh": "第二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag11",
+   "rows": [
+    {
+     "from": "1944-06-01",
+     "to": "1945-01-20",
+     "place": "Salween front, western Yunnan",
+     "ll": [
+      98.8,
+      24.7
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Listed in the Y Force order of battle of the 11th Army Group; the sources do not give its sector.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Army of the 11th Army Group in Y Force; named in the Chinese Expeditionary Force order of battle.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-d9",
+   "name": "9th Division",
+   "zh": "第九師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a2",
+   "rows": [
+    {
+     "from": "1944-06-01",
+     "to": "1945-01-20",
+     "place": "Salween front, western Yunnan",
+     "ll": [
+      98.8,
+      24.7
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Listed in the Y Force order of battle under the 2nd Army; the sources give no sector.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Division of the 2nd Army in Y Force; named only in the order of battle.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-d76",
+   "name": "76th Division",
+   "zh": "第七十六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a2",
+   "rows": [
+    {
+     "from": "1944-06-01",
+     "to": "1945-01-20",
+     "place": "Salween front, western Yunnan",
+     "ll": [
+      98.8,
+      24.7
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Listed in the Y Force order of battle under the 2nd Army; the sources give no sector.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Division of the 2nd Army in Y Force; named only in the order of battle.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-nd33",
+   "name": "New 33rd Division",
+   "zh": "新編第三十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a2",
+   "rows": [
+    {
+     "from": "1944-06-01",
+     "to": "1945-01-20",
+     "place": "Salween front, western Yunnan",
+     "ll": [
+      98.8,
+      24.7
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Listed in the Y Force order of battle under the 2nd Army; the sources give no sector.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Division of the 2nd Army in Y Force; named only in the order of battle.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-dr2",
+   "name": "Reserve 2nd Division",
+   "zh": "預備第二師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a54",
+   "rows": [
+    {
+     "from": "1944-06-27",
+     "to": "1944-09-14",
+     "place": "Tengchong",
+     "ll": [
+      98.5,
+      25.0
+     ],
+     "q": "disputed",
+     "r": 30,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "ja:拉孟・騰越の戦い and a zh casualty entry (regiment commander killed at Tengchong, 13 Sep 1944) put it with the 54th Army at Tengchong; the zh order-of-battle list under 'Second Expedition' places it under the 6th Army.",
+     "src": [
+      "ja:拉孟・騰越の戦い",
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Reserve division, placed under the 54th Army in the Japanese and Chinese lists but under the 6th Army in one Chinese list.",
+   "src": [
+    "zh:中国远征军",
+    "ja:拉孟・騰越の戦い"
+   ]
+  },
+  {
+   "id": "c-d198",
+   "name": "198th Division",
+   "zh": "第一九八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a54",
+   "rows": [
+    {
+     "from": "1944-06-27",
+     "to": "1944-09-14",
+     "place": "Tengchong",
+     "ll": [
+      98.5,
+      25.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "With the 54th Army in the 20th Army Group's attack on Tengchong (also cited by en for Mount Song and Tengchong).",
+     "src": [
+      "ja:拉孟・騰越の戦い",
+      "en:Battle of Northern Burma and Western Yunnan"
+     ]
+    }
+   ],
+   "note": "Division of the 54th Army; credited with retaking Mount Song and Tengchong.",
+   "src": [
+    "zh:中国远征军",
+    "ja:拉孟・騰越の戦い",
+    "en:Battle of Northern Burma and Western Yunnan"
+   ]
+  },
+  {
+   "id": "c-d116",
+   "name": "116th Division",
+   "zh": "第一一六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a53",
+   "rows": [
+    {
+     "from": "1944-05-11",
+     "to": "1944-09-14",
+     "place": "Salween crossing to Tengchong front",
+     "ll": [
+      98.6,
+      25.0
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "20th Army Group crossed the Salween on 11 May and fought west of the river toward Tengchong; the 53rd Army cut the road south of Tengchong.",
+     "src": [
+      "ja:拉孟・騰越の戦い",
+      "ja:断作戦"
+     ]
+    }
+   ],
+   "note": "Division of the 53rd Army, 20th Army Group.",
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-d130",
+   "name": "130th Division",
+   "zh": "第一三〇師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a53",
+   "rows": [
+    {
+     "from": "1944-05-11",
+     "to": "1944-09-14",
+     "place": "Salween crossing to Tengchong front",
+     "ll": [
+      98.6,
+      25.0
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "20th Army Group crossed the Salween on 11 May and fought west of the river toward Tengchong; the 53rd Army cut the road south of Tengchong.",
+     "src": [
+      "ja:拉孟・騰越の戦い",
+      "ja:断作戦"
+     ]
+    }
+   ],
+   "note": "Division of the 53rd Army, 20th Army Group.",
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-dh1",
+   "name": "Honor 1st Division",
+   "zh": "榮譽第一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a8",
+   "rows": [
+    {
+     "from": "1944-07-01",
+     "to": "1944-09-07",
+     "place": "Songshan (Lameng)",
+     "ll": [
+      98.9,
+      24.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "The 8th Army's three divisions rotated assaults on Songshan from 1 July until it fell on 7 September.",
+     "src": [
+      "zh:中国远征军",
+      "ja:拉孟・騰越の戦い",
+      "en:Battle of Mount Song"
+     ]
+    }
+   ],
+   "note": "Elite division of the 8th Army, Chiang Kai-shek's own, built around wounded veterans; core of the Lameng assault force.",
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "zh:中国远征军",
+    "en:Battle of Northern Burma and Western Yunnan"
+   ]
+  },
+  {
+   "id": "c-d82",
+   "name": "82nd Division",
+   "zh": "第八十二師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a8",
+   "rows": [
+    {
+     "from": "1944-07-01",
+     "to": "1944-09-07",
+     "place": "Songshan (Lameng)",
+     "ll": [
+      98.9,
+      24.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "The 8th Army's three divisions rotated assaults on Songshan from 1 July until it fell on 7 September.",
+     "src": [
+      "zh:中国远征军",
+      "en:Battle of Mount Song"
+     ]
+    }
+   ],
+   "note": "Division of the 8th Army.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-d103",
+   "name": "103rd Division",
+   "zh": "第一〇三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a8",
+   "rows": [
+    {
+     "from": "1944-07-01",
+     "to": "1944-09-07",
+     "place": "Songshan (Lameng)",
+     "ll": [
+      98.9,
+      24.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "The 8th Army's three divisions rotated assaults on Songshan from 1 July until it fell on 7 September.",
+     "src": [
+      "zh:中国远征军",
+      "en:Battle of Mount Song",
+      "en:Battle of Northern Burma and Western Yunnan"
+     ]
+    }
+   ],
+   "note": "Division of the 8th Army; credited with retaking Mount Song.",
+   "src": [
+    "zh:中国远征军",
+    "en:Battle of Northern Burma and Western Yunnan"
+   ]
+  },
+  {
+   "id": "c-nd39",
+   "name": "New 39th Division",
+   "zh": "新編第三十九師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a6",
+   "rows": [
+    {
+     "from": "1944-06-14",
+     "to": "1944-12-17",
+     "place": "Lameng-Longling front, west of the Salween",
+     "ll": [
+      98.8,
+      24.7
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Listed under the 6th Army in the Y Force order of battle; the 6th Army is placed on the Lameng-Longling front.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Division of the 6th Army (Y Force) in 1943-44.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-a71",
+   "name": "71st Army",
+   "zh": "第七十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag11",
+   "rows": [
+    {
+     "from": "1944-06-29",
+     "to": "1944-11-03",
+     "place": "Longling, Burma Road",
+     "ll": [
+      98.7,
+      24.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d56",
+      "d2"
+     ],
+     "ev": "salween",
+     "note": "Kept up the Longling fight; ordered by Wei Lihuang not to give ground during the Japanese counterattack in late June, and the town fell on 3 November.",
+     "src": [
+      "ja:断作戦",
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:中国远征军",
+    "ja:断作戦"
+   ]
+  },
+  {
+   "id": "c-d38",
+   "name": "New 38th Division",
+   "zh": "新編第三十八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-nx1",
+   "rows": [
+    {
+     "from": "1944-03-03",
+     "to": "1944-03-09",
+     "place": "Walawbum, Hukawng Valley",
+     "ll": [
+      96.5,
+      26.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "ev": "hukawng",
+     "note": "After Yupang, the New 22nd and New 38th Divisions cooperated to take Walawbum.",
+     "src": [
+      "zh:中国远征军",
+      "en:Battle of Northern Burma and Western Yunnan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-nx1",
+   "name": "New 1st Army",
+   "zh": "新編第一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-03-08",
+     "to": "1945-03-30",
+     "place": "Hsipaw to Kyaukme, northern Shan States",
+     "ll": [
+      97.1,
+      22.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a33"
+     ],
+     "note": "Pushed south after Lashio (2-7 March) and Hsipaw (11-16 March); the Chinese met British troops at Kyaukme on 30 March. Not at Meiktila itself.",
+     "src": [
+      "zh:中国远征军",
+      "en:Battle of Northern Burma and Western Yunnan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:中国远征军",
+    "en:Battle of Northern Burma and Western Yunnan"
+   ]
+  }
+ ],
+ "open": [
+  "Meiktila and Mandalay (burma event 'meiktila'): no cached page places any Chinese formation at Meiktila or Mandalay; en:Battle of Meiktila and Mandalay says the Chinese units of the NCAC had been recalled. Only the New 1st Army/50th Division rows in the northern Shan States exist (other files), so no Chinese row carries ev meiktila.",
+  "burma1 (Sittang and Rangoon, 20 Jan - 8 Mar 1942): the first Chinese contact is the 200th Division's arrival at Toungoo on 7 March (already in nra-4345.json); the 6th Army's 49th/93rd Divisions entered the eastern Shan States from mid-February, which we tag burma2 to match the existing 6th Army row.",
+  "Chinese order of battle for 1942: zh:中国远征军 lists the New 39th Division under the 66th Army with 85th-87th Regiments, but its narrative says the 66th Army went into Burma with only two divisions (New 28th and New 29th). We recorded only the 28th and 29th for 1942.",
+  "zh:中国远征军 lists the 36th Division under the first expedition HQ (1942) and a deputy division commander died at Baoshan on 29 May 1942, but no sector in Burma is given; no 1942 row written for c-d36.",
+  "Reserve 2nd Division is under the 54th Army in ja:拉孟・騰越の戦い but under the 6th Army in the second-expedition list of zh:中国远征军; parent set to the 54th Army (matches the Tengchong casualty entry).",
+  "Y Force divisions named only in the order of battle (2nd Army: 9th, 76th, New 33rd; 93rd Division; New 39th) have no stated sector; rows are approximate with a wide radius. The 5th Army and 200th Division are the 11th Army Group's reserve according to zh but the sources do not say where.",
+  "Dates for the first attack on Lameng differ: zh gives the New 28th Division capturing Lameng's outskirts on 4 June and failing after five assaults; ja:断作戦 has the 11th Army Group crossing on 10 June. We used 4 June for the New 28th (zh) and 10 June for the 71st Army's Longling attacks (ja).",
+  "The existing c-a6 row (Lameng-Longling front, 1944-06-14 to 1944-12-17) and the existing c-ag11 rows were left unchanged.",
+  "Not recorded because no cached page gives a place: the New 30th Division in the Hukawng Valley before 17 May 1944, the New 38th Division between 10 March and 3 June 1944, and Chinese tank and artillery regiments."
+ ]
+}

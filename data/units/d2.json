@@ -1,0 +1,255 @@
+{
+  "id": "d2",
+  "name": "2nd Division",
+  "ja": "第2師団",
+  "callsign": "勇 Isamu (Courageous)",
+  "kind": "division",
+  "cohort": "standing",
+  "home": "Sendai, Tohoku",
+  "raised": "1888-05-14",
+  "ended": "1945-08",
+  "fate": "surrendered",
+  "fateNote": "At Saigon, French Indochina, at the surrender",
+  "tag": "Sendai's night fighters: Java, Guadalcanal, Burma",
+  "stays": [
+    {
+      "from": "1937-01",
+      "th": "JPN",
+      "army": "district",
+      "place": "Sendai",
+      "note": "At its home depot, due for another tour in Manchuria."
+    },
+    {
+      "from": "1937-04",
+      "th": "MAN",
+      "army": "kwantung",
+      "place": "Mudanjiang",
+      "note": "Second tour. The 15th Mixed Brigade fought in Chahar and Shanxi in 1937, the 3rd Brigade at Xuzhou in 1938; the division itself stayed. A July 1937 order-of-battle map (research/maps) places it at Mudanjiang."
+    },
+    {
+      "from": "1938-07-21",
+      "th": "MAN",
+      "army": "a3",
+      "place": "Eastern Manchuria",
+      "note": "Soviet Maritime Province frontier. The Katayama Detachment fought at Nomonhan in September 1939, when EN puts the division in 6th Army."
+    },
+    {
+      "from": "1940-09-27",
+      "th": "JPN",
+      "army": "district",
+      "place": "Sendai",
+      "note": "Came home under Eastern Army and changed to a three-regiment division."
+    },
+    {
+      "from": "1941-11-06",
+      "th": "JPN",
+      "army": "a16",
+      "place": "Sendai, then staging south",
+      "note": "Earmarked for Java. The invasion convoy left Cam Ranh Bay on 18 February 1942."
+    },
+    {
+      "from": "1942-03-01",
+      "th": "DEI",
+      "army": "a16",
+      "place": "Merak → Batavia → Bandung, Java",
+      "note": "Landed in western Java and entered Bandung after the Dutch surrender. Hayashi's November 1941 order of battle already lists the 2nd Division in 16th Army [[bk:hayashi-kogun:30]]; Dunnigan puts the committal to Java in January 1942 [[bk:dunnigan-encyc:328]]."
+    },
+    {
+      "from": "1942-09-13",
+      "th": "NGS",
+      "army": "a17",
+      "place": "Rabaul → Guadalcanal",
+      "note": "Main body shipped to Guadalcanal in early and mid October. The October offensive on Henderson Field broke it. IGHQ transferred the division, then on Java under Maruyama, to 17th Army on 29 August 1942, and the Aoba Detachment's three infantry battalions were ashore on Guadalcanal by 4 September [[bk:hayashi-kogun:59]]. Hayashi has the main body arriving from the beginning of October [[bk:hayashi-kogun:60]]; Rottman gives 10 and 14 October for the reinforced division, about 25,000 men with the 4th, 16th, 29th and 230th Infantry, the last lent by the 38th Division [[bk:rottman-usmc:281]]."
+    },
+    {
+      "from": "1943-02-07",
+      "th": "NGS",
+      "army": "a17",
+      "place": "Rabaul",
+      "note": "Survivors taken off Guadalcanal in Operation Ke, 1 to 7 February 1943, by destroyers to the Shortlands and Bougainville [[en:Operation Ke]]. Where they waited before shipping to the Philippines is not given; Rabaul is an assumption."
+    },
+    {
+      "from": "1943-05",
+      "th": "PHI",
+      "army": "a14",
+      "place": "Luzon",
+      "note": "Survivors of Guadalcanal sent to the Philippines to rebuild; the 4th Infantry reached Manila on 7 May [[ja:歩兵第4連隊]]. Hayashi says IGHQ ordered the wrecked division to the Philippines for reorganisation on 16 March 1943 [[bk:hayashi-kogun:66]]."
+    },
+    {
+      "from": "1943-09",
+      "th": "MAL",
+      "army": "southern",
+      "place": "Malaya and Singapore",
+      "note": "Garrison duty while refilling; the 4th Infantry was in eastern Java and Bali."
+    },
+    {
+      "from": "1944-01",
+      "th": "BUR",
+      "army": "a28",
+      "place": "Arakan coast and southern Burma",
+      "note": "Coast defence, then area army reserve from May. Assigned to 28th Army in January; the 4th Infantry page has it arriving in March."
+    },
+    {
+      "from": "1944-08",
+      "th": "BUR",
+      "army": "a33",
+      "place": "Longling, Yunnan–Burma border",
+      "note": "Reinforced the Dan operation to keep the Burma Road cut. Relieved Longling in early September [[ja:ビルマの戦い]]."
+    },
+    {
+      "from": "1944-10",
+      "th": "IDC",
+      "army": "burma",
+      "place": "Saigon",
+      "note": "Withdrawn from the Yunnan front to Indochina during the Dan operation, before the Chinese took Longling in early November [[ja:ビルマの戦い]]; the 4th Infantry stayed in Burma and fought at Meiktila and Mandalay."
+    },
+    {
+      "from": "1945-02",
+      "th": "IDC",
+      "army": "a38",
+      "place": "Saigon",
+      "note": "Under 38th Army in Indochina; some units had been left behind at Meiktila and Mandalay."
+    }
+  ],
+  "regiments": [
+    "4th Infantry (Sendai)",
+    "16th Infantry (Shibata)",
+    "29th Infantry (Wakamatsu)"
+  ],
+  "regimentNote": "30th Infantry left when the division became triangular; it later served in the 28th Division. The 4th Infantry was the core of the Aoba Detachment.",
+  "commanders": [
+    {
+      "name": "Okamura Yasuji",
+      "ja": "岡村寧次",
+      "from": "1936-03"
+    },
+    {
+      "name": "Yasui Toji",
+      "ja": "安井藤治",
+      "from": "1938-06"
+    },
+    {
+      "name": "Yoshimoto Teiichi",
+      "ja": "吉本貞一",
+      "from": "1939-11"
+    },
+    {
+      "name": "Maruyama Masao",
+      "ja": "丸山政男",
+      "from": "1941-04"
+    },
+    {
+      "name": "Okazaki Seizaburo",
+      "ja": "岡崎清三郎",
+      "from": "1943-06"
+    },
+    {
+      "name": "Manaki Takanobu",
+      "ja": "馬奈木敬信",
+      "from": "1945-03"
+    }
+  ],
+  "strengthNote": "Over 7,000 lost on Guadalcanal according to both pages. The force landed in Java was 13,755 (JA campaign page). The 24-26 October assault on Henderson Field alone cost about 2,200 men in Hayashi's count and at least 2,000 in Morton's [[bk:hayashi-kogun:60; bk:morton-strategy:345]]; Rottman puts the division as it arrived at about 25,000 with attachments [[bk:rottman-usmc:281]].",
+  "summary": "The Sendai division spent 1937-40 on the Manchurian border, lending brigades to the war in China and to Nomonhan. It led the invasion of western Java in March 1942, then was shattered at Henderson Field that October. Rebuilt in the Philippines and Malaya, it fought in Burma in 1944 and finished the war around Saigon.",
+  "story": [
+    {
+      "date": "1931-09-19",
+      "title": "Mukden",
+      "text": "Before the period of this site: the 29th Infantry attacked the walled city of Shenyang from 00:50 and the rest of the division came up from Liaoyang at 04:45. The atlas counts about 9,000 Manchurian troops and police there who did not resist effectively [[bk:zh-atlas:12]]."
+    },
+    {
+      "date": "1937-08",
+      "title": "Brigade to Chahar",
+      "text": "The 15th Mixed Brigade was detached from the division in Manchuria and fought in Chahar and northern Shanxi."
+    },
+    {
+      "date": "1938-03",
+      "title": "Brigade to Xuzhou",
+      "text": "The 3rd Infantry Brigade was lent to the North China Area Army for the Xuzhou campaign."
+    },
+    {
+      "date": "1939-09-06",
+      "title": "Last days of Nomonhan",
+      "text": "The Katayama Detachment, two regiments and artillery, fought on the heights near the Mongolian border until 10 September. A ceasefire then cancelled the wider counter-attack."
+    },
+    {
+      "date": "1942-03-01",
+      "title": "Landing in Java",
+      "text": "The division came ashore near Merak with 16th Army headquarters. Batavia fell on the night of 5 March and the division was in Bandung within two weeks."
+    },
+    {
+      "date": "1942-08",
+      "title": "Aoba Detachment",
+      "text": "The 4th Infantry went ahead as the Aoba Detachment. It was considered for New Guinea, then diverted to Guadalcanal, where it lost heavily along the Matanikau."
+    },
+    {
+      "date": "1942-10-24",
+      "title": "Henderson Field",
+      "text": "After a march through jungle south of the airfield, Maruyama's regiments attacked on successive nights and were repulsed with crippling losses. Hayashi counts about 2,200 men lost and Morton at least 2,000 before Maruyama broke off the attack on 26 October [[bk:hayashi-kogun:60; bk:morton-strategy:345]]."
+    },
+    {
+      "date": "1943-02-04",
+      "title": "Off Guadalcanal",
+      "text": "Starving survivors were lifted out by destroyer in Operation Ke, most of the division on the second run."
+    },
+    {
+      "date": "1943-05",
+      "title": "Rebuilding",
+      "text": "The remnant was moved to the Philippines, refilled, and later spread over Malaya, Singapore, eastern Java and Bali."
+    },
+    {
+      "date": "1944-09",
+      "title": "Relief of Longling",
+      "text": "Sent to 33rd Army on the Yunnan front, the division helped break the Chinese siege of Longling, but could not save the garrisons at Lameng and Tengchong."
+    },
+    {
+      "date": "1945-02",
+      "title": "To Saigon",
+      "text": "As the Burma front gave way, the division was transferred to Indochina and was there when Japan surrendered."
+    }
+  ],
+  "detached": [
+    "x-aoba"
+  ],
+  "sources": [
+    "en:2nd Division (Imperial Japanese Army)",
+    "ja:第2師団 (日本軍)",
+    "ja:歩兵第4連隊",
+    "ja:蘭印作戦",
+    "ja:ビルマの戦い",
+    "en:Battle for Henderson Field",
+    "en:Operation Ke",
+    "en:Battle of Java (1942)",
+    "en:Battle of Meiktila and Mandalay",
+    "ja:第28軍 (日本軍)",
+    "ja:第3軍 (日本軍)",
+    "ja:第38軍 (日本軍)",
+    "bk:hayashi-kogun:30",
+    "bk:hayashi-kogun:59",
+    "bk:hayashi-kogun:60",
+    "bk:hayashi-kogun:66",
+    "bk:morton-strategy:345",
+    "bk:rottman-usmc:281",
+    "bk:rottman-usmc:381",
+    "bk:dunnigan-encyc:328",
+    "bk:zh-atlas:12"
+  ],
+  "uncertain": [
+    "The JA history implies continuous service in Manchuria from 1931. EN dates the new assignment to 10 February 1937 and the JA 4th Infantry page the move to April 1937; April is used.",
+    "Higher command in the Philippines and in Malaya (March 1943 to early 1944) is not stated; 14th Army and Southern Army are inferred. The Malaya start month is taken from the 4th Infantry page (September, in eastern Java).",
+    "Burma: EN gives assignment to 28th Army in January 1944, the 4th Infantry page arrival in March. EN says it passed to Burma Area Army control in May, but a 28th Army list still shows it in August. The August date for 33rd Army is approximate.",
+    "An order of battle for early 1945 shows it directly under Burma Area Army while withdrawing to Indochina.",
+    "EN lists the 17th Infantry in 1940, which JA contradicts. The 4th Infantry page misprints the Java landing as 1941 and the Manila arrival as 1944.",
+    "3rd Army date: the EN page gives 21 July 1938 for the 2nd Division's assignment to 3rd Army [[en:2nd Division (Imperial Japanese Army)]]. JA says 3rd Army itself was formed in January 1938 under Kwantung Army [[ja:第3軍 (日本軍)]] and does not say when the division joined. The EN date is kept.",
+    "Nomonhan: EN says the division was under 3rd Army in 1939 but also puts it in 6th Army during the Katayama Detachment's fighting [[en:2nd Division (Imperial Japanese Army)]]. The stays show only 3rd Army.",
+    "The Burma stay starts in January 1944 (EN and Ness: 28th Army assignment [[bk:ness-1:53]]). The regimental page says March, which may be the arrival.",
+    "The Malaya start (September 1943) comes from the 4th Infantry page, which places that regiment in eastern Java, not from a division-level source.",
+    "The Saigon move is dated October 1944 by order of events: JA says the 2nd Division was sent to Saigon when the aim of the Dan operation changed, after Longling was relieved in September and before the Chinese took it in early November, and that Dan was then continued by the 18th and 56th Divisions only [[ja:ビルマの戦い]]. No cached page gives the month. JA says 38th Army was renamed on 11 December 1944 [[ja:第38軍 (日本軍)]], and the 38th Army order of battle (EN) lists the 2nd in February 1945, which is the start of the second Saigon stay. The `salween` event for this division still runs to January 1945.",
+    "The Philippines stay starts in May 1943, the 4th Infantry's Manila arrival date [[ja:歩兵第4連隊]]; no page dates the division's own arrival, which was probably earlier (the survivors left Guadalcanal in February). The Guadalcanal-Philippines gap is not covered by any source.",
+    "Between the Guadalcanal evacuation (February 1943) and the 4th Infantry reaching Manila (7 May 1943) no source gives the division's location; the map assumes Rabaul [[en:Operation Ke]] [[ja:歩兵第4連隊]].",
+    "Orders and losses at Guadalcanal: the 17th Army transfer of 29 August 1942 and the arrival from October are from Hayashi [[bk:hayashi-kogun:59; bk:hayashi-kogun:60]]; Rottman dates the arrival of the main body to 10 and 14 October [[bk:rottman-usmc:281]]. The stay's start date of 13 September is kept from the earlier sources.",
+    "Java date: Dunnigan has the division committed to Java in January 1942 [[bk:dunnigan-encyc:328]], while the Java stay here starts on 1 March, the landing date from the EN and JA pages. Dunnigan probably means the planning or sailing.",
+    "Rottman's note says Sendai is on the south-west coast of Kyushu [[bk:rottman-usmc:381]]; the home station is Sendai in Miyagi, Tohoku, as the JA and EN pages have it, so that note is not followed.",
+    "Philippines: Hayashi gives the order date (16 March 1943) for the move to the Philippines but no place or arrival date [[bk:hayashi-kogun:66]]; the Rabaul and Luzon stays are unchanged. Dunnigan agrees that the division was rebuilt in the Philippines, served in Burma in 1944 and went to Indochina in early 1945 [[bk:dunnigan-encyc:328]]."
+  ]
+}

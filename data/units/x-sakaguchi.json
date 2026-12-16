@@ -1,0 +1,149 @@
+{
+ "id": "x-sakaguchi",
+ "name": "Sakaguchi Detachment",
+ "ja": "坂口支隊（混成第56歩兵団）",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "Omura, Kyushu (146th Infantry)",
+ "raised": "1941-10",
+ "ended": "1942-04",
+ "fate": "merged",
+ "fateNote": "Rejoined the 56th Division, April 1942",
+ "tag": "Island-hopping to Borneo's oil, then across Java",
+ "stays": [
+  {
+   "from": "1941-10",
+   "th": "JPN",
+   "army": "district",
+   "place": "Kyushu",
+   "note": "Formed from the 56th Division."
+  },
+  {
+   "from": "1941-11",
+   "th": "CPA",
+   "army": "a16",
+   "place": "Palau",
+   "note": "Assembled at Palau for the southern Philippines landings; it is listed there at the opening of the war and the Davao landing is described as coming from Palau [[bk:hayashi-kogun:35]]; [[bk:morton-strategy:137]]."
+  },
+  {
+   "from": "1941-12-20",
+   "th": "PHI",
+   "army": "a16",
+   "place": "Davao → Jolo",
+   "note": "Landed at Davao on 20 December from Palau; part of the force took Jolo four days later [[bk:morton-strategy:137]]."
+  },
+  {
+   "from": "1942-01-11",
+   "th": "DEI",
+   "army": "a16",
+   "place": "Tarakan → Balikpapan → Banjarmasin",
+   "note": "Left Davao on 9 January and seized Tarakan on the 11th and Balikpapan on the 24th, then Banjarmasin [[bk:morton-strategy:167]]; [[bk:hayashi-kogun:38]]."
+  },
+  {
+   "from": "1942-03-01",
+   "th": "DEI",
+   "army": "a16",
+   "place": "Kragan → Cilacap, Java",
+   "note": "Crossed Java by truck to take its main southern port."
+  },
+  {
+   "from": "1942-04-10",
+   "th": "BUR",
+   "army": "a15",
+   "place": "Rangoon",
+   "note": "Shipped from Java to Rangoon and rejoined the 56th Division [[bk:rottman-conquest:82]]."
+  }
+ ],
+ "regiments": [
+  "146th Infantry (Omura)"
+ ],
+ "regimentNote": "Also had a battalion of the 56th Field Artillery.",
+ "commanders": [
+  {
+   "name": "Sakaguchi Shizuo",
+   "ja": "坂口静夫",
+   "from": "1941-10"
+  }
+ ],
+ "strengthNote": "About 5,200 men. Army dead were 22 at Davao and Jolo, 7 at Tarakan and 47 at Balikpapan, most of them at sea. Hayashi describes it as built around three infantry battalions [[bk:hayashi-kogun:38]].",
+ "summary": "In just over four months this regimental group made five landings between Mindanao and Java. It captured the oil ports of Tarakan and Balikpapan, then drove 400 km across Java to Cilacap. It returned to the 56th Division as that division entered Burma.",
+ "story": [
+  {
+   "date": "1941-12-20",
+   "title": "Davao",
+   "text": "The main body was committed after the Miura Detachment had been hit by Japanese naval aircraft. Davao and its airfield fell that day."
+  },
+  {
+   "date": "1941-12-25",
+   "title": "Jolo",
+   "text": "Part of the detachment took the island as a stepping stone to Borneo."
+  },
+  {
+   "date": "1942-01-11",
+   "title": "Tarakan",
+   "text": "The Dutch garrison surrendered within two days. EN records that 215 captured defenders were executed."
+  },
+  {
+   "date": "1942-01-24",
+   "title": "Balikpapan",
+   "text": "The troops landed while American destroyers attacked the anchorage. JA says two transports were sunk and 39 men killed; the refinery had already been wrecked [[ja:蘭印作戦]]. The EN infobox counts five transports sunk in all [[en:Battle of Balikpapan (1942)]]."
+  },
+  {
+   "date": "1942-02-10",
+   "title": "Banjarmasin",
+   "text": "Short of shipping, the detachment marched about 400 km, partly through jungle, to seize the airfield. Nine men died of malaria."
+  },
+  {
+   "date": "1942-03-07",
+   "title": "Cilacap",
+   "text": "After landing at Kragan on 1 March it broke through about ten Dutch positions to reach the port."
+  },
+  {
+   "date": "1942-04",
+   "title": "Returns to its division",
+   "text": "The detachment rejoined the 56th Division."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d56",
+  "date": "1941-10"
+ },
+ "mergeTo": {
+  "unit": "d56",
+  "date": "1942-04"
+ },
+ "sources": [
+  "ja:第56師団 (日本軍)",
+  "en:56th Division (Imperial Japanese Army)",
+  "ja:蘭印作戦",
+  "ja:フィリピンの戦い (1941年-1942年)",
+  "en:Battle of Tarakan (1942)",
+  "en:Battle of Balikpapan (1942)",
+  "en:Battle of Java (1942)",
+  "bk:rottman-conquest:61",
+  "bk:rottman-conquest:82",
+  "bk:hayashi-kogun:30",
+  "bk:hayashi-kogun:35",
+  "bk:hayashi-kogun:38",
+  "bk:hayashi-kogun:233",
+  "bk:morton-strategy:137",
+  "bk:morton-strategy:167"
+ ],
+ "uncertain": [
+  "EN's 56th Division page has it leaving Palau on 16 December and landing at Davao on the 17th; JA gives 20 December.",
+  "JA's division page says it joined the 16th Army after Davao, while the Philippines page lists it under that army throughout.",
+  "EN 'Battle of Java' lists its battalions as 124th Infantry, apparently an error for the 146th.",
+  "Cilacap: 7 March in JA, 8 March in EN.",
+  "The number of transports sunk at Balikpapan differs: two in JA [[ja:蘭印作戦]], five in the EN infobox [[en:Battle of Balikpapan (1942)]]. The JA figure is used for the 39 dead.",
+  "Jolo fell on 24 December in Rottman [[bk:rottman-conquest:61]] and on 25 December in the Japanese Dutch East Indies article [[ja:蘭印作戦]]; the stay note uses 25 December.",
+  "The return to the 56th Division in April 1942 is from [[ja:第56師団 (日本軍)]] and [[bk:rottman-conquest:82]]. No cached source gives the day or the port, so 10 April and Rangoon are estimates.",
+  "EN says the unit left Davao on 7 January 1942 [[en:56th Division (Imperial Japanese Army)]]; the Borneo stay starts on 11 January, the Tarakan landing.",
+  "Palau stay: added from Hayashi, who lists the Sakaguchi Detachment on Palau at the start of the war [[bk:hayashi-kogun:35]], and Morton, who says the Davao force came from Palau [[bk:morton-strategy:137]]. The month of arrival (November) is an estimate; no book gives it. EN has it leaving Palau on 16 December.",
+  "Davao landing: 20 December in Morton and in JA [[bk:morton-strategy:137]]; EN has the 17th. Jolo: Morton says four days after Davao (24 December), agreeing with Rottman [[bk:morton-strategy:137]]; the stay note had followed JA for the 25th.",
+  "Leaving Davao: Morton says both task forces (Tarakan and Menado) left Davao on 9 January [[bk:morton-strategy:167]]; EN says 7 January. The Borneo stay still starts on the 11th, the landing.",
+  "Balikpapan fell on 24 January in Hayashi [[bk:hayashi-kogun:38]], agreeing with the story. Hayashi puts Banjarmasin on 9 February and assigns it to \"other elements of the Sixteenth Army\", not to this detachment [[bk:hayashi-kogun:38]]; this page has the detachment marching there and arriving about 10 February. The attribution is unsettled.",
+  "Hayashi lists it as the 56th Independent Mixed Brigade under the 16th Army in the November 1941 order of battle [[bk:hayashi-kogun:30]], and Sakaguchi as commander of the infantry group of the 56th Division from November 1941 [[bk:hayashi-kogun:233]]; this page starts the detachment in October."
+ ]
+}

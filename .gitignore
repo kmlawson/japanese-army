@@ -1,0 +1,13 @@
+# Copyrighted books and text extracted from them: kept locally only
+research/books/
+research/booktext/
+# Screenshots of maps (may show copyrighted book maps)
+research/maps/
+# Wikipedia page cache (rebuilt by scripts/fetch_wiki.py) and fetch logs
+research/cache/
+research/*.log
+.DS_Store
+__pycache__/
+node_modules/
+# Reading notes from the books (kept locally only)
+research/notes/

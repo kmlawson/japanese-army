@@ -1,0 +1,91 @@
+{
+ "id": "imb11",
+ "name": "11th Independent Mixed Brigade",
+ "ja": "独立混成第11旅団",
+ "callsign": null,
+ "kind": "brigade",
+ "cohort": "detached",
+ "home": "Chengde, Jehol",
+ "raised": "1934-10-15",
+ "ended": "1937-09-30",
+ "fate": "merged",
+ "fateNote": "Reorganised as the 26th Division, 30 September 1937",
+ "tag": "From Jehol to Nankou Pass; became the 26th Division",
+ "stays": [
+  {
+   "from": "1937-01",
+   "th": "MAN",
+   "army": "kwantung",
+   "place": "Chengde, Jehol",
+   "note": "Garrison of the border country north of the Great Wall."
+  },
+  {
+   "from": "1937-07-12",
+   "th": "NCH",
+   "army": "garrison",
+   "place": "Beiping–Tianjin → Nankou",
+   "note": "Cleared the Beiping–Tianjin area, then attacked Nankou on 8 August.",
+   "at": [
+    "1937-07-12",
+    "1937-08-08"
+   ]
+  },
+  {
+   "from": "1937-08-31",
+   "th": "NCH",
+   "army": "nca",
+   "place": "Chahar → Datong",
+   "note": "Garrison Army dissolved as the Chahar campaign ended."
+  }
+ ],
+ "regiments": [
+  "11th Independent Infantry Regiment",
+  "12th Independent Infantry Regiment",
+  "11th Independent Field Artillery Regiment",
+  "12th Independent Mountain Artillery Regiment"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Suzuki Shigeyasu",
+   "ja": "鈴木重康",
+   "from": "1936-03-23"
+  }
+ ],
+ "strengthNote": "Established strength 4,095.",
+ "summary": "Raised for the Kwantung Army, the brigade policed Jehol from Chengde. In 1937 it made the first assaults on Nankou and Juyong Pass. It was then rebuilt as the 26th Division, Japan's first three-regiment division.",
+ "story": [
+  {
+   "date": "1937-07",
+   "title": "Sent south",
+   "text": "It joined the China Garrison Army with the 1st Independent Mixed Brigade."
+  },
+  {
+   "date": "1937-08-08",
+   "title": "Nankou",
+   "text": "Its first attack failed against terrain and stubborn defence. A new attack on 11 August, with tanks and aircraft, took the railway station."
+  },
+  {
+   "date": "1937-09-30",
+   "title": "Becomes the 26th Division",
+   "text": "The brigade was reorganised as a division to garrison the Datong area."
+  }
+ ],
+ "detached": [],
+ "splitFrom": null,
+ "mergeTo": {
+  "unit": "d26",
+  "date": "1937-09-30"
+ },
+ "sources": [
+  "ja:独立混成第11旅団",
+  "ja:第26師団 (日本軍)",
+  "en:Operation Chahar",
+  "en:26th Division (Imperial Japanese Army)"
+ ],
+ "uncertain": [
+  "Higher command between 31 August and 30 September 1937 is inferred from the abolition of the China Garrison Army.",
+  "A second 11th Independent Mixed Brigade, raised in Zhejiang in January 1939, became the 60th Division and is a different unit.",
+  "The move from Chengde is dated 12 July by estimate; the Nankou attack began on 8 August [[en:Operation Chahar]]."
+ ]
+}

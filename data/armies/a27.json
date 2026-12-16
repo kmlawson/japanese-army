@@ -1,0 +1,82 @@
+{
+ "id": "a27",
+ "name": "27th Army",
+ "ja": "第27軍",
+ "callsign": "北部 Hokubu (Northern)",
+ "level": "army",
+ "theatre": "NOR",
+ "hq": "Etorofu (Iturup)",
+ "periods": [
+  {
+   "from": "1944-03-16",
+   "to": "1945-02-01"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1944-03-16",
+   "army": "aa5"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Terakura Shozo",
+   "ja": "寺倉正三",
+   "from": "1944-03-10"
+  }
+ ],
+ "tag": "Kuril garrison for an attack that never came",
+ "summary": "Set up with the 5th Area Army after the loss of Attu to command the Kuril Islands. It held two divisions and several brigades along the chain, but the American offensive came through the Pacific instead. The army was abolished in February 1945 and its units went directly under the 5th Area Army. Its staff became the core of a new headquarters at Sendai.",
+ "story": [
+  {
+   "date": "1944-02-18",
+   "title": "Headquarters ordered",
+   "text": "The order also turns the Northern Army in Sapporo into the 5th Area Army. The Kuril buildup had begun after the Kiska garrison reached Etorofu on 31 July and 1 August 1943 and IGHQ 'commenced to strengthen the defenses of the Kuril Islands in earnest' [[bk:hayashi-kogun:57]]."
+  },
+  {
+   "date": "1944-03-16",
+   "title": "Takes over the Kurils",
+   "text": "The 42nd Division is assigned for the central islands and the 91st Division, formed in April, for the north. Hayashi describes the army, under Terakura Shozo, as built around the 42nd and 91st Divisions, within Higuchi's area army [[bk:hayashi-kogun:113]]. Dunnigan puts the Kuril garrison at 41,000 men and 500 aircraft by summer 1944 [[bk:dunnigan-encyc (entries Aleutian Islands Campaign; Kurile Islands)]]."
+  },
+  {
+   "date": "1945-01-22",
+   "title": "Order of battle dissolved",
+   "text": "The threat has shifted to the main islands. The units pass to the 5th Area Army."
+  },
+  {
+   "date": "1945-02-01",
+   "title": "Abolished",
+   "text": "The staff moves to Sendai and forms the 11th Area Army headquarters. Hayashi: the 27th Army headquarters was deactivated when the 11th Area Army was organised [[bk:hayashi-kogun:163]]."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1945-01",
+   "title": "Final order of battle",
+   "items": [
+    "42nd Division",
+    "91st Division",
+    "3rd and 4th Amphibious Brigades",
+    "43rd Independent Mixed Brigade",
+    "69th Independent Mixed Brigade",
+    "1st Kuril Group"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第27軍 (日本軍)",
+  "en:Twenty-Seventh Army (Japan)",
+  "ja:第42師団 (日本軍)",
+  "ja:第91師団 (日本軍)",
+  "bk:hayashi-kogun:57",
+  "bk:hayashi-kogun:113",
+  "bk:hayashi-kogun:163",
+  "bk:hayashi-kogun:188",
+  "bk:dunnigan-encyc (entries Aleutian Islands Campaign; Kurile Islands)"
+ ],
+ "uncertain": [
+  "English calls the amphibious brigades marine battalions.",
+  "Hayashi's text puts the renaming of the Northern Army as the 5th Area Army and the assignment of the 27th Army to the Kurils on 16 March, but prints the year as 1945 [[bk:hayashi-kogun:113]]; his own chronology places both orders of battle in March 1944 [[bk:hayashi-kogun:188]], which fits the 16 March 1944 start here, so 1945 looks like a misprint."
+ ]
+}

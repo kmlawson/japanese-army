@@ -1,0 +1,97 @@
+{
+ "id": "d52",
+ "name": "52nd Division",
+ "ja": "第52師団",
+ "callsign": "柏 Kashiwa (Oak)",
+ "kind": "division",
+ "cohort": "new39",
+ "home": "Kanazawa",
+ "raised": "1940-07-10",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered at Truk, 2 September 1945",
+ "tag": "Bypassed garrison of Truk",
+ "stays": [
+  {
+   "from": "1940-07-10",
+   "th": "JPN",
+   "army": "district",
+   "place": "Kanazawa",
+   "note": "Raised to replace the 9th Division, posted permanently to Manchuria."
+  },
+  {
+   "from": "1944-01",
+   "th": "CPA",
+   "army": "a31",
+   "place": "Truk (Chuuk), Caroline Islands",
+   "note": "Reorganised for island defence. 31st Army, its parent, was formed on 18 February. Dunnigan says the division moved to the Carolines in November 1943 and stayed there to the end, bypassed by US forces [[bk:dunnigan-encyc:330]]."
+  }
+ ],
+ "regiments": [
+  "69th Infantry (Toyama)",
+  "107th Infantry (Kanazawa)",
+  "150th Infantry (Matsumoto)"
+ ],
+ "regimentNote": "The 107th Infantry went ahead in 1943 as the Ko Detachment, intended for counter-landings, and later held Ponape.",
+ "commanders": [
+  {
+   "name": "Kusaba Tatsumi",
+   "ja": "草場辰巳",
+   "from": "1940-10-01"
+  },
+  {
+   "name": "Mugikura Shunzaburo",
+   "ja": "麦倉俊三郎",
+   "from": "1941-11-06"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "Formed at Kanazawa as a home division, the 52nd was sent to the naval base at Truk in January 1944. American carriers wrecked the base but no landing followed, and the division spent the rest of the war growing food.",
+ "story": [
+  {
+   "date": "1943-11",
+   "title": "Too late for Tarawa",
+   "text": "The detachment built on the 107th Infantry was sent out by warship to counter-land in the Gilberts, but the garrison fell first."
+  },
+  {
+   "date": "1944-02-17",
+   "title": "Carrier raid on Truk",
+   "text": "American carrier aircraft devastated the anchorage. The island was then bypassed."
+  },
+  {
+   "date": "1944-08",
+   "title": "Core of a rebuilt army",
+   "text": "With 31st Army headquarters destroyed in the Marianas, Mugikura took over its command from Truk."
+  },
+  {
+   "date": "1945-09-02",
+   "title": "Surrender",
+   "text": "Mugikura signed the surrender. Many men had suffered from malnutrition."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:52nd Division (Imperial Japanese Army)",
+  "ja:第52師団 (日本軍)",
+  "ja:海上機動旅団",
+  "ja:第31軍 (日本軍)",
+  "bk:ness-1:38",
+  "bk:ness-1:50",
+  "bk:dunnigan-encyc:330"
+ ],
+ "uncertain": [
+  "The army-level command between arrival in January and 18 February 1944 is not stated; the stay is shown under 31st Army throughout.",
+  "The date of the Truk raid is from general knowledge.",
+  "EN says the division was renamed a \"mobilization district\" in 1941; JA shows this was its administrative district, not the division.",
+  "Ness says the 52nd and 53rd stayed depot divisions until they were told to activate in August 1943, and his table gives 10 August 1943 [[bk:ness-1:38; bk:ness-1:50]]. JA and EN date the raising to 10 July 1940 [[ja:第52師団 (日本軍)]]. The two accounts disagree on whether a field division existed before 1943; JA is used, and the commander list from October 1940 supports it.",
+  "Weak from March 1944: Truk's isolation after the February 1944 raids is general knowledge (this page's summary says the division grew food); not checked in the cache.",
+  "Move to the Carolines: Dunnigan says November 1943 [[bk:dunnigan-encyc:330]]; JA and EN date arrival at Truk to January 1944. The earlier date may reflect the Ko Detachment (107th Infantry), which went ahead in 1943. Not changed."
+ ],
+ "weak": [
+  [
+   "1944-03",
+   "1945-08",
+   "Truk bypassed after the February 1944 carrier raids; the garrison lived on its own gardens for the rest of the war, with many men malnourished [[ja:第52師団 (日本軍)]] Dunnigan also says the division was bypassed by US forces [[bk:dunnigan-encyc:330]]"
+  ]
+ ]
+}

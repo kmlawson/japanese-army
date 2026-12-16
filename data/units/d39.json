@@ -1,0 +1,154 @@
+{
+ "id": "d39",
+ "name": "39th Division",
+ "ja": "第39師団",
+ "callsign": "藤 Fuji (Wisteria)",
+ "kind": "division",
+ "cohort": "new39",
+ "home": "Hiroshima",
+ "raised": "1939-06-30",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered to Soviet forces at Siping, Manchuria, August 1945",
+ "tag": "Five years on the Yichang front, then sent to Manchuria",
+ "stays": [
+  {
+   "from": "1939-06-30",
+   "th": "JPN",
+   "army": "district",
+   "place": "Hiroshima",
+   "note": "Raised with regiments from Hiroshima, Hamada and Yamaguchi."
+  },
+  {
+   "from": "1939-10-31",
+   "th": "CCH",
+   "army": "a11",
+   "place": "Hankou",
+   "note": "Took over the Hankou security zone from the 34th Division [[ja:第34師団 (日本軍)]]. Peattie also has the 39th and 40th coming under 11th Army only in October 1939 [[bk:peattie-battle:219]]."
+  },
+  {
+   "from": "1940-06",
+   "th": "CCH",
+   "army": "a11",
+   "place": "Jingmen",
+   "note": "Fought at Zaoyang-Yichang in May-June 1940, then long garrison duty on the Han-Yi road facing the Chinese lines near Yichang. The Yichang operation opened on 1 May with the 39th advancing north from Suixian toward the Bai River; the Chinese general Zhang Zizhong was killed in fighting against it, and the division crossed the Han again on the night of 31 May [[bk:peattie-battle:222; bk:peattie-battle:223]]; van de Ven dates Zhang's death to 16 May [[bk:vandeven-war:130]]. Chinese accounts: the division crossed the Han river at Yicheng on the night of 31 May 1940 with the 3rd Division, taking Xiangyang next day [[bk:hsu-chang:338]]. In January–February 1941 the whole division formed the Muragami Force in the southern Henan battle [[bk:hsu-chang:340;bk:hsu-chang:344]]. In May 1943 its main strength crossed the Yangtze at Honghuadao north of Yidu in the push towards Dongting Lake and the Yangtze gorges, and on 5 November 1943 it crossed the Songzi river in the Changde battle, west of Jingzhou [[bk:hsu-chang:393;bk:hsu-chang:412;bk:hsu-chang:414]]."
+  },
+  {
+   "from": "1944-07",
+   "th": "CCH",
+   "army": "a34",
+   "place": "Jingmen and western Hubei",
+   "note": "Held western Hubei under the new 34th Army; attacked north to Xiangyang in March 1945. Hayashi says the 34th Army, with the 39th Division as its core, was one of the armies of the Sixth Area Army organised on 23 August 1944 [[bk:hayashi-kogun:90]]. In the Laohekou offensive of 11 March 1945 the 39th was lent to 12th Army; Laohekou was fully occupied on 8 April [[bk:hayashi-kogun:147]]. In March 1945, as the Chinese accounts have it, the 39th, led by its commander Sasaki Shinnosuke, formed the main force of the northward thrust from Jingmen with parts of the 5th and 11th Independent Infantry Brigades [[bk:hsu-chang:452;bk:hsu-chang:454]]."
+  },
+  {
+   "from": "1945-07",
+   "dep": "1945-05-30",
+   "th": "MAN",
+   "army": "a30",
+   "place": "Siping, southern Manchuria",
+   "note": "Ordered to the Kwantung Army on 30 May; built defences and saw no combat with the Soviets."
+  }
+ ],
+ "regiments": [
+  "231st Infantry (Hiroshima)",
+  "232nd Infantry (Hamada)",
+  "233rd Infantry (Yamaguchi)"
+ ],
+ "regimentNote": "The reconnaissance regiment and other small units stayed in China in 1945 and went into the new 132nd Division.",
+ "commanders": [
+  {
+   "name": "Murakami Keisaku",
+   "ja": "村上啓作",
+   "from": "1939-10-02"
+  },
+  {
+   "name": "Sumita Raishiro",
+   "ja": "澄田𧶛四郎",
+   "from": "1941-09-03"
+  },
+  {
+   "name": "Sassa Shinnosuke",
+   "ja": "佐々真之助",
+   "from": "1944-11-22"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The 39th was a Hubei division for almost its whole life, fighting in the 1940 Yichang offensive and then holding that front for years. In 1945 it was sent first toward Shanghai and then to Manchuria, where it met the surrender without a battle.",
+ "story": [
+  {
+   "date": "1940-05-21",
+   "title": "Disaster on the Tangbai River",
+   "text": "The 233rd Infantry misjudged a night crossing and was caught in the open, losing more than 300 men including its commander."
+  },
+  {
+   "date": "1940-11-24",
+   "title": "Han River operation",
+   "text": "The division advanced on the west bank of the Han with the 17th Division while the 3rd and 4th went up the east bank; the Chinese withdrew and the operation ended on 2 December, with 132 Japanese killed in all [[bk:peattie-battle:224; bk:peattie-battle:225]]."
+  },
+  {
+   "date": "1941-10",
+   "title": "Relief of Yichang",
+   "text": "While other divisions were at Changsha, fifteen Chinese divisions attacked the 13th Division in Yichang on 10 October, so hard pressed that its staff prepared to burn the colours. The 39th, itself under heavy attack, sent reinforcements and the two together held the city; the area was cleared by 26 October [[bk:peattie-battle:227]]."
+  },
+  {
+   "date": "1945-03-21",
+   "title": "Drive on Xiangyang",
+   "text": "Marching north from Jingmen in support of the Laohekou offensive, the division fought its way to Xiangyang and Fancheng. Peattie's chronology has Chinese forces reoccupying Xiangyang on 16 April [[bk:peattie-battle:25]]. Hayashi says the Laohekou operation opened on 11 March 1945 with 12th Army plus the 39th Division from 34th Army [[bk:hayashi-kogun:147]]."
+  },
+  {
+   "date": "1945-05-30",
+   "title": "Ordered to Manchuria",
+   "text": "A move toward Shanghai was overtaken by a transfer to the Kwantung Army to meet a possible Soviet attack."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:39th Division (Imperial Japanese Army)",
+  "ja:第39師団 (日本軍)",
+  "en:Battle of Zaoyang–Yichang",
+  "en:Battle of Changsha (1941)",
+  "ja:第30軍 (日本軍)",
+  "ja:第34師団 (日本軍)",
+  "https://www.jacar.go.jp/glossary/term/0100-0040-0070-0010-0010-0020-0070-0010.html",
+  "bk:peattie-battle:219",
+  "bk:peattie-battle:222",
+  "bk:peattie-battle:223",
+  "bk:peattie-battle:224",
+  "bk:peattie-battle:225",
+  "bk:peattie-battle:226",
+  "bk:peattie-battle:227",
+  "bk:peattie-battle:13",
+  "bk:peattie-battle:25",
+  "bk:vandeven-war:130",
+  "bk:ness-1:276",
+  "bk:hayashi-kogun:90",
+  "bk:hayashi-kogun:147",
+  "bk:dunnigan-encyc:330",
+  "bk:hsu-chang:338",
+  "bk:hsu-chang:340",
+  "bk:hsu-chang:344",
+  "bk:hsu-chang:393",
+  "bk:hsu-chang:412",
+  "bk:hsu-chang:414",
+  "bk:hsu-chang:452",
+  "bk:hsu-chang:454"
+ ],
+ "uncertain": [
+  "Arrival in Manchuria: EN says 30 July 1945, but JA gives that as the date of assignment to the new 30th Army, so the division may have arrived earlier in the summer.",
+  "Both pages mention Changsha operations, but the cached battle page shows the division holding western Hubei in autumn 1941.",
+  "No source names the garrison town on the Han-Yi road; Jingmen is chosen as a point between Hankou and Yichang (the 1944 stay also uses it). The June 1940 date is the end of the Zaoyang-Yichang battle.",
+  "Peattie places the 39th at Suixian on 1 May 1940 and again at the start of the Han River operation in November 1940 west of the river [[bk:peattie-battle:222; bk:peattie-battle:225]], and says in May 1941 it moved to the north of Jingmen and 'returned to base' on 15 May [[bk:peattie-battle:226]]. Suixian is not in the map's gazetteer, so the Jingmen/Hankou stays are kept.",
+  "Yichang fell on 12 June 1940 in Peattie's essay and van de Ven [[bk:peattie-battle:223]]; [[bk:vandeven-war:130]]; Peattie's chronology says 3 June [[bk:peattie-battle:13]].",
+  "Peattie says a battalion of the 39th was loaned to the 40th Division for the Yunan operation of January 1941 [[bk:peattie-battle:225]].",
+  "Ness has three batteries sent to Indochina in October 1943 and the battalion headquarters returned to Japan, cutting the artillery from 1,688 men to 932 [[bk:ness-1:276]].",
+  "Dunnigan says the 39th was sent to central China in 1937, took a leading part in the massacre of civilians around Changsha, and stayed in central China to the end of the war [[bk:dunnigan-encyc:330]]. This conflicts with the 1939 raising and the 1945 Manchuria stay here (JA, EN); a 1937 date cannot be right for a division raised in June 1939, and Peattie places the 39th at Yichang rather than Changsha [[bk:peattie-battle:227]]. Not used.",
+  "The Chinese official history names the commander of the 39th Division in March 1945 as 'Sinnosuke Sasoki' [[bk:hsu-chang:454]], matching Sassa Shinnosuke on our list from November 1944 (spelling differs)."
+ ],
+ "weak": [
+  [
+   "1945-08-09",
+   "",
+   "Not engaged against the Soviets; disarmed at Siping about 20 August and sent to camps in Kazakhstan and Buryatia via Heihe. Its real strength is not known"
+  ]
+ ]
+}

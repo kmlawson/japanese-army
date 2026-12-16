@@ -1,0 +1,133 @@
+{
+ "id": "aa8",
+ "name": "8th Area Army",
+ "ja": "第8方面軍",
+ "callsign": "剛 Go (Strength)",
+ "level": "area",
+ "theatre": "NGS",
+ "hq": "Rabaul",
+ "periods": [
+  {
+   "from": "1942-11-16",
+   "to": "1945-09"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1942-11-16",
+   "army": "ihq"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Imamura Hitoshi",
+   "ja": "今村均",
+   "from": "1942-11-09"
+  }
+ ],
+ "tag": "Fortress Rabaul, bypassed and intact",
+ "summary": "Created to run the Solomons and New Guinea as two fronts, with the 17th and 18th Armies. Imamura arrived as both Guadalcanal and Buna were failing and oversaw the evacuation of the first. Through 1943 the Allies closed in on Rabaul and then passed it by. He turned the garrison to tunnelling and farming, and it still numbered 92,784 at the end of 1945; the source does not say whether navy personnel are included.",
+ "story": [
+  {
+   "date": "1942-11-26",
+   "title": "Imamura takes command at Rabaul",
+   "text": "He plans to retake Guadalcanal, but the Allied attack on Buna forces him to divide his effort. Morton gives the sequence: the IGHQ order of 18 November, Imamura reaching Rabaul on 22 November just before Adachi of the 18th Army, and the new command, with the Southeast Area Fleet beside it, taking effect on 26 November. Tokyo gave Imamura three divisions and as many brigades [[bk:morton-strategy:365]]. Kogun dates the order of battle 16 November [[bk:hayashi-kogun:61]]."
+  },
+  {
+   "date": "1942-12-23",
+   "title": "Divisions assigned",
+   "text": "IGHQ placed the 41st Division from China and the 20th from Korea in the order of battle, the 6th Division under the 17th Army and the 51st under the 18th Army [[bk:hayashi-kogun:61]]."
+  },
+  {
+   "date": "1943-01-03",
+   "title": "Guadalcanal to be evacuated",
+   "text": "Tokyo's decision reaches Rabaul. Army and navy staffs draw up the plan within a week."
+  },
+  {
+   "date": "1943-02-07",
+   "title": "Evacuation completed",
+   "text": "The last of 10,652 men are brought off."
+  },
+  {
+   "date": "1943-03-03",
+   "title": "Convoy to Lae destroyed",
+   "text": "The loss of the 51st Division's transports in the Bismarck Sea ends large shipments to the New Guinea front."
+  },
+  {
+   "date": "1943-12-26",
+   "title": "Landing at Cape Gloucester",
+   "text": "The 17th Division is defeated in western New Britain and allowed to fall back towards Rabaul in January."
+  },
+  {
+   "date": "1944-02-29",
+   "title": "Admiralty Islands lost",
+   "text": "The capture of Los Negros and Manus completes the isolation of Rabaul."
+  },
+  {
+   "date": "1944-03-14",
+   "title": "Told to hold Rabaul",
+   "text": "Tokyo orders Imamura to hold as long as possible and tie down Allied forces. The 18th Army passes out of his command at about this time. Kogun gives the date as 14 March 1944, when IGHQ gave the 18th Army and the 4th Air Army to the 2nd Area Army because Rabaul could no longer control the fighting in New Guinea [[bk:hayashi-kogun:102]]."
+  },
+  {
+   "date": "1945-09",
+   "title": "Surrender",
+   "text": "Imamura surrenders a garrison that has dug over 100 km of tunnels and grown much of its own food."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1942-11",
+   "title": "At activation",
+   "items": [
+    "17th Army (Solomons)",
+    "18th Army (New Guinea)",
+    "6th Division (on the way)"
+   ]
+  },
+  {
+   "date": "1943-12",
+   "title": "New Britain and the Solomons",
+   "items": [
+    "17th Army: 6th Division",
+    "18th Army: 20th, 41st and 51st Divisions",
+    "17th Division",
+    "38th Division",
+    "65th Brigade"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "17th Army (Bougainville)",
+    "17th Division",
+    "38th Division",
+    "65th Brigade",
+    "39th and 40th Independent Mixed Brigades"
+   ]
+  }
+ ],
+ "strengthNote": "The Japanese page gives a total strength of 92,784 at 31 December 1945.",
+ "sources": [
+  "ja:第8方面軍 (日本軍)",
+  "en:Eighth Area Army",
+  "en:Guadalcanal campaign",
+  "en:Operation Ke",
+  "en:Battle of the Bismarck Sea",
+  "en:New Britain campaign",
+  "en:Admiralty Islands campaign",
+  "bk:morton-strategy:365",
+  "bk:morton-strategy:552",
+  "bk:hayashi-kogun:61",
+  "bk:hayashi-kogun:102",
+  "bk:hayashi-kogun:225",
+  "bk:dunnigan-encyc:279"
+ ],
+ "uncertain": [
+  "English places the area army under the Southern Expeditionary Army Group; Japanese says Imperial General Headquarters.",
+  "It is not stated whether the 92,784 figure includes navy personnel.",
+  "The December 1943 snapshot rests partly on general knowledge.",
+  "Imamura's dates: Morton has him formally in command of the 8th Area Army on 26 November 1942 [[bk:morton-strategy:365]] and his own digest November 1942 [[bk:hayashi-kogun:225]]; Dunnigan's entry places his promotion to command in the south-east Pacific in 'early 1943' [[bk:dunnigan-encyc:279]]. Contradictory evidence; 1942 kept.",
+  "October 1943 deployment per Morton: the 18th Army held the 20th, 41st and 51st Divisions, the 17th Army only the 6th Division on Bougainville plus the 4th South Seas Garrison Unit, and the New Britain, New Ireland and Admiralty forces answered directly to the 8th Area Army, with the largest concentration on New Britain [[bk:morton-strategy:552]]. Consistent with the December 1943 snapshot."
+ ]
+}

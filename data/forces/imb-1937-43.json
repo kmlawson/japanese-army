@@ -1,0 +1,1314 @@
+{
+ "group": "Independent mixed brigades, 1937-39 and 1940-43",
+ "forces": [
+  {
+   "id": "f-imb2",
+   "name": "2nd Independent Mixed Brigade",
+   "ja": "独立混成第2旅団",
+   "sh": "2B",
+   "kind": "imb",
+   "army": "mongolia",
+   "rows": [
+    [
+     "1938-02",
+     "Zhangjiakou",
+     114.88,
+     40.81,
+     "Activated (organized late 1937); served with the Mongolia Garrison Army"
+    ],
+    [
+     "1945-08",
+     "Zhangjiakou",
+     114.88,
+     40.81,
+     "Still with the Mongolia Garrison Army at the surrender (given a mortar battalion, Mar 1945)"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Held the Chahar-Suiyuan front for the whole war.",
+   "src": [
+    "bk:ness-1:196",
+    "bk:ness-1:197",
+    "bk:ness-1:198",
+    "ja:駐蒙軍",
+    "ja:北支那方面軍",
+    "bk:rottman-usmc:357"
+   ],
+   "uncertain": [
+    "Brigade headquarters town is not named in the sources; Zhangjiakou (Mongolia Garrison Army headquarters) is used as the point [[ja:駐蒙軍]].",
+    "Name clash: Rottman lists a \"2d Mixed Brigade\" (with the 313th Independent Infantry Battalion, about 5,200 men) as part of the 109th Division on Iwo Jima [[bk:rottman-usmc:357]]. That is the separate 2nd Mixed Brigade raised for the Ogasawara group in 1944, not this Mongolia Garrison Army brigade, which stayed at Zhangjiakou."
+   ]
+  },
+  {
+   "id": "f-imb3",
+   "name": "3rd Independent Mixed Brigade",
+   "ja": "独立混成第3旅団",
+   "sh": "3B",
+   "kind": "imb",
+   "army": "a1",
+   "rows": [
+    [
+     "1938-02",
+     "Taiyuan",
+     112.55,
+     37.87,
+     "Activated (organized late 1937); Shanxi garrison under the 1st Army"
+    ],
+    [
+     "~1943-05",
+     "Taiyuan",
+     112.55,
+     37.87,
+     "Given a 70-truck motor transport company, in remote Shanxi"
+    ],
+    [
+     "1945-08",
+     "Taiyuan",
+     112.55,
+     37.87,
+     "Still in Shanxi under 1st Army (given a mortar battalion, Mar 1945)"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Stayed in Shanxi, the only IMB there to get its own truck company.",
+   "src": [
+    "bk:ness-1:196",
+    "bk:ness-1:197",
+    "bk:ness-1:198",
+    "ja:第1軍 (日本軍)",
+    "ja:北支那方面軍"
+   ],
+   "uncertain": [
+    "Ness says only 'remote Shansi province'; the HQ town is estimated as Taiyuan. 1st Army listed it in 1939, 1941 and 1945 [[ja:第1軍 (日本軍)]]."
+   ]
+  },
+  {
+   "id": "f-imb4",
+   "name": "4th Independent Mixed Brigade",
+   "ja": "独立混成第4旅団",
+   "sh": "4B",
+   "kind": "imb",
+   "army": "a1",
+   "rows": [
+    [
+     "1938-02",
+     "Taiyuan",
+     112.55,
+     37.87,
+     "Activated (organized late 1937); Shanxi garrison under the 1st Army"
+    ],
+    [
+     "1943-05-01",
+     "Taiyuan",
+     112.55,
+     37.87,
+     "Expanded with part of the 6th IMB into the 62nd Division"
+    ]
+   ],
+   "end": "1943-05-01",
+   "fate": "converted",
+   "into": "d62",
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Became the core of the 62nd Security Division.",
+   "src": [
+    "bk:ness-1:197",
+    "bk:ness-1:199",
+    "bk:ness-1:127",
+    "ja:第62師団 (日本軍)",
+    "ja:第1軍 (日本軍)",
+    "bk:dunnigan-encyc",
+    "bk:hayashi-kogun:30",
+    "bk:hayashi-kogun:140"
+   ],
+   "uncertain": [
+    "Station before 1943 inferred from the 1st Army order of battle; exact HQ town not given.",
+    "Dunnigan says the 62nd Division was formed from the 4th IMB in China in June 1943 and went to Okinawa in mid-1944, where it was destroyed in spring 1945 (entry Japanese Army, Notable Divisions in [[bk:dunnigan-encyc]]); this page dates the conversion 1 May 1943. The month differs.",
+    "Hayashi quotes the US Army Okinawa history that the 62nd Division was formed from the 63rd and 64th Brigades, each of four independent infantry battalions that had fought in China since 1938, and reached about 14,000 men by April 1945 [[bk:hayashi-kogun:213]]. This fits the 4th IMB being reorganised into those two brigades; neither book spells out the step.",
+    "Hayashi's Table 3 of the Southern Army order of battle in November 1941 lists a \"4th Independent Mixed Brigade\" among units attached directly to the army [[bk:hayashi-kogun:30]]. That conflicts with a Shanxi station at Taiyuan and may be a different formation or a table error; not resolved."
+   ]
+  },
+  {
+   "id": "f-imb5",
+   "name": "5th Independent Mixed Brigade",
+   "ja": "独立混成第5旅団",
+   "sh": "5B",
+   "kind": "imb",
+   "army": "a12",
+   "rows": [
+    [
+     "1938-02",
+     "Shandong",
+     117.8,
+     36.3,
+     "Activated (organized late 1937); garrison duty in North China"
+    ],
+    [
+     "~1939-12",
+     "Shandong",
+     117.8,
+     36.3,
+     "Under the 12th Army, Shandong (1939-41)"
+    ],
+    [
+     "1945-03",
+     "Qingdao",
+     120.38,
+     36.07,
+     "Assigned to the new 43rd Army, centered on Qingdao"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Garrisoned Shandong; in 1945 it joined the 43rd Army.",
+   "src": [
+    "bk:ness-1:196",
+    "bk:ness-1:197",
+    "bk:ness-1:198",
+    "ja:北支那方面軍",
+    "ja:第43軍 (日本軍)",
+    "en:Independent Mixed Brigades"
+   ],
+   "uncertain": [
+    "Early stations are regional only. The 43rd Army was formed 10 Mar 1945 around Qingdao and listed the 5th IMB at the end [[ja:第43軍 (日本軍)]]."
+   ]
+  },
+  {
+   "id": "f-imb6",
+   "name": "6th Independent Mixed Brigade",
+   "ja": "独立混成第6旅団",
+   "sh": "6B",
+   "kind": "imb",
+   "army": "a12",
+   "rows": [
+    [
+     "~1939-03",
+     "Taiyuan",
+     112.55,
+     37.87,
+     "Activated in early 1939 for garrison duty in China"
+    ],
+    [
+     "1943-05-01",
+     "Taiyuan",
+     112.55,
+     37.87,
+     "Split: part joined the 4th IMB to form the 62nd Division, part the 15th IMB for the 63rd"
+    ]
+   ],
+   "end": "1943-05-01",
+   "fate": "merged",
+   "into": "d62",
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Broken up in May 1943 to help form two security divisions.",
+   "src": [
+    "bk:ness-1:197",
+    "ja:第62師団 (日本軍)",
+    "ja:第63師団 (日本軍)",
+    "en:Independent Mixed Brigades"
+   ],
+   "uncertain": [
+    "Ness gives no fate. JA says part went to the 62nd and part to the 63rd Division; 'into' names only d62 [[ja:第62師団 (日本軍)]] [[ja:第63師団 (日本軍)]].",
+    "JA lists it under the 12th Army, EN puts it at Taiyuan; Taiyuan used [[ja:第12軍 (日本軍)]]."
+   ]
+  },
+  {
+   "id": "f-imb7",
+   "name": "7th Independent Mixed Brigade",
+   "ja": "独立混成第7旅団",
+   "sh": "7B",
+   "kind": "imb",
+   "army": "nca",
+   "rows": [
+    [
+     "~1939-03",
+     "North China",
+     115.5,
+     38.5,
+     "Activated in early 1939; North China Area Army reserve"
+    ],
+    [
+     "1944-07-10",
+     "Southern Henan",
+     114.0,
+     33.0,
+     "Became the 115th Division after the Henan campaign"
+    ]
+   ],
+   "end": "1944-07-10",
+   "fate": "converted",
+   "into": "d115",
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Was a mobile reserve until it became the 115th Division.",
+   "src": [
+    "bk:ness-1:197",
+    "bk:ness-1:167",
+    "ja:北支那方面軍",
+    "ja:第115師団 (日本軍)"
+   ],
+   "uncertain": [
+    "JA lists it under Area Army control; EN puts it under the 12th Army in 1941. Henan station before 1944 is not dated."
+   ]
+  },
+  {
+   "id": "f-imb8",
+   "name": "8th Independent Mixed Brigade",
+   "ja": "独立混成第8旅団",
+   "sh": "8B",
+   "kind": "imb",
+   "army": "nca",
+   "rows": [
+    [
+     "~1939-03",
+     "North China",
+     115.5,
+     38.5,
+     "Activated in early 1939; North China Area Army reserve"
+    ],
+    [
+     "1943-05-01",
+     "North China",
+     115.5,
+     38.5,
+     "Given a 384-man transport unit (340 men, 244 horses) to make it more mobile"
+    ],
+    [
+     "1945-03",
+     "Chengde",
+     117.94,
+     40.97,
+     "Under Area Army control; given an artillery battalion in March 1945"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Made the most mobile of the China IMBs by a transport unit in 1943.",
+   "src": [
+    "bk:ness-1:197",
+    "bk:ness-1:198",
+    "ja:北支那方面軍",
+    "en:Independent Mixed Brigades"
+   ],
+   "uncertain": [
+    "Chengde comes from the EN table only (1945); the earlier station is regional [[en:Independent Mixed Brigades]]."
+   ]
+  },
+  {
+   "id": "f-imb9",
+   "name": "9th Independent Mixed Brigade",
+   "ja": "独立混成第9旅団",
+   "sh": "9B",
+   "kind": "imb",
+   "army": "a1",
+   "rows": [
+    [
+     "~1939-03",
+     "Shanxi",
+     112.3,
+     37.4,
+     "Activated in early 1939; under the 1st Army, Shanxi"
+    ],
+    [
+     "1945-03",
+     "Shandong",
+     117.8,
+     36.3,
+     "Under the 43rd Army, Shandong; given an artillery battalion"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Served in Shanxi, then Shandong in 1945.",
+   "src": [
+    "bk:ness-1:197",
+    "bk:ness-1:198",
+    "ja:第1軍 (日本軍)",
+    "ja:第43軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Move from Shanxi to Shandong not dated; the 1st Army listed it in 1939 and 1941 and the 43rd Army in 1945."
+   ]
+  },
+  {
+   "id": "f-imb10",
+   "name": "10th Independent Mixed Brigade",
+   "ja": "独立混成第10旅団",
+   "sh": "10B",
+   "kind": "imb",
+   "army": "a12",
+   "rows": [
+    [
+     "~1939-03",
+     "Jinan",
+     117.0,
+     36.67,
+     "Activated in early 1939; guarded the Jinan area under the 12th Army"
+    ],
+    [
+     "1942-02-02",
+     "Jinan",
+     117.0,
+     36.67,
+     "Expanded into the 59th Division"
+    ]
+   ],
+   "end": "1942-02-02",
+   "fate": "converted",
+   "into": "d59",
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Became the 59th Security Division.",
+   "src": [
+    "bk:ness-1:197",
+    "bk:ness-1:199",
+    "bk:ness-1:122",
+    "ja:第59師団 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness says 'before 1943'; JA gives 2 Feb 1942 [[ja:第59師団 (日本軍)]]."
+   ]
+  },
+  {
+   "id": "f-imb11b",
+   "name": "11th Independent Mixed Brigade (second formation)",
+   "ja": "独立混成第11旅団",
+   "sh": "11B",
+   "kind": "imb",
+   "army": "a13",
+   "rows": [
+    [
+     "~1939-03",
+     "Suzhou",
+     120.6,
+     31.3,
+     "Activated in early 1939 (second use of the number); guarded the Yangtze delta south of the river"
+    ],
+    [
+     "1942-02-02",
+     "Suzhou",
+     120.6,
+     31.3,
+     "Expanded into the 60th Division"
+    ]
+   ],
+   "end": "1942-02-02",
+   "fate": "converted",
+   "into": "d60",
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. The 1939 brigade, not the 1934 Jehol brigade of the same number. Became the 60th Security Division.",
+   "src": [
+    "bk:ness-1:197",
+    "bk:ness-1:199",
+    "bk:ness-1:122",
+    "ja:第60師団 (日本軍)",
+    "ja:第13軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Exact station in 1939-41 not given; Suzhou from the 60th Division's later zone. The 13th Army listed it in 1939 and 1941."
+   ]
+  },
+  {
+   "id": "f-imb12",
+   "name": "12th Independent Mixed Brigade",
+   "ja": "独立混成第12旅団",
+   "sh": "12B",
+   "kind": "imb",
+   "army": "a13",
+   "rows": [
+    [
+     "~1939-03",
+     "Yangzhou",
+     119.42,
+     32.39,
+     "Activated in early 1939; guarded the north bank of the lower Yangtze under the 13th Army"
+    ],
+    [
+     "1943-05-01",
+     "Yangzhou",
+     119.42,
+     32.39,
+     "Expanded into the 64th Division"
+    ]
+   ],
+   "end": "1943-05-01",
+   "fate": "converted",
+   "into": "d64",
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Became the 64th Security Division.",
+   "src": [
+    "bk:ness-1:197",
+    "bk:ness-1:199",
+    "bk:ness-1:127",
+    "ja:第64師団 (日本軍)",
+    "ja:第13軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Exact HQ town before 1943 not given; Yangzhou from the 64th Division's first station."
+   ]
+  },
+  {
+   "id": "f-imb13",
+   "name": "13th Independent Mixed Brigade",
+   "ja": "独立混成第13旅団",
+   "sh": "13B",
+   "kind": "imb",
+   "army": "a13",
+   "rows": [
+    [
+     "~1939-03",
+     "Hefei",
+     117.28,
+     31.86,
+     "Activated in early 1939; guarded Anhui under the 13th Army"
+    ],
+    [
+     "1943-05-01",
+     "Hefei",
+     117.28,
+     31.86,
+     "Expanded into the 65th Division"
+    ]
+   ],
+   "end": "1943-05-01",
+   "fate": "converted",
+   "into": "d65",
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Became the 65th Security Division.",
+   "src": [
+    "bk:ness-1:197",
+    "bk:ness-1:199",
+    "bk:ness-1:127",
+    "ja:第65師団 (日本軍)",
+    "ja:第13軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Exact HQ town before 1943 not given; Hefei (Luzhou) and Lu'an from the 65th Division's first station."
+   ]
+  },
+  {
+   "id": "f-imb14",
+   "name": "14th Independent Mixed Brigade",
+   "ja": "独立混成第14旅団",
+   "sh": "14B",
+   "kind": "imb",
+   "army": "a11",
+   "rows": [
+    [
+     "~1939-03",
+     "Jiujiang",
+     115.99,
+     29.71,
+     "Activated in early 1939; guarded the Jiujiang area under the 11th Army"
+    ],
+    [
+     "1942-02-02",
+     "Jiujiang",
+     115.99,
+     29.71,
+     "Expanded into the 68th Division"
+    ]
+   ],
+   "end": "1942-02-02",
+   "fate": "converted",
+   "into": "d68",
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Became the 68th Security Division.",
+   "src": [
+    "bk:ness-1:197",
+    "bk:ness-1:199",
+    "bk:ness-1:122",
+    "ja:第68師団 (日本軍)",
+    "ja:第11軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Exact HQ town before 1942 is taken from the 68th Division's station."
+   ]
+  },
+  {
+   "id": "f-imb15",
+   "name": "15th Independent Mixed Brigade",
+   "ja": "独立混成第15旅団",
+   "sh": "15B",
+   "kind": "imb",
+   "army": "nca",
+   "rows": [
+    [
+     "~1939-12",
+     "Beijing",
+     116.4,
+     39.9,
+     "Activated between mid-1939 and late 1940; North China Area Army reserve"
+    ],
+    [
+     "1943-05-01",
+     "Baoding",
+     115.47,
+     38.87,
+     "Expanded with part of the 6th IMB into the 63rd Division"
+    ]
+   ],
+   "end": "1943-05-01",
+   "fate": "converted",
+   "into": "d63",
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Became the 63rd Security Division.",
+   "src": [
+    "bk:ness-1:197",
+    "bk:ness-1:199",
+    "bk:ness-1:128",
+    "ja:第63師団 (日本軍)",
+    "ja:北支那方面軍"
+   ],
+   "uncertain": [
+    "Ness says June 1943, JA says May [[ja:第63師団 (日本軍)]]. Station before 1943 is estimated from the 63rd Division's zone."
+   ]
+  },
+  {
+   "id": "f-imb16",
+   "name": "16th Independent Mixed Brigade",
+   "ja": "独立混成第16旅団",
+   "sh": "16B",
+   "kind": "imb",
+   "army": "a1",
+   "rows": [
+    [
+     "~1940-07",
+     "Linfen",
+     111.52,
+     36.08,
+     "Activated, taking over the men and kit of the disbanded 108th Division; 1st Army, Shanxi"
+    ],
+    [
+     "1942-02-02",
+     "Linfen",
+     111.52,
+     36.08,
+     "Expanded into the 69th Division"
+    ]
+   ],
+   "end": "1942-02-02",
+   "fate": "converted",
+   "into": "d69",
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Became the 69th Security Division.",
+   "src": [
+    "bk:ness-1:197",
+    "bk:ness-1:199",
+    "bk:ness-1:122",
+    "ja:第69師団 (日本軍)",
+    "ja:第1軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Month of activation is a guess; Ness says between mid-1939 and late 1940, JA says 1940 [[ja:第69師団 (日本軍)]]."
+   ]
+  },
+  {
+   "id": "f-imb17",
+   "name": "17th Independent Mixed Brigade",
+   "ja": "独立混成第17旅団",
+   "sh": "17B",
+   "kind": "imb",
+   "army": "a13",
+   "rows": [
+    [
+     "~1939-12",
+     "Lower Yangtze",
+     119.6,
+     31.7,
+     "Activated between mid-1939 and late 1940; listed under the 13th Army"
+    ],
+    [
+     "1943-05",
+     "Yueyang",
+     113.1,
+     29.37,
+     "In west Hubei and Hunan under the 11th Army"
+    ],
+    [
+     "1943-07",
+     "Hubei",
+     113.6,
+     30.7,
+     "Handed its Yueyang zone to the 40th Division"
+    ],
+    [
+     "1945-03",
+     "Wuhan",
+     114.3,
+     30.58,
+     "Under 6th Area Army control; given an artillery battalion"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. The only first-generation IMB that kept its artillery and engineers after 1941.",
+   "src": [
+    "bk:ness-1:197",
+    "bk:ness-1:198",
+    "ja:第13軍 (日本軍)",
+    "ja:第40師団 (日本軍)",
+    "ja:第6方面軍 (日本軍)",
+    "en:Battle of West Hubei"
+   ],
+   "uncertain": [
+    "Stations after 1943 are estimates: JA only says 6th Area Army direct control in 1945 [[ja:第6方面軍 (日本軍)]]; Wuhan is a guess for the HQ.",
+    "13th Army listed it in 1939 and 1941; the brigade was in the 11th Army's area by May 1943 [[en:Battle of West Hubei]]."
+   ]
+  },
+  {
+   "id": "f-imb18",
+   "name": "18th Independent Mixed Brigade",
+   "ja": "独立混成第18旅団",
+   "sh": "18B",
+   "kind": "imb",
+   "army": "a11",
+   "rows": [
+    [
+     "~1940-07",
+     "Dangyang",
+     111.78,
+     30.82,
+     "Activated from the men of the disbanded 106th Division; 11th Army, west Hubei"
+    ],
+    [
+     "1942-02-02",
+     "Yingcheng",
+     113.57,
+     30.94,
+     "Expanded into the 58th Division"
+    ]
+   ],
+   "end": "1942-02-02",
+   "fate": "converted",
+   "into": "d58",
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Became the 58th Security Division.",
+   "src": [
+    "bk:ness-1:197",
+    "bk:ness-1:199",
+    "bk:ness-1:122",
+    "ja:第58師団 (日本軍)",
+    "ja:第11軍 (日本軍)",
+    "en:Independent Mixed Brigades"
+   ],
+   "uncertain": [
+    "Month of activation guessed; Dangyang (1940) is from the EN table; Yingcheng from the 58th Division's station [[ja:第58師団 (日本軍)]]."
+   ]
+  },
+  {
+   "id": "f-imb19",
+   "name": "19th Independent Mixed Brigade",
+   "ja": "独立混成第19旅団",
+   "sh": "19B",
+   "kind": "imb",
+   "army": "a23",
+   "rows": [
+    [
+     "~1940-01",
+     "Guangzhou",
+     113.26,
+     23.13,
+     "Activated between mid-1939 and late 1940; Guangdong garrison under the 23rd Army"
+    ],
+    [
+     "1945-04-12",
+     "Guangdong",
+     113.3,
+     23.2,
+     "Disbanded to help form the 129th and 130th Divisions"
+    ]
+   ],
+   "end": "1945-04-12",
+   "fate": "dissolved",
+   "into": "f-d129",
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Disbanded in 1945; its battalions went to the 129th and 130th Divisions.",
+   "src": [
+    "bk:ness-1:197",
+    "ja:第23軍 (日本軍)",
+    "ja:南支那方面軍",
+    "en:Independent Mixed Brigades"
+   ],
+   "uncertain": [
+    "Ness gives no fate. The late-divisions list says it was disbanded into the 129th and 130th Divisions on 12 Apr 1945; 'into' names f-d129 only (the other half went to f-d130) [[en:Independent Mixed Brigades]]."
+   ]
+  },
+  {
+   "id": "f-imb20",
+   "name": "20th Independent Mixed Brigade",
+   "ja": "独立混成第20旅団",
+   "sh": "20B",
+   "kind": "imb",
+   "army": "a13",
+   "rows": [
+    [
+     "~1939-12",
+     "Ningbo",
+     121.55,
+     29.87,
+     "Activated between mid-1939 and late 1940; 13th Army, Zhejiang coast"
+    ],
+    [
+     "1942-02-02",
+     "Ningbo",
+     121.55,
+     29.87,
+     "Joined the new 62nd Brigade to form the 70th Division"
+    ]
+   ],
+   "end": "1942-02-02",
+   "fate": "converted",
+   "into": "d70",
+   "note": "Five-battalion garrison brigade (about 4,900 men) for China. Became the 70th Security Division.",
+   "src": [
+    "bk:ness-1:197",
+    "bk:ness-1:199",
+    "bk:ness-1:122",
+    "ja:第70師団 (日本軍)",
+    "ja:第13軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Activation date only known as a range."
+   ]
+  },
+  {
+   "id": "f-hkdf",
+   "name": "Hong Kong Defense Force",
+   "ja": "香港防衛隊",
+   "sh": "HKD",
+   "kind": "garrison",
+   "army": "a23",
+   "rows": [
+    [
+     "1942-01-19",
+     "Hong Kong",
+     114.17,
+     22.3,
+     "Formed as the Hong Kong Defense Force (67th-69th Independent Infantry Bns) after the capture"
+    ],
+    [
+     "1945-08",
+     "Hong Kong",
+     114.17,
+     22.3,
+     "Still the garrison at the surrender"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "An IMB-equivalent garrison force for Hong Kong, unchanged to the end of the war.",
+   "src": [
+    "bk:ness-1:199",
+    "ja:第23軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Name in the sources is Hong Kong Defense Force (香港防衛隊), commanded by Okada Umekichi under the Hong Kong Government-General [[ja:第23軍 (日本軍)]]."
+   ]
+  },
+  {
+   "id": "f-imb22",
+   "name": "22nd Independent Mixed Brigade",
+   "ja": "独立混成第22旅団",
+   "sh": "22B",
+   "kind": "imb",
+   "army": "a11",
+   "rows": [
+    [
+     "1942-12",
+     "Hankou",
+     114.28,
+     30.6,
+     "Raised in China (Bns 66, 70, 71, 125-127) under the 11th Army"
+    ],
+    [
+     "1945-08",
+     "Hankou",
+     114.28,
+     30.6,
+     "Still with the 11th Army, 6th Area Army, at the surrender"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "The only new IMB raised in China between 1939 and 1944.",
+   "src": [
+    "bk:ness-1:199",
+    "bk:ness-1:197",
+    "ja:第11軍 (日本軍)",
+    "ja:第6方面軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness says only 'China'. JA lists it under the 11th Army at the end; Hankou is a guess for its headquarters. The EN table puts it at Guangzhou in 1941, which does not fit its 1942 raising [[en:Independent Mixed Brigades]]."
+   ]
+  },
+  {
+   "id": "f-imb23",
+   "name": "23rd Independent Mixed Brigade",
+   "ja": "独立混成第23旅団",
+   "sh": "23B",
+   "kind": "imb",
+   "army": "a23",
+   "rows": [
+    [
+     "1943-01",
+     "Taipei",
+     121.53,
+     25.05,
+     "Raised on Taiwan (Bns 128-130)"
+    ],
+    [
+     "1943-02-16",
+     "Leizhou Peninsula (east shore)",
+     110.5,
+     21.0,
+     "Landed on the east shore of the Leizhou Peninsula and entered Guangzhouwan on 21 February, per Hayashi [[bk:hayashi-kogun:87]]; date and brigade identity disputed (see uncertain)",
+     true
+    ],
+    [
+     "1945-08",
+     "Guangzhou",
+     113.26,
+     23.13,
+     "With the 23rd Army, South China, at the surrender"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "A brigade raised on Taiwan that ended the war in Guangdong.",
+   "src": [
+    "bk:ness-1:199",
+    "bk:ness-1:197",
+    "ja:第23軍 (日本軍)",
+    "en:Independent Mixed Brigades",
+    "bk:hayashi-kogun:87"
+   ],
+   "uncertain": [
+    "Ness says Taiwan; JA lists it under the 23rd Army (Guangdong) at the end. The date of the move and the HQ town are not given; Taipei and Guangzhou are guesses.",
+    "Hayashi says IGHQ had the China Expeditionary Army order the \"23d Mixed Brigade\" to land on the east shore of the Leizhou (Luichow) Peninsula on 16 February 1943 and enter the French leased territory of Guangzhouwan on the 21st [[bk:hayashi-kogun:87]]. Ness says this brigade was raised on Taiwan in January 1943 [[bk:ness-1:199]]. The two are hard to reconcile (raising in January, landing a month later), or the Hayashi brigade is an older formation of the same number. Not resolved; the Guangzhou end station is consistent with Guangdong service."
+   ]
+  },
+  {
+   "id": "f-imb24",
+   "name": "24th Independent Mixed Brigade",
+   "ja": "独立混成第24旅団",
+   "sh": "24B",
+   "kind": "imb",
+   "army": "burma",
+   "rows": [
+    [
+     "1943-11",
+     "Rangoon",
+     96.16,
+     16.8,
+     "Ordered formed in Burma (Bns 138-141); Burma Area Army reserve"
+    ],
+    [
+     "~1945-03",
+     "Moulmein",
+     97.63,
+     16.49,
+     "Withdrew toward Moulmein after Meiktila"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Burma Area Army's own brigade, never part of a division.",
+   "src": [
+    "bk:ness-1:200",
+    "bk:ness-1:201",
+    "ja:緬甸方面軍",
+    "ja:ビルマの戦い",
+    "en:Battle of Meiktila and Mandalay",
+    "bk:hayashi-kogun:93",
+    "bk:hayashi-kogun:99"
+   ],
+   "uncertain": [
+    "Ness gives only 'Burma'; the 1944-45 stations are guesses from the Burma Area Army order of battle. The EN table says Myitkyina 1944 [[en:Independent Mixed Brigades]].",
+    "Hayashi lists the 24th IMB with the 18th and 56th Divisions as units under the Burma Area Army itself, beside the 15th and 28th Armies, in the 1944 order of battle [[bk:hayashi-kogun:93]]. This supports \"Burma Area Army's own brigade\". He gives no stations."
+   ]
+  },
+  {
+   "id": "f-imb25",
+   "name": "25th Independent Mixed Brigade",
+   "ja": "独立混成第25旅団",
+   "sh": "25B",
+   "kind": "imb",
+   "army": "a25",
+   "rows": [
+    [
+     "1943-11",
+     "Sumatra",
+     101.0,
+     -0.5,
+     "Raised from Independent Garrison Unit 15 (Bns 142-145)"
+    ],
+    [
+     "1945-08",
+     "Sumatra",
+     101.0,
+     -0.5,
+     "Still under the 25th Army at the surrender"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Sumatra garrison brigade formed from a static garrison unit.",
+   "src": [
+    "bk:ness-1:200",
+    "bk:ness-1:201",
+    "ja:第25軍 (日本軍)",
+    "ja:第7方面軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Headquarters town not given; a central Sumatra point is used. Ness says Sumatra only."
+   ]
+  },
+  {
+   "id": "f-imb26",
+   "name": "26th Independent Mixed Brigade",
+   "ja": "独立混成第26旅団",
+   "sh": "26B",
+   "kind": "imb",
+   "army": "aa7",
+   "rows": [
+    [
+     "1943-11",
+     "Palembang",
+     104.75,
+     -2.98,
+     "Raised from the 45th and 59th LoC garrison units and the Sumatra garrison (Bns 146-149); south Sumatra"
+    ],
+    [
+     "1945-05",
+     "Singapore",
+     103.85,
+     1.29,
+     "Moved to Singapore under 7th Area Army control"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Sumatra brigade that ended the war at Singapore.",
+   "src": [
+    "bk:ness-1:200",
+    "bk:ness-1:201",
+    "ja:第7方面軍 (日本軍)",
+    "en:Independent Mixed Brigades"
+   ],
+   "uncertain": [
+    "Move date from the EN table (May 1945). Palembang is a guess for the Sumatra headquarters [[en:Independent Mixed Brigades]]."
+   ]
+  },
+  {
+   "id": "f-imb27",
+   "name": "27th Independent Mixed Brigade",
+   "ja": "独立混成第27旅団",
+   "sh": "27B",
+   "kind": "imb",
+   "army": "a16",
+   "rows": [
+    [
+     "1943-11",
+     "Batavia",
+     106.83,
+     -6.17,
+     "Raised from Independent Garrison Unit 13 (Bns 150-153); Java"
+    ],
+    [
+     "1945-08",
+     "Batavia",
+     106.83,
+     -6.17,
+     "Still under the 16th Army at the surrender"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Java garrison brigade formed from a static garrison unit.",
+   "src": [
+    "bk:ness-1:200",
+    "bk:ness-1:201",
+    "ja:第16軍 (日本軍)",
+    "en:Independent Mixed Brigades"
+   ],
+   "uncertain": [
+    "Jakarta is from the EN table; Ness says only Java."
+   ]
+  },
+  {
+   "id": "f-imb28",
+   "name": "28th Independent Mixed Brigade",
+   "ja": "独立混成第28旅団",
+   "sh": "28B",
+   "kind": "imb",
+   "army": "a16",
+   "rows": [
+    [
+     "1943-11",
+     "Surabaya",
+     112.75,
+     -7.25,
+     "Raised from Independent Garrison Unit 14 (Bns 154-157); eastern Java"
+    ],
+    [
+     "1945-08",
+     "Surabaya",
+     112.75,
+     -7.25,
+     "Still under the 16th Army at the surrender"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "East Java garrison brigade formed from a static garrison unit.",
+   "src": [
+    "bk:ness-1:200",
+    "bk:ness-1:201",
+    "ja:第16軍 (日本軍)",
+    "en:Independent Mixed Brigades"
+   ],
+   "uncertain": [
+    "Eastern Java is from the EN table; the exact headquarters town is a guess."
+   ]
+  },
+  {
+   "id": "f-imb29",
+   "name": "29th Independent Mixed Brigade",
+   "ja": "独立混成第29旅団",
+   "sh": "29B",
+   "kind": "imb",
+   "army": "southern",
+   "rows": [
+    [
+     "1943-11",
+     "Bangkok",
+     100.5,
+     13.75,
+     "Raised in Thailand (Bns 158-162)"
+    ],
+    [
+     "~1944-08",
+     "Prachuap Khiri Khan",
+     99.8,
+     11.8,
+     "Moved to the Gulf of Thailand coast"
+    ],
+    [
+     "1945-08",
+     "Prachuap Khiri Khan",
+     99.8,
+     11.8,
+     "With the 18th Area Army at the surrender"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Thailand garrison brigade, finally under the 18th Area Army.",
+   "src": [
+    "bk:ness-1:200",
+    "bk:ness-1:201",
+    "ja:第18方面軍 (日本軍)",
+    "en:Independent Mixed Brigades"
+   ],
+   "uncertain": [
+    "Bangkok to Prachuap Khiri Khan (Dec 1943 to Aug 1944) is from the EN table only [[en:Independent Mixed Brigades]]."
+   ]
+  },
+  {
+   "id": "f-imb30",
+   "name": "30th Independent Mixed Brigade",
+   "ja": "独立混成第30旅団",
+   "sh": "30B",
+   "kind": "imb",
+   "army": "a14",
+   "rows": [
+    [
+     "1943-11",
+     "Davao",
+     125.6,
+     7.07,
+     "Raised from Independent Garrison Unit 10 (Bns 163-168) in the Philippines"
+    ],
+    [
+     "1944-06-15",
+     "Davao",
+     125.6,
+     7.07,
+     "Expanded into the 100th Division"
+    ]
+   ],
+   "end": "1944-06-15",
+   "fate": "converted",
+   "into": "d100",
+   "note": "Philippine garrison brigade that was turned into the 100th Division almost at once.",
+   "src": [
+    "bk:ness-1:200",
+    "bk:ness-1:201",
+    "bk:ness-1:128",
+    "ja:第100師団 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness says 'almost at once' and (p.128) June 1943, which is a slip; JA says June 1944 [[ja:第100師団 (日本軍)]]. The EN table puts it at Shanghai in 1943, which looks wrong."
+   ]
+  },
+  {
+   "id": "f-imb31",
+   "name": "31st Independent Mixed Brigade",
+   "ja": "独立混成第31旅団",
+   "sh": "31B",
+   "kind": "imb",
+   "army": "a14",
+   "rows": [
+    [
+     "1943-11",
+     "Cebu",
+     123.9,
+     10.32,
+     "Raised from Independent Garrison Unit 11 (Bns 169-174); Visayas"
+    ],
+    [
+     "1944-06-15",
+     "Visayas",
+     123.3,
+     10.6,
+     "Expanded into the 102nd Division"
+    ]
+   ],
+   "end": "1944-06-15",
+   "fate": "converted",
+   "into": "d102",
+   "note": "Visayas garrison brigade, expanded into the 102nd Division in 1944.",
+   "src": [
+    "bk:ness-1:200",
+    "bk:ness-1:201",
+    "bk:ness-1:159",
+    "ja:第102師団 (日本軍)"
+   ],
+   "uncertain": [
+    "JA gives Cebu as the 102nd Division headquarters (June 1944); the EN table gives Bohol (a ship record). The brigade headquarters before June 1944 is not stated. [[ja:第102師団 (日本軍)]][[en:Independent Mixed Brigades]]"
+   ]
+  },
+  {
+   "id": "f-imb32",
+   "name": "32nd Independent Mixed Brigade",
+   "ja": "独立混成第32旅団",
+   "sh": "32B",
+   "kind": "imb",
+   "army": "a14",
+   "rows": [
+    [
+     "1943-11",
+     "Baguio",
+     120.59,
+     16.41,
+     "Raised from Independent Garrison Unit 17 (Bns 175-180)"
+    ],
+    [
+     "1944-06-15",
+     "Baguio",
+     120.59,
+     16.41,
+     "Expanded into the 103rd Division"
+    ]
+   ],
+   "end": "1944-06-15",
+   "fate": "converted",
+   "into": "d103",
+   "note": "North Luzon garrison brigade, expanded into the 103rd Division in 1944.",
+   "src": [
+    "bk:ness-1:200",
+    "bk:ness-1:201",
+    "bk:ness-1:159",
+    "ja:第103師団 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives Baguio for the successor 103rd Division; the brigade's own headquarters is not stated. [[bk:ness-1:160]]"
+   ]
+  },
+  {
+   "id": "f-imb33",
+   "name": "33rd Independent Mixed Brigade",
+   "ja": "独立混成第33旅団",
+   "sh": "33B",
+   "kind": "imb",
+   "army": "a14",
+   "rows": [
+    [
+     "1943-11",
+     "Manila",
+     120.98,
+     14.6,
+     "Raised with the 142nd Infantry broken into Bns 181-182 (Bns 181-186); Luzon"
+    ],
+    [
+     "1944-06-15",
+     "Southern Luzon",
+     121.6,
+     14.0,
+     "Expanded into the 105th Division"
+    ]
+   ],
+   "end": "1944-06-15",
+   "fate": "converted",
+   "into": "d105",
+   "note": "South Luzon garrison brigade, expanded into the 105th Division in 1944.",
+   "src": [
+    "bk:ness-1:200",
+    "bk:ness-1:201",
+    "bk:ness-1:160",
+    "ja:第105師団 (日本軍)"
+   ],
+   "uncertain": [
+    "Manila is a guess for the first station; JA only says southern Luzon.",
+    "Ness p.160 puts the 105th Division in northern Luzon; JA says its first station was southern Luzon (Bicol) and that it moved north in late 1944. The site follows JA. [[bk:ness-1:160]][[ja:第105師団 (日本軍)]]"
+   ]
+  },
+  {
+   "id": "f-imb34",
+   "name": "34th Independent Mixed Brigade",
+   "ja": "独立混成第34旅団",
+   "sh": "34B",
+   "kind": "imb",
+   "army": "a38",
+   "rows": [
+    [
+     "1943-11",
+     "Saigon",
+     106.67,
+     10.78,
+     "Raised in French Indochina (Bns 187-190)"
+    ],
+    [
+     "1944-11",
+     "Saigon",
+     106.67,
+     10.78,
+     "Gave Bns 187 and 188 to the new 72nd IMB for Burma"
+    ],
+    [
+     "1945-08",
+     "Saigon",
+     106.67,
+     10.78,
+     "With the 38th Army at the surrender"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Indochina garrison brigade that lost two battalions to Burma.",
+   "src": [
+    "bk:ness-1:200",
+    "bk:ness-1:201",
+    "ja:第38軍 (日本軍)",
+    "en:Independent Mixed Brigades"
+   ],
+   "uncertain": [
+    "Ness says only French Indochina; Saigon (1944) from the EN table, which also says Nanjing 1943 [[en:Independent Mixed Brigades]]."
+   ]
+  }
+ ]
+}

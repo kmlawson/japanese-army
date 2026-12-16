@@ -1,0 +1,874 @@
+{
+ "id": "nomonhan",
+ "group": "manchuria",
+ "title": "Nomonhan (Khalkhin Gol)",
+ "ja": "ノモンハン事件",
+ "from": "1939-05-11",
+ "to": "1939-09-16",
+ "place": "Mongolia-Manchukuo border, west of Hailar",
+ "events": [
+  "nomonhan"
+ ],
+ "lead": "From May to September 1939 the Kwantung Army fought Soviet and Mongolian forces over a stretch of steppe on the border of Manchukuo and Mongolia. The 23rd Division, raised a year earlier from older reservists, was the main Japanese force. Parts of the 7th and 2nd Divisions and a tank group were drawn in. General Zhukov's offensive of 20 August encircled the 23rd Division and destroyed it. Both sides disputed the losses for decades. The defeat is often named as one reason the army later chose to go south and not north.",
+ "why": [
+  "The border west of Hailar was not marked. The Mongolians and the Soviet Union said it ran 10 to 20 km east of the Khalkhin Gol, near Nomonhan. Japan took the river itself as the line, using a Russian map of 1906 that it had obtained in 1918. After the Manchukuo state was founded in 1932 the two sides had a run of frontier incidents. The Soviet Union and Mongolia had signed a mutual assistance pact, and the Lake Khasan fighting of 1938 had just ended in a ceasefire.",
+  "The Kwantung Army was ordered to hold the border but had a habit of acting on its own. For this stretch it posted the new 23rd Division at Hailar, far from the river. Its policy for border disputes stressed not widening them, but allowed units to cross the line when tactics required. Tokyo wanted no wider war. The difference between these two wishes shaped the whole summer."
+ ],
+ "facts": [
+  {
+   "label": "Dates",
+   "value": "11 May to 16 September 1939, in two phases: May and June, then July to September",
+   "src": [
+    "ja:ノモンハン事件",
+    "en:Battles of Khalkhin Gol"
+   ]
+  },
+  {
+   "label": "Japanese dead",
+   "value": "7,696 to 8,109, plus 8,647 to 8,664 wounded and 1,021 missing or prisoner",
+   "src": [
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "label": "Soviet dead",
+   "value": "9,703 killed and missing in Krivosheev's 2001 figures, with about 15,251 to 15,952 wounded",
+   "src": [
+    "ja:ノモンハン事件",
+    "en:Battles of Khalkhin Gol"
+   ]
+  },
+  {
+   "label": "23rd Division at the start of 1939",
+   "value": "About 14,000 men, 7 light armored cars and 60 guns, holding the whole western border",
+   "src": [
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "label": "Losses of the 23rd Division",
+   "value": "Up to 78 percent in some units. About 8,500 killed or wounded in August alone",
+   "src": [
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "label": "Soviet force on 20 August",
+   "value": "51,950 men, 542 guns, 438 tanks and 385 armored cars in the Japanese article, against 8,000 Japanese infantry and 70 guns",
+   "src": [
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "label": "Japanese prisoners",
+   "value": "566 on the Soviet count. 204 came back in the exchange, 44 of them Manchukuoan",
+   "src": [
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "label": "Ceasefire",
+   "value": "Agreed in Moscow on 15 September, in effect at 1:10 p.m. on the 16th, with each side keeping the ground it held",
+   "src": [
+    "ja:ノモンハン事件",
+    "en:Battles of Khalkhin Gol"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "nomonhan",
+   "title": "The Khalkhin Gol battlefield (positions approximate)",
+   "labels": [
+    {
+     "n": "Nomonhan",
+     "at": [
+      118.6,
+      47.63
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Khalkhin Gol",
+     "at": [
+      118.38,
+      47.55
+     ],
+     "k": "sea",
+     "side": "l"
+    },
+    {
+     "n": "Holsten River",
+     "at": [
+      118.85,
+      47.5
+     ],
+     "k": "sea",
+     "side": "b"
+    },
+    {
+     "n": "Baintsagan hill",
+     "at": [
+      118.42,
+      47.7
+     ],
+     "k": "hill",
+     "side": "l"
+    },
+    {
+     "n": "Fui heights",
+     "at": [
+      118.55,
+      47.72
+     ],
+     "k": "hill",
+     "side": "t"
+    },
+    {
+     "n": "Barshagar heights",
+     "at": [
+      118.62,
+      47.5
+     ],
+     "k": "hill",
+     "side": "b"
+    },
+    {
+     "n": "Kawatama bridge",
+     "at": [
+      118.4,
+      47.46
+     ],
+     "k": "point",
+     "side": "l"
+    },
+    {
+     "n": "Hill 997 (Eris Ul)",
+     "at": [
+      118.95,
+      47.4
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Soviet side",
+     "at": [
+      117.9,
+      47.45
+     ],
+     "k": "sea",
+     "side": "t"
+    },
+    {
+     "n": "Buir Lake direction",
+     "at": [
+      117.7,
+      47.85
+     ],
+     "k": "sea",
+     "side": "t"
+    },
+    {
+     "n": "To Hailar",
+     "at": [
+      119.25,
+      48.2
+     ],
+     "k": "point",
+     "side": "l"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       119.3,
+       48.1
+      ],
+      [
+       118.9,
+       47.8
+      ],
+      [
+       118.6,
+       47.65
+      ]
+     ],
+     "label": "Azuma recon regiment, 14 May"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       118.85,
+       47.8
+      ],
+      [
+       118.55,
+       47.6
+      ],
+      [
+       118.5,
+       47.55
+      ]
+     ],
+     "label": "Yamagata and Azuma, 28 May"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       118.65,
+       47.78
+      ],
+      [
+       118.45,
+       47.68
+      ],
+      [
+       118.4,
+       47.55
+      ]
+     ],
+     "label": "North group crosses the river"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       118.7,
+       47.6
+      ],
+      [
+       118.5,
+       47.52
+      ],
+      [
+       118.42,
+       47.47
+      ]
+     ],
+     "label": "Yasuoka Detachment, night of 2 July"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       118.1,
+       47.55
+      ],
+      [
+       118.35,
+       47.65
+      ],
+      [
+       118.42,
+       47.72
+      ]
+     ],
+     "label": "Zhukov's counterattack"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       118.62,
+       47.52
+      ],
+      [
+       118.5,
+       47.47
+      ],
+      [
+       118.4,
+       47.46
+      ]
+     ],
+     "label": "64th and 72nd at the bridge, 23 July"
+    },
+    {
+     "p": [
+      5,
+      6,
+      7
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       118.75,
+       47.75
+      ],
+      [
+       118.7,
+       47.6
+      ],
+      [
+       118.65,
+       47.5
+      ],
+      [
+       118.8,
+       47.42
+      ]
+     ],
+     "label": "Japanese line east of the river"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       118.35,
+       47.9
+      ],
+      [
+       118.7,
+       47.8
+      ],
+      [
+       118.9,
+       47.62
+      ],
+      [
+       118.85,
+       47.5
+      ]
+     ],
+     "label": "Soviet north wing, 20 Aug"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       118.2,
+       47.25
+      ],
+      [
+       118.6,
+       47.3
+      ],
+      [
+       118.85,
+       47.45
+      ]
+     ],
+     "label": "Soviet south wing, 20 Aug"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "line",
+     "pts": [
+      [
+       118.55,
+       47.6
+      ],
+      [
+       118.7,
+       47.52
+      ],
+      [
+       118.72,
+       47.45
+      ],
+      [
+       118.55,
+       47.42
+      ]
+     ],
+     "label": "Ring around Barshagar"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       119.0,
+       47.55
+      ],
+      [
+       118.95,
+       47.42
+      ]
+     ],
+     "label": "16th Infantry night attack, 7 Sept"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1938-04-04",
+   "to": "1939-05-10",
+   "title": "A new division at Hailar",
+   "text": "The 23rd Division was raised in April 1938 from Kumamoto as a special division with three infantry regiments, the 64th, 71st and 72nd, instead of four. Its ranks were older reservists and its weapons were old. Its commander, Komatsubara Michitaro, knew the Soviet Union well. It reached Hailar by the end of 1938 and spent the winter on cold-weather drill. By the start of 1939 it had about 14,000 men, seven light armored cars and 60 guns, below its authorized strength. It was assigned the whole frontier from the Argun River to the Mongolian border, and its first real combat training had hardly begun when the fighting started.",
+   "units": [
+    "d23"
+   ],
+   "at": [
+    118.6,
+    47.63
+   ],
+   "src": [
+    "ja:ノモンハン事件",
+    "ja:第23師団 (日本軍)"
+   ]
+  },
+  {
+   "from": "1939-05-11",
+   "to": "1939-05-15",
+   "title": "Border patrols clash",
+   "text": "On 11 May a Mongolian cavalry unit of 70 to 90 men entered the disputed area to graze its horses. Manchukuoan cavalry drove it back across the river, and it returned in greater numbers on the 13th. The Japanese article says each side claimed the other had crossed, and the truth is unclear. Komatsubara got the Kwantung Army's blessing to strike. On 14 May Lt. Col. Azuma Yaozo led the division's reconnaissance regiment, with the 64th Infantry under Col. Yamagata Takemitsu in support. The Mongolians withdrew, and Azuma went home. Japanese light bombers crossed the river on their own and hit Mongolian tents. Hayashi gives a different opening: on 12 May some 700 Outer Mongolian horsemen crossed the Halha River, the Kwantung Army treated this as a violation of the border and drove them off under its Border Defense Guide, and the Mongolians then came back reinforced.",
+   "units": [
+    "d23"
+   ],
+   "at": [
+    118.6,
+    47.63
+   ],
+   "src": [
+    "ja:ノモンハン事件",
+    "en:Battles of Khalkhin Gol",
+    "bk:hayashi-kogun:14"
+   ]
+  },
+  {
+   "from": "1939-05-28",
+   "to": "1939-05-31",
+   "title": "The Azuma detachment is destroyed",
+   "text": "Soviet and Mongolian troops came back, and on 28 May the Japanese struck again. The Yamagata force hit the center at 8:00 a.m., and the Mongolian 6th Cavalry Division came forward and was broken up, partly by Soviet guns that took it for Japanese. But the Japanese advanced on a front of nearly 30 km with radios that did not work, and Azuma's reconnaissance regiment went too far. It was cut off between the retreating units and the 149th Motorized Rifle Regiment arriving from the west bank, and was destroyed. The English article gives Azuma's losses as eight officers and 97 men killed and one officer and 33 men wounded, 63 percent.",
+   "units": [
+    "d23"
+   ],
+   "at": [
+    118.55,
+    47.6
+   ],
+   "src": [
+    "ja:ノモンハン事件",
+    "en:Battles of Khalkhin Gol"
+   ]
+  },
+  {
+   "from": "1939-06-01",
+   "to": "1939-06-30",
+   "title": "Both sides build up",
+   "text": "Zhukov arrived on 5 June to command the Soviet 57th Special Corps and brought more motorized and armored units. The Soviet air force flew in under Smushkevich. On 27 June, without Tokyo's permission, the Kwantung Army sent its 2nd Air Brigade against the Soviet airfield at Tamsak-Bulak. The Japanese won the air fight, but Tokyo promptly forbade more such strikes. At the end of the month Komatsubara was given leave to expel the invaders. Supply was a problem for the Japanese, whose trucks were few: in early July they had about 600 and Zhukov 2,600.",
+   "units": [
+    "d23"
+   ],
+   "at": [
+    118.6,
+    47.63
+   ],
+   "src": [
+    "en:Battles of Khalkhin Gol",
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "from": "1939-07-02",
+   "to": "1939-07-09",
+   "title": "The July offensive",
+   "text": "The plan was two prongs. The northern force of the 71st and 72nd Infantry, a battalion of the 64th, and the 26th Infantry of the 7th Division under Col. Sumi was to cross the Khalkhin Gol and swing south to the Soviet bridge. The southern prong was the Yasuoka Detachment's tanks, from the 3rd and 4th Tank Regiments. The north group crossed the river and took Baintsagan hill, but Zhukov counterattacked with about 450 tanks and armored cars, and the force fell back over a single pontoon bridge by the 5th. Yasuoka's tanks attacked on the night of 2 July, lost more than half their armor, and were thrown back on the 9th. The detachment was dissolved.",
+   "units": [
+    "d23",
+    "d7",
+    "x-yasuoka"
+   ],
+   "at": [
+    118.45,
+    47.6
+   ],
+   "src": [
+    "en:Battles of Khalkhin Gol",
+    "ja:ノモンハン事件",
+    "bk:ness-1:289"
+   ]
+  },
+  {
+   "from": "1939-07-23",
+   "to": "1939-08-19",
+   "title": "Guns, stalemate and a new army",
+   "text": "On 23 July the 64th and 72nd Infantry attacked the Soviet bridge again after a two-day bombardment that used more than half the Japanese shells on hand. It made some progress, but it was called off on the 25th. By then the Japanese had taken over 5,000 casualties since late May. A 6th Army headquarters was formed in early August under Gen. Ogisu Ryuhei to command, with the 23rd Division as its core. In August the Soviet side made three probing attacks, on 3 and on 7 and 8 August. The English article says all three failed. The Japanese took 40 wounded a day, and the staff worried over the weak supply and the disorganized new headquarters.",
+   "units": [
+    "d23",
+    "d7"
+   ],
+   "at": [
+    118.5,
+    47.5
+   ],
+   "src": [
+    "en:Battles of Khalkhin Gol",
+    "ja:ノモンハン事件",
+    "ja:第23師団 (日本軍)"
+   ]
+  },
+  {
+   "from": "1939-08-20",
+   "to": "1939-08-25",
+   "title": "Zhukov's offensive",
+   "text": "At 5:45 a.m. on 20 August Soviet artillery and 557 aircraft began the assault, and about 50,000 Soviet and Mongolian soldiers attacked the east bank. The Japanese article gives Soviet strength on that day as 51,950, with 542 guns, 438 tanks and 385 armored cars, against 8,000 Japanese infantry, 70 guns and no tanks. Three rifle divisions and a tank brigade crossed the river while armored wings went around both flanks. On the 25th the two wings met near Nomonhan and closed the ring. Japanese intelligence had tracked the build-up, but Komatsubara was caught off guard, and his headquarters was at Hailar, far from the field. A relief attack on the 26th and a breakout on the 27th both failed. Hayashi says the Soviet side then had three infantry divisions and five mechanized brigades with 430 tanks and as many armored cars, plus two Mongolian cavalry divisions, and that the Komatsubara Force of 15,140 men, with the 23rd Division as its core, lost 11,124 killed or wounded.",
+   "units": [
+    "d23",
+    "d7"
+   ],
+   "at": [
+    118.65,
+    47.6
+   ],
+   "src": [
+    "en:Battles of Khalkhin Gol",
+    "ja:ノモンハン事件",
+    "bk:hayashi-kogun:14",
+    "bk:hayashi-kogun:15"
+   ]
+  },
+  {
+   "from": "1939-08-24",
+   "to": "1939-08-31",
+   "title": "Barshagar heights and the end of the 23rd Division",
+   "text": "The last Japanese position was Barshagar heights, held by the 64th Infantry under Yamagata and a battalion of the 7th Division's 26th Infantry. The Soviet side ringed it with seven rifle regiments, a machine-gun brigade and an armored car brigade. On 24 August the attack began. The heavy guns behind the line were now in the front, and they fired at flat elevation on tanks until 28 August. The Mulin heavy artillery regiment commander shot himself on the 26th. On the 26th the Kwantung Army sent the 7th Division's main body from Qiqihar. By 31 August the Japanese on the Mongolian side were gone, and Komatsubara got out. Some of the 23rd Division's units took losses of up to 78 percent.",
+   "units": [
+    "d23",
+    "d7"
+   ],
+   "at": [
+    118.62,
+    47.5
+   ],
+   "src": [
+    "ja:ノモンハン事件",
+    "en:Battles of Khalkhin Gol"
+   ]
+  },
+  {
+   "from": "1939-08-30",
+   "to": "1939-09-11",
+   "title": "Orders from Tokyo, and the last night attacks",
+   "text": "The German-Soviet pact of 23 August stunned the army, and the Hiranuma cabinet resigned on the 28th. The Kwantung Army still wanted a counterattack with three divisions at night, the plan of staff officer Tsuji Masanobu. The General Staff sent orders on 30 August and again on 4 September to stop. Kwantung Army Commander Ueda gave in on 6 September. The 6th Army had about 65,000 men under it by then, including the 2nd, 4th and 7th Divisions. But on 7 September a 2nd Division regiment, the 16th Infantry under Col. Miyazaki, attacked at night anyway and took Hill 997, and on 11 September a battalion took the Haruha hill.",
+   "units": [
+    "d2",
+    "d7",
+    "d23"
+   ],
+   "at": [
+    118.95,
+    47.42
+   ],
+   "src": [
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "from": "1939-09-14",
+   "to": "1939-09-16",
+   "title": "Ceasefire in Moscow",
+   "text": "Ambassador Togo Shigenori and Foreign Commissar Molotov talked from 14 September. Togo asked for the border as it stood before 1 May. Molotov said the Japanese must leave Mongolia's claimed line. Togo then proposed that each side stay where it stood, and Molotov, after seeing Stalin, agreed on 15 September. A border commission with two Soviet and two Manchukuoan members was to draw the line. The firing stopped at 1:10 p.m. on the 16th. The Soviet Union invaded Poland on 17 September. The Japanese article notes that Togo's aide regretted not waiting two or three more days. Hayashi gives the date of the Moscow armistice as 15 September and the end of the fighting as the 16th, and says Umezu, the new Kwantung Army commander, then pulled the troops back from ill-defined frontiers and reserved any counterattack to himself.",
+   "units": [],
+   "at": [
+    118.6,
+    47.63
+   ],
+   "src": [
+    "ja:ノモンハン事件",
+    "en:Battles of Khalkhin Gol",
+    "bk:hayashi-kogun:15"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": "d23",
+   "name": "23rd Division",
+   "role": "Main Japanese force. 64th, 71st and 72nd Infantry, 13th Field Artillery, reconnaissance regiment",
+   "strength": "About 14,000 men in early 1939; 8,000 infantry on 20 August in the Japanese article; Hayashi: the Komatsubara Force had 15,140 men, of whom 11,124 were killed or wounded",
+   "commander": "Komatsubara Michitaro",
+   "fate": "Encircled and shattered in August. Rebuilt as a motorized division at Hailar. Destroyed again on Luzon in 1945",
+   "src": [
+    "ja:ノモンハン事件",
+    "ja:第23師団 (日本軍)",
+    "en:Battles of Khalkhin Gol",
+    "bk:hayashi-kogun:14",
+    "bk:hayashi-kogun:15"
+   ]
+  },
+  {
+   "unit": "d7",
+   "name": "7th Division elements",
+   "role": "26th Infantry under Col. Sumi in the July attack and at Barshagar; a battalion of the 28th Infantry; main body brought from Qiqihar after 26 August",
+   "strength": "Not given",
+   "commander": "Sumi Shinichiro (26th Infantry)",
+   "fate": "Took heavy losses at Barshagar. See the unit page for the rest of its service",
+   "src": [
+    "en:Battles of Khalkhin Gol",
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "unit": "x-yasuoka",
+   "name": "Yasuoka Detachment (1st Tank Corps)",
+   "role": "3rd and 4th Tank Regiments with attached infantry and engineers",
+   "strength": "The 3rd Tank Regiment had 26 Type 89 and 4 Type 97 mediums plus tankettes; the 4th had 35 Ha-Go light tanks, 8 Type 89 mediums and tankettes (English article)",
+   "commander": "Yasuoka Masaomi",
+   "fate": "Lost over half its armor in July. Dissolved after 9 July",
+   "src": [
+    "en:Battles of Khalkhin Gol",
+    "bk:ness-1:289"
+   ]
+  },
+  {
+   "unit": "d2",
+   "name": "2nd Division elements (Katayama Detachment)",
+   "role": "15th Brigade and the 16th Infantry under Col. Miyazaki in the September night attacks",
+   "strength": "Not given",
+   "commander": "Katayama (brigade); Miyazaki Shigesaburo (16th Infantry)",
+   "fate": "Held Hill 997 and Hill 904 until the ceasefire",
+   "src": [
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "6th Army",
+   "role": "New headquarters under which the force was grouped from early August",
+   "strength": "About 65,000 men under it on 6 September, with the 2nd, 4th and 7th Divisions and parts of the 1st and 8th",
+   "commander": "Ogisu Ryuhei",
+   "fate": "Not given",
+   "src": [
+    "ja:ノモンハン事件",
+    "ja:第23師団 (日本軍)"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Heavy artillery regiments (1st Field Heavy, 7th Field Heavy, Mulin)",
+   "role": "Fired on Soviet tanks at flat elevation at Barshagar",
+   "strength": "Not given",
+   "commander": "Mishima (1st), Takatsukasa Nobuhiro (7th), Someya (Mulin)",
+   "fate": "The Mulin regiment was destroyed, and Takatsukasa was punished for withdrawing",
+   "src": [
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Air units of the Kwantung Army",
+   "role": "Fighter and bomber regiments including the 11th and 24th Sentai",
+   "strength": "157 aircraft lost or damaged in Japanese records, 64 of them lost outright",
+   "commander": "Not given",
+   "fate": "Not given",
+   "src": [
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Manchukuoan troops",
+   "role": "Border cavalry and others attached to the Japanese",
+   "strength": "The Japanese article quotes 18,000 mobilized",
+   "commander": "Not given",
+   "fate": "202 recorded dead on the Hailar memorial",
+   "src": [
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Soviet 57th Special Corps and the First Army Group",
+   "role": "Zhukov's force: rifle divisions, tank and armored car brigades, aircraft",
+   "strength": "About 50,000 men on 20 August (English article); Hayashi: three infantry divisions, five mechanized brigades with 430 tanks and 430 armored cars",
+   "commander": "Georgy Zhukov",
+   "fate": "Won. Soviet dead put at 7,974 and then 9,703",
+   "src": [
+    "en:Battles of Khalkhin Gol",
+    "ja:ノモンハン事件",
+    "bk:hayashi-kogun:14"
+   ],
+   "side": "us"
+  },
+  {
+   "unit": null,
+   "name": "Mongolian army",
+   "role": "Two cavalry divisions and others under Choibalsan's command; Hayashi counts two cavalry divisions",
+   "strength": "8,575 men (Japanese article)",
+   "commander": "Choibalsan and Lhagvasuren",
+   "fate": "280 killed and 710 wounded",
+   "src": [
+    "ja:ノモンハン事件",
+    "en:Battles of Khalkhin Gol",
+    "bk:hayashi-kogun:14"
+   ],
+   "side": "us"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Supply and the air war",
+   "text": [
+    "The Soviet side was far from its base at Chita, yet it hauled supplies with 2,600 trucks, and at least 4,000 by the August offensive. The Japanese began July with 600 trucks, and by 20 August managed 2,000 trucks and 1,500 tons a day. That was still less than the Red Army moved. The Japanese barrage of 23 to 25 July used more than half their artillery ammunition.",
+    "In the air the Japanese claimed 1,252 to 1,340 Soviet aircraft. Soviet figures revised just before the Soviet Union collapsed give 251 lost, 43 of them not in combat. Japanese records show 157 Japanese aircraft lost or damaged. A pilot of the 11th Sentai, quoted in the Japanese article, said the first stage was easy, the middle even, and the last stage lost."
+   ],
+   "src": [
+    "en:Battles of Khalkhin Gol",
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "title": "Prisoners and who was blamed",
+   "text": [
+    "The Soviet side counted 566 Japanese prisoners and Japan got back 204 in an exchange, 44 of them Manchukuoan. The Japanese army's order of 30 September 1939 told commanders to treat all returned prisoners as suspects and to prosecute those found guilty. Some officers were told to kill themselves, and at least two pilots, Harada and Otoku, did. Others were held at a hospital near Kirin, tried in secret and given sentences from two days to two years and six months. The Soviet side punished its own prisoners too, and tank crews who had surrendered went to labor camps for eight to ten years.",
+    "In Japan Ueda Kenkichi was removed on 7 September, and the senior operations staff were removed or moved. The General Staff's review put most blame on the Kwantung Army and spread it to the General Staff, which had let the Kwantung Army go. The army did not publish casualties until 3 October, when it gave 18,000 killed and wounded.",
+    "Pacific War Companion says the staff officer Tsuji, who had also served at Nomonhan, forced officers who had been taken prisoner there and sent back after the armistice to commit suicide."
+   ],
+   "src": [
+    "ja:ノモンハン事件",
+    "bk:pacific-companion:56"
+   ]
+  },
+  {
+   "title": "What it changed",
+   "text": [
+    "Japan and the Soviet Union signed a neutrality pact in April 1941. The Japanese article says the defeat let the south-first view gain ground over the northern one, although the army did not drop its plan against the Soviet Union after Germany attacked in June 1941. In July of that year it assembled the Kantokuen force, the largest build-up of the Kwantung Army, and then dropped the plan in August.",
+    "The 23rd Division itself was rebuilt as a model motorized division, with a new tank company and reconnaissance regiment. It stayed in western Manchuria until it was sent to Luzon in 1944."
+   ],
+   "src": [
+    "ja:ノモンハン事件",
+    "ja:第23師団 (日本軍)"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Komatsubara Michitaro",
+   "ja": "小松原道太郎",
+   "who": "Commander of the 23rd Division. A Soviet specialist, caught off guard on 20 August",
+   "src": [
+    "ja:ノモンハン事件",
+    "ja:第23師団 (日本軍)"
+   ]
+  },
+  {
+   "name": "Georgy Zhukov",
+   "ja": "ジューコフ",
+   "who": "Soviet corps commander who planned the August offensive",
+   "src": [
+    "ja:ノモンハン事件",
+    "en:Battles of Khalkhin Gol"
+   ]
+  },
+  {
+   "name": "Yamagata Takemitsu",
+   "ja": "山県武光",
+   "who": "Colonel of the 64th Infantry. Held Barshagar to the end",
+   "src": [
+    "ja:ノモンハン事件",
+    "en:Battles of Khalkhin Gol"
+   ]
+  },
+  {
+   "name": "Azuma Yaozo",
+   "ja": "東八百蔵",
+   "who": "Lieutenant colonel whose reconnaissance regiment was destroyed on 28 May",
+   "src": [
+    "ja:ノモンハン事件",
+    "en:Battles of Khalkhin Gol"
+   ]
+  },
+  {
+   "name": "Yasuoka Masaomi",
+   "ja": "安岡正臣",
+   "who": "Lieutenant general who led the tank detachment and was relieved after 9 July",
+   "src": [
+    "en:Battles of Khalkhin Gol",
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "name": "Ueda Kenkichi",
+   "ja": "植田謙吉",
+   "who": "Commander of the Kwantung Army. Removed on 7 September",
+   "src": [
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "name": "Tsuji Masanobu",
+   "ja": "辻政信",
+   "who": "Kwantung Army staff officer who planned the night attack by three divisions",
+   "src": [
+    "ja:ノモンハン事件"
+   ]
+  },
+  {
+   "name": "Togo Shigenori",
+   "ja": "東郷茂徳",
+   "who": "Ambassador in Moscow who negotiated the ceasefire",
+   "src": [
+    "ja:ノモンハン事件"
+   ]
+  }
+ ],
+ "differ": [
+  "Japanese dead: 7,696 (Gomikawa, in the Japanese article's infobox) or 8,109 (Hata, same article). The English article gives the 6th Army's medical figure of 7,696 killed, 8,647 wounded, 1,021 missing and 2,350 sick, or 19,714 in all, and a Kwantung Army headquarters count of 8,629 killed and 9,087 wounded.",
+  "Soviet claims against Japan: the Soviet side first claimed 29,085 Japanese casualties, then 52,000 to 55,000 and then 61,000 (English article). The Tokyo war crimes trial used Soviet material to put Japanese losses above 50,000, and the Japanese article says Russian sources give far higher figures than the Japanese admit.",
+  "Soviet dead: Krivosheev's 1993 figure is 7,974 killed and 15,251 wounded, and his 2001 revision is 9,703 dead and missing and 15,251 wounded (English article). The Japanese article's infobox gives 15,952 wounded, citing Koromiets. Valtanov's early Russian report of 11,205 killed and wounded for the August fighting is called too low in the Japanese article.",
+  "Aircraft: Japanese claims were 1,252 to 1,340 Soviet aircraft. Soviet revised figures are 251 or 250. The English article says Japanese records show 162 aircraft lost in combat, and the Japanese article says 157 lost or damaged.",
+  "Prisoners: the Soviet record is 566 Japanese prisoners, and the English article says roughly 500 to 600 Japanese and Manchukuoan. The Japanese article says 204 returned in the exchange, while its infobox gives 160 for the return, citing Hata.",
+  "Japanese strength: the Japanese article says 58,000 to 76,000 were involved and that only 20,000 or so fought. It also says the 6th Army had about 65,000 under it on 6 September, which is the figure often quoted.",
+  "The border: Japan held it was the river, and the Mongolian and Soviet side held it was 10 to 20 km east, near Nomonhan. The Japanese article gives that range for the old Russian map.",
+  "Hill numbers: the Japanese article calls the hill taken by the 16th Infantry on 7 September 997 in one passage and 977 in another. This page uses 997.",
+  "Japanese losses: Hayashi says 11,124 of the 15,140 men of the Komatsubara Force were killed or wounded, and that casualties were no less than 73 percent of the force engaged from 1 July to 16 September, most of them in the Soviet August offensive. The Japanese article gives 7,696 to 8,109 killed and 8,647 wounded, and up to 78 percent in some units. Hayashi compares his 73 percent with 17, 17 and 28 percent at Liaoyang, the Sha-ho and Mukden in 1904 and 1905.",
+  "Start of the fighting: the Japanese article has a Mongolian cavalry unit of 70 to 90 men entering the area on 11 May. Hayashi has some 700 Outer Mongolian horsemen crossing the Halha River on 12 May.",
+  "Soviet strength before the August offensive: Hayashi says three infantry divisions and five mechanized brigades with 430 tanks and the same number of armored cars. The Japanese article gives 438 tanks and 385 armored cars for 20 August."
+ ],
+ "sources": [
+  "ja:ノモンハン事件",
+  "en:Battles of Khalkhin Gol",
+  "ja:第23師団 (日本軍)",
+  "bk:ness-1:289",
+  "bk:hayashi-kogun",
+  "bk:pacific-companion"
+ ]
+}

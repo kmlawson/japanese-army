@@ -1,0 +1,1051 @@
+{
+ "group": "Garrison 2, centre2",
+ "units": [
+  {
+   "id": "c-ag21",
+   "name": "21st Army Group",
+   "zh": "第二十一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa5",
+   "rows": [
+    {
+     "from": "1942-12-20",
+     "to": "1943-01-12",
+     "place": "Dabie Mountains: Huangmei, Yingshan, Luotian, Macheng, Lihuang and Shangcheng",
+     "ll": [
+      115.5,
+      31.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3",
+      "d68",
+      "d116",
+      "a11"
+     ],
+     "note": "After the Japanese 11th Army massed against the base, the group posted the 39th Corps at Huangmei, Yingshan, Luotian and Macheng, the 48th at Qianshan and Taihu and the 7th at Huoqiu and Lu'an; the 84th Corps joined at Shangcheng on 25 December. The Japanese took Lihuang on 2 January and withdrew northward by 12 January.",
+     "src": [
+      "bk:hsu-chang:489",
+      "bk:hsu-chang:490",
+      "bk:hsu-chang:491"
+     ]
+    },
+    {
+     "from": "1945-01-01",
+     "to": "1945-08-31",
+     "place": "Dabie Mountains, western Anhui (Lihuang as Tenth War Area seat)",
+     "ll": [
+      115.8,
+      31.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "In winter 1944 the Tenth War Area, again under Li Pinxian, took over the Dabie base and listed the 21st Army Group (7th, 48th and 84th Corps) among its formations; the war area was set up at Lihuang in January 1945 and the group's deputy commander went to Bengbu for the September surrender.",
+     "src": [
+      "bk:hsu-chang:446",
+      "bk:hsu-chang:491",
+      "zh:第十戰區"
+     ]
+    }
+   ],
+   "note": "Guangxi-army group under Li Pinxian that held the Dabie Mountains base; this file adds the December 1942 to January 1943 defence and the 1945 rows under the re-created Tenth War Area.",
+   "src": [
+    "bk:hsu-chang:489",
+    "bk:hsu-chang:490",
+    "bk:hsu-chang:446",
+    "zh:第十戰區"
+   ]
+  },
+  {
+   "id": "c-a7",
+   "name": "7th Army",
+   "zh": "第七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag21",
+   "rows": [
+    {
+     "from": "1941-04-01",
+     "to": "1942-12-19",
+     "place": "Dabie Mountains and the Huainan railway, around Huoqiu and Lu'an",
+     "ll": [
+      116.0,
+      31.8
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Continues the Dabie garrison after the March 1941 raid across the Huainan railway; the stretch is inferred from the 1938-41 and December 1942 postings.",
+     "src": [
+      "bk:hsu-chang:489",
+      "bk:hsu-chang:490"
+     ]
+    },
+    {
+     "from": "1942-12-20",
+     "to": "1943-01-12",
+     "place": "Huoqiu and Lu'an, western Anhui",
+     "ll": [
+      116.2,
+      32.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3",
+      "a11"
+     ],
+     "note": "Garrisoned Huoqiu and Lu'an; its main force struck the flank and rear of the Japanese column that took Lihuang and Shangcheng.",
+     "src": [
+      "bk:hsu-chang:490"
+     ]
+    },
+    {
+     "from": "1943-01-13",
+     "to": "1944-11-30",
+     "place": "Dabie Mountains, western Anhui",
+     "ll": [
+      115.8,
+      31.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Remained in the base; the winter 1944 order of battle lists it with the 21st Army Group.",
+     "src": [
+      "bk:hsu-chang:446",
+      "bk:hsu-chang:489"
+     ]
+    },
+    {
+     "from": "1944-12-01",
+     "to": "1945-08-31",
+     "place": "Dabie Mountains, western Anhui (Tenth War Area)",
+     "ll": [
+      115.8,
+      31.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Listed under the 21st Army Group of the Tenth War Area.",
+     "src": [
+      "bk:hsu-chang:446",
+      "bk:hsu-chang:491"
+     ]
+    }
+   ],
+   "note": "Guangxi corps of the 21st Army Group in the Dabie Mountains.",
+   "src": [
+    "bk:hsu-chang:489",
+    "bk:hsu-chang:490",
+    "bk:hsu-chang:446"
+   ]
+  },
+  {
+   "id": "c-a48",
+   "name": "48th Army",
+   "zh": "第四十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag21",
+   "rows": [
+    {
+     "from": "1941-04-01",
+     "to": "1942-12-19",
+     "place": "Dabie Mountains and Anqing area, western Anhui",
+     "ll": [
+      116.2,
+      31.0
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Continues the Dabie garrison; the stretch is inferred from the postings before and after.",
+     "src": [
+      "bk:hsu-chang:489",
+      "bk:hsu-chang:490"
+     ]
+    },
+    {
+     "from": "1942-12-20",
+     "to": "1943-01-12",
+     "place": "Qianshan and Taihu, Anhui",
+     "ll": [
+      116.4,
+      30.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d68"
+     ],
+     "note": "Garrisoned Qianshan and Taihu, retook them from the Japanese 68th Division, then held the passes north of both towns until 5 January.",
+     "src": [
+      "bk:hsu-chang:490",
+      "bk:hsu-chang:491"
+     ]
+    },
+    {
+     "from": "1943-01-13",
+     "to": "1944-11-30",
+     "place": "Dabie Mountains and Anqing area, western Anhui",
+     "ll": [
+      116.2,
+      31.0
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Remained in the base; listed with the 21st Army Group in winter 1944.",
+     "src": [
+      "bk:hsu-chang:446",
+      "bk:hsu-chang:489"
+     ]
+    },
+    {
+     "from": "1944-12-01",
+     "to": "1945-08-31",
+     "place": "Dabie Mountains, western Anhui (Tenth War Area)",
+     "ll": [
+      116.2,
+      31.0
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Listed under the 21st Army Group of the Tenth War Area.",
+     "src": [
+      "bk:hsu-chang:446",
+      "bk:hsu-chang:491"
+     ]
+    }
+   ],
+   "note": "Guangxi corps of the 21st Army Group, holding the Yangtze side of the Dabie base.",
+   "src": [
+    "bk:hsu-chang:489",
+    "bk:hsu-chang:490",
+    "bk:hsu-chang:491",
+    "bk:hsu-chang:446"
+   ]
+  },
+  {
+   "id": "c-a39",
+   "name": "39th Army",
+   "zh": "第三十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-06-01",
+     "to": "1942-12-19",
+     "place": "Dabie Mountains and Luotian, Hubei-Anhui border",
+     "ll": [
+      115.4,
+      30.9
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Crossed the Beijing-Hankow railway into the Dabie area in June 1942; its commander sat at Tengjiabao, Luotian, in September.",
+     "src": [
+      "zh:国民革命军第三十九军"
+     ]
+    },
+    {
+     "from": "1942-12-20",
+     "to": "1943-01-12",
+     "place": "Huangmei, Yingshan, Luotian and Macheng, eastern Hubei",
+     "ll": [
+      115.5,
+      30.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3",
+      "a11"
+     ],
+     "note": "Garrisoned these towns and gave ground slowly before the Japanese 3rd Division and 14th Independent Brigade, then joined the counter-offensive against Shangcheng.",
+     "src": [
+      "bk:hsu-chang:490"
+     ]
+    },
+    {
+     "from": "1943-01-13",
+     "to": "1943-12-31",
+     "place": "Dabie Mountains, Hubei-Anhui border",
+     "ll": [
+      115.5,
+      31.0
+     ],
+     "q": "disputed",
+     "r": 60,
+     "note": "Chinese Wikipedia puts the army under the 21st Army Group from 3 January 1943 [[zh:国民革命军第三十九军]]; Hsu and Chang's winter 1944 order of battle lists it under the River Defence Army in the Sixth War Area [[bk:hsu-chang:446]]. The date of the transfer is not given.",
+     "src": [
+      "bk:hsu-chang:446",
+      "bk:hsu-chang:490",
+      "zh:国民革命军第三十九军"
+     ]
+    }
+   ],
+   "note": "Army of Liu Heding sent into the Dabie Mountains in 1942; by winter 1944 Hsu and Chang list it under the Upper Yangtze River Defence Army instead.",
+   "src": [
+    "bk:hsu-chang:490",
+    "bk:hsu-chang:446",
+    "zh:国民革命军第三十九军"
+   ]
+  },
+  {
+   "id": "c-a84",
+   "name": "84th Army",
+   "zh": "第八十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag21",
+   "rows": [
+    {
+     "from": "1942-12-01",
+     "to": "1942-12-24",
+     "place": "Runan and Zhengyangguan, southern Henan",
+     "ll": [
+      114.4,
+      32.9
+     ],
+     "q": "approx",
+     "r": 35,
+     "note": "Held in reserve for reorganisation and training; the start date is only inferred from Hsu and Chang's phrase 'originally'.",
+     "src": [
+      "bk:hsu-chang:490"
+     ]
+    },
+    {
+     "from": "1942-12-25",
+     "to": "1943-01-12",
+     "place": "Shangcheng and Lihuang, Henan-Anhui border",
+     "ll": [
+      115.4,
+      31.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3",
+      "a11"
+     ],
+     "note": "Moved to Shangcheng on 25 December and, with the 39th, took part in the counter-offensive that recovered Shangcheng and Gushi.",
+     "src": [
+      "bk:hsu-chang:490"
+     ]
+    },
+    {
+     "from": "1944-12-01",
+     "to": "1945-08-31",
+     "place": "Dabie Mountains, western Anhui (Tenth War Area)",
+     "ll": [
+      115.8,
+      31.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Listed as the third corps of the 21st Army Group under the Tenth War Area.",
+     "src": [
+      "bk:hsu-chang:446",
+      "bk:hsu-chang:447"
+     ]
+    }
+   ],
+   "note": "Guangxi corps that was refitting in southern Henan in late 1942 and then joined the Dabie base.",
+   "src": [
+    "bk:hsu-chang:490",
+    "bk:hsu-chang:446"
+   ]
+  },
+  {
+   "id": "c-d138",
+   "name": "138th Division",
+   "zh": "第一三八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a31",
+   "rows": [
+    {
+     "from": "1942-12-08",
+     "to": "1942-12-08",
+     "place": "Mituo Temple, Taihu County, Anhui",
+     "ll": [
+      116.3,
+      30.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a11"
+     ],
+     "note": "Shot down the aircraft that was carrying the new Japanese 11th Army commander Tsukata and nine senior officers, which provoked the Japanese drive on the Dabie base.",
+     "src": [
+      "bk:hsu-chang:489"
+     ]
+    }
+   ],
+   "note": "Division of the 31st Army that held hills east of Hefei as a guerrilla force.",
+   "src": [
+    "bk:hsu-chang:489"
+   ]
+  },
+  {
+   "id": "c-a68",
+   "name": "68th Army",
+   "zh": "第六十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag2",
+   "rows": [
+    {
+     "from": "1943-01-05",
+     "to": "1943-01-12",
+     "place": "Pinghan railway towards Huangchuan, southern Henan",
+     "ll": [
+      115.0,
+      32.1
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Its 143rd Division advanced towards Huangchuan along the railway to support the Dabie operation.",
+     "src": [
+      "bk:hsu-chang:490"
+     ]
+    }
+   ],
+   "note": "Army of Liu Ruming's 2nd Army Group.",
+   "src": [
+    "bk:hsu-chang:490"
+   ]
+  },
+  {
+   "id": "c-d143",
+   "name": "143rd Division",
+   "zh": "第一四三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a68",
+   "rows": [
+    {
+     "from": "1943-01-05",
+     "to": "1943-01-12",
+     "place": "Pinghan railway towards Huangchuan, southern Henan",
+     "ll": [
+      115.0,
+      32.1
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Advanced towards Huangchuan along the Beijing-Hankow railway to respond to the Dabie operation.",
+     "src": [
+      "bk:hsu-chang:490"
+     ]
+    }
+   ],
+   "note": "Division of the 68th Army.",
+   "src": [
+    "bk:hsu-chang:490"
+   ]
+  },
+  {
+   "id": "c-ag29",
+   "name": "29th Army Group",
+   "zh": "第二十九集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa5",
+   "rows": [
+    {
+     "from": "1941-10-11",
+     "to": "1943-04-07",
+     "place": "Neixiang area, south-west Henan",
+     "ll": [
+      111.9,
+      33.0
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "The 44th and 67th Armies marched from Neixiang in April 1943, so the group is placed there beforehand; the earlier start is inferred.",
+     "src": [
+      "zh:国民革命军第四十四军",
+      "zh:国民革命军第六十七军"
+     ]
+    },
+    {
+     "from": "1943-04-08",
+     "to": "1943-04-24",
+     "place": "Neixiang to Baokang and Sandouping, crossing the Yangtze",
+     "ll": [
+      111.3,
+      31.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Marched from Neixiang through Baokang to Sandouping and across the Yangtze to the Sixth War Area.",
+     "src": [
+      "zh:国民革命军第四十四军",
+      "zh:国民革命军第六十七军"
+     ]
+    },
+    {
+     "from": "1943-06-12",
+     "to": "1943-11-13",
+     "place": "Li County and Taoyuan, north-west Hunan",
+     "ll": [
+      111.6,
+      29.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "After the western Hubei battle the 67th Army's headquarters stayed at Lixian and one division at Taoyuan for refitting.",
+     "src": [
+      "zh:国民革命军第六十七军"
+     ]
+    }
+   ],
+   "note": "Sichuan group of Wang Zanxu that moved from the Fifth to the Sixth War Area in April 1943.",
+   "src": [
+    "zh:国民革命军第四十四军",
+    "zh:国民革命军第六十七军",
+    "bk:hsu-chang:392"
+   ]
+  },
+  {
+   "id": "c-a44",
+   "name": "44th Army",
+   "zh": "第四十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag29",
+   "rows": [
+    {
+     "from": "1941-10-11",
+     "to": "1943-04-07",
+     "place": "Neixiang area, south-west Henan",
+     "ll": [
+      111.9,
+      33.0
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Left Neixiang in early April 1943 with the 29th Army Group; the earlier stretch is inferred.",
+     "src": [
+      "zh:国民革命军第四十四军"
+     ]
+    },
+    {
+     "from": "1943-04-08",
+     "to": "1943-04-24",
+     "place": "Neixiang to Baokang and Sandouping, crossing the Yangtze",
+     "ll": [
+      111.3,
+      31.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Marched through Baokang to Sandouping and across the Yangtze.",
+     "src": [
+      "zh:国民革命军第四十四军"
+     ]
+    },
+    {
+     "from": "1943-12-14",
+     "to": "1944-05-31",
+     "place": "Liuyang, Hunan (Ninth War Area refit)",
+     "ll": [
+      113.6,
+      28.2
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "After the Changde battle the army was transferred to the Ninth War Area under the 27th Army Group and refitted at Liuyang; exact months not given.",
+     "src": [
+      "zh:国民革命军第四十四军"
+     ]
+    }
+   ],
+   "note": "Sichuan corps of the 29th Army Group.",
+   "src": [
+    "zh:国民革命军第四十四军"
+   ]
+  },
+  {
+   "id": "c-a67",
+   "name": "67th Army",
+   "zh": "第六十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag29",
+   "rows": [
+    {
+     "from": "1941-10-11",
+     "to": "1943-04-07",
+     "place": "Neixiang area, south-west Henan",
+     "ll": [
+      111.9,
+      33.0
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Left Neixiang in early April 1943 with the 29th Army Group; the earlier stretch is inferred.",
+     "src": [
+      "zh:国民革命军第六十七军"
+     ]
+    },
+    {
+     "from": "1943-04-08",
+     "to": "1943-04-24",
+     "place": "Neixiang to Baokang and Sandouping, crossing the Yangtze",
+     "ll": [
+      111.3,
+      31.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Marched through Baokang to Sandouping and across the Yangtze.",
+     "src": [
+      "zh:国民革命军第六十七军"
+     ]
+    },
+    {
+     "from": "1943-06-12",
+     "to": "1943-09-30",
+     "place": "Li County and Taoyuan, north-west Hunan",
+     "ll": [
+      111.6,
+      29.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Headquarters and the 161st Division at Lixian, the 162nd Division at Taoyuan; both divisions went to the 44th Army when the army number was cancelled.",
+     "src": [
+      "zh:国民革命军第六十七军"
+     ]
+    }
+   ],
+   "note": "Sichuan corps of the 29th Army Group, disbanded in autumn 1943 (a different 67th Army was formed in the north-west later that year).",
+   "src": [
+    "zh:国民革命军第六十七军"
+   ]
+  },
+  {
+   "id": "c-ag33",
+   "name": "33rd Army Group",
+   "zh": "第三十三集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa5",
+   "rows": [
+    {
+     "from": "1941-10-06",
+     "to": "1943-04-24",
+     "place": "Han River and Nanzhang, north-west Hubei",
+     "ll": [
+      111.8,
+      31.7
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Between the 1941 Han River battles and the April 1943 chart that puts the group in the Sixth War Area, no source states a sector; the 59th Army commander died at Nanzhang in August 1943.",
+     "src": [
+      "bk:hsu-chang:391",
+      "zh:国民革命军第五十九军"
+     ]
+    },
+    {
+     "from": "1943-06-12",
+     "to": "1943-11-01",
+     "place": "Western Hubei, Nanzhang to Yichang (Sixth War Area)",
+     "ll": [
+      111.5,
+      31.3
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Remained in the Sixth War Area after the western Hubei battle; the 59th Army commander died at Nanzhang on 3 August 1943.",
+     "src": [
+      "bk:hsu-chang:391",
+      "zh:国民革命军第五十九军"
+     ]
+    },
+    {
+     "from": "1943-12-21",
+     "to": "1944-11-30",
+     "place": "Western Hubei (Sixth War Area)",
+     "ll": [
+      111.5,
+      31.0
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Chinese Wikipedia lists the group in 1944 among the Sixth War Area's formations in western Hubei; no sector is given.",
+     "src": [
+      "zh:第六戰區"
+     ]
+    }
+   ],
+   "note": "Feng Zhian's group (59th and 77th Armies), moved from the Han River to the Yangtze front in 1943.",
+   "src": [
+    "bk:hsu-chang:391",
+    "bk:hsu-chang:392",
+    "zh:国民革命军第五十九军",
+    "zh:第六戰區"
+   ]
+  },
+  {
+   "id": "c-a59",
+   "name": "59th Army",
+   "zh": "第五十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag33",
+   "rows": [
+    {
+     "from": "1943-06-12",
+     "to": "1943-11-01",
+     "place": "Nanzhang area, north-west Hubei",
+     "ll": [
+      111.8,
+      31.8
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Its commander Huang Weigang died at Nanzhang on 3 August 1943 and Liu Zhensan succeeded him; the army's own sector is not stated.",
+     "src": [
+      "zh:国民革命军第五十九军"
+     ]
+    }
+   ],
+   "note": "Army of the 33rd Army Group, formerly Zhang Zizhong's.",
+   "src": [
+    "zh:国民革命军第五十九军",
+    "bk:hsu-chang:391"
+   ]
+  },
+  {
+   "id": "c-ag26",
+   "name": "26th Army Group",
+   "zh": "第二十六集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa6",
+   "rows": [
+    {
+     "from": "1941-10-11",
+     "to": "1943-04-24",
+     "place": "Yichang, Dangyang and Sandouping, Hubei",
+     "ll": [
+      111.4,
+      30.8
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "The 75th Army, a corps of the group, held Yichang, Dangyang and Sandouping in early 1943; the 1941-42 stretch is inferred from the posting before and after.",
+     "src": [
+      "zh:国民革命军陆军第七十五军",
+      "bk:hsu-chang:391"
+     ]
+    },
+    {
+     "from": "1943-06-12",
+     "to": "1943-11-01",
+     "place": "Yichang front, Hubei",
+     "ll": [
+      111.4,
+      30.8
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Stayed on the Yichang front after the western Hubei battle.",
+     "src": [
+      "zh:国民革命军陆军第七十五军",
+      "bk:hsu-chang:391"
+     ]
+    },
+    {
+     "from": "1943-12-21",
+     "to": "1944-11-30",
+     "place": "Western Hubei (Sixth War Area)",
+     "ll": [
+      111.4,
+      30.8
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Listed in 1944 among the Sixth War Area's western Hubei formations; the 32nd Army, its corps, refitted in Hubei after Changde.",
+     "src": [
+      "zh:第六戰區",
+      "zh:国民革命军第三十二军"
+     ]
+    }
+   ],
+   "note": "Group under Zhou Ai (later Song Kentang) on the Yichang front.",
+   "src": [
+    "bk:hsu-chang:391",
+    "zh:国民革命军陆军第七十五军",
+    "zh:国民革命军第三十二军",
+    "zh:第六戰區"
+   ]
+  },
+  {
+   "id": "c-a75",
+   "name": "75th Army",
+   "zh": "第七十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag26",
+   "rows": [
+    {
+     "from": "1941-10-11",
+     "to": "1943-04-24",
+     "place": "Yichang, Dangyang and Sandouping, Hubei",
+     "ll": [
+      111.4,
+      30.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Held Yichang, Dangyang and Sandouping in early 1943; the earlier stretch continues its 1940 duty between Yichang and Dangyang.",
+     "src": [
+      "zh:国民革命军陆军第七十五军",
+      "bk:hsu-chang:391"
+     ]
+    },
+    {
+     "from": "1943-06-12",
+     "to": "1943-11-01",
+     "place": "Yichang front, Hubei",
+     "ll": [
+      111.4,
+      30.8
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Stayed on the Yichang front; in June the 13th Division changed places with the 86th Army's 16th.",
+     "src": [
+      "zh:国民革命军陆军第七十五军"
+     ]
+    },
+    {
+     "from": "1944-01-06",
+     "to": "1944-10-31",
+     "place": "Yichang front, Hubei",
+     "ll": [
+      111.4,
+      30.8
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Remained at Yichang until winter 1944, when it went to Chongqing and then back to Xingshan.",
+     "src": [
+      "zh:国民革命军陆军第七十五军"
+     ]
+    }
+   ],
+   "note": "Corps of the 26th Army Group on the Yichang front.",
+   "src": [
+    "zh:国民革命军陆军第七十五军",
+    "bk:hsu-chang:391"
+   ]
+  },
+  {
+   "id": "c-a32",
+   "name": "32nd Army",
+   "zh": "第三十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag26",
+   "rows": [
+    {
+     "from": "1944-01-06",
+     "to": "1944-11-30",
+     "place": "Western Hubei, Sixth War Area (refit)",
+     "ll": [
+      111.3,
+      30.9
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "After the Changde battle the army went back to Hubei for refitting; the place is not given. Song Kentang became group commander in June 1944.",
+     "src": [
+      "zh:国民革命军第三十二军"
+     ]
+    }
+   ],
+   "note": "Corps that refitted in Hubei after the Changde battle.",
+   "src": [
+    "zh:国民革命军第三十二军",
+    "bk:hsu-chang:391"
+   ]
+  },
+  {
+   "id": "c-a94",
+   "name": "94th Army",
+   "zh": "第九十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag10",
+   "rows": [
+    {
+     "from": "1944-01-06",
+     "to": "1944-11-30",
+     "place": "Yangtze front facing Yichang, Hubei",
+     "ll": [
+      111.3,
+      30.7
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Held the river front facing the Japanese at Yichang during 1944.",
+     "src": [
+      "zh:国民革命军第九十四军"
+     ]
+    }
+   ],
+   "note": "Corps of the 10th Army Group on the Yichang river front.",
+   "src": [
+    "zh:国民革命军第九十四军",
+    "bk:hsu-chang:391"
+   ]
+  },
+  {
+   "id": "c-a92",
+   "name": "92nd Army",
+   "zh": "第九十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag10",
+   "rows": [
+    {
+     "from": "1944-03-01",
+     "to": "1944-06-30",
+     "place": "Wanxian, Sichuan (Yangtze defence)",
+     "ll": [
+      108.4,
+      30.8
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Moved from Henan to Wanxian in March 1944 to strengthen the Yangtze defence.",
+     "src": [
+      "zh:国民革命军第九十二军"
+     ]
+    },
+    {
+     "from": "1944-07-01",
+     "to": "1944-12-31",
+     "place": "Shimen, north-west Hunan (Sixth War Area)",
+     "ll": [
+      111.4,
+      29.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Moved to Shimen in July 1944 and joined the Changsha-Hengyang battle under the Sixth War Area.",
+     "src": [
+      "zh:国民革命军第九十二军"
+     ]
+    },
+    {
+     "from": "1945-03-01",
+     "to": "1945-04-05",
+     "place": "Changde, Hunan (refit)",
+     "ll": [
+      111.7,
+      29.0
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Went to Changde for refitting in early spring 1945, before the western Hunan battle.",
+     "src": [
+      "zh:国民革命军第九十二军"
+     ]
+    }
+   ],
+   "note": "Army of the 10th Army Group; moved from Henan to the Yangtze and then to western Hunan in 1944.",
+   "src": [
+    "zh:国民革命军第九十二军",
+    "bk:hsu-chang:446"
+   ]
+  },
+  {
+   "id": "c-d128b",
+   "name": "128th Division",
+   "zh": "第一二八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-wa6",
+   "rows": [
+    {
+     "from": "1940-06-19",
+     "to": "1943-02-14",
+     "place": "Mianyang to Jianli lake country, Hubei",
+     "ll": [
+      113.2,
+      30.2
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Since the Japanese took Yichang in 1940 the Mianyang-Jianli area held the Sixth War Area's southern flank, garrisoned by this division and nine guerrilla brigades.",
+     "src": [
+      "bk:hsu-chang:392",
+      "bk:hsu-chang:491"
+     ]
+    },
+    {
+     "from": "1943-02-15",
+     "to": "1943-02-24",
+     "place": "Mianyang, Hao'xue and Jianli, Hubei",
+     "ll": [
+      113.1,
+      30.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d40",
+      "d13",
+      "d58"
+     ],
+     "note": "Japanese 40th, 13th and 58th Divisions attacked on 15 February; the division held prepared positions until 24 February and then broke into small units.",
+     "src": [
+      "bk:hsu-chang:491",
+      "bk:hsu-chang:492"
+     ]
+    },
+    {
+     "from": "1943-02-25",
+     "to": "1943-12-31",
+     "place": "Mianyang and Jianli lake country, Hubei (guerrilla)",
+     "ll": [
+      113.1,
+      30.2
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Split into small units that continued guerrilla warfare behind Japanese lines.",
+     "src": [
+      "bk:hsu-chang:492"
+     ]
+    }
+   ],
+   "note": "Wang Jingzai's division, the garrison of the Mianyang lake-delta base with guerrilla brigades.",
+   "src": [
+    "bk:hsu-chang:391",
+    "bk:hsu-chang:392",
+    "bk:hsu-chang:491",
+    "bk:hsu-chang:492"
+   ]
+  }
+ ],
+ "open": [
+  "Hsu and Chang place the 173rd Division with the 7th Corps in December 1942 [[bk:hsu-chang:490]]; other sources attach it to the 84th Army, so it is left out here.",
+  "Chinese Wikipedia lists the 33rd Army Group under the Tenth War Area in January 1945 [[zh:第十戰區]], but Hsu and Chang keep it in the Sixth War Area; the existing western Hubei rows follow Hsu and Chang.",
+  "Chinese Wikipedia has the 41st Army in the western Hubei and Changde battles of 1943 [[zh:国民革命军第四十一军]], which no order of battle read here supports; it is not mapped for that year.",
+  "The 39th Army is in the 21st Army Group (Dabie) from January 1943 per Chinese Wikipedia but in the River Defence Army in winter 1944 per Hsu and Chang; the transfer date is unknown, so 1944 is left blank.",
+  "Tang Enbo's 31st Army Group (13th and 85th Armies) was at Fuyang, Mengcheng and Lushan in 1942 [[zh:国民革命军第八十五军]] but its war-area assignment for 1942-43 is not stated, so it is not mapped.",
+  "Sectors of the 33rd and 26th Army Groups and the 75th Army between 1941 and April 1943 are inferred; no source read gives a Han River or Yichang sector for those months.",
+  "The 10th Army Group's 1944 sector is not given: its 92nd Army went to Hunan in July 1944 while Chinese Wikipedia still lists the group under western Hubei.",
+  "Japanese official history (Senshi vol. 55) names the Chinese Sixth War Area forces only in general terms in the pages read; its text is too garbled to fix any additional station."
+ ]
+}

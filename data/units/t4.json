@@ -1,0 +1,83 @@
+{
+ "id": "t4",
+ "name": "4th Tank Division",
+ "ja": "戦車第4師団",
+ "callsign": "鋼 Hagane (Steel)",
+ "kind": "tank",
+ "cohort": "late",
+ "home": "Narashino, Chiba",
+ "raised": "1944-07-06",
+ "ended": "1945-08",
+ "fate": "demobilised",
+ "fateNote": "Demobilised in Chiba without seeing combat",
+ "tag": "The army schools' own tank division, kept for Tokyo",
+ "stays": [
+  {
+   "from": "1944-07-06",
+   "th": "JPN",
+   "army": "a36",
+   "place": "Narashino and Chiba",
+   "note": "Formed from the demonstration units of the army schools as a mobile reserve for Kantō. Hayashi lists it at Chiba in the 36th Army of the Twelfth Area Army, with the 1st Tank Division near Tochigi [[bk:hayashi-kogun:164]]."
+  }
+ ],
+ "regiments": [
+  "28th Tank Regiment",
+  "29th Tank Regiment",
+  "30th Tank Regiment"
+ ],
+ "regimentNote": "No motorised infantry or self-propelled artillery regiment.",
+ "commanders": [
+  {
+   "name": "Nagura Shiori",
+   "ja": "名倉栞",
+   "from": "1944-07-08"
+  },
+  {
+   "name": "Kan'in Haruhito (Prince, acting)",
+   "ja": "閑院宮春仁王",
+   "from": "1945-08-12"
+  },
+  {
+   "name": "Nagura Shiori",
+   "ja": "名倉栞",
+   "from": "1945-08-16"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The last of the four tank divisions was ordered formed in July 1944 from the demonstration units of the tank, cavalry, artillery, engineer and transport schools. Ness says it took shape only when the 30th Tank Regiment joined the 28th and 29th [[bk:ness-1:302]]. It had some of the newest Japanese tanks but no infantry or self-propelled artillery regiment, and it waited out the war in Chiba.",
+ "story": [
+  {
+   "date": "1944-07-06",
+   "title": "Built from the schools",
+   "text": "Instructors and demonstration troops formed three tank regiments under 36th Army, the reserve for the defence of Tokyo."
+  },
+  {
+   "date": "1945-04",
+   "title": "Strengthened against aircraft",
+   "text": "A machine-cannon unit was added. The division also received Type 3 Chi-Nu tanks, built for the home defence."
+  },
+  {
+   "date": "1945-08-12",
+   "title": "A prince in command",
+   "text": "Prince Kan'in Haruhito took over as acting commander for the four days around the surrender, after which Nagura returned."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:4th Tank Division (Imperial Japanese Army)",
+  "ja:戦車第4師団 (日本軍)",
+  "ja:本土決戦",
+  "bk:ness-1:302",
+  "bk:hayashi-kogun:164",
+  "bk:hayashi-kogun:145",
+  "bk:hayashi-kogun:182",
+  "bk:dunnigan-encyc:332"
+ ],
+ "uncertain": [
+  "EN says the division was based at Fukuoka on Kyushu [[en:4th Tank Division (Imperial Japanese Army)]], but also describes it as formed at Chiba; JA gives Chiba as its final position and is followed [[ja:戦車第4師団 (日本軍)]].",
+  "EN gives no date for the delivery of Type 3 tanks; they are mentioned under April 1945 only for convenience.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Kan'in Haruhito (Prince, acting).",
+  "Dunnigan and Nofi say the 4th Tank Division was raised in Manchuria in mid-1944 and committed to the south China offensive before going to Japan [[bk:dunnigan-encyc:332]]. That contradicts this page, which follows JA and Ness: formed in Japan from school demonstration units in July 1944 [[bk:ness-1:302]] and never in China. Hayashi counts only one tank division in China at the end of 1944 [[bk:hayashi-kogun:145]] and places the 4th at Chiba [[bk:hayashi-kogun:164]], so Dunnigan is not followed.",
+  "Hayashi counts four tank divisions in the army at the surrender [[bk:hayashi-kogun:182]], matching Dunnigan and Nofi [[bk:dunnigan-encyc:332]]."
+ ]
+}

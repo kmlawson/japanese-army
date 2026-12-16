@@ -1,0 +1,166 @@
+{
+ "id": "a14",
+ "name": "14th Army",
+ "ja": "第14軍",
+ "callsign": null,
+ "level": "army",
+ "theatre": "PHI",
+ "hq": "Manila",
+ "periods": [
+  {
+   "from": "1941-11-06",
+   "to": "1944-07-28"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1941-11-06",
+   "army": "southern"
+  },
+  {
+   "from": "1942-06",
+   "army": "ihq"
+  },
+  {
+   "from": "1944-03",
+   "army": "southern"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Honma Masaharu",
+   "ja": "本間雅晴",
+   "from": "1941-11-06"
+  },
+  {
+   "name": "Tanaka Shizuichi",
+   "ja": "田中静壱",
+   "from": "1942-08-01"
+  },
+  {
+   "name": "Kuroda Shigenori",
+   "ja": "黒田重徳",
+   "from": "1943-05-19"
+  }
+ ],
+ "tag": "Took the Philippines late and at unexpected cost",
+ "summary": "Formed to conquer the Philippines. It entered Manila in eleven days but lost its best division to the Java operation and was then held for three months on Bataan. Its troops drove the prisoners taken there on the Bataan Death March. From mid-1942 it was an occupation army fighting a growing guerrilla war, reporting straight to Tokyo until March 1944. In July 1944 it was enlarged and renamed the 14th Area Army.",
+ "story": [
+  {
+   "date": "1941-12-22",
+   "title": "Main landing at Lingayen Gulf",
+   "text": "The 48th Division and part of the 16th landed in heavy surf. The rest of the 16th Division came ashore at Lamon Bay two days later, setting up a pincer on Manila."
+  },
+  {
+   "date": "1942-01-02",
+   "title": "Manila occupied",
+   "text": "The capital, declared an open city a week earlier, was entered without a fight. The American and Filipino forces had withdrawn into Bataan."
+  },
+  {
+   "date": "1942-01-14",
+   "title": "48th Division taken away",
+   "text": "The army's strongest formation was reassigned to the 16th Army for Java. Imperial Headquarters decided on this in late December and Honma learned of it through Southern Army on 2 January; the second-line 65th Brigade, which he had already called forward three weeks early, reached Luzon on 1 January and took the division's place on Bataan [[bk:morton-strategy:182]]."
+  },
+  {
+   "date": "1942-02-08",
+   "title": "First Bataan offensive halted",
+   "text": "Honma stopped the attack. The 65th Brigade had lost about two thirds of its men, and the opposing force proved some three times larger than estimated. Morton gives about 7,000 casualties for the 14th Army in the first battle and has the brigade commander calling it 'in the extreme stages of exhaustion' by late January, with the Americans settled on their final line from 26 January [[bk:morton-strategy:184]]."
+  },
+  {
+   "date": "1942-04-03",
+   "title": "Second offensive",
+   "text": "Reinforced by the 4th Division, a detachment of the 21st and heavy artillery, the army broke the line at Mount Samat within days."
+  },
+  {
+   "date": "1942-04-09",
+   "title": "Bataan surrenders; the Death March",
+   "text": "Some 75,000 Filipino and American prisoners were marched about 65 miles north without adequate food or water, and many were killed or died on the way."
+  },
+  {
+   "date": "1942-05-06",
+   "title": "Corregidor falls",
+   "text": "4th Division troops landed on the island on the night of 5 May. Wainwright surrendered the next day. Morton adds that Honma, after the surrender dispute, was relieved of command and spent the rest of the war on inactive status [[bk:morton-strategy:268]]."
+  },
+  {
+   "date": "1942-06",
+   "title": "Direct control from Tokyo",
+   "text": "The army left the Southern Expeditionary Army Group, which was judged too far away to run the Philippines. Honma was replaced in August."
+  },
+  {
+   "date": "1943-11",
+   "title": "Garrison reorganised",
+   "text": "Independent garrison units and part of the 65th Brigade were turned into independent mixed brigades for anti-guerrilla duty."
+  },
+  {
+   "date": "1944-06",
+   "title": "Four new divisions",
+   "text": "The mixed brigades were expanded into the 100th, 102nd, 103rd and 105th Divisions as an American return became likely."
+  },
+  {
+   "date": "1944-07-28",
+   "title": "Becomes the 14th Area Army",
+   "text": "The headquarters was raised to area army status, still under Kuroda."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1941-12",
+   "title": "Invasion of the Philippines",
+   "items": [
+    "16th Division",
+    "48th Division",
+    "65th Brigade"
+   ]
+  },
+  {
+   "date": "1942-04",
+   "title": "Second Bataan offensive",
+   "items": [
+    "4th Division",
+    "16th Division",
+    "65th Brigade",
+    "21st Division detachment (Nagano)",
+    "1st Artillery Headquarters"
+   ]
+  },
+  {
+   "date": "1944-06",
+   "title": "Expanded garrison",
+   "items": [
+    "16th Division",
+    "30th Division (Mindanao)",
+    "100th Division",
+    "102nd Division",
+    "103rd Division",
+    "105th Division",
+    "55th Independent Mixed Brigade"
+   ]
+  }
+ ],
+ "strengthNote": "About 43,110 men at the outset. The Japanese campaign article gives 4,130 killed, 6,808 wounded and 287 missing for the conquest.",
+ "sources": [
+  "ja:第14方面軍 (日本軍)",
+  "en:Fourteenth Area Army",
+  "ja:フィリピンの戦い (1941年-1942年)",
+  "en:Battle of Bataan",
+  "en:Battle of Corregidor",
+  "ja:第48師団 (日本軍)",
+  "bk:rottman-conquest:73",
+  "bk:morton-strategy:182",
+  "bk:morton-strategy:184",
+  "bk:morton-strategy:268",
+  "bk:hayashi-kogun:30",
+  "bk:hayashi-kogun:121"
+ ],
+ "uncertain": [
+  "The move to direct Imperial Headquarters control is given as June 1942 in the chronology and July 1942 in the quoted staff memorandum.",
+  "The English article lists the 56th Division in the initial order of battle; the Japanese page does not, and other pages place that division in Burma via the 25th Army.",
+  "English says the 4th and 30th Divisions joined in July 1942; Japanese has the 4th going home then and the 30th joining in April 1944.",
+  "The Japanese page gives 8 December landings on outlying islands before the main landing.",
+  "Tanaka's start on 1 August 1942 is the Japanese page's date [[ja:第14方面軍 (日本軍)]]. Rottman says Homma was recalled after 29 June 1942, was relieved by Tanaka and was placed on the reserve list in August 1943 [[bk:rottman-conquest:73]]. That may merge two events.",
+  "Hayashi gives the date of the 14th Army's promotion to area army as August 1944, operational from 9 August, under Kuroda, with the 35th Army forming under it [[bk:hayashi-kogun:121]]; the 28 July end date used here is from the earlier sources.",
+  "Morton puts the loss of the 48th Division as decided late in December 1941 and notified on 2 January 1942 [[bk:morton-strategy:182]]; the 14 January date in the story is the formal reassignment from the Japanese page.",
+  "Hayashi's November 1941 table lists the 14th Army as the 16th and 48th Divisions and the 65th Independent Mixed Brigade, matching the first order of battle here [[bk:hayashi-kogun:30]].",
+  "A translator's note in Hayashi says the 14th Army was deactivated and replaced by the 14th Area Army on 4 August 1944, against 28 July here and 9 August in his text [[bk:hayashi-kogun:126; bk:hayashi-kogun:121]]. Hayashi blames the 'lack of enthusiasm' of Kuroda, commanding the army and then the area army, for the poor preparation of the Philippines [[bk:hayashi-kogun:126]]."
+ ]
+}

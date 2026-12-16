@@ -1,0 +1,107 @@
+{
+ "id": "garrison",
+ "name": "China Garrison Army",
+ "ja": "支那駐屯軍",
+ "callsign": null,
+ "level": "army",
+ "theatre": "NCH",
+ "hq": "Tianjin",
+ "periods": [
+  {
+   "from": "1937-01",
+   "to": "1937-08-31"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1937-01",
+   "army": "ihq"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Tashiro Kanichiro",
+   "ja": "田代皖一郎",
+   "from": "1936-05-01"
+  },
+  {
+   "name": "Katsuki Kiyoshi",
+   "ja": "香月清司",
+   "from": "1937-07-11"
+  }
+ ],
+ "tag": "The Tianjin garrison whose clash at Marco Polo Bridge began the war",
+ "summary": "This small force was stationed around Beiping and Tianjin under the Boxer Protocol of 1901 and answered directly to Tokyo. It was strengthened to a brigade in the spring of 1936, against Chinese protests. On the night of 7 July 1937 one of its companies on exercise near the Marco Polo Bridge clashed with Chinese troops, and the incident grew into full-scale war. Reinforced from Manchuria, Korea and Japan, it took Beiping and Tianjin at the end of the month. On 31 August it was turned into the 1st Army under the new North China Area Army.",
+ "story": [
+  {
+   "date": "1936",
+   "title": "Orders to train against the Red Army",
+   "text": "Kogun records that in 1936 the General Staff ordered the China Garrison Army at Tianjin to train its men to fight the Soviet army, while its war plans for North China foresaw taking Tianjin and Beiping with two or three divisions [[bk:hayashi-kogun:9]]."
+  },
+  {
+   "date": "1936-04",
+   "title": "Garrison strengthened",
+   "text": "Infantry, artillery, tank, cavalry and engineer units were added and the garrison became a brigade-sized force."
+  },
+  {
+   "date": "1937-07-07",
+   "title": "Marco Polo Bridge",
+   "text": "Shots were exchanged near Wanping during a night exercise by the 1st Garrison Regiment under Mutaguchi Renya. Local truce talks went on while both governments sent troops."
+  },
+  {
+   "date": "1937-07-11",
+   "title": "New commander and reinforcements",
+   "text": "Katsuki replaced the gravely ill Tashiro, who died shortly afterwards. The 20th Division from Korea and two mixed brigades from Manchuria were sent, and then the 5th, 6th and 10th Divisions from Japan. Kogun says Katsuki, who aligned himself with the hard-line supporters of a tough policy, replaced Tashiro, 'an authority on China', who died of illness in July [[bk:hayashi-kogun:10]]."
+  },
+  {
+   "date": "1937-07-28",
+   "title": "Attack on Beiping and Tianjin",
+   "text": "The army opened a general offensive south of Beiping. Both cities were in Japanese hands within days."
+  },
+  {
+   "date": "1937-08-31",
+   "title": "Converted into the 1st Army",
+   "text": "The headquarters became the 1st Army. The original garrison troops stayed as the China Garrison Mixed Brigade, later the core of the 27th Division."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1937-07",
+   "title": "At the Marco Polo Bridge incident",
+   "items": [
+    "China Garrison Infantry Brigade (Kawabe Masakazu)",
+    "1st Garrison Infantry Regiment (Mutaguchi Renya)",
+    "2nd Garrison Infantry Regiment (Kayashima)",
+    "Artillery regiment, tank, cavalry and engineer units"
+   ]
+  },
+  {
+   "date": "1937-07-28",
+   "title": "At the general offensive",
+   "items": [
+    "China Garrison Infantry Brigade",
+    "20th Division",
+    "1st and 11th Independent Mixed Brigades",
+    "5th, 6th, 10th Divisions on the way from Japan"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:支那駐屯軍",
+  "en:Marco Polo Bridge incident",
+  "en:Battle of Beiping–Tianjin",
+  "en:Japanese China Garrison Army",
+  "bk:hayashi-kogun:9",
+  "bk:hayashi-kogun:10",
+  "bk:hayashi-kogun:239",
+  "bk:hayashi-kogun:240"
+ ],
+ "uncertain": [
+  "The English page gives 26 August 1937 for the abolition; the Japanese page's 31 August is used.",
+  "Who fired first on 7 July 1937 is not established.",
+  "The garrison dates from 1901; the period starts at January 1937 only because the dataset does.",
+  "Kogun's digest has Yamashita commanding the China Garrison Mixed Brigade from August 1937 [[bk:hayashi-kogun:240]], the unit into which the original garrison troops were turned; and Umezu commanding the China Garrison Army from March 1934 (the Ho-Umezu Agreement of June 1935) [[bk:hayashi-kogun:239]], before the period of this list begins.",
+  "Kogun says the cause of the 7 July 1937 incident has never been exhaustively investigated and that suspicions of a staged incident are not dispelled [[bk:hayashi-kogun:9]]; it also says the Kwantung Army wished to send troops into north China [[bk:hayashi-kogun:10]]."
+ ]
+}

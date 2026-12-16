@@ -1,0 +1,1658 @@
+{
+ "group": "Homeland divisions: coastal and mobile, 1945 waves",
+ "forces": [
+  {
+   "id": "f-d140",
+   "name": "140th Division",
+   "ja": "第140師団",
+   "sh": "140D",
+   "kind": "latediv",
+   "army": "a53",
+   "rows": [
+    [
+     "1945-02-28",
+     "Tokyo",
+     139.75,
+     35.68,
+     "Mobilised in the Tokyo military district (New mobilisation (order of 28 Feb 1945))"
+    ],
+    [
+     "~1945-05",
+     "Fujisawa, Sagami Bay coast",
+     139.49,
+     35.34,
+     "Listed at Fujisawa, in the 53rd Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 401-404.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Sector is the Sagami Bay coast; the division HQ town is not in the cached sources.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at Fujisawa, in the 53rd Army [[bk:hayashi-kogun:164]]. The earlier reading for this row, \"Hiratsuka, Sagami Bay coast\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d142",
+   "name": "142nd Division",
+   "ja": "第142師団",
+   "sh": "142D",
+   "kind": "latediv",
+   "army": "aa11",
+   "rows": [
+    [
+     "1945-04-09",
+     "Sendai, Tohoku",
+     140.87,
+     38.26,
+     "Raised (Ordered 28 Feb, activated 9 Apr); sector: directly under the 11th Area Army, Tohoku"
+    ],
+    [
+     "~1945-08",
+     "Yoshioka, Miyagi",
+     140.9,
+     38.47,
+     "Listed at Yoshioka, directly under the 11th Area Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 405-408.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第11方面軍 (日本軍)",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Only the August 1945 sector is known; formation place taken from the JA division list depot.",
+    "Hayashi puts it at Yoshioka, directly under the 11th Area Army [[bk:hayashi-kogun:164]]. The August row is taken from this list; the formation row is the depot from the JA division list."
+   ]
+  },
+  {
+   "id": "f-d143",
+   "name": "143rd Division",
+   "ja": "第143師団",
+   "sh": "143D",
+   "kind": "latediv",
+   "army": "a54",
+   "rows": [
+    [
+     "1945-04-06",
+     "Nagoya",
+     136.9,
+     35.18,
+     "Mobilised in the Nagoya military district (Ordered 28 Feb, activated 6 Apr)"
+    ],
+    [
+     "~1945-05",
+     "Kanasashi, Lake Hamana (northeast shore)",
+     137.7,
+     34.8,
+     "Listed at near Kanasashi on the northeast shore of Lake Hamana, in the 54th Army in the August 1945 order of battle [[bk:hayashi-kogun:165]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 409-412.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "HQ town inferred from the 54th Army sector, not named.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at near Kanasashi on the northeast shore of Lake Hamana, in the 54th Army [[bk:hayashi-kogun:165]]. The earlier reading for this row, \"Hamamatsu, Enshu coast\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d144",
+   "name": "144th Division",
+   "ja": "第144師団",
+   "sh": "144D",
+   "kind": "latediv",
+   "army": "aa15",
+   "rows": [
+    [
+     "1945-02-28",
+     "Osaka area",
+     135.52,
+     34.68,
+     "Raised (New mobilisation (order of 28 Feb 1945)); sector: directly under the 15th Area Army, Kansai"
+    ],
+    [
+     "~1945-08",
+     "Wakayama",
+     135.17,
+     34.23,
+     "Listed at Wakayama, directly under the 15th Area Army in the August 1945 order of battle [[bk:hayashi-kogun:165]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 413-416.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第15方面軍 (日本軍)",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "Only the August 1945 sector is known; formation place taken from the JA division list depot.",
+    "Hayashi puts it at Wakayama, directly under the 15th Area Army [[bk:hayashi-kogun:165]]. The August row is taken from this list; the formation row is the depot from the JA division list."
+   ]
+  },
+  {
+   "id": "f-d145",
+   "name": "145th Division",
+   "ja": "第145師団",
+   "sh": "145D",
+   "kind": "latediv",
+   "army": "a56",
+   "rows": [
+    [
+     "1945-02-28",
+     "Hiroshima",
+     132.46,
+     34.4,
+     "Mobilised in the Hiroshima military district (New mobilisation (order of 28 Feb 1945))"
+    ],
+    [
+     "~1945-05",
+     "Ashiya, Fukuoka",
+     130.66,
+     33.89,
+     "Listed at Ashiya, in the 56th Army in the August 1945 order of battle [[bk:hayashi-kogun:165]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 417-420.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第56軍 (日本軍)",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "Exact HQ town not in the cached sources; Fukuoka used for the 56th Army area.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at Ashiya, in the 56th Army [[bk:hayashi-kogun:165]]. The earlier reading for this row, \"Fukuoka\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d146",
+   "name": "146th Division",
+   "ja": "第146師団",
+   "sh": "146D",
+   "kind": "latediv",
+   "army": "a40",
+   "rows": [
+    [
+     "1945-02-28",
+     "Kumamoto",
+     130.7,
+     32.8,
+     "Mobilised in the Kumamoto military district (New mobilisation (order of 28 Feb 1945))"
+    ],
+    [
+     "~1945-05",
+     "Southern Satsuma Peninsula",
+     130.3,
+     31.38,
+     "40th Army, southernmost Kyushu (Ness, Drea)"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 421-424.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "bk:drea-service:160",
+    "bk:drea-service:162",
+    "bk:drea-service:146",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第40軍 (日本軍)",
+    "bk:hayashi-kogun:167"
+   ],
+   "uncertain": [
+    "Peninsula point is an estimate; sources say only southernmost Kyushu / southwest coast.",
+    "List note: Southernmost Kyushu; later southwest coast (Allied identification, July-Aug 1945)",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi's list of the homeland order of battle just before the surrender puts it at the southern Satsuma Peninsula, in the 40th Army [[bk:hayashi-kogun:167]]. This agrees with, or does not alter, the station already shown."
+   ]
+  },
+  {
+   "id": "f-d147",
+   "name": "147th Division",
+   "ja": "第147師団",
+   "sh": "147D",
+   "kind": "latediv",
+   "army": "a52",
+   "rows": [
+    [
+     "1945-02-28",
+     "Asahikawa",
+     142.37,
+     43.77,
+     "Mobilised in the Asahikawa military district (New mobilisation (order of 28 Feb 1945))"
+    ],
+    [
+     "~1945-06",
+     "Ichinomiya, Chiba",
+     140.37,
+     35.37,
+     "Listed at Ichinomiya, in the 52nd Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 425-428.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Raised at Asahikawa per the JA division list yet ended under the 52nd Army in Chiba; date of the move and exact sector not in the cached sources.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at Ichinomiya, in the 52nd Army [[bk:hayashi-kogun:164]]. The earlier reading for this row, \"Kujukuri coast, Chiba\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d151",
+   "name": "151st Division",
+   "ja": "第151師団",
+   "sh": "151D",
+   "kind": "latediv",
+   "army": "a51",
+   "rows": [
+    [
+     "1945-04-09",
+     "Utsunomiya",
+     139.88,
+     36.55,
+     "Mobilised in the Utsunomiya military district (Ordered 28 Feb, activated 9 Apr)"
+    ],
+    [
+     "~1945-05",
+     "Ota, Gunma",
+     139.38,
+     36.29,
+     "Listed at Ota, in the 51st Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 433-436.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Sector is the 51st Army coast; HQ town not named.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at Ota, in the 51st Army [[bk:hayashi-kogun:164]]. The earlier reading for this row, \"Kashima coast, Ibaraki\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d152",
+   "name": "152nd Division",
+   "ja": "第152師団",
+   "sh": "152D",
+   "kind": "latediv",
+   "army": "a52",
+   "rows": [
+    [
+     "1945-02-28",
+     "Kanazawa",
+     136.65,
+     36.56,
+     "Mobilised in the Kanazawa military district (New mobilisation (order of 28 Feb 1945))"
+    ],
+    [
+     "~1945-06",
+     "Yokaichiba, Chiba",
+     140.55,
+     35.72,
+     "Listed at near Yokaichiba, in the 52nd Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 437-440.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Raised at Kanazawa; exact sector in Chiba not in the cached sources.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at near Yokaichiba, in the 52nd Army [[bk:hayashi-kogun:164]]. The earlier reading for this row, \"Chiba, 52nd Army sector\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d153",
+   "name": "153rd Division",
+   "ja": "第153師団",
+   "sh": "153D",
+   "kind": "latediv",
+   "army": "aa13",
+   "rows": [
+    [
+     "1945-04-08",
+     "Kyoto area, Kinki",
+     135.77,
+     35.0,
+     "Raised (Ordered 28 Feb, activated 8 Apr); sector: directly under the 13th Area Army (JA list); exact sector: unknown"
+    ],
+    [
+     "~1945-08",
+     "Ujiyamada (Ise)",
+     136.71,
+     34.49,
+     "Listed at Ujiyamada, directly under the 13th Area Army in the August 1945 order of battle [[bk:hayashi-kogun:165]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 441-444.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第13方面軍 (日本軍)",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "The JA 13th Area Army page lists it among direct units without a place; the depot is shown.",
+    "Hayashi puts it at Ujiyamada, directly under the 13th Area Army [[bk:hayashi-kogun:165]]. The August row is taken from this list; the formation row is the depot from the JA division list."
+   ]
+  },
+  {
+   "id": "f-d154",
+   "name": "154th Division",
+   "ja": "第154師団",
+   "sh": "154D",
+   "kind": "latediv",
+   "army": "a57",
+   "rows": [
+    [
+     "1945-02-28",
+     "Hiroshima",
+     132.46,
+     34.4,
+     "Mobilised in the Hiroshima military district (New mobilisation (order of 28 Feb 1945))"
+    ],
+    [
+     "~1945-05",
+     "Saito, Miyazaki coast",
+     131.4,
+     32.1,
+     "57th Army, Koyu district on the Hyuga coast (JA 57th Army page, \"Goro group\")"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 445-448.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "bk:drea-service:159",
+    "bk:drea-service:163",
+    "bk:drea-service:146",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第57軍 (日本軍)",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "Ness and Drea say south-central then east coast near Miyazaki.",
+    "List note: South-central then east coast of Kyushu, near Miyazaki (identified July 1945)",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi's list of the homeland order of battle just before the surrender puts it at the Miyazaki front, in the 57th Army [[bk:hayashi-kogun:165]]. This agrees with, or does not alter, the station already shown."
+   ]
+  },
+  {
+   "id": "f-d155",
+   "name": "155th Division",
+   "ja": "第155師団",
+   "sh": "155D",
+   "kind": "latediv",
+   "army": "a55",
+   "rows": [
+    [
+     "1945-02-28",
+     "Zentsuji",
+     133.78,
+     34.22,
+     "Mobilised in the Zentsuji military district (New mobilisation (order of 28 Feb 1945))"
+    ],
+    [
+     "~1945-05",
+     "Kochi plain",
+     133.53,
+     33.56,
+     "55th Army, Tosa Bay coast of Kochi"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 449-452.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第55軍 (日本軍)",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi's list of the homeland order of battle just before the surrender puts it at near Kochi, in the 55th Army [[bk:hayashi-kogun:165]]. This agrees with, or does not alter, the station already shown."
+   ]
+  },
+  {
+   "id": "f-d156",
+   "name": "156th Division",
+   "ja": "第156師団",
+   "sh": "156D",
+   "kind": "latediv",
+   "army": "a57",
+   "rows": [
+    [
+     "1945-02-28",
+     "Kurume",
+     130.51,
+     33.32,
+     "Mobilised in the Kurume military district (New mobilisation (order of 28 Feb 1945))"
+    ],
+    [
+     "~1945-05",
+     "Miyazaki",
+     131.42,
+     31.91,
+     "57th Army, Miyazaki coast (Drea: near Miyazaki, May 1945)"
+    ],
+    [
+     "~1945-07",
+     "Kobayashi",
+     130.97,
+     31.99,
+     "Later reported near Kobayashi (Drea)"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 453-456.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "bk:drea-service:151",
+    "bk:drea-service:163",
+    "bk:drea-service:146",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第57軍 (日本軍)",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "List note: Near Miyazaki on the east coast of Kyushu, later near Kobayashi",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi's list of the homeland order of battle just before the surrender puts it at the Miyazaki front, in the 57th Army [[bk:hayashi-kogun:165]]. This agrees with, or does not alter, the station already shown.",
+    "Hayashi puts the 156th on the Miyazaki front [[bk:hayashi-kogun:165]], while the 25th Division is the one he places at Kobayashi [[bk:hayashi-kogun:167]]; the Kobayashi row for the 156th comes from the allied identification in the list note. Not reconciled."
+   ]
+  },
+  {
+   "id": "f-d157",
+   "name": "157th Division",
+   "ja": "第157師団",
+   "sh": "157D",
+   "kind": "latediv",
+   "army": "a50",
+   "rows": [
+    [
+     "1945-04-10",
+     "Hirosaki, Aomori",
+     140.47,
+     40.6,
+     "Raised (Ordered 28 Feb, activated 10 Apr); sector: 50th Army, northern Tohoku"
+    ],
+    [
+     "~1945-08",
+     "Sanbongi, Aomori",
+     140.4,
+     40.87,
+     "Listed at Sanbongi, in the 50th Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 457-460.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Army HQ town not in the cached 11th Area Army page; Hirosaki is the depot.",
+    "Hayashi puts it at Sanbongi, in the 50th Army [[bk:hayashi-kogun:164]]. The August row is taken from this list; the formation row is the depot from the JA division list."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d160",
+   "name": "160th Division",
+   "ja": "第160師団",
+   "sh": "160D",
+   "kind": "latediv",
+   "army": "aa17",
+   "rows": [
+    [
+     "1945-02-28",
+     "Pyongyang",
+     125.75,
+     39.02,
+     "Raised at Pyongyang; listed under the 17th Area Army in Korea"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Four infantry regiments: coastal regiments and a mobile one, numbered 461-464.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:181",
+    "bk:ness-1:184",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第17方面軍 (日本軍)",
+    "bk:hayashi-kogun:172"
+   ],
+   "uncertain": [
+    "The 17th Area Army page lists the 160th with the Korea divisions, so it was not in the Japanese home islands.",
+    "The list places it under the homeland groups but the 17th Area Army page puts it in Korea; kept at Pyongyang.",
+    "Contradiction: Hayashi lists the 160th, with the 150th, in the coastal area of southwestern Korea at the surrender, under the 58th Army raised in 1945 [[bk:hayashi-kogun:172]]. The Pyongyang row is the JA depot note and is probably the formation place, not the final deployment."
+   ]
+  },
+  {
+   "id": "f-d201",
+   "name": "201st Division",
+   "ja": "第201師団",
+   "sh": "201D",
+   "kind": "latediv",
+   "army": "a36",
+   "rows": [
+    [
+     "1945-04-02",
+     "Tokyo",
+     139.75,
+     35.68,
+     "Mobilised in the Tokyo military district (New mobilisation (order of 2 Apr 1945))"
+    ],
+    [
+     "~1945-06",
+     "Kawagoe, Saitama",
+     139.49,
+     35.92,
+     "Listed at near Kawagoe, in the 36th Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (501-503), a field artillery regiment, a trench mortar regiment and an anti-tank battalion.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:184",
+    "bk:ness-1:185",
+    "bk:drea-service:7",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Exact location in the Kanto plain not in the cached sources.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at near Kawagoe, in the 36th Army [[bk:hayashi-kogun:164]]. The earlier reading for this row, \"Kanto plain, Sano area\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d202",
+   "name": "202nd Division",
+   "ja": "第202師団",
+   "sh": "202D",
+   "kind": "latediv",
+   "army": "a36",
+   "rows": [
+    [
+     "1945-04-02",
+     "Sendai",
+     140.87,
+     38.26,
+     "Mobilised in the Sendai military district (New mobilisation (order of 2 Apr 1945))"
+    ],
+    [
+     "~1945-06",
+     "Maebashi, Gunma",
+     139.06,
+     36.39,
+     "Listed at Maebashi, in the 36th Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (504-506), a mountain artillery regiment, a trench mortar regiment and an anti-tank battalion.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:184",
+    "bk:ness-1:185",
+    "bk:drea-service:7",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Exact location in the Kanto plain not in the cached sources; Kumagaya is a placeholder.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at Maebashi, in the 36th Army [[bk:hayashi-kogun:164]]. The earlier reading for this row, \"Kanto plain, Kumagaya area\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d205",
+   "name": "205th Division",
+   "ja": "第205師団",
+   "sh": "205D",
+   "kind": "latediv",
+   "army": "a55",
+   "rows": [
+    [
+     "1945-04-02",
+     "Hiroshima",
+     132.46,
+     34.4,
+     "Mobilised in the Hiroshima military district (New mobilisation (order of 2 Apr 1945))"
+    ],
+    [
+     "~1945-06",
+     "Kochi plain",
+     133.5,
+     33.58,
+     "55th Army, Shikoku (JA army page)"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (507-509), a field artillery regiment, a trench mortar regiment and an anti-tank battalion.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:184",
+    "bk:ness-1:185",
+    "bk:drea-service:218",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第55軍 (日本軍)",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "The list row says Kyushu (Drea p218) while the JA 15th Area Army and 55th Army pages put it in Shikoku under the 55th Army; Shikoku used.",
+    "List note: Kyushu",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi's list of the homeland order of battle just before the surrender puts it at near Kochi, in the 55th Army [[bk:hayashi-kogun:165]]. This agrees with, or does not alter, the station already shown."
+   ]
+  },
+  {
+   "id": "f-d206",
+   "name": "206th Division",
+   "ja": "第206師団",
+   "sh": "206D",
+   "kind": "latediv",
+   "army": "aa16",
+   "rows": [
+    [
+     "1945-04-02",
+     "Kumamoto",
+     130.7,
+     32.8,
+     "Mobilised in the Kumamoto military district (New mobilisation (order of 2 Apr 1945))"
+    ],
+    [
+     "~1945-07",
+     "Izaku sector, west Satsuma Peninsula",
+     130.28,
+     31.5,
+     "Listed at the Izaku sector on the west shore of the Satsuma Peninsula, in the 40th Army in the August 1945 order of battle [[bk:hayashi-kogun:167]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (510-512), a mountain artillery regiment, a trench mortar regiment and an anti-tank battalion.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:184",
+    "bk:ness-1:185",
+    "bk:drea-service:159",
+    "bk:drea-service:162",
+    "bk:drea-service:218",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第16方面軍 (日本軍)",
+    "bk:hayashi-kogun:167"
+   ],
+   "uncertain": [
+    "List note: Kyushu, then the southwest coast (identified July and Aug 1945)",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at the Izaku sector on the west shore of the Satsuma Peninsula, in the 40th Army [[bk:hayashi-kogun:167]]. The earlier reading for this row, \"Southwest Kyushu coast, Satsuma\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d209",
+   "name": "209th Division",
+   "ja": "第209師団",
+   "sh": "209D",
+   "kind": "latediv",
+   "army": "a36",
+   "rows": [
+    [
+     "1945-04-02",
+     "Kanazawa",
+     136.65,
+     36.56,
+     "Mobilised in the Kanazawa military district (New mobilisation (order of 2 Apr 1945))"
+    ],
+    [
+     "~1945-06",
+     "Kanto plain, Utsunomiya area",
+     139.88,
+     36.55,
+     "36th Army mobile reserve, Kanto plain"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (513-515), a mountain artillery regiment, a trench mortar regiment and an anti-tank battalion.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:184",
+    "bk:ness-1:185",
+    "bk:drea-service:7",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Exact location in the Kanto plain not in the cached sources.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Contradiction: Hayashi lists the 209th as \"moving from Kanazawa\" in the 36th Army at the surrender [[bk:hayashi-kogun:164]], so it had not yet reached the Kanto plain, while the estimated row above has it near Utsunomiya from about June. The estimate is kept but is probably early."
+   ]
+  },
+  {
+   "id": "f-d212",
+   "name": "212th Division",
+   "ja": "第212師団",
+   "sh": "212D",
+   "kind": "latediv",
+   "army": "aa16",
+   "rows": [
+    [
+     "1945-04-02",
+     "Kurume",
+     130.51,
+     33.32,
+     "Mobilised in the Kurume military district (New mobilisation (order of 2 Apr 1945))"
+    ],
+    [
+     "~1945-05",
+     "Tsuno, Miyazaki",
+     131.55,
+     32.28,
+     "Kyushu east coast, 16th Area Army reserve (Kikuchi group on the 57th Army page)"
+    ],
+    [
+     "~1945-08",
+     "Miyakonojo",
+     131.06,
+     31.72,
+     "Moving south toward the I Corps landing area (Drea)"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (516-518), a mountain artillery regiment, a trench mortar regiment and an anti-tank battalion.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:184",
+    "bk:ness-1:185",
+    "bk:drea-service:159",
+    "bk:drea-service:162",
+    "bk:drea-service:163",
+    "bk:drea-service:218",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第16方面軍 (日本軍)",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "List note: Kyushu: Tsuno, then moving south toward the I Corps landing area (July-Aug 1945)",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi's list of the homeland order of battle just before the surrender puts it at the Miyazaki front, in the 57th Army [[bk:hayashi-kogun:165]]. This agrees with, or does not alter, the station already shown."
+   ]
+  },
+  {
+   "id": "f-d214",
+   "name": "214th Division",
+   "ja": "第214師団",
+   "sh": "214D",
+   "kind": "latediv",
+   "army": "a36",
+   "rows": [
+    [
+     "1945-04-30",
+     "Utsunomiya",
+     139.88,
+     36.55,
+     "Mobilised in the Utsunomiya military district (New mobilisation (order of 2 Apr 1945))"
+    ],
+    [
+     "~1945-06",
+     "Utsunomiya",
+     139.88,
+     36.55,
+     "Listed at Utsunomiya, in the 36th Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (519-521), a field artillery regiment, a trench mortar regiment and an anti-tank battalion.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:184",
+    "bk:ness-1:185",
+    "bk:drea-service:7",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Exact location in the Kanto plain not in the cached sources.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at Utsunomiya, in the 36th Army [[bk:hayashi-kogun:164]]. The earlier reading for this row, \"Kanto plain, Narashino area\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d216",
+   "name": "216th Division",
+   "ja": "第216師団",
+   "sh": "216D",
+   "kind": "latediv",
+   "army": "aa16",
+   "rows": [
+    [
+     "1945-04-30",
+     "Kyoto",
+     135.77,
+     35.0,
+     "Mobilised in the Kyoto military district (New mobilisation (order of 2 Apr 1945))"
+    ],
+    [
+     "~1945-07",
+     "Kumamoto",
+     130.74,
+     32.8,
+     "Listed at Kumamoto, directly under the 16th Area Army in the August 1945 order of battle [[bk:hayashi-kogun:167]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (522-524), a field artillery regiment, a trench mortar regiment and an anti-tank battalion.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:184",
+    "bk:ness-1:185",
+    "bk:drea-service:162",
+    "bk:drea-service:218",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第16方面軍 (日本軍)",
+    "bk:hayashi-kogun:167"
+   ],
+   "uncertain": [
+    "Only \"Kyushu\" is given; the point is a region marker.",
+    "List note: Kyushu (identified early Aug 1945)",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at Kumamoto, directly under the 16th Area Army [[bk:hayashi-kogun:167]]. The earlier reading for this row, \"Kyushu\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d303",
+   "name": "303rd Division",
+   "ja": "第303師団",
+   "sh": "303D",
+   "kind": "latediv",
+   "army": "a40",
+   "rows": [
+    [
+     "1945-05-23",
+     "Nagoya",
+     136.9,
+     35.18,
+     "Mobilised in the Nagoya military district (New mobilisation (order of 23 May 1945))"
+    ],
+    [
+     "~1945-06",
+     "Satsuma-Sendai",
+     130.3,
+     31.81,
+     "40th Army, Satsuma west coast"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three coastal infantry regiments numbered 337-339; artillery none.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "bk:drea-service:162",
+    "bk:drea-service:7",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第40軍 (日本軍)",
+    "bk:hayashi-kogun:167"
+   ],
+   "uncertain": [
+    "Date of the move to Kyushu and exact town are estimates; 40th Army artillery HQ was at Sendai.",
+    "List note: Kyushu (identified early Aug 1945)",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi's list of the homeland order of battle just before the surrender puts it at the Sendai front on the Satsuma coast, in the 40th Army [[bk:hayashi-kogun:167]]. This agrees with, or does not alter, the station already shown."
+   ]
+  },
+  {
+   "id": "f-d312",
+   "name": "312th Division",
+   "ja": "第312師団",
+   "sh": "312D",
+   "kind": "latediv",
+   "army": "a56",
+   "rows": [
+    [
+     "1945-05-23",
+     "Central Japan (Nagoya area)",
+     136.9,
+     35.18,
+     "Raised 23 May; Ness says it came to Kyushu from central Japan"
+    ],
+    [
+     "~1945-07",
+     "Imari, Saga",
+     129.88,
+     33.27,
+     "Listed at Imari, in the 56th Army in the August 1945 order of battle [[bk:hayashi-kogun:165]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three coastal infantry regiments numbered 358-360; artillery one bn.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "bk:drea-service:162",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第56軍 (日本軍)",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "Ness says \"from central Japan\" but the JA list gives Kurume as the depot; the Karatsu point is a region estimate.",
+    "List note: Moved to Kyushu from central Japan (identified early Aug 1945)",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at Imari, in the 56th Army [[bk:hayashi-kogun:165]]. The earlier reading for this row, \"Karatsu, Saga coast\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d321",
+   "name": "321st Division",
+   "ja": "第321師団",
+   "sh": "321D",
+   "kind": "latediv",
+   "army": "aa12",
+   "rows": [
+    [
+     "1945-05-23",
+     "Tokyo area",
+     139.75,
+     35.68,
+     "Raised (New mobilisation (order of 23 May 1945)); sector: directly under the 12th Area Army, Kanto"
+    ],
+    [
+     "~1945-08",
+     "Oshima (Izu Oshima)",
+     139.36,
+     34.75,
+     "Listed at Oshima, directly under the 12th Area Army in the August 1945 order of battle [[bk:hayashi-kogun:165]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three coastal infantry regiments numbered 325-327; artillery one bn.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第12方面軍 (日本軍)",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "Only the August 1945 sector is known; formation place taken from the JA division list depot.",
+    "Hayashi puts it at Oshima, directly under the 12th Area Army [[bk:hayashi-kogun:165]]. The August row is taken from this list; the formation row is the depot from the JA division list."
+   ]
+  },
+  {
+   "id": "f-d344",
+   "name": "344th Division",
+   "ja": "第344師団",
+   "sh": "344D",
+   "kind": "latediv",
+   "army": "a55",
+   "rows": [
+    [
+     "1945-05-23",
+     "Zentsuji",
+     133.78,
+     34.22,
+     "Mobilised in the Zentsuji military district (New mobilisation (order of 23 May 1945))"
+    ],
+    [
+     "~1945-06",
+     "Sukumo and Nakamura, Kochi",
+     132.83,
+     32.96,
+     "Listed at Sukumo and Nakamura, in the 55th Army in the August 1945 order of battle [[bk:hayashi-kogun:165]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three coastal infantry regiments numbered 352-354; artillery one bn.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第55軍 (日本軍)",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "JA page gives the span Shimanto to Yawatahama; Uwajima is the middle.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at Sukumo and Nakamura, in the 55th Army [[bk:hayashi-kogun:165]]. The earlier reading for this row, \"Uwajima, southwest Shikoku\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d354",
+   "name": "354th Division",
+   "ja": "第354師団",
+   "sh": "354D",
+   "kind": "latediv",
+   "army": "a53",
+   "rows": [
+    [
+     "1945-05-23",
+     "Tokyo",
+     139.75,
+     35.68,
+     "Mobilised in the Tokyo military district (New mobilisation (order of 23 May 1945))"
+    ],
+    [
+     "~1945-07",
+     "Tateyama, Chiba",
+     139.87,
+     34.99,
+     "Listed at Tateyama, in the Tokyo Bay Army Corps in the August 1945 order of battle [[bk:hayashi-kogun:165]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three coastal infantry regiments numbered 331-333; artillery one bn.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "Tokyo Bay Group page lists it; the Chiba shore is an estimate.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at Tateyama, in the Tokyo Bay Army Corps [[bk:hayashi-kogun:165]]. The earlier reading for this row, \"Kisarazu, Tokyo Bay\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d351",
+   "name": "351st Division",
+   "ja": "第351師団",
+   "sh": "351D",
+   "kind": "latediv",
+   "army": "a56",
+   "rows": [
+    [
+     "1945-06-10",
+     "Utsunomiya",
+     139.88,
+     36.55,
+     "Mobilised in the Utsunomiya military district (New mobilisation (order of 23 May 1945))"
+    ],
+    [
+     "~1945-07",
+     "Fukuoka",
+     130.4,
+     33.59,
+     "Listed at Fukuoka, in the 56th Army in the August 1945 order of battle [[bk:hayashi-kogun:165]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three coastal infantry regiments numbered 328-330; artillery one bn.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "bk:drea-service:162",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第56軍 (日本軍)",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "Only \"Kyushu\" and the 56th Army area are given; Iizuka is the army HQ town.",
+    "List note: Kyushu area (named in messages to Sixteenth Area Army)",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at Fukuoka, in the 56th Army [[bk:hayashi-kogun:165]]. The earlier reading for this row, \"Iizuka, northern Kyushu\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d322",
+   "name": "322nd Division",
+   "ja": "第322師団",
+   "sh": "322D",
+   "kind": "latediv",
+   "army": "aa11",
+   "rows": [
+    [
+     "1945-07-10",
+     "Sendai, Tohoku",
+     140.9,
+     38.3,
+     "Raised (New mobilisation (order of 23 May 1945)); sector: directly under the 11th Area Army, Tohoku"
+    ],
+    [
+     "~1945-08",
+     "Ogawara, Miyagi",
+     140.6,
+     38.07,
+     "Listed at Ogawara, directly under the 11th Area Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three coastal infantry regiments numbered 313-315; artillery one bn.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第11方面軍 (日本軍)",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Only the August 1945 sector is known; formation place taken from the JA division list depot.",
+    "Hayashi puts it at Ogawara, directly under the 11th Area Army [[bk:hayashi-kogun:164]]. The August row is taken from this list; the formation row is the depot from the JA division list."
+   ]
+  },
+  {
+   "id": "f-d355",
+   "name": "355th Division",
+   "ja": "第355師団",
+   "sh": "355D",
+   "kind": "latediv",
+   "army": "a54",
+   "rows": [
+    [
+     "1945-07-10",
+     "Himeji",
+     134.69,
+     34.82,
+     "Raised (New mobilisation (order of 23 May 1945)); sector: Still forming at the end of the war for the 54th Army (Tokai)"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "dissolved",
+   "into": null,
+   "note": "Three coastal infantry regiments numbered 355-357; artillery one bn. Still forming when the war ended.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "Only the August 1945 sector is known; formation place taken from the JA division list depot.",
+    "Hayashi's list of the homeland order of battle just before the surrender puts it at a destination it had not yet reached, in the 54th Army list [[bk:hayashi-kogun:165]]. This agrees with, or does not alter, the station already shown."
+   ]
+  },
+  {
+   "id": "f-d316",
+   "name": "316th Division",
+   "ja": "第316師団",
+   "sh": "316D",
+   "kind": "latediv",
+   "army": "a53",
+   "rows": [
+    [
+     "1945-07-23",
+     "Kyoto",
+     135.77,
+     35.0,
+     "Mobilised in the Kyoto military district (New mobilisation (order of 23 May 1945))"
+    ],
+    [
+     "~1945-08",
+     "Isehara (west of), Kanagawa",
+     139.3,
+     35.39,
+     "Listed at west of Isehara, in the 53rd Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three coastal infantry regiments numbered 349-351; artillery one bn.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Exact town not in the cached sources.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at west of Isehara, in the 53rd Army [[bk:hayashi-kogun:164]]. The earlier reading for this row, \"Odawara, Sagami Bay coast\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d224",
+   "name": "224th Division",
+   "ja": "第224師団",
+   "sh": "224D",
+   "kind": "latediv",
+   "army": "a54",
+   "rows": [
+    [
+     "1945-05-23",
+     "Hiroshima",
+     132.46,
+     34.4,
+     "Raised for the 54th Army (Tokai); the 340th Infantry was forming at Hiroshima"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "dissolved",
+   "into": null,
+   "weak": [
+    [
+     "1945-08-06",
+     "1945-08",
+     "Survivors of the unit were caught in the atomic bombing of Hiroshima and turned to rescue work"
+    ]
+   ],
+   "note": "Three infantry regiments (340-342) and a trench mortar battalion; no artillery, anti-tank or machine cannon units. Still forming when the war ended.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "Only the August 1945 sector is known; formation place taken from the JA division list depot.",
+    "Hayashi's list of the homeland order of battle just before the surrender puts it at a destination it had not yet reached, in the 54th Army list [[bk:hayashi-kogun:165]]. This agrees with, or does not alter, the station already shown.",
+    "Hayashi describes the 224th and 355th Divisions as not yet arrived [[bk:hayashi-kogun:165]], which agrees with the late formation here."
+   ]
+  },
+  {
+   "id": "f-d230",
+   "name": "230th Division",
+   "ja": "第230師団",
+   "sh": "230D",
+   "kind": "latediv",
+   "army": "a59",
+   "rows": [
+    [
+     "1945-05-23",
+     "Tokyo",
+     139.75,
+     35.68,
+     "Mobilised in the Tokyo military district (New mobilisation (order of 23 May 1945))"
+    ],
+    [
+     "~1945-07",
+     "Yamaguchi (Japan Sea coast)",
+     131.4,
+     34.4,
+     "Listed at the Japan Sea coast of Yamaguchi Prefecture, in the 59th Army in the August 1945 order of battle [[bk:hayashi-kogun:165]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (319-321) and a trench mortar battalion; no artillery, anti-tank or machine cannon units.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "Raised at Tokyo per the JA division list; 59th Army HQ town is not named in the cached sources, Hiroshima used.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at the Japan Sea coast of Yamaguchi Prefecture, in the 59th Army [[bk:hayashi-kogun:165]]. The earlier reading for this row, \"Hiroshima area, Chugoku\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d231",
+   "name": "231st Division",
+   "ja": "第231師団",
+   "sh": "231D",
+   "kind": "latediv",
+   "army": "a59",
+   "rows": [
+    [
+     "1945-05-23",
+     "Hiroshima",
+     132.46,
+     34.4,
+     "Mobilised in the Hiroshima military district (New mobilisation (order of 23 May 1945))"
+    ],
+    [
+     "~1945-06",
+     "Yonago, Tottori",
+     133.34,
+     35.43,
+     "Listed at Yonago, in the 59th Army in the August 1945 order of battle [[bk:hayashi-kogun:165]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (346-348) and a trench mortar battalion; no artillery, anti-tank or machine cannon units.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "59th Army HQ town not named in the cached sources.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at Yonago, in the 59th Army [[bk:hayashi-kogun:165]]. The earlier reading for this row, \"Hiroshima area, Chugoku\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d234",
+   "name": "234th Division",
+   "ja": "第234師団",
+   "sh": "234D",
+   "kind": "latediv",
+   "army": "a52",
+   "rows": [
+    [
+     "1945-05-23",
+     "Tokyo",
+     139.75,
+     35.68,
+     "Mobilised in the Tokyo military district (New mobilisation (order of 23 May 1945))"
+    ],
+    [
+     "~1945-06",
+     "Oami, Chiba",
+     140.32,
+     35.52,
+     "Listed at near Oami, in the 52nd Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (322-324) and a trench mortar battalion; no artillery, anti-tank or machine cannon units.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Exact sector not in the cached sources.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at near Oami, in the 52nd Army [[bk:hayashi-kogun:164]]. The earlier reading for this row, \"Chiba, 52nd Army sector\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d222",
+   "name": "222nd Division",
+   "ja": "第222師団",
+   "sh": "222D",
+   "kind": "latediv",
+   "army": "aa11",
+   "rows": [
+    [
+     "1945-06-10",
+     "Hirosaki, Aomori",
+     140.47,
+     40.6,
+     "Raised (New mobilisation (order of 23 May 1945)); sector: directly under the 11th Area Army, Tohoku"
+    ],
+    [
+     "~1945-08",
+     "Kurosawajiri, Iwate",
+     141.12,
+     39.29,
+     "Listed at Kurosawajiri, directly under the 11th Area Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (307-309) and a trench mortar battalion; no artillery, anti-tank or machine cannon units.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第11方面軍 (日本軍)",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Only the August 1945 sector is known; formation place taken from the JA division list depot.",
+    "Hayashi puts it at Kurosawajiri, directly under the 11th Area Army [[bk:hayashi-kogun:164]]. The August row is taken from this list; the formation row is the depot from the JA division list."
+   ]
+  },
+  {
+   "id": "f-d229",
+   "name": "229th Division",
+   "ja": "第229師団",
+   "sh": "229D",
+   "kind": "latediv",
+   "army": "aa13",
+   "rows": [
+    [
+     "1945-06-10",
+     "Kanazawa",
+     136.65,
+     36.56,
+     "Mobilised in the Kanazawa military district (New mobilisation (order of 23 May 1945))"
+    ],
+    [
+     "~1945-07",
+     "Iida, Nagano",
+     137.82,
+     35.52,
+     "Listed at Iida, directly under the 13th Area Army in the August 1945 order of battle [[bk:hayashi-kogun:165]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (334-336) and a trench mortar battalion; no artillery, anti-tank or machine cannon units.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第13方面軍 (日本軍)",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "Raised at Kanazawa; Nagoya is a region marker.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at Iida, directly under the 13th Area Army [[bk:hayashi-kogun:165]]. The earlier reading for this row, \"Tokai (Nagoya area)\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  },
+  {
+   "id": "f-d225",
+   "name": "225th Division",
+   "ja": "第225師団",
+   "sh": "225D",
+   "kind": "latediv",
+   "army": "aa15",
+   "rows": [
+    [
+     "1945-06-20",
+     "Osaka area",
+     135.52,
+     34.68,
+     "Raised (New mobilisation (order of 23 May 1945)); sector: directly under the 15th Area Army, Kansai"
+    ],
+    [
+     "~1945-08",
+     "Tatsuno, Hyogo",
+     134.55,
+     34.85,
+     "Listed at Tatsuno, directly under the 15th Area Army in the August 1945 order of battle [[bk:hayashi-kogun:165]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (343-345) and a trench mortar battalion; no artillery, anti-tank or machine cannon units.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "bk:drea-service:7",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第15方面軍 (日本軍)",
+    "bk:hayashi-kogun:165"
+   ],
+   "uncertain": [
+    "Only the August 1945 sector is known; formation place taken from the JA division list depot.",
+    "Hayashi puts it at Tatsuno, directly under the 15th Area Army [[bk:hayashi-kogun:165]]. The August row is taken from this list; the formation row is the depot from the JA division list."
+   ]
+  },
+  {
+   "id": "f-d221",
+   "name": "221st Division",
+   "ja": "第221師団",
+   "sh": "221D",
+   "kind": "latediv",
+   "army": "a51",
+   "rows": [
+    [
+     "1945-07-10",
+     "Nagano",
+     138.19,
+     36.65,
+     "Mobilised in the Nagano military district (New mobilisation (order of 23 May 1945))"
+    ],
+    [
+     "~1945-08",
+     "Kasumigaura (east of), Ibaraki",
+     140.45,
+     36.05,
+     "Listed at east of Kasumigaura, in the 51st Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three infantry regiments (316-318) and a trench mortar battalion; no artillery, anti-tank or machine cannon units.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Raised at Nagano; exact sector not in the cached sources.",
+    "Date of arrival at the sector is estimated (Feb-Jul 1945 build-up).",
+    "Hayashi puts it at east of Kasumigaura, in the 51st Army [[bk:hayashi-kogun:164]]. The earlier reading for this row, \"Choshi, Chiba-Ibaraki coast\", was an estimate and is replaced by the book's town; the date of arrival stays approximate."
+   ],
+   "approx": false
+  }
+ ]
+}

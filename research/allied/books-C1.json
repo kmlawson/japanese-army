@@ -1,0 +1,70 @@
+{
+ "agent": "C1",
+ "units": [
+  {
+   "id": "uk-burcorps",
+   "name": "Burma Corps (BURCORPS)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {"from": "1942-03-19", "to": "1942-04-10", "place": "Irrawaddy valley, Prome to Magwe", "ll": [95.1, 19.4], "q": "approx", "r": 80, "vs": [],
+     "note": "Formal corps structure created 19 March 1942 under Lt-Gen William Slim, responsible for the western side of Burma along the Irrawaddy while Chinese forces covered the Sittang valley and the Mandalay plains; withdrew towards Magwe.", "src": ["bk:pacific-companion:101"]},
+    {"from": "1942-04-10", "to": "1942-04-28", "place": "Magwe and Yenangyaung oilfield area", "ll": [94.9, 20.3], "q": "approx", "r": 60, "vs": [],
+     "note": "Japanese followed up from 10 April and drove a wedge between the 17th Indian Division and 1st Burma Division; the oilfields were ordered destroyed on 15 April; BURCORPS was below strength by the end of April and was ordered to fall back to Meiktila.", "src": ["bk:pacific-companion:103"]},
+    {"from": "1942-04-28", "to": "1942-05-31", "place": "Retreat to Imphal, Manipur", "ll": [93.9, 24.8], "q": "approx", "r": 150, "vs": [],
+     "note": "On 28 April the high command decided to withdraw the remainder of BURCORPS to India; it marched towards Imphal. The atlas Burma map shows a '1军' (British corps) at Imphal at the end of May 1942.", "src": ["bk:pacific-companion:103", "bk:zh-atlas:201"]}
+   ]
+  },
+  {
+   "id": "in-17div",
+   "name": "17th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {"from": "1942-03", "to": "1942-04", "place": "Prome, Irrawaddy valley", "ll": [95.2, 18.8], "q": "approx", "r": 50, "vs": [],
+     "note": "Forced to withdraw from Prome after heavy fighting (by the end of March per the text); in April the Japanese drove a wedge between this division and the 1st Burma Division.", "src": ["bk:pacific-companion:101", "bk:pacific-companion:103"]}
+   ]
+  },
+  {
+   "id": "uk-1burdiv",
+   "name": "1st Burma Division",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {"from": "1942-04-15", "to": "1942-04-19", "place": "Yenangyaung oilfield, central Burma", "ll": [94.9, 20.5], "q": "disputed", "r": 15, "vs": [],
+     "note": "Cut off north of the oilfield by Japanese flanking forces; the Pacific War Companion says a Chinese attack to relieve it on 18-19 April faltered and the division broke out in small groups, abandoning its vehicles, and ceased to exist as a formation. The Chinese atlas says the Chinese New 38th Division rescued over 7,000 British in early April (see c-d38 in the China files). Not reconciled.", "src": ["bk:pacific-companion:103", "bk:zh-atlas:203"]}
+   ]
+  },
+  {
+   "id": "uk-chindits",
+   "name": "Chindits (Special Force, second operation)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {"from": "1944-03-05", "to": "1944-03-24", "place": "Landing zones on the Mogaung-Katha railway, northern Burma", "ll": [96.4, 24.5], "q": "disputed", "r": 80, "vs": ["d18"],
+     "note": "Hayashi has a glider-borne force of about 5,000 landing along the railway between Mogaung and Katha on 5-6 March 1944; the Pacific War Companion has elements of three brigades landed by the evening of 11 March, a second phase from 24 March, Wingate killed in an air crash and Lentaigne succeeding him. Aim: cut the 18th Division's communications and draw the Chinese Expeditionary Force across the Salween.", "src": ["bk:hayashi-kogun:95", "bk:pacific-companion:110"]},
+    {"from": "1944-05", "to": "1944-06-30", "place": "Strongholds in northern Burma, then towards Mogaung and Myitkyina", "ll": [96.9, 25.2], "q": "approx", "r": 80, "vs": ["d18"],
+     "note": "Japanese attacked the strongholds through May and June; on 4 June Chindit brigades attacked towards Mogaung and remnants moved towards Myitkyina to support Stilwell's attack; withdrawal decided in late June as the Chinese and American forces made contact; Brigadier Calvert quoted on Mogaung.", "src": ["bk:pacific-companion:112"]}
+   ]
+  },
+  {
+   "id": "us-14af",
+   "name": "US Fourteenth Air Force",
+   "nation": "US",
+   "branch": "aaf",
+   "level": "airforce",
+   "rows": [
+    {"from": "1943-05", "to": "1943-06", "place": "Western Hubei, Yangtze gorges", "ll": [111.0, 30.6], "q": "approx", "r": 120, "vs": [],
+     "note": "Helped the Chinese ground forces of the 6th War Area, with four Chinese air groups, in the Western Hubei battle.", "src": ["bk:zh-atlas:194"]},
+    {"from": "1944-05-11", "to": "1944-09-14", "place": "Salween front, western Yunnan (Gaoligong Mountains, Tengchong, Songshan)", "ll": [98.8, 25.0], "q": "approx", "r": 120, "vs": ["d56"],
+     "note": "Supported the Chinese Expeditionary Force's counter-offensive across the Salween from 11 May 1944.", "src": ["bk:zh-atlas:233"]},
+    {"from": "1945-04", "to": "1945-05", "place": "Western Hunan, Zhijiang area", "ll": [110.2, 27.5], "q": "approx", "r": 120, "vs": [],
+     "note": "Chinese and American air forces together supported the Chinese victory in the West Hunan battle (atlas caption, May 1945).", "src": ["bk:zh-atlas:244"]}
+   ]
+  }
+ ]
+}

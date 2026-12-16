@@ -1,0 +1,123 @@
+{
+ "id": "d69",
+ "name": "69th Division",
+ "ja": "第69師団",
+ "callsign": "勝 Katsu (Victory)",
+ "kind": "division",
+ "cohort": "security",
+ "home": "Hirosaki and Akita",
+ "raised": "1942-02-02",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered at Jiading, near Shanghai",
+ "tag": "Shanxi garrison moved to Shanghai for the last summer",
+ "stays": [
+  {
+   "from": "1942-02-02",
+   "th": "NCH",
+   "army": "a1",
+   "place": "Linfen, Shanxi",
+   "note": "Formed from the 16th Independent Mixed Brigade; garrisoned central and western Shanxi. In 1943 parts of the division joined the spring clearance of the Taihang hills and the autumn drives on the Lüliang and Taiyue bases [[bk:senshi-050:368-369; bk:senshi-050:422-423; bk:senshi-050:424-425]]. Inoue Sadae still commanded it in April 1943 [[bk:senshi-050:342-343]]."
+  },
+  {
+   "from": "1944-03",
+   "th": "NCH",
+   "army": "a1",
+   "place": "Yuncheng, Shanxi",
+   "note": "Moved to Yuncheng in March 1944, handing the Linfen area to the 3rd Independent Infantry Brigade and swapping zones with the 37th Division [[bk:senshi-050:516-517]]; the second 114th Division took over Linfen in July."
+  },
+  {
+   "from": "1944-05-09",
+   "th": "NCH",
+   "army": "a1",
+   "place": "Lingbao, Henan",
+   "note": "For the Beijing-Hankou operation, 1st Army sent its general Miura with the 59th Brigade (five battalions) and the 3rd Independent Mixed Brigade (three) across the Yellow River from Yuanqu on the night of 9 May; they took Mianchi on 11 May and cut the Longhai railway behind Luoyang [[bk:senshi-050:492-493; bk:guo-zhengmian:p1255; bk:guo-zhengmian:p1256]]. It fought around Lingbao in June. The 59th Brigade kept a bridgehead at Shan County on the south bank [[bk:senshi-050:516-517]]."
+  },
+  {
+   "from": "1944-06",
+   "th": "NCH",
+   "army": "a1",
+   "place": "Yuncheng, Shanxi",
+   "note": "Back on garrison duty: in June divisional headquarters returned to Yuncheng, with the 60th Brigade holding the old zone [[bk:senshi-050:516-517]]. Imperial headquarters ordered the division to Shanghai on 19 March 1945, for April; a new 5th Independent Garrison Unit took over its Shanxi zone in early April [[bk:senshi-050:534-535; bk:senshi-050:554-555]].",
+   "dep": "1945-04"
+  },
+  {
+   "from": "1945-06",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Jiading, near Shanghai",
+   "note": "Sent to strengthen the Shanghai defences; on 28 May an imperial order placed it under 13th Army from 10 June [[bk:senshi-050:534-535]]."
+  }
+ ],
+ "regiments": [
+  "59th Infantry Brigade (Hirosaki): independent infantry battalions 82-85",
+  "60th Infantry Brigade (Akita): independent infantry battalions 86, 118-120"
+ ],
+ "regimentNote": "Raised on 2 February 1942 from the 16th Independent Mixed Brigade, with the five existing independent infantry battalions enlarged and three more raised in Japan; it had no artillery regiment [[bk:ness-1:122]].",
+ "commanders": [
+  {
+   "name": "Inoue Sadae",
+   "ja": "井上貞衛",
+   "from": "1942-04-01"
+  },
+  {
+   "name": "Miura Chūjirō",
+   "ja": "三浦忠次郎",
+   "from": "1943-10-01"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "Converted from the 16th Independent Mixed Brigade, which had inherited men of the old 108th Division, the 69th garrisoned Shanxi for three years. It fought at Lingbao during the 1944 offensive and was moved to the outskirts of Shanghai two months before the end.",
+ "story": [
+  {
+   "date": "1942-02-02",
+   "title": "Formed at Linfen",
+   "text": "The 16th Independent Mixed Brigade became a security division under 1st Army and kept its zone in Shanxi."
+  },
+  {
+   "date": "1943",
+   "title": "Taihang and Taiyue operations",
+   "text": "The division joined 1st Army's sweeps in the spring and autumn."
+  },
+  {
+   "date": "1944-06",
+   "title": "Battle of Lingbao",
+   "text": "Chinese attacks that opened on 1 June hit parts of the division hard before stalling. The Japanese counter-advance on Lingbao then met heavy resistance."
+  },
+  {
+   "date": "1945-06",
+   "title": "Moved to Shanghai",
+   "text": "It went to Jiading to help prepare for an Allied landing, and surrendered there."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:69th Division (Imperial Japanese Army)",
+  "ja:第69師団 (日本軍)",
+  "en:Operation Ichi-Go",
+  "bk:ness-1",
+  "bk:peattie-battle",
+  "bk:senshi-050:342-343",
+  "bk:senshi-050:368-369",
+  "bk:senshi-050:422-423",
+  "bk:senshi-050:424-425",
+  "bk:senshi-050:492-493",
+  "bk:senshi-050:516-517",
+  "bk:senshi-050:534-535",
+  "bk:senshi-050:554-555",
+  "bk:hsu-chang:452",
+  "bk:guo-zhengmian:p1255",
+  "bk:guo-zhengmian:p1256",
+  "bk:he-8years:178"
+ ],
+ "uncertain": [
+  "EN says the division moved to Jiading in April 1945; JA says June. JA followed.",
+  "EN links the division to the Battle of Changde in late 1943; JA instead records operations in the Taiyue area of Shanxi that autumn, which is far more likely.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Miura Chūjirō.",
+  "The return to Yuncheng in July 1944 is inferred.",
+  "The Lingbao stay of June 1944 is not mentioned in the Peattie chapters on Ichi-Go. Peattie's list of the divisions mobilised for the Henan phase does not name the 69th [[bk:peattie-battle:540]].",
+  "Arrival at Shanghai: Senshi has the order of 19 March 1945 for a move in April, and 13th Army command from 10 June [[bk:senshi-050:534-535]]; the stay is dated at 10 June and the departure from Shanxi at April. The dates of the journey are not given.",
+  "He Yingqin lists the 69th Division among the divisions in the Laohekou offensive of March 1945, and Hsu lists part of it under Miura [[bk:he-8years:178; bk:hsu-chang:452]]. Senshi puts the division in southern Shanxi and under orders for Shanghai at that time [[bk:senshi-050:516-517; bk:senshi-050:534-535]], and its commander Miura Chūjirō is attested leading it in 1944 [[bk:senshi-050:492-493]]; the Chinese reading is not followed.",
+  "Dates of the Yellow River crossing: Guo gives the night of 9 May [[bk:guo-zhengmian:p1255]]; the earlier note said only 'June at Lingbao'."
+ ]
+}

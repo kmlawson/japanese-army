@@ -1,0 +1,983 @@
+{
+ "id": "attu",
+ "title": "Attu and Kiska",
+ "ja": "アッツ島の戦いとキスカ島撤退作戦",
+ "from": "1943-05-11",
+ "to": "1943-07-29",
+ "place": "Aleutian Islands, Alaska",
+ "events": [
+  "aleutians"
+ ],
+ "lead": "On 11 May 1943 about 11,000 men of the U.S. 7th Infantry Division landed on Attu, an American island held by Japan since June 1942. Colonel Yamasaki Yasuyo's garrison of about 2,650 held the hills for more than two weeks, was refused relief by Tokyo, and ended on 29 and 30 May with a night charge that killed almost everyone. Only 28 or 29 men were taken alive. The army called it gyokusai and the word became the public name for a garrison destroyed to the last man. The navy then took the 5,000 men on Kiska off in fog on 29 July, and the Americans landed on an empty island.",
+ "why": [
+  "Japan took Attu and Kiska in June 1942 as a side operation of the Midway plan. Imperial General Headquarters wanted to make Allied air and naval moves from the north harder and to cut the link between the United States and the Soviet Union. The two services never agreed on the purpose. The navy staff and the Combined Fleet thought ground troops and floatplanes were enough and did not want an airfield. The 5th Fleet and the army wanted an airfield and an active defense. The troops were put in place before this was settled.",
+  "After Midway and then Guadalcanal, the northern islands got little attention. Ships were sunk or turned back, and American bombers from Amchitka, taken in January 1943, ruled the air. The Americans, for their part, saw the islands as national territory that had to be retaken. Admiral Kinkaid's navy had few ships to spare, and in March it persuaded the army to aim at Attu instead of Kiska, believing Attu held about 500 men. It held 2,650.",
+  "The army in Sapporo wanted to hold Attu and counter-land troops if the Americans came. The navy would not risk its carriers and fuel in the north while it waited for a decisive battle elsewhere. When the landing came, Tokyo chose to save the larger garrison on Kiska and give up Attu."
+ ],
+ "facts": [
+  {
+   "label": "Garrison on Attu",
+   "value": "About 2,650 (Japanese article). The English article says 2,600",
+   "src": [
+    "ja:アッツ島の戦い",
+    "en:Battle of Attu"
+   ]
+  },
+  {
+   "label": "American landing force",
+   "value": "About 11,000 from the 7th Infantry Division (Japanese article). The English article says 15,000",
+   "src": [
+    "ja:アッツ島の戦い",
+    "en:Battle of Attu",
+    "bk:edgerton-warriors:288"
+   ]
+  },
+  {
+   "label": "Japanese dead on Attu",
+   "value": "2,351 in both infoboxes. The Japanese text says 2,638. Prisoners: 28 or 29",
+   "src": [
+    "ja:アッツ島の戦い",
+    "en:Battle of Attu"
+   ]
+  },
+  {
+   "label": "American casualties on Attu",
+   "value": "549 killed and 1,148 wounded in the English article. About 2,100 more were lost to cold and sickness, 1,200 of them frostbite",
+   "src": [
+    "ja:アッツ島の戦い",
+    "en:Battle of Attu"
+   ]
+  },
+  {
+   "label": "Men in the last charge",
+   "value": "About 300, from the whole island (Japanese article)",
+   "src": [
+    "ja:アッツ島の戦い",
+    "ja:山崎保代"
+   ]
+  },
+  {
+   "label": "Kiska garrison on 10 June 1943",
+   "value": "5,639: 2,429 army and 3,210 navy, including 1,160 civilian workers",
+   "src": [
+    "ja:キスカ島撤退作戦"
+   ]
+  },
+  {
+   "label": "Taken off Kiska",
+   "value": "5,183 men in 55 minutes on 29 July, by two light cruisers and six destroyers",
+   "src": [
+    "ja:キスカ島撤退作戦"
+   ]
+  },
+  {
+   "label": "Allied landing on Kiska, 15 August",
+   "value": "About 34,000 men on an empty island; about 100 died from friendly fire",
+   "src": [
+    "ja:キスカ島撤退作戦"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "attu",
+   "title": "Eastern Attu: Holtz Bay, Massacre Bay and Chichagof Harbor",
+   "labels": [
+    {
+     "n": "Holtz Bay (Hokkai Bay)",
+     "at": [
+      173.16,
+      52.94
+     ],
+     "k": "beach",
+     "side": "t"
+    },
+    {
+     "n": "Hill X",
+     "at": [
+      173.1,
+      52.91
+     ],
+     "k": "hill",
+     "side": "l"
+    },
+    {
+     "n": "Jarmin Pass",
+     "at": [
+      173.17,
+      52.88
+     ],
+     "k": "hill",
+     "side": "b"
+    },
+    {
+     "n": "Massacre Bay (Asahi Bay)",
+     "at": [
+      173.25,
+      52.845
+     ],
+     "k": "beach",
+     "side": "b"
+    },
+    {
+     "n": "Chichagof Harbor (Atsuta Bay)",
+     "at": [
+      173.27,
+      52.875
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Engineer Hill",
+     "at": [
+      173.22,
+      52.865
+     ],
+     "k": "hill",
+     "side": "t"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       173.55,
+       52.97
+      ],
+      [
+       173.28,
+       52.89
+      ]
+     ],
+     "label": "North Seas Detachment, 7 Jun 1942"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       173.1,
+       53.04
+      ],
+      [
+       173.15,
+       52.97
+      ]
+     ],
+     "label": "Fortress infantry, 29 Oct 1942"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       173.2,
+       53.04
+      ],
+      [
+       173.16,
+       52.96
+      ]
+     ],
+     "label": "Northern Force"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       173.32,
+       52.74
+      ],
+      [
+       173.25,
+       52.84
+      ]
+     ],
+     "label": "Southern Force"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       173.16,
+       52.95
+      ],
+      [
+       173.1,
+       52.91
+      ]
+     ],
+     "label": "Hill X taken"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       173.25,
+       52.845
+      ],
+      [
+       173.19,
+       52.88
+      ]
+     ],
+     "label": "Stopped below the pass"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       173.04,
+       52.9
+      ],
+      [
+       173.1,
+       52.91
+      ]
+     ],
+     "label": "Night counterattack"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       173.08,
+       52.9
+      ],
+      [
+       173.2,
+       52.89
+      ],
+      [
+       173.27,
+       52.875
+      ]
+     ],
+     "label": "Fall back to Chichagof"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       173.19,
+       52.88
+      ],
+      [
+       173.14,
+       52.91
+      ]
+     ],
+     "label": "Link-up through the pass"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       173.14,
+       52.91
+      ],
+      [
+       173.24,
+       52.89
+      ]
+     ],
+     "label": "Northern Force"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       173.23,
+       52.9
+      ],
+      [
+       173.27,
+       52.885
+      ],
+      [
+       173.31,
+       52.875
+      ]
+     ],
+     "label": "Last position"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       173.27,
+       52.875
+      ],
+      [
+       173.22,
+       52.862
+      ],
+      [
+       173.2,
+       52.84
+      ]
+     ],
+     "label": "Yamasaki's charge"
+    }
+   ]
+  },
+  {
+   "key": "aleutians",
+   "title": "Attu to Kiska",
+   "labels": [
+    {
+     "n": "Attu",
+     "at": [
+      173.2,
+      52.9
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Shemya",
+     "at": [
+      174.1,
+      52.72
+     ],
+     "k": "point",
+     "side": "b"
+    },
+    {
+     "n": "Kiska",
+     "at": [
+      177.55,
+      51.95
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Amchitka lies just east of this map",
+     "at": [
+      178.1,
+      51.65
+     ],
+     "k": "air",
+     "side": "l"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      9
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       172.6,
+       52.4
+      ],
+      [
+       177.45,
+       51.93
+      ]
+     ],
+     "label": "Submarines to Kiska"
+    },
+    {
+     "p": [
+      10
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       172.6,
+       52.0
+      ],
+      [
+       176.2,
+       51.8
+      ]
+     ],
+     "label": "Sorties turned back in clear weather"
+    },
+    {
+     "p": [
+      11
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       172.6,
+       52.1
+      ],
+      [
+       177.45,
+       51.93
+      ]
+     ],
+     "label": "Kimura, 29 Jul"
+    },
+    {
+     "p": [
+      11
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       177.45,
+       51.9
+      ],
+      [
+       172.6,
+       51.9
+      ]
+     ],
+     "label": "Out with 5,183 men"
+    },
+    {
+     "p": [
+      11
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       178.1,
+       51.8
+      ],
+      [
+       177.6,
+       51.95
+      ]
+     ],
+     "label": "Landing, 15 Aug"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1942-06-07",
+   "to": "1942-10-19",
+   "title": "A side show to Midway",
+   "text": "In May 1942 Imperial General Headquarters ordered the western Aleutians seized or wrecked as a diversion from the Midway operation. On 7 June about 1,100 men of the army's North Seas Detachment landed on Attu without a fight. They were an independent infantry battalion and an engineer company under Major Hozumi Matsutoshi, drawn from the 7th Division in Hokkaido. A navy landing force took Kiska. The Japanese called Attu Atsuta Island. In late August, with attention on Guadalcanal, headquarters ordered the detachment to Kiska. By one account it burned what it could not carry. It took about 40 Aleut residents with it. The English article says 42 Aleuts later went to Otaru in Hokkaido.",
+   "units": [
+    "x-hokkai",
+    "d7"
+   ],
+   "at": [
+    173.27,
+    52.89
+   ],
+   "src": [
+    "ja:アッツ島の戦い",
+    "en:Battle of Attu",
+    "en:Aleutian Islands campaign"
+   ]
+  },
+  {
+   "from": "1942-10-20",
+   "to": "1943-02-11",
+   "title": "Retaking Attu on a false report",
+   "text": "On 18 October the army read an American radio item as proof that the U.S. had taken Amchitka. It had not, but orders went out to reoccupy Attu. The main body of the Northern Kuril fortress infantry under Lieutenant Colonel Yonekawa Hiroshi, 2,650 men by the Japanese count, landed on 29 October from 5th Fleet cruisers and destroyers. On 24 October a North Seas Garrison was formed under Major General Mineki Juichiro. Work began on an airfield, but fog and storms slowed it. The Americans really did land on Amchitka on 12 January 1943 and had a field there by mid-February. On 11 February the garrison was split in two. Attu became the 2nd Sector Unit and Colonel Yamasaki replaced Yonekawa, who stayed under him.",
+   "units": [
+    "x-attu",
+    "x-hokkai"
+   ],
+   "at": [
+    173.15,
+    52.96
+   ],
+   "src": [
+    "ja:アッツ島の戦い",
+    "en:Battle of Attu",
+    "bk:ness-1:254"
+   ]
+  },
+  {
+   "from": "1943-02-12",
+   "to": "1943-05-10",
+   "title": "Cut off",
+   "text": "The last convoy reached Attu on 10 March. On 27 March the 5th Fleet, escorting a second convoy with Yamasaki aboard, met American cruisers in the battle of the Komandorski Islands and turned back. Afterward only submarines got through. Yamasaki arrived on 18 April on the submarine I-31. By then the airfield, about 100 m by 1,000 m, was nearly done. The navy first agreed to send fighters and then withdrew. At a Tokyo meeting on 11 April the Northern Army said the Americans would strike before the fog season, most likely at Kiska. The garrison was about 1.5 infantry battalions, one battery of six mountain guns and eight to twelve anti-aircraft guns, with food on half rations until mid-July. About 100 navy men served the radio and radar.",
+   "units": [
+    "x-attu"
+   ],
+   "at": [
+    173.2,
+    52.89
+   ],
+   "src": [
+    "ja:アッツ島の戦い",
+    "ja:山崎保代"
+   ]
+  },
+  {
+   "from": "1943-05-11",
+   "to": "1943-05-12",
+   "title": "Landing in fog",
+   "text": "Task Force 51 under Rear Admiral Rockwell carried the 7th Division from Cold Bay. It had three battleships, six cruisers, an escort carrier and 19 destroyers. Bad surf delayed the landing from 7 May. It came on 11 May by the American date, 12 May by the Japanese. A Southern Force under Colonel Earle landed in Massacre Bay, and a Northern Force of one battalion landed at Holtz Bay. About 2,000 and 1,000 men were ashore by evening. Yamasaki expected the main landing at Holtz Bay and had put his headquarters and the fortress infantry there. Massacre Bay held one company of the 303rd Battalion under Lieutenant Hayashi Toshio and a few guns. In the fog Yamasaki shifted his men and waited.",
+   "units": [
+    "x-attu"
+   ],
+   "at": [
+    173.25,
+    52.84
+   ],
+   "src": [
+    "ja:アッツ島の戦い",
+    "en:Battle of Attu"
+   ]
+  },
+  {
+   "from": "1943-05-13",
+   "to": "1943-05-15",
+   "title": "Hill X and Massacre Valley",
+   "text": "On 13 May the Northern Force closed on Hill X. A ship engineer company and one fortress company let it come into a ravine and opened fire. Then American guns, the battleship Pennsylvania and aircraft pounded the position. With 90 men down, the Japanese left it and moved to Moore Ridge. In the south Hayashi's men fired across the valley from three hillsides and killed Colonel Earle and his staff. The attack failed again on 14 May and fell back to the beach. General Brown asked for more troops and was refused. He was relieved on 16 May and replaced by Landrum. In the night of 14 to 15 May fortress infantry and engineers counterattacked at Hill X and left about 120 dead. On 15 May the three battleships fired for hours.",
+   "units": [
+    "x-attu"
+   ],
+   "at": [
+    173.1,
+    52.91
+   ],
+   "src": [
+    "ja:アッツ島の戦い",
+    "en:Battle of Attu"
+   ]
+  },
+  {
+   "from": "1943-05-16",
+   "to": "1943-05-22",
+   "title": "Pulling back to Atsuta Bay",
+   "text": "On 16 May Yamasaki gave up the Holtz Bay area and ordered the line pulled back to Chichagof Harbor (Atsuta Bay). He walked under fire to Yonekawa on Moore Ridge. Yonekawa wept and asked to stay, because the unfinished airfield and the stores were behind him. Yamasaki talked of a relief force on its way, and Yonekawa agreed. At noon the Northern Army took Attu out of Kiska's command and ordered East Beach held. Yamasaki wrote to apologize for the withdrawal. In the south Hayashi's company, now about a platoon strong, held Gilbert Ridge for more than a week against tanks and 155 mm guns. It was broken on 21 May. Hayashi was wounded and was later killed by a mortar round.",
+   "units": [
+    "x-attu"
+   ],
+   "at": [
+    173.2,
+    52.89
+   ],
+   "src": [
+    "ja:アッツ島の戦い"
+   ]
+  },
+  {
+   "from": "1943-05-19",
+   "to": "1943-05-24",
+   "title": "Tokyo gives up Attu",
+   "text": "On 19 May army and navy staff officers met in Tokyo. The navy said large reinforcement was impossible and that Attu might have to end in gyokusai. On 20 May Imperial Order 793 ordered the western Aleutians given up. Attu's garrison was to be picked up by submarine at a good moment, and Kiska by submarine or ship as fog allowed. General Hata, the deputy chief of staff, flew to Sapporo on 21 May. General Higuchi later wrote that he gave up his counter-landing plan once the navy promised full help for Kiska. Yamasaki had asked for 1.5 battalions, guns and supplies and got none. On 23 May Higuchi cabled that the garrison should fight to the end. On the same day 19 navy bombers made the only air raid in support.",
+   "units": [
+    "x-attu"
+   ],
+   "at": [
+    173.27,
+    52.875
+   ],
+   "src": [
+    "ja:アッツ島の戦い",
+    "ja:山崎保代",
+    "bk:drea-service:190"
+   ]
+  },
+  {
+   "from": "1943-05-24",
+   "to": "1943-05-28",
+   "title": "The last pocket",
+   "text": "On 25 May American fire grew heavier and the road between Yamasaki's headquarters and Massacre Bay was cut. Yonekawa's detachment held a ridge beyond East Beach, drove the Americans back on the 25th and was crushed on the 26th. Yonekawa was killed. Captain Ono, the engineer company commander, was badly wounded and shot himself. Survivors of Hayashi's company fell back to a hill near the harbor. About 60 men held it on 28 May. They saved their one mountain gun until the Americans were 100 m away, and then it was destroyed. Yamasaki kept sending Tokyo what he saw of American tactics and equipment. By 29 May he judged that nothing was left to hold.",
+   "units": [
+    "x-attu"
+   ],
+   "at": [
+    173.27,
+    52.875
+   ],
+   "src": [
+    "ja:アッツ島の戦い"
+   ]
+  },
+  {
+   "from": "1943-05-29",
+   "to": "1943-05-30",
+   "title": "The charge",
+   "text": "Yamasaki's last cable reported about 150 men left on the front lines. He ordered the sick and wounded to take their own lives, or have a doctor do it, and told civilian workers to follow the attack. Doctors used pistols and injections. About 300 men gathered by 20:00. Yamasaki led the unhurt men in front. They left about 22:30 in fog, passed the American outposts and at 03:25 on 30 May hit a company of the 32nd Infantry. They overran an aid station and a battalion of the 17th, and killed wounded Americans in the beds. A group got to the engineers' camp on Engineer Hill, where engineers and a scratch force under Brigadier General Arnold stopped it. Yamasaki was killed at the head of the charge. A second group of about 150 was shot down that evening.",
+   "units": [
+    "x-attu"
+   ],
+   "at": [
+    173.2,
+    52.86
+   ],
+   "src": [
+    "ja:アッツ島の戦い",
+    "ja:山崎保代",
+    "en:Battle of Attu"
+   ]
+  },
+  {
+   "from": "1943-05-27",
+   "to": "1943-06-23",
+   "title": "Submarines to Kiska",
+   "text": "With Attu lost, the 5,639 men on Kiska were isolated. The navy's 5th Fleet under Vice Admiral Kawase ran Operation Ke, first with 15 submarines. I-7 took off 60 men on 27 May. American destroyers and patrol craft with radar sank I-24 on 11 June and I-9 about 14 or 15 June. Destroyer Monaghan damaged I-7 on 21 June, and it grounded in Kiska's south channel and was blown up. On 23 June the submarine phase ended. It had taken off 872 men by one count and 820 by another, mostly the sick and civilian workers, and had landed 231 tons of weapons, ammunition and food. Three boats were lost.",
+   "units": [
+    "x-hokkai"
+   ],
+   "src": [
+    "ja:キスカ島撤退作戦"
+   ],
+   "at": [
+    177.55,
+    51.95
+   ]
+  },
+  {
+   "from": "1943-07-07",
+   "to": "1943-07-19",
+   "title": "Kimura waits for fog",
+   "text": "The second phase belonged to Rear Admiral Kimura Masatomi and the 1st Torpedo Squadron. He had the light cruisers Abukuma and Kiso, destroyers borrowed from other commands, and the new destroyer Shimakaze with radar. Funnels were painted or added so the ships would pass for American ones. Fuel allowed two tries. The force left Paramushiro on 7 July and planned to enter Kiska on 12 July. Each time the fog lifted as it closed in. On 15 July at 08:20 Kimura turned for home, remarking that they could come again. Superiors in Tokyo and on the Combined Fleet demanded to know why he had not gone in. Kimura fished from the side of Abukuma while he waited for weather. His crews thought he was right.",
+   "units": [
+    "x-hokkai"
+   ],
+   "src": [
+    "ja:キスカ島撤退作戦"
+   ],
+   "at": [
+    177.55,
+    51.95
+   ]
+  },
+  {
+   "from": "1943-07-22",
+   "to": "1943-08-15",
+   "title": "An empty island",
+   "text": "The force sailed again on 22 July after a forecast of fog from the 25th. In fog on 26 July the escort Kunashiri hit Abukuma and the destroyers Hatsushimo and Wakaba collided. Wakaba went home. Admiral Kawase ordered the run on 29 July. At 13:40 Kimura anchored in Kiska Bay and took about 5,200 men off by landing craft in 55 minutes. Soldiers threw away their rifles. Abukuma took 1,202 men, Kiso 1,189, and six destroyers 418 to 479 each, 5,183 in all. The ships left at 28 knots into fog. The Americans had fired on radar echoes on 26 July and pulled back on 28 July to refuel. On 15 August about 34,000 Allied troops landed on Kiska. They found four dogs. Friendly fire killed about 100 Allied troops.",
+   "units": [
+    "x-hokkai"
+   ],
+   "src": [
+    "ja:キスカ島撤退作戦"
+   ],
+   "at": [
+    177.55,
+    51.95
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": "x-attu",
+   "name": "Attu garrison (North Seas Garrison, 2nd Sector Unit)",
+   "role": "Held Attu from October 1942; fought inland from the hills",
+   "strength": "About 2,650, with about 100 navy men (Japanese article). The English article says 2,600",
+   "commander": "Colonel Yamasaki Yasuyo; Lt. Col. Yonekawa Hiroshi until 11 February 1943",
+   "fate": "Destroyed on 29 and 30 May 1943. The Japanese article says 29 were taken alive; the English one, 28",
+   "src": [
+    "ja:アッツ島の戦い",
+    "en:Battle of Attu",
+    "ja:山崎保代"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Northern Kuril fortress infantry",
+   "role": "Main force at Holtz Bay, Hill X, Moore Ridge and the ridge beyond East Beach",
+   "strength": "Not given apart from the 2,650 of the whole garrison",
+   "commander": "Lt. Col. Yonekawa Hiroshi",
+   "fate": "Broken at Moore Ridge and on 26 May; Yonekawa killed",
+   "src": [
+    "ja:アッツ島の戦い"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "303rd Independent Infantry Battalion, one company",
+   "role": "Defended Massacre Bay and Gilbert Ridge",
+   "strength": "One company, finally about a platoon",
+   "commander": "Lt. Hayashi Toshio (battalion: Major Watanabe)",
+   "fate": "Broken on 21 and 22 May; Hayashi killed",
+   "src": [
+    "ja:アッツ島の戦い",
+    "en:Battle of Attu"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "6th Ship Engineer Regiment, 2nd Company; 302nd Independent Engineer Company",
+   "role": "Held Hill X; engineers fought as infantry",
+   "strength": "One company each",
+   "commander": "Captain Kobayashi; Captain Ono",
+   "fate": "Hill X lost on 13 May; Ono killed himself on 26 May",
+   "src": [
+    "ja:アッツ島の戦い",
+    "en:Battle of Attu"
+   ]
+  },
+  {
+   "unit": "x-hokkai",
+   "name": "North Seas Garrison (Kiska)",
+   "role": "Held Kiska and ran the Aleutian command; became the Kiska garrison",
+   "strength": "2,429 army men on Kiska on 10 June 1943",
+   "commander": "Major General Mineki Juichiro",
+   "fate": "Evacuated by the navy on 29 July 1943",
+   "src": [
+    "ja:キスカ島撤退作戦",
+    "ja:アッツ島の戦い"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "51st Base Force and navy men on Kiska",
+   "role": "Navy garrison of Kiska under the navy",
+   "strength": "3,210 on 10 June, including 1,160 civilian workers",
+   "commander": "Rear Admiral Akiyama Katsuzo",
+   "fate": "Evacuated on 29 July 1943",
+   "src": [
+    "ja:キスカ島撤退作戦"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "5th Fleet, 1st Torpedo Squadron and submarines",
+   "role": "Convoys, the submarine and surface evacuation of Kiska",
+   "strength": "15 submarines in the first phase; 2 light cruisers and 6 destroyers in the rescue",
+   "commander": "Vice Admiral Kawase Shiro; Rear Admiral Kimura Masatomi (squadron)",
+   "fate": "Lost three submarines; brought out 5,183 men",
+   "src": [
+    "ja:キスカ島撤退作戦"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "7th Infantry Division (U.S.)",
+   "role": "Landing force on Attu",
+   "strength": "About 11,000 (Japanese article); 15,000 (English article)",
+   "commander": "Major General Brown; Brigadier General Landrum from 16 May",
+   "fate": "Took the island; 549 killed and 1,148 wounded, with many more lost to cold",
+   "side": "us",
+   "src": [
+    "ja:アッツ島の戦い",
+    "en:Battle of Attu"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Task Force 51 (U.S. Navy)",
+   "role": "Escort and gunfire support for Attu",
+   "strength": "3 battleships, 6 cruisers, 1 escort carrier, 19 destroyers",
+   "commander": "Rear Admiral Rockwell (Admiral Kinkaid commanded the North Pacific force)",
+   "fate": "Used up the battleships' main-gun ammunition on 15 May",
+   "side": "us",
+   "src": [
+    "ja:アッツ島の戦い"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Allied landing force on Kiska",
+   "role": "Landed on 15 August after the Japanese had gone",
+   "strength": "About 34,000 (Japanese article)",
+   "commander": "Not given",
+   "fate": "About 100 died, mostly from friendly fire",
+   "side": "us",
+   "src": [
+    "ja:キスカ島撤退作戦"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "Supply, hunger and a promise to relieve",
+   "text": [
+    "The 5th Fleet's last successful convoy was on 10 March. After the Komandorski battle on 27 March, nothing but submarines reached the island. Food was cut to half rations to last until mid-July. The fortress infantry had already suffered months of air raids and shelling, fog and the nerves of men who rarely saw the sky.",
+    "On 16 May Yamasaki told Yonekawa that reinforcements were about to arrive. None came. Yamasaki had asked for one and a half battalions, a mountain gun company, two heavy machine guns and ammunition and food. The Northern Army had pressed Imperial General Headquarters for a counter-landing, but the headquarters gave up the island on 19 to 21 May. On 23 May Higuchi's cable used the word gyokusai. The Japanese article calls it the first time the word was used in an order. Later the press reported that Yamasaki had asked for no man and no supply. Higuchi wrote after the war that he agreed to leave the garrison because the navy promised full help for Kiska.",
+    "The Emperor's staff officer wrote in his diary that the front-line troops were making up for a failure of command. The Emperor told his chiefs that the services must cooperate and that plans should be kept once agreed. The Chief of the General Staff, Sugiyama, told his staff not to blame the navy."
+   ],
+   "src": [
+    "ja:アッツ島の戦い",
+    "ja:山崎保代",
+    "bk:drea-service:190"
+   ]
+  },
+  {
+   "title": "A defense from the hills",
+   "text": [
+    "Yamasaki did not defend the beach. He pulled the garrison inland, as later commanders did on Peleliu and Iwo Jima. The men dug individual foxholes and joined them with trenches and tunnels. Machine guns were never alone. Each covered another, so an attack on one drew fire from its neighbors. Grenade dischargers were set on the American machine guns and hit on the second round.",
+    "The hillsides above Massacre Bay let Hayashi's company fire down onto the tundra where the Americans had no cover. Fog and rough ground helped. The American report said the Japanese used trenches more than anyone had before. It also said the men were not supermen. The Intelligence Bulletin used this line to calm American soldiers."
+   ],
+   "src": [
+    "ja:アッツ島の戦い",
+    "ja:山崎保代"
+   ]
+  },
+  {
+   "title": "The wounded",
+   "text": [
+    "On 29 May Yamasaki's last order told the field hospital's lightly wounded to kill themselves and the seriously wounded to be killed by the doctors. The 15 doctors on Attu used pistols or injections, and the lightly wounded used grenades. Sergeant Major Tatsuguchi Nobuo, a doctor, wrote in his diary that all patients were made to take their own lives. His last entry is that day. He had been handing each patient a grenade at 18:00.",
+    "The charge itself killed wounded Americans in an aid station on a hillside. The Japanese soldiers shouted that it was payback. Some of the Japanese wounded were not killed. About 30 men lay in the triangular barracks, which the Americans attacked. The rear party left them there. Corporal Asatake of the fortress infantry was the only man to survive the fire."
+   ],
+   "src": [
+    "ja:アッツ島の戦い"
+   ]
+  },
+  {
+   "title": "Aleut residents and the dead",
+   "text": [
+    "The Aleut residents of Attu came under Japanese control in June 1942. The Japanese article says about 40 were moved with the troops to Kiska. The English article says 42 survivors were held at a camp near Otaru, Hokkaido, and 16 died there. After the war the survivors were not allowed to return. They were moved to Atka, about 200 miles away.",
+    "Japan's first search for remains came in 1953 and brought home about 320 men. The Japanese memorial party also found Lieutenant Commander Emoto and his two companions in a cave. They had been kept out of the charge to report by submarine and killed themselves after I-24 failed to reach them and was sunk on 11 June. The Japanese government put up a memorial on Engineer Hill in 1987."
+   ],
+   "src": [
+    "ja:アッツ島の戦い",
+    "en:Battle of Attu"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Yamasaki Yasuyo",
+   "ja": "山崎保代",
+   "who": "Colonel, born 1891 in Yamanashi, commander of the 2nd Sector Unit from February 1943. He reached Attu by submarine on 18 April and led the charge on 29 May. He was promoted lieutenant general after death",
+   "src": [
+    "ja:山崎保代",
+    "ja:アッツ島の戦い"
+   ]
+  },
+  {
+   "name": "Yonekawa Hiroshi",
+   "ja": "米川浩",
+   "who": "Lieutenant colonel, commander of the Northern Kuril fortress infantry and first commander on Attu. Killed on 26 May",
+   "src": [
+    "ja:アッツ島の戦い"
+   ]
+  },
+  {
+   "name": "Hayashi Toshio",
+   "ja": "林俊夫",
+   "who": "Lieutenant who held Massacre Bay with one company and little artillery. Killed in late May",
+   "src": [
+    "ja:アッツ島の戦い"
+   ]
+  },
+  {
+   "name": "Higuchi Kiichiro",
+   "ja": "樋口季一郎",
+   "who": "Lieutenant general, commander of the Northern Army from 5 February 1943. He wanted a counter-landing and later wrote that he gave it up for navy help in Kiska",
+   "src": [
+    "ja:アッツ島の戦い",
+    "ja:山崎保代"
+   ]
+  },
+  {
+   "name": "Hata Hikosaburo",
+   "ja": "秦彦三郎",
+   "who": "Deputy chief of the Army General Staff, who flew to Sapporo on 21 May to explain the cancellation",
+   "src": [
+    "ja:アッツ島の戦い"
+   ]
+  },
+  {
+   "name": "Kimura Masatomi",
+   "ja": "木村昌福",
+   "who": "Rear admiral who commanded the 1st Torpedo Squadron and the Kiska evacuation",
+   "src": [
+    "ja:キスカ島撤退作戦"
+   ]
+  },
+  {
+   "name": "Tatsuguchi Nobuo",
+   "ja": "辰口信夫",
+   "who": "Army doctor and sergeant major whose diary is one of the few Japanese records from inside the garrison. It ends on 29 May",
+   "src": [
+    "ja:アッツ島の戦い"
+   ]
+  },
+  {
+   "name": "Mineki Juichiro",
+   "ja": "峯木十一郎",
+   "who": "Major general, commander of the North Seas Garrison on Kiska",
+   "src": [
+    "ja:アッツ島の戦い",
+    "ja:キスカ島撤退作戦"
+   ]
+  }
+ ],
+ "differ": [
+  "Garrison on Attu: the Japanese article says 2,650, taken from Sato Kazumasa, the English article says 2,600, and Edgerton says 2,500 (bk:edgerton-warriors:288). This page uses 2,650.",
+  "Japanese dead and prisoners: the infobox of the Japanese article and the English article give 2,351 killed and 28 or 29 captured. The Japanese text says 2,638 dead and 29 captured, and an infobox note gives 16 to 29. Drea's note cites an American official history for 2,350 killed and 350 prisoners (bk:drea-service:228). This page uses 2,351 and the figures of 28 and 29.",
+  "Landing date: the English article says 11 May and the Japanese article says 12 May, one day later by Tokyo time. This page uses 11 May and keeps the Japanese article's later dates as written. The end, 29 and 30 May, agrees in both.",
+  "American landing force: the Japanese article says about 11,000 (Nimitz), with 12,500 in the infobox; Edgerton says 11,000. The English infobox says 15,000. This page uses about 11,000.",
+  "American losses: the English article says 549 killed and 1,148 wounded. The Japanese article cites Nimitz for 600 killed and 1,200 wounded. Edgerton says Attu cost over 1,000 American lives (bk:edgerton-warriors:288). This page uses 549 and 1,148.",
+  "Size of the last charge: the Japanese biography and article say about 300, or 300 to 400, men. Edgerton says over 1,000 (bk:edgerton-warriors:288), and Tatsuguchi's diary the evening before says a little over 1,000. Yamasaki's own last cable said about 150 men were left on the front lines. This page uses about 300.",
+  "Who reoccupied Attu in 1942: the Japanese article sends Yonekawa's 2,650 men of the Northern Kuril fortress infantry. Ness says the 2nd Company of the 1st Paramushiro Fortress Infantry Unit was ordered to Attu in October 1942 (bk:ness-1:254).",
+  "Kiska: the Japanese article gives 5,639 men on 10 June and about 6,000 in its summary. Edgerton says 5,000. The 1943 evacuation is dated 29 July in the Japanese article and 28 July in the English Attu article. The submarine phase took off 872 men in one Japanese count and 820 in another.",
+  "Allied landing on Kiska: the Japanese article gives 34,000 and about 100 dead. Edgerton says 35,000 (bk:edgerton-warriors:288).",
+  "The first occupation force, 1942: Hayashi says the Hokkai (North Seas) Detachment, built on one infantry battalion under Major Hozumi Matsutoshi, landed on Kiska on 7 June and Attu on 8 June 1942 without resistance, and that on 24 October IGHQ reinforced it and renamed it the Hokkai Garrison Unit under Major General Mineki, mainly three infantry battalions under the Fifth Fleet's operational control [[bk:hayashi-kogun:56-57]]. This differs from the Japanese article's account of the Northern Kuril fortress infantry and from Ness on the 1st Parachute unit (see above).",
+  "Attu garrison and the last attack: Hayashi says 'over 2,000 men', Yamazaki ordering the last attack on the night of 29 May, and the American landing on 12 May by 'about one division' [[bk:hayashi-kogun:57]]. Dunnigan and Nofi say 2,500 Japanese, 10,000 Americans landing 12 May, the island cleared by 28 May, and a final assault by the remaining 600 men that almost reached the American artillery [[bk:dunnigan-encyc]] (entry Aleutian Islands, Alaska). Compare about 300 in the Japanese article and over 1,000 in Edgerton.",
+  "Kiska's garrison: Morton says the Americans thought it held about 10,000 men before the landing, and that the garrison actually evacuated was 'almost 6,000' [[bk:morton-strategy:431]], [[bk:morton-strategy:433]]. Dunnigan gives 5,400 on Kiska in May 1943 [[bk:dunnigan-encyc]] (entry Aleutian Islands, Alaska). This page uses 5,639 from the Japanese article, and 5,183 taken off.",
+  "The Kiska evacuation: Morton says thirteen submarines took off the sick, wounded and civilians in early June, two were lost, and a Fifth Fleet task force of three cruisers and eleven other warships anchored in Kiska Harbor at 1340 on 29 July, embarked over 5,000 men in 55 minutes, and reached the Kurils by 1 August [[bk:morton-strategy:433]]. The Japanese article gives 15 submarines and two light cruisers with six destroyers. Hayashi says the troops reached Etorofu on 31 July and 1 August [[bk:hayashi-kogun:57]]. Morton dates IGHQ's evacuation orders for Attu and Kiska to 21 May [[bk:morton-strategy:433]].",
+  "Relief of the American commander: Morton says Admiral Kinkaid relieved Major General Brown on 16 May and put Major General Landrum in his place, and that the island was secured two weeks later [[bk:morton-strategy:431]].",
+  "This page: 'The Americans really did land on Amchitka on 12 January 1943 and had a field there by mid-February'. Morton says troops had landed unopposed by mid-January and fighters based there were flying over Kiska before the end of February [[bk:morton-strategy:428]]"
+ ],
+ "sources": [
+  "ja:アッツ島の戦い",
+  "en:Battle of Attu",
+  "ja:山崎保代",
+  "ja:キスカ島撤退作戦",
+  "en:Aleutian Islands campaign",
+  "bk:edgerton-warriors:288",
+  "bk:drea-service:190",
+  "bk:drea-service:228",
+  "bk:ness-1:254",
+  "bk:hayashi-kogun",
+  "bk:morton-strategy",
+  "bk:dunnigan-encyc",
+  "bk:morton-strategy:428"
+ ]
+}

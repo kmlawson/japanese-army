@@ -1,0 +1,4813 @@
+{
+ "agent": "X2",
+ "units": [
+  {
+   "id": "us-1amphcorps",
+   "name": "I Marine Amphibious Corps (IMAC)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-10-01",
+     "to": "1942-12",
+     "place": "Pearl Harbor",
+     "ll": [
+      -157.95,
+      21.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Established 1 Oct 42 at San Diego under MajGen Vogel (ex-PhibCorpsPacFlt staff); left for the South Pacific that month and was set up at Pearl Harbor.",
+     "src": [
+      "bk:rottman-usmc:107"
+     ]
+    },
+    {
+     "from": "1942-12",
+     "to": "1943-07",
+     "place": "Nouméa",
+     "ll": [
+      166.45,
+      -22.27
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Moved to Nouméa, New Caledonia in Dec 42; initially a planning staff for continuing Marine operations on Guadalcanal, the Russells and New Georgia through Oct 43. All Marine organisations of the South Pacific Area except aviation, ships' detachments, the Samoan Defense Force and Ellice units were assigned to it.",
+     "src": [
+      "bk:rottman-usmc:107"
+     ]
+    },
+    {
+     "from": "1943-07-10",
+     "to": "1943-10",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a17"
+     ],
+     "note": "Vandegrift took command 10 Jul 43; an IMAC Forward Echelon controlled Marine units on New Georgia Sep-Oct 43 and Headquarters IMAC relocated to Guadalcanal (rear echelon stayed on New Caledonia). Americal and 37th Infantry Divisions, 68th AAA Brigade and the 3rd NZ Division briefly served under IMAC.",
+     "src": [
+      "bk:rottman-usmc:107",
+      "bk:rottman-usmc:108"
+     ]
+    },
+    {
+     "from": "1943-10",
+     "to": "1944-01",
+     "place": "Cape Torokina, Bougainville",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a17",
+      "d6",
+      "d17"
+     ],
+     "note": "IMAC had direct control of the 3d Marine Division and other FMF units in the Bougainville and Northern Solomons operations Oct 43-Jan 44; XIV Corps relieved it on 15 Dec 43. Rottman lists the 3rd NZ Division under IMAC 12 Oct 43-4 Jan 44.",
+     "src": [
+      "bk:rottman-usmc:108",
+      "bk:rottman-usmc:293",
+      "bk:rottman-usmc:294",
+      "bk:rottman-usmc:292"
+     ]
+    },
+    {
+     "from": "1944-03",
+     "to": "1944-04-15",
+     "place": "Emirau",
+     "ll": [
+      150.0,
+      -1.65
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "IMAC moved to the Bismarck Archipelago in Mar 44; its Task Group A occupied Emirau. Placed under Pacific Ocean Areas 25 Mar 44; on 15 Apr 44 its tactical elements were redesignated III Amphibious Corps. A planned Kavieng (New Ireland) landing with 3d Marine and 40th Infantry Divisions was cancelled in Jan 44.",
+     "src": [
+      "bk:rottman-usmc:108",
+      "bk:rottman-usmc:318"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3amphcorps",
+   "name": "III Amphibious Corps (IIIAC)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-04-15",
+     "to": "1944-06",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Formed on Guadalcanal 15 Apr 44 by redesignating IMAC (MajGen Geiger); Third Fleet's amphibious landing force.",
+     "src": [
+      "bk:rottman-usmc:109"
+     ]
+    },
+    {
+     "from": "1944-07-21",
+     "to": "1944-08-15",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "note": "Southern Troops and Landing Force of the Marianas Expeditionary Force: 3d Marine Division, 1st Provisional Marine Brigade and 77th Infantry Division; 54,691 troops of whom 36,933 Marines.",
+     "src": [
+      "bk:rottman-usmc:109",
+      "bk:rottman-usmc:333",
+      "bk:rottman-usmc:341"
+     ]
+    },
+    {
+     "from": "1944-09-15",
+     "to": "1944-10-16",
+     "place": "Peleliu",
+     "ll": [
+      134.25,
+      7.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d14"
+     ],
+     "note": "With the 1st Marine Division and 321st RCT of the 81st Infantry Division attached; the 81st Division secured Angaur then relieved the 1st Marine Division. 'X-Ray Provisional Amphibious Corps' (MajGen Julian Smith) was the Peleliu planning staff from 12 Jun until reabsorbed 15 Aug 44.",
+     "src": [
+      "bk:rottman-usmc:109"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-21",
+     "place": "Okinawa",
+     "ll": [
+      127.8,
+      26.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a32",
+      "d24",
+      "d62",
+      "x-imb44"
+     ],
+     "note": "Under Tenth Army with the 1st, 2d and 6th Marine Divisions (2d as floating reserve, released 11 Apr). Geiger commanded Tenth Army from 18 Jun to 23 Jun 45 after Buckner was killed - the only Marine general to command a field army.",
+     "src": [
+      "bk:rottman-usmc:109",
+      "bk:rottman-usmc:358"
+     ]
+    },
+    {
+     "from": "1945-09",
+     "to": "1947-06-19",
+     "place": "Tientsin",
+     "ll": [
+      117.2,
+      39.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Deployed to North China in Sep 45 with the 1st and 6th Marine Divisions to disarm Japanese forces, HQ Tientsin; redesignated Marine Forces, China on 10 Jun 46; deactivated 19 Jun 47.",
+     "src": [
+      "bk:rottman-usmc:109"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-5amphcorps",
+   "name": "V Amphibious Corps (VAC)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1943-08-25",
+     "to": "1943-09",
+     "place": "Camp Elliott, San Diego",
+     "ll": [
+      -117.2,
+      32.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Formed 25 Aug 43 at Camp Elliott from PhibCorpsPacFlt (MajGen Holland Smith); left for Pearl Harbor early Sep 43.",
+     "src": [
+      "bk:rottman-usmc:110"
+     ]
+    },
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-23",
+     "place": "Tarawa and Makin",
+     "ll": [
+      172.93,
+      1.36
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Gilberts landing force: 2d Marine Division at Tarawa, Army 27th Infantry Division at Makin, Nov 43.",
+     "src": [
+      "bk:rottman-usmc:110"
+     ]
+    },
+    {
+     "from": "1944-01-31",
+     "to": "1944-02-08",
+     "place": "Roi-Namur and Kwajalein",
+     "ll": [
+      167.47,
+      9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Marshalls (Roi-Namur, Kwajalein, Eniwetok) with the 4th Marine Division and the Army 7th and elements of the 27th Infantry Divisions.",
+     "src": [
+      "bk:rottman-usmc:110"
+     ]
+    },
+    {
+     "from": "1944-06-15",
+     "to": "1944-08-10",
+     "place": "Saipan",
+     "ll": [
+      145.7,
+      15.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d43",
+      "x-imb47"
+     ],
+     "note": "Northern Troops and Landing Force, Marianas: 2d and 4th Marine Divisions seized Saipan and Tinian, 27th Infantry Division attached. 66,779 troops of whom 47,510 Marines.",
+     "src": [
+      "bk:rottman-usmc:110",
+      "bk:rottman-usmc:319"
+     ]
+    },
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-26",
+     "place": "Iwo Jima",
+     "ll": [
+      141.3,
+      24.78
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d109"
+     ],
+     "note": "4th and 5th Marine Divisions assaulted; 3d Marine Division was floating reserve and later landed under VAC. 71,245 troops, 65,953 Marines.",
+     "src": [
+      "bk:rottman-usmc:110",
+      "bk:rottman-usmc:356"
+     ]
+    },
+    {
+     "from": "1945-09",
+     "to": "1945-12-31",
+     "place": "Yokosuka and Kyushu (Nagasaki)",
+     "ll": [
+      129.9,
+      32.75
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Landed in Japan Sep 45 with the 2d and 5th Marine Divisions; relieved of occupation duty by Eighth Army 31 Dec 45; deactivated 15 Feb 46 at Camp Elliott.",
+     "src": [
+      "bk:rottman-usmc:111"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-phibcorpspacfleet",
+   "name": "Amphibious Corps, Pacific Fleet (PhibCorpsPacFlt)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1941-11-01",
+     "to": "1942-10",
+     "place": "Camp Elliott, San Diego",
+     "ll": [
+      -117.2,
+      32.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Formed 1 Nov 41 as 2d Joint Training Force (MajGen Vogel) to train 2d Marine Division and Army 3d (later 7th) Division; redesignated Amphibious Force, Pacific Fleet 10 Feb 42, Amphibious Corps, Pacific Fleet 1 Apr 42; Holland Smith assumed command 1 Oct 42; became V Amphibious Corps 25 Aug 43. Trained Army 81st, 96th, 97th Divisions and planned the Attu/Kiska re-seizure.",
+     "src": [
+      "bk:rottman-usmc:104",
+      "bk:rottman-usmc:105"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-sopacmarprovcorps",
+   "name": "South Pacific Marine Provisional Corps",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-07-18",
+     "to": "1942-08-07",
+     "place": "Wellington, New Zealand",
+     "ll": [
+      174.8,
+      -41.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Navy task-force designation (TF 62.8, Marine Landing Forces) under MajGen Vandegrift, set up 18 Jul 42 to mount Marine units to Guadalcanal; task force sailed 22 Jul, landing rehearsals in Fiji 28-30 Jul; ceased to exist on landing at Guadalcanal-Tulagi 7 Aug 42.",
+     "src": [
+      "bk:rottman-usmc:106",
+      "bk:rottman-usmc:107"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-defforce-samoa",
+   "name": "Defense Force, Samoan Group, FMF",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1942-03-24",
+     "to": "1943-12-31",
+     "place": "Pago Pago, Tutuila (American Samoa)",
+     "ll": [
+      -170.7,
+      -14.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Established 24 Mar 42 at Camp Elliott under MajGen Charles Price, arrived Pago Pago 28 Apr 42; commanded the 2d Marine Brigade, 3d Marine Brigade, 2d/5th/7th/8th Defense Battalions, Wallis Island and Ellice (Funafuti, Nukufetau, Nanomea) detachments; dissolved 31 Dec 43. Rottman: Japan had cancelled plans to seize New Caledonia, Fiji and Samoa in Jul 42 after Midway.",
+     "src": [
+      "bk:rottman-usmc:105",
+      "bk:rottman-usmc:106"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-defforce-wallis",
+   "name": "Defense Force, Wallis Island",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1942-05-28",
+     "to": "1944-02-01",
+     "place": "Wallis Island",
+     "ll": [
+      -176.2,
+      -13.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Formed at Apia 25 May 42 from the 3d Marine Brigade (8th Defense Battalion plus 3d Bn, 7th Marines); occupied Wallis 28/29 May 42 after a Free French corvette deposed the pro-Vichy commissioner; relieved by 3d Bn, 22d Marines 14 Aug 42 and by 2d Bn, 147th Infantry (Army) May 43; disbanded 1 Feb 44. (Dates 28 May on p.105, 29 May on p.213.)",
+     "src": [
+      "bk:rottman-usmc:105",
+      "bk:rottman-usmc:213"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-defforce-funafuti",
+   "name": "Defense Force, Funafuti (Ellice Islands)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1942-10-02",
+     "to": "1944-02-23",
+     "place": "Funafuti Atoll",
+     "ll": [
+      179.2,
+      -8.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Built around the 5th Defense Battalion; occupied Fongafale 2 Oct 42; Japanese discovered it 27 Mar 43; ten Japanese air attacks from the Gilberts Mar-Nov 43; dissolved 23 Feb 44.",
+     "src": [
+      "bk:rottman-usmc:213"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-tg-a-imac",
+   "name": "Task Group A, IMAC (Emirau Landing Force)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1944-03-20",
+     "to": "1944-04-12",
+     "place": "Emirau",
+     "ll": [
+      150.0,
+      -1.65
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "4th Marines (Reinforced) plus attachments, 3,727 men, landed unopposed on unoccupied Emirau on 20 Mar 44 (Admiralty Islands Landings, Operation BREWER); BGen Alfred Noble. See Rottman p.318 and p.154.",
+     "src": [
+      "bk:rottman-usmc:318",
+      "bk:rottman-usmc:154"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-taskforce-a",
+   "name": "Task Force A (Third Fleet Landing Force), Yokosuka occupation",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1945-08-11",
+     "to": "1945-09-20",
+     "place": "Yokosuka",
+     "ll": [
+      139.67,
+      35.28
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Formed by IIIAC on Guam 11 Aug 45 around the 4th Marines (5,400 men) with a Third Fleet Marine Landing Force, a Naval Landing Force and a small Royal Navy landing force (about 9,000). Landed at Yokosuka Naval District Base 30 Aug 45 (p.377; Chapter 4 says elements landed 29 Aug, p.155) ahead of the 2 Sep surrender; dissolved 20 Sep 45.",
+     "src": [
+      "bk:rottman-usmc:155",
+      "bk:rottman-usmc:377"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1mardiv",
+   "name": "1st Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1941-02-01",
+     "to": "1941-05",
+     "place": "Guantánamo Bay, Cuba",
+     "ll": [
+      -75.1,
+      19.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "'The Old Breed': formed 1 Feb 41 by redesignating the 1st Marine Brigade, FMF; moved to Quantico May 41 and New River Jun 41 (11th Marines activated Mar 41).",
+     "src": [
+      "bk:rottman-usmc:128"
+     ]
+    },
+    {
+     "from": "1941-06",
+     "to": "1942-05-19",
+     "place": "New River, North Carolina",
+     "ll": [
+      -77.4,
+      34.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Expanded with 1st Marines raised from 5th and 7th Marines cadres; 8,918 assigned in Dec 41; formed 3d Marine Brigade around 7th Marines in Mar 42 for Western Samoa. Operation GYMNAST (North Africa) cancelled Jan 42.",
+     "src": [
+      "bk:rottman-usmc:128",
+      "bk:rottman-usmc:129"
+     ]
+    },
+    {
+     "from": "1942-06-20",
+     "to": "1942-08-06",
+     "place": "Wellington, New Zealand",
+     "ll": [
+      174.8,
+      -41.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Embarked Norfolk 19 May 42, arrived Wellington 20 Jun; reinforced by 2d Marines of the 2d Marine Division.",
+     "src": [
+      "bk:rottman-usmc:129"
+     ]
+    },
+    {
+     "from": "1942-08-07",
+     "to": "1942-12-22",
+     "place": "Guadalcanal and Tulagi",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-ichiki",
+      "x-kawaguchi",
+      "d2",
+      "d38"
+     ],
+     "note": "Landed 7-8 Aug 42 (Task Force 62.8). Opponents named: Kure 3d SNLF, Ichiki Force (21 Aug, about 800 Japanese dead), Kawaguchi Force built on the 124th Infantry (12-14 Sep, Edson's Ridge), the 2d (Sendai) Division with 4th/16th/29th/230th Infantry (Oct), and 38th Division elements. Most of the division left 22 Dec; 7th Marines stayed to 5 Feb 43 under the 2d Marine Division Advance Echelon.",
+     "src": [
+      "bk:rottman-usmc:129",
+      "bk:rottman-usmc:273",
+      "bk:rottman-usmc:280",
+      "bk:rottman-usmc:281"
+     ]
+    },
+    {
+     "from": "1942-12-22",
+     "to": "1943-09",
+     "place": "Melbourne",
+     "ll": [
+      144.96,
+      -37.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Brief stay at Brisbane then rest and refit at Melbourne; 17th Marines (engineer) formed Jan 43.",
+     "src": [
+      "bk:rottman-usmc:129"
+     ]
+    },
+    {
+     "from": "1943-09",
+     "to": "1943-12-25",
+     "place": "Dobodura and Goodenough Island",
+     "ll": [
+      148.4,
+      -8.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Between Sep and Nov 43 the division moved to dispersal areas in eastern New Guinea and Goodenough Island; HQ at Dobodura, under Sixth Army / MacArthur's GHQ SWPA.",
+     "src": [
+      "bk:rottman-usmc:129"
+     ]
+    },
+    {
+     "from": "1943-12-26",
+     "to": "1944-04-25",
+     "place": "Cape Gloucester, New Britain",
+     "ll": [
+      148.4,
+      -6.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "ib65",
+      "d17",
+      "d51"
+     ],
+     "note": "Landed Cape Gloucester 26 Dec 43 (Operation DEXTERITY, Task Force BACKHANDER) then Volupai-Talasea; opponents the Matsuda Force (65th Brigade HQ + 4th Shipping Command, reinforced by elements of the 17th and 51st Divisions, about 10,500) and the Terunuma Force on Willaumez Peninsula. Relieved by the Army 40th Infantry Division 23 Apr-4 May 44.",
+     "src": [
+      "bk:rottman-usmc:129",
+      "bk:rottman-usmc:308",
+      "bk:rottman-usmc:310"
+     ]
+    },
+    {
+     "from": "1944-05",
+     "to": "1944-09-14",
+     "place": "Pavuvu, Russell Islands",
+     "ll": [
+      159.1,
+      -9.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Rest and rebuilding on Pavuvu; on 8 Apr 44 Marine/Navy won transfer from MacArthur's SWPA to CINCPOA control and attachment to IIIAC.",
+     "src": [
+      "bk:rottman-usmc:129"
+     ]
+    },
+    {
+     "from": "1944-09-15",
+     "to": "1944-10-16",
+     "place": "Peleliu",
+     "ll": [
+      134.25,
+      7.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d14"
+     ],
+     "note": "Assaulted Peleliu 15 Sep 44; 321st RCT (81st Infantry Division) attached 22 Sep; relieved by the 81st Division 16 Oct. Defended by the reinforced 2d Infantry Regiment of the 14th Division (about 6,500 IJA plus about 3,000 IJN; up to about 10,700 total); about 10,900 Japanese killed.",
+     "src": [
+      "bk:rottman-usmc:129",
+      "bk:rottman-usmc:346",
+      "bk:rottman-usmc:347"
+     ]
+    },
+    {
+     "from": "1944-11",
+     "to": "1945-03-31",
+     "place": "Pavuvu, Russell Islands",
+     "ll": [
+      159.1,
+      -9.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Reassembled on Pavuvu mid-Nov 44; planned Chichi Jima assault cancelled.",
+     "src": [
+      "bk:rottman-usmc:129"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-21",
+     "place": "Okinawa",
+     "ll": [
+      127.8,
+      26.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a32",
+      "d24",
+      "d62"
+     ],
+     "note": "Assaulted 1 Apr 45; attached to XXIV Corps 30 Apr-7 May; reinforced by 8th Marines (2d Marine Division) from 15 Jun. 32d Army had about 77,199 IJA troops; opposing named units include 24th Division, 62d Division, 44th IMB.",
+     "src": [
+      "bk:rottman-usmc:129",
+      "bk:rottman-usmc:130",
+      "bk:rottman-usmc:373",
+      "bk:rottman-usmc:374"
+     ]
+    },
+    {
+     "from": "1945-09-30",
+     "to": "1947-06",
+     "place": "Tientsin, North China",
+     "ll": [
+      117.2,
+      39.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Deployed to North China as an occupation force to disarm Japanese in Hopeh; HQ Tientsin with elements at Peiping and Chinwangtao; Division HQ doubled as Marine Forces China Jun 46-Jun 47; returned to Camp Pendleton Jun 47.",
+     "src": [
+      "bk:rottman-usmc:130"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2mardiv",
+   "name": "2d Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1941-02-01",
+     "to": "1941-12",
+     "place": "Camp Elliott, San Diego",
+     "ll": [
+      -117.2,
+      32.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "'The Silent Second': formed 1 Feb 41 by redesignating the 2d Marine Brigade, FMF. Dec 41 strength 7,540; provided the 6th Marines for the Iceland brigade (Jun 41).",
+     "src": [
+      "bk:rottman-usmc:131"
+     ]
+    },
+    {
+     "from": "1941-12",
+     "to": "1942-06",
+     "place": "Southern California coast",
+     "ll": [
+      -117.2,
+      32.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "First wartime mission: defensive positions on the southern California coast; formed the 2d Marine Brigade, Reinforced (8th Marines) for Samoa; 9th Marines assigned Feb-Aug 42; 2d Marines (Reinforced) detached Jun 42 to the 1st Marine Division.",
+     "src": [
+      "bk:rottman-usmc:131"
+     ]
+    },
+    {
+     "from": "1942-08-07",
+     "to": "1943-02-09",
+     "place": "Guadalcanal (elements only)",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d2",
+      "d38"
+     ],
+     "note": "Fought as detachments under the 1st Marine Division: 2d Marines (7 Aug 42), 8th Marines (Nov 42) and, from 4 Jan 43, the Advance Echelon with the 6th Marines. Division HQ and rear echelon stayed in New Zealand. See us-2mardiv-adv.",
+     "src": [
+      "bk:rottman-usmc:131",
+      "bk:rottman-usmc:133"
+     ]
+    },
+    {
+     "from": "1943-03-01",
+     "to": "1943-11-01",
+     "place": "Wellington, New Zealand",
+     "ll": [
+      174.8,
+      -41.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Rest and retraining after the Advance Echelon reassembled by 1 Mar 43; proposed Rabaul assault with the 3rd NZ Division cancelled.",
+     "src": [
+      "bk:rottman-usmc:131",
+      "bk:rottman-usmc:132"
+     ]
+    },
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-23",
+     "place": "Tarawa (Betio)",
+     "ll": [
+      172.93,
+      1.36
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Assaulted Betio Island, Tarawa Atoll 20 Nov 43 with heavy losses. Rottman's Japanese list (IJN 4th Fleet, 3d Special Base Force, Sasebo 7th SNLF etc.): 4,690 Japanese and Korean laborer dead, 17 Japanese and 139 Koreans prisoners.",
+     "src": [
+      "bk:rottman-usmc:132",
+      "bk:rottman-usmc:305"
+     ]
+    },
+    {
+     "from": "1943-12",
+     "to": "1944-05",
+     "place": "Camp Tarawa, Kamuela, Hawaii",
+     "ll": [
+      -155.7,
+      20.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Moved to Hawaii for rebuilding; established Camp Tarawa Dec 43 near Kamuela; 6th Marines remained at Tarawa two more months as garrison.",
+     "src": [
+      "bk:rottman-usmc:132"
+     ]
+    },
+    {
+     "from": "1944-06-15",
+     "to": "1945-03",
+     "place": "Saipan",
+     "ll": [
+      145.7,
+      15.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d43",
+      "x-imb47"
+     ],
+     "note": "Mop-up on Saipan and rebuilding through 1944; the division text says it 'departed Saipan in May' 1945 and was IIIAC's floating reserve for 1 Apr (clearly a slip for Mar).",
+     "src": [
+      "bk:rottman-usmc:132",
+      "bk:rottman-usmc:327"
+     ]
+    },
+    {
+     "from": "1944-07-26",
+     "to": "1944-08-10",
+     "place": "Tinian",
+     "ll": [
+      145.63,
+      15.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d29"
+     ],
+     "note": "Shore-to-shore assault on Tinian 26 Jul 44 (the 24 Jul landing was by the 4th Marine Division) and completed 10 Aug; Japanese principal unit the 50th Infantry Regiment of the 29th Division, about 5,052 IJA plus 4,110 IJN.",
+     "src": [
+      "bk:rottman-usmc:132",
+      "bk:rottman-usmc:333",
+      "bk:rottman-usmc:334"
+     ]
+    },
+    {
+     "from": "1944-08",
+     "to": "1945-05",
+     "place": "Saipan",
+     "ll": [
+      145.7,
+      15.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Mop-up on Saipan and rebuilding through 1944; departed Saipan May 45 according to the division text (but see next row).",
+     "src": [
+      "bk:rottman-usmc:132"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-04-11",
+     "place": "Okinawa (floating reserve)",
+     "ll": [
+      127.8,
+      26.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "a32"
+     ],
+     "note": "Designated IIIAC's floating reserve for the 1 Apr 45 assault; released 11 Apr and returned to Saipan as area reserve. NOTE: division text says it 'departed Saipan in May' while the corps text says reserve released 11 Apr; sources internally inconsistent.",
+     "src": [
+      "bk:rottman-usmc:109",
+      "bk:rottman-usmc:132"
+     ]
+    },
+    {
+     "from": "1945-09-16",
+     "to": "1946-07-15",
+     "place": "Nagasaki, Kyushu",
+     "ll": [
+      129.9,
+      32.75
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Division HQ landed at Nagasaki 16 Sep 45 and main body 23 Sep; 6th Marines occupied Yamaguchi Prefecture until relieved by British Commonwealth Occupation Forces 23 Mar 46; moved to Camp Lejeune 15 Jul 46.",
+     "src": [
+      "bk:rottman-usmc:132"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2mardiv-adv",
+   "name": "Advance Echelon, 2d Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-01-04",
+     "to": "1943-02-09",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a17"
+     ],
+     "note": "Arrived 4 Jan 43 with the 6th Marines (Reinforced) via New Zealand and assumed command of all Marine units on Guadalcanal-Tulagi (incl. 7th Marines until 5 Feb); under the assistant division commander BGen Alphonse de Carre; departed in stages Feb 43 and reassembled at Wellington by 1 Mar. Constituted the HQ of the CAM Division 25 Jan-9 Feb.",
+     "src": [
+      "bk:rottman-usmc:133",
+      "bk:rottman-usmc:276"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-cam-div",
+   "name": "Composite Army-Marine (CAM) Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-01-25",
+     "to": "1943-02-09",
+     "place": "Northwest Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a17"
+     ],
+     "note": "Provisional joint force formed by XIV Corps: Advance Echelon 2d Marine Division (6th Marines, 10th Marines battalions) plus Americal Division elements (147th and 182d Infantry, Americal artillery); operating this way since about 16 Jan; BGen de Carre commanded; dissolved 9 Feb 43. (2d Bn 147th Infantry did not arrive until 7 Feb.)",
+     "src": [
+      "bk:rottman-usmc:133",
+      "bk:rottman-usmc:134",
+      "bk:rottman-usmc:279"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3mardiv",
+   "name": "3d Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-09-16",
+     "to": "1943-01",
+     "place": "Camp Elliott and New River",
+     "ll": [
+      -117.2,
+      32.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "'The Fighting Third': activated 16 Sep 42 at Camp Elliott from 2d Marine Division cadres, split into a West Coast Advance Echelon and an East Coast Rear Echelon; 9th Marines (Feb 42) and 21st/23d Marines formed the core.",
+     "src": [
+      "bk:rottman-usmc:134",
+      "bk:rottman-usmc:135"
+     ]
+    },
+    {
+     "from": "1943-01",
+     "to": "1943-06",
+     "place": "Auckland, New Zealand",
+     "ll": [
+      174.77,
+      -36.85
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Echeloned into New Zealand Jan-Mar 43, HQ Auckland; the 3d Marines joined in May and for the first time the division was fully assembled.",
+     "src": [
+      "bk:rottman-usmc:135"
+     ]
+    },
+    {
+     "from": "1943-06",
+     "to": "1943-10",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Moved to Guadalcanal Jun-Aug 43 for training under IMAC.",
+     "src": [
+      "bk:rottman-usmc:135"
+     ]
+    },
+    {
+     "from": "1943-11-01",
+     "to": "1943-12-31",
+     "place": "Cape Torokina, Bougainville",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "disputed",
+     "r": 0,
+     "vs": [
+      "d6",
+      "d17",
+      "a17"
+     ],
+     "note": "Landed Cape Torokina 1 Nov 43 per Rottman's operations chapter; relieved by the Americal Division from 25 Dec 43. CONTRADICTION INSIDE ROTTMAN: the division history says it landed on Bougainville 27 Sep (p.135), the operations chapter gives H-Hour 1 Nov 43 (p.293); 1 Nov is the one consistent with the operations record. Japanese: 17th Army, 17th Division and 6th Division (23d Infantry first, 270 men at Torokina).",
+     "src": [
+      "bk:rottman-usmc:135",
+      "bk:rottman-usmc:293",
+      "bk:rottman-usmc:294",
+      "bk:rottman-usmc:299"
+     ]
+    },
+    {
+     "from": "1944-01",
+     "to": "1944-07",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Returned to Guadalcanal Jan 44 for rest and retraining; Kavieng assault with 40th Infantry Division cancelled Mar 44; Emirau occupied by its 4th Marines Mar 44.",
+     "src": [
+      "bk:rottman-usmc:135"
+     ]
+    },
+    {
+     "from": "1944-07-21",
+     "to": "1944-08-15",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "note": "Assaulted Guam 21 Jul 44 under IIIAC; Japanese: 29th Division and 48th IMB (about 11,500 IJA plus 4,600 IJN).",
+     "src": [
+      "bk:rottman-usmc:135",
+      "bk:rottman-usmc:341",
+      "bk:rottman-usmc:342"
+     ]
+    },
+    {
+     "from": "1944-09-01",
+     "to": "1945-02",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Responsible for defence of Guam under the Island Command from 1 Sep 44; mop-up and preparation until Feb 45.",
+     "src": [
+      "bk:rottman-usmc:135"
+     ]
+    },
+    {
+     "from": "1945-02-24",
+     "to": "1945-03-16",
+     "place": "Iwo Jima",
+     "ll": [
+      141.3,
+      24.78
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d109"
+     ],
+     "note": "Most of the division landed 24 Feb 45 as VAC reinforcement (3d Marines stayed afloat); fought to the end of the operation (16 Mar per this section).",
+     "src": [
+      "bk:rottman-usmc:135"
+     ]
+    },
+    {
+     "from": "1945-04",
+     "to": "1945-12-28",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Returned to Guam Apr 45 for the invasion of Japan, then retasked as FMFPac reserve; deactivated 28 Dec 45 on Guam, personnel shipped to North China as replacements.",
+     "src": [
+      "bk:rottman-usmc:135"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-4mardiv",
+   "name": "4th Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-08-16",
+     "to": "1944-01-13",
+     "place": "Camp Pendleton",
+     "ll": [
+      -117.4,
+      33.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Activated 16 Aug 43 at Camp Pendleton from 3d Marine Division cadres and East/West Coast echelons.",
+     "src": [
+      "bk:rottman-usmc:136"
+     ]
+    },
+    {
+     "from": "1944-02-01",
+     "to": "1944-02-08",
+     "place": "Roi-Namur",
+     "ll": [
+      167.47,
+      9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Departed 13 Jan 44, first Marine division committed to combat directly from the States (4,300-mile assault); assaulted Roi-Namur 1 Feb 44 under VAC's Northern Troops. Japanese: 61st Guard Force detachment, 24th Air Flotilla air units, 4th Fleet construction dept., about 3,472 enemy dead counted.",
+     "src": [
+      "bk:rottman-usmc:136",
+      "bk:rottman-usmc:315"
+     ]
+    },
+    {
+     "from": "1944-02",
+     "to": "1944-06",
+     "place": "Maui, Hawaii (Kahului Harbor)",
+     "ll": [
+      -156.3,
+      20.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Rest at Marine Camp, Kahului Harbor, Maui.",
+     "src": [
+      "bk:rottman-usmc:136"
+     ]
+    },
+    {
+     "from": "1944-06-15",
+     "to": "1944-08-01",
+     "place": "Saipan and Tinian",
+     "ll": [
+      145.7,
+      15.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d43",
+      "d29"
+     ],
+     "note": "Assaulted Saipan 15 Jun 44; four-mile shore-to-shore assault on Tinian 24 Jul, fought until 1 Aug.",
+     "src": [
+      "bk:rottman-usmc:136"
+     ]
+    },
+    {
+     "from": "1944-08",
+     "to": "1945-01",
+     "place": "Maui, Hawaii (Kahului Harbor)",
+     "ll": [
+      -156.3,
+      20.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Rest and rebuilding from mid-Aug 44.",
+     "src": [
+      "bk:rottman-usmc:137"
+     ]
+    },
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-16",
+     "place": "Iwo Jima",
+     "ll": [
+      141.3,
+      24.78
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d109"
+     ],
+     "note": "Assaulted Iwo Jima 19 Feb 45, fighting until 16 Mar; four operations in 13 months; deactivated 28 Nov 45 at Camp Pendleton, first Marine division returned and deactivated.",
+     "src": [
+      "bk:rottman-usmc:137"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-5mardiv",
+   "name": "5th Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-01-21",
+     "to": "1944-08",
+     "place": "Camp Pendleton",
+     "ll": [
+      -117.4,
+      33.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "'The Spearhead': activated 21 Jan 44 at Camp Pendleton (13th, 26th, 27th Marines; 28th Marines Feb 44), cadres from the 1st Marine Parachute Regiment; 26th Marines sailed 22 Jul 44 as reserve for the 1st Provisional Marine Brigade at Guam but was not needed and landed at Hilo.",
+     "src": [
+      "bk:rottman-usmc:137",
+      "bk:rottman-usmc:138"
+     ]
+    },
+    {
+     "from": "1944-08",
+     "to": "1945-01",
+     "place": "Camp Tarawa, Hawaii",
+     "ll": [
+      -155.1,
+      19.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Echeloned into Hawaii Aug-Oct 44; trained at Camp Tarawa.",
+     "src": [
+      "bk:rottman-usmc:138"
+     ]
+    },
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-27",
+     "place": "Iwo Jima",
+     "ll": [
+      141.3,
+      24.78
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d109"
+     ],
+     "note": "Assaulted Iwo Jima 19 Feb 45 - its only combat operation - under VAC until 27 Mar (division text).",
+     "src": [
+      "bk:rottman-usmc:138"
+     ]
+    },
+    {
+     "from": "1945-09-22",
+     "to": "1945-12-15",
+     "place": "Nagasaki, Kyushu",
+     "ll": [
+      129.9,
+      32.75
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Landed at Nagasaki 22 Sep 45 for occupation duty under VAC; withdrawn 15 Dec 45; deactivated 5 Feb 46.",
+     "src": [
+      "bk:rottman-usmc:138"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-6mardiv",
+   "name": "6th Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-09-07",
+     "to": "1945-03-15",
+     "place": "Tassafaronga, Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "'The Striking Sixth': activated 7 Sep 44 on Guadalcanal around the 1st Provisional Marine Brigade (4th and 22d Marines) plus 29th Marines; the only division formed overseas; 15th Marines activated Oct 44.",
+     "src": [
+      "bk:rottman-usmc:139"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-21",
+     "place": "Okinawa",
+     "ll": [
+      127.8,
+      26.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a32",
+      "d62",
+      "d24"
+     ],
+     "note": "Assaulted Okinawa 1 Apr 45 (its only combat operation) after rendezvous at Ulithi; shore-to-shore assault on Oroku Peninsula 4-14 Jun 45.",
+     "src": [
+      "bk:rottman-usmc:139",
+      "bk:rottman-usmc:358"
+     ]
+    },
+    {
+     "from": "1945-07",
+     "to": "1945-09",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Prepared for invasion of Japan; 4th Marines went with Task Force A to Yokosuka.",
+     "src": [
+      "bk:rottman-usmc:139"
+     ]
+    },
+    {
+     "from": "1945-10-11",
+     "to": "1946-03-31",
+     "place": "Tsingtao and Chefoo",
+     "ll": [
+      120.38,
+      36.07
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Landed Tsingtao and Chefoo 11 Oct 45 as an occupation force in Shantung Province; deactivated Tsingtao 31 Mar 46 without returning to the US.",
+     "src": [
+      "bk:rottman-usmc:139"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1provmarbde",
+   "name": "1st Provisional Marine Brigade",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-04-19",
+     "to": "1944-06",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Formed under IIIAC on Guadalcanal 19 Apr 44 (staff formed in Hawaii 22 Mar) with the 4th and 22d Marines; 'two-regiment division'.",
+     "src": [
+      "bk:rottman-usmc:150"
+     ]
+    },
+    {
+     "from": "1944-07-21",
+     "to": "1944-08-15",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "note": "VAC floating reserve at Saipan, landed on Guam 21 Jul 44 under IIIAC (text says VAC); 305th RCT of 77th Division attached as reserve 10 Jul. Became the 6th Marine Division at Guadalcanal 7 Sep 44.",
+     "src": [
+      "bk:rottman-usmc:150",
+      "bk:rottman-usmc:109"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3marbde",
+   "name": "3d Marine Brigade, FMF (Western Samoa)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1942-03-21",
+     "to": "1943-11-08",
+     "place": "Upolu, Western Samoa",
+     "ll": [
+      -171.7,
+      -13.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Formed around the 7th Marines at New River 21 Mar 42; departed Norfolk 10 Apr, arrived Upolu 8 May 42; Company G occupied Savai'i 30 May; 22d Marines arrived 29 Jul 42; Army 147th Infantry attached from 19 May 43; disbanded 8 Nov 43. A New Zealand Defence Force detachment (157 men) had been on Upolu.",
+     "src": [
+      "bk:rottman-usmc:149",
+      "bk:rottman-usmc:105"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2marbde-reinf",
+   "name": "2d Marine Brigade, Reinforced (American Samoa)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1941-12-24",
+     "to": "1943-03",
+     "place": "Pago Pago, Tutuila",
+     "ll": [
+      -170.7,
+      -14.3
+     ],
+     "q": "disputed",
+     "r": 0,
+     "vs": [],
+     "note": "Formed around the 8th Marines 24 Dec 41; departed San Diego 6 Jan 42, arrived American Samoa 19 Jan 42 (p.147); 8th Marines left 25 Oct 42 for Guadalcanal. CONTRADICTION: p.105 says the brigade served in American Samoa from Apr 42 to Mar 43 (when Defense Force Samoan Group took command), p.147 says arrival 19 Jan 42; the 8th Marines' Guadalcanal arrival is given as 3 Nov (p.147) and 8 Nov 42 (pp.129, 131).",
+     "src": [
+      "bk:rottman-usmc:105",
+      "bk:rottman-usmc:147"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1marbde-prov",
+   "name": "1st Marine Brigade (Provisional), Iceland",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1941-07-07",
+     "to": "1942-03-25",
+     "place": "Iceland (north of Reykjavik)",
+     "ll": [
+      -21.9,
+      64.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Formed 16 Jun 41 at Charleston around the 6th Marines (4,095 men), arrived Iceland 7 Jul 41 (before US entry into the war) to relieve the British 49th (West Riding) Division garrison; under the Army's Iceland Base Command from 22 Sep 41; relieved by Army Task Force 4 (10th Infantry, 46th FA Bn, 5th Engineers) Feb-Mar 42; disbanded 25 Mar 42.",
+     "src": [
+      "bk:rottman-usmc:146"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-adcgroup-1mardiv",
+   "name": "Assistant Division Commander Group, 1st Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1943-12-28",
+     "to": "1944-03",
+     "place": "Cape Gloucester, New Britain",
+     "ll": [
+      148.4,
+      -6.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d17",
+      "ib65"
+     ],
+     "note": "Formed 28 Dec 43 from Combat Team C (GREYHOUND) under BGen Lemuel Shepherd to secure the Cape Gloucester beachhead, later operated around Silimati Point; dissolved early Mar 44.",
+     "src": [
+      "bk:rottman-usmc:151",
+      "bk:rottman-usmc:152"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-tg1-vac",
+   "name": "Tactical Group 1, V Amphibious Corps",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1944-02-17",
+     "to": "1944-03-02",
+     "place": "Eniwetok Atoll",
+     "ll": [
+      162.35,
+      11.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-amph1"
+     ],
+     "note": "Formed 1 Nov 43 on Oahu around the 22d Marines; augmented by the Army's 106th Infantry; 22d Marines seized Engebi (18 Feb) and Parry (22 Feb), 106th Infantry Eniwetok (Brown) Island (19-21 Feb); 7,997 troops. Japanese 1st Amphibious Brigade (2,586), about 2,665 counted dead on three islands. Disbanded 22 Mar 44.",
+     "src": [
+      "bk:rottman-usmc:152",
+      "bk:rottman-usmc:153",
+      "bk:rottman-usmc:317",
+      "bk:rottman-usmc:318"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2mar",
+   "name": "2d Marines (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-08-07",
+     "to": "1942-10-29",
+     "place": "Tulagi, Gavutu-Tanambogo and Florida",
+     "ll": [
+      160.15,
+      -9.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d2"
+     ],
+     "note": "Detached from the 2d Marine Division Jun 42, met the 1st Marine Division near Fiji 26 Jul; 1st Bn (Florida), 2d Bn (Tulagi) and 3d Bn (Gavutu-Tanambogo) landed 7-8 Aug 42 (Kure 3d SNLF, 14th Construction Unit etc. defended; 350 SNLF on Tulagi lost over 300). Part of the rear echelon stayed on Espiritu Santo; 3d Bn went to Guadalcanal 14 Sep; HQ moved to Tulagi 21 Aug.",
+     "src": [
+      "bk:rottman-usmc:131",
+      "bk:rottman-usmc:274",
+      "bk:rottman-usmc:275",
+      "bk:rottman-usmc:280"
+     ]
+    },
+    {
+     "from": "1942-10-29",
+     "to": "1943-02-08",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d2",
+      "d38"
+     ],
+     "note": "Regimental HQ with 1st and 2d Bns moved to Guadalcanal 29-30 Oct 42 after a rear echelon redeployed from Espiritu Santo 9 Oct; 1st Bn raided Aola Bay 9-11 Oct; 3d Bn, 2d Marines was part of the Whaling Group Oct-Nov 42.",
+     "src": [
+      "bk:rottman-usmc:275",
+      "bk:rottman-usmc:183"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-5mar",
+   "name": "5th Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-08-07",
+     "to": "1942-12-22",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-ichiki",
+      "x-kawaguchi",
+      "d2"
+     ],
+     "note": "Combat Group A of the 7 Aug 42 landing (about 3,300 men; 2d Bn attached to the Tulagi group); fought the Ichiki and Kawaguchi forces and the Sendai Division with the 1st Marine Division. A 1st Marine Division regiment 1941-47 (division table, p.128).",
+     "src": [
+      "bk:rottman-usmc:273",
+      "bk:rottman-usmc:276",
+      "bk:rottman-usmc:128"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1mar",
+   "name": "1st Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-08-07",
+     "to": "1942-12-22",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-ichiki",
+      "x-kawaguchi",
+      "d2"
+     ],
+     "note": "Combat Group B of the 7 Aug 42 landing (1st Marines with 3d Bn, 11th Marines); campaign participation 7 Aug-22 Dec 42.",
+     "src": [
+      "bk:rottman-usmc:273",
+      "bk:rottman-usmc:276"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-7mar",
+   "name": "7th Marines (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-05-08",
+     "to": "1942-09-04",
+     "place": "Upolu, Western Samoa",
+     "ll": [
+      -171.7,
+      -13.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Core of the 3d Marine Brigade, FMF: arrived Upolu 8 May 42 (Company G occupied Savai'i 30 May); a 3d Battalion detachment formed Defense Force, Wallis Island; redeployed to Guadalcanal departing 4 Sep.",
+     "src": [
+      "bk:rottman-usmc:149",
+      "bk:rottman-usmc:213"
+     ]
+    },
+    {
+     "from": "1942-09-18",
+     "to": "1943-02-05",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-kawaguchi",
+      "d2",
+      "d38"
+     ],
+     "note": "Rejoined the 1st Marine Division 18 Sep 42 (campaign credit 18 Sep 42-5 Jan 43 per participation list); remained until 5 Feb 43 under the Advance Echelon, 2d Marine Division (p.129, p.131).",
+     "src": [
+      "bk:rottman-usmc:129",
+      "bk:rottman-usmc:276",
+      "bk:rottman-usmc:131"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-8mar",
+   "name": "8th Marines (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-01-19",
+     "to": "1942-10-25",
+     "place": "Pago Pago, American Samoa",
+     "ll": [
+      -170.7,
+      -14.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Core of the 2d Marine Brigade, Reinforced (Operation PICADOR); left Samoa 25 Oct 42.",
+     "src": [
+      "bk:rottman-usmc:147"
+     ]
+    },
+    {
+     "from": "1942-11-08",
+     "to": "1943-02-08",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "disputed",
+     "r": 0,
+     "vs": [
+      "d2",
+      "d38"
+     ],
+     "note": "Arrived Guadalcanal 8 Nov 42 per the division chapters (pp.129, 131) but 3 Nov per the brigade chapter (p.147); attached to the 1st Marine Division, then the 2d Marine Division Advance Echelon from 4 Jan 43.",
+     "src": [
+      "bk:rottman-usmc:131",
+      "bk:rottman-usmc:147",
+      "bk:rottman-usmc:133"
+     ]
+    },
+    {
+     "from": "1944-07-24",
+     "to": "1944-08-10",
+     "place": "Tinian",
+     "ll": [
+      145.63,
+      15.0
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d29"
+     ],
+     "note": "Remained on Tinian garrison after the 2d Marine Division's assault; in Jun 45 landed on islands near Okinawa, reinforced the 1st Marine Division on Okinawa 15 Jun 45.",
+     "src": [
+      "bk:rottman-usmc:132"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-6mar",
+   "name": "6th Marines (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1941-07-07",
+     "to": "1942-03-25",
+     "place": "Iceland",
+     "ll": [
+      -21.9,
+      64.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Core of the 1st Marine Brigade (Provisional).",
+     "src": [
+      "bk:rottman-usmc:146"
+     ]
+    },
+    {
+     "from": "1943-01-04",
+     "to": "1943-02-09",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a17"
+     ],
+     "note": "Arrived 4 Jan 43 with the Advance Echelon, 2d Marine Division, via New Zealand; fought as part of the CAM Division.",
+     "src": [
+      "bk:rottman-usmc:131",
+      "bk:rottman-usmc:133"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3mar",
+   "name": "3d Marines (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-09",
+     "to": "1943-05",
+     "place": "American Samoa",
+     "ll": [
+      -170.7,
+      -14.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Reactivated Jun 42, deployed to American Samoa under the 2d Marine Brigade, Reinforced, relieving the 8th Marines; assigned to the 3d Marine Division Feb 43 but joined it in New Zealand only in May 43.",
+     "src": [
+      "bk:rottman-usmc:134",
+      "bk:rottman-usmc:135"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-22mar",
+   "name": "22d Marines (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-07-29",
+     "to": "1943-11",
+     "place": "Apia, Upolu (Western Samoa)",
+     "ll": [
+      -171.7,
+      -13.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Arrived 29 Jul 42, assigned to the 3d Marine Brigade, relieved from it 23 May 43 but stayed at Apia under Defense Force control until mid-Nov 43; 3d Bn relieved 7th Marines on Wallis 14 Aug 42.",
+     "src": [
+      "bk:rottman-usmc:149",
+      "bk:rottman-usmc:213"
+     ]
+    },
+    {
+     "from": "1944-02-18",
+     "to": "1944-03-22",
+     "place": "Engebi and Parry (Eniwetok Atoll)",
+     "ll": [
+      162.35,
+      11.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-amph1"
+     ],
+     "note": "Core of Tactical Group 1, VAC; seized Engebi 18 Feb and Parry 22 Feb 44; then island clearing in the Marshalls; to Guadalcanal 22 Mar 44; became a regiment of the 1st Provisional Brigade and the 6th Marine Division.",
+     "src": [
+      "bk:rottman-usmc:152",
+      "bk:rottman-usmc:153"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-4mar",
+   "name": "4th Marines (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1941-12-01",
+     "to": "1942-05-06",
+     "place": "Corregidor and Bataan",
+     "ll": [
+      120.57,
+      14.38
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d4",
+      "d16"
+     ],
+     "note": "Arrived from China at Mariveles 1 Dec 41 with two battalions (804 troops); moved to Corregidor 26-28 Dec 41 (beach defence from 29 Dec); final strength 3,891 (1,440 Marines) in four battalions; surrendered 6 May 42. Japanese attack 5-6 May by the 61st Infantry (4th Division) with 7th Tank Regiment elements, 33d Infantry (16th Division) took Caballo/Carabao/El Fraile 7 May.",
+     "src": [
+      "bk:rottman-usmc:268",
+      "bk:rottman-usmc:269",
+      "bk:rottman-usmc:270",
+      "bk:rottman-usmc:271"
+     ]
+    },
+    {
+     "from": "1944-02-01",
+     "to": "1944-03-19",
+     "place": "Tassafaronga, Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Reactivated 1 Feb 44 on Guadalcanal almost entirely from raiders: 1st Raider Bn became 1st Bn, 3d Raider Bn became 3d Bn, 4th Raider Bn became 2d Bn; the 2d Raider Bn (deactivated 31 Jan 44) provided the Weapons Company and filled out the others. It had long been planned to revive the 4th Marines, lost on Corregidor, from especially distinguished units.",
+     "src": [
+      "bk:rottman-usmc:180",
+      "bk:rottman-usmc:181"
+     ]
+    },
+    {
+     "from": "1944-03-20",
+     "to": "1944-04-12",
+     "place": "Emirau",
+     "ll": [
+      150.0,
+      -1.65
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Occupied Emirau 20 Mar 44 as Task Group A, IMAC.",
+     "src": [
+      "bk:rottman-usmc:318"
+     ]
+    },
+    {
+     "from": "1944-07-21",
+     "to": "1944-08-15",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "note": "With the 1st Provisional Marine Brigade; then core of the 6th Marine Division.",
+     "src": [
+      "bk:rottman-usmc:150",
+      "bk:rottman-usmc:139"
+     ]
+    },
+    {
+     "from": "1945-08-30",
+     "to": "1945-12",
+     "place": "Yokosuka",
+     "ll": [
+      139.67,
+      35.28
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "First Marine unit to land in Japan; Task Force A, 30 Aug 45; remained as Yokosuka base security force; rejoined 6th Marine Division in Jan 46.",
+     "src": [
+      "bk:rottman-usmc:139",
+      "bk:rottman-usmc:155",
+      "bk:rottman-usmc:377"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-9mar",
+   "name": "9th Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-11-01",
+     "to": "1943-12",
+     "place": "Cape Torokina, Bougainville",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d6",
+      "d17"
+     ],
+     "note": "3d Marine Division regiment (assigned Sep 42, earlier 2d Marine Division Feb-Aug 42); AMERICAL began relieving the division 25 Dec 43.",
+     "src": [
+      "bk:rottman-usmc:134",
+      "bk:rottman-usmc:294"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-21mar",
+   "name": "21st Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-11-01",
+     "to": "1943-12",
+     "place": "Cape Torokina, Bougainville",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d6",
+      "d17"
+     ],
+     "note": "Activated Jul 42 (organized at New River) and assigned to the 3d Marine Division on activation; the 21st Combat Team is mentioned in the Bougainville task organisation (p.294).",
+     "src": [
+      "bk:rottman-usmc:134",
+      "bk:rottman-usmc:135",
+      "bk:rottman-usmc:294"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-23mar",
+   "name": "23d Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-02-01",
+     "to": "1944-02-08",
+     "place": "Roi-Namur",
+     "ll": [
+      167.47,
+      9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "4th Marine Division regiment: 23d Marines (RCT 23) assaulted Roi, 24th Marines (RCT 24) assaulted Namur on 1 Feb 44; 25th Marines was divisional reserve (not stated here).",
+     "src": [
+      "bk:rottman-usmc:136",
+      "bk:rottman-usmc:313",
+      "bk:rottman-usmc:315"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-24mar",
+   "name": "24th Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-02-01",
+     "to": "1944-02-08",
+     "place": "Roi-Namur",
+     "ll": [
+      167.47,
+      9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "4th Marine Division regiment: 23d Marines (RCT 23) assaulted Roi, 24th Marines (RCT 24) assaulted Namur on 1 Feb 44; 25th Marines was divisional reserve (not stated here).",
+     "src": [
+      "bk:rottman-usmc:136",
+      "bk:rottman-usmc:313",
+      "bk:rottman-usmc:315"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-25mar",
+   "name": "25th Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-02-01",
+     "to": "1944-02-08",
+     "place": "Roi-Namur",
+     "ll": [
+      167.47,
+      9.4
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "4th Marine Division regiment (split from the 23d Marines May 43); participated in Roi-Namur per division table.",
+     "src": [
+      "bk:rottman-usmc:136",
+      "bk:rottman-usmc:313",
+      "bk:rottman-usmc:315"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-26mar",
+   "name": "26th Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-26",
+     "place": "Iwo Jima",
+     "ll": [
+      141.3,
+      24.78
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d109"
+     ],
+     "note": "5th Marine Division regiment assaulted Iwo Jima 19 Feb 45 (27th Marines on RED 1 etc.; 26th and 28th Marines also landed).",
+     "src": [
+      "bk:rottman-usmc:138"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-27mar",
+   "name": "27th Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-26",
+     "place": "Iwo Jima",
+     "ll": [
+      141.3,
+      24.78
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d109"
+     ],
+     "note": "5th Marine Division regiment assaulted Iwo Jima 19 Feb 45 (27th Marines on RED 1 etc.; 26th and 28th Marines also landed).",
+     "src": [
+      "bk:rottman-usmc:138"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-28mar",
+   "name": "28th Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-26",
+     "place": "Iwo Jima",
+     "ll": [
+      141.3,
+      24.78
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d109"
+     ],
+     "note": "5th Marine Division regiment assaulted Iwo Jima 19 Feb 45 (27th Marines on RED 1 etc.; 26th and 28th Marines also landed).",
+     "src": [
+      "bk:rottman-usmc:138"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-29mar",
+   "name": "29th Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-21",
+     "place": "Okinawa",
+     "ll": [
+      127.8,
+      26.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "a32"
+     ],
+     "note": "6th Marine Division regiment; its 1st Battalion, separate 'Combat Team 29' elements fought on Saipan/Tinian earlier (1st Bn, 29th Marines).",
+     "src": [
+      "bk:rottman-usmc:139",
+      "bk:rottman-usmc:186"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-10mar",
+   "name": "10th Marines (artillery)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-08-07",
+     "to": "1943-02-09",
+     "place": "Guadalcanal and Tulagi",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d2"
+     ],
+     "note": "3d Bn (Batteries H and I) landed on Tulagi/Gavutu 7 Aug 42 with 2d Marines; 1st and 2d Bns arrived Nov 42/Jan 43; 3d Bn, 2d Bn part of CAM Division artillery. 10th Marines is the 2d Marine Division artillery regiment (regiment-wide dates not given).",
+     "src": [
+      "bk:rottman-usmc:131",
+      "bk:rottman-usmc:133",
+      "bk:rottman-usmc:134",
+      "bk:rottman-usmc:274"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-11mar",
+   "name": "11th Marines (artillery)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-08-07",
+     "to": "1943-01",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "x-ichiki",
+      "x-kawaguchi",
+      "d2"
+     ],
+     "note": "1st Marine Division artillery regiment; 1st, 2d, 3d Bns landed 7 Aug (Support Group); activated Mar 41. 4th and 5th Bns did not deploy to Guadalcanal.",
+     "src": [
+      "bk:rottman-usmc:128",
+      "bk:rottman-usmc:273",
+      "bk:rottman-usmc:278"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-12mar",
+   "name": "12th Marines (artillery)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-11-01",
+     "to": "1943-12",
+     "place": "Cape Torokina, Bougainville",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d6",
+      "d17"
+     ],
+     "note": "3d Marine Division artillery regiment, activated Sep 42, battalions attached to the infantry regiments.",
+     "src": [
+      "bk:rottman-usmc:135"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-13mar",
+   "name": "13th Marines (artillery)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-26",
+     "place": "Iwo Jima",
+     "ll": [
+      141.3,
+      24.78
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d109"
+     ],
+     "note": "5th Marine Division artillery, activated 21 Jan 44.",
+     "src": [
+      "bk:rottman-usmc:137",
+      "bk:rottman-usmc:138"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-14mar",
+   "name": "14th Marines (artillery)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-02-01",
+     "to": "1944-08-01",
+     "place": "Roi-Namur, Saipan, Tinian",
+     "ll": [
+      167.47,
+      9.4
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d43",
+      "d29"
+     ],
+     "note": "4th Marine Division artillery regiment formed Jun 43.",
+     "src": [
+      "bk:rottman-usmc:136"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-15mar",
+   "name": "15th Marines (artillery)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-10",
+     "to": "1945-06",
+     "place": "Okinawa (6th Marine Division)",
+     "ll": [
+      127.8,
+      26.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "a32"
+     ],
+     "note": "Activated Oct 44 from the infantry regimental pack howitzer battalions.",
+     "src": [
+      "bk:rottman-usmc:139"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-17mar",
+   "name": "17th Marines (engineer)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-01",
+     "to": "1944-08",
+     "place": "(division engineer regiment)",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Activated 12 Jan 43 in Melbourne, 1st Marine Division; deactivated 30 Jun 44 (battalions stayed in the division); New Britain.",
+     "src": [
+      "bk:rottman-usmc:220"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-18mar",
+   "name": "18th Marines (engineer)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-01",
+     "to": "1944-08",
+     "place": "(division engineer regiment)",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Activated 8 Sep 42 Camp Elliott, 2d Marine Division; deactivated 16 Aug 44; Tarawa, Saipan, Tinian.",
+     "src": [
+      "bk:rottman-usmc:220"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-19mar",
+   "name": "19th Marines (engineer)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-01",
+     "to": "1944-08",
+     "place": "(division engineer regiment)",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Activated 16 Sep 42 from 18th Marines cadres, 3d Marine Division; deactivated 7 Sep 44; Northern Solomons and Guam.",
+     "src": [
+      "bk:rottman-usmc:220"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-20mar",
+   "name": "20th Marines (engineer)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-01",
+     "to": "1944-08",
+     "place": "(division engineer regiment)",
+     "ll": [
+      -117.4,
+      33.3
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Activated 15 Jun 43 Camp Lejeune, 4th Marine Division; deactivated 31 Aug 44; Kwajalein, Saipan, Tinian.",
+     "src": [
+      "bk:rottman-usmc:221"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1raider",
+   "name": "1st Raider Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-08-07",
+     "to": "1942-09-17",
+     "place": "Tulagi, Guadalcanal",
+     "ll": [
+      160.15,
+      -9.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-kawaguchi"
+     ],
+     "note": "Tulagi Group of the 7 Aug 42 landing; consolidated with the understrength 1st Parachute Battalion as a provisional Raider-Parachute Battalion 3-17 Sep under the 1st Raider commander, fought the Tasimboko raid (8 Sep) and the Battle of Edson's Ridge (Bloody Ridge, 12-14 Sep) against the Kawaguchi Force.",
+     "src": [
+      "bk:rottman-usmc:274",
+      "bk:rottman-usmc:278",
+      "bk:rottman-usmc:181"
+     ]
+    },
+    {
+     "from": "1943-07-18",
+     "to": "1943-08-28",
+     "place": "Dragons Peninsula, New Georgia",
+     "ll": [
+      157.26,
+      -8.33
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d38",
+      "d6"
+     ],
+     "note": "Attached to the Northern Landing Group; fighting at Enogai/Bairoko. 1st Raider Bn redesignated 1st Bn, 4th Marines 1 Feb 44.",
+     "src": [
+      "bk:rottman-usmc:287",
+      "bk:rottman-usmc:288",
+      "bk:rottman-usmc:181"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2raider",
+   "name": "2d Raider Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-06-04",
+     "to": "1942-06-05",
+     "place": "Midway",
+     "ll": [
+      -177.4,
+      28.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Companies C and D plus HQ detachment were on Sand and Eastern Islands during the Battle of Midway; Japanese opposition was the 2d Combined Special Landing Force (Yokosuka 5th SNLF + Ichiki Force) which never landed.",
+     "src": [
+      "bk:rottman-usmc:271",
+      "bk:rottman-usmc:272"
+     ]
+    },
+    {
+     "from": "1942-08-17",
+     "to": "1942-08-18",
+     "place": "Makin Atoll (Butaritari)",
+     "ll": [
+      172.97,
+      3.37
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "221 raiders landed from submarines Nautilus and Argonaut 17 Aug 42; Japanese seaplane base of 73 IJN personnel (22d Air Flotilla); US claimed 83 dead, postwar Japanese research 43 dead.",
+     "src": [
+      "bk:rottman-usmc:281",
+      "bk:rottman-usmc:282"
+     ]
+    },
+    {
+     "from": "1942-11-04",
+     "to": "1942-12-04",
+     "place": "Aola Bay to Henderson Field, Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d38"
+     ],
+     "note": "'Long Patrol' from 6 Nov to 4 Dec 42; harassed the 230th Infantry and a battalion of the 228th (38th Division), killing 488.",
+     "src": [
+      "bk:rottman-usmc:275",
+      "bk:rottman-usmc:281"
+     ]
+    },
+    {
+     "from": "1943-07-05",
+     "to": "1943-08-28",
+     "place": "Dragons Peninsula, New Georgia",
+     "ll": [
+      157.26,
+      -8.33
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d6",
+      "d38"
+     ],
+     "note": "With the 1st Marine Raider Regiment, Northern Landing Group; opposed by Kure 6th SNLF, 229th Infantry platoon, 2d Bn 13th Infantry, 2d Bn 45th Infantry (6th Division); Japanese dead estimated 150-350.",
+     "src": [
+      "bk:rottman-usmc:286",
+      "bk:rottman-usmc:287"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3raider",
+   "name": "3d Raider Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1943-02-21",
+     "to": "1943-03-20",
+     "place": "Pavuvu, Russell Islands",
+     "ll": [
+      159.1,
+      -9.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Landed Beach RED at Paddy Bay on 21 Feb 43 (Operation CLEANSLATE), cleared Baisan; unopposed.",
+     "src": [
+      "bk:rottman-usmc:282",
+      "bk:rottman-usmc:283"
+     ]
+    },
+    {
+     "from": "1943-07-05",
+     "to": "1943-08-28",
+     "place": "Dragons Peninsula, New Georgia",
+     "ll": [
+      157.26,
+      -8.33
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d6",
+      "d38"
+     ],
+     "note": "With the 1st Marine Raider Regiment.",
+     "src": [
+      "bk:rottman-usmc:286",
+      "bk:rottman-usmc:287"
+     ]
+    },
+    {
+     "from": "1943-11-01",
+     "to": "1944-01",
+     "place": "Bougainville",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d6",
+      "d17"
+     ],
+     "note": "With the 2d Marine Raider Regiment (Provisional); Company M took part in the 29 Nov 43 Koiari raid.",
+     "src": [
+      "bk:rottman-usmc:181",
+      "bk:rottman-usmc:299"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-4raider",
+   "name": "4th Raider Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1943-06-21",
+     "to": "1943-07-03",
+     "place": "Segi Point, Viru Harbor and Wickham Anchorage (Vangunu)",
+     "ll": [
+      157.8,
+      -8.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d38"
+     ],
+     "note": "Raiders landed unopposed at Segi Point 21 Jun 43, seized Viru Harbor 1 Jul (defended by a company of the 229th Infantry and Kure 6th/Yokosuka 7th SNLF detachment; 61 dead); Wickham Anchorage landing 30 Jun-3 Jul (Kure 6th SNLF company + platoon of 229th Infantry; about 120 dead).",
+     "src": [
+      "bk:rottman-usmc:284",
+      "bk:rottman-usmc:285"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1raiderregt",
+   "name": "1st Marine Raider Regiment (BELMONT)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-03-15",
+     "to": "1943-12-27",
+     "place": "New Georgia",
+     "ll": [
+      157.26,
+      -8.33
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d38",
+      "d6"
+     ],
+     "note": "Activated Mar 43 to control the four raider battalions (Col Harry Liversedge from 15 Mar 43), attached to IMAC; commanded the Northern Landing Group (2d and 3d Raider Battalions) landing at Rice Anchorage 5 Jul 43 and taking Dragons Peninsula to 28 Aug. Its battalions became 1st-3d Bns, 4th Marines 1 Feb 44.",
+     "src": [
+      "bk:rottman-usmc:180",
+      "bk:rottman-usmc:181",
+      "bk:rottman-usmc:286",
+      "bk:rottman-usmc:287"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2raiderregt-prov",
+   "name": "2d Marine Raider Regiment (Provisional)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-09-12",
+     "to": "1944-01-26",
+     "place": "Bougainville (Cape Torokina)",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6",
+      "d17"
+     ],
+     "note": "Formed 12 Sep 43 on New Caledonia to control the 2d and 3d Raider Battalions for IMAC's Bougainville operation (LtCol Alan Shapley); disbanded 26 Jan 44 on Guadalcanal; its personnel became the 4th Marines.",
+     "src": [
+      "bk:rottman-usmc:181",
+      "bk:rottman-usmc:180",
+      "bk:rottman-usmc:108"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1para",
+   "name": "1st Marine Parachute Regiment",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-04-01",
+     "to": "1943-10",
+     "place": "Tontouta, New Caledonia",
+     "ll": [
+      166.45,
+      -22.27
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Formed 1 Apr 43 at Tontouta from the IMAC Parachute Group (formed Mar 43 at Nouméa); LtCol Robert Williams.",
+     "src": [
+      "bk:rottman-usmc:179",
+      "bk:rottman-usmc:180"
+     ]
+    },
+    {
+     "from": "1943-10-27",
+     "to": "1943-11-05",
+     "place": "Choiseul",
+     "ll": [
+      156.6,
+      -6.95
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "2d Parachute Battalion (Reinforced), Operation BLISSFUL diversion, landed 28 Oct 43 and withdrew 4/5 Nov; killed over 140 Japanese in raids at Sangigai and Choiseul Bay (about 1,000 service troops and 2,000-3,000 transients on the island).",
+     "src": [
+      "bk:rottman-usmc:293"
+     ]
+    },
+    {
+     "from": "1943-11-01",
+     "to": "1944-01",
+     "place": "Cape Torokina, Bougainville",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6"
+     ],
+     "note": "Attached to IMAC 1943-44 in the Northern Solomons; 1st Parachute Battalion HQ Company and Co M, 3d Raiders in the Koiari beach raid 29 Nov 43 against an estimated 1,200 Japanese (23d Infantry, 6th Division, possibly); Provisional Parachute Battalion at Torokina 5-10 Dec 43. Regiment deactivated 29 Feb 44 at San Diego; cadres went to the 5th Marine Division.",
+     "src": [
+      "bk:rottman-usmc:108",
+      "bk:rottman-usmc:179",
+      "bk:rottman-usmc:299",
+      "bk:rottman-usmc:300"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1para-bn",
+   "name": "1st Parachute Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-08-07",
+     "to": "1942-09-17",
+     "place": "Gavutu-Tanambogo",
+     "ll": [
+      160.15,
+      -9.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Gavutu Group landing 7 Aug 42 (with 3d Bn, 2d Marines); consolidated with 1st Raider Battalion 3-17 Sep 42 (Edson's Ridge).",
+     "src": [
+      "bk:rottman-usmc:274",
+      "bk:rottman-usmc:278"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1defbn",
+   "name": "1st Defense Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1941-12-08",
+     "to": "1941-12-23",
+     "place": "Wake Island",
+     "ll": [
+      166.63,
+      19.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Detachment (422) on Wake; 449 Marines in all on Wake; Japanese Fourth Fleet (Maizuru 2d SNLF about 1,000 landed 23 Dec after repulse on 11 Dec); Wake lost 23 Dec 41. Other detachments on Johnston (162) and Palmyra (158); rear echelon at Pearl Harbor (261).",
+     "src": [
+      "bk:rottman-usmc:264",
+      "bk:rottman-usmc:266",
+      "bk:rottman-usmc:267",
+      "bk:rottman-usmc:268",
+      "bk:rottman-usmc:210"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3defbn",
+   "name": "3d Defense Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1941-12-07",
+     "to": "1941-12-07",
+     "place": "Pearl Harbor",
+     "ll": [
+      -157.95,
+      21.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "At Marine Barracks Navy Yard Pearl Harbor during the attack.",
+     "src": [
+      "bk:rottman-usmc:264",
+      "bk:rottman-usmc:265"
+     ]
+    },
+    {
+     "from": "1942-06-04",
+     "to": "1942-06-05",
+     "place": "Midway",
+     "ll": [
+      -177.4,
+      28.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Antiaircraft and special weapons elements on Midway.",
+     "src": [
+      "bk:rottman-usmc:271",
+      "bk:rottman-usmc:272"
+     ]
+    },
+    {
+     "from": "1942-08-07",
+     "to": "1943-02-08",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Detachment landed 7 Aug 42, Seacoast Artillery Group; participation 7 Aug 42-8 Feb 43.",
+     "src": [
+      "bk:rottman-usmc:274",
+      "bk:rottman-usmc:277"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-5defbn",
+   "name": "5th Defense Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-09-08",
+     "to": "1943-01-15",
+     "place": "Guadalcanal (Detachments A and B)",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Detachment A (90mm) 8 Sep 42 and B (155mm) 2 Nov 42; redesignated 14th Defense Battalion 15 Jan 43; the remainder at Funafuti from 2 Oct 42.",
+     "src": [
+      "bk:rottman-usmc:278",
+      "bk:rottman-usmc:213"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-6defbn",
+   "name": "6th Defense Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1941-12-07",
+     "to": "1942-06-05",
+     "place": "Midway",
+     "ll": [
+      -177.4,
+      28.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Forward echelon on Midway, shelled by Japanese destroyers 7/8 Dec 41; main defence force at Midway Jun 42 (2,512 Marines on the atoll).",
+     "src": [
+      "bk:rottman-usmc:265",
+      "bk:rottman-usmc:271"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-9defbn",
+   "name": "9th Defense Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-12",
+     "to": "1943-02-08",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Replaced the 5th Defense Battalion's Detachment B in early Dec 42 at the Aola Bay/Koli Point force.",
+     "src": [
+      "bk:rottman-usmc:276"
+     ]
+    },
+    {
+     "from": "1943-07-02",
+     "to": "1943-09-21",
+     "place": "Rendova and Munda, New Georgia",
+     "ll": [
+      157.3,
+      -8.55
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d38"
+     ],
+     "note": "155mm gun group on Rendova supported the Zanana landing 2-3 Jul 43 and the Munda attack; battalion landed 14 Jul; also supported Baanga/Arundel; tank platoons of the 9th/10th/11th Defense Battalions supported the Army.",
+     "src": [
+      "bk:rottman-usmc:286",
+      "bk:rottman-usmc:287",
+      "bk:rottman-usmc:288"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-11defbn",
+   "name": "11th Defense Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1943-02-21",
+     "to": "1943-03-20",
+     "place": "Russell Islands",
+     "ll": [
+      159.1,
+      -9.1
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Detachment (antiaircraft) with the Russells Occupation Force.",
+     "src": [
+      "bk:rottman-usmc:282"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-12defbn",
+   "name": "12th Defense Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1943-06-30",
+     "to": "1943-12",
+     "place": "Woodlark Island",
+     "ll": [
+      152.8,
+      -9.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Only Marine unit in the LEATHERBACK Task Force (Operation CHRONICLE); landed at Guasopa Harbor 30 Jun 43; left for New Britain Dec 43. Light Japanese air attacks from 27 Jul.",
+     "src": [
+      "bk:rottman-usmc:290"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-15defbn",
+   "name": "15th Defense Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1944-02-01",
+     "to": "1944-05-07",
+     "place": "Roi-Namur (garrison)",
+     "ll": [
+      167.47,
+      9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Garrison Force at Roi-Namur; redesignated 15th Antiaircraft Battalion 7 May 44 at Roi-Namur.",
+     "src": [
+      "bk:rottman-usmc:314",
+      "bk:rottman-usmc:212"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-14corps",
+   "name": "XIV Corps",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-12-09",
+     "to": "1943-02-09",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a17",
+      "d38",
+      "d2"
+     ],
+     "note": "Formed from CG, Guadalcanal (Americal staff, 'CACTUS Corps') on 9 Dec 42; redesignated XIV Corps 2 Jan 43; about 32,000 Army troops; CAM Division formed under it 25 Jan 43.",
+     "src": [
+      "bk:rottman-usmc:279",
+      "bk:rottman-usmc:133"
+     ]
+    },
+    {
+     "from": "1943-06-30",
+     "to": "1943-10-16",
+     "place": "New Georgia group",
+     "ll": [
+      157.26,
+      -8.33
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d38",
+      "d6",
+      "a17"
+     ],
+     "note": "Army's XIV Corps controlled the Marine units on New Georgia (Americal, 25th, 37th, 43d Infantry Divisions and 3rd NZ Division); New Georgia Occupation Force was the 43d Infantry Division reinforced.",
+     "src": [
+      "bk:rottman-usmc:283"
+     ]
+    },
+    {
+     "from": "1943-12-15",
+     "to": "1944-12-10",
+     "place": "Cape Torokina, Bougainville",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a17",
+      "d6",
+      "d17"
+     ],
+     "note": "Relieved IMAC 15 Dec 43, controlling the Americal and 37th Infantry Divisions; relieved by II Australian Corps (3rd Division and 11th, 23rd Independent Brigades) 10 Dec 44.",
+     "src": [
+      "bk:rottman-usmc:294"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-americal",
+   "name": "Americal Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-01-23",
+     "to": "1942-05-27",
+     "place": "New Caledonia",
+     "ll": [
+      166.45,
+      -22.27
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Task Force 6814 (about 15,000 men under BGen Alexander Patch, many from the 26th and 33d National Guard Divisions) sailed New York 23 Jan 42 via Melbourne to New Caledonia; Americal formed there 27 May 42 (name = AMERicans on New CALedonia). NAME CONTRADICTION: Morton calls it Task Force 6184, Rottman 6814.",
+     "src": [
+      "bk:morton-strategy:209",
+      "bk:morton-strategy:210",
+      "bk:rottman-usmc:133"
+     ]
+    },
+    {
+     "from": "1942-10-13",
+     "to": "1943-01",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d2",
+      "d38",
+      "a17"
+     ],
+     "note": "164th Infantry arrived 13 Oct 42 (left New Caledonia 8 Oct), 184th Infantry (Morton) landed 12 Nov, division HQ 8 Dec; Rottman: 132d, 147th (Separate), 164th, 182d Infantry; 16,728 men on 7 Jan 43. Under the CAM Division with the 2d Marine Division elements from 16-25 Jan 43. Morton names the 184th as a regiment of the Americal, Rottman does not list it on Guadalcanal (lists 132d); note unresolved.",
+     "src": [
+      "bk:rottman-usmc:279",
+      "bk:rottman-usmc:133",
+      "bk:morton-strategy:342",
+      "bk:morton-strategy:350"
+     ]
+    },
+    {
+     "from": "1943-06",
+     "to": "1943-12-24",
+     "place": "Fiji Islands (area reserve)",
+     "ll": [
+      178.0,
+      -18.1
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "164th Infantry arrived 13 Oct 42 (left New Caledonia 8 Oct), division HQ arrived 8 Dec 42; Rottman's infantry list: 132d, 147th (Separate, attached), 164th, 182d; 16,728 men on 7 Jan 43. CONTRADICTION: Morton p.350 says 'the 184th Infantry, of the Americal Division' landed 12 Nov 42, but Rottman p.278 lists the 182d (3d Bn) with a 12 Nov 42 start and no 184th; the 182d is the likely intended unit. From 16-25 Jan 43 operated with 2d Marine Division elements as the CAM Division.",
+     "src": [
+      "bk:rottman-usmc:108",
+      "bk:rottman-usmc:294"
+     ]
+    },
+    {
+     "from": "1943-11",
+     "to": "1944-12-10",
+     "place": "Bougainville",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a17",
+      "d6",
+      "d17"
+     ],
+     "note": "Initial area reserve in the Fiji Islands before relieving the 3d Marine Division (start date not given); briefly under IMAC control in 1943 per p.108.",
+     "src": [
+      "bk:rottman-usmc:294"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-25infdiv",
+   "name": "25th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-12-17",
+     "to": "1943-01",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a17"
+     ],
+     "note": "Arrived 17 Dec 42-4 Jan 43; 27th, 35th, 161st Infantry; 12,629 men 7 Jan 43; later 27th/161st on New Georgia, 35th on Vella Lavella.",
+     "src": [
+      "bk:rottman-usmc:279",
+      "bk:rottman-usmc:283"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-43infdiv",
+   "name": "43d Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-02-21",
+     "to": "1943-03-20",
+     "place": "Russell Islands",
+     "ll": [
+      159.1,
+      -9.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Russells Occupation Force (Operation CLEANSLATE), unopposed; about 9,000.",
+     "src": [
+      "bk:rottman-usmc:282"
+     ]
+    },
+    {
+     "from": "1943-06-30",
+     "to": "1943-08-05",
+     "place": "Rendova and Munda, New Georgia",
+     "ll": [
+      157.26,
+      -8.33
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d38",
+      "d6"
+     ],
+     "note": "New Georgia Occupation Force: 103d, 169th, 172d Infantry; Rendova 30 Jun 43 (140 Japanese killed), Zanana beach 2 Jul, Munda Point secured 4 Aug 43. Japanese 229th Infantry (38th Division) with 13th Infantry (6th Division) etc.; 2,483 dead counted on New Georgia.",
+     "src": [
+      "bk:rottman-usmc:283",
+      "bk:rottman-usmc:285",
+      "bk:rottman-usmc:286"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-37infdiv",
+   "name": "37th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-07",
+     "to": "1943-08",
+     "place": "New Georgia",
+     "ll": [
+      157.26,
+      -8.33
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d38",
+      "d6"
+     ],
+     "note": "145th and 148th Infantry attached to the 43d Division; 3d Bns on Dragons Peninsula. (129th Infantry stayed on Espiritu Santo.)",
+     "src": [
+      "bk:rottman-usmc:283",
+      "bk:rottman-usmc:288"
+     ]
+    },
+    {
+     "from": "1943-11-07",
+     "to": "1944-12-10",
+     "place": "Bougainville (western sector)",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6",
+      "d17",
+      "a17"
+     ],
+     "note": "Arrived between 7 and 19 Nov 43 to defend the western sector of the Torokina perimeter; under XIV Corps from 15 Dec 43.",
+     "src": [
+      "bk:rottman-usmc:293",
+      "bk:rottman-usmc:294"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-27infdiv",
+   "name": "27th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-23",
+     "place": "Makin Atoll (Butaritari)",
+     "ll": [
+      172.97,
+      3.37
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "165th Infantry (Reinforced), Northern Landing Force, seized Butaritari (Makin) Atoll, secured 1030 on 23 Nov 43 under VAC. Japanese: detachments of the 4th Fleet's 3d Special Base Force defending Makin; Tarawa/Makin defence force 4,866 with 7 light tanks in all.",
+     "src": [
+      "bk:rottman-usmc:110",
+      "bk:rottman-usmc:300",
+      "bk:rottman-usmc:305"
+     ]
+    },
+    {
+     "from": "1944-06-18",
+     "to": "1944-07-09",
+     "place": "Saipan",
+     "ll": [
+      145.7,
+      15.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d43"
+     ],
+     "note": "Expeditionary Troops Reserve, committed 18 Jun 44 under VAC.",
+     "src": [
+      "bk:rottman-usmc:319",
+      "bk:rottman-usmc:110"
+     ]
+    },
+    {
+     "from": "1944-02-17",
+     "to": "1944-02-21",
+     "place": "Eniwetok Atoll (106th Infantry)",
+     "ll": [
+      162.35,
+      11.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-amph1"
+     ],
+     "note": "106th Infantry (Reinforced) of the 27th Infantry Division took Eniwetok (Brown) Island 19-21 Feb 44 under Tactical Group 1.",
+     "src": [
+      "bk:rottman-usmc:152"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-77infdiv",
+   "name": "77th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-07-22",
+     "to": "1944-08-15",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "note": "IIIAC reserve (General Reserve), landed on Guam's second day; 305th RCT attached to the 1st Provisional Marine Brigade from 10 Jul. Seized Kerama Retto 26-29 Mar 45 and Ie Shima (16-21 Apr) at Okinawa.",
+     "src": [
+      "bk:rottman-usmc:109",
+      "bk:rottman-usmc:150",
+      "bk:rottman-usmc:341",
+      "bk:rottman-usmc:358"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-81infdiv",
+   "name": "81st Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-09-17",
+     "to": "1944-10-20",
+     "place": "Angaur and Peleliu",
+     "ll": [
+      134.1,
+      6.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d14"
+     ],
+     "note": "Secured Angaur Island then relieved the 1st Marine Division on Peleliu 16 Oct 44 (321st RCT attached to 1st Marine Division from 22 Sep).",
+     "src": [
+      "bk:rottman-usmc:109",
+      "bk:rottman-usmc:129"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-7infdiv",
+   "name": "7th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-01",
+     "to": "1944-02-08",
+     "place": "Kwajalein Atoll",
+     "ll": [
+      167.4,
+      9.2
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "With VAC (7th and elements of 27th Infantry Divisions) seized Kwajalein in the Marshalls, Jan-Feb 44; later in XXIV Corps on Leyte (Oct-Dec 44) and Okinawa Southern Landing Force (Apr-Jun 45).",
+     "src": [
+      "bk:rottman-usmc:110",
+      "bk:rottman-usmc:347",
+      "bk:rottman-usmc:358"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-96infdiv",
+   "name": "96th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-10-20",
+     "to": "1944-12-13",
+     "place": "Leyte (Dulag-San Jose)",
+     "ll": [
+      125.0,
+      11.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d16",
+      "d26",
+      "a35"
+     ],
+     "note": "XXIV Corps landed 20 Oct 44; with VAC Artillery attached; Japanese opposition the reinforced 16th Division, 34th Air Sector Command, 26th Division arriving mid-Nov.",
+     "src": [
+      "bk:rottman-usmc:347",
+      "bk:rottman-usmc:348"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-24corps",
+   "name": "XXIV Corps",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-10-20",
+     "to": "1944-12-13",
+     "place": "Leyte (east coast)",
+     "ll": [
+      125.0,
+      11.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d16",
+      "d26",
+      "a35"
+     ],
+     "note": "Under Sixth Army with 7th and 96th Infantry Divisions, 20th Armored Group and VAC Artillery (Marines' 5th 155mm Howitzer Bn and 11th 155mm Gun Bn); relieved VAC Artillery 11 Dec 44. Japanese paratroopers of the 3d and 4th Raiding Regiments attacked Buri airfield 6-12 Dec.",
+     "src": [
+      "bk:rottman-usmc:347",
+      "bk:rottman-usmc:348"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-21",
+     "place": "Okinawa (southern sector)",
+     "ll": [
+      127.8,
+      26.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a32",
+      "d62",
+      "d24"
+     ],
+     "note": "Southern Landing Force of Tenth Army with 7th, 27th (floating reserve), 77th and 96th Infantry Divisions; 1st Marine Division attached 30 Apr-7 May.",
+     "src": [
+      "bk:rottman-usmc:358",
+      "bk:rottman-usmc:129"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-10army",
+   "name": "Tenth Army",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1945-03-24",
+     "to": "1945-06-30",
+     "place": "Okinawa",
+     "ll": [
+      127.8,
+      26.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a32"
+     ],
+     "note": "Joint Expeditionary Troops, TF 56: IIIAC plus XXIV Corps, 182,821 assault troops incl. 88,500 Marines; Geiger commanded 18-23 Jun after Buckner was killed; Stilwell took over 23 Jun. Japanese: 32d Army (77,199 IJA).",
+     "src": [
+      "bk:rottman-usmc:358",
+      "bk:rottman-usmc:109",
+      "bk:rottman-usmc:373"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-40infdiv",
+   "name": "40th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-04-23",
+     "to": "1944-05-04",
+     "place": "Cape Gloucester, New Britain",
+     "ll": [
+      148.4,
+      -6.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "ib65"
+     ],
+     "note": "Relieved the 1st Marine Division 23 Apr-4 May 44; was also to have assaulted Kavieng with the 3d Marine Division (cancelled).",
+     "src": [
+      "bk:rottman-usmc:129",
+      "bk:rottman-usmc:135"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-147inf",
+   "name": "147th Infantry Regiment (Separate)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-11-04",
+     "to": "1943-02-08",
+     "place": "Aola Bay, Koli Point, Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d38"
+     ],
+     "note": "1st Bn (UTAH force) in the Aola Bay Landing Force 4-5 Nov 42; 3d Bn arrived 29 Nov; Regiment under XIV Corps; 2d Bn arrived 7 Feb 43.",
+     "src": [
+      "bk:rottman-usmc:275",
+      "bk:rottman-usmc:278",
+      "bk:rottman-usmc:279"
+     ]
+    },
+    {
+     "from": "1943-05-19",
+     "to": "1944-02-03",
+     "place": "Upolu, Western Samoa",
+     "ll": [
+      -171.7,
+      -13.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Attached to the 3d Marine Brigade after Guadalcanal and New Georgia; 2d Bn on Wallis Island 11 Oct 43-1 Feb 44.",
+     "src": [
+      "bk:rottman-usmc:149",
+      "bk:rottman-usmc:213"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-164inf",
+   "name": "164th Infantry Regiment",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-10-13",
+     "to": "1943-02-09",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d2",
+      "d38"
+     ],
+     "note": "First Army unit on Guadalcanal, 13 Oct 42; later 164th Infantry in the Americal Division (Morton: left New Caledonia 8 Oct).",
+     "src": [
+      "bk:rottman-usmc:278",
+      "bk:rottman-usmc:279",
+      "bk:morton-strategy:342"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-182inf",
+   "name": "182d Infantry Regiment",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-11-12",
+     "to": "1943-02-09",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Americal Division regiment (3d Bn served in the CAM Division, 25 Jan-9 Feb 43); campaign credit from 12 Nov 42 (Rottman). Morton p.350 gives the 12 Nov regiment as the '184th Infantry', probably a slip for the 182d.",
+     "src": [
+      "bk:rottman-usmc:278",
+      "bk:rottman-usmc:134",
+      "bk:morton-strategy:350"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-103inf",
+   "name": "103d Infantry Regiment",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-06-21",
+     "to": "1943-08-05",
+     "place": "Segi, Viru, Rendova and Munda",
+     "ll": [
+      157.26,
+      -8.33
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d38"
+     ],
+     "note": "Elements at Segi Point (21 Jun 43), Viru, Wickham Anchorage (2d Bn), Rendova (3d Bn) and Munda (1st Bn with tanks of the 9th Defense Battalion); 43d Infantry Division.",
+     "src": [
+      "bk:rottman-usmc:284",
+      "bk:rottman-usmc:285",
+      "bk:rottman-usmc:286"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-169inf",
+   "name": "169th Infantry Regiment",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-02-21",
+     "to": "1943-09-21",
+     "place": "Russells, Zanana and Munda, Arundel",
+     "ll": [
+      157.26,
+      -8.33
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d38"
+     ],
+     "note": "43d Infantry Division; Russells Feb 43, Zanana Beach 2 Jul, Munda; 169th took Baanga 13-20 Aug, 172d landed Arundel 27 Aug, secured 21 Sep 43.",
+     "src": [
+      "bk:rottman-usmc:282",
+      "bk:rottman-usmc:286",
+      "bk:rottman-usmc:287"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-172inf",
+   "name": "172d Infantry Regiment",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-02-21",
+     "to": "1943-09-21",
+     "place": "Russells, Zanana and Munda, Arundel",
+     "ll": [
+      157.26,
+      -8.33
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d38"
+     ],
+     "note": "43d Infantry Division; Russells Feb 43, Zanana Beach 2 Jul, Munda; 169th took Baanga 13-20 Aug, 172d landed Arundel 27 Aug, secured 21 Sep 43.",
+     "src": [
+      "bk:rottman-usmc:282",
+      "bk:rottman-usmc:286",
+      "bk:rottman-usmc:287"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-165inf",
+   "name": "165th Infantry Regiment (RCT)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-23",
+     "place": "Butaritari (Makin)",
+     "ll": [
+      172.97,
+      3.37
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Northern Landing Force, 27th Infantry Division; Makin secured 1030, 23 Nov 43.",
+     "src": [
+      "bk:rottman-usmc:300"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-68aaabde",
+   "name": "68th Antiaircraft Artillery Brigade",
+   "nation": "US",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1943-10",
+     "to": "1944-01",
+     "place": "Northern Solomons",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Briefly under IMAC 1943.",
+     "src": [
+      "bk:rottman-usmc:108"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nz-3div",
+   "name": "3rd New Zealand Division",
+   "nation": "NZ",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-05-14",
+     "to": "1942-11",
+     "place": "Viti Levu, Fiji",
+     "ll": [
+      178.0,
+      -18.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Formed 14 May 42 on Viti Levu, Fiji, from 'B' Force; 8th and 14th Brigade Groups, only about 10,000 men.",
+     "src": [
+      "bk:rottman-usmc:292"
+     ]
+    },
+    {
+     "from": "1942-11",
+     "to": "1943-08",
+     "place": "New Caledonia",
+     "ll": [
+      166.45,
+      -22.27
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Moved to New Caledonia Nov 42-Feb 43 for training.",
+     "src": [
+      "bk:rottman-usmc:292"
+     ]
+    },
+    {
+     "from": "1943-08",
+     "to": "1943-10",
+     "place": "Guadalcanal and Vella Lavella",
+     "ll": [
+      156.6,
+      -7.7
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Moved to Guadalcanal Aug 43; Vella Lavella operation Aug-Oct 43 relieved American forces (Rottman lists 'After the Sep 43 Vella Lavella operation').",
+     "src": [
+      "bk:rottman-usmc:292",
+      "bk:rottman-usmc:283"
+     ]
+    },
+    {
+     "from": "1943-10-27",
+     "to": "1943-11-12",
+     "place": "Treasury Islands (Mono and Stirling)",
+     "ll": [
+      155.57,
+      -7.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "8th Brigade Group under IMAC landed Mono and Stirling 27 Oct 43 (Operation GOODTIME); 213 Japanese troops on Mono, 205 killed, 8 prisoners; NZ units: 29th, 34th, 36th Infantry Bns, 38th Field Regt, 29th Light AA Regt etc.",
+     "src": [
+      "bk:rottman-usmc:291",
+      "bk:rottman-usmc:292"
+     ]
+    },
+    {
+     "from": "1944-02",
+     "to": "1944-03",
+     "place": "Green Islands",
+     "ll": [
+      154.2,
+      -4.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Seized the Green Islands (Nissan) with Marine and Navy elements; division served under IMAC 12 Oct 43-4 Jan 44; withdrawn to New Caledonia and disbanded 20 Oct 44 to reinforce the 2nd NZ Division in Italy.",
+     "src": [
+      "bk:rottman-usmc:292",
+      "bk:rottman-usmc:108"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nz-fiji-guerrillas",
+   "name": "1st and 2d Commandos, Fiji Guerrillas",
+   "nation": "NZ",
+   "branch": "army",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-12-23",
+     "to": "1943-02-08",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "A platoon of the 1st Commando conducted patrols attached to XIV Corps; commandos were New Zealander-led Fijians, Tonganese and Solomon Islanders working as scouts.",
+     "src": [
+      "bk:rottman-usmc:279",
+      "bk:rottman-usmc:184"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-5div",
+   "name": "5th Australian Division",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-11",
+     "to": "1945-08-15",
+     "place": "Bougainville",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "a17"
+     ],
+     "note": "Relieved American forces in Nov 44 and completed the mop-up in mid-Aug 1945 (Rottman, New Georgia overview).",
+     "src": [
+      "bk:rottman-usmc:283"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-2corps",
+   "name": "II Australian Corps (Bougainville)",
+   "nation": "AU",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-12-10",
+     "to": "1945-08-15",
+     "place": "Bougainville",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a17"
+     ],
+     "note": "Relieved XIV Corps 10 Dec 44 with the 3rd Australian Division (7th, 15th, 29th Brigades) and the 11th and 23rd Independent Brigades; limited offensives until the Japanese surrender.",
+     "src": [
+      "bk:rottman-usmc:294"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-49div",
+   "name": "49th (West Riding) Infantry Division (ALABASTERFORCE)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1941-07-07",
+     "to": "1941-09",
+     "place": "Iceland",
+     "ll": [
+      -21.9,
+      64.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "British garrison of Iceland; US 1st Marine Brigade (Provisional) arrived to allow the garrison to be reduced (INDIGO 1 plan).",
+     "src": [
+      "bk:rottman-usmc:146"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-rn-landing-yokosuka",
+   "name": "Royal Navy Landing Force, Yokosuka",
+   "nation": "UK",
+   "branch": "navy",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1945-08-30",
+     "to": "1945-09-15",
+     "place": "Yokosuka",
+     "ll": [
+      139.67,
+      35.28
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Small battalion-size British landing force attached to Task Force A.",
+     "src": [
+      "bk:rottman-usmc:155"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-amphtrngforce9",
+   "name": "Amphibious Training Force 9",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1943-08",
+     "to": "1943-08-15",
+     "place": "Kiska, Aleutians",
+     "ll": [
+      177.6,
+      52.0
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Provisional corps of US Army and Royal Canadian Army units trained by PhibCorpsPacFlt for the Aug 43 Kiska re-seizure.",
+     "src": [
+      "bk:rottman-usmc:105"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-usaffe",
+   "name": "United States Army Forces in the Far East (USAFFE)",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1941-07-26",
+     "to": "1942-03-11",
+     "place": "Manila, then Corregidor (Malinta Tunnel)",
+     "ll": [
+      120.98,
+      14.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a14"
+     ],
+     "note": "Established 26 Jul 41 under LtGen MacArthur, who was recalled to active duty and given command of all US Army forces in the Philippines the day the oil embargo was imposed; the Philippine Army was called into US service by executive order. MacArthur left Corregidor in March 1942; Wainwright assumed command 11 Mar 42, and USAFFE became US Forces in the Philippines (USFIP) 20 Mar.",
+     "src": [
+      "bk:morton-strategy:97",
+      "bk:rottman-usmc:270",
+      "bk:rottman-usmc:268"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-luzonforce",
+   "name": "Luzon Force (Bataan)",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1942-03-11",
+     "to": "1942-04-09",
+     "place": "Bataan Peninsula",
+     "ll": [
+      120.4,
+      14.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a14",
+      "ib65",
+      "d16"
+     ],
+     "note": "Created by MacArthur in March 1942 (four commands: Luzon Force under Wainwright, Visayan Force under Chynoweth, Mindanao under Sharp, Harbor Defenses under Moore); in effect an army headquarters directing two corps (I Corps under Brig Gen Albert Jones, II Corps under Parker) - until then USAFFE directed Bataan. All forces on Bataan surrendered 9 Apr 42 (over 12,000 US and 63,000 Filipino).",
+     "src": [
+      "bk:morton-strategy:196",
+      "bk:rottman-usmc:268",
+      "bk:rottman-usmc:269"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-bataan-corps",
+   "name": "I and II Corps, Luzon Force (Bataan line)",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-01",
+     "to": "1942-04-09",
+     "place": "Bataan Peninsula",
+     "ll": [
+      120.4,
+      14.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a14",
+      "ib65",
+      "d16"
+     ],
+     "note": "Morton's line-up in Jan 1942: Wainwright's corps on the left (west) with three Philippine Army divisions and the 26th Cavalry (Philippine Scouts), 22,500 men; Parker's corps on the right with four Philippine Army divisions and a Philippine Scout regiment, 25,000 men; in the rear the regular US Philippine Division (largely Philippine Scouts), two light tank battalions and a 75mm SPM group. Japanese: Homma's 14th Army, whose 48th Division was removed and replaced by the 65th Brigade.",
+     "src": [
+      "bk:morton-strategy:182"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-philippine-div",
+   "name": "Philippine Division (US Army)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-01",
+     "to": "1942-04-09",
+     "place": "Bataan Peninsula (rear)",
+     "ll": [
+      120.4,
+      14.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a14"
+     ],
+     "note": "Regular US Army division composed largely of Philippine Scouts, held in the rear on Bataan; MacArthur planned that if Bataan fell it would be brought to Corregidor for a last stand.",
+     "src": [
+      "bk:morton-strategy:182",
+      "bk:morton-strategy:196"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ph-army-divs",
+   "name": "Philippine Army divisions (Bataan)",
+   "nation": "PH",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1941-12",
+     "to": "1942-04-09",
+     "place": "Bataan Peninsula",
+     "ll": [
+      120.4,
+      14.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a14",
+      "ib65"
+     ],
+     "note": "Seven recently inducted Philippine Army divisions (three in the I Corps, four in the II Corps) held the Bataan line; over 63,000 Filipino personnel surrendered 9 Apr 42 (Rottman). The Philippine Army was called into US service by executive order in July 1941 (Morton).",
+     "src": [
+      "bk:morton-strategy:182",
+      "bk:morton-strategy:97",
+      "bk:rottman-usmc:269"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-harbordef-manila",
+   "name": "Harbor Defenses of Manila and Subic Bay (Corregidor)",
+   "nation": "US",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1941-12-26",
+     "to": "1942-05-06",
+     "place": "Corregidor",
+     "ll": [
+      120.57,
+      14.38
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d4",
+      "d16",
+      "a14"
+     ],
+     "note": "Commander MajGen George Moore; 10,260 men incl. 59th, 60th, 91st (PS), 92d (PS) Coast Artillery Regiments, Philippine Army 1st Coast Artillery, Navy and the 4th Marines (the only infantry, 3,891 men); stocked for 20,000 men on half rations to 30 Jun 42; surrendered 6 May 42 after the 5-6 May landing by the 61st Infantry (4th Division).",
+     "src": [
+      "bk:rottman-usmc:270",
+      "bk:rottman-usmc:271",
+      "bk:morton-strategy:196"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-visayan-force",
+   "name": "Visayan Force / Visayan-Mindanao Force (Philippines)",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1942-03-04",
+     "to": "1942-05",
+     "place": "Visayas and Mindanao",
+     "ll": [
+      124.0,
+      8.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a14"
+     ],
+     "note": "On 4 Mar 42 MacArthur split the composite Visayan-Mindanao Force under Brig Gen Sharp: a separate Visayan Force under Brig Gen Chynoweth, with Sharp remaining on Mindanao, the only island south of Luzon where a major Japanese force had landed.",
+     "src": [
+      "bk:morton-strategy:196"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-feaf",
+   "name": "Far East Air Force (Philippines)",
+   "nation": "US",
+   "branch": "aaf",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1941-09-12",
+     "to": "1941-12-08",
+     "place": "Clark Field, Luzon",
+     "ll": [
+      120.56,
+      15.18
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "From Aug 1941 the Air Corps allocated 4 heavy bomber and 2 pursuit groups to MacArthur's Far East Air Force; the provisional squadron of nine B-17s flew from Hawaii via Midway, Wake, Port Moresby and Darwin and reached Clark Field 12 Sep 41.",
+     "src": [
+      "bk:morton-strategy:98"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abda-command",
+   "name": "ABDA Command (ABDACOM) - American-British-Dutch-Australian",
+   "nation": "UK",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1942-01-10",
+     "to": "1942-02-25",
+     "place": "Batavia, Java",
+     "ll": [
+      106.85,
+      -6.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a16",
+      "a25"
+     ],
+     "note": "Wavell arrived in Batavia 10 Jan 42 and took command of ABDA (hold the Malay Barrier, Burma, Australia); he could assign missions and form task forces but not alter national organisation or supply. On 25 Feb 42 he turned command over to the Dutch and left for India; Brereton went to India to organise an American air force. By then ABDA ground forces were Dutch plus minor units including one American artillery battalion, American and British naval units and a small US-Australian fighter force.",
+     "src": [
+      "bk:morton-strategy:163",
+      "bk:morton-strategy:164",
+      "bk:morton-strategy:177"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-tf6814",
+   "name": "Task Force 6814 (to New Caledonia)",
+   "nation": "US",
+   "branch": "army",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1942-01-23",
+     "to": "1942-03",
+     "place": "New York - Melbourne - Nouméa",
+     "ll": [
+      166.45,
+      -22.27
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "About 15,000 men under BGen Alexander Patch (many from the 26th and 33d National Guard Divisions, about 4,000 air and service troops for Australia), organised in two weeks, sailed from New York 23 Jan 42 in seven transports via Panama (26 Feb) and Melbourne; the largest force allocated to the Pacific except Hawaii and Australia; became the Americal Division 27 May 42. Morton prints the number 6184.",
+     "src": [
+      "bk:morton-strategy:209",
+      "bk:morton-strategy:210",
+      "bk:morton-strategy:212",
+      "bk:rottman-usmc:133"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-32infdiv",
+   "name": "32d Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-05",
+     "to": "1942-09",
+     "place": "Australia",
+     "ll": [
+      153.0,
+      -27.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Selected (already alerted for Ireland) to go to Australia, 'would arrive in May' with the 41st Division (planning statement, not an arrival date).",
+     "src": [
+      "bk:morton-strategy:220"
+     ]
+    },
+    {
+     "from": "1942-09-25",
+     "to": "1942-11",
+     "place": "Port Moresby, then Buna",
+     "ll": [
+      147.15,
+      -9.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a17",
+      "x-southseas"
+     ],
+     "note": "Two regiments reached Port Moresby by air around the end of Sep 1942 to join the Australian 7th Division; by mid-Nov two regiments stood with the Australians ready for a coordinated attack on the Buna beachhead.",
+     "src": [
+      "bk:morton-strategy:337",
+      "bk:morton-strategy:350"
+     ]
+    },
+    {
+     "from": "1943-02",
+     "to": "1943-02-17",
+     "place": "Near Brisbane",
+     "ll": [
+      153.0,
+      -27.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "In Australia near Brisbane when Sixth Army was formed (Feb 1943).",
+     "src": [
+      "bk:morton-strategy:407"
+     ]
+    },
+    {
+     "from": "1943-12",
+     "to": "1943-12-26",
+     "place": "ALAMO Force reserve (western New Britain)",
+     "ll": [
+      148.4,
+      -6.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "ALAMO Force reserve for the western New Britain operation (Arawe 15 Dec; Cape Gloucester 26 Dec 43), 'which had fought at Buna'.",
+     "src": [
+      "bk:morton-strategy:581"
+     ]
+    },
+    {
+     "from": "1945-09",
+     "to": "1945-12",
+     "place": "Japan",
+     "ll": [
+      139.67,
+      35.28
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Went to Japan in place of the 3d Marine Division; listed as attached to VAC for Japan, 1945.",
+     "src": [
+      "bk:rottman-usmc:135",
+      "bk:rottman-usmc:111"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-41infdiv",
+   "name": "41st Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-04",
+     "to": "1942-05",
+     "place": "En route to Australia",
+     "ll": [
+      153.0,
+      -27.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "On its way to Australia by the time Task Force 6814 arrived in New Caledonia (spring 1942).",
+     "src": [
+      "bk:morton-strategy:212",
+      "bk:morton-strategy:220"
+     ]
+    },
+    {
+     "from": "1943-02",
+     "to": "1943-02-17",
+     "place": "Dobodura, New Guinea",
+     "ll": [
+      148.4,
+      -8.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "41st Division in the Dobodura area when Sixth Army was formed, Feb 1943.",
+     "src": [
+      "bk:morton-strategy:407"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-6thArmy-alamo",
+   "name": "Sixth Army / ALAMO Force",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1943-02-07",
+     "to": "1943-04-17",
+     "place": "Brisbane, Australia",
+     "ll": [
+      153.0,
+      -27.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "First echelon of Krueger's Sixth Army headquarters reached Australia Feb 43 (second echelon Brisbane 17 Apr 43); initial units: HQ I Corps at Rockhampton, 32d Division near Brisbane, 41st Division at Dobodura, the 1st Marine Division (Army operational control only) at Melbourne, 158th Infantry at Port Moresby, 503d Parachute Infantry near Brisbane, 40th AA Brigade in New Guinea, 41st AA Brigade in Queensland, 98th FA Bn (Pack) at Port Moresby, 2d Engineer Special Brigade; 24th Infantry and 1st Cavalry Divisions assigned on arrival May and Jul 43. Task force designation ALAMO Force used for New Britain operations (Arawe, Cape Gloucester) in Dec 43.",
+     "src": [
+      "bk:morton-strategy:407",
+      "bk:morton-strategy:581"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1corps",
+   "name": "I Corps (Eichelberger)",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-09",
+     "to": "1943-02",
+     "place": "Rockhampton, Queensland",
+     "ll": [
+      150.5,
+      -23.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Corps headquarters under Eichelberger formed in Australia in Sep 1942; at Rockhampton in Feb 1943 when Sixth Army was formed.",
+     "src": [
+      "bk:morton-strategy:407"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-37infdiv-nz",
+   "name": "37th Division (planned for New Zealand)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-04",
+     "to": "1942-05",
+     "place": "Tongatabu / New Zealand (planned)",
+     "ll": [
+      -175.2,
+      -21.2
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Army planners picked the 37th Division (Ohio National Guard) for New Zealand; its 147th Infantry (less a battalion) had already gone to Tongatabu and an 80-man advance detachment left for New Zealand mid-April 1942; the division was scheduled to sail the following month.",
+     "src": [
+      "bk:morton-strategy:220"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-7div",
+   "name": "7th Australian Division",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-09-25",
+     "to": "1942-11",
+     "place": "Kokoda to Buna, Papua",
+     "ll": [
+      148.4,
+      -8.65
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a17",
+      "x-southseas"
+     ],
+     "note": "Pursued the retiring Japanese (17th Army ordered them back toward Kokoda 23 Sep) back over the Owen Stanley Range through Kokoda toward Buna; two regiments of the US 32d Division joined it.",
+     "src": [
+      "bk:morton-strategy:337",
+      "bk:morton-strategy:350"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-comsopac",
+   "name": "South Pacific Area command (Adm Ghormley)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "fleet",
+   "rows": [
+    {
+     "from": "1942-07-29",
+     "to": "1942-10-18",
+     "place": "Nouméa, New Caledonia",
+     "ll": [
+      166.45,
+      -22.27
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a17"
+     ],
+     "note": "Ghormley's headquarters moved from New Zealand to Nouméa (aboard USS Argonne); the headquarters of Army forces under Maj Gen Harmon (USAFISPA) opened there 29 Jul 42; Harmon had no operational control of his forces. Nimitz assumed command of Pacific Ocean Areas 8 May 42.",
+     "src": [
+      "bk:morton-strategy:256",
+      "bk:morton-strategy:257",
+      "bk:morton-strategy:261"
+     ]
+    }
+   ]
+  }
+ ]
+}

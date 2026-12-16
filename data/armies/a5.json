@@ -1,0 +1,124 @@
+{
+ "id": "a5",
+ "name": "5th Army",
+ "ja": "第5軍",
+ "callsign": "城 Shiro",
+ "level": "army",
+ "theatre": "MAN",
+ "hq": "Eastern Manchuria (Dong'an area) → Mudanjiang",
+ "periods": [
+  {
+   "from": "1937-12-08",
+   "to": "1938-12-15"
+  },
+  {
+   "from": "1939-05-19",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1937-12-08",
+   "army": "ihq"
+  },
+  {
+   "from": "1939-05-19",
+   "army": "kwantung"
+  },
+  {
+   "from": "1942-07-04",
+   "army": "aa1"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Furusho Motoo",
+   "ja": "古荘幹郎",
+   "from": "1937-12-08"
+  },
+  {
+   "name": "Doihara Kenji",
+   "ja": "土肥原賢二",
+   "from": "1939-05-19"
+  },
+  {
+   "name": "Hata Shigeichi",
+   "ja": "波田重一",
+   "from": "1940-09-28"
+  },
+  {
+   "name": "Iimura Jo",
+   "ja": "飯村穣",
+   "from": "1941-10-15"
+  },
+  {
+   "name": "Uemura Toshimichi",
+   "ja": "上村利道",
+   "from": "1943-10-29"
+  },
+  {
+   "name": "Shimizu Noritsune",
+   "ja": "清水規矩",
+   "from": "1944-06-27"
+  }
+ ],
+ "tag": "Fought in front of Mudanjiang in August 1945",
+ "summary": "A first 5th Army was set up in December 1937, apparently for an operation in south China that was not carried out. The second was formed in May 1939 for the eastern border of Manchuria, around Lake Khanka. It kept regular divisions until 1944 and then rebuilt with new ones. When the Soviet 1st Far Eastern Front attacked in August 1945, its three divisions fought for several days in front of Mudanjiang. Their resistance gave part of the civilian population time to leave by rail.",
+ "story": [
+  {
+   "date": "1937-12-08",
+   "title": "First formation",
+   "text": "Furusho, who already commanded the Formosa Army, was given the new army as well. It saw no action and was later abolished."
+  },
+  {
+   "date": "1939-05-19",
+   "title": "Re-formed in Manchuria",
+   "text": "The army was raised again under Doihara for the sector north of the 3rd Army, opposite Iman."
+  },
+  {
+   "date": "1944-02",
+   "title": "Regular divisions leave",
+   "text": "The 11th and 24th Divisions were drawn on for the Pacific. The 24th went to Okinawa and was destroyed there in 1945. Hayashi has the first divisions leaving Manchuria in February 1944 and the 11th among the four earmarked for the homeland in January 1945 [[bk:hayashi-kogun:171]]."
+  },
+  {
+   "date": "1945-08-12",
+   "title": "Mudanjiang",
+   "text": "The 124th, 126th and 135th Divisions held the approaches to the city for some days with little anti-tank equipment, partly by suicide attacks on tanks. Border troops at Hutou fought on after the ceasefire. Hayashi's final order of battle has the 5th Army under Shimizu Noritsune with headquarters at Mudanjiang, covering the plain between Mudanjiang and Dong'an, with the 124th, 126th and 135th Divisions, and reports the Soviets on the Mudanjiang plain by 11 August [[bk:hayashi-kogun:173; bk:hayashi-kogun:174; bk:hayashi-kogun:175]]."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1941-12",
+   "title": "Eastern border",
+   "items": [
+    "11th, 24th Divisions",
+    "2nd Tank Group"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the Soviet invasion",
+   "items": [
+    "124th, 126th, 135th Divisions",
+    "15th Border Garrison Unit (Hutou)"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第5軍 (日本軍)",
+  "ja:第24師団 (日本軍)",
+  "ja:第1方面軍 (日本軍)",
+  "en:Fifth Army (Japan)",
+  "en:Soviet invasion of Manchuria",
+  "bk:hayashi-kogun:171",
+  "bk:hayashi-kogun:173",
+  "bk:hayashi-kogun:174",
+  "bk:hayashi-kogun:175"
+ ],
+ "uncertain": [
+  "Sources conflict on the first formation: the English page ends it on 26 February 1938, the Japanese dates are used. The Japanese introduction speaks of north China, while its commander came from Formosa; the south China purpose is an inference.",
+  "The Dong'an headquarters is from general knowledge; the English page names other towns.",
+  "The English page gives the callsign a different reading."
+ ]
+}

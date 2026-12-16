@@ -1,0 +1,1783 @@
+{
+ "slice": "cbi-air-sea",
+ "units": [
+  {
+   "id": "us-merrill",
+   "name": "5307th Composite Unit (Provisional), 'Galahad' (Merrill's Marauders)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "parent": "us-ncac",
+   "rows": [
+    {
+     "from": "1944-04-28",
+     "to": "1944-05-16",
+     "place": "Kumon Range, north of Myitkyina (approach march; contact at Ritpong 5 May)",
+     "ll": [
+      97.2,
+      25.9
+     ],
+     "q": "approx",
+     "r": 40,
+     "parent": "us-ncac",
+     "ev": "hukawng",
+     "note": "Three Galahad battalions and two Chinese regiments with Kachin guerrillas crossed the Kumon mountains, setting out 28-30 April; the Japanese 2nd Battalion met them at Ritpong on 5 May; Merrill had a heart attack and Col. Hunter took over.",
+     "src": [
+      "ja:ミイトキーナの戦い",
+      "en:Siege of Myitkyina"
+     ]
+    },
+    {
+     "from": "1944-05-17",
+     "to": "1944-08-03",
+     "place": "Myitkyina airfield and town",
+     "ll": [
+      97.4,
+      25.38
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-ncac",
+     "vs": [
+      "x-114inf",
+      "d18",
+      "d56"
+     ],
+     "ev": "hukawng",
+     "note": "With the Chinese 150th Regiment seized the airfield on 17 May, then fought the siege; 3rd Battalion took the northern airfield 26 July; town cleared when Mizukami ordered it abandoned on 3 August. The unit lost about 80 percent as casualties.",
+     "src": [
+      "en:Siege of Myitkyina",
+      "ja:ミイトキーナの戦い",
+      "bk:peattie-battle:367"
+     ]
+    }
+   ],
+   "note": "'Galahad' was a US long-range-penetration unit of about 3,000 front-line troops attached to Stilwell's Chinese-American force. en:Burma campaign gives its losses as 2,394 (424 combat casualties, 1,970 deaths or disease evacuations). Its Feb-Apr 1944 Hukawng-valley marches (Walawbum etc.) are not in the cached pages.",
+   "src": [
+    "en:Siege of Myitkyina",
+    "en:Burma campaign",
+    "en:Battle of Northern Burma and Western Yunnan",
+    "bk:peattie-battle:367"
+   ]
+  },
+  {
+   "id": "us-ncac",
+   "name": "Northern Combat Area Command (NCAC)",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1943-10-30",
+     "to": "1944-05-16",
+     "place": "Hukawng valley, northern Burma (advance from Ledo)",
+     "ll": [
+      96.4,
+      26.3
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d18"
+     ],
+     "ev": "hukawng",
+     "note": "American-trained Chinese troops under Stilwell advanced down the Hukawng valley from India to cover Ledo Road construction; the Japanese 18th Division held them back for months.",
+     "src": [
+      "en:Burma campaign",
+      "en:Battle of Northern Burma and Western Yunnan",
+      "ja:ビルマの戦い"
+     ]
+    },
+    {
+     "from": "1944-05-17",
+     "to": "1944-08-03",
+     "place": "Myitkyina",
+     "ll": [
+      97.4,
+      25.38
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-114inf",
+      "d18",
+      "a33"
+     ],
+     "ev": "hukawng",
+     "note": "NCAC with Galahad and the Chinese 22nd/30th Division regiments took the airfield and besieged the town until it fell.",
+     "src": [
+      "en:Siege of Myitkyina"
+     ]
+    },
+    {
+     "from": "1944-08-04",
+     "to": "1945-03-31",
+     "place": "Northern Burma (Bhamo to Lashio and Muse)",
+     "ll": [
+      97.8,
+      24.0
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "d18",
+      "a33"
+     ],
+     "ev": "hukawng",
+     "note": "Under Lt. Gen. Daniel Sultan from late 1944; Lashio taken 7 March 1945; Chinese, British and Marauder elements met at Muse at the end of March. NCAC operations stopped 1 April 1945 and units returned to China.",
+     "src": [
+      "en:Y-Force",
+      "en:Battle of Northern Burma and Western Yunnan"
+     ]
+    }
+   ],
+   "note": "Commanded by Stilwell, then Sultan. Chinese divisions (X Force) formed most of its fighting strength; US element was Galahad plus supporting units. Exact activation date not in cache.",
+   "src": [
+    "en:Burma campaign",
+    "en:Y-Force",
+    "en:Siege of Myitkyina"
+   ]
+  },
+  {
+   "id": "us-cbi",
+   "name": "U.S. Army Forces, China-Burma-India Theater (Stilwell)",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1942-03-04",
+     "to": "1942-05-31",
+     "place": "Chongqing, then the Burma front",
+     "ll": [
+      106.55,
+      29.56
+     ],
+     "q": "approx",
+     "r": 500,
+     "ev": "burma2",
+     "note": "Stilwell arrived at Chongqing on 4 March 1942 as Chiang's chief of staff, was appointed commander of the Chinese Expeditionary Force on 10 March, and was sent by Chiang to command in Burma.",
+     "src": [
+      "bk:peattie-battle:17",
+      "bk:peattie-battle:297",
+      "en:Japanese invasion of Burma"
+     ]
+    },
+    {
+     "from": "1943-12-01",
+     "to": "1944-10-27",
+     "place": "Northern Burma front with X Force (Hukawng valley to Myitkyina)",
+     "ll": [
+      96.9,
+      25.8
+     ],
+     "q": "approx",
+     "r": 120,
+     "ev": "hukawng",
+     "note": "Once X Force (two Ramgarh-trained Chinese divisions) moved into northern Burma in December 1943 Stilwell was at the front with them rather than at Chongqing; he was replaced as Chiang's chief of staff by Wedemeyer on 27 October 1944.",
+     "src": [
+      "bk:vandeven-war:189",
+      "bk:vandeven-war:191"
+     ]
+    }
+   ],
+   "note": "Stilwell was also US commander of the CBI Theater. From October 1942 American transports delivered Chinese troops to Ramgarh (about 300 km west of Calcutta) for US training (bk:vandeven-war:166-167); that was a Chinese force under US training, not a US formation. The Ledo Road reached the Burma border in February 1943 (en/ja battle sources) and Stilwell directed its construction (bk:peattie-battle:19).",
+   "src": [
+    "bk:peattie-battle:17",
+    "bk:peattie-battle:19",
+    "bk:vandeven-war:166",
+    "bk:vandeven-war:167",
+    "bk:vandeven-war:189",
+    "bk:vandeven-war:191"
+   ]
+  },
+  {
+   "id": "us-usfct",
+   "name": "U.S. Forces, China Theater (Wedemeyer)",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1944-10-27",
+     "to": "1945-08-16",
+     "place": "Chongqing (with Chiang Kai-shek)",
+     "ll": [
+      106.55,
+      29.56
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "ichigo3",
+     "note": "Wedemeyer replaced Stilwell as Chiang's chief of staff on 27 October 1944 and stayed at Chiang's side during the Ichi-Go crisis; his mission was to carry out air operations from China and assist Chinese forces. On 16 August 1945 he withdrew US liaison personnel from Chinese units.",
+     "src": [
+      "bk:vandeven-war:189",
+      "bk:vandeven-war:194",
+      "bk:vandeven-war:197"
+     ]
+    }
+   ],
+   "note": "After the surrender the US Joint Chiefs on 11 August 1945 ordered MacArthur, Nimitz and Wedemeyer to occupy key Chinese ports and communication points; US 10th and 14th Air Forces and US ships carried Nationalist troops to Shanghai, Nanjing, Beijing, Tianjin and other cities (bk:vandeven-war:212, 222). III Amphibious Corps served under this headquarters until 1 May 1946.",
+   "src": [
+    "bk:vandeven-war:189",
+    "bk:vandeven-war:194",
+    "bk:vandeven-war:197",
+    "bk:vandeven-war:212",
+    "bk:vandeven-war:222"
+   ]
+  },
+  {
+   "id": "us-mars",
+   "name": "Mars Task Force (5332nd Brigade, Provisional)",
+   "nation": "US",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [],
+   "note": "No cached page, book or battle file names the Mars Task Force; no rows can be sourced.",
+   "src": []
+  },
+  {
+   "id": "us-475inf",
+   "name": "475th Infantry Regiment (CBI)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [],
+   "note": "Not named in any cached page. The only 475th in the cache is the 475th Fighter Group of the Fifth Air Force (en:Huon Peninsula campaign), an unrelated unit.",
+   "src": []
+  },
+  {
+   "id": "us-124cav",
+   "name": "124th Cavalry Regiment (CBI)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [],
+   "note": "Not named in any cached page (the 124th hits in cache are the Japanese 124th Infantry).",
+   "src": []
+  },
+  {
+   "id": "us-avg",
+   "name": "American Volunteer Group (Flying Tigers)",
+   "nation": "US",
+   "branch": "aaf",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1941-08-01",
+     "to": "1941-12-20",
+     "place": "Burma (training)",
+     "ll": [
+      96.5,
+      19.5
+     ],
+     "q": "approx",
+     "r": 250,
+     "note": "Created 1 August 1941 under Chennault with three pursuit squadrons and 125 planes (about 100 P-40s); arrived in Burma for training in summer 1941 and was still training there at Pearl Harbor.",
+     "src": [
+      "bk:peattie-battle:300",
+      "bk:peattie-battle:250",
+      "bk:dunnigan-encyc:228"
+     ]
+    },
+    {
+     "from": "1941-12-21",
+     "to": "1942-03-08",
+     "place": "Rangoon, Burma (squadrons rotated in)",
+     "ll": [
+      96.15,
+      16.87
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "burma1",
+     "note": "First went into action two weeks after Pearl Harbor, Chennault feeding squadrons in rotation into Burma; a squadron reinforced the RAF defence of Rangoon; engaged Japanese air units over Rangoon on 6 February 1942. Rangoon fell on 8 March.",
+     "src": [
+      "bk:vandeven-war:169",
+      "bk:peattie-battle:17",
+      "en:Japanese invasion of Burma"
+     ]
+    },
+    {
+     "from": "1942-03-09",
+     "to": "1942-07-04",
+     "place": "South-west China (Kunming, Guilin)",
+     "ll": [
+      102.7,
+      25.04
+     ],
+     "q": "approx",
+     "r": 400,
+     "note": "Fought the Japanese at Kunming, Rangoon, Guilin and elsewhere; disbanded 4 July 1942 and absorbed as the 23rd Pursuit Group of the Tenth Air Force (China Air Task Force).",
+     "src": [
+      "bk:peattie-battle:300",
+      "bk:dunnigan-encyc:228"
+     ]
+    }
+   ],
+   "note": "Dunnigan says the AVG was formally activated 18 December 1941 and 'became the 14th Air Force'; Peattie dates its creation 1 August 1941 and gives the chain AVG, then 23rd Pursuit Group / China Air Task Force of the 10th AF (4 July 1942), then 14th AF (March 1943).",
+   "src": [
+    "bk:peattie-battle:300",
+    "bk:dunnigan-encyc:228",
+    "bk:dunnigan-encyc:154",
+    "bk:vandeven-war:169"
+   ]
+  },
+  {
+   "id": "us-10af",
+   "name": "Tenth Air Force",
+   "nation": "US",
+   "branch": "aaf",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1942-07-04",
+     "to": "1945-07-31",
+     "place": "India (Assam and Bengal bases)",
+     "ll": [
+      92.0,
+      26.0
+     ],
+     "q": "approx",
+     "r": 600,
+     "note": "Absorbed the AVG as the 23rd Pursuit Group / China Air Task Force on 4 July 1942 (until that became the 14th AF in March 1943); in 1945 the 10th AF was scheduled to redeploy from India to China in July.",
+     "src": [
+      "bk:peattie-battle:300",
+      "bk:vandeven-war:196"
+     ]
+    }
+   ],
+   "note": "The row start is only the earliest date a cached page ties the 10th AF to CBI, not its activation. After the surrender the 10th and 14th Air Forces helped move Nationalist troops to Shanghai, Nanjing, Beijing, Tianjin etc. (bk:vandeven-war:222). The July 1945 move is 'scheduled' in the source, not confirmed.",
+   "src": [
+    "bk:peattie-battle:300",
+    "bk:vandeven-war:196",
+    "bk:vandeven-war:222"
+   ]
+  },
+  {
+   "id": "us-14af",
+   "name": "Fourteenth Air Force",
+   "nation": "US",
+   "branch": "aaf",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1943-03-01",
+     "to": "1945-08-15",
+     "place": "China (Kunming and eastern China airfields)",
+     "ll": [
+      108.0,
+      27.0
+     ],
+     "q": "approx",
+     "r": 800,
+     "ev": "ichigo2",
+     "note": "Formed March 1943 by expansion of the China Air Task Force under Chennault; supplied over the Hump. In 1944 about 200 of its 500 aircraft guarded the Chengdu B-29 fields, 150 helped Stilwell in Burma and 150 supported Chinese ground forces; it gave limited support at Hengyang and joined the 20th Bomber Command raid on Hankou on 18 December 1944. Japanese Ichi-Go captured its forward bases (Hengyang, Guilin, Liuzhou, Nanning).",
+     "src": [
+      "bk:peattie-battle:300",
+      "bk:peattie-battle:436",
+      "bk:vandeven-war:195",
+      "en:Operation Ichi-Go",
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Chinese-American Composite Wing was created under it. A 14th AF air-ground order of battle appears on the Chinese side at West Hunan (April-June 1945). Date of activation given only as 'March 1943' in the cache.",
+   "src": [
+    "bk:peattie-battle:300",
+    "bk:peattie-battle:289",
+    "bk:peattie-battle:436",
+    "bk:vandeven-war:195",
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "us-xxbc",
+   "name": "XX Bomber Command (B-29s, Operation Matterhorn)",
+   "nation": "US",
+   "branch": "aaf",
+   "level": "airforce",
+   "parent": "us-20af",
+   "rows": [
+    {
+     "from": "1944-06-01",
+     "to": "1945-03-31",
+     "place": "Chengdu, Sichuan (B-29 fields), supplied from India",
+     "ll": [
+      104.07,
+      30.67
+     ],
+     "q": "approx",
+     "r": 100,
+     "parent": "us-20af",
+     "note": "B-29 operations began June 1944 under LeMay, raiding Singapore, Rangoon, Hanoi, Taiwan, Manchuria and Kyushu from Chengdu; on 18 December 1944 84 B-29s with the 14th AF burned Hankou. The B-29s were later withdrawn to the Marianas; the 58th Bombardment Wing arrived on Tinian from CBI in March 1945.",
+     "src": [
+      "bk:vandeven-war:195",
+      "bk:vandeven-war:196",
+      "bk:peattie-battle:252",
+      "bk:peattie-battle:437",
+      "en:Battle of Tinian"
+     ]
+    }
+   ],
+   "note": "Controlled from Washington (bk:vandeven-war:172). End date approximate: sources give only 'withdrawn' and the March 1945 arrival of the 58th Wing on Tinian.",
+   "src": [
+    "bk:vandeven-war:172",
+    "bk:vandeven-war:195",
+    "bk:vandeven-war:196",
+    "bk:peattie-battle:252"
+   ]
+  },
+  {
+   "id": "us-20af",
+   "name": "Twentieth Air Force (Marianas B-29 force)",
+   "nation": "US",
+   "branch": "aaf",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1944-11-24",
+     "to": "1945-08-15",
+     "place": "Marianas: Saipan, Tinian and Guam airfields",
+     "ll": [
+      145.65,
+      15.1
+     ],
+     "q": "approx",
+     "r": 150,
+     "note": "Raids on Japan from the Marianas began 24 November 1944; on Tinian the 313th Bombardment Wing arrived December 1944 (North Field operational February 1945), the 58th Wing from CBI in March 1945 (West Field) and the 509th Composite Group in May 1945; two of the five wings were on Tinian.",
+     "src": [
+      "bk:peattie-battle:437",
+      "en:Battle of Tinian"
+     ]
+    }
+   ],
+   "note": "Directed by the Joint Chiefs rather than by theatre commanders (bk:rottman-usmc:91). Peattie calls the Marianas force the 'Twenty-first Bombardment Group' (apparently XXI Bomber Command).",
+   "src": [
+    "bk:peattie-battle:437",
+    "en:Battle of Tinian",
+    "bk:rottman-usmc:91"
+   ]
+  },
+  {
+   "id": "us-7af",
+   "name": "Seventh Air Force",
+   "nation": "US",
+   "branch": "aaf",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1943-12-03",
+     "to": "1943-12-03",
+     "place": "Ellice Islands",
+     "ll": [
+      179.2,
+      -8.52
+     ],
+     "q": "approx",
+     "r": 300,
+     "note": "B-24s of the Seventh AF stationed in the Ellice Islands had been bombing Mili and Maloelap before 3 December 1943 (date is the evidence date, not an arrival date).",
+     "src": [
+      "en:Gilbert and Marshall Islands campaign"
+     ]
+    },
+    {
+     "from": "1944-06-22",
+     "to": "1944-07-09",
+     "place": "Aslito Field, Saipan",
+     "ll": [
+      145.72,
+      15.12
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "marianas",
+     "note": "P-47s of the Seventh AF landed at Aslito Field on 22 June 1944 and began ground-support missions; the end date is the end of organised resistance on Saipan.",
+     "src": [
+      "en:Battle of Saipan"
+     ]
+    }
+   ],
+   "note": "Also bombed Nauru (April 1943) and is listed at Iwo Jima (en:Battle of Iwo Jima) and in the Downfall plan, but those pages give no base.",
+   "src": [
+    "en:Gilbert and Marshall Islands campaign",
+    "en:Battle of Saipan",
+    "en:Japanese occupation of Nauru"
+   ]
+  },
+  {
+   "id": "us-5af",
+   "name": "Fifth Air Force",
+   "nation": "US",
+   "branch": "aaf",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1943-03-02",
+     "to": "1943-03-04",
+     "place": "New Guinea (Advance Echelon, Bismarck Sea / Lae)",
+     "ll": [
+      147.0,
+      -6.73
+     ],
+     "q": "approx",
+     "r": 200,
+     "ev": "bismarck",
+     "note": "Its aircraft with the RAAF destroyed a Japanese convoy to Lae; Brig. Gen. Whitehead's Advance Echelon controlled Allied air units in New Guinea.",
+     "src": [
+      "en:Battle of the Bismarck Sea"
+     ]
+    },
+    {
+     "from": "1943-10-01",
+     "to": "1944-02-29",
+     "place": "Rabaul (air offensive, from New Guinea bases)",
+     "ll": [
+      152.17,
+      -4.2
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Began its campaign against Rabaul in October 1943; end date approximate (the Admiralties bombers reported Los Negros empty on 23 February 1944).",
+     "src": [
+      "en:New Britain campaign",
+      "en:Admiralty Islands campaign"
+     ]
+    },
+    {
+     "from": "1944-03-08",
+     "to": "1944-04-21",
+     "place": "New Guinea north coast (Wewak to Vogelkop; Hollandia 30 Mar - 3 Apr)",
+     "ll": [
+      140.7,
+      -2.55
+     ],
+     "q": "approx",
+     "r": 300,
+     "ev": "hollandia",
+     "note": "Raids from the second week of March on airfields from Wewak to the Vogelkop and Biak; Hollandia attacked 30 March to 3 April, destroying 340 aircraft on the ground.",
+     "src": [
+      "en:Battle of Hollandia"
+     ]
+    },
+    {
+     "from": "1944-05-27",
+     "to": "1944-08-17",
+     "place": "Hollandia and Wakde Island (direct support of Biak)",
+     "ll": [
+      140.7,
+      -2.55
+     ],
+     "q": "sure",
+     "r": 30,
+     "ev": "biak",
+     "note": "Provided close air support for the Biak landing, operating from Hollandia and Wakde; the Fifth AF headquarters was moved to Hollandia (Base G) at some date after the April landing.",
+     "src": [
+      "en:Battle of Biak",
+      "en:Battle of Hollandia"
+     ]
+    },
+    {
+     "from": "1944-09-15",
+     "to": "1944-10-04",
+     "place": "Morotai (direct support of the landing)",
+     "ll": [
+      128.4,
+      2.3
+     ],
+     "q": "sure",
+     "r": 50,
+     "ev": "morotai",
+     "note": "Gave direct support to the 15 September 1944 landing on Morotai.",
+     "src": [
+      "en:Battle of Morotai"
+     ]
+    },
+    {
+     "from": "1944-10-20",
+     "to": "1944-12-26",
+     "place": "Leyte (supporting Sixth Army)",
+     "ll": [
+      125.0,
+      11.0
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "leyte",
+     "note": "Listed with the Thirteenth AF under Kenney's Allied Air Forces at Leyte; with TF 38 it broke Japanese air and reinforcement efforts around Ormoc Bay.",
+     "src": [
+      "en:Battle of Leyte",
+      "en:Philippines campaign (1944–1945)"
+     ]
+    },
+    {
+     "from": "1945-01-09",
+     "to": "1945-06-30",
+     "place": "Luzon (Sixth Army period)",
+     "ll": [
+      121.0,
+      16.0
+     ],
+     "q": "sure",
+     "r": 100,
+     "ev": "luzon45",
+     "note": "Strength table 'Fifth Air Force (during Sixth Army period)': 550 fighters, 192 light, 128 medium and 192 heavy bombers; Mexican Escuadron 201 attached.",
+     "src": [
+      "en:Battle of Luzon"
+     ]
+    }
+   ],
+   "note": "Kenney commanded the Allied Air Forces in SWPA, comprising the Fifth and Thirteenth AFs and RAAF/Dutch units. A planned role in Operation Downfall (Fifth, Seventh, Thirteenth AFs) is in en:Operation Downfall.",
+   "src": [
+    "en:Battle of the Bismarck Sea",
+    "en:Battle of Hollandia",
+    "en:Battle of Biak",
+    "en:Battle of Luzon"
+   ]
+  },
+  {
+   "id": "us-13af",
+   "name": "Thirteenth Air Force",
+   "nation": "US",
+   "branch": "aaf",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1943-01-01",
+     "to": "1943-02-07",
+     "place": "Guadalcanal (Operation Ke period)",
+     "ll": [
+      160.2,
+      -9.43
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "guadal2",
+     "note": "Numbered 92 fighters and bombers under Brig. Gen. Nathan Twining in the January 1943 period of Operation Ke; Rear Adm. Fitch commanded Aircraft South Pacific.",
+     "src": [
+      "en:Operation Ke"
+     ]
+    },
+    {
+     "from": "1944-12-26",
+     "to": "1945-08-15",
+     "place": "Morotai",
+     "ll": [
+      128.4,
+      2.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "After Leyte was secured, Thirteenth AF aircraft were based on Morotai and hit targets in the Netherlands East Indies and southern Philippines until the end of the war.",
+     "src": [
+      "en:Battle of Morotai"
+     ]
+    }
+   ],
+   "note": "At Biak (May 1944) and at the Morotai landing it supplied strategic support from distant bases; it is listed at Leyte under Kenney and in the Philippines 1945 bases (Panay, Cebu, Negros, Sulu).",
+   "src": [
+    "en:Operation Ke",
+    "en:Battle of Morotai",
+    "en:Battle of Biak",
+    "en:Battle of Leyte"
+   ]
+  },
+  {
+   "id": "us-faf",
+   "name": "Far East Air Force (USAAF, Philippines 1941)",
+   "nation": "US",
+   "branch": "aaf",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1941-12-08",
+     "to": "1941-12-31",
+     "place": "Luzon (Clark, Nichols, other fields; HQ ordered south to Bataan)",
+     "ll": [
+      120.6,
+      15.2
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "luzon41",
+     "note": "91 serviceable P-40s and 34 B-17s under Maj. Gen. Brereton at the outbreak; in December, as 14th Army advanced, MacArthur ordered the FEAF HQ south toward Bataan and the Clark and Nichols fields were abandoned.",
+     "src": [
+      "en:Philippines campaign (1941–1942)",
+      "en:Battle of Bataan"
+     ]
+    }
+   ],
+   "note": "Dates are approximate: the Bataan page gives 'December' without a day.",
+   "src": [
+    "en:Philippines campaign (1941–1942)",
+    "en:Battle of Bataan"
+   ]
+  },
+  {
+   "id": "us-pacfleet",
+   "name": "U.S. Pacific Fleet",
+   "nation": "US",
+   "branch": "navy",
+   "level": "fleet",
+   "rows": [
+    {
+     "from": "1941-12-17",
+     "to": "1945-08-15",
+     "place": "Pearl Harbor (CINCPAC headquarters)",
+     "ll": [
+      -157.97,
+      21.35
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Nimitz took command of the Pacific Fleet on 17 December 1941 and of the Pacific Ocean Area on 30 March 1942; the fleet had been split from the US Fleet on 1 February 1941. Vice Adm. Pye acted as commander from Pearl in the Wake Island relief.",
+     "src": [
+      "bk:rottman-usmc:556",
+      "en:Battle of Wake Island"
+     ]
+    }
+   ],
+   "note": "Subordinate forces: Central Pacific Force became Fifth Fleet (March 1943); South Pacific Force became Third Fleet; Naval Forces SWPA became Seventh Fleet. The row end and the continued location at Pearl Harbor are approximate; later forward headquarters are not in the cached sources.",
+   "src": [
+    "bk:rottman-usmc:556"
+   ]
+  },
+  {
+   "id": "us-asiaticfleet",
+   "name": "U.S. Asiatic Fleet",
+   "nation": "US",
+   "branch": "navy",
+   "level": "fleet",
+   "rows": [
+    {
+     "from": "1941-12-08",
+     "to": "1941-12-31",
+     "place": "Manila and Philippine waters",
+     "ll": [
+      120.98,
+      14.6
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "luzon41",
+     "note": "Based at Manila with the 16th Naval District under Adm. Hart: cruisers Houston and Marblehead, thirteen old destroyers, 23 submarines, PT boats and Yangtze gunboats.",
+     "src": [
+      "en:Philippines campaign (1941–1942)"
+     ]
+    },
+    {
+     "from": "1942-01-20",
+     "to": "1942-01-25",
+     "place": "Makassar Strait: Task Force 5 strike on Balikpapan",
+     "ll": [
+      116.83,
+      -1.27
+     ],
+     "q": "sure",
+     "r": 50,
+     "ev": "eborneo",
+     "note": "TF 5 sailed from Kupang on 20 January; cruisers Boise and Marblehead went aground or were damaged and turned back, while the 59th Destroyer Division attacked the Balikpapan convoy on the night of 23-24 January.",
+     "src": [
+      "en:Battle of Balikpapan (1942)"
+     ]
+    },
+    {
+     "from": "1942-01-26",
+     "to": "1942-03-03",
+     "place": "Netherlands East Indies (ABDA command, Java)",
+     "ll": [
+      112.0,
+      -7.0
+     ],
+     "q": "approx",
+     "r": 500,
+     "ev": "java",
+     "note": "Joined the ABDA fleet; the gunboat Asheville was sunk south of Java on 3 March 1942.",
+     "src": [
+      "en:Dutch East Indies campaign",
+      "en:Battle of Java (1942)",
+      "bk:rottman-usmc:91"
+     ]
+    }
+   ],
+   "note": "ABDA Area Command ran 22 January to 25 February 1942 (bk:rottman-usmc:91). Marine Forces Northern China (Peking, Tientsin) were subordinate to the Asiatic Fleet and surrendered 8 December 1941 (bk:rottman-usmc:67).",
+   "src": [
+    "en:Philippines campaign (1941–1942)",
+    "en:Battle of Balikpapan (1942)",
+    "bk:rottman-usmc:67"
+   ]
+  },
+  {
+   "id": "us-5fleet",
+   "name": "U.S. Fifth Fleet (Spruance)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "fleet",
+   "parent": "us-pacfleet",
+   "rows": [
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-23",
+     "place": "Gilbert Islands (Tarawa, Makin)",
+     "ll": [
+      173.0,
+      1.43
+     ],
+     "q": "sure",
+     "r": 100,
+     "ev": "marshalls",
+     "note": "Spruance's Fifth Fleet carried and supported V Amphibious Corps at Tarawa (20-23 November).",
+     "src": [
+      "en:Battle of Tarawa",
+      "bk:rottman-usmc:110"
+     ]
+    },
+    {
+     "from": "1944-01-31",
+     "to": "1944-02-23",
+     "place": "Marshall Islands (Kwajalein, Eniwetok)",
+     "ll": [
+      167.5,
+      9.0
+     ],
+     "q": "approx",
+     "r": 200,
+     "ev": "marshalls",
+     "note": "Fifth Fleet under Spruance, with Turner and Mitscher, took Kwajalein and Eniwetok.",
+     "src": [
+      "en:Gilbert and Marshall Islands campaign",
+      "en:Battle of Kwajalein"
+     ]
+    },
+    {
+     "from": "1944-06-06",
+     "to": "1944-08-10",
+     "place": "Marianas (Saipan, Tinian, Guam)",
+     "ll": [
+      145.2,
+      14.5
+     ],
+     "q": "approx",
+     "r": 250,
+     "ev": "marianas",
+     "note": "Spruance's Fifth Fleet: TF 58 (Mitscher, 15 carriers) left Majuro 6 June; TF 51 (Turner) and TF 56 (H. Smith) landed on Saipan 15 June, Guam 21 July, Tinian 24 July.",
+     "src": [
+      "en:Battle of Saipan",
+      "en:Mariana and Palau Islands campaign",
+      "en:Battle of Guam (1944)",
+      "en:Battle of Tinian"
+     ]
+    },
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-26",
+     "place": "Iwo Jima",
+     "ll": [
+      141.32,
+      24.78
+     ],
+     "q": "sure",
+     "r": 30,
+     "ev": "iwojima",
+     "note": "US 5th Fleet and Spruance, Mitscher, Blandy listed as naval forces.",
+     "src": [
+      "en:Battle of Iwo Jima"
+     ]
+    },
+    {
+     "from": "1945-03-27",
+     "to": "1945-05-27",
+     "place": "Okinawa (east and west of the island)",
+     "ll": [
+      127.8,
+      26.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "okinawa",
+     "note": "Began the Okinawa campaign as Fifth Fleet under Spruance (TF 58 on station from 23 March) and ended it as Third Fleet under Halsey. The handover date is not in the cached page; 27 May is supplied here and should be checked.",
+     "src": [
+      "en:Battle of Okinawa"
+     ]
+    }
+   ],
+   "note": "Rottman (p.556) states that in May 1944 the Third Fleet was Spruance's and the Fifth Halsey's, the reverse of every other source; the standard reading (Fifth = Spruance) is followed.",
+   "src": [
+    "bk:rottman-usmc:556",
+    "en:Battle of Saipan",
+    "en:Battle of Okinawa"
+   ]
+  },
+  {
+   "id": "us-3fleet",
+   "name": "U.S. Third Fleet (Halsey)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "fleet",
+   "parent": "us-pacfleet",
+   "rows": [
+    {
+     "from": "1944-09-15",
+     "to": "1944-12-31",
+     "place": "Palau to the Philippines (Peleliu landing, TF 38 strikes, Leyte)",
+     "ll": [
+      128.0,
+      10.0
+     ],
+     "q": "approx",
+     "r": 800,
+     "ev": "leyte",
+     "note": "US Third Fleet under Halsey supported the Peleliu landing (TF 31 and TF 36 under it), its carriers struck the Philippines and recommended the early Leyte landing; TF 38 helped break Japanese air and reinforcement efforts at Leyte.",
+     "src": [
+      "en:Battle of Peleliu",
+      "en:Battle of Leyte",
+      "en:Philippines campaign (1944–1945)"
+     ]
+    },
+    {
+     "from": "1945-05-28",
+     "to": "1945-06-23",
+     "place": "Okinawa",
+     "ll": [
+      127.8,
+      26.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "okinawa",
+     "note": "Took over the Okinawa naval command from the Fifth Fleet when Halsey replaced Spruance; handover date not in the cache.",
+     "src": [
+      "en:Battle of Okinawa"
+     ]
+    },
+    {
+     "from": "1945-08-28",
+     "to": "1945-09-02",
+     "place": "Tokyo Bay",
+     "ll": [
+      139.75,
+      35.3
+     ],
+     "q": "sure",
+     "r": 30,
+     "note": "Task Force 31 (Yokosuka Occupation Force) formed under the Third Fleet on 19 August, reached the Tokyo Bay entrance on 28 August, and the surrender was signed aboard Missouri on 2 September.",
+     "src": [
+      "bk:rottman-usmc:155",
+      "bk:rottman-usmc:378"
+     ]
+    }
+   ],
+   "note": "TF 38 (the fast carrier force) belongs to the Third Fleet and becomes TF 58 under the Fifth (bk:rottman-usmc:556).",
+   "src": [
+    "bk:rottman-usmc:556",
+    "bk:rottman-usmc:155",
+    "bk:rottman-usmc:378",
+    "en:Battle of Peleliu",
+    "en:Battle of Leyte"
+   ]
+  },
+  {
+   "id": "us-7fleet",
+   "name": "U.S. Seventh Fleet (Kinkaid)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "fleet",
+   "parent": "us-pacfleet",
+   "rows": [
+    {
+     "from": "1944-05-27",
+     "to": "1944-08-17",
+     "place": "Biak, Geelvink Bay (Task Group 77.2, Rear Adm. Fechteler)",
+     "ll": [
+      136.1,
+      -1.18
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "biak",
+     "note": "Task Group 77.2 supported the Biak landing; the Seventh Fleet headquarters was moved to Hollandia (Base G) after the April 1944 landing, at a date not given.",
+     "src": [
+      "en:Battle of Biak",
+      "en:Battle of Hollandia"
+     ]
+    },
+    {
+     "from": "1944-09-15",
+     "to": "1944-10-04",
+     "place": "Morotai (Task Force 77)",
+     "ll": [
+      128.4,
+      2.3
+     ],
+     "q": "sure",
+     "r": 50,
+     "ev": "morotai",
+     "note": "Naval force designated Task Force 77 covered the Morotai landing.",
+     "src": [
+      "en:Battle of Morotai"
+     ]
+    },
+    {
+     "from": "1944-10-20",
+     "to": "1944-12-26",
+     "place": "Leyte Gulf (TF 77, TF 78 Barbey, TF 79 Wilkinson)",
+     "ll": [
+      125.0,
+      11.0
+     ],
+     "q": "sure",
+     "r": 100,
+     "ev": "leyte",
+     "note": "Kinkaid's Seventh Fleet landed Sibert's X Corps (TF 78) and Hodge's XXIV Corps (TF 79) on Leyte.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    }
+   ],
+   "note": "Formed from Naval Forces Southwest Pacific (bk:rottman-usmc:556). From 1 May 1946 III Amphibious Corps was subordinate to it.",
+   "src": [
+    "en:Battle of Biak",
+    "en:Battle of Leyte",
+    "bk:rottman-usmc:556"
+   ]
+  },
+  {
+   "id": "us-tf58",
+   "name": "Task Force 58 / TF 38 (Fast Carrier Task Force)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1944-03-28",
+     "to": "1944-03-31",
+     "place": "Palau and the Carolines (strikes before Hollandia)",
+     "ll": [
+      134.5,
+      7.5
+     ],
+     "q": "approx",
+     "r": 300,
+     "note": "In the final days of March 1944 the Fast Carrier Force (TF 58) attacked Japanese airbases on Palau and the Carolines.",
+     "src": [
+      "en:Battle of Hollandia"
+     ]
+    },
+    {
+     "from": "1944-06-06",
+     "to": "1944-08-10",
+     "place": "Marianas (east and west of Saipan, Guam)",
+     "ll": [
+      145.2,
+      14.5
+     ],
+     "q": "approx",
+     "r": 300,
+     "parent": "us-5fleet",
+     "ev": "marianas",
+     "note": "15 carriers under Mitscher left Majuro 6 June; 200+ Hellcats raided Saipan and Tinian 11 June; TF 58 hit Guam 11-12 June and flew 312 sorties on W-Day 21 July.",
+     "src": [
+      "en:Battle of Saipan",
+      "en:Battle of Guam (1944)",
+      "en:Mariana and Palau Islands campaign"
+     ]
+    },
+    {
+     "from": "1945-03-23",
+     "to": "1945-05-27",
+     "place": "East of Okinawa",
+     "ll": [
+      129.0,
+      26.5
+     ],
+     "q": "sure",
+     "r": 150,
+     "parent": "us-5fleet",
+     "ev": "okinawa",
+     "note": "Kept 13 carriers on station east of Okinawa 23 March to 27 April and fewer thereafter; British TF 57 worked Sakishima and Formosa fields.",
+     "src": [
+      "en:Battle of Okinawa"
+     ]
+    }
+   ],
+   "note": "Called TF 38 under the Third Fleet and TF 58 under the Fifth (bk:rottman-usmc:556). TF 38 sailors also supplied the Third Fleet Naval Landing Force at Yokosuka, 30 Aug - 6 Sep 1945 (bk:rottman-usmc:155). For the Leyte period see us-tf38.",
+   "src": [
+    "bk:rottman-usmc:556",
+    "en:Battle of Saipan",
+    "en:Battle of Okinawa"
+   ]
+  },
+  {
+   "id": "us-tf38",
+   "name": "Task Force 38 at Leyte (Third Fleet carriers)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1944-10-20",
+     "to": "1944-12-26",
+     "place": "Waters off Leyte and Luzon",
+     "ll": [
+      125.5,
+      12.5
+     ],
+     "q": "approx",
+     "r": 300,
+     "parent": "us-3fleet",
+     "ev": "leyte",
+     "note": "Together with the Fifth Air Force, TF 38 devastated Japanese air attacks and reinforcement landings near Ormoc Bay.",
+     "src": [
+      "en:Philippines campaign (1944–1945)",
+      "en:Battle of Leyte"
+     ]
+    }
+   ],
+   "note": "Same force as us-tf58 under Third Fleet designation.",
+   "src": [
+    "en:Philippines campaign (1944–1945)",
+    "bk:rottman-usmc:556"
+   ]
+  },
+  {
+   "id": "us-tf31",
+   "name": "Task Force 31 (Yokosuka Occupation Force)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1945-08-19",
+     "to": "1945-09-08",
+     "place": "Off Japan, then Tokyo Bay and Yokosuka",
+     "ll": [
+      139.67,
+      35.28
+     ],
+     "q": "approx",
+     "r": 40,
+     "parent": "us-3fleet",
+     "note": "Formed 19 August under the Third Fleet; arrived at the Tokyo Bay entrance 28 August (a day earlier than notified, to avoid a typhoon); dissolved 8 September when Commander Fleet Activities Yokosuka (TG 53.4) took over.",
+     "src": [
+      "bk:rottman-usmc:155",
+      "bk:rottman-usmc:378"
+     ]
+    }
+   ],
+   "note": "Carried Task Force A (Third Fleet Landing Force).",
+   "src": [
+    "bk:rottman-usmc:155",
+    "bk:rottman-usmc:378"
+   ]
+  },
+  {
+   "id": "us-tfa",
+   "name": "Task Force A / Able (Third Fleet Landing Force)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "task-force",
+   "parent": "us-tf31",
+   "rows": [
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-27",
+     "place": "Guam, then at sea to join the Third Fleet",
+     "ll": [
+      144.75,
+      13.44
+     ],
+     "q": "approx",
+     "r": 600,
+     "parent": "us-3amphcorps",
+     "note": "Formed by III Amphibious Corps on Guam on 11 August from 6th Marine Division assets; the 5,400-man 4th Marines were attached 20 August.",
+     "src": [
+      "bk:rottman-usmc:155"
+     ]
+    },
+    {
+     "from": "1945-08-28",
+     "to": "1945-09-20",
+     "place": "Tokyo Bay: Yokosuka Naval District Base, Futtsu Saki, Tateyama",
+     "ll": [
+      139.67,
+      35.28
+     ],
+     "q": "disputed",
+     "r": 20,
+     "parent": "us-tf31",
+     "note": "About 9,000 Marines and sailors landed as a combat operation. Rottman gives 30 Aug (2d Bn at Futtsu Saki, 3d and 1st Bns at Yokosuka) on pages 377-378 but 29 Aug for elements of the 4th Marines on page 155. Task Force 31 reached the bay entrance 28 Aug; Task Force A was dissolved 20 Sep.",
+     "src": [
+      "bk:rottman-usmc:155",
+      "bk:rottman-usmc:377",
+      "bk:rottman-usmc:378"
+     ]
+    }
+   ],
+   "note": "Subordinate to the Eighth Army for forces ashore (bk:rottman-usmc:155). Included a Royal Navy landing party and a Naval Landing Force detailed from TF 38 ships.",
+   "src": [
+    "bk:rottman-usmc:155",
+    "bk:rottman-usmc:377",
+    "bk:rottman-usmc:378"
+   ]
+  },
+  {
+   "id": "us-4marines",
+   "name": "4th Marines (Reinforced), Yokosuka 1945",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1945-08-30",
+     "to": "1945-12-31",
+     "place": "Yokosuka Naval District Base, Tokyo Bay",
+     "ll": [
+      139.67,
+      35.28
+     ],
+     "q": "disputed",
+     "r": 10,
+     "parent": "us-tfa",
+     "note": "First American unit ashore in Japan: Rottman gives 30 Aug (pp.377-378; p.139) but 29 Aug on p.155. Stayed as base security force under the Eighth Army, then US Fleet Activities Yokosuka (1 Nov); it rejoined the 6th Marine Division in China in January 1946.",
+     "src": [
+      "bk:rottman-usmc:139",
+      "bk:rottman-usmc:155",
+      "bk:rottman-usmc:377",
+      "bk:rottman-usmc:378"
+     ]
+    },
+    {
+     "from": "1946-01-01",
+     "to": "1946-03-31",
+     "place": "Tsingtao, Shantung (rejoined 6th Marine Division)",
+     "ll": [
+      120.38,
+      36.07
+     ],
+     "q": "approx",
+     "r": 30,
+     "parent": "us-6mardiv",
+     "note": "Rejoined the division in January 1946 and remained until its deactivation on 31 March 1946.",
+     "src": [
+      "bk:rottman-usmc:139"
+     ]
+    }
+   ],
+   "note": "The new 4th Marines was built to replace the regiment lost in the Philippines in 1942, which is why it was chosen to lead.",
+   "src": [
+    "bk:rottman-usmc:139",
+    "bk:rottman-usmc:155",
+    "bk:rottman-usmc:377",
+    "bk:rottman-usmc:378"
+   ]
+  },
+  {
+   "id": "us-8army",
+   "name": "U.S. Eighth Army",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1945-03-10",
+     "to": "1945-06-30",
+     "place": "Visayas and Mindanao (Panay, Cebu, Negros, Sulu; Mindanao landing 17 April)",
+     "ll": [
+      124.0,
+      9.0
+     ],
+     "q": "approx",
+     "r": 300,
+     "ev": "mindanao45",
+     "note": "Eighth Army advanced through the central and southern Philippines, landing on Mindanao 17 April and giving the Fifth and Thirteenth AFs new bases.",
+     "src": [
+      "en:Philippines campaign (1944–1945)",
+      "en:Battle of Visayas"
+     ]
+    },
+    {
+     "from": "1945-07-01",
+     "to": "1945-08-15",
+     "place": "Luzon (took over from Sixth Army)",
+     "ll": [
+      121.0,
+      16.0
+     ],
+     "q": "sure",
+     "r": 100,
+     "ev": "luzon45",
+     "note": "Strength tables show an 'Eighth Army period' on Luzon from 1 July to 15 August 1945.",
+     "src": [
+      "en:Battle of Luzon"
+     ]
+    },
+    {
+     "from": "1945-08-30",
+     "to": "1945-12-31",
+     "place": "Tokyo Bay area (Yokosuka) - Eighth Army occupation command",
+     "ll": [
+      139.67,
+      35.28
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Responsible for all forces ashore around Yokosuka under Task Force A; its 4th Marines came under its control after 8 Sep; it relieved V Amphibious Corps on Kyushu at the end of 1945.",
+     "src": [
+      "bk:rottman-usmc:155",
+      "bk:rottman-usmc:125",
+      "bk:rottman-usmc:378"
+     ]
+    }
+   ],
+   "note": "The cached sources give no Eighth Army headquarters city or landing date in Japan. 'Eighth Army' also appears as a Hollandia (Base G) headquarters in 1944 (en:Battle of Hollandia) and as the Leyte guerrilla-phase army until March 1945 (en:Battle of Leyte).",
+   "src": [
+    "en:Battle of Luzon",
+    "en:Philippines campaign (1944–1945)",
+    "bk:rottman-usmc:155",
+    "bk:rottman-usmc:378"
+   ]
+  },
+  {
+   "id": "us-6army",
+   "name": "U.S. Sixth Army",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1944-10-20",
+     "to": "1944-12-26",
+     "place": "Leyte",
+     "ll": [
+      125.0,
+      11.0
+     ],
+     "q": "sure",
+     "r": 100,
+     "ev": "leyte",
+     "note": "Initial phase of the Leyte campaign was Sixth Army's; X and XXIV Corps landed 20 October and the guerrilla phase passed to the Eighth Army.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    },
+    {
+     "from": "1945-01-09",
+     "to": "1945-06-30",
+     "place": "Luzon",
+     "ll": [
+      121.0,
+      16.0
+     ],
+     "q": "sure",
+     "r": 100,
+     "ev": "luzon45",
+     "note": "Sixth Army period on Luzon 9 January to 30 June 1945.",
+     "src": [
+      "en:Battle of Luzon"
+     ]
+    },
+    {
+     "from": "1946-01-26",
+     "to": "1946-01-26",
+     "place": "Kyoto, Japan (inactivated)",
+     "ll": [
+      135.77,
+      35.01
+     ],
+     "q": "sure",
+     "r": 10,
+     "note": "Sixth Army was inactivated at Kyoto on 26 January 1946; its Marine detachment (formed 1 Jan 1945 to plan the invasion and occupation) was deactivated there the same day.",
+     "src": [
+      "bk:rottman-usmc:252"
+     ]
+    }
+   ],
+   "note": "Rottman (p.379) shows Sixth Army as the planned Operation Olympic army (VAC, I, IX and XI Corps). The date Sixth Army landed in Japan and its occupation zone (western Honshu, Shikoku, Kyushu) are not in the cached sources.",
+   "src": [
+    "en:Battle of Leyte",
+    "en:Battle of Luzon",
+    "bk:rottman-usmc:252",
+    "bk:rottman-usmc:379"
+   ]
+  },
+  {
+   "id": "us-11corps",
+   "name": "XI Corps (Japan occupation)",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1945-09-02",
+     "to": "1945-09-02",
+     "place": "Yokosuka (landing day)",
+     "ll": [
+      139.67,
+      35.28
+     ],
+     "q": "sure",
+     "r": 10,
+     "note": "XI Corps and the 1st Cavalry Division landed at Yokosuka on 2 September 1945 as the surrender was signed.",
+     "src": [
+      "bk:rottman-usmc:378"
+     ]
+    }
+   ],
+   "note": "Was an assault corps in the planned Kyushu invasion under Sixth Army (bk:rottman-usmc:379). Later location not in the cache.",
+   "src": [
+    "bk:rottman-usmc:378",
+    "bk:rottman-usmc:379"
+   ]
+  },
+  {
+   "id": "us-1cavdiv",
+   "name": "1st Cavalry Division (Japan 1945)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-09-02",
+     "to": "1945-09-02",
+     "place": "Yokosuka (landing day)",
+     "ll": [
+      139.67,
+      35.28
+     ],
+     "q": "sure",
+     "r": 10,
+     "parent": "us-11corps",
+     "note": "Landed at Yokosuka with XI Corps on 2 September 1945.",
+     "src": [
+      "bk:rottman-usmc:378"
+     ]
+    }
+   ],
+   "note": "Later location not in the cache.",
+   "src": [
+    "bk:rottman-usmc:378"
+   ]
+  },
+  {
+   "id": "us-112cav",
+   "name": "112th Cavalry Regiment (Tateyama 1945)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1945-09-03",
+     "to": "1945-09-03",
+     "place": "Tateyama Naval Air Station, near the east entrance of Uraga Strait",
+     "ll": [
+      139.85,
+      34.99
+     ],
+     "q": "sure",
+     "r": 10,
+     "note": "Relieved Company L, 4th Marines at Tateyama on 3 September 1945.",
+     "src": [
+      "bk:rottman-usmc:378"
+     ]
+    }
+   ],
+   "note": "One-day row because only the relief date is given.",
+   "src": [
+    "bk:rottman-usmc:378"
+   ]
+  },
+  {
+   "id": "us-11airborne",
+   "name": "11th Airborne Division (Atsugi 1945)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-08-30",
+     "to": "1945-08-30",
+     "place": "Atsugi Airfield, west of Yokosuka",
+     "ll": [
+      139.45,
+      35.45
+     ],
+     "q": "sure",
+     "r": 10,
+     "note": "First aircraft carrying the division landed at Atsugi on 30 August 1945 (Operation Baker 60); Marines linked up with it inland.",
+     "src": [
+      "bk:rottman-usmc:378"
+     ]
+    }
+   ],
+   "note": "One-day row; later movements not in cache.",
+   "src": [
+    "bk:rottman-usmc:378"
+   ]
+  },
+  {
+   "id": "us-5amphcorps",
+   "name": "V Amphibious Corps (occupation of Kyushu)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1945-09-02",
+     "to": "1946-01-07",
+     "place": "Kyushu (Nagasaki-Sasebo area); also landed at Yokosuka",
+     "ll": [
+      130.0,
+      33.0
+     ],
+     "q": "disputed",
+     "r": 100,
+     "parent": "us-8army",
+     "note": "Occupied Kyushu with the 2d and 5th Marine Divisions and (from 14 Oct) the 32d Infantry Division. Rottman p.378 gives 2 Sep 1945 - 7 Jan 1946; p.111 says the Eighth Army relieved it on 31 Dec 1945.",
+     "src": [
+      "bk:rottman-usmc:111",
+      "bk:rottman-usmc:378"
+     ]
+    }
+   ],
+   "note": "Corps HQ left Japan January 1946; deactivated 15 Feb 1946 at Camp Elliott. The corps was to have invaded Japan with the 2d, 3d and 5th Marine Divisions (Operation Olympic: Satsuma Peninsula).",
+   "src": [
+    "bk:rottman-usmc:110",
+    "bk:rottman-usmc:111",
+    "bk:rottman-usmc:378",
+    "bk:rottman-usmc:379"
+   ]
+  },
+  {
+   "id": "us-2mardiv",
+   "name": "2nd Marine Division (Nagasaki occupation)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-09-16",
+     "to": "1946-07-15",
+     "place": "Nagasaki, Kyushu (6th Marines in Yamaguchi until 23 Mar 1946)",
+     "ll": [
+      129.87,
+      32.75
+     ],
+     "q": "disputed",
+     "r": 30,
+     "parent": "us-5amphcorps",
+     "note": "HQ landed 16 Sep, main body 23 Sep 1945. Rottman p.132 says it remained until 15 Jul 1946; p.378 gives 7 Jul 1946.",
+     "src": [
+      "bk:rottman-usmc:132",
+      "bk:rottman-usmc:378"
+     ]
+    }
+   ],
+   "note": "Only its Japan occupation period is recorded here.",
+   "src": [
+    "bk:rottman-usmc:132",
+    "bk:rottman-usmc:378"
+   ]
+  },
+  {
+   "id": "us-5mardiv",
+   "name": "5th Marine Division (Nagasaki occupation)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-09-22",
+     "to": "1945-12-15",
+     "place": "Nagasaki, Kyushu",
+     "ll": [
+      129.87,
+      32.75
+     ],
+     "q": "sure",
+     "r": 30,
+     "parent": "us-5amphcorps",
+     "note": "Left Saipan 16 Sep and landed at Nagasaki 22 Sep 1945 for occupation duty under VAC; withdrawn 15 Dec and deactivated 5 Feb 1946.",
+     "src": [
+      "bk:rottman-usmc:138",
+      "bk:rottman-usmc:378"
+     ]
+    }
+   ],
+   "note": "Only its Japan occupation period is recorded here.",
+   "src": [
+    "bk:rottman-usmc:138",
+    "bk:rottman-usmc:378"
+   ]
+  },
+  {
+   "id": "us-32infdiv",
+   "name": "32nd Infantry Division (Kyushu occupation)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-10-14",
+     "to": "1946-02-28",
+     "place": "Kyushu",
+     "ll": [
+      130.0,
+      33.0
+     ],
+     "q": "approx",
+     "r": 100,
+     "parent": "us-5amphcorps",
+     "note": "Part of the VAC occupation of Kyushu, 14 October 1945 - 28 February 1946; exact station not stated.",
+     "src": [
+      "bk:rottman-usmc:378",
+      "bk:rottman-usmc:125"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:rottman-usmc:378"
+   ]
+  },
+  {
+   "id": "us-3amphcorps",
+   "name": "III Amphibious Corps (North China occupation)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1945-09-30",
+     "to": "1946-04-30",
+     "place": "Tientsin (HQ), Hopeh; units at Peiping, Chinwangtao, and Shantung",
+     "ll": [
+      117.2,
+      39.13
+     ],
+     "q": "approx",
+     "r": 100,
+     "parent": "us-usfct",
+     "note": "Deployed to North China in September 1945 with the 1st and 6th Marine Divisions to disarm Japanese forces; HQ Tientsin; served under the Commanding General, US Army Forces in China.",
+     "src": [
+      "bk:rottman-usmc:109",
+      "bk:rottman-usmc:130"
+     ]
+    },
+    {
+     "from": "1946-05-01",
+     "to": "1946-06-10",
+     "place": "Tientsin",
+     "ll": [
+      117.2,
+      39.13
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-7fleet",
+     "note": "Made subordinate to the Seventh Fleet 1 May 1946; formed six liaison teams to supervise the Nationalist-Communist truce; redesignated Marine Forces, China on 10 June 1946.",
+     "src": [
+      "bk:rottman-usmc:109"
+     ]
+    }
+   ],
+   "note": "Start date is that of the 1st Marine Division's deployment (30 Sep 1945); the page says only 'Sep 45' for the corps. Its earlier battles (Guam, Peleliu, Okinawa) belong to other slices.",
+   "src": [
+    "bk:rottman-usmc:109",
+    "bk:rottman-usmc:110",
+    "bk:rottman-usmc:130"
+   ]
+  },
+  {
+   "id": "us-1mardiv",
+   "name": "1st Marine Division (North China occupation)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-09-30",
+     "to": "1947-06-19",
+     "place": "Tientsin, with elements at Peiping and Chinwangtao",
+     "ll": [
+      117.2,
+      39.13
+     ],
+     "q": "sure",
+     "r": 30,
+     "parent": "us-3amphcorps",
+     "note": "Deployed from Okinawa on 30 September 1945 as an occupation force to disarm Japanese forces in Hopeh Province; from June 1946 its HQ doubled as HQ Marine Forces, China; moved to Camp Pendleton June 1947.",
+     "src": [
+      "bk:rottman-usmc:130",
+      "bk:rottman-usmc:109"
+     ]
+    }
+   ],
+   "note": "Only its China occupation period is recorded here; Melbourne, Cape Gloucester, Pavuvu, Peleliu and Okinawa are on pages 129-130 of Rottman for other slices.",
+   "src": [
+    "bk:rottman-usmc:130",
+    "bk:rottman-usmc:109"
+   ]
+  },
+  {
+   "id": "us-6mardiv",
+   "name": "6th Marine Division (Guam and Tsingtao 1945-46)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-07-01",
+     "to": "1945-10-01",
+     "place": "Guam (preparing for the invasion of Japan; Task Force A formed from it 11 Aug)",
+     "ll": [
+      144.75,
+      13.44
+     ],
+     "q": "approx",
+     "r": 20,
+     "parent": "us-3amphcorps",
+     "note": "Moved to Guam in July 1945 after Okinawa; the remainder of the division departed Guam on 1 October.",
+     "src": [
+      "bk:rottman-usmc:139",
+      "bk:rottman-usmc:155"
+     ]
+    },
+    {
+     "from": "1945-10-11",
+     "to": "1946-03-31",
+     "place": "Tsingtao and Chefoo, Shantung",
+     "ll": [
+      120.38,
+      36.07
+     ],
+     "q": "sure",
+     "r": 60,
+     "parent": "us-3amphcorps",
+     "note": "Landed at Tsingtao and Chefoo on 11 October 1945 as an occupation force; operated in Shantung until deactivated at Tsingtao on 31 March 1946.",
+     "src": [
+      "bk:rottman-usmc:139"
+     ]
+    }
+   ],
+   "note": "Its units were formed into the 3d Marine Brigade (Marine Forces, Tsingtao from June 1946).",
+   "src": [
+    "bk:rottman-usmc:139",
+    "bk:rottman-usmc:155"
+   ]
+  }
+ ],
+ "open": [
+  "Mars Task Force (5332nd), 475th Infantry, 124th Cavalry and the Ledo Road engineer units are not named in any cached page or book; the three units are stubs with no rows.",
+  "Merrill's Marauders Feb-Apr 1944 (Walawbum, Shaduzup, Inkangahtawng) and the NCAC start date are not in the cache; only the April-August 1944 Myitkyina operation is.",
+  "Myitkyina end: en:Siege of Myitkyina says 3 Aug 1944 (Mizukami's order); the Japanese-language-derived battle file says the town fell 3 to 7 August.",
+  "AVG: Dunnigan p.228 says activated 18 Dec 1941 and calls it the 14th AF; Peattie p.300 says created 1 Aug 1941, absorbed 4 Jul 1942 as the 23rd Pursuit Group / China Air Task Force of the 10th AF, and became the 14th AF in March 1943. Peattie's version is used; exact 1943 day not cached.",
+  "Peattie p.437 names the Marianas force the 'Twenty-first Bombardment Group'; probably XXI Bomber Command of the 20th AF.",
+  "Rottman p.556 reverses the Third and Fifth Fleet commanders in May 1944 (Third = Spruance); every other page has Fifth = Spruance, Third = Halsey. The Fifth-to-Third Fleet handover date at Okinawa is not in the cache (27 May supplied by us).",
+  "4th Marines landing: 29 Aug (Rottman p.155) vs 30 Aug (pp.139, 377-378). VAC ended Kyushu duty 31 Dec 1945 (p.111) vs 7 Jan 1946 (p.378); 2nd Marine Division left 15 Jul 1946 (p.132) vs 7 Jul 1946 (p.378).",
+  "Occupation of Japan: only fragments are cached. No date or place for the Sixth Army and Eighth Army landings or headquarters (only Eighth Army command of TF A and VAC's relief, Sixth Army inactivated at Kyoto 26 Jan 1946). XI Corps, 1st Cavalry Division, 11th Airborne and 32d Division have a single date each; the 27th/7th/other Army divisions are not covered.",
+  "North China: III Amphibious Corps and 1st Marine Division start 30 Sep 1945 is the division's departure date from Okinawa; no cached page gives the landing day at Taku or Tientsin. 6th Marine Division landing at Tsingtao/Chefoo 11 Oct is sure.",
+  "Fleet coverage is thin: no cached page for TF 14/TF 16 (Wake relief, Doolittle raid), Pacific Fleet forward headquarters, the move of the Asiatic Fleet from Manila to Java dates, or Seventh Fleet HQ at Hollandia. Asiatic Fleet rows are approximate.",
+  "10th AF activation and its Assam bases, 14th AF HQ (Kunming/Chongqing) and the dates when XX Bomber Command left Chengdu are not given; those rows are regional approximations.",
+  "Fifth/Thirteenth/Seventh AF rows are drawn from battle pages and are not a complete base history (no Port Moresby, Dobodura, Nadzab, Tacloban, Clark rows)."
+ ]
+}

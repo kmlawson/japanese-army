@@ -1,0 +1,106 @@
+{
+ "id": "x-aoba",
+ "name": "Aoba Detachment",
+ "ja": "青葉支隊",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "Sendai (4th Infantry)",
+ "raised": "1942-05",
+ "ended": "1942-10",
+ "fate": "merged",
+ "fateNote": "Rejoined the 2nd Division on Guadalcanal in 1942 (August or October)",
+ "tag": "Sendai's regiment, first of its division on Guadalcanal",
+ "stays": [
+  {
+   "from": "1942-05",
+   "th": "PHI",
+   "army": "a17",
+   "place": "Davao, Mindanao",
+   "note": "Split from the 2nd Division and assigned to the new 17th Army; [[en:Guadalcanal campaign]] places the regiment in the Philippines in August 1942."
+  },
+  {
+   "from": "1942-07",
+   "th": "PHI",
+   "army": "a14",
+   "place": "Davao, Mindanao",
+   "note": "Under 14th Army in July [[bk:rottman-south:52]]. The place is inferred."
+  },
+  {
+   "from": "1942-08-15",
+   "th": "PHI",
+   "army": "a17",
+   "place": "Davao, Mindanao",
+   "note": "Back under 17th Army on 15 August [[bk:rottman-south:52]]. The place is inferred. Hayashi says Imperial Headquarters ordered the Ichiki and Aoba detachments, the latter then in training under 14th Army, to join 17th Army on 10 August [[bk:hayashi-kogun:58]]."
+  },
+  {
+   "from": "1942-08-29",
+   "th": "NGS",
+   "army": "a17",
+   "place": "Guadalcanal",
+   "note": "Landed in stages by destroyer from 29 August to 4 September, ahead of the 2nd Division [[en:Guadalcanal campaign]]."
+  }
+ ],
+ "regiments": [
+  "4th Infantry (Sendai)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Nasu Yumio",
+   "ja": "那須弓雄",
+   "from": "1942-05"
+  }
+ ],
+ "strengthNote": "The 4th Infantry lost about 700 men on the Matanikau in early October.",
+ "summary": "The 4th Infantry was separated from the 2nd Division after Java and held for the 17th Army's offensives. Its 2nd Battalion took part in the Edson's Ridge attack. The rest was caught in the Matanikau fighting just as the parent division arrived.",
+ "story": [
+  {
+   "date": "1942-05-18",
+   "title": "For the 17th Army",
+   "text": "The detachment was named in the order of battle for the planned drive on New Caledonia, Fiji and Samoa."
+  },
+  {
+   "date": "1942-09-13",
+   "title": "Edson's Ridge",
+   "text": "Its 2nd Battalion fought in Kawaguchi's main body. The EN Kawaguchi Detachment page says a company of it put 50 to 60 men at the edge of the airstrip [[en:Kawaguchi Detachment]]; the Edson's Ridge page gives that feat to companies of the 124th Infantry instead [[en:Battle of Edson's Ridge]]."
+  },
+  {
+   "date": "1942-10-09",
+   "title": "Trapped on the Matanikau",
+   "text": "American Marines pinned part of the regiment against the river. It lost about 700 men."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d2",
+  "date": "1942-05"
+ },
+ "mergeTo": {
+  "unit": "d2",
+  "date": "1942-10"
+ },
+ "sources": [
+  "en:South Seas Detachment",
+  "en:2nd Division (Imperial Japanese Army)",
+  "en:Battle of Edson's Ridge",
+  "en:Kawaguchi Detachment",
+  "ja:歩兵第4連隊",
+  "en:Guadalcanal campaign",
+  "ja:ポートモレスビー作戦",
+  "bk:rottman-south:52",
+  "bk:hayashi-kogun:58",
+  "bk:hayashi-kogun:59",
+  "bk:rottman-usmc:281"
+ ],
+ "uncertain": [
+  "EN's 2nd Division page implies the split came in August 1942, but the detachment is already in the 17th Army's May order of battle. The month of arrival in the Philippines is inferred.",
+  "The cache has it in the Philippines when Guadalcanal was invaded; a stop at Rabaul is not documented.",
+  "The two EN pages disagree on who reached the airstrip (Fighter One) at Edson's Ridge: a company of the 4th Infantry's 2nd Battalion [[en:Kawaguchi Detachment]], or two companies of Tamura's and one of Watanabe's battalions (2nd and 3rd Battalions, 124th Infantry) [[en:Battle of Edson's Ridge]]. Neither is confirmed here, so the story reports both.",
+  "Rottman dates the battalion's return to the 2nd Division to 29 August 1942 [[bk:rottman-south:52]]; the date of October used elsewhere on this page is when the division itself arrived on Guadalcanal.",
+  "The Davao location rests on 17th Army headquarters being at Davao in July 1942 [[ja:ポートモレスビー作戦]] and on the 4th Infantry being in the Philippines [[en:Guadalcanal campaign]]; no source states where the detachment itself was.",
+  "17th Army and 14th Army: Rottman has the detachment under 17th Army, then 14th Army in July, back to 17th Army on 15 August, and reincorporated into the 2nd Division on 29 August [[bk:rottman-south:52]]. The Guadalcanal stay starts on 29 August, the first of the landing dates (29 August to 4 September) in EN [[en:Guadalcanal campaign]]; the July and August stays keep Davao, which is inferred.",
+  "Hayashi dates the order placing the Aoba Detachment under 17th Army to 10 August 1942 and says it was then training under 14th Army [[bk:hayashi-kogun:58]], which agrees with Rottman's August dates and not with the May assignment in the stay above.",
+  "How much of the 4th Infantry landed with Kawaguchi: Hayashi says the Kawaguchi Force's landing by 4 September included the Aoba Detachment's three infantry battalions from the 2nd Division [[bk:hayashi-kogun:59]]; Rottman lists only the 2nd Battalion, 4th Infantry in the Kawaguchi order of battle [[bk:rottman-usmc:281]], and the EN pages used for the story speak of its 2nd Battalion. The story follows the 2nd Battalion; Hayashi's three battalions are a contradictory reading."
+ ]
+}

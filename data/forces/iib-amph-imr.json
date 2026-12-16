@@ -1,0 +1,1782 @@
+{
+ "group": "Independent infantry brigades, amphibious brigades and independent mixed regiments",
+ "forces": [
+  {
+   "id": "f-iib1",
+   "name": "1st Independent Infantry Brigade",
+   "ja": "独立歩兵第1旅団",
+   "sh": "1IB",
+   "kind": "iib",
+   "army": "a12",
+   "rows": [
+    [
+     "1943-12-10",
+     "Henan (12th Army area)",
+     114.31,
+     34.8,
+     "Raised from divisional infantry and men from Japan; established 1944-02-01"
+    ],
+    [
+     "1945-03",
+     "Shandong (43rd Army)",
+     117.8,
+     36.3,
+     "Under the new 43rd Army at the end of the war"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 191-194. Ness puts it with the 12th Army; the end-of-war order of battle puts it under the 43rd Army in Shandong.",
+   "src": [
+    "bk:ness-1:222",
+    "bk:ness-1:223",
+    "ja:第43軍 (日本軍)",
+    "ja:北支那方面軍"
+   ],
+   "uncertain": [
+    "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
+    "Ness says 12th Army (bk:ness-1:222); JA lists it under the 43rd Army (formed 1945-03-10) at the end [[ja:第43軍 (日本軍)]]. Date of the move is unknown, 1945-03 is the army's formation date."
+   ]
+  },
+  {
+   "id": "f-iib2",
+   "name": "2nd Independent Infantry Brigade",
+   "ja": "独立歩兵第2旅団",
+   "sh": "2IB",
+   "kind": "iib",
+   "army": "nca",
+   "rows": [
+    [
+     "1943-12-10",
+     "Beijing (North China Area Army)",
+     116.4,
+     39.9,
+     "Raised for the North China Area Army; established 1944-02-01"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 195-198. Held directly by the North China Area Army to the end.",
+   "src": [
+    "bk:ness-1:222",
+    "bk:ness-1:223",
+    "ja:北支那方面軍"
+   ],
+   "uncertain": [
+    "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
+    "Beijing is the area army headquarters, used as an estimate; the brigade's real station is not given."
+   ]
+  },
+  {
+   "id": "f-iib3",
+   "name": "3rd Independent Infantry Brigade",
+   "ja": "独立歩兵第3旅団",
+   "sh": "3IB",
+   "kind": "iib",
+   "army": "a1",
+   "rows": [
+    [
+     "1943-12-10",
+     "Taiyuan, Shanxi (1st Army)",
+     112.55,
+     37.87,
+     "Raised for the 1st Army; established 1944-02-01"
+    ],
+    [
+     "1944-07-10",
+     "Linfen, Shanxi",
+     111.52,
+     36.08,
+     "Returned men formed the base of the new 114th Division"
+    ]
+   ],
+   "end": "1944-07-10",
+   "fate": "converted",
+   "into": "d114b",
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 199-202. Its battalions 199-202 became the 83rd Brigade of the 114th Division (second) at Linfen.",
+   "src": [
+    "bk:ness-1:222",
+    "bk:ness-1:223",
+    "ja:第114師団 (日本軍)",
+    "bk:ness-1:166"
+   ],
+   "uncertain": [
+    "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
+    "Taiyuan is the 1st Army headquarters, used as an estimate for the brigade's station before July 1944."
+   ]
+  },
+  {
+   "id": "f-iib4",
+   "name": "4th Independent Infantry Brigade",
+   "ja": "独立歩兵第4旅団",
+   "sh": "4IB",
+   "kind": "iib",
+   "army": "a12",
+   "rows": [
+    [
+     "1943-12-10",
+     "Henan (12th Army area)",
+     114.31,
+     34.8,
+     "Raised for the 12th Army; established 1944-02-01"
+    ],
+    [
+     "1944-07-10",
+     "Xinxiang, Henan",
+     113.9,
+     35.3,
+     "Battalions 203-206 became the 87th Brigade of the 117th Division"
+    ]
+   ],
+   "end": "1944-07-10",
+   "fate": "converted",
+   "into": "d117",
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 203-206. Its battalions 203-206 formed the 87th Brigade of the 117th Division (see uncertain).",
+   "src": [
+    "bk:ness-1:222",
+    "bk:ness-1:223",
+    "ja:第117師団 (日本軍)",
+    "bk:ness-1:167"
+   ],
+   "uncertain": [
+    "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
+    "JA says the 117th Division was built on the 14th Independent Infantry Brigade at Xinxiang, but the 87th Brigade held battalions 203-206, which Ness lists as the 4th brigade's. The 14th is still listed under the 1st Army at the surrender [[ja:支那派遣軍]]. Treated here as 4th converted; unresolved. See data/notes 03-ness1-divisions-b.md."
+   ]
+  },
+  {
+   "id": "f-iib5",
+   "name": "5th Independent Infantry Brigade",
+   "ja": "独立歩兵第5旅団",
+   "sh": "5IB",
+   "kind": "iib",
+   "army": "a11",
+   "rows": [
+    [
+     "1943-12-10",
+     "Wuhan (11th Army)",
+     114.28,
+     30.6,
+     "Raised for the 11th Army; established 1944-02-01"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 207-210. Under the 6th Area Army at the end of the war.",
+   "src": [
+    "bk:ness-1:222",
+    "bk:ness-1:223",
+    "ja:支那派遣軍",
+    "ja:第6方面軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
+    "Wuhan is the 11th Army/6th Area Army base, used as an estimate."
+   ]
+  },
+  {
+   "id": "f-iib6",
+   "name": "6th Independent Infantry Brigade",
+   "ja": "独立歩兵第6旅団",
+   "sh": "6IB",
+   "kind": "iib",
+   "army": "a13",
+   "rows": [
+    [
+     "1943-12-10",
+     "Shanghai area (13th Army)",
+     121.47,
+     31.23,
+     "Raised for the 13th Army; established 1944-02-01"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 211-214. Under the 13th Army at the end of the war.",
+   "src": [
+    "bk:ness-1:222",
+    "bk:ness-1:223",
+    "ja:第13軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
+    "Shanghai is the 13th Army area, used as an estimate."
+   ]
+  },
+  {
+   "id": "f-iib7",
+   "name": "7th Independent Infantry Brigade",
+   "ja": "独立歩兵第7旅団",
+   "sh": "7IB",
+   "kind": "iib",
+   "army": "a11",
+   "rows": [
+    [
+     "1943-12-10",
+     "Wuhan (11th Army)",
+     114.28,
+     30.6,
+     "Raised for the 11th Army; established 1944-02-01"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 215-218. Under the 6th Area Army at the end of the war.",
+   "src": [
+    "bk:ness-1:222",
+    "bk:ness-1:223",
+    "ja:支那派遣軍",
+    "ja:第6方面軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
+    "Wuhan is used as an estimate for the 11th Army area."
+   ]
+  },
+  {
+   "id": "f-iib8",
+   "name": "8th Independent Infantry Brigade",
+   "ja": "独立歩兵第8旅団",
+   "sh": "8IB",
+   "kind": "iib",
+   "army": "a23",
+   "rows": [
+    [
+     "1943-12-10",
+     "Guangzhou (23rd Army)",
+     113.26,
+     23.13,
+     "Raised for the 23rd Army; established 1944-02-01"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 219-222. Under the 23rd Army in Guangdong to the end.",
+   "src": [
+    "bk:ness-1:222",
+    "bk:ness-1:223",
+    "ja:第23軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
+    "Guangzhou is the 23rd Army headquarters, used as an estimate."
+   ]
+  },
+  {
+   "id": "f-iib9",
+   "name": "9th Independent Infantry Brigade",
+   "ja": "独立歩兵第9旅団",
+   "sh": "9IB",
+   "kind": "iib",
+   "army": "a12",
+   "rows": [
+    [
+     "1943-12-10",
+     "Henan (12th Army area)",
+     114.31,
+     34.8,
+     "Raised for the 12th Army; established 1944-02-01"
+    ],
+    [
+     "1944-05-19",
+     "Luoyang",
+     112.45,
+     34.62,
+     "With the 63rd Division, attacked Luoyang in Operation Ichigo"
+    ],
+    [
+     "1944-07-10",
+     "Datong, Shanxi",
+     113.3,
+     40.08,
+     "Became the base of the new 118th Division under the Mongolia Garrison Army"
+    ]
+   ],
+   "end": "1944-07-10",
+   "fate": "converted",
+   "into": "f-d118",
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 223-226. Its battalions 223-226 became the 89th Brigade of the 118th Division at Datong.",
+   "src": [
+    "bk:ness-1:222",
+    "bk:ness-1:223",
+    "ja:第118師団 (日本軍)",
+    "ja:大陸打通作戦",
+    "bk:ness-1:166"
+   ],
+   "uncertain": [
+    "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
+    "The 118th Division is not a unit file; id f-d118 is assumed to be the late-divisions force id."
+   ]
+  },
+  {
+   "id": "f-iib10",
+   "name": "10th Independent Infantry Brigade",
+   "ja": "独立歩兵第10旅団",
+   "sh": "10IB",
+   "kind": "iib",
+   "army": "a1",
+   "rows": [
+    [
+     "1943-12-10",
+     "Shanxi (1st Army)",
+     112.55,
+     37.87,
+     "Raised for the 1st Army; established 1944-02-01"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 227-230. Under the 1st Army in Shanxi to the end.",
+   "src": [
+    "bk:ness-1:222",
+    "bk:ness-1:223",
+    "ja:第1軍 (日本軍)",
+    "ja:北支那方面軍"
+   ],
+   "uncertain": [
+    "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
+    "Taiyuan used as an estimate for the 1st Army area."
+   ]
+  },
+  {
+   "id": "f-iib11",
+   "name": "11th Independent Infantry Brigade",
+   "ja": "独立歩兵第11旅団",
+   "sh": "11IB",
+   "kind": "iib",
+   "army": "a11",
+   "rows": [
+    [
+     "1944-03",
+     "Wuhan area",
+     114.28,
+     30.6,
+     "Raised in China, no station given"
+    ],
+    [
+     "1944-05-09",
+     "Queshan, Henan",
+     114.02,
+     32.8,
+     "Pushed north from the Wuhan side to link with the 27th Division, opening the Beijing-Hankou railway (Miyashita unit)"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 231-234. Under the 6th Area Army at the end of the war.",
+   "src": [
+    "bk:ness-1:222",
+    "bk:ness-1:223",
+    "ja:第27師団 (日本軍)",
+    "ja:第6方面軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
+    "Ness gives only 'China', date 1944-03; Wuhan is inferred from the May 1944 link-up at Queshan [[ja:第27師団 (日本軍)]] and the 6th Area Army listing."
+   ]
+  },
+  {
+   "id": "f-iib12",
+   "name": "12th Independent Infantry Brigade",
+   "ja": "独立歩兵第12旅団",
+   "sh": "12IB",
+   "kind": "iib",
+   "army": "aa6",
+   "rows": [
+    [
+     "1943-12",
+     "Wuhan area",
+     114.28,
+     30.6,
+     "Raised in China, no station given"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 235-238. Under the 6th Area Army at the end of the war.",
+   "src": [
+    "bk:ness-1:222",
+    "bk:ness-1:223",
+    "ja:第6方面軍 (日本軍)",
+    "ja:支那派遣軍"
+   ],
+   "uncertain": [
+    "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
+    "Wuhan used as an estimate for the 6th Area Army area."
+   ]
+  },
+  {
+   "id": "f-iib13",
+   "name": "13th Independent Infantry Brigade",
+   "ja": "独立歩兵第13旅団",
+   "sh": "13IB",
+   "kind": "iib",
+   "army": "a23",
+   "rows": [
+    [
+     "1943-12",
+     "Guangzhou (23rd Army)",
+     113.26,
+     23.13,
+     "Raised in China, no station given"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 239-242. Listed under the 23rd Army at the end of the war.",
+   "src": [
+    "bk:ness-1:222",
+    "bk:ness-1:223",
+    "ja:第23軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
+    "Ness gives only 'China'; the 23rd Army placing and Guangzhou are from the end-of-war order of battle, so earlier stations are unknown."
+   ]
+  },
+  {
+   "id": "f-iib14",
+   "name": "14th Independent Infantry Brigade",
+   "ja": "独立歩兵第14旅団",
+   "sh": "14IB",
+   "kind": "iib",
+   "army": "a1",
+   "rows": [
+    [
+     "1944-03",
+     "Xinxiang, Henan",
+     113.9,
+     35.3,
+     "Raised in China; JA says the 117th Division was built on it at Xinxiang"
+    ],
+    [
+     "~1945-08",
+     "Shanxi (1st Army)",
+     112.55,
+     37.87,
+     "Listed under the 1st Army at the surrender"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 243-246. Listed under the 1st Army at the end of the war.",
+   "src": [
+    "bk:ness-1:222",
+    "bk:ness-1:223",
+    "ja:第117師団 (日本軍)",
+    "ja:北支那方面軍",
+    "ja:第1軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
+    "JA says it was the base of the 117th Division yet still lists it under the 1st Army in August 1945; see the 4th brigade. Date of the move to Shanxi is unknown."
+   ]
+  },
+  {
+   "id": "f-amph2",
+   "name": "2nd Amphibious Brigade",
+   "ja": "海上機動第2旅団",
+   "sh": "2AB",
+   "kind": "amph",
+   "army": "a2",
+   "rows": [
+    [
+     "~1944-03",
+     "Gongzhuling, Manchuria",
+     124.82,
+     43.5,
+     "Raised from the 29th Infantry Group HQ and part of the 5th Independent Garrison Unit"
+    ],
+    [
+     "1944-05",
+     "Zamboanga, Mindanao",
+     122.08,
+     6.91,
+     "Transport Aobayama Maru torpedoed; brigade landed in an emergency and lost its tanks and most ammunition"
+    ],
+    [
+     "~1944-06",
+     "Sorong, New Guinea",
+     131.25,
+     -0.87,
+     "Three Biak relief landings cancelled; moved to the Vogelkop"
+    ],
+    [
+     "~1944-07",
+     "Salawati Island, off Sorong",
+     130.9,
+     -1.05,
+     "Moved to the nearby island and held it to the end"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [
+    [
+     "~1944-07",
+     "1945-08",
+     "Isolated at Salawati; hunger and disease"
+    ]
+   ],
+   "note": "Amphibious brigade of about 5,500 men meant for counter-landings; never made one. Isolated in western New Guinea, many died of disease and hunger.",
+   "src": [
+    "bk:ness-1:224",
+    "bk:ness-1:225",
+    "ja:海上機動旅団",
+    "bk:dunnigan-encyc",
+    "bk:rottman-usmc:317"
+   ],
+   "uncertain": [
+    "Ness: formed from the 29th Infantry Group HQ and the 70th and 150th LoC Garrison Units, assigned to Southern Army 1944-04-11; JA: 29th Infantry Group HQ plus part of the 5th Independent Garrison Unit [[ja:海上機動旅団]]. Order was 1943-11-16; formation month estimated. The HQ is shown; a detachment of about 180 stayed at Zamboanga and was wiped out in March 1945. Dates of the Sorong and Salawati moves are estimated. The 1st Amphibious Brigade is already a unit (x-amph1).",
+    "JA names the 2nd Army as the final superior; Ness says only that the brigade was assigned to Southern Army on 11 April 1944. Ness says it finished the war at Sorong, JA says Salawati; this page shows Sorong then Salawati. [[ja:海上機動旅団]][[bk:ness-1:225]]",
+    "Dunnigan gives a generic amphibious brigade as 3,200 men in three battalions of 1,035 (entry Japanese Army, Notable Separate Brigades and Groups in [[bk:dunnigan-encyc]]); Rottman gives the 1st Amphibious Brigade at Eniwetok as 2,586 men with three mobile battalions and brigade companies [[bk:rottman-usmc:317]]. The 5,500 figure above is Ness's and counts attached units; the sources do not agree on what an amphibious brigade held."
+   ]
+  },
+  {
+   "id": "f-amph3",
+   "name": "3rd Amphibious Brigade",
+   "ja": "海上機動第3旅団",
+   "sh": "3AB",
+   "kind": "amph",
+   "army": "aa5",
+   "rows": [
+    [
+     "1944-03-26",
+     "Shumshu, North Kurils",
+     156.3,
+     50.7,
+     "Formed from the 2nd Infantry Unit of the 1st Kuriles Garrison Unit; battalions spread across the north Kurils"
+    ],
+    [
+     "~1945-04",
+     "Aomori",
+     140.74,
+     40.82,
+     "Moved from the Kurils toward Hokkaido and Honshu; first echelon sunk off Hokkaido on 19 April, rebuilt at Aomori"
+    ],
+    [
+     "1945-05-23",
+     "Kagoshima, Satsuma Peninsula",
+     130.56,
+     31.6,
+     "Reorganized into the 125th Independent Mixed Brigade"
+    ]
+   ],
+   "end": "1945-05-23",
+   "fate": "converted",
+   "into": "f-imb125",
+   "note": "Kurils amphibious brigade moved to Kyushu for the homeland defense and renamed the 125th IMB.",
+   "src": [
+    "bk:ness-1:225",
+    "bk:ness-1:220",
+    "ja:海上機動旅団",
+    "bk:rottman-usmc:379"
+   ],
+   "uncertain": [
+    "Ness says raised May 1944; JA says completed 1944-03-26 at Shumshu. Ness has it sent to Kyushu on 1 May 1945; JA has the HQ ship sunk 1945-04-19 and the rebuild at Aomori before Kagoshima. Aomori date and the f-imb125 id are assumed.",
+    "Rottman lists the 125th IMB on the Satsuma Peninsula under the 40th Army [[bk:rottman-usmc:379]], consistent with the successor id."
+   ]
+  },
+  {
+   "id": "f-amph4",
+   "name": "4th Amphibious Brigade",
+   "ja": "海上機動第4旅団",
+   "sh": "4AB",
+   "kind": "amph",
+   "army": "a27",
+   "rows": [
+    [
+     "1944-03-10",
+     "Asahikawa, Hokkaido",
+     142.37,
+     43.77,
+     "Formed around the 7th Infantry Group HQ with battalions from the 7th Division"
+    ],
+    [
+     "~1944-04",
+     "Etorofu, South Kurils",
+     147.9,
+     45.0,
+     "Moved to Etorofu under the 27th Army"
+    ],
+    [
+     "~1945-05",
+     "Saitama prefecture, near Tokyo",
+     139.4,
+     36.0,
+     "Moved to Honshu and attached to the 1st Tank Division (36th Army)"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Kurils amphibious brigade that ended the war as a part of the Tokyo-area armored force.",
+   "src": [
+    "bk:ness-1:225",
+    "ja:海上機動旅団"
+   ],
+   "uncertain": [
+    "Ness says raised May 1944 and sent to Tokyo in April 1945; JA says completed 1944-03-10 at Asahikawa and moved to Saitama in May-June 1945. Etorofu arrival month and the Saitama point are estimated."
+   ]
+  },
+  {
+   "id": "f-imr1",
+   "name": "1st Independent Mixed Regiment",
+   "ja": "独立混成第1連隊",
+   "sh": "1IMR",
+   "kind": "imr",
+   "army": "aa8",
+   "rows": [
+    [
+     "1943-09",
+     "Japan (raising place not given)",
+     139.75,
+     35.68,
+     "Ordered raised for the Chichijima fortress"
+    ],
+    [
+     "1943-12",
+     "Kavieng, New Ireland",
+     150.8,
+     -2.57,
+     "Sent to New Ireland instead; 2nd Battalion went on to the Admiralties"
+    ]
+   ],
+   "end": "1944-06",
+   "fate": "merged",
+   "into": "f-imb40",
+   "note": "Regiment first meant for the Bonins but sent to New Ireland; remnants went into the 40th IMB.",
+   "src": [
+    "bk:ness-1:226",
+    "ja:硫黄島の戦い"
+   ],
+   "uncertain": [
+    "Tokyo is a placeholder for the unknown raising place. 2nd Battalion destroyed in the Admiralties (Feb-Mar 1944) [[bk:ness-1:226]]. 40th IMB formed 1944-06-26 [[bk:ness-1:202]]; the id f-imb40 is assumed."
+   ]
+  },
+  {
+   "id": "f-imr2",
+   "name": "2nd Independent Mixed Regiment",
+   "ja": "独立混成第2連隊",
+   "sh": "2IMR",
+   "kind": "imr",
+   "army": "a13",
+   "rows": [
+    [
+     "1941-09",
+     "China (13th Army)",
+     121.47,
+     31.23,
+     "Sent to China under the 13th Army"
+    ]
+   ],
+   "end": "1943-06",
+   "fate": "dissolved",
+   "into": null,
+   "note": "Early independent mixed regiment on garrison duty in China.",
+   "src": [
+    "bk:ness-1:225"
+   ],
+   "uncertain": [
+    "Station within the 13th Army area is not given; Shanghai is the army HQ, used as an estimate. 'Demobilized mid-1943', month estimated. English page for the 32nd Army lists a '2nd IMR' inside the 44th IMB on Okinawa, probably the 2nd Infantry Unit renamed; not treated here."
+   ]
+  },
+  {
+   "id": "f-imr4",
+   "name": "4th Independent Mixed Regiment",
+   "ja": "独立混成第4連隊",
+   "sh": "4IMR",
+   "kind": "imr",
+   "army": "a25",
+   "rows": [
+    [
+     "1941-09",
+     "French Indochina",
+     106.67,
+     10.78,
+     "Assigned to the 25th Army for the Indochina occupation"
+    ],
+    [
+     "1942-04",
+     "Borneo",
+     114.0,
+     1.0,
+     "Moved to Borneo less 3rd Battalion, cavalry and artillery; garrison duty"
+    ]
+   ],
+   "end": "1942-07",
+   "fate": "converted",
+   "into": null,
+   "note": "Mixed regiment used for the occupation of French Indochina and then Borneo; split into two garrison battalions.",
+   "src": [
+    "bk:ness-1:225",
+    "bk:ness-1:226"
+   ],
+   "uncertain": [
+    "Saigon is used as an estimate for Indochina and the Borneo point is only the island centre; neither station is named. It became the 40th and 41st Independent Garrison Infantry Battalions in July 1942; but p.242 credits the 5th IMR with those two battalions in Borneo, an inconsistency in Ness [[bk:ness-1:242]]."
+   ]
+  },
+  {
+   "id": "f-imr5",
+   "name": "5th Independent Mixed Regiment",
+   "ja": "独立混成第5連隊",
+   "sh": "5IMR",
+   "kind": "imr",
+   "army": "a31",
+   "rows": [
+    [
+     "1943-09",
+     "Japan (raising place not given)",
+     139.75,
+     35.68,
+     "Ordered raised, no cavalry, full artillery battalion"
+    ],
+    [
+     "1944-01",
+     "Wake Island",
+     166.63,
+     19.29,
+     "One battalion joined the 3rd South Seas Garrison Unit at Wake; others went to Ponape and Marcus"
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "merged",
+   "into": "f-imr13",
+   "weak": [
+    [
+     "1944-01",
+     "1944-05",
+     "Battalions on three islands; HQ station not known"
+    ]
+   ],
+   "note": "Mixed regiment whose three battalions were scattered to Wake, Ponape and Marcus.",
+   "src": [
+    "bk:ness-1:226",
+    "ja:歩兵第170連隊"
+   ],
+   "uncertain": [
+    "Ness dates it both Sept 1943 and 'late 1942' for the Central Pacific. JA shows the 1st Battalion (940 men) at Wake from 1 January 1944. The HQ place is not given: Wake is used because the sources name it. Disbanded May 1944 with the 31st Army reorganization; Wake part joined the 13th IMR, Marcus part the 12th."
+   ]
+  },
+  {
+   "id": "f-imr8",
+   "name": "8th Independent Mixed Regiment",
+   "ja": "独立混成第8連隊",
+   "sh": "8IMR",
+   "kind": "imr",
+   "army": "a27",
+   "rows": [
+    [
+     "1944-05-10",
+     "Otaru, Hokkaido",
+     141.0,
+     43.19,
+     "Formed from the 3rd Kuriles Garrison Unit HQ and battalions of the 35th and 140th Infantry"
+    ],
+    [
+     "~1944-06",
+     "Kunashir, South Kurils",
+     145.8,
+     43.9,
+     "Moved to the south Kurils as a command for resident troops"
+    ]
+   ],
+   "end": "1944-08",
+   "fate": "converted",
+   "into": "f-imb69",
+   "note": "Short-lived headquarters for troops in the south Kurils; became the 69th IMB.",
+   "src": [
+    "bk:ness-1:226",
+    "ja:第89師団 (日本軍)"
+   ],
+   "uncertain": [
+    "Otaru date is from JA; Kunashir point and date are estimated from the sources saying 'Kunashir and others'. f-imb69 id assumed."
+   ]
+  },
+  {
+   "id": "f-imr9",
+   "name": "9th Independent Mixed Regiment",
+   "ja": "独立混成第9連隊",
+   "sh": "9IMR",
+   "kind": "imr",
+   "army": "a31",
+   "rows": [
+    [
+     "1944-02",
+     "Hunchun, Manchuria",
+     130.36,
+     42.86,
+     "Pagan detachment (5th Expeditionary Unit) formed from the 71st Division"
+    ],
+    [
+     "1944-03-20",
+     "Pagan",
+     145.76,
+     18.13,
+     "Landed on Pagan"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [
+    [
+     "1944-07",
+     "1945-08",
+     "Cut off by blockade; hunger"
+    ]
+   ],
+   "note": "Pagan garrison regiment; never invaded, starved by blockade.",
+   "src": [
+    "bk:ness-1:227",
+    "ja:第71師団 (日本軍)",
+    "en:71st Division (Imperial Japanese Army)",
+    "bk:rottman-usmc:327"
+   ],
+   "uncertain": [
+    "Became the 9th IMR in May-June 1944 (Ness May; JA June). Returned to Japan in October 1945 per JA.",
+    "Rottman writes \"9th Independent Mixed Brigade\" for the Pagan force [[bk:rottman-usmc:327]]; the regiment title above follows Ness. See the 5th Expeditionary Unit."
+   ]
+  },
+  {
+   "id": "f-imr10",
+   "name": "10th Independent Mixed Regiment",
+   "ja": "独立混成第10連隊",
+   "sh": "10IMR",
+   "kind": "imr",
+   "army": "a31",
+   "rows": [
+    [
+     "1944-02",
+     "Pusan, Korea",
+     129.04,
+     35.1,
+     "Detachment from the 1st and 11th Divisions embarked (6th Expeditionary Unit)"
+    ],
+    [
+     "1944-03-20",
+     "Guam",
+     144.78,
+     13.45,
+     "Landed on Guam"
+    ]
+   ],
+   "end": "1944-08",
+   "fate": "destroyed",
+   "into": null,
+   "note": "Guam regiment of Manchurian-division men; wiped out in the Guam fighting.",
+   "src": [
+    "bk:ness-1:227",
+    "bk:ness-1:239",
+    "ja:グアムの戦い (1944年)",
+    "ja:第11師団 (日本軍)",
+    "bk:rottman-usmc:342"
+   ],
+   "uncertain": [
+    "Became the 10th IMR in May-June 1944. Organized resistance ended about 10 August 1944; JA lists a remnant at Rota at the end of the war [[ja:第31軍 (日本軍)]]. About 1,668 men at the battle per JA.",
+    "Rottman lists the 10th IMR on Guam with its 1st Battalion on Rota, formerly from the 6th Expeditionary Unit, and notes it had a battalion-size artillery unit [[bk:rottman-usmc:342]]. Rottman counts about 18,500 Japanese dead by the end of August 1945 for all of Guam [[bk:rottman-usmc:342]]."
+   ]
+  },
+  {
+   "id": "f-imr11",
+   "name": "11th Independent Mixed Regiment",
+   "ja": "独立混成第11連隊",
+   "sh": "11IMR",
+   "kind": "imr",
+   "army": "a31",
+   "rows": [
+    [
+     "~1944-03",
+     "Puluwat (Enderby Island), Carolines",
+     149.2,
+     7.4,
+     "Detachment (3rd Expeditionary Unit) from the 8th Division"
+    ],
+    [
+     "1944-09",
+     "Truk",
+     151.8,
+     7.4,
+     "Main body moved to Truk and built positions to the end"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [
+    [
+     "1944-06",
+     "1945-08",
+     "Supply cut off; starvation and disease at Puluwat and Truk"
+    ]
+   ],
+   "note": "Regiment from the 8th Division stuck in the Carolines, starved by supply cut-off.",
+   "src": [
+    "bk:ness-1:227",
+    "bk:ness-1:239",
+    "ja:第8師団 (日本軍)"
+   ],
+   "uncertain": [
+    "JA 8th Division page says the main body moved to Truk in September 1944, but the 31st Army list gives the final position as Enderby Island [[ja:第31軍 (日本軍)]]. Arrival month on Puluwat estimated."
+   ]
+  },
+  {
+   "id": "f-imr12",
+   "name": "12th Independent Mixed Regiment",
+   "ja": "独立混成第12連隊",
+   "sh": "12IMR",
+   "kind": "imr",
+   "army": "a31",
+   "rows": [
+    [
+     "1944-05",
+     "Marcus Island (Minamitorishima)",
+     153.98,
+     24.29,
+     "Formed from troops on hand; 1st Battalion was the 2nd South Seas Garrison Unit"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Marcus Island garrison regiment.",
+   "src": [
+    "bk:ness-1:227",
+    "bk:ness-1:245",
+    "ja:第109師団 (日本軍)"
+   ],
+   "uncertain": [
+    "Under the 109th Division/Ogasawara Group at the end per JA."
+   ]
+  },
+  {
+   "id": "f-imr13",
+   "name": "13th Independent Mixed Regiment",
+   "ja": "独立混成第13連隊",
+   "sh": "13IMR",
+   "kind": "imr",
+   "army": "a31",
+   "rows": [
+    [
+     "1944-06-03",
+     "Wake Island",
+     166.63,
+     19.29,
+     "Formed from the 3rd South Seas Garrison Unit, a 5th IMR battalion and tanks"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [
+    [
+     "1944-08",
+     "1945-08",
+     "Blockaded; hunger"
+    ]
+   ],
+   "note": "Wake Island garrison regiment with a tank company.",
+   "src": [
+    "bk:ness-1:227",
+    "ja:歩兵第170連隊"
+   ],
+   "uncertain": [
+    "Ness dates it May 1944; JA 3 June 1944. Cut off from supply, many died of hunger."
+   ]
+  },
+  {
+   "id": "f-imr14",
+   "name": "14th Independent Mixed Regiment",
+   "ja": "独立混成第14連隊",
+   "sh": "14IMR",
+   "kind": "imr",
+   "army": "a17",
+   "rows": [
+    [
+     "1944-05",
+     "Bougainville",
+     155.3,
+     -6.2,
+     "Formed from troops on hand; two battalions and two tank companies"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Two-battalion regiment with two tank companies on Bougainville.",
+   "src": [
+    "bk:ness-1:227"
+   ],
+   "uncertain": [
+    "Outside the 31st Army chain; the 17th Army is assumed from the island's command. Exact station on Bougainville not given."
+   ]
+  },
+  {
+   "id": "f-imr15",
+   "name": "15th Independent Mixed Regiment",
+   "ja": "独立混成第15連隊",
+   "sh": "15IMR",
+   "kind": "imr",
+   "army": "a32",
+   "rows": [
+    [
+     "1944-06",
+     "Japan (raising place not given)",
+     139.75,
+     35.68,
+     "Raised for the 32nd Army"
+    ],
+    [
+     "1944-07",
+     "Okinawa",
+     127.72,
+     26.22,
+     "Flown to Okinawa to replace the 44th IMB's sea losses; joined by Okinawan militia"
+    ]
+   ],
+   "end": "1945-06",
+   "fate": "destroyed",
+   "into": null,
+   "note": "Okinawa regiment attached to the 44th IMB; fought at Naha and Sugar Loaf.",
+   "src": [
+    "bk:ness-1:229",
+    "bk:ness-1:203",
+    "ja:沖縄戦",
+    "bk:rottman-usmc:374",
+    "bk:hayashi-kogun:140"
+   ],
+   "uncertain": [
+    "Ness gives June 1944 (p.229) and September 1944 (p.203) for the flight; JA says July. Moved posts seven times by December 1944 [[ja:沖縄戦]]. End date of mid-June 1945 is an estimate. Shuri is only a marker for the Naha-Shuri sector.",
+    "Rottman lists the 15th IMR as part of the 44th IMB (4,485 men) on Okinawa with the 2nd Infantry Unit and an engineer unit [[bk:rottman-usmc:374]]; Hayashi names the 44th IMB with the 24th and 62nd Divisions as the core of the 32nd Army after the 9th Division left for Taiwan [[bk:hayashi-kogun:140]]. Pacific War Companion says the 44th IMB combined two unconnected regiments with battalions formed from naval construction units [[bk:pacific-companion]]."
+   ]
+  },
+  {
+   "id": "f-imr16",
+   "name": "16th Independent Mixed Regiment",
+   "ja": "独立混成第16連隊",
+   "sh": "16IMR",
+   "kind": "imr",
+   "army": "aa12",
+   "rows": [
+    [
+     "1944-06",
+     "Japan (raising place not given)",
+     139.75,
+     35.68,
+     "Raised in Japan for the Formosa Army; not sent"
+    ],
+    [
+     "~1944-12",
+     "Hachijojima",
+     139.8,
+     33.1,
+     "Part of the 67th IMB on Hachijojima"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Regiment meant for Taiwan that stayed in the homeland as part of the 67th IMB.",
+   "src": [
+    "bk:ness-1:227",
+    "ja:第12方面軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness says it became part of the 67th IMB; JA's end-of-war order puts the 67th at Hachijojima. The arrival date is estimated; the 67th IMB was not dated. f-imb67 not set because the regiment stays as a unit within it."
+   ]
+  },
+  {
+   "id": "f-imr17",
+   "name": "17th Independent Mixed Regiment",
+   "ja": "独立混成第17連隊",
+   "sh": "17IMR",
+   "kind": "imr",
+   "army": "a31",
+   "rows": [
+    [
+     "1944-06",
+     "Japan (raising place not given)",
+     139.75,
+     35.68,
+     "Raised for the Ogasawara Group"
+    ],
+    [
+     "~1944-07",
+     "Chichijima",
+     142.2,
+     27.08,
+     "Garrisoned Chichijima; 3rd Battalion was on Iwo Jima"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [
+    [
+     "1945-02",
+     "1945-03",
+     "3rd Battalion lost on Iwo Jima; regiment HQ remained at Chichijima"
+    ]
+   ],
+   "note": "Chichijima regiment whose 3rd Battalion was lost on Iwo Jima.",
+   "src": [
+    "bk:ness-1:229",
+    "ja:硫黄島の戦い",
+    "ja:第109師団 (日本軍)",
+    "bk:rottman-usmc:357"
+   ],
+   "uncertain": [
+    "The 3rd Battalion (Fujiwara) fought on Iwo Jima in 1945 and was lost. Arrival month estimated.",
+    "Rottman lists the 17th IMR with its regiment on Chichi Jima and its 3rd Battalion on Iwo Jima within the 109th Division [[bk:rottman-usmc:357]], confirming the split."
+   ]
+  },
+  {
+   "id": "f-imr18",
+   "name": "18th Independent Mixed Regiment",
+   "ja": "独立混成第18連隊",
+   "sh": "18IMR",
+   "kind": "imr",
+   "army": "aa12",
+   "rows": [
+    [
+     "1944-06",
+     "Japan (raising place not given)",
+     139.75,
+     35.68,
+     "Raised for the 14th Army, Philippines; not sent"
+    ],
+    [
+     "~1944-12",
+     "Niijima, Izu Islands",
+     139.27,
+     34.37,
+     "Part of the 66th IMB on Niijima"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Regiment meant for the Philippines that stayed on Niijima as part of the 66th IMB.",
+   "src": [
+    "bk:ness-1:227",
+    "ja:第12方面軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Arrival date at Niijima is estimated."
+   ]
+  },
+  {
+   "id": "f-imr21",
+   "name": "21th Independent Mixed Regiment",
+   "ja": "独立混成第21連隊",
+   "sh": "21IMR",
+   "kind": "imr",
+   "army": "a32",
+   "rows": [
+    [
+     "1944-06",
+     "Japan (raising place not given)",
+     139.75,
+     35.68,
+     "Raised for the 32nd Army"
+    ],
+    [
+     "~1944-10",
+     "Amami Oshima",
+     129.5,
+     28.38,
+     "Part of the 64th IMB on Amami Oshima"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Regiment meant for Okinawa that ended up on Amami as part of the 64th IMB.",
+   "src": [
+    "bk:ness-1:229",
+    "ja:沖縄戦"
+   ],
+   "uncertain": [
+    "Ness lists it for the 32nd Army and also in the 64th IMB (Tokyo Bay area, p.209); JA places the 64th IMB at Amami. Amami placement and date are inferred; unresolved. Army set to a32 because the 64th IMB was a 32nd Army unit until 1945."
+   ]
+  },
+  {
+   "id": "f-imr22",
+   "name": "22th Independent Mixed Regiment",
+   "ja": "独立混成第22連隊",
+   "sh": "22IMR",
+   "kind": "imr",
+   "army": "a32",
+   "rows": [
+    [
+     "1944-07",
+     "Japan (raising place not given)",
+     139.75,
+     35.68,
+     "Raised for the 32nd Army"
+    ],
+    [
+     "~1944-10",
+     "Amami Oshima",
+     129.5,
+     28.38,
+     "Part of the 64th IMB on Amami Oshima"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Regiment meant for Okinawa that ended up on Amami as part of the 64th IMB.",
+   "src": [
+    "bk:ness-1:229",
+    "ja:沖縄戦"
+   ],
+   "uncertain": [
+    "Same conflict as the 21st: Ness gives both the 32nd Army and the 64th IMB (Tokyo Bay area); JA puts the 64th at Amami. Placement estimated."
+   ]
+  },
+  {
+   "id": "f-imr23",
+   "name": "23th Independent Mixed Regiment",
+   "ja": "独立混成第23連隊",
+   "sh": "23IMR",
+   "kind": "imr",
+   "army": "aa16",
+   "rows": [
+    [
+     "1944-07",
+     "Kyushu",
+     130.8,
+     32.6,
+     "Raised for the defense of Kyushu"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Kyushu homeland-defense regiment.",
+   "src": [
+    "bk:ness-1:229"
+   ],
+   "uncertain": [
+    "Town not given; Kyushu used as a region point. Ness gives no later fate."
+   ]
+  },
+  {
+   "id": "f-imr25",
+   "name": "25th Independent Mixed Regiment",
+   "ja": "独立混成第25連隊",
+   "sh": "25IMR",
+   "kind": "imr",
+   "army": "a37",
+   "rows": [
+    [
+     "1944-07",
+     "Japan (raising place not given)",
+     139.75,
+     35.68,
+     "Raised for the Borneo Garrison Army"
+    ],
+    [
+     "~1944-10",
+     "Jesselton, North Borneo",
+     116.07,
+     5.98,
+     "Garrisoned Jesselton"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Regiment of the Borneo Garrison Army, at Jesselton in North Borneo.",
+   "src": [
+    "bk:ness-1:229",
+    "ja:第37軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Arrival date estimated; JA lists Jesselton as the position under the 37th Army."
+   ]
+  },
+  {
+   "id": "f-imr26",
+   "name": "26th Independent Mixed Regiment",
+   "ja": "独立混成第26連隊",
+   "sh": "26IMR",
+   "kind": "imr",
+   "army": "aa14",
+   "rows": [
+    [
+     "~1944-07",
+     "Japan (raising place and date not given)",
+     139.75,
+     35.68,
+     "Raised for Manila",
+     true
+    ],
+    [
+     "~1944-09",
+     "Manila",
+     120.98,
+     14.6,
+     "Arrived for the Manila defense"
+    ],
+    [
+     "1945-03",
+     "Hills east of Manila",
+     121.25,
+     14.65,
+     "Fought under the Shimbu Group; 1st and 3rd Battalions missing by 19 March"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [
+    [
+     "1945-03",
+     "1945-08",
+     "Depleted; 1st and 3rd Battalions gone"
+    ]
+   ],
+   "note": "Regiment in the Manila defense and then the Shimbu Group in the hills east of the city.",
+   "src": [
+    "bk:ness-1:229",
+    "ja:第41軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Arrival at Manila is estimated; 1st and 3rd Battalions were absent from the 1945-03-19 order of battle, so it was badly reduced. Final end state not clear in sources."
+   ]
+  },
+  {
+   "id": "f-imr27",
+   "name": "27th Independent Mixed Regiment",
+   "ja": "独立混成第27連隊",
+   "sh": "27IMR",
+   "kind": "imr",
+   "army": "aa12",
+   "rows": [
+    [
+     "1944-07",
+     "Tokyo Bay area",
+     139.75,
+     35.45,
+     "Raised in Japan; later joined the 65th IMB"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "merged",
+   "into": "f-imb65",
+   "note": "Homeland regiment that became part of the 65th IMB in the Tokyo Bay defense.",
+   "src": [
+    "bk:ness-1:229",
+    "bk:ness-1:209"
+   ],
+   "uncertain": [
+    "The 65th IMB was formed 1945-02-06 [[bk:ness-1:209]]; the id f-imb65 is assumed, and it is not the earlier ib65 unit. Place for 1944 is the 65th's area, estimated."
+   ]
+  },
+  {
+   "id": "f-imr30",
+   "name": "30th Independent Mixed Regiment",
+   "ja": "独立混成第30連隊",
+   "sh": "30IMR",
+   "kind": "imr",
+   "army": "aa10",
+   "rows": [
+    [
+     "1945-01",
+     "Kaohsiung (Takao), Taiwan",
+     120.3,
+     22.63,
+     "Raised for the Formosa Army at the Takao fortress area"
+    ]
+   ],
+   "end": "1945-02",
+   "fate": "merged",
+   "into": "f-imb100",
+   "note": "Short-lived Taiwan regiment disbanded into the 100th IMB.",
+   "src": [
+    "bk:ness-1:229",
+    "bk:ness-1:216"
+   ],
+   "uncertain": [
+    "Takao is the 100th IMB's base per Ness; the 30th's own station is inferred. f-imb100 id assumed."
+   ]
+  },
+  {
+   "id": "f-imr31",
+   "name": "31th Independent Mixed Regiment",
+   "ja": "独立混成第31連隊",
+   "sh": "31IMR",
+   "kind": "imr",
+   "army": "a23",
+   "rows": [
+    [
+     "1945-03",
+     "Guangzhou (Canton)",
+     113.26,
+     23.13,
+     "Raised for the 23rd Army"
+    ],
+    [
+     "1945-08",
+     "Kinmen (Quemoy)",
+     118.4,
+     24.45,
+     "Listed at Kinmen at the surrender"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Regiment of the 23rd Army, final station on Kinmen.",
+   "src": [
+    "bk:ness-1:229",
+    "ja:第23軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness says Canton, JA gives its final position as Kinmen. Date of the move to Kinmen unknown; the second row uses the end-of-war date."
+   ]
+  },
+  {
+   "id": "f-imr32",
+   "name": "32th Independent Mixed Regiment",
+   "ja": "独立混成第32連隊",
+   "sh": "32IMR",
+   "kind": "imr",
+   "army": "aa10",
+   "rows": [
+    [
+     "1945-02",
+     "Taiwan",
+     120.9,
+     23.9,
+     "Raised for the Formosa Army"
+    ]
+   ],
+   "end": "1945-03",
+   "fate": "merged",
+   "into": "f-imb112",
+   "note": "Short-lived Taiwan regiment merged into the 112th IMB.",
+   "src": [
+    "bk:ness-1:229"
+   ],
+   "uncertain": [
+    "Station and end month not given; the 112th IMB's own date is not known here. f-imb112 id assumed."
+   ]
+  },
+  {
+   "id": "f-imr33",
+   "name": "33th Independent Mixed Regiment",
+   "ja": "独立混成第33連隊",
+   "sh": "33IMR",
+   "kind": "imr",
+   "army": "aa10",
+   "rows": [
+    [
+     "1945-02",
+     "Taiwan",
+     120.9,
+     23.9,
+     "Raised for the Formosa Army"
+    ]
+   ],
+   "end": "1945-03",
+   "fate": "merged",
+   "into": "f-imb112",
+   "note": "Short-lived Taiwan regiment merged into the 112th IMB.",
+   "src": [
+    "bk:ness-1:229"
+   ],
+   "uncertain": [
+    "Station and end month not given. f-imb112 id assumed."
+   ]
+  },
+  {
+   "id": "f-imr34",
+   "name": "34th Independent Mixed Regiment",
+   "ja": "独立混成第34連隊",
+   "sh": "34IMR",
+   "kind": "imr",
+   "army": "aa8",
+   "rows": [
+    [
+     "1945-03",
+     "Rabaul, New Britain",
+     152.2,
+     -4.2,
+     "Raised from assets in the 8th Area Army"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Regiment raised from local troops of the 8th Area Army.",
+   "src": [
+    "bk:ness-1:229"
+   ],
+   "uncertain": [
+    "Ness gives only 'south-west Pacific (8th Area Army)'; Rabaul is the area army HQ, used as an estimate."
+   ]
+  },
+  {
+   "id": "f-imr35",
+   "name": "35th Independent Mixed Regiment",
+   "ja": "独立混成第35連隊",
+   "sh": "35IMR",
+   "kind": "imr",
+   "army": "aa8",
+   "rows": [
+    [
+     "1945-03",
+     "Rabaul, New Britain",
+     152.2,
+     -4.2,
+     "Raised from assets in the 8th Area Army"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Regiment raised from local troops of the 8th Area Army.",
+   "src": [
+    "bk:ness-1:229"
+   ],
+   "uncertain": [
+    "Same as the 34th: the place is only the area army HQ."
+   ]
+  },
+  {
+   "id": "f-imr36",
+   "name": "36th Independent Mixed Regiment",
+   "ja": "独立混成第36連隊",
+   "sh": "36IMR",
+   "kind": "imr",
+   "army": "ihq",
+   "rows": [
+    [
+     "1945-05",
+     "Tokyo area",
+     139.75,
+     35.68,
+     "Raised for the defense of Tokyo"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Tokyo homeland-defense regiment.",
+   "src": [
+    "bk:ness-1:229"
+   ],
+   "uncertain": [
+    "Tokyo is a point for the whole area; army not given."
+   ]
+  },
+  {
+   "id": "f-imr37",
+   "name": "37th Independent Mixed Regiment",
+   "ja": "独立混成第37連隊",
+   "sh": "37IMR",
+   "kind": "imr",
+   "army": "ihq",
+   "rows": [
+    [
+     "1945-05",
+     "Tokyo area",
+     139.75,
+     35.68,
+     "Raised for the defense of Tokyo"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Tokyo homeland-defense regiment.",
+   "src": [
+    "bk:ness-1:229"
+   ],
+   "uncertain": [
+    "Tokyo is a point for the whole area; army not given."
+   ]
+  },
+  {
+   "id": "f-imr38",
+   "name": "38th Independent Mixed Regiment",
+   "ja": "独立混成第38連隊",
+   "sh": "38IMR",
+   "kind": "imr",
+   "army": "aa15",
+   "rows": [
+    [
+     "1945-06",
+     "Osaka area (15th Area Army)",
+     135.52,
+     34.68,
+     "Raised in the 15th Area Army"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Homeland-defense regiment of the 15th Area Army (Tokai-Kinki).",
+   "src": [
+    "bk:ness-1:230"
+   ],
+   "uncertain": [
+    "Osaka is the area army HQ, used as an estimate."
+   ]
+  },
+  {
+   "id": "f-imr39",
+   "name": "39th Independent Mixed Regiment",
+   "ja": "独立混成第39連隊",
+   "sh": "39IMR",
+   "kind": "imr",
+   "army": "aa17",
+   "rows": [
+    [
+     "1945-06",
+     "Korea",
+     126.98,
+     37.55,
+     "Raised in Korea"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Korean garrison regiment of the 17th Area Army.",
+   "src": [
+    "bk:ness-1:230",
+    "ja:第17方面軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Seoul used as a point for Korea; town not given."
+   ]
+  },
+  {
+   "id": "f-imr40",
+   "name": "40th Independent Mixed Regiment",
+   "ja": "独立混成第40連隊",
+   "sh": "40IMR",
+   "kind": "imr",
+   "army": "aa17",
+   "rows": [
+    [
+     "1945-06",
+     "Korea",
+     126.98,
+     37.55,
+     "Raised in Korea"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Korean garrison regiment of the 17th Area Army.",
+   "src": [
+    "bk:ness-1:230",
+    "ja:第17方面軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Seoul used as a point for Korea; town not given."
+   ]
+  },
+  {
+   "id": "f-imr41",
+   "name": "41th Independent Mixed Regiment",
+   "ja": "独立混成第41連隊",
+   "sh": "41IMR",
+   "kind": "imr",
+   "army": "aa5",
+   "rows": [
+    [
+     "1945-06",
+     "Matsuwa Island, Kurils",
+     153.2,
+     48.07,
+     "Formed from the units left on Matsuwa"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Matsuwa garrison regiment; surrendered 24 August 1945.",
+   "src": [
+    "bk:ness-1:230",
+    "ja:第5方面軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Surrender date from JA."
+   ]
+  },
+  {
+   "id": "f-imr42",
+   "name": "42th Independent Mixed Regiment",
+   "ja": "独立混成第42連隊",
+   "sh": "42IMR",
+   "kind": "imr",
+   "army": "aa10",
+   "rows": [
+    [
+     "1945-05-16",
+     "Kaohsiung (Takao), Taiwan",
+     120.3,
+     22.63,
+     "Formed from the 25th Tank Regiment (JA)"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Taiwan regiment formed from a tank regiment at Takao.",
+   "src": [
+    "bk:ness-1:230",
+    "ja:戦車連隊"
+   ],
+   "uncertain": [
+    "Ness gives late June 1945; JA says the 25th Tank Regiment became the 42nd IMR on 16 May 1945 at Takao. Takao is from JA."
+   ]
+  },
+  {
+   "id": "f-imr43",
+   "name": "43th Independent Mixed Regiment",
+   "ja": "独立混成第43連隊",
+   "sh": "43IMR",
+   "kind": "imr",
+   "army": "aa12",
+   "rows": [
+    [
+     "1945-05",
+     "Hachijojima",
+     139.8,
+     33.1,
+     "Formed in the 67th IMB at Hachijojima"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Two-battalion regiment of the 67th IMB at Hachijojima.",
+   "src": [
+    "bk:ness-1:230",
+    "ja:第12方面軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness says raised from the 2nd and 3rd Kuriles Garrison Units; JA's end-of-war order puts it in the 67th IMB on Hachijojima. Kuril origin not reconciled and raising place unknown."
+   ]
+  }
+ ]
+}

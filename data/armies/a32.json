@@ -1,0 +1,141 @@
+{
+ "id": "a32",
+ "name": "32nd Army",
+ "ja": "第32軍",
+ "callsign": "球 Tama (Orb)",
+ "level": "army",
+ "theatre": "FOR",
+ "hq": "Asato → Tsukazan → Shuri → Mabuni, Okinawa",
+ "periods": [
+  {
+   "from": "1944-03-22",
+   "to": "1945-06-23"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1944-03-22",
+   "army": "ihq"
+  },
+  {
+   "from": "1944-09-22",
+   "army": "aa10"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Watanabe Masao",
+   "ja": "渡辺正夫",
+   "from": "1944-03-22"
+  },
+  {
+   "name": "Ushijima Mitsuru",
+   "ja": "牛島満",
+   "from": "1944-08-08"
+  }
+ ],
+ "tag": "Destroyed on Okinawa with much of its population",
+ "summary": "Created to build airfields and defences in the Ryukyus. It was reinforced in mid-1944 from Manchuria and China, then lost its best division to Formosa. Yahara's plan gave up the beaches and fought from caves and tunnels around Shuri, holding the Americans for almost three months. Its retreat into the crowded south, its drafting of civilians and its soldiers' killing of Okinawans added greatly to the civilian dead.",
+ "story": [
+  {
+   "date": "1944-03-22",
+   "title": "Formed",
+   "text": "The first tasks are airfields and fortifications, built with the labour of local people and schoolchildren."
+  },
+  {
+   "date": "1944-07",
+   "title": "Reinforced",
+   "text": "After Saipan falls the 9th and 24th Divisions and other units are sent to Okinawa."
+  },
+  {
+   "date": "1944-08-08",
+   "title": "Ushijima takes command",
+   "text": "Cho Isamu is already chief of staff; Yahara Hiromichi plans operations."
+  },
+  {
+   "date": "1944-12",
+   "title": "9th Division removed",
+   "text": "The division is transferred to Formosa and never replaced; Hayashi calls this the most important factor making the defence difficult. IGHQ had thought of sending the 84th Division but dropped the idea in favour of building up the homeland. The army gives up its offensive plan and prepares to fight for time around Shuri [[bk:hayashi-kogun:140]]."
+  },
+  {
+   "date": "1945-03-28",
+   "title": "Forced suicides",
+   "text": "On Tokashiki 394 civilians are forced by Japanese soldiers to kill themselves after the American landing there."
+  },
+  {
+   "date": "1945-04-01",
+   "title": "Landing on Okinawa",
+   "text": "The Americans come ashore almost unopposed, with about 50,000 men landed by dusk. The army meant to hold the south with its main force by a retrograde movement, but losing the two airfields on the first day upset the plan. The 62nd Division meets them on the ridges north of Shuri [[bk:hayashi-kogun:141]]."
+  },
+  {
+   "date": "1945-04-08",
+   "title": "First counter-attack",
+   "text": "At IGHQ's request the Tenth Area Army ordered a counterattack. On the night of 8 April the 62nd Division (Fujioka) attacked as first wave and the 24th (Amamiya) as second, towards the heights east of North Airfield; it went well at first and was then checked [[bk:hayashi-kogun:142]]."
+  },
+  {
+   "date": "1945-05-04",
+   "title": "Counter-offensive fails",
+   "text": "Cho and pressure from Tokyo win the argument for an attack. Hayashi dates the second offensive from 3 May and its abandonment to the evening of the 5th; each division was cut to about 20 to 25 per cent of its strength and the artillery by half [[bk:hayashi-kogun:142]]. It exposes the artillery and achieves nothing."
+  },
+  {
+   "date": "1945-05-29",
+   "title": "Shuri abandoned",
+   "text": "Nearly 30,000 men slip away to the southern tip, where large numbers of civilians have taken refuge."
+  },
+  {
+   "date": "1945-06-23",
+   "title": "Ushijima and Cho kill themselves",
+   "text": "Their deaths at Mabuni end organised resistance. Hayashi has Ushijima sending a last message to IGHQ on 21 June and then breaking off radio contact, the day the Americans announced the end of organised resistance [[bk:hayashi-kogun:143]]."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1944-08",
+   "title": "Full strength",
+   "items": [
+    "9th Division",
+    "24th Division",
+    "28th Division (Miyako)",
+    "62nd Division",
+    "44th Independent Mixed Brigade"
+   ]
+  },
+  {
+   "date": "1945-04",
+   "title": "At the American landing",
+   "items": [
+    "24th Division",
+    "62nd Division",
+    "44th Independent Mixed Brigade",
+    "5th Artillery Command",
+    "27th Tank Regiment",
+    "28th Division; 45th, 59th and 60th Independent Mixed Brigades (Sakishima)",
+    "64th Independent Mixed Brigade (Amami)"
+   ]
+  }
+ ],
+ "strengthNote": "English sources give 67,000 to 77,000 army troops, some 9,000 to 10,000 navy and about 39,000 drafted Okinawans. Civilian deaths are estimated at 40,000 to 150,000. Rottman gives 77,199 army troops, of whom about 29,000 were labour and service troops, 18,500 were reformed into 'specially established' rifle units and about 5,000 were Okinawan conscripts; his division totals are 24th Division 14,360, 62nd Division 11,623, 44th Independent Mixed Brigade 4,485 and 5th Artillery Group 5,300 [[bk:rottman-usmc:373; bk:rottman-usmc:374]].",
+ "sources": [
+  "ja:第32軍 (日本軍)",
+  "en:Thirty-Second Army (Japan)",
+  "en:Battle of Okinawa",
+  "ja:第9師団 (日本軍)",
+  "ja:第24師団 (日本軍)",
+  "ja:第10方面軍 (日本軍)",
+  "bk:hayashi-kogun:140",
+  "bk:hayashi-kogun:141",
+  "bk:hayashi-kogun:142",
+  "bk:hayashi-kogun:143",
+  "bk:rottman-usmc:373",
+  "bk:rottman-usmc:374"
+ ],
+ "uncertain": [
+  "Formation is 22 March 1944 in Japanese and 13 March in English.",
+  "Higher command from March to September 1944 is not stated; from general knowledge it passed through the Western Army and the Taiwan Army in that period.",
+  "The suicides are dated 22 June in English and 23 June in Japanese.",
+  "The day Shuri was abandoned is approximate (late May), and the Miyako and Sakishima locations are general knowledge.",
+  "The Japanese infobox gives 15 March 1944 for the creation, while its text and the order give 22 March [[ja:第32軍 (日本軍)]]. 22 March is used.",
+  "Hayashi gives 3 May for the second offensive, abandoned on the evening of the 5th [[bk:hayashi-kogun:142]]; the story here dates it 4 May. His account of the 'last message' is 21 June, with the Americans declaring organised resistance over the same day [[bk:hayashi-kogun:143]].",
+  "Rottman puts the 32nd Army headquarters at Shuri Castle, subordinate to the 10th Area Army on Formosa [[bk:rottman-usmc:373]]."
+ ]
+}

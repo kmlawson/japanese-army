@@ -1,0 +1,131 @@
+{
+ "id": "a3",
+ "name": "3rd Army",
+ "ja": "第3軍",
+ "callsign": "岩 Iwa",
+ "level": "army",
+ "theatre": "MAN",
+ "hq": "Mudanjiang → Yanji",
+ "periods": [
+  {
+   "from": "1938-01-13",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1938-01-13",
+   "army": "kwantung"
+  },
+  {
+   "from": "1942-07-04",
+   "army": "aa1"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Yamada Otozo",
+   "ja": "山田乙三",
+   "from": "1938-01-08"
+  },
+  {
+   "name": "Tada Hayao",
+   "ja": "多田駿",
+   "from": "1938-12-10"
+  },
+  {
+   "name": "Odaka Kamezo",
+   "ja": "尾高亀蔵",
+   "from": "1939-09-12"
+  },
+  {
+   "name": "Kawabe Masakazu",
+   "ja": "河辺正三",
+   "from": "1941-03-01"
+  },
+  {
+   "name": "Uchiyama Eitaro",
+   "ja": "内山英太郎",
+   "from": "1942-08-17"
+  },
+  {
+   "name": "Nemoto Hiroshi",
+   "ja": "根本博",
+   "from": "1944-02-07"
+  },
+  {
+   "name": "Murakami Keisaku",
+   "ja": "村上啓作",
+   "from": "1944-11-22"
+  }
+ ],
+ "tag": "Guarded the eastern border of Manchuria near Vladivostok",
+ "summary": "The 3rd Army held the eastern frontier of Manchuria, opposite Vladivostok and the Soviet Maritime Province. In the plans for war with the USSR it was to make part of the main attack. Instead it lost its trained divisions to Okinawa and Taiwan. In August 1945 it faced the Soviet 25th Army with newly raised divisions and fortress troops near the Korean border. The survivors were taken to the USSR.",
+ "story": [
+  {
+   "date": "1938-01-13",
+   "title": "Raised for the eastern border",
+   "text": "The army was formed as the Kwantung Army built up its border defences after the outbreak of war with China."
+  },
+  {
+   "date": "1941-07",
+   "title": "Kantokuen",
+   "text": "Plans gave the army a leading part in an attack on the Ussuri front, with the 1st Tank Group attached. The attack was never ordered."
+  },
+  {
+   "date": "1944-07",
+   "title": "Divisions leave",
+   "text": "The 9th Division went to Okinawa and then Taiwan, and the 12th also left for Taiwan. Hayashi says divisions were first sent south from Manchuria in February 1944 and that eleven (including the 9th, 12th and 24th) had gone by the start of 1945; on 16 January 1945 border garrisons were reorganised into eight new divisions (121st-128th) [[bk:hayashi-kogun:171]]. New divisions of poor quality took their place."
+  },
+  {
+   "date": "1945-08-09",
+   "title": "Soviet attack",
+   "text": "The 112th Division fought around Hunchun until the ceasefire on 17 August. Its commander Nakamura Jikizo and his chief of staff killed themselves the next day. Hayashi's final order of battle puts the army under Murakami Keisaku, headquarters moved to Yanji, with the 79th, 112th, 127th and 128th Divisions and the 122nd, 134th and 139th under the First Area Army direct [[bk:hayashi-kogun:174]]."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1941-12",
+   "title": "Eastern border",
+   "items": [
+    "9th, 12th, 57th Divisions"
+   ]
+  },
+  {
+   "date": "1943-12",
+   "title": "Under the 1st Area Army",
+   "items": [
+    "9th, 12th Divisions",
+    "1st Border Garrison Unit (Dongning)"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the Soviet invasion",
+   "items": [
+    "79th, 112th, 127th, 128th Divisions",
+    "132nd Independent Mixed Brigade",
+    "Rajin Fortress"
+   ]
+  }
+ ],
+ "strengthNote": "Hayashi's table of Japanese infantry divisions in Manchuria gives 13 in 1941, 14 in 1942, 14 in 1943, 9 in 1944 and 24 in 1945, with about 700,000 men in 1941-42 and 780,000 in 1945 [[bk:hayashi-kogun:173]].",
+ "sources": [
+  "ja:第3軍 (日本軍)",
+  "ja:第9師団 (日本軍)",
+  "ja:第1方面軍 (日本軍)",
+  "ja:関東軍特種演習",
+  "en:Third Army (Japan)",
+  "en:Kantokuen",
+  "en:Soviet invasion of Manchuria",
+  "bk:hayashi-kogun:171",
+  "bk:hayashi-kogun:173",
+  "bk:hayashi-kogun:174"
+ ],
+ "uncertain": [
+  "The English page reads the third commander's name as Suetaka; Odaka is the usual reading.",
+  "The headquarters sites are from general knowledge and should be checked.",
+  "The 1943 snapshot is dated only to the year in the source.",
+  "Hayashi dates the first transfer of divisions from Manchuria to the south to February 1944, earlier than the July 1944 date used for the divisions leaving this army [[bk:hayashi-kogun:171]]; he does not give the 9th and 12th Divisions' own departure dates."
+ ]
+}

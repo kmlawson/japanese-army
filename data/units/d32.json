@@ -1,0 +1,164 @@
+{
+ "id": "d32",
+ "name": "32nd Division",
+ "ja": "第32師団",
+ "callsign": "楓 Kaede (Maple)",
+ "kind": "division",
+ "cohort": "new39",
+ "home": "Tokyo",
+ "raised": "1939-02-07",
+ "ended": "1945-08-26",
+ "fate": "surrendered",
+ "fateNote": "Surrendered on Halmahera and Morotai, 26 August 1945.",
+ "tag": "Lost at sea in the Take Ichi convoy, then stranded",
+ "stays": [
+  {
+   "from": "1939-02-07",
+   "th": "JPN",
+   "army": "district",
+   "place": "Tokyo",
+   "note": "Raised as a three-regiment division for occupation duty."
+  },
+  {
+   "from": "1939-06",
+   "th": "NCH",
+   "army": "a12",
+   "place": "Shandong: Tai'an, Tengzhou, Jinan",
+   "note": "Sent to China in May 1939 and reached south-eastern Shandong in June; five years of occupation and anti-guerrilla operations. From 1 May 1943 it belonged to the larger China field divisions of about 18,000 men [[bk:ness-1:145]]. Chinese accounts show it massed with the 5th and 6th Independent Brigades at Gaomi, Boshan, Laiwu, Xintai and Mengyin in early May 1943, confirming a central and eastern Shandong station [[bk:hsu-chang:475]]. A detachment (the Karabe Column, built round part of the division) served with 11th Army in Hubei during the Changde battle in November 1943 [[bk:hsu-chang:414]]."
+  },
+  {
+   "from": "1942-05-13",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Hangzhou → Quzhou → Yushan",
+   "note": "Lent to 13th Army for the Zhejiang–Jiangxi campaign: massed at Hangzhou by 13 May 1942, followed the 116th Division up the Fuchun river on 17 May, took Shouchang and then moved on Quzhou in early June, and took Changshan (9 June) and Yushan (12 June) in the pursuit east to west [[bk:hsu-chang:381;bk:hsu-chang:383;bk:hsu-chang:384;bk:guo-zhengmian:p1094;bk:guo-zhengmian:p1096;bk:guo-zhengmian:p1103;bk:guo-zhengmian:p1104]]. It left Yushan on about 27 August as the first unit to withdraw, and was at Jinhua–Lanxi by 30 August [[bk:guo-zhengmian:p1118;bk:guo-zhengmian:p1119]]. The date it left Shandong is not given; it was away roughly May to September."
+  },
+  {
+   "from": "1942-09",
+   "th": "NCH",
+   "army": "a12",
+   "place": "Shandong: Tai'an, Tengzhou, Jinan",
+   "note": "Back in Shandong after the Zhejiang–Jiangxi campaign; the Chinese accounts say all units returned to their stations by the end of September [[bk:guo-zhengmian:p1119]]. The month is an estimate."
+  },
+  {
+   "from": "1944-05-09",
+   "th": "DEI",
+   "army": "a2",
+   "place": "Halmahera, with part on Morotai",
+   "note": "Intended for Mindanao, diverted to Halmahera after submarine attacks on the Take Ichi convoy. Hayashi's end-of-war order of battle puts the 32nd with the 5th, 35th and 36th Divisions as the core of the Second Army (Teshima), headquartered near Makassar, after the two area army headquarters in the region were deactivated [[bk:hayashi-kogun:136]].",
+   "dep": "1944-04-17"
+  }
+ ],
+ "regiments": [
+  "210th Infantry (Kofu)",
+  "211th Infantry (Tokyo)",
+  "212th Infantry (Sakura)"
+ ],
+ "regimentNote": "211th Infantry was sent across to Morotai from September 1944 and largely destroyed there.",
+ "commanders": [
+  {
+   "name": "Kimura Heitarō",
+   "ja": "木村兵太郎",
+   "from": "1939-03-09"
+  },
+  {
+   "name": "Ide Tetsuzō",
+   "ja": "井出鉄蔵",
+   "from": "1940-10-22"
+  },
+  {
+   "name": "Ishii Yoshiho",
+   "ja": "石井嘉穂",
+   "from": "1942-10-08"
+  }
+ ],
+ "strengthNote": "The convoy sinkings left five infantry battalions and one and a half artillery battalions (EN).",
+ "summary": "The 32nd spent five years holding Shandong. Ordered to the southern Philippines in April 1944, it lost a large part of its strength to submarines and was diverted to Halmahera. The Americans landed on neighbouring Morotai instead, and the division could only send reinforcements across by barge, chiefly the 211th Infantry, which was largely destroyed there.",
+ "story": [
+  {
+   "date": "1939-02-07",
+   "title": "Raised in Tokyo",
+   "text": "It was one of six divisions created together to hold occupied China."
+  },
+  {
+   "date": "1939-06",
+   "title": "Shandong",
+   "text": "The division took up positions in south-eastern Shandong under 12th Army."
+  },
+  {
+   "date": "1939-12-02",
+   "title": "Winter offensive",
+   "text": "It counter-attacked during the Chinese winter offensive after first guarding the Tai'an-Tengzhou line, and was then based at Jinan."
+  },
+  {
+   "date": "1944-04-26",
+   "title": "First convoy disaster",
+   "text": "A submarine sank a transport north-west of Luzon with almost all of one regiment aboard."
+  },
+  {
+   "date": "1944-05-06",
+   "title": "Second attack",
+   "text": "More ships were sunk near Celebes after the convoy had been redirected from Manila to Halmahera."
+  },
+  {
+   "date": "1944-05-09",
+   "title": "Arrival on Halmahera",
+   "text": "The survivors landed and prepared to defend the island and its airfields."
+  },
+  {
+   "date": "1944-09-15",
+   "title": "Americans land on Morotai",
+   "text": "Two of the division's battalions had been withdrawn from Morotai in July, so the landing met little opposition. Reinforcements slipped across by barge until November."
+  },
+  {
+   "date": "1945-01-03",
+   "title": "211th Infantry attacked",
+   "text": "The US 136th Infantry stormed the regiment's main position over three days. The Americans claimed 870 killed by mid-January; many others died of hunger and disease."
+  },
+  {
+   "date": "1945-08-26",
+   "title": "Surrender",
+   "text": "The garrisons of Halmahera and Morotai surrendered to the US 93rd Infantry Division."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:32nd Division (Imperial Japanese Army)",
+  "ja:第32師団 (日本軍)",
+  "ja:第12軍 (日本軍)",
+  "ja:第2軍 (日本軍)",
+  "ja:第2方面軍 (日本軍)",
+  "en:Battle of Morotai",
+  "bk:ness-1:145",
+  "bk:hayashi-kogun:136",
+  "bk:dunnigan-encyc:330",
+  "bk:hsu-chang:381",
+  "bk:hsu-chang:383",
+  "bk:hsu-chang:384",
+  "bk:hsu-chang:414",
+  "bk:hsu-chang:475",
+  "bk:guo-zhengmian:p1094",
+  "bk:guo-zhengmian:p1096",
+  "bk:guo-zhengmian:p1103",
+  "bk:guo-zhengmian:p1104",
+  "bk:guo-zhengmian:p1118",
+  "bk:guo-zhengmian:p1119"
+ ],
+ "uncertain": [
+  "JA places the division in Shanxi, EN in Shandong. Shandong is used because 12th Army held that province.",
+  "It was assigned briefly to 14th Army for Mindanao in April 1944; not shown as a stay because it never served there.",
+  "The Second Area Army page lists it directly under the area army at one point; JA's division page has 2nd Army, used here.",
+  "17 April 1944 as departure comes from the 35th Division page, which dates the Take Ichi convoy's sailing from Shanghai.",
+  "Ness's 1 May 1943 reorganisation puts the 32nd with the 3rd, 13th, 17th, 27th, 36th and 116th Divisions as a large field division [[bk:ness-1:145]]; none of the three new books places it in a particular Chinese province, so the Shandong/Shanxi question above stays open.",
+  "Dunnigan's list of notable divisions is jumbled by two-column scan in this stretch; a fragment 'Stationed in China throughout' sits between the 31st and 33rd entries and is probably the 32nd's [[bk:dunnigan-encyc:330]]. If so it omits the Halmahera move of 1944, which JA, EN and Hayashi all record [[bk:hayashi-kogun:136]]; it is not used.",
+  "Hayashi mentions the Second Area Army headquarters as deactivated by 1945, leaving the Second Army to hold the region [[bk:hayashi-kogun:136]]; the last stay keeps the army field as 'a2' (Second Army).",
+  "The earlier reading left open whether the 32nd was in Shandong or Shanxi; a Chinese account has it massing in Shandong in May 1943 [[bk:hsu-chang:475]], so Shandong is kept. The 1942 stay is new: Hsu and Guo name the 32nd in the Zhejiang–Jiangxi campaign, and it returned by the end of September [[bk:hsu-chang:384;bk:guo-zhengmian:p1119]]. Guo p1094 gives the '33rd Division' at that place on 17 May 1942; Hsu names the 32nd, which is used [[bk:hsu-chang:384;bk:guo-zhengmian:p1094]]."
+ ],
+ "weak": [
+  [
+   "1945-01-14",
+   "1945-08",
+   "Convoy sinkings in April-May 1944 left five infantry battalions and one and a half artillery battalions [[en:32nd Division (Imperial Japanese Army)]]; the 211th Infantry was largely destroyed on Morotai by mid-January 1945 and the troops there died of disease and starvation behind the blockade [[en:Battle of Morotai]]; the Halmahera main body was never attacked [[ja:第32師団 (日本軍)]]; lower confidence"
+  ]
+ ]
+}

@@ -1,0 +1,1217 @@
+{
+ "id": "air",
+ "title": "The army's air force",
+ "ja": "陸軍航空部隊",
+ "lead": "The army ran its own air force, with air armies, air divisions and brigades above groups called sentai. This list gives each sentai and independent company with its aircraft, bases and tail emblem.",
+ "intro": [
+  "A sentai was a flying group of one aircraft type, about 27 to 36 machines. It had a headquarters flight and two to four chutai, or companies. Each chutai had three or four shotai, or flights, of three aircraft. Two or three sentai made a hikodan, or air brigade. Brigades made up a hikoshidan, or air division, and divisions served under a kokugun, or air army. Independent companies, dokuritsu chutai, were attached to higher headquarters and often grew into sentai.",
+  "Each unit chose its own tail emblem. Most colored the emblem by company: blue for headquarters, white for the 1st chutai, red for the 2nd, yellow for the 3rd and green for a 4th. Over sixty sentai used this code. Many did not, so the notes below say where a unit differed. Scott estimates 27 percent of aircraft carried no unit marking, and units toned down their markings as the war turned.",
+  "Allied code names are used for aircraft: Nate, Oscar, Tojo, Tony, Frank and Ki-100 were fighters; Nick a twin-engine fighter; Lily, Ann and Mary light bombers; Sally, Helen and Peggy the army's heavy bombers, which were medium bombers by Allied standards; Babs and Dinah reconnaissance. Emblem descriptions are read from small drawings and photos, so units marked unclear should be taken with care."
+ ],
+ "introSrc": [
+  "bk:scott-emblems:3",
+  "bk:scott-emblems:5",
+  "bk:scott-emblems:7",
+  "bk:rottman-south:25",
+  "bk:dunnigan-encyc:327",
+  "bk:hayashi-kogun:156"
+ ],
+ "groups": [
+  {
+   "title": "Air armies and air divisions",
+   "text": "The five air armies of Scott's chart (1942-44) sat beside the area commands. A sixth air army and an Air General Army came in 1945 [[en:Armies of the Imperial Japanese Army; bk:ness-1:361]]. Divisions are named as the books give them.",
+   "src": [
+    "bk:scott-emblems:10",
+    "bk:rottman-south:26",
+    "bk:tm1944:53",
+    "bk:scott-emblems:3"
+   ],
+   "rows": [
+    {
+     "name": "1st Air Army",
+     "formed": "1942",
+     "from": null,
+     "where": "Tokyo",
+     "fate": "In the Air General Army from Apr 1945",
+     "note": "Home air defense; Rottman dates formation to Jun-Jul 1942. Hayashi lists it in August 1945 under Lt Gen Yasuda Takeo with headquarters in Tokyo, the 10th Air Division and the 30th Fighter Group, inside the Air General Army.",
+     "src": [
+      "bk:scott-emblems:10",
+      "bk:rottman-south:26",
+      "bk:hayashi-kogun:156",
+      "bk:hayashi-kogun:167"
+     ]
+    },
+    {
+     "name": "2nd Air Army",
+     "formed": "1942",
+     "from": null,
+     "where": "Hsingking, Manchuria",
+     "fate": null,
+     "note": "Worked with the Kwantung Army. Hayashi says it was later replaced by the 5th Air Army in the Air General Army (Apr 1945), yet has its suicide planes striking Soviet armor in Manchuria in Aug 1945.",
+     "src": [
+      "bk:scott-emblems:10",
+      "bk:rottman-south:26",
+      "bk:hayashi-kogun:156",
+      "bk:hayashi-kogun:175"
+     ]
+    },
+    {
+     "name": "3rd Air Army",
+     "formed": "1942-07-10",
+     "from": null,
+     "where": "Singapore",
+     "fate": null,
+     "note": "Southern Army. Dec 1941-Feb 1942 forces under it had 146 fighters, 172 bombers and 36 reconnaissance aircraft (354). Hayashi: the order of battle was issued on 10 July 1942 under Lt Gen Obata Hideyoshi, headquarters Singapore, from about five air groups, to defend Sumatra and Java and strike India and China.",
+     "src": [
+      "bk:scott-emblems:10",
+      "bk:scott-emblems:13",
+      "bk:rottman-south:26",
+      "bk:hayashi-kogun:46",
+      "bk:hayashi-kogun:185"
+     ]
+    },
+    {
+     "name": "4th Air Army",
+     "formed": "1943-07-28",
+     "from": null,
+     "where": "Rabaul and Wewak (Scott); Celebes Nov 1943 (Rottman)",
+     "fate": null,
+     "note": "Under Tominaga Kyoji in Nov 1943 with only the 7th Air Division. Hayashi: order of battle announced on 28 July 1943 under Lt Gen Teramoto Kumaichi, built on the 6th and 7th Air Divisions and assigned to the 8th Area Army; moved with the 18th Army to the 2nd Area Army on 14 Mar 1944. In Sept 1944 he has it under the Southern Army with the 4th and 7th Air Divisions and the 2nd attached, which differs from the 6th and 7th of 1943. Morton agrees that the Southeast Area air strength was the 6th and 7th Divisions organised as the 4th Air Army.",
+     "src": [
+      "bk:scott-emblems:10",
+      "bk:rottman-south:44",
+      "bk:rottman-south:26",
+      "bk:scott-emblems:3",
+      "bk:hayashi-kogun:67",
+      "bk:hayashi-kogun:102",
+      "bk:hayashi-kogun:121",
+      "bk:hayashi-kogun:186",
+      "bk:morton-strategy:552"
+     ]
+    },
+    {
+     "name": "5th Air Army",
+     "formed": "1944-02",
+     "from": null,
+     "where": "Nanking (Scott); China 1944; Seoul by Aug 1945 (Kogun)",
+     "fate": null,
+     "note": "Worked with the China Expeditionary Army. Scott says formed 1944; Rottman covers only the 1st-4th. Hayashi's chronology has IGHQ decree its China headquarters between the Kwajalein landing (31 Jan) and the Truk raid (Feb 1944); in Oct 1944 under Lt Gen Shimoyama Takuma it raided Chengdu against B-29s, and by Aug 1945 it was at Seoul with the 53rd Air Training Division.",
+     "src": [
+      "bk:scott-emblems:3",
+      "bk:scott-emblems:10",
+      "bk:hayashi-kogun:89",
+      "bk:hayashi-kogun:91",
+      "bk:hayashi-kogun:167",
+      "bk:hayashi-kogun:188"
+     ]
+    },
+    {
+     "name": "6th Air Army",
+     "formed": "1944-12-26",
+     "from": null,
+     "where": "Homeland; Kyushu (Fukuoka) in Aug 1945",
+     "fate": null,
+     "note": "Not on Scott's chart. Ness has it commanding homeland fighters and, from mid-1944, planned for AA artillery; in Feb 1945 it received the 1st Parachute Brigade. Hayashi: IGHQ set up the Sixth Air Army command on 26 Dec 1944 under Lt Gen Sugawara Michio, under the homeland defense commander Prince Higashikuni; on 19 Mar 1945 it passed to the Combined Fleet for Okinawa, with 220 aircraft planned for the battle beside the 8th Air Division's 200; in Aug 1945 headquarters at Fukuoka with the 12th Air Division.",
+     "src": [
+      "bk:ness-1:361",
+      "bk:ness-1:383",
+      "bk:hayashi-kogun:115",
+      "bk:hayashi-kogun:141",
+      "bk:hayashi-kogun:167",
+      "bk:hayashi-kogun:189"
+     ]
+    },
+    {
+     "name": "Air General Army",
+     "formed": "1945-04-05",
+     "from": null,
+     "where": "Home islands",
+     "fate": null,
+     "note": "Command over army aviation in Japan; Scott's diagram shows a Supreme Air Army (Kokusogun) at the top of the theoretical structure. Hayashi: set up on 5 Apr 1945 under General Kawabe Masakazu, headquarters Tokyo, over the 1st, 2nd (later replaced by the 5th) and 6th Air Armies; the 11th Air Division and the 51st and 52nd Air Training Divisions were under it directly in Aug 1945.",
+     "src": [
+      "bk:scott-emblems:10",
+      "bk:hayashi-kogun:156",
+      "bk:hayashi-kogun:167"
+     ]
+    },
+    {
+     "name": "3rd Air Division",
+     "formed": null,
+     "from": null,
+     "where": "Indo-China Dec 1941; China Aug 1943",
+     "fate": null,
+     "note": "Brigades 3, 7, 10 and 12 supported the 15th and 25th Armies",
+     "src": [
+      "bk:scott-emblems:12",
+      "bk:scott-emblems:13"
+     ]
+    },
+    {
+     "name": "5th Air Division",
+     "formed": null,
+     "from": null,
+     "where": "Formosa Dec 1941; Rangoon Mar 1942; Burma Nov 1943",
+     "fate": null,
+     "note": "288 fighters and about 126 bombers in Mar 1942; 201 aircraft in Burma Nov 1943. Hayashi: about 100 planes covered the 15th Army's crossing of the Chindwin in March 1944 and then gave no direct support to the ground troops.",
+     "src": [
+      "bk:scott-emblems:13",
+      "bk:scott-emblems:14",
+      "bk:hayashi-kogun:96"
+     ]
+    },
+    {
+     "name": "6th Air Division",
+     "formed": "1942",
+     "from": "12th Air Brigade absorbed",
+     "where": "Rabaul, then Wewak 1943",
+     "fate": "Moved up the New Guinea coast",
+     "note": "Activated 27 Nov 1942 under Itahana Giichi. Rottman lists it under the 18th Army and does not say when, or whether, it came under the 4th Air Army. Morton: it was set up in late Nov 1942 from the 12th Air Brigade and the 76th Squadron, with 54 light bombers and 84 fighters, and began operations a month later; it numbered 217 aircraft (77 bombers, 114 fighters, 26 reconnaissance) in the spring of 1943. Hayashi: reinforced in April 1943; it lost its main New Guinea bases at Hollandia in April 1944.",
+     "src": [
+      "bk:rottman-south:43",
+      "bk:rottman-south:82",
+      "bk:morton-strategy:365",
+      "bk:morton-strategy:369",
+      "bk:hayashi-kogun:67",
+      "bk:hayashi-kogun:104"
+     ]
+    },
+    {
+     "name": "7th Air Division",
+     "formed": null,
+     "from": null,
+     "where": "Netherlands East Indies; Amboina Nov 1943",
+     "fate": null,
+     "note": "Rottman says it was assigned to the 8th Area Army and then to the 4th Air Army headquarters in July 1943; the wording does not say whether it became that headquarters. Only division under the 4th in Nov 1943. Hayashi: moved from the homeland to the Timor sector in April 1943 with the 1st Raiding Group (paratroops). Morton: by late 1943 it was recovering at Ambon with only about fifty planes operating, the sole air unit for the 2nd Area Army.",
+     "src": [
+      "bk:rottman-south:85",
+      "bk:rottman-south:83",
+      "bk:hayashi-kogun:67",
+      "bk:morton-strategy:555"
+     ]
+    },
+    {
+     "name": "1st Air Division",
+     "formed": null,
+     "from": null,
+     "where": "Hokkaido",
+     "fate": "Under the 12th (naval) Air Fleet for operations by the plan of 11 July 1944; in the Fifth Area Army in Aug 1945",
+     "note": "Named in Hayashi, not on Scott's chart.",
+     "src": [
+      "bk:hayashi-kogun:117"
+     ]
+    },
+    {
+     "name": "2nd Air Division",
+     "formed": null,
+     "from": null,
+     "where": "Attached to the 4th Air Army, Sept 1944",
+     "fate": null,
+     "note": "Named in Hayashi, not on Scott's chart.",
+     "src": [
+      "bk:hayashi-kogun:121"
+     ]
+    },
+    {
+     "name": "4th Air Division",
+     "formed": null,
+     "from": null,
+     "where": "Philippines, Sept 1944",
+     "fate": "With the 7th Division, the main force of the 4th Air Army",
+     "note": "Named in Hayashi, not on Scott's chart.",
+     "src": [
+      "bk:hayashi-kogun:121"
+     ]
+    },
+    {
+     "name": "8th Air Division",
+     "formed": null,
+     "from": null,
+     "where": "Formosa",
+     "fate": "Put under the naval 2nd Air Fleet, 11 July 1944; 200 aircraft planned for Okinawa",
+     "note": "Named in Hayashi, not on Scott's chart.",
+     "src": [
+      "bk:hayashi-kogun:117"
+     ]
+    },
+    {
+     "name": "10th Air Division",
+     "formed": null,
+     "from": null,
+     "where": "Tokyo",
+     "fate": "Placed under the homeland defense commander in May 1944; with the 1st Air Army in Aug 1945",
+     "note": "Named in Hayashi, not on Scott's chart.",
+     "src": [
+      "bk:hayashi-kogun:113",
+      "bk:hayashi-kogun:167"
+     ]
+    },
+    {
+     "name": "11th Air Division",
+     "formed": "1944-07-15",
+     "from": "18th Air Group",
+     "where": "Osaka (from the 18th Air Group)",
+     "fate": "Made on 15 July 1944; under the Air General Army in Aug 1945",
+     "note": "Named in Hayashi, not on Scott's chart.",
+     "src": [
+      "bk:hayashi-kogun:114",
+      "bk:hayashi-kogun:167"
+     ]
+    },
+    {
+     "name": "12th Air Division",
+     "formed": "1944-07-15",
+     "from": "19th Air Group",
+     "where": "North Kyushu (from the 19th Air Group)",
+     "fate": "Made on 15 July 1944; with the 6th Air Army at Fukuoka in Aug 1945",
+     "note": "Named in Hayashi, not on Scott's chart.",
+     "src": [
+      "bk:hayashi-kogun:114",
+      "bk:hayashi-kogun:167"
+     ]
+    },
+    {
+     "name": "51st to 53rd Air Training Divisions",
+     "formed": null,
+     "from": null,
+     "where": "Homeland, and Seoul for the 53rd",
+     "fate": "Air schools reorganised into training divisions in Aug 1944; the 53rd was with the 5th Air Army in Aug 1945",
+     "note": "Named in Hayashi, not on Scott's chart.",
+     "src": [
+      "bk:hayashi-kogun:114",
+      "bk:hayashi-kogun:167"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fighter sentai",
+   "text": null,
+   "src": [],
+   "rows": [
+    {
+     "name": "1 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Kagamigahara 1937; Kompong Trach, Cambodia Dec 1941; Hlegu, Burma Mar 1942; Hanoi Oct 1943; Clark Field, Philippines by early 1945",
+     "fate": null,
+     "note": "Ki-27 Nate, then Ki-43 Oscar, Ki-84 Frank. Rudder painted in the chutai color (blue headquarters). Nate stripes in V shapes on the fuselage side. Oscar 1943-45: red 1st, white 2nd, yellow 3rd rudder",
+     "src": [
+      "bk:scott-emblems:15",
+      "bk:scott-emblems:54",
+      "bk:scott-emblems:71",
+      "bk:scott-emblems:105"
+     ]
+    },
+    {
+     "name": "4 Sentai",
+     "formed": null,
+     "from": "4 Hiko Rentai",
+     "where": "Tachiari 1932-1940",
+     "fate": null,
+     "note": "Ki-4, Ki-27 Nate, Ki-45 Nick. Looped brush-stroke device on the fin, kept from the biplane days to 1945; a red rudder marked 2nd chutai",
+     "src": [
+      "bk:scott-emblems:16",
+      "bk:scott-emblems:47",
+      "bk:scott-emblems:77"
+     ]
+    },
+    {
+     "name": "5 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Kashiwa, Japan Sep 1942; Gifu Aug 1945 (39 Ki-100 defending Nagoya)",
+     "fate": null,
+     "note": "Ki-27 Nate, Ki-45 Nick, Ki-100. Changed its emblem several times as a morale boost: three diagonal stripes, a clock-face roundel, then a stylized Roman five on the Ki-100. All three chutai swapped colors in 1942. Commander in 1945: Capt Baba Yasuhide",
+     "src": [
+      "bk:scott-emblems:16",
+      "bk:scott-emblems:17",
+      "bk:scott-emblems:77",
+      "bk:scott-emblems:79",
+      "bk:scott-emblems:100",
+      "bk:scott-emblems:101"
+     ]
+    },
+    {
+     "name": "11 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Harbin 1937; Nomonhan 1939; Burma Oct 1942; Cape Gloucester Apr 1944; Clark Field early 1945",
+     "fate": null,
+     "note": "Nate, Oscar, Frank. A lightning bolt on the fin in chutai colors; the commander's aircraft combined all three colors. The green 4th chutai was rare",
+     "src": [
+      "bk:scott-emblems:19",
+      "bk:scott-emblems:107"
+     ]
+    },
+    {
+     "name": "24 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Hailar 1937; Chaochou, Formosa Dec 1941",
+     "fate": null,
+     "note": "Ki-27 Nate, Ki-43 Oscar. Nate fin stripes played on the number 24; Oscar had a sweeping arrow",
+     "src": [
+      "bk:scott-emblems:23",
+      "bk:scott-emblems:64"
+     ]
+    },
+    {
+     "name": "25 Sentai",
+     "formed": "1942",
+     "from": "10 Dokuritsu Chutai",
+     "where": "Nanking, Jogai airfield, China from Mar 1943; Hankow Oct 1945",
+     "fate": null,
+     "note": "Ki-43 Oscar, then Ki-84 Frank. Spent the whole war on the Chinese mainland. Diagonal band across the fin in chutai colors",
+     "src": [
+      "bk:scott-emblems:23",
+      "bk:scott-emblems:73",
+      "bk:scott-emblems:100",
+      "bk:scott-emblems:109"
+     ]
+    },
+    {
+     "name": "33 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Kaochia, Manchuria 1937; Burma Nov 1943",
+     "fate": null,
+     "note": "Nate, Oscar. Open outline device on the fin",
+     "src": [
+      "bk:scott-emblems:25"
+     ]
+    },
+    {
+     "name": "47 Sentai",
+     "formed": "1943",
+     "from": "47 Dokuritsu Chutai",
+     "where": "Narimasu, near Tokyo from late 1943; Chofu mid-1944",
+     "fate": null,
+     "note": "Ki-44 Tojo, then Ki-84 Frank. Twin-peaked lightning stripe along the fin top; red marked 2nd chutai. Home defense against B-29s",
+     "src": [
+      "bk:scott-emblems:26",
+      "bk:scott-emblems:69",
+      "bk:scott-emblems:74",
+      "bk:scott-emblems:75",
+      "bk:scott-emblems:111",
+      "bk:scott-emblems:112"
+     ]
+    },
+    {
+     "name": "50 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Hengchun, Formosa Dec 1941; Toungoo, Burma 1942; Tokorozawa Jun 1942",
+     "fate": null,
+     "note": "Nate, Oscar, Frank, Tony. Lightning flash or long wedge from fuselage to rudder",
+     "src": [
+      "bk:scott-emblems:27",
+      "bk:scott-emblems:64",
+      "bk:scott-emblems:70",
+      "bk:scott-emblems:113"
+     ]
+    },
+    {
+     "name": "59 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Hankow Nov 1938-Aug 1939; Saienjo near Nomonhan Sep 1939; Kompong Trach Dec 1941; Ashiya, Kyushu 1945",
+     "fate": null,
+     "note": "Nate, Oscar, Tojo, Ki-100. Colored bands across the fin and rudder. Changed chutai colors in 1944",
+     "src": [
+      "bk:scott-emblems:29",
+      "bk:scott-emblems:63",
+      "bk:scott-emblems:100",
+      "bk:scott-emblems:101",
+      "bk:scott-emblems:115"
+     ]
+    },
+    {
+     "name": "63 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "New Guinea mid-1944",
+     "fate": null,
+     "note": "Ki-43 Oscar. Open arrowhead on the fin",
+     "src": [
+      "bk:scott-emblems:30",
+      "bk:scott-emblems:72",
+      "bk:scott-emblems:117"
+     ]
+    },
+    {
+     "name": "64 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Kompong Trach and Duong Dong Dec 1941; Rangoon and Sungei Patani Mar 1942; Akyab area May 1942",
+     "fate": null,
+     "note": "Ki-27 Nate, Ki-43 Oscar, Ki-84 Frank. Red eagle behind the cockpit until early 1941, then a large arrow sweeping down the fin. Commander Kato Takeo killed 22 May 1942 near Akyab",
+     "src": [
+      "bk:scott-emblems:30",
+      "bk:scott-emblems:69",
+      "bk:scott-emblems:70",
+      "bk:scott-emblems:118"
+     ]
+    },
+    {
+     "name": "77 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Duong Dong, Indo-China and Lampang, Thailand early 1942; New Guinea",
+     "fate": null,
+     "note": "Ki-10, Ki-27 Nate, Ki-43 Oscar. Two white crescent hooks for the two sevens; blue marked 2nd chutai",
+     "src": [
+      "bk:scott-emblems:33",
+      "bk:scott-emblems:53",
+      "bk:scott-emblems:65",
+      "bk:scott-emblems:72",
+      "bk:scott-emblems:118",
+      "bk:scott-emblems:120"
+     ]
+    },
+    {
+     "name": "85 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Canton late 1944; Nanking",
+     "fate": null,
+     "note": "Ki-44 Tojo, Ki-84 Frank. Red fin leading edge; later a barbed arrow in chutai colors. Ace Wakamatsu Koki killed 18 Dec 1944",
+     "src": [
+      "bk:scott-emblems:34",
+      "bk:scott-emblems:74",
+      "bk:scott-emblems:120"
+     ]
+    },
+    {
+     "name": "87 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Kashiwa late 1943; southern Sumatra from Dec 1943",
+     "fate": null,
+     "note": "Ann, Nate, Tojo. Curved wedge at the fin tip in chutai colors",
+     "src": [
+      "bk:scott-emblems:35",
+      "bk:scott-emblems:67",
+      "bk:scott-emblems:74",
+      "bk:scott-emblems:111"
+     ]
+    },
+    {
+     "name": "244 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Chofu, near Tokyo 1944-45",
+     "fate": null,
+     "note": "Nate, Tony, Ki-100. Flamboyant markings; red propellers; red-and-white lightning stripe with stars on the fin",
+     "src": [
+      "bk:scott-emblems:38",
+      "bk:scott-emblems:65",
+      "bk:scott-emblems:93",
+      "bk:scott-emblems:94",
+      "bk:scott-emblems:101"
+     ]
+    },
+    {
+     "name": "246 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Taisho, Japan 1944",
+     "fate": null,
+     "note": "Nate, Tojo, Frank. Black lightning bolt on a red disc; colored fin tip",
+     "src": [
+      "bk:scott-emblems:39",
+      "bk:scott-emblems:75"
+     ]
+    },
+    {
+     "name": "248 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Alexishafen, New Guinea from Nov 1943",
+     "fate": "Nearly wiped out, disbanded Jul 1944",
+     "note": "Ki-43 Oscar. Crescent shapes on the fin",
+     "src": [
+      "bk:scott-emblems:39",
+      "bk:scott-emblems:73",
+      "bk:scott-emblems:122"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Light bomber sentai",
+   "text": null,
+   "src": [],
+   "rows": [
+    {
+     "name": "3 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Yokaichi 1937; Sakhalin; Philippines 1944; Noshiro Aug 1945",
+     "fate": "Destroyed at Leyte 1944, re-formed in Japan on Ki-102 Randy",
+     "note": "Ki-3, Ki-32 Mary, Ki-48 Lily, Ki-102 Randy. Red-white bars on the rudder (biplanes), later a swept boomerang shape",
+     "src": [
+      "bk:scott-emblems:15",
+      "bk:scott-emblems:84",
+      "bk:scott-emblems:86",
+      "bk:scott-emblems:103"
+     ]
+    },
+    {
+     "name": "16 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Hailang, Manchuria 1937",
+     "fate": null,
+     "note": "Later flew Ki-45 Nick, Ki-67 Peggy. Ki-3, Ki-30 Ann, Ki-48 Lily. Two bars across the fin: white, red, yellow",
+     "src": [
+      "bk:scott-emblems:21",
+      "bk:scott-emblems:108"
+     ]
+    },
+    {
+     "name": "27 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Kompong Trach Dec 1941; Toungoo Mar 1942; Philippines early 1945",
+     "fate": null,
+     "note": "Ki-30 Ann, Ki-32 Mary, Ki-51 Sonia, later Ki-45 Nick. Black bars on the fin; Nick device built from the digits 2 and 7",
+     "src": [
+      "bk:scott-emblems:24",
+      "bk:scott-emblems:78"
+     ]
+    },
+    {
+     "name": "31 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Thailand Dec 1941; Phitsanulok Mar 1942",
+     "fate": null,
+     "note": "Ki-30 Ann, then Ki-43 Oscar. Red lightning bolt on the fin with white stripes for the chutai",
+     "src": [
+      "bk:scott-emblems:25",
+      "bk:scott-emblems:66"
+     ]
+    },
+    {
+     "name": "45 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "North China 1941; Hong Kong Dec 1941; Philippines late 1944",
+     "fate": null,
+     "note": "Ki-32 Mary, Ki-48 Lily, Ki-45 Nick, Ki-102 Randy. Lily fin painted solid white, red, yellow by chutai",
+     "src": [
+      "bk:scott-emblems:13",
+      "bk:scott-emblems:26",
+      "bk:scott-emblems:77",
+      "bk:scott-emblems:83",
+      "bk:scott-emblems:102"
+     ]
+    },
+    {
+     "name": "65 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Hamfung, Korea 1937; Kyushu 1945",
+     "fate": null,
+     "note": "Ki-32 Mary, Ki-48 Lily, later Oscar. Mount Fuji outline on the fin; later a diamond",
+     "src": [
+      "bk:scott-emblems:31",
+      "bk:scott-emblems:119",
+      "bk:scott-emblems:130"
+     ]
+    },
+    {
+     "name": "75 Sentai",
+     "formed": "1938",
+     "from": null,
+     "where": "Kompong Trach Dec 1941; Netherlands East Indies Jul 1942",
+     "fate": null,
+     "note": "Ki-32 Mary, Ki-48 Lily. Mary: fin painted red with one to three white stripes; Lily: diagonal band",
+     "src": [
+      "bk:scott-emblems:33",
+      "bk:scott-emblems:68"
+     ]
+    },
+    {
+     "name": "90 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Kompong Trach Dec 1941; Okinawa Apr 1945",
+     "fate": null,
+     "note": "Ki-30 Ann, Ki-48 Lily. Lily marked a nine inside an O; aircraft named for stars",
+     "src": [
+      "bk:scott-emblems:35",
+      "bk:scott-emblems:85",
+      "bk:scott-emblems:105",
+      "bk:scott-emblems:121"
+     ]
+    },
+    {
+     "name": "208 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "But, New Guinea Sep 1943; Clark Field Jan 1945",
+     "fate": null,
+     "note": "Ki-48 Lily. Red eight flanked by two dots on a bar",
+     "src": [
+      "bk:scott-emblems:38",
+      "bk:scott-emblems:85"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Heavy bomber sentai",
+   "text": null,
+   "src": [],
+   "rows": [
+    {
+     "name": "7 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Hamamatsu 1937; Tachikawa 1940; Hamamatsu Dec 1944",
+     "fate": null,
+     "note": "Ki-20, Ki-21 Sally, Ki-67 Peggy. Outline of Mount Fuji on the fin; Peggy used a white 7 and the aircraft number from Jan 1945",
+     "src": [
+      "bk:scott-emblems:18",
+      "bk:scott-emblems:57",
+      "bk:scott-emblems:94"
+     ]
+    },
+    {
+     "name": "12 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Kunchuling 1937; Nomonhan 1939; Siem Reap Dec 1941; Bangkok Mar 1942",
+     "fate": null,
+     "note": "Ki-1, Fiat BR.20 Ruth, Ki-21 Sally. Kana letter on the rudder for each aircraft; Sally had bars across the fin",
+     "src": [
+      "bk:scott-emblems:19",
+      "bk:scott-emblems:20",
+      "bk:scott-emblems:55",
+      "bk:scott-emblems:59"
+     ]
+    },
+    {
+     "name": "14 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Chiai, Formosa 1937 and Dec 1941",
+     "fate": null,
+     "note": "Ki-21 Sally, Ki-67 Peggy. A large numeral four on the fin; some Peggys converted for special attack 1945",
+     "src": [
+      "bk:scott-emblems:20",
+      "bk:scott-emblems:95",
+      "bk:scott-emblems:108"
+     ]
+    },
+    {
+     "name": "58 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Chiamus, Manchuria 1937",
+     "fate": null,
+     "note": "Ki-21 Sally. Bars across the fin: white 1st, red 2nd, yellow 3rd",
+     "src": [
+      "bk:scott-emblems:28"
+     ]
+    },
+    {
+     "name": "60 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Kurakar Dec 1941; Singapore Jan 1942; Clark Field Mar 1942; Nanking 1943; Okinawa and China 1945",
+     "fate": null,
+     "note": "Ki-21 Sally, Ki-67 Peggy. Star between diagonal bands for 2nd chutai (1938-41); later a broad fin band",
+     "src": [
+      "bk:scott-emblems:29",
+      "bk:scott-emblems:58",
+      "bk:scott-emblems:59",
+      "bk:scott-emblems:61",
+      "bk:scott-emblems:94",
+      "bk:scott-emblems:116"
+     ]
+    },
+    {
+     "name": "61 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Tsitsihar 1937; Nomonhan 1939; Kagi, Formosa Jul 1945",
+     "fate": null,
+     "note": "Ki-21 Sally, Ki-67 Peggy. Slanted stripe on the fin",
+     "src": [
+      "bk:scott-emblems:30",
+      "bk:scott-emblems:95"
+     ]
+    },
+    {
+     "name": "74 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Tochigi Oct 1944 (48 Helen); Ochiai, Sakhalin Jul 1945",
+     "fate": null,
+     "note": "Ki-21 Sally, Ki-49 Helen, Ki-67 Peggy. Four-armed iron cross device, a play on the number",
+     "src": [
+      "bk:scott-emblems:32",
+      "bk:scott-emblems:87",
+      "bk:scott-emblems:95"
+     ]
+    },
+    {
+     "name": "98 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Nakawn, Thailand Mar 1942",
+     "fate": null,
+     "note": "Fiat Ruth, Ki-21 Sally, Ki-67 Peggy. Band across the fin; Peggy used numbers in blocks by chutai",
+     "src": [
+      "bk:scott-emblems:35",
+      "bk:scott-emblems:55"
+     ]
+    },
+    {
+     "name": "107 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Hamamatsu 1945",
+     "fate": "Disbanded end of Jul 1945",
+     "note": "Ki-67 Peggy, 22 Ki-109 bomber destroyers. Bar across the fin",
+     "src": [
+      "bk:scott-emblems:37",
+      "bk:scott-emblems:96"
+     ]
+    },
+    {
+     "name": "170 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Kengun, Japan Aug 1945",
+     "fate": null,
+     "note": "Ki-67 Peggy. Plain white tail",
+     "src": [
+      "bk:scott-emblems:37",
+      "bk:scott-emblems:95"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reconnaissance sentai",
+   "text": null,
+   "src": [],
+   "rows": [
+    {
+     "name": "2 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Kagamigahara 1937; Manchuria 1938-39",
+     "fate": null,
+     "note": "Ki-10 Perry, Ki-15 Babs, Ki-46 Dinah. Seagull over waves on the fin, two stripes",
+     "src": [
+      "bk:scott-emblems:15",
+      "bk:scott-emblems:54",
+      "bk:scott-emblems:105"
+     ]
+    },
+    {
+     "name": "8 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Pingtung 1937; Moulmein Feb 1942; Toungoo mid-1943",
+     "fate": null,
+     "note": "Ki-15 Babs, Ki-48 Lily, a few Dinah. Winged figure eight called Octopus 8",
+     "src": [
+      "bk:scott-emblems:18",
+      "bk:scott-emblems:56",
+      "bk:scott-emblems:84",
+      "bk:scott-emblems:106"
+     ]
+    },
+    {
+     "name": "10 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Tsitsihar 1937; Nomonhan 1939",
+     "fate": null,
+     "note": "Ki-15 Babs, Ki-46 Dinah. Wartime marks vary; emblem unclear",
+     "src": [
+      "bk:scott-emblems:18"
+     ]
+    },
+    {
+     "name": "15 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Changchun 1937; Clark Field Jan 1945",
+     "fate": null,
+     "note": "Ki-4, Ki-15 Babs, Ki-46 Dinah. Rays of colour from the tail root, usually with a small chrysanthemum",
+     "src": [
+      "bk:scott-emblems:20",
+      "bk:scott-emblems:51",
+      "bk:scott-emblems:81"
+     ]
+    },
+    {
+     "name": "81 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Phnom Penh Dec 1941; Lakunai, New Britain 1943",
+     "fate": null,
+     "note": "Ki-15 Babs, Ki-46 Dinah. Four-bladed cross with a streak; traveled across almost the whole theater",
+     "src": [
+      "bk:scott-emblems:34",
+      "bk:scott-emblems:60",
+      "bk:scott-emblems:80"
+     ]
+    },
+    {
+     "name": "82 Sentai",
+     "formed": "1943",
+     "from": "18 Dokuritsu Chutai",
+     "where": "China 1942",
+     "fate": null,
+     "note": "Ki-46 Dinah. Leaping tiger on the fin",
+     "src": [
+      "bk:scott-emblems:34",
+      "bk:scott-emblems:79",
+      "bk:scott-emblems:110"
+     ]
+    },
+    {
+     "name": "106 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Yachimata, Japan Apr 1945",
+     "fate": null,
+     "note": "Ki-46-III Dinah with oblique 37 mm cannon. Red triangle and oval, emblem details uncertain",
+     "src": [
+      "bk:scott-emblems:36",
+      "bk:scott-emblems:82"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Other or uncertain sentai",
+   "text": "Types changed during the war, or the books do not give them.",
+   "src": [],
+   "rows": [
+    {
+     "name": "6 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Pyongyang 1937; Manchuria 1939",
+     "fate": null,
+     "note": "Ki-32 Mary, Ki-51 Sonia. A red river across the fuselage; later an arrowhead and triangles. Type unclear after 1941",
+     "src": [
+      "bk:scott-emblems:17",
+      "bk:scott-emblems:106"
+     ]
+    },
+    {
+     "name": "13 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Kakogawa 1937; Clark Field Feb 1945",
+     "fate": null,
+     "note": "Fighter in 1937, later Ki-45 Nick. Emblem unclear; Scott doubts the common drawings",
+     "src": [
+      "bk:scott-emblems:20",
+      "bk:scott-emblems:78",
+      "bk:scott-emblems:108"
+     ]
+    },
+    {
+     "name": "21 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Palembang, Sumatra Dec 1942-Nov 1944; Burma Nov 1943",
+     "fate": null,
+     "note": "Ki-45 Nick. Three slanting slashes on the fin; no third chutai",
+     "src": [
+      "bk:scott-emblems:22",
+      "bk:scott-emblems:77",
+      "bk:scott-emblems:110"
+     ]
+    },
+    {
+     "name": "53 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Matsudo, Japan Feb 1945",
+     "fate": null,
+     "note": "Ki-45 Nick. A number five formed from a swoosh; four aircraft stripped for ramming B-29s",
+     "src": [
+      "bk:scott-emblems:28",
+      "bk:scott-emblems:78",
+      "bk:scott-emblems:114"
+     ]
+    },
+    {
+     "name": "95 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Manchukuo mid-1944",
+     "fate": null,
+     "note": "Ki-49 Helen. No tail device; diagonal fuselage band",
+     "src": [
+      "bk:scott-emblems:35",
+      "bk:scott-emblems:87"
+     ]
+    },
+    {
+     "name": "Teisin Sentai",
+     "formed": null,
+     "from": "Teisin Rentai",
+     "where": "Palembang Jan 1942; Tachikawa",
+     "fate": null,
+     "note": "Parachute unit; Ki-34, Ki-57 Topsy. An open parachute",
+     "src": [
+      "bk:scott-emblems:39",
+      "bk:scott-emblems:68"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Independent chutai",
+   "text": "Independent companies, many of which formed or became sentai.",
+   "src": [
+    "bk:scott-emblems:4"
+   ],
+   "rows": [
+    {
+     "name": "10 Dokuritsu Chutai",
+     "formed": null,
+     "from": null,
+     "where": "China 1937",
+     "fate": null,
+     "note": "Ki-10, Ki-27 Nate. Black or blue and white rudder. Became 25 Sentai in 1942",
+     "src": [
+      "bk:scott-emblems:40",
+      "bk:scott-emblems:123"
+     ]
+    },
+    {
+     "name": "18 Dokuritsu Chutai",
+     "formed": null,
+     "from": null,
+     "where": "China 1939; Hankow 1939-40",
+     "fate": null,
+     "note": "Ki-15 Babs, Ki-46. Tiger on the fuselage side, no tail marking. Became 82 Sentai",
+     "src": [
+      "bk:scott-emblems:40",
+      "bk:scott-emblems:56",
+      "bk:scott-emblems:109",
+      "bk:scott-emblems:110"
+     ]
+    },
+    {
+     "name": "24 Dokuritsu Chutai",
+     "formed": "1944",
+     "from": "1 Chutai, 54 Sentai",
+     "where": "Palembang, Sumatra Feb 1944",
+     "fate": null,
+     "note": "Ki-43 Oscar, Ki-84 Frank. Red eagle on the fin",
+     "src": [
+      "bk:scott-emblems:41",
+      "bk:scott-emblems:114"
+     ]
+    },
+    {
+     "name": "47 Dokuritsu Chutai",
+     "formed": "1941",
+     "from": null,
+     "where": "Tachikawa; Malaya Jan 1942; Pegu, Burma Mar 1942; back to Japan Apr 1942",
+     "fate": "Became 47 Sentai Oct 1943",
+     "note": "Ki-44 Tojo trials. Ronin disc on the fuselage",
+     "src": [
+      "bk:scott-emblems:41",
+      "bk:scott-emblems:73",
+      "bk:scott-emblems:112",
+      "bk:scott-emblems:123"
+     ]
+    },
+    {
+     "name": "84 Dokuritsu Chutai",
+     "formed": null,
+     "from": null,
+     "where": "South China 1938",
+     "fate": null,
+     "note": "Ki-27 Nate. Red fuselage stripes; carried the red eagle of 64 Sentai",
+     "src": [
+      "bk:scott-emblems:42",
+      "bk:scott-emblems:62"
+     ]
+    },
+    {
+     "name": "89 Dokuritsu Chutai",
+     "formed": null,
+     "from": null,
+     "where": "Labuan, Borneo Aug 1945",
+     "fate": null,
+     "note": "Ki-51 Sonia. Orange figure eight; flew surrender delegation",
+     "src": [
+      "bk:scott-emblems:42",
+      "bk:scott-emblems:89"
+     ]
+    },
+    {
+     "name": "3 Dokuritsu Chutai",
+     "formed": null,
+     "from": null,
+     "where": "Kengun, Japan 1945",
+     "fate": null,
+     "note": "Ki-21 Sally. Horizontal red bars on the fin. Carried Giretsu troops to Yontan on 24 May 1945",
+     "src": [
+      "bk:scott-emblems:40",
+      "bk:scott-emblems:61"
+     ]
+    },
+    {
+     "name": "23 Dokuritsu Chutai",
+     "formed": null,
+     "from": null,
+     "where": "Karenko, Formosa 1945",
+     "fate": null,
+     "note": "Ki-61 Tony. Red arrow device outlined in maroon",
+     "src": [
+      "bk:scott-emblems:41",
+      "bk:scott-emblems:92"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Special attack units",
+   "text": "Units are named for their tasks and aircraft; the count is in the first row.",
+   "src": [
+    "bk:scott-emblems:6"
+   ],
+   "rows": [
+    {
+     "name": "Shimbu-tai (army special attack units)",
+     "formed": "1944",
+     "from": null,
+     "where": "Philippines from late 1944; Okinawa 1945",
+     "fate": null,
+     "note": "About 170 formed, highest number found 182. Notionally 12 aircraft each. Winged bombs, arrows, eagles and lightning common; some carried only numbers. The Hitachi training division formed 57",
+     "src": [
+      "bk:scott-emblems:7",
+      "bk:scott-emblems:129"
+     ]
+    },
+    {
+     "name": "Giretsu raiders",
+     "formed": null,
+     "from": null,
+     "where": "Kengun to Yontan and Kadena, Okinawa 24 May 1945",
+     "fate": null,
+     "note": "Sally bombers of 3 Dokuritsu Chutai (nine took part); eight to ten men from one crash-landed Sally destroyed or damaged 32 US Marine aircraft",
+     "src": [
+      "bk:scott-emblems:61"
+     ]
+    },
+    {
+     "name": "Shinten Seiku-tai, 47 Sentai",
+     "formed": "1944",
+     "from": null,
+     "where": "Narimasu, Japan late 1944",
+     "fate": null,
+     "note": "Ki-44; B-29 ramming; Ronin device",
+     "src": [
+      "bk:scott-emblems:75"
+     ]
+    },
+    {
+     "name": "Shinten Seiku-tai, 244 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Chofu, Aug 1945",
+     "fate": null,
+     "note": "Ki-61-II; B-29 ramming",
+     "src": [
+      "bk:scott-emblems:94"
+     ]
+    },
+    {
+     "name": "Shinten Seiku-tai, 53 Sentai",
+     "formed": null,
+     "from": null,
+     "where": "Tokyo area",
+     "fate": null,
+     "note": "Four Ki-45 stripped of guns; arrow marking on fuselage",
+     "src": [
+      "bk:scott-emblems:114"
+     ]
+    },
+    {
+     "name": "19 Shimbu-tai",
+     "formed": null,
+     "from": null,
+     "where": "Chofu 29-31 Mar 1945, then Chiran for Okinawa",
+     "fate": null,
+     "note": "Ki-43-III, guns removed; emblem based on the kanji for nine",
+     "src": [
+      "bk:scott-emblems:127"
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "Order of battle, December 1941",
+   "text": [
+    "Southern Indo-China, supporting the 15th and 25th Armies: 3rd Air Division. 3rd Brigade: 27, 59, 75 and 90 Sentai at Kompong Trach. 7th Brigade: 12, 60, 64 and 98 Sentai at Siem Reap, Kurakar and Duong Dong. 10th Brigade: 31, 62 and 77 Sentai and 70 Independent Chutai. 12th Brigade: 1, 11 and 81 Sentai at Kompong Trach, Kukan and Phnom Penh. 15th and 83rd Independent Wings held independent chutai; Southern Army also held the 21st Independent Wing and transport chutai.",
+    "Formosa: 5th Air Division, 4th Brigade, with 8, 14, 16, 24 and 50 Sentai, plus the 10th Independent Wing at Pintung. A detachment of 16 bombers and 45 Sentai flew against Hong Kong with the 23rd Army. Scott labels these units as divisions; Rottman says the name came in mid-1942."
+   ],
+   "src": [
+    "bk:scott-emblems:12",
+    "bk:scott-emblems:13",
+    "bk:rottman-south:25"
+   ]
+  },
+  {
+   "title": "How air units tied into the ground campaigns",
+   "text": [
+    "Air commands were placed under theater commanders: the 2nd Air Army with the Kwantung Army, the 3rd with Southern Army, the 4th with the 8th Area Army, the 5th with the China Expeditionary Army.",
+    "Malaya and Burma: the 3rd and 5th Divisions supported the 25th Army and the Burma advance in 1941-42. New Guinea: the 6th Air Division moved to Wewak in 1943 as the 18th Army advanced. Okinawa: special attack units flew from Japan and Formosa in 1945. Nomonhan: 1939 air strength for the Kwantung Army ran from 12 to 37 aircraft per sentai. Rottman counts 1,500 front-line aircraft on 8 Dec 1941."
+   ],
+   "src": [
+    "bk:tm1944:53",
+    "bk:rottman-south:25",
+    "bk:rottman-south:82",
+    "bk:scott-emblems:12"
+   ]
+  },
+  {
+   "title": "Strength at the end",
+   "text": [
+    "Hayashi gives the Army's air plan for Okinawa as 970 aircraft: 220 from the 6th Air Army and 300 special attack planes from the homeland, 200 from the 8th Air Division and 250 special attack planes from Formosa. By June 1945 IGHQ was forming 240 of a planned 500 squadrons (143 fighter, 33 heavy bomber, 15 light bomber, 32 reconnaissance, 10 transport and 7 anti-submarine) and had made about 2,000 special attack aircraft. At the surrender he counts 15 air divisions, including training divisions, and about 9,000 aircraft, 6,000 of them in the homeland. His table of Manchuria and Korea shows 30 squadrons (300 aircraft) in 1941, 56 (560) in 1942, 50 (500) in 1943, 12 (120) in 1944 and 5 (50) in 1945."
+   ],
+   "src": [
+    "bk:hayashi-kogun:141",
+    "bk:hayashi-kogun:157",
+    "bk:hayashi-kogun:173",
+    "bk:hayashi-kogun:182"
+   ]
+  }
+ ],
+ "differ": [
+  "Scott labels Dec 1941 forces as air divisions and air armies; Rottman says both names began in mid-1942.",
+  "The 1944 US handbook says Army aircraft carried no fuselage hinomaru; Scott says they were dropped 1937 to 1942 and later returned.",
+  "Scott's chart shows five air armies and a Supreme Air Army (Kokusogun); English Wikipedia lists a Sixth Air Army and an Air General Army, and Ness mentions the 6th Air Army by 1944-45. The sources used give no formation dates for them.",
+  "Dunnigan says a hikodan (air brigade) had four or more sentai, one of them reconnaissance, and a sentai three or more chutai of 9 to 12 aircraft; the intro here follows Scott and the 1944 US handbook, with two or three sentai to a brigade. [[bk:dunnigan-encyc:327]]",
+  "Hayashi has the Sixth Air Army set up on 26 December 1944, the Air General Army on 5 April 1945 and the Fifth Air Army's headquarters ordered in February 1944; Scott gives no date for any of them. The Fifth is at Nanking in Scott, at Seoul in Hayashi for August 1945. [[bk:hayashi-kogun:115]];[[bk:hayashi-kogun:156]];[[bk:hayashi-kogun:167]]",
+  "Hayashi has the 4th Air Army made of the 6th and 7th Air Divisions in July 1943 and of the 4th and 7th, with the 2nd attached, in September 1944. [[bk:hayashi-kogun:67]];[[bk:hayashi-kogun:121]]"
+ ],
+ "sources": [
+  "bk:rottman-south",
+  "bk:scott-emblems",
+  "bk:tm1944",
+  "bk:hayashi-kogun",
+  "bk:morton-strategy",
+  "bk:dunnigan-encyc"
+ ]
+}

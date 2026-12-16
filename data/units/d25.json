@@ -1,0 +1,116 @@
+{
+ "id": "d25",
+ "name": "25th Division",
+ "ja": "第25師団",
+ "callsign": "国 Kuni (Country)",
+ "kind": "division",
+ "cohort": "new39",
+ "home": "Dongning, Manchuria",
+ "raised": "1940-07-10",
+ "ended": "1945-08",
+ "fate": "demobilised",
+ "fateNote": "In reserve at Kobayashi, Miyazaki, when the war ended; never in combat.",
+ "tag": "Five years of waiting: never fired a shot in battle",
+ "stays": [
+  {
+   "from": "1940-07-10",
+   "th": "MAN",
+   "army": "a5",
+   "place": "Dongning → Linkou",
+   "note": "Raised from two regiments in Manchuria and one from Japan."
+  },
+  {
+   "from": "1941-09",
+   "th": "MAN",
+   "army": "a20",
+   "place": "Linkou, eastern Manchuria",
+   "note": "Transferred to the new 20th Army facing the Soviet Maritime Province."
+  },
+  {
+   "from": "1944-10",
+   "th": "MAN",
+   "army": "aa1",
+   "place": "Linkou, eastern Manchuria",
+   "note": "Stayed behind when 20th Army headquarters went to China."
+  },
+  {
+   "from": "1945-03",
+   "th": "JPN",
+   "army": "aa16",
+   "place": "Kobayashi, Miyazaki",
+   "note": "Brought to southern Kyushu as a mobile reserve against invasion; worked with 57th Army. Hayashi's final order of battle for Kyushu lists the 25th Division at Kobayashi 'under direct command of the Sixteenth Area Army', with the 57th and 216th Divisions, and not among the 57th Army's divisions [[bk:hayashi-kogun:165; bk:hayashi-kogun:167]]."
+  }
+ ],
+ "regiments": [
+  "14th Infantry (Kokura)",
+  "40th Infantry (Tottori)",
+  "70th Infantry (Sasayama)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Kuwabara Shirō",
+   "ja": "桑原四郎",
+   "from": "1940-08-01"
+  },
+  {
+   "name": "Akashiba Yaezō",
+   "ja": "赤柴八重蔵",
+   "from": "1941-10-15"
+  },
+  {
+   "name": "Katō Reizō",
+   "ja": "加藤怜三",
+   "from": "1943-10-29"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The 25th was one of the Kwantung Army's frontier divisions, posted around Linkou from 1940. It stayed in Manchuria while others were sent to the Pacific, and in March 1945 it returned to Kyushu to meet the expected American landings. The war ended before it fought.",
+ "story": [
+  {
+   "date": "1940-07-10",
+   "title": "Formed at Dongning",
+   "text": "The division was assembled on the Soviet border from existing regiments and settled at Linkou."
+  },
+  {
+   "date": "1941-07",
+   "title": "Kwantung Army special manoeuvres",
+   "text": "It was mobilised with the rest of the Kwantung Army for a possible war with the Soviet Union, which was not launched."
+  },
+  {
+   "date": "1941-09",
+   "title": "Joins 20th Army",
+   "text": "The new 20th Army took over this stretch of the eastern frontier with the 8th and 25th Divisions."
+  },
+  {
+   "date": "1945-03",
+   "title": "Recalled to Kyushu",
+   "text": "The division was chosen for homeland defence and moved to Kobayashi in Miyazaki prefecture."
+  },
+  {
+   "date": "1945-08",
+   "title": "War ends without battle",
+   "text": "It was still preparing to counter-attack a landing in southern Kyushu when Japan surrendered."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:25th Division (Imperial Japanese Army)",
+  "ja:第25師団 (日本軍)",
+  "ja:第20軍 (日本軍)",
+  "ja:第57軍 (日本軍)",
+  "ja:第16方面軍 (日本軍)",
+  "en:Kantokuen",
+  "bk:hayashi-kogun:165",
+  "bk:hayashi-kogun:167",
+  "bk:hayashi-kogun:221",
+  "bk:dunnigan-encyc:329"
+ ],
+ "uncertain": [
+  "The division's own pages mention only 5th Army in Manchuria; Kwantung Army and 20th Army pages list it under 20th Army from late 1941.",
+  "Its assignment between 20th Army's departure (October 1944) and March 1945 is not stated; First Area Army, 20th Army's parent, is inferred.",
+  "In Kyushu 16th Area Army lists it as directly controlled, while the 57th Army page includes it in its operational order of battle. Hayashi's list agrees with the area-army reading: the 25th appears under direct command of 16th Area Army, while the 57th Army's divisions are the 86th, 154th, 156th, 212th and others [[bk:hayashi-kogun:165; bk:hayashi-kogun:167]].",
+  "Dunnigan says the 25th was 'in Manchuria for the entire war' [[bk:dunnigan-encyc:329]]; Hayashi and JA put it in Kyushu from March 1945 [[bk:hayashi-kogun:167; ja:第25師団 (日本軍)]], which is followed.",
+  "Akashiba Yaezo: Hayashi's digest dates his command of the 25th Division to October 1942 (after a post as Director of the Military Academy from October 1941), and his move to the 1st Guards Division to October 1943 [[bk:hayashi-kogun:221]]. The commander list here has him from 15 October 1941 [[ja:第25師団 (日本軍)]]. The October 1943 handover agrees; the start is a year apart and is not resolved. He was 53rd Army commander at the end [[bk:hayashi-kogun:165]]."
+ ]
+}

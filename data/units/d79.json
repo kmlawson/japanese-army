@@ -1,0 +1,88 @@
+{
+ "id": "d79",
+ "name": "79th Division",
+ "ja": "第79師団",
+ "callsign": "奏 Sō (Play)",
+ "kind": "division",
+ "cohort": "final",
+ "home": "Ranam (Nanam), northern Korea",
+ "raised": "1945-02-06",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered to Soviet forces at Tumen",
+ "tag": "Korean garrison division caught at Tumen by the Soviets",
+ "stays": [
+  {
+   "from": "1945-02-06",
+   "th": "KOR",
+   "army": "aa17",
+   "place": "Ranam, northern Korea",
+   "note": "Formed from the depots of the 19th and 20th Divisions. Hayashi says it was built around the remainder of the 19th Division as the first step in strengthening Korea, which was then divided into five divisional districts [[bk:hayashi-kogun:172]]."
+  },
+  {
+   "from": "1945-05-30",
+   "th": "KOR",
+   "army": "kwantung",
+   "place": "Ranam, northern Korea",
+   "note": "Transferred to the Kwantung Army."
+  },
+  {
+   "from": "1945-07",
+   "th": "MAN",
+   "army": "a3",
+   "place": "Tumen, on the Korean border",
+   "note": "Fortifying its sector when the Soviet Union attacked. Hayashi puts it in the Third Army (headquarters moved to Yanji, new positions along the Hsinking-Tumen railway) with the 112th, 127th and 128th Divisions [[bk:hayashi-kogun:174]]."
+  }
+ ],
+ "regiments": [
+  "289th Infantry (Ranam)",
+  "290th Infantry (Hoeryong)",
+  "291st Infantry (Ranam)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Ōta Sadamasa",
+   "ja": "太田貞昌",
+   "from": "1945-02-20"
+  }
+ ],
+ "strengthNote": "15,633 men; rated about 55 per cent combat-effective in August 1945, the best in 3rd Army (EN). Ness gives an authorised 18,471 [[bk:ness-1:180]].",
+ "summary": "The 79th was assembled at Ranam in February 1945 from the rear parties of the 19th and 20th Divisions, which had gone to the Philippines and New Guinea. It moved to the Manchurian border in July. One battalion was badly hurt in the Soviet offensive, but most of the division had hardly fought when the ceasefire came. Hayashi confirms that the 20th Division left Seoul for New Guinea in January 1943 and the 19th went from Ranan to the Philippines in December 1944 [[bk:hayashi-kogun:171]].",
+ "story": [
+  {
+   "date": "1945-02-06",
+   "title": "Formed in northern Korea",
+   "text": "The depot of the 19th Division provided the core, with part of the 20th's."
+  },
+  {
+   "date": "1945-07",
+   "title": "Moves to Tumen",
+   "text": "Under 3rd Army it began fortifying the border crossing. About 1,000 men were handed over to the new 139th Division."
+  },
+  {
+   "date": "1945-08",
+   "title": "Soviet offensive",
+   "text": "The 3rd Battalion of the 291st Infantry took heavy losses. Most other units had not been fully engaged before the fighting stopped."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:79th Division (Imperial Japanese Army)",
+  "ja:第79師団 (日本軍)",
+  "ja:第3軍 (日本軍)",
+  "ja:第17方面軍 (日本軍)",
+  "bk:hayashi-kogun:171",
+  "bk:hayashi-kogun:172",
+  "bk:hayashi-kogun:174",
+  "bk:dunnigan-encyc:331"
+ ],
+ "uncertain": [
+  "The first higher command (17th Area Army) is inferred: it replaced the Korea Army on 6 February 1945.",
+  "The 30 May 1945 transfer to the Kwantung Army is from EN; JA gives only July, with 3rd Army.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Ōta Sadamasa.",
+  "Ness says the division was activated in February 1945 from the 19th Depot Division alone, authorised at 18,471 men [[bk:ness-1:180]]. EN and JA name the depots of both the 19th and 20th Divisions [[en:79th Division (Imperial Japanese Army)]].",
+  "The summary's remark that the 19th and 20th Divisions had gone to New Guinea and the Philippines is now supported: 20th Division Seoul to New Guinea in January 1943 and 19th Division Ranan to the Philippines in December 1944 [[bk:hayashi-kogun:171]]. The Dunnigan entry's 'Formed on Luzon in 1944', lightly engaged in January 1945 and retiring into the eastern mountains, is rejected as a confusion with the 19th Division: Hayashi has the 79th activated in Korea from the 19th's remainder and in the Third Army in Manchuria at the surrender [[bk:dunnigan-encyc:331; bk:hayashi-kogun:172; bk:hayashi-kogun:174]].",
+  "Hayashi, like Ness, says the 79th was built around the 19th Division's remainder alone [[bk:hayashi-kogun:172; bk:ness-1:180]], where EN and JA name the depots of both the 19th and 20th Divisions; Hayashi does not name an area army for it."
+ ]
+}

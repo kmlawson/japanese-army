@@ -1,0 +1,103 @@
+{
+ "id": "x-nagano",
+ "name": "Nagano Detachment",
+ "ja": "永野支隊",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "62nd Infantry (21st Division)",
+ "raised": "1942-02",
+ "ended": "1942-12-05",
+ "fate": "merged",
+ "fateNote": "Rejoined the 21st Division in Indochina, December 1942",
+ "tag": "Extra weight for the final assault on Bataan",
+ "stays": [
+  {
+   "from": "1942-02-26",
+   "th": "PHI",
+   "army": "a14",
+   "place": "Lingayen → Bataan",
+   "note": "Reinforced the second Bataan offensive."
+  },
+  {
+   "from": "1942-04-10",
+   "th": "PHI",
+   "army": "a14",
+   "place": "central Luzon",
+   "note": "Garrison of central Luzon after Bataan, before the Visayas operation [[ja:歩兵第62連隊]]. The date is approximate."
+  },
+  {
+   "from": "1942-05-20",
+   "th": "PHI",
+   "army": "a14",
+   "place": "Visayas",
+   "note": "Occupied Negros, Bohol, Leyte and Samar between 20 and 25 May [[bk:rottman-conquest:72]]."
+  },
+  {
+   "from": "1942-06",
+   "th": "PHI",
+   "army": "a14",
+   "place": "central Luzon",
+   "note": "Occupation duty until it left for Indochina in December. The month is inferred."
+  }
+ ],
+ "regiments": [
+  "62nd Infantry"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Nagano Kameichiro",
+   "ja": "永野",
+   "from": "1942-02"
+  }
+ ],
+ "strengthNote": "3,939 men: the 21st Infantry Group HQ, the 62nd Infantry, a battalion of the 51st Mountain Artillery and a company of the 21st Engineers [[bk:rottman-conquest:69]].",
+ "summary": "When the first attack on Bataan failed, this regimental group was taken from the 21st Division as reinforcement. It stayed in the Philippines until the end of 1942 and then joined its division in northern Indochina.",
+ "story": [
+  {
+   "date": "1942-02-26",
+   "title": "Lingayen Gulf",
+   "text": "The 62nd Infantry landed to reinforce the 14th Army."
+  },
+  {
+   "date": "1942-04-03",
+   "title": "Second Bataan offensive",
+   "text": "It took part in the assault that brought the surrender of the peninsula on 9 April."
+  },
+  {
+   "date": "1942-05-20",
+   "title": "The Visayas",
+   "text": "The detachment occupied Negros, Bohol, Leyte and Samar between 20 and 25 May, against only small US-Filipino forces [[bk:rottman-conquest:72]]."
+  },
+  {
+   "date": "1942-12-05",
+   "title": "To Indochina",
+   "text": "After occupation duty on Luzon and operations in the Visayas, the regiment moved to Indochina."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d21",
+  "date": "1942-02"
+ },
+ "mergeTo": {
+  "unit": "d21",
+  "date": "1942-12-05"
+ },
+ "sources": [
+  "ja:歩兵第62連隊",
+  "ja:フィリピンの戦い (1941年-1942年)",
+  "ja:第21師団 (日本軍)",
+  "bk:hayashi-kogun:136",
+  "bk:morton-strategy:196",
+  "bk:morton-strategy:181"
+ ],
+ "uncertain": [
+  "Rottman gives the commander as Major General Nagano Kameichiro [[bk:rottman-conquest:69]]. The Japanese characters for his given name are not in the sources used, so the JA field shows the family name only.",
+  "The central Luzon stay starts in June 1942 as an estimate; the sources give the Visayas landings of 20 to 25 May and the departure in December but nothing between.",
+  "JA's regiment page orders events as: Bataan ended, April garrison of central Luzon, then the Visayas campaign, then the move to Indochina on 5 December [[ja:歩兵第62連隊]]; the April and June central Luzon stays are placed from that order and dated by estimate.",
+  "Hayashi says the 16th Army commander in 1944 was Lieutenant General Nagano Yuichiro [[bk:hayashi-kogun:136]]; that is a different man from this detachment's commander, Nagano Kameichiro, and should not be mixed up.",
+  "Morton places the Visayas garrisons on Panay, Cebu, Bohol, Leyte and other islands while the Americans fought on Luzon [[bk:morton-strategy:181]], and the Visayan-Mindanao Force under General Sharp from 4 March [[bk:morton-strategy:196]]. This is the defending side the Nagano Detachment met in the Visayas operation of May; the Morton pages do not name the Japanese unit."
+ ]
+}

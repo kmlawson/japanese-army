@@ -1,0 +1,2887 @@
+{
+ "slice": "central",
+ "units": [
+  {
+   "id": "us-2mardiv",
+   "name": "2nd Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-03-01",
+     "to": "1943-10-31",
+     "place": "Wellington, New Zealand",
+     "ll": [
+      174.78,
+      -41.29
+     ],
+     "q": "sure",
+     "note": "Advance Echelon reassembled at Wellington by 1 Mar 1943 for rest and retraining; the division HQ and rear echelon had stayed in New Zealand.",
+     "src": [
+      "bk:rottman-usmc:131",
+      "bk:rottman-usmc:132"
+     ]
+    },
+    {
+     "from": "1943-11-01",
+     "to": "1943-11-19",
+     "place": "At sea, New Zealand to the Gilberts",
+     "ll": [
+      176.0,
+      -10.0
+     ],
+     "q": "approx",
+     "r": 1500,
+     "note": "Departed New Zealand 1 Nov 1943; transit track not given.",
+     "src": [
+      "bk:rottman-usmc:132"
+     ]
+    },
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-23",
+     "place": "Betio, Tarawa Atoll",
+     "ll": [
+      172.93,
+      1.36
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "ev": "tarawa43",
+     "note": "Assaulted Betio 20 Nov 1943; island secured 23 Nov (1321).",
+     "src": [
+      "bk:rottman-usmc:132",
+      "bk:rottman-usmc:301",
+      "en:Battle of Tarawa"
+     ]
+    },
+    {
+     "from": "1943-11-24",
+     "to": "1943-12-04",
+     "place": "Tarawa Atoll",
+     "ll": [
+      172.93,
+      1.36
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "ev": "tarawa43",
+     "note": "Rottman gives the Tarawa Atoll assault as 20 Nov-4 Dec 1943 (clearing the other islets); the 6th Marines remained as garrison about two more months.",
+     "src": [
+      "bk:rottman-usmc:301",
+      "bk:rottman-usmc:132"
+     ]
+    },
+    {
+     "from": "1943-12-05",
+     "to": "1944-05-27",
+     "place": "Camp Tarawa, Kamuela, Hawaii",
+     "ll": [
+      155.68,
+      20.02
+     ],
+     "q": "approx",
+     "r": 15,
+     "note": "Moved to Hawaii for recovery and rebuilding; Camp Tarawa on the Parker Ranch established Dec 1943. Exact arrival date not stated; 6th Marines joined later from Tarawa.",
+     "src": [
+      "bk:rottman-usmc:132",
+      "bk:rottman-usmc:50"
+     ]
+    },
+    {
+     "from": "1944-05-28",
+     "to": "1944-06-14",
+     "place": "At sea, Hawaii to Saipan via Eniwetok",
+     "ll": [
+      160.0,
+      15.0
+     ],
+     "q": "approx",
+     "r": 1200,
+     "note": "Departed Hawaii at end of May and rendezvoused with VAC at Eniwetok in early June.",
+     "src": [
+      "bk:rottman-usmc:132"
+     ]
+    },
+    {
+     "from": "1944-06-15",
+     "to": "1944-07-15",
+     "place": "Saipan",
+     "ll": [
+      145.72,
+      15.18
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "vs": [
+      "d43",
+      "x-imb47"
+     ],
+     "ev": "marianas",
+     "note": "Assaulted Saipan 15 Jun at Charan Kanoa beside the 4th Marine Division; Rottman has the mission complete 15 Jul (island secured 9 Jul).",
+     "src": [
+      "bk:rottman-usmc:132",
+      "en:Battle of Saipan",
+      "bk:rottman-usmc:319"
+     ]
+    },
+    {
+     "from": "1944-07-16",
+     "to": "1944-07-23",
+     "place": "Saipan",
+     "ll": [
+      145.72,
+      15.18
+     ],
+     "q": "approx",
+     "r": 5,
+     "parent": "us-5amphcorps",
+     "note": "Rest and re-embarkation on Saipan before the Tinian shore-to-shore assault.",
+     "src": [
+      "bk:rottman-usmc:132"
+     ]
+    },
+    {
+     "from": "1944-07-24",
+     "to": "1944-08-10",
+     "place": "Tinian",
+     "ll": [
+      145.64,
+      15.0
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "vs": [
+      "d29"
+     ],
+     "ev": "marianas",
+     "note": "Feint off Tinian Town 24 Jul by 2nd and 8th Marines; rest of division landed behind the 4th MD on the north coast. Rottman: operation completed 10 Aug (island secured 1 Aug).",
+     "src": [
+      "bk:rottman-usmc:132",
+      "en:Battle of Tinian",
+      "bk:rottman-usmc:328"
+     ]
+    },
+    {
+     "from": "1944-08-11",
+     "to": "1945-03-20",
+     "place": "Saipan",
+     "ll": [
+      145.72,
+      15.18
+     ],
+     "q": "sure",
+     "note": "2nd, 6th and 10th Marines went back to Saipan (8th Marines stayed on Tinian); mop-up through 1944, division concentrated and rebuilt on Saipan at year end.",
+     "src": [
+      "bk:rottman-usmc:132",
+      "en:Battle of Tinian"
+     ]
+    },
+    {
+     "from": "1945-03-21",
+     "to": "1945-04-10",
+     "place": "Off southeast Okinawa (Minatoga demonstration)",
+     "ll": [
+      127.8,
+      26.1
+     ],
+     "q": "approx",
+     "r": 40,
+     "parent": "us-3amphcorps",
+     "ev": "okinawa",
+     "note": "IIIAC/Tenth Army floating reserve and Demonstration Force: demonstrated off the Minatoga beaches 1-2 Apr 1945, then Tenth Army reserve; released 11 Apr. Rottman text says 'departed Saipan in May', an evident misprint for March.",
+     "src": [
+      "bk:rottman-usmc:132",
+      "bk:rottman-usmc:358",
+      "en:Battle of Okinawa"
+     ]
+    },
+    {
+     "from": "1945-04-11",
+     "to": "1945-09-15",
+     "place": "Saipan",
+     "ll": [
+      145.72,
+      15.18
+     ],
+     "q": "sure",
+     "note": "Returned to Saipan 11 Apr 1945 as area reserve; all elements (incl. 8th Marines from Okinawa) reassembled on Saipan Jun-Jul 1945.",
+     "src": [
+      "bk:rottman-usmc:132"
+     ]
+    },
+    {
+     "from": "1945-09-16",
+     "to": "1945-12-31",
+     "place": "Nagasaki, Kyushu",
+     "ll": [
+      129.87,
+      32.75
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "note": "HQ landed at Nagasaki 16 Sep 1945, main body 23 Sep; occupation duty (division remained to Jul 1946).",
+     "src": [
+      "bk:rottman-usmc:132"
+     ]
+    }
+   ],
+   "note": "Formed from 2nd Marine Brigade 1941. After Okinawa the main body of the division stayed out of the Okinawa fighting except the detached 8th Marines (see us-8marines).",
+   "src": [
+    "bk:rottman-usmc:131",
+    "bk:rottman-usmc:132",
+    "bk:rottman-usmc:134"
+   ]
+  },
+  {
+   "id": "us-4mardiv",
+   "name": "4th Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-08-16",
+     "to": "1944-01-12",
+     "place": "Camp Pendleton, California",
+     "ll": [
+      -117.35,
+      33.3
+     ],
+     "q": "sure",
+     "note": "Activated 16 Aug 1943 at Camp Pendleton and trained under the Troop Training Unit, Amphibious Training Command, Pacific Fleet.",
+     "src": [
+      "bk:rottman-usmc:136"
+     ]
+    },
+    {
+     "from": "1944-01-13",
+     "to": "1944-01-30",
+     "place": "At sea, California to the Marshalls",
+     "ll": [
+      -170.0,
+      15.0
+     ],
+     "q": "approx",
+     "r": 2000,
+     "note": "Departed 13 Jan 1944 for the Central Pacific, the first Marine division committed direct from the States (4,300-mile shore-to-shore assault).",
+     "src": [
+      "bk:rottman-usmc:136"
+     ]
+    },
+    {
+     "from": "1944-01-31",
+     "to": "1944-02-08",
+     "place": "Roi-Namur, Kwajalein Atoll",
+     "ll": [
+      167.47,
+      9.4
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "ev": "marshalls",
+     "note": "Seized outlying islets 31 Jan 1944 and landed on Roi and Namur 1 Feb (Roi secured 1 Feb, Namur 2 Feb); operation completed 8 Feb.",
+     "src": [
+      "bk:rottman-usmc:136",
+      "bk:rottman-usmc:312",
+      "en:Battle of Kwajalein"
+     ]
+    },
+    {
+     "from": "1944-02-09",
+     "to": "1944-05-28",
+     "place": "Marine Camp, Kahului Harbor, Maui",
+     "ll": [
+      156.47,
+      20.89
+     ],
+     "q": "approx",
+     "r": 10,
+     "note": "Relocated to Kahului Harbor, Maui at the end of Feb 1944 for rest (camp established Jan 1944). Rottman gives only 'end of the month' for the move.",
+     "src": [
+      "bk:rottman-usmc:136",
+      "bk:rottman-usmc:50"
+     ]
+    },
+    {
+     "from": "1944-05-29",
+     "to": "1944-06-14",
+     "place": "At sea, Hawaii to the Marianas",
+     "ll": [
+      160.0,
+      15.0
+     ],
+     "q": "approx",
+     "r": 1200,
+     "note": "Departed for the Marianas at end of May 1944 (staged via Eniwetok).",
+     "src": [
+      "bk:rottman-usmc:136"
+     ]
+    },
+    {
+     "from": "1944-06-15",
+     "to": "1944-07-23",
+     "place": "Saipan",
+     "ll": [
+      145.72,
+      15.18
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "vs": [
+      "d43",
+      "x-imb47"
+     ],
+     "ev": "marianas",
+     "note": "Assaulted Saipan 15 Jun 1944 (Blue and Yellow Beaches south of Charan Kanoa) under VAC Northern Troops; reached Marpi Point 8-9 Jul.",
+     "src": [
+      "bk:rottman-usmc:136",
+      "en:Battle of Saipan"
+     ]
+    },
+    {
+     "from": "1944-07-24",
+     "to": "1944-08-01",
+     "place": "Tinian",
+     "ll": [
+      145.64,
+      15.0
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "vs": [
+      "d29"
+     ],
+     "ev": "marianas",
+     "note": "Four-mile shore-to-shore assault on the White Beaches of north Tinian on 24 Jul; fought there until 1 Aug.",
+     "src": [
+      "bk:rottman-usmc:136",
+      "en:Battle of Tinian"
+     ]
+    },
+    {
+     "from": "1944-08-02",
+     "to": "1944-08-14",
+     "place": "Saipan/Tinian",
+     "ll": [
+      145.72,
+      15.18
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Between Tinian and the move to Maui in mid-Aug; location not stated.",
+     "src": [
+      "bk:rottman-usmc:137"
+     ]
+    },
+    {
+     "from": "1944-08-15",
+     "to": "1945-01-12",
+     "place": "Marine Camp, Kahului Harbor, Maui",
+     "ll": [
+      156.47,
+      20.89
+     ],
+     "q": "approx",
+     "r": 10,
+     "note": "Moved to Kahului Harbor in mid-Aug 1944 for rest and rebuilding; departure for Iwo Jima not dated in Rottman beyond the 19 Feb assault.",
+     "src": [
+      "bk:rottman-usmc:137"
+     ]
+    },
+    {
+     "from": "1945-01-13",
+     "to": "1945-02-18",
+     "place": "At sea, Hawaii to Iwo Jima via the Marianas",
+     "ll": [
+      155.0,
+      20.0
+     ],
+     "q": "approx",
+     "r": 1500,
+     "note": "Embarked for Operation Detachment; dates of departure are inferred.",
+     "src": [
+      "bk:rottman-usmc:137"
+     ]
+    },
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-16",
+     "place": "Iwo Jima",
+     "ll": [
+      141.32,
+      24.78
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "vs": [
+      "d109b"
+     ],
+     "ev": "iwojima",
+     "note": "Assaulted Iwo Jima 19 Feb 1945 with the 5th MD (east of Mt Suribachi: Hill 382, Turkey Knob, Amphitheater); fought until 16 Mar.",
+     "src": [
+      "bk:rottman-usmc:137",
+      "en:Battle of Iwo Jima",
+      "data/battles/iwojima.json"
+     ]
+    },
+    {
+     "from": "1945-03-17",
+     "to": "1945-10-10",
+     "place": "Marine Camp, Kahului Harbor, Maui",
+     "ll": [
+      156.47,
+      20.89
+     ],
+     "q": "approx",
+     "r": 10,
+     "note": "Returned to Kahului Harbor at the end of Mar 1945 and prepared for the invasion of Japan; moved to Camp Pendleton in Oct, deactivated 28 Nov 1945.",
+     "src": [
+      "bk:rottman-usmc:137"
+     ]
+    }
+   ],
+   "note": "First Marine division committed directly from the States. Four operations in 13 months.",
+   "src": [
+    "bk:rottman-usmc:136",
+    "bk:rottman-usmc:137"
+   ]
+  },
+  {
+   "id": "us-5mardiv",
+   "name": "5th Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-01-21",
+     "to": "1944-08-31",
+     "place": "Camp Pendleton, California",
+     "ll": [
+      -117.35,
+      33.3
+     ],
+     "q": "sure",
+     "note": "Activated 21 Jan 1944 at Camp Pendleton; 26th Marines (Reinforced) left 22 Jul to be Guam reserve; the rest echeloned to Hawaii Aug-Oct 1944.",
+     "src": [
+      "bk:rottman-usmc:137",
+      "bk:rottman-usmc:138"
+     ]
+    },
+    {
+     "from": "1944-09-01",
+     "to": "1945-01-20",
+     "place": "Camp Tarawa, Kamuela, Hawaii",
+     "ll": [
+      155.68,
+      20.02
+     ],
+     "q": "approx",
+     "r": 20,
+     "note": "Echeloned into Hawaii Aug-Oct 1944 (26th Marines already at Camp Tarawa from end of Jul); also area reserve in Hawaii for the Palau operation (not committed).",
+     "src": [
+      "bk:rottman-usmc:138",
+      "bk:rottman-usmc:342"
+     ]
+    },
+    {
+     "from": "1945-01-21",
+     "to": "1945-02-18",
+     "place": "At sea, Hawaii to Iwo Jima",
+     "ll": [
+      155.0,
+      20.0
+     ],
+     "q": "approx",
+     "r": 1500,
+     "note": "Departed Hawaii in late Jan 1945.",
+     "src": [
+      "bk:rottman-usmc:138"
+     ]
+    },
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-26",
+     "place": "Iwo Jima",
+     "ll": [
+      141.32,
+      24.78
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "vs": [
+      "d109b"
+     ],
+     "ev": "iwojima",
+     "note": "Assaulted Iwo Jima 19 Feb 1945 (west beaches under Mt Suribachi); fought as part of VAC until the end, 27 Mar per Rottman; Kuribayashi's last stronghold in the NW gorge fell about 24-26 Mar.",
+     "src": [
+      "bk:rottman-usmc:138",
+      "en:Battle of Iwo Jima"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-08-26",
+     "place": "Camp Tarawa, Kamuela, Hawaii",
+     "ll": [
+      155.68,
+      20.02
+     ],
+     "q": "approx",
+     "r": 5,
+     "parent": "us-5amphcorps",
+     "note": "Returned to Camp Tarawa for rest and rebuilding in Apr 1945 (exact arrival date not given; briefly alerted for Miyako Jima en route, cancelled) and trained for the invasion of Japan.",
+     "src": [
+      "bk:rottman-usmc:138"
+     ]
+    },
+    {
+     "from": "1945-08-27",
+     "to": "1945-09-21",
+     "place": "At sea, Hawaii to Saipan to Japan",
+     "ll": [
+      160.0,
+      25.0
+     ],
+     "q": "approx",
+     "r": 1500,
+     "note": "Left Hawaii 27 Aug 1945, reached Saipan, left 16 Sep.",
+     "src": [
+      "bk:rottman-usmc:138"
+     ]
+    },
+    {
+     "from": "1945-09-22",
+     "to": "1945-12-14",
+     "place": "Nagasaki, Kyushu",
+     "ll": [
+      129.87,
+      32.75
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "note": "Landed at Nagasaki 22 Sep 1945 for occupation duty under VAC; withdrawn 15 Dec.",
+     "src": [
+      "bk:rottman-usmc:138"
+     ]
+    }
+   ],
+   "note": "Activated Jan 1944; Iwo Jima was its only combat operation.",
+   "src": [
+    "bk:rottman-usmc:137",
+    "bk:rottman-usmc:138"
+   ]
+  },
+  {
+   "id": "us-3mardiv",
+   "name": "3rd Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-03-31",
+     "place": "Guadalcanal",
+     "ll": [
+      160.2,
+      -9.45
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Returned to Guadalcanal in Jan 1944 from Bougainville for rest and retraining (Kavieng assault cancelled Mar 1944).",
+     "src": [
+      "bk:rottman-usmc:135"
+     ]
+    },
+    {
+     "from": "1944-04-01",
+     "to": "1944-06-24",
+     "place": "Guadalcanal",
+     "ll": [
+      160.2,
+      -9.45
+     ],
+     "q": "approx",
+     "r": 30,
+     "parent": "us-3amphcorps",
+     "note": "Under IIIAC (formed 15 Apr 1944) preparing for Guam; part of the division (Task Group A) occupied Emirau in Mar 1944.",
+     "src": [
+      "bk:rottman-usmc:109",
+      "bk:rottman-usmc:135"
+     ]
+    },
+    {
+     "from": "1944-06-25",
+     "to": "1944-07-20",
+     "place": "Eniwetok Atoll",
+     "ll": [
+      162.34,
+      11.35
+     ],
+     "q": "sure",
+     "parent": "us-3amphcorps",
+     "note": "Task Group 53.1 sailed for Eniwetok 25 Jun; staged there after Guam was postponed.",
+     "src": [
+      "bk:rottman-usmc:135",
+      "en:Battle of Guam (1944)"
+     ]
+    },
+    {
+     "from": "1944-07-21",
+     "to": "1944-08-10",
+     "place": "Asan-Adelup beaches, Guam",
+     "ll": [
+      144.7,
+      13.47
+     ],
+     "q": "sure",
+     "parent": "us-3amphcorps",
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "ev": "marianas",
+     "note": "Landed 21 Jul 1944 north of Orote Peninsula; fought until mid-Aug (organised resistance ended 10 Aug).",
+     "src": [
+      "bk:rottman-usmc:135",
+      "en:Battle of Guam (1944)"
+     ]
+    },
+    {
+     "from": "1944-08-11",
+     "to": "1945-02-10",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.44
+     ],
+     "q": "sure",
+     "note": "From 1 Sep 1944 made responsible for the defence of Guam under the Island Command; mopped up and trained until it left in Feb 1945.",
+     "src": [
+      "bk:rottman-usmc:135"
+     ]
+    },
+    {
+     "from": "1945-02-11",
+     "to": "1945-02-23",
+     "place": "At sea, Guam to Iwo Jima",
+     "ll": [
+      143.0,
+      20.0
+     ],
+     "q": "approx",
+     "r": 500,
+     "note": "Departed Guam Feb 1945 as VAC reinforcements (3rd Marines afloat as VAC reserve).",
+     "src": [
+      "bk:rottman-usmc:135"
+     ]
+    },
+    {
+     "from": "1945-02-24",
+     "to": "1945-03-16",
+     "place": "Iwo Jima",
+     "ll": [
+      141.32,
+      24.78
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "vs": [
+      "d109b"
+     ],
+     "ev": "iwojima",
+     "note": "Most of the division landed 24 Feb 1945 as VAC reinforcements and fought until the end of the operation on 16 Mar; its 3rd Marines remained afloat as reserve. 3rd MD reached the north coast about 8 Mar per en wiki.",
+     "src": [
+      "bk:rottman-usmc:135",
+      "en:Battle of Iwo Jima"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-12-28",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.44
+     ],
+     "q": "approx",
+     "r": 5,
+     "note": "Returned to Guam in Apr 1945; FMFPac reserve; deactivated on Guam 28 Dec 1945.",
+     "src": [
+      "bk:rottman-usmc:135"
+     ]
+    }
+   ],
+   "note": "The division's own 21st Marines also served on Bougainville Nov 1943 (before this slice). 3rd Marines (Reinforced) were the VAC reserve afloat at Iwo.",
+   "src": [
+    "bk:rottman-usmc:134",
+    "bk:rottman-usmc:135",
+    "bk:rottman-usmc:136"
+   ]
+  },
+  {
+   "id": "us-1mardiv",
+   "name": "1st Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-04-23",
+     "to": "1944-09-03",
+     "place": "Pavuvu, Russell Islands",
+     "ll": [
+      159.1,
+      -9.07
+     ],
+     "q": "approx",
+     "r": 10,
+     "parent": "us-3amphcorps",
+     "note": "After New Britain (relieved by the 40th Infantry Division 23 Apr-4 May 1944) moved to Pavuvu for rest; placed under CINCPOA and attached to IIIAC. Division was on Pavuvu until it shipped 4 Sep. Exact arrival date not given (relief spanned 23 Apr-4 May).",
+     "src": [
+      "bk:rottman-usmc:129",
+      "en:Battle of Peleliu"
+     ]
+    },
+    {
+     "from": "1944-09-04",
+     "to": "1944-09-14",
+     "place": "At sea, Pavuvu to Palau",
+     "ll": [
+      145.0,
+      3.0
+     ],
+     "q": "approx",
+     "r": 900,
+     "parent": "us-3amphcorps",
+     "note": "Left Pavuvu 4 Sep 1944; staged via Guadalcanal/Banika.",
+     "src": [
+      "en:Battle of Peleliu"
+     ]
+    },
+    {
+     "from": "1944-09-15",
+     "to": "1944-10-20",
+     "place": "Peleliu, Palau Islands",
+     "ll": [
+      134.24,
+      7.0
+     ],
+     "q": "disputed",
+     "parent": "us-3amphcorps",
+     "vs": [
+      "d14"
+     ],
+     "ev": "peleliu",
+     "note": "Assaulted Peleliu 15 Sep 1944; 321st RCT attached 22 Sep. Relief by 81st Division: Rottman p.130 says 16 Oct, Rottman p.343 says relieved 15-20 Oct (not fully relieved until 20 Oct; 5th Marines held positions to 26 Oct), en wiki says the 81st took command 30 Oct.",
+     "src": [
+      "bk:rottman-usmc:129",
+      "bk:rottman-usmc:343",
+      "en:Battle of Peleliu"
+     ]
+    },
+    {
+     "from": "1944-10-21",
+     "to": "1944-10-31",
+     "place": "At sea, Palau to Pavuvu",
+     "ll": [
+      150.0,
+      0.0
+     ],
+     "q": "approx",
+     "r": 900,
+     "note": "Left Peleliu after relief; 7th Marines 46% casualties and replaced by 5th Marines on 15 Oct per en wiki.",
+     "src": [
+      "bk:rottman-usmc:129"
+     ]
+    },
+    {
+     "from": "1944-11-01",
+     "to": "1945-03-20",
+     "place": "Pavuvu, Russell Islands",
+     "ll": [
+      159.1,
+      -9.07
+     ],
+     "q": "approx",
+     "r": 10,
+     "parent": "us-3amphcorps",
+     "note": "Again assembled on Pavuvu by mid-Nov 1944 and scheduled for Chichi Jima (cancelled); then left for Okinawa staging (via Ulithi). Assembly start 'by mid-Nov', departure date for Okinawa not stated.",
+     "src": [
+      "bk:rottman-usmc:130"
+     ]
+    },
+    {
+     "from": "1945-03-21",
+     "to": "1945-03-31",
+     "place": "At sea, Pavuvu to Okinawa via Ulithi",
+     "ll": [
+      140.0,
+      12.0
+     ],
+     "q": "approx",
+     "r": 1500,
+     "parent": "us-3amphcorps",
+     "note": "In transit for the L-Day (1 Apr 1945) assault; dates inferred.",
+     "src": [
+      "bk:rottman-usmc:130"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-30",
+     "place": "Hagushi beaches to southern Okinawa",
+     "ll": [
+      127.72,
+      26.37
+     ],
+     "q": "sure",
+     "parent": "us-3amphcorps",
+     "vs": [
+      "a32",
+      "d62",
+      "d24"
+     ],
+     "ev": "okinawa",
+     "note": "Assaulted Okinawa 1 Apr 1945 with IIIAC (IIIAC beaches lay north of XXIV Corps' beaches across the Bishi Gawa); attached to XXIV Corps 30 Apr-7 May; relieved the 27th Division in Apr; 8th Marines reinforced from 15 Jun; Marines fought to 21 Jun (island secured 21 Jun 1700).",
+     "src": [
+      "bk:rottman-usmc:130",
+      "bk:rottman-usmc:358",
+      "en:Battle of Okinawa"
+     ]
+    },
+    {
+     "from": "1945-07-01",
+     "to": "1945-09-29",
+     "place": "Okinawa",
+     "ll": [
+      127.72,
+      26.37
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Remained on the island until deployed to North China on 30 Sep 1945; garrison/rest period.",
+     "src": [
+      "bk:rottman-usmc:130"
+     ]
+    },
+    {
+     "from": "1945-09-30",
+     "to": "1945-12-31",
+     "place": "Tientsin, North China",
+     "ll": [
+      117.2,
+      39.13
+     ],
+     "q": "sure",
+     "parent": "us-3amphcorps",
+     "note": "Deployed 30 Sep 1945 under IIIAC to disarm Japanese forces in Hopeh; HQ Tientsin with elements at Peiping and Chinwangtao (stayed to 1947).",
+     "src": [
+      "bk:rottman-usmc:130"
+     ]
+    }
+   ],
+   "note": "For the New Guinea and Cape Gloucester period (1943-Apr 1944) see the SWPA slice; row 1 starts when it moved to Pavuvu. The Okinawa row's parent was XXIV Corps between 30 Apr and 7 May.",
+   "src": [
+    "bk:rottman-usmc:129",
+    "bk:rottman-usmc:130",
+    "bk:rottman-usmc:343"
+   ]
+  },
+  {
+   "id": "us-8marines",
+   "name": "8th Marines (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-23",
+     "place": "Betio, Tarawa Atoll",
+     "ll": [
+      172.93,
+      1.36
+     ],
+     "q": "sure",
+     "parent": "us-2mardiv",
+     "ev": "tarawa43",
+     "note": "Regiment of the 2nd Marine Division at Tarawa (Col. Elmer E. Hall).",
+     "src": [
+      "en:Battle of Tarawa"
+     ]
+    },
+    {
+     "from": "1944-06-15",
+     "to": "1944-07-15",
+     "place": "Saipan",
+     "ll": [
+      145.72,
+      15.18
+     ],
+     "q": "approx",
+     "r": 0,
+     "parent": "us-2mardiv",
+     "ev": "marianas",
+     "note": "Landed with the 2nd Marine Division; regimental dates on Saipan not given separately.",
+     "src": [
+      "bk:rottman-usmc:132"
+     ]
+    },
+    {
+     "from": "1944-07-24",
+     "to": "1945-01-01",
+     "place": "Tinian",
+     "ll": [
+      145.64,
+      15.0
+     ],
+     "q": "sure",
+     "parent": "us-2mardiv",
+     "ev": "marianas",
+     "note": "Feint on 24 Jul, then took over mopping up on 8 Aug; patrolled the island until 25 Oct 1944 when it rejoined the division on Saipan, leaving 1st Battalion on Tinian until 1 Jan 1945.",
+     "src": [
+      "bk:rottman-usmc:132",
+      "en:Battle of Tinian"
+     ]
+    },
+    {
+     "from": "1945-06-01",
+     "to": "1945-06-14",
+     "place": "Eastern islands off Okinawa (Iheya/Aguni area)",
+     "ll": [
+      127.99,
+      27.0
+     ],
+     "q": "approx",
+     "r": 40,
+     "parent": "us-10army",
+     "note": "As the Special Landing Force the regiment landed on islands neighbouring Okinawa in early Jun 1945 (Rottman says returned to the area 30 May).",
+     "src": [
+      "bk:rottman-usmc:132",
+      "bk:rottman-usmc:359"
+     ]
+    },
+    {
+     "from": "1945-06-15",
+     "to": "1945-06-30",
+     "place": "Southern Okinawa",
+     "ll": [
+      127.72,
+      26.22
+     ],
+     "q": "sure",
+     "parent": "us-1mardiv",
+     "ev": "okinawa",
+     "note": "Reinforced the 1st Marine Division on Okinawa 15 Jun and fought under its command until the end of the campaign.",
+     "src": [
+      "bk:rottman-usmc:130",
+      "bk:rottman-usmc:132"
+     ]
+    }
+   ],
+   "note": "Rows for Saipan (the regiment) are approximate; the Saipan row start/end copy the division. Rottman calls the 8th Marines the Okinawa Special Landing Force (attached to 1st MD 15 Jun).",
+   "src": [
+    "bk:rottman-usmc:132",
+    "bk:rottman-usmc:359"
+   ]
+  },
+  {
+   "id": "us-1provmarbde",
+   "name": "1st Provisional Marine Brigade",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-04-19",
+     "to": "1944-06-14",
+     "place": "Guadalcanal",
+     "ll": [
+      160.2,
+      -9.45
+     ],
+     "q": "sure",
+     "parent": "us-3amphcorps",
+     "note": "Formed 19 Apr 1944 under IIIAC from the 4th and 22nd Marines (staff formed in Hawaii 22 Mar); departed Guadalcanal mid-Jun.",
+     "src": [
+      "bk:rottman-usmc:150"
+     ]
+    },
+    {
+     "from": "1944-06-15",
+     "to": "1944-07-20",
+     "place": "Eniwetok / afloat east of Saipan",
+     "ll": [
+      162.3,
+      11.4
+     ],
+     "q": "approx",
+     "r": 700,
+     "parent": "us-5amphcorps",
+     "note": "Rottman: served as VAC floating reserve during the Saipan assault; staged at Eniwetok, where the 305th RCT (77th Division) was attached as brigade reserve on 10 Jul.",
+     "src": [
+      "bk:rottman-usmc:150",
+      "en:Battle of Guam (1944)"
+     ]
+    },
+    {
+     "from": "1944-07-21",
+     "to": "1944-08-15",
+     "place": "Agat beaches and Orote Peninsula, Guam",
+     "ll": [
+      144.64,
+      13.43
+     ],
+     "q": "sure",
+     "parent": "us-3amphcorps",
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "ev": "marianas",
+     "note": "Landed 21 Jul 1944 south of Orote Peninsula and fought until 15 Aug (en wiki: Orote secured 29 Jul). Rottman writes 'under VAC' but Guam was an IIIAC operation.",
+     "src": [
+      "bk:rottman-usmc:150",
+      "en:Battle of Guam (1944)",
+      "bk:rottman-usmc:109"
+     ]
+    },
+    {
+     "from": "1944-08-16",
+     "to": "1944-09-06",
+     "place": "Guam to Guadalcanal",
+     "ll": [
+      144.75,
+      13.44
+     ],
+     "q": "approx",
+     "r": 1800,
+     "note": "Began departing Guam 31 Aug; assembled at Tassafaronga, Guadalcanal by early Sep; redesignated 6th Marine Division 7 Sep 1944.",
+     "src": [
+      "bk:rottman-usmc:150",
+      "bk:rottman-usmc:139"
+     ]
+    }
+   ],
+   "note": "Carries lineage into 6th Marine Division (7 Sep 1944).",
+   "src": [
+    "bk:rottman-usmc:150",
+    "bk:rottman-usmc:139"
+   ]
+  },
+  {
+   "id": "us-6mardiv",
+   "name": "6th Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-09-07",
+     "to": "1945-03-14",
+     "place": "Tassafaronga, Guadalcanal",
+     "ll": [
+      160.2,
+      -9.45
+     ],
+     "q": "sure",
+     "parent": "us-3amphcorps",
+     "note": "Activated 7 Sep 1944 at Tassafaronga from the 1st Provisional Marine Brigade, with the 4th, 22nd and 29th Marines; the only Marine division formed overseas.",
+     "src": [
+      "bk:rottman-usmc:139"
+     ]
+    },
+    {
+     "from": "1945-03-15",
+     "to": "1945-03-31",
+     "place": "At sea, Guadalcanal to Okinawa via Ulithi",
+     "ll": [
+      145.0,
+      5.0
+     ],
+     "q": "approx",
+     "r": 1500,
+     "parent": "us-3amphcorps",
+     "note": "Left Guadalcanal 15 Mar 1945 and rendezvoused with IIIAC at Ulithi.",
+     "src": [
+      "bk:rottman-usmc:139"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-04-22",
+     "place": "Northern Okinawa (Ishikawa Isthmus, Motobu Peninsula)",
+     "ll": [
+      127.9,
+      26.65
+     ],
+     "q": "sure",
+     "parent": "us-3amphcorps",
+     "vs": [
+      "a32"
+     ],
+     "ev": "okinawa",
+     "note": "Landed 1 Apr on the north flank of the Hagushi beaches; swept north, sealed Motobu by 7 Apr, 22nd Marines reached Hedo Point 13 Apr, Yaedake cleared 18 Apr; the 29th Marines was IIIAC reserve to 5 Apr.",
+     "src": [
+      "bk:rottman-usmc:139",
+      "bk:rottman-usmc:358",
+      "en:Battle of Okinawa"
+     ]
+    },
+    {
+     "from": "1945-04-23",
+     "to": "1945-05-23",
+     "place": "Central Okinawa to Sugar Loaf",
+     "ll": [
+      127.7,
+      26.25
+     ],
+     "q": "approx",
+     "r": 8,
+     "parent": "us-3amphcorps",
+     "vs": [
+      "x-imb44"
+     ],
+     "ev": "okinawa",
+     "note": "Division moved south in late Apr (data battle file: northern phase to 22 Apr); IIIAC took the right flank when it arrived; fought Sugar Loaf against the 44th Brigade's 15th Independent Mixed Regiment.",
+     "src": [
+      "data/battles/okinawa.json",
+      "en:Battle of Okinawa"
+     ]
+    },
+    {
+     "from": "1945-05-24",
+     "to": "1945-06-03",
+     "place": "Naha",
+     "ll": [
+      127.68,
+      26.21
+     ],
+     "q": "sure",
+     "parent": "us-3amphcorps",
+     "vs": [
+      "x-imb44",
+      "a32"
+     ],
+     "ev": "okinawa",
+     "note": "Cautiously occupied the ruins of Naha 24-27 May.",
+     "src": [
+      "en:Battle of Okinawa"
+     ]
+    },
+    {
+     "from": "1945-06-04",
+     "to": "1945-06-21",
+     "place": "Oroku Peninsula",
+     "ll": [
+      127.65,
+      26.18
+     ],
+     "q": "sure",
+     "parent": "us-3amphcorps",
+     "ev": "okinawa",
+     "note": "Shore-to-shore landing 4 Jun on the Oroku Peninsula against about 4,000 naval troops under Rear Adm. Ota; Rottman: secured 14 Jun; Marines fought to 21 Jun.",
+     "src": [
+      "bk:rottman-usmc:358",
+      "en:Battle of Okinawa"
+     ]
+    },
+    {
+     "from": "1945-06-22",
+     "to": "1945-06-30",
+     "place": "Kume Shima / southern Okinawa",
+     "ll": [
+      126.8,
+      26.35
+     ],
+     "q": "approx",
+     "r": 60,
+     "parent": "us-3amphcorps",
+     "note": "A reinforced battalion of the division secured Kume Shima 26-30 Jun; remainder in southern Okinawa; moved to Guam in Jul.",
+     "src": [
+      "bk:rottman-usmc:358",
+      "bk:rottman-usmc:139"
+     ]
+    },
+    {
+     "from": "1945-07-01",
+     "to": "1945-09-30",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.44
+     ],
+     "q": "approx",
+     "r": 5,
+     "parent": "us-3amphcorps",
+     "note": "Moved to Guam in July to prepare for the invasion of Japan; 4th Marines went to Yokosuka with Task Force A (landed 30 Aug 1945).",
+     "src": [
+      "bk:rottman-usmc:139"
+     ]
+    },
+    {
+     "from": "1945-10-01",
+     "to": "1945-12-31",
+     "place": "Tsingtao and Chefoo, Shantung",
+     "ll": [
+      120.38,
+      36.07
+     ],
+     "q": "sure",
+     "parent": "us-3amphcorps",
+     "note": "Left Guam 1 Oct 1945; landed at Tsingtao and Chefoo 11 Oct; deactivated at Tsingtao 31 Mar 1946.",
+     "src": [
+      "bk:rottman-usmc:139"
+     ]
+    }
+   ],
+   "note": "Seven of its nine infantry battalions were already combat-experienced. Okinawa was its only combat operation. Row boundaries inside the Okinawa campaign (23 Apr, 24 May) follow the en wiki narrative; Naha and Sugar Loaf dates are loose.",
+   "src": [
+    "bk:rottman-usmc:139"
+   ]
+  },
+  {
+   "id": "us-22marines",
+   "name": "22nd Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-01-31",
+     "to": "1944-02-08",
+     "place": "Majuro and Kwajalein Atoll (in reserve)",
+     "ll": [
+      167.73,
+      8.72
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "ev": "marshalls",
+     "note": "Served in the Kwajalein operation as Fleet Reserve Landing Force; 2nd Battalion detached to Majuro occupation 31 Jan-1 Feb.",
+     "src": [
+      "bk:rottman-usmc:312",
+      "bk:rottman-usmc:317",
+      "en:Battle of Kwajalein"
+     ]
+    },
+    {
+     "from": "1944-02-17",
+     "to": "1944-02-23",
+     "place": "Eniwetok Atoll (Engebi and Parry)",
+     "ll": [
+      162.35,
+      11.5
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "vs": [
+      "x-amph1"
+     ],
+     "ev": "marshalls",
+     "note": "As Tactical Group 1 the 22nd Marines took Engebi 18-19 Feb 1944 and Parry 22-23 Feb; the Army's 106th took Eniwetok Island 19-21 Feb.",
+     "src": [
+      "bk:rottman-usmc:315",
+      "bk:rottman-usmc:316",
+      "en:Battle of Eniwetok"
+     ]
+    },
+    {
+     "from": "1944-02-24",
+     "to": "1944-06-14",
+     "place": "Marshall Islands",
+     "ll": [
+      167.73,
+      8.72
+     ],
+     "q": "approx",
+     "r": 400,
+     "note": "Remained in the Marshalls (garrison and securing of islands) before joining the 1st Provisional Marine Brigade; Rottman says it 'secured islands in the Marshalls'.",
+     "src": [
+      "bk:rottman-usmc:139"
+     ]
+    },
+    {
+     "from": "1944-06-15",
+     "to": "1944-07-20",
+     "place": "Eniwetok / afloat east of Saipan",
+     "ll": [
+      162.3,
+      11.4
+     ],
+     "q": "approx",
+     "r": 700,
+     "parent": "us-1provmarbde",
+     "note": "Part of the 1st Provisional Marine Brigade, the VAC floating reserve at Saipan and staging at Eniwetok.",
+     "src": [
+      "bk:rottman-usmc:150"
+     ]
+    },
+    {
+     "from": "1944-07-21",
+     "to": "1944-08-15",
+     "place": "Agat, Guam",
+     "ll": [
+      144.65,
+      13.38
+     ],
+     "q": "sure",
+     "parent": "us-1provmarbde",
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "ev": "marianas",
+     "note": "Landed 21 Jul at Agat; the 22nd Marines took Agat and then attacked Orote Peninsula.",
+     "src": [
+      "bk:rottman-usmc:150",
+      "en:Battle of Guam (1944)"
+     ]
+    },
+    {
+     "from": "1944-09-07",
+     "to": "1945-03-14",
+     "place": "Guadalcanal",
+     "ll": [
+      160.2,
+      -9.45
+     ],
+     "q": "approx",
+     "r": 15,
+     "parent": "us-6mardiv",
+     "note": "Assigned to the 6th Marine Division on its 7 Sep 1944 activation.",
+     "src": [
+      "bk:rottman-usmc:139"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-21",
+     "place": "Okinawa",
+     "ll": [
+      127.72,
+      26.37
+     ],
+     "q": "sure",
+     "parent": "us-6mardiv",
+     "ev": "okinawa",
+     "note": "Landed 1 Apr with the 6th Marine Division; 2nd Battalion reached Hedo Point 13 Apr.",
+     "src": [
+      "bk:rottman-usmc:139",
+      "en:Battle of Okinawa"
+     ]
+    }
+   ],
+   "note": "Rows before Eniwetok and between operations are partial; Rottman lists it as VAC Tactical Group 1 (1944).",
+   "src": [
+    "bk:rottman-usmc:139",
+    "bk:rottman-usmc:111"
+   ]
+  },
+  {
+   "id": "us-5amphcorps",
+   "name": "V Amphibious Corps",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1943-08-25",
+     "to": "1943-09-04",
+     "place": "Camp Elliott, San Diego",
+     "ll": [
+      -117.1,
+      32.8
+     ],
+     "q": "approx",
+     "r": 20,
+     "note": "Formed 25 Aug 1943 at Camp Elliott from Amphibious Corps Pacific Fleet; designated the 5th Fleet's landing force on 4 Sep (en wiki); left for Pearl Harbor in early Sep.",
+     "src": [
+      "bk:rottman-usmc:110",
+      "en:Battle of Makin"
+     ]
+    },
+    {
+     "from": "1943-09-05",
+     "to": "1943-11-09",
+     "place": "Pearl Harbor, Hawaii",
+     "ll": [
+      -157.97,
+      21.35
+     ],
+     "q": "approx",
+     "r": 20,
+     "note": "Departed for Pearl Harbor in early Sep 1943; Task Force 52 (Makin) left Pearl Harbor 10 Nov. Exact arrival not stated.",
+     "src": [
+      "bk:rottman-usmc:110",
+      "en:Battle of Makin"
+     ]
+    },
+    {
+     "from": "1943-11-10",
+     "to": "1943-12-08",
+     "place": "Gilbert Islands (Tarawa and Makin)",
+     "ll": [
+      172.9,
+      2.2
+     ],
+     "q": "sure",
+     "ev": "tarawa43",
+     "note": "Seized the Gilberts (Operation Galvanic 13 Nov-8 Dec): 2nd Marine Division at Tarawa, 27th Division's 165th RCT at Makin; Apamama taken 21-24 Nov.",
+     "src": [
+      "bk:rottman-usmc:110",
+      "bk:rottman-usmc:300",
+      "en:Battle of Tarawa",
+      "en:Battle of Makin"
+     ]
+    },
+    {
+     "from": "1943-12-09",
+     "to": "1944-01-14",
+     "place": "Pearl Harbor, Hawaii",
+     "ll": [
+      -157.97,
+      21.35
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Return to Hawaii to plan the Marshalls; not stated explicitly in the sources read.",
+     "src": [
+      "bk:rottman-usmc:110"
+     ]
+    },
+    {
+     "from": "1944-01-15",
+     "to": "1944-01-30",
+     "place": "At sea, Hawaii to the Marshalls",
+     "ll": [
+      -175.0,
+      15.0
+     ],
+     "q": "approx",
+     "r": 2500,
+     "note": "In transit with the 4th Marine Division and 7th Infantry Division.",
+     "src": [
+      "bk:rottman-usmc:110"
+     ]
+    },
+    {
+     "from": "1944-01-31",
+     "to": "1944-02-23",
+     "place": "Kwajalein, Roi-Namur and Eniwetok, Marshall Islands",
+     "ll": [
+      167.73,
+      8.72
+     ],
+     "q": "sure",
+     "vs": [
+      "x-amph1"
+     ],
+     "ev": "marshalls",
+     "note": "Captured Majuro (31 Jan), Roi-Namur and Kwajalein (1-4 Feb) and Eniwetok (17-23 Feb) with the 4th MD, 7th and part of the 27th Infantry Division, and the 22nd Marines.",
+     "src": [
+      "bk:rottman-usmc:110",
+      "en:Battle of Kwajalein",
+      "en:Battle of Eniwetok"
+     ]
+    },
+    {
+     "from": "1944-02-24",
+     "to": "1944-06-06",
+     "place": "Hawaii",
+     "ll": [
+      -157.97,
+      21.35
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Between operations in Hawaii planning Operation Forager; location not stated explicitly.",
+     "src": [
+      "bk:rottman-usmc:110"
+     ]
+    },
+    {
+     "from": "1944-06-07",
+     "to": "1944-06-14",
+     "place": "Eniwetok, then at sea toward Saipan",
+     "ll": [
+      162.34,
+      11.35
+     ],
+     "q": "approx",
+     "r": 600,
+     "note": "Invasion fleet launched from Hawaii and briefly stopped at Eniwetok before 15 Jun.",
+     "src": [
+      "en:Battle of Saipan"
+     ]
+    },
+    {
+     "from": "1944-06-15",
+     "to": "1944-08-10",
+     "place": "Saipan and Tinian",
+     "ll": [
+      145.72,
+      15.18
+     ],
+     "q": "sure",
+     "vs": [
+      "d43",
+      "x-imb47",
+      "d29"
+     ],
+     "ev": "marianas",
+     "note": "Northern Troops and Landing Force: 2nd and 4th Marine Divisions and 27th Infantry Division (Saipan 15 Jun-9 Jul), then Tinian 24 Jul-1 Aug with XXIV Corps Artillery. Smith commanded Expeditionary Troops (TF 56); Schmidt took VAC 12 Jul.",
+     "src": [
+      "bk:rottman-usmc:110",
+      "bk:rottman-usmc:319",
+      "bk:rottman-usmc:328",
+      "en:Battle of Saipan",
+      "en:Battle of Tinian"
+     ]
+    },
+    {
+     "from": "1944-08-11",
+     "to": "1945-01-13",
+     "place": "Hawaii",
+     "ll": [
+      -157.97,
+      21.35
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Back in Hawaii; staff planned Iwo Jima (and the cancelled Chichi Jima). VAC Artillery served at Leyte under XXIV Corps Oct-Dec 1944.",
+     "src": [
+      "bk:rottman-usmc:110"
+     ]
+    },
+    {
+     "from": "1945-01-14",
+     "to": "1945-02-18",
+     "place": "At sea, Hawaii/Marianas to Iwo Jima",
+     "ll": [
+      150.0,
+      20.0
+     ],
+     "q": "approx",
+     "r": 2000,
+     "note": "Embarked for Operation Detachment.",
+     "src": [
+      "bk:rottman-usmc:110"
+     ]
+    },
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-26",
+     "place": "Iwo Jima",
+     "ll": [
+      141.32,
+      24.78
+     ],
+     "q": "sure",
+     "vs": [
+      "d109b"
+     ],
+     "ev": "iwojima",
+     "note": "Assaulted Iwo Jima with the 4th and 5th Marine Divisions, 3rd MD as floating reserve (landed 24 Feb); island secured 26 Mar 1945 (1045); VAC and attached units totalled 71,245.",
+     "src": [
+      "bk:rottman-usmc:110",
+      "bk:rottman-usmc:348",
+      "en:Battle of Iwo Jima",
+      "data/battles/iwojima.json"
+     ]
+    },
+    {
+     "from": "1945-03-27",
+     "to": "1945-08-31",
+     "place": "Hawaii",
+     "ll": [
+      -157.97,
+      21.35
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Returned toward Hawaii; designated for Miyako Shima (cancelled in April) and then the invasion of Japan. Location is inferred from the divisions' camps.",
+     "src": [
+      "bk:rottman-usmc:110",
+      "bk:rottman-usmc:111"
+     ]
+    },
+    {
+     "from": "1945-09-01",
+     "to": "1945-12-31",
+     "place": "Yokosuka and Kyushu, Japan",
+     "ll": [
+      139.67,
+      35.28
+     ],
+     "q": "approx",
+     "r": 300,
+     "note": "Landed at Yokosuka and Kyushu in Sep 1945 with the 2nd and 5th Marine Divisions; relieved of occupation duty 31 Dec 1945 by Eighth Army.",
+     "src": [
+      "bk:rottman-usmc:111"
+     ]
+    }
+   ],
+   "note": "Rows for Hawaii and sea passage are inferred from the narrative and flagged approx.",
+   "src": [
+    "bk:rottman-usmc:110",
+    "bk:rottman-usmc:111"
+   ]
+  },
+  {
+   "id": "us-3amphcorps",
+   "name": "III Amphibious Corps",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-04-15",
+     "to": "1944-06-24",
+     "place": "Guadalcanal",
+     "ll": [
+      160.2,
+      -9.45
+     ],
+     "q": "sure",
+     "note": "Formed on Guadalcanal 15 Apr 1944 by redesignating I Marine Amphibious Corps; Third Fleet's landing force. Staff location until sailing for Guam inferred.",
+     "src": [
+      "bk:rottman-usmc:109",
+      "bk:rottman-usmc:108"
+     ]
+    },
+    {
+     "from": "1944-06-25",
+     "to": "1944-07-20",
+     "place": "Eniwetok Atoll",
+     "ll": [
+      162.34,
+      11.35
+     ],
+     "q": "approx",
+     "r": 20,
+     "note": "3rd Marine Division and the 1st Provisional Marine Brigade staged at Eniwetok after Guam was postponed; corps HQ with them (not stated explicitly).",
+     "src": [
+      "bk:rottman-usmc:109",
+      "en:Battle of Guam (1944)"
+     ]
+    },
+    {
+     "from": "1944-07-21",
+     "to": "1944-08-14",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.44
+     ],
+     "q": "sure",
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "ev": "marianas",
+     "note": "Southern Troops and Landing Force with the 3rd Marine Division, 1st Provisional Marine Brigade and 77th Infantry Division; Geiger and staff returned from Guam by 15 Aug.",
+     "src": [
+      "bk:rottman-usmc:109",
+      "bk:rottman-usmc:334",
+      "en:Battle of Guam (1944)"
+     ]
+    },
+    {
+     "from": "1944-08-15",
+     "to": "1944-09-14",
+     "place": "Guadalcanal",
+     "ll": [
+      160.2,
+      -9.45
+     ],
+     "q": "approx",
+     "r": 700,
+     "note": "Corps staff reabsorbed the X-Ray Provisional Amphibious Corps staff on 15 Aug 1944 for Peleliu; 1st Marine Division was on Pavuvu.",
+     "src": [
+      "bk:rottman-usmc:109"
+     ]
+    },
+    {
+     "from": "1944-09-15",
+     "to": "1944-10-20",
+     "place": "Peleliu, Palau Islands",
+     "ll": [
+      134.24,
+      7.0
+     ],
+     "q": "sure",
+     "vs": [
+      "d14"
+     ],
+     "ev": "peleliu",
+     "note": "Western Landing Force and Troops for Operation Stalemate II: 1st Marine Division plus 81st Infantry Division; IIIAC turned the island over to the 81st on 20 Oct (en wiki: 81st assumed command 30 Oct).",
+     "src": [
+      "bk:rottman-usmc:109",
+      "bk:rottman-usmc:342",
+      "bk:rottman-usmc:343",
+      "en:Battle of Peleliu"
+     ]
+    },
+    {
+     "from": "1944-10-21",
+     "to": "1945-03-14",
+     "place": "Guadalcanal",
+     "ll": [
+      160.2,
+      -9.45
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Moved to Guadalcanal to prepare for Okinawa under Tenth Army; start date of the move not stated.",
+     "src": [
+      "bk:rottman-usmc:109"
+     ]
+    },
+    {
+     "from": "1945-03-15",
+     "to": "1945-03-31",
+     "place": "At sea, Guadalcanal to Okinawa via Ulithi",
+     "ll": [
+      145.0,
+      5.0
+     ],
+     "q": "approx",
+     "r": 1500,
+     "note": "6th Marine Division left Guadalcanal 15 Mar and joined the corps at Ulithi.",
+     "src": [
+      "bk:rottman-usmc:139"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-29",
+     "place": "Northern and central Okinawa",
+     "ll": [
+      127.9,
+      26.65
+     ],
+     "q": "sure",
+     "parent": "us-10army",
+     "vs": [
+      "a32",
+      "d62",
+      "d24",
+      "x-imb44"
+     ],
+     "ev": "okinawa",
+     "note": "Northern Landing Force (Hagushi) of Tenth Army with the 1st and 6th Marine Divisions, 2nd MD as demonstration/reserve force; took over the right flank from XXIV Corps in late Apr; Geiger commanded Tenth Army 18-23 Jun.",
+     "src": [
+      "bk:rottman-usmc:109",
+      "bk:rottman-usmc:358",
+      "en:Battle of Okinawa"
+     ]
+    },
+    {
+     "from": "1945-06-30",
+     "to": "1945-08-31",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.44
+     ],
+     "q": "approx",
+     "r": 5,
+     "note": "Returned to Guam to prepare for the invasion of Japan; Rockey took command 30 Jun 1945.",
+     "src": [
+      "bk:rottman-usmc:109"
+     ]
+    },
+    {
+     "from": "1945-09-01",
+     "to": "1945-12-31",
+     "place": "Tientsin, North China",
+     "ll": [
+      117.2,
+      39.13
+     ],
+     "q": "approx",
+     "r": 300,
+     "note": "Deployed to North China in Sep 1945 to disarm the Japanese with the 1st and 6th Marine Divisions; HQ Tientsin (remained to 1947).",
+     "src": [
+      "bk:rottman-usmc:109"
+     ]
+    }
+   ],
+   "note": "Lineage includes I Marine Amphibious Corps (to 15 Apr 1944; Guadalcanal/Bougainville, outside this slice). Peleliu staff was 'X-Ray Provisional Amphibious Corps' from 12 Jun 1944 under Maj Gen Julian Smith.",
+   "src": [
+    "bk:rottman-usmc:108",
+    "bk:rottman-usmc:109"
+   ]
+  },
+  {
+   "id": "us-24corps",
+   "name": "XXIV Corps",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1945-03-26",
+     "to": "1945-03-31",
+     "place": "Kerama Retto and at sea off Okinawa",
+     "ll": [
+      127.3,
+      26.2
+     ],
+     "q": "approx",
+     "r": 40,
+     "parent": "us-10army",
+     "note": "The corps' 77th Division took the Kerama islands 26-29 Mar; remainder of the corps at sea. XXIV Corps formed the Southern Landing Force.",
+     "src": [
+      "bk:rottman-usmc:358",
+      "en:Battle of Okinawa"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-22",
+     "place": "Southern Okinawa (Hagushi beaches, Shuri line)",
+     "ll": [
+      127.72,
+      26.22
+     ],
+     "q": "sure",
+     "parent": "us-10army",
+     "vs": [
+      "a32",
+      "d24",
+      "d62"
+     ],
+     "ev": "okinawa",
+     "note": "Landed 1 Apr with the 7th and 96th Divisions (27th on 9 Apr, 77th later); fought the Shuri Line (Kakazu, Conical, Maeda), 1st MD attached to it 30 Apr-7 May; Lt Gen Hodge commanded.",
+     "src": [
+      "bk:rottman-usmc:358",
+      "bk:rottman-usmc:130",
+      "en:Battle of Okinawa"
+     ]
+    }
+   ],
+   "note": "Rows are Okinawa only. XXIV Corps Artillery (Saipan/Tinian) is us-24corpsarty; Leyte (Oct-Dec 1944) belongs to the Philippines slice.",
+   "src": [
+    "en:Battle of Okinawa",
+    "bk:rottman-usmc:358"
+   ]
+  },
+  {
+   "id": "us-24corpsarty",
+   "name": "XXIV Corps Artillery",
+   "nation": "US",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-06-15",
+     "to": "1944-06-21",
+     "place": "Saipan",
+     "ll": [
+      145.72,
+      15.18
+     ],
+     "q": "approx",
+     "r": 5,
+     "parent": "us-5amphcorps",
+     "note": "Arrived with the V Amphibious Corps; Brig. Gen. Arthur Harper's corps artillery on the island (guns in position by 22 Jun).",
+     "src": [
+      "en:Battle of Saipan"
+     ]
+    },
+    {
+     "from": "1944-06-22",
+     "to": "1944-08-01",
+     "place": "Saipan (firing across the strait on Tinian)",
+     "ll": [
+      145.7,
+      15.1
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "vs": [
+      "d29"
+     ],
+     "ev": "marianas",
+     "note": "Moved 24 x 155mm guns and 24 x 155mm howitzers into position 22 Jun; shelled Tinian from 20 Jun (531st FA) and supported the 24 Jul landing; also commanded 27th Division artillery for Tinian.",
+     "src": [
+      "en:Battle of Saipan",
+      "en:Battle of Tinian"
+     ]
+    }
+   ],
+   "note": "Corps Artillery of the Army corps that later fought on Okinawa.",
+   "src": [
+    "en:Battle of Saipan",
+    "en:Battle of Tinian"
+   ]
+  },
+  {
+   "id": "us-10army",
+   "name": "Tenth Army",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1945-03-26",
+     "to": "1945-03-31",
+     "place": "Kerama Retto / at sea off Okinawa",
+     "ll": [
+      127.3,
+      26.2
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a32"
+     ],
+     "ev": "okinawa",
+     "note": "First landings in the Keramas 26 Mar (77th Division), Keise Shima 31 Mar; Tenth Army fielded 182,821 assault troops (88,500 Marines). Joint Expeditionary Troops, Task Force 56.",
+     "src": [
+      "bk:rottman-usmc:358",
+      "en:Battle of Okinawa"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-22",
+     "place": "Okinawa",
+     "ll": [
+      127.72,
+      26.37
+     ],
+     "q": "sure",
+     "vs": [
+      "a32",
+      "d24",
+      "d62",
+      "x-imb44"
+     ],
+     "ev": "okinawa",
+     "note": "Landed on the Hagushi beaches with III Amphibious Corps and XXIV Corps; Buckner killed 18 Jun and Maj Gen Roy Geiger (USMC) commanded Tenth Army until Stilwell relieved him 23 Jun; island secured 21 Jun (Rottman) / ended about 22 Jun (en wiki).",
+     "src": [
+      "bk:rottman-usmc:109",
+      "bk:rottman-usmc:358",
+      "en:Battle of Okinawa"
+     ]
+    },
+    {
+     "from": "1945-06-23",
+     "to": "1945-06-30",
+     "place": "Okinawa and Kume Shima",
+     "ll": [
+      127.72,
+      26.37
+     ],
+     "q": "sure",
+     "ev": "okinawa",
+     "note": "Mop-up; Kume Shima secured 26-30 Jun by an FMFPac reconnaissance battalion; Stilwell commanded from 23 Jun.",
+     "src": [
+      "bk:rottman-usmc:109",
+      "bk:rottman-usmc:358"
+     ]
+    }
+   ],
+   "note": "Cross-service army (Army and Marine divisions) with its own Tactical Air Force; history before Mar 1945 not in the cached sources.",
+   "src": [
+    "bk:rottman-usmc:109",
+    "en:Battle of Okinawa"
+   ]
+  },
+  {
+   "id": "us-7infdiv",
+   "name": "7th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-01-31",
+     "to": "1944-02-04",
+     "place": "Kwajalein Island, Kwajalein Atoll",
+     "ll": [
+      167.73,
+      8.72
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "ev": "marshalls",
+     "note": "Seized the islets Carlos, Carter, Cecil and Carlson 31 Jan 1944, landed on the lagoon side of Kwajalein Island 1 Feb (09:30); Rottman: secured 1920 on 4 Feb (en wiki says battle ended 3 Feb).",
+     "src": [
+      "bk:rottman-usmc:312",
+      "en:Battle of Kwajalein",
+      "data/battles/marshalls.json"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-22",
+     "place": "Southern Okinawa (Hagushi beaches, Shuri line)",
+     "ll": [
+      127.72,
+      26.22
+     ],
+     "q": "sure",
+     "parent": "us-24corps",
+     "vs": [
+      "a32",
+      "d24",
+      "d62"
+     ],
+     "ev": "okinawa",
+     "note": "Landed on the southern Hagushi beaches 1 Apr 1945 with XXIV Corps; faced The Pinnacle 8 Apr, held the east flank of the Shuri offensive from 19 Apr.",
+     "src": [
+      "bk:rottman-usmc:358",
+      "en:Battle of Okinawa"
+     ]
+    }
+   ],
+   "note": "Leyte (Oct-Dec 1944) is outside this slice; the Hawaii staging before Kwajalein (sailed Jan 1944) is not dated in the cached sources.",
+   "src": [
+    "en:Battle of Kwajalein",
+    "bk:rottman-usmc:358"
+   ]
+  },
+  {
+   "id": "us-27infdiv",
+   "name": "27th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-24",
+     "place": "Butaritari, Makin Atoll",
+     "ll": [
+      172.79,
+      3.07
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "ev": "tarawa43",
+     "note": "Only the 165th RCT (reinforced by 3rd Bn, 105th Infantry, 105th FA Bn and the 193rd Tank Bn) landed on Makin 20 Nov 1943; en wiki: Makin 20-24 Nov; Rottman: secured 23 Nov.",
+     "src": [
+      "en:Battle of Makin",
+      "bk:rottman-usmc:300"
+     ]
+    },
+    {
+     "from": "1944-01-31",
+     "to": "1944-02-23",
+     "place": "Majuro and Eniwetok (regiments only)",
+     "ll": [
+      162.34,
+      11.35
+     ],
+     "q": "approx",
+     "r": 800,
+     "parent": "us-5amphcorps",
+     "vs": [
+      "x-amph1"
+     ],
+     "ev": "marshalls",
+     "note": "Division elements only: 2nd Bn, 106th Infantry took Majuro 31 Jan; 106th Infantry took Eniwetok Island 19-21 Feb 1944 and 111th Infantry was in Kwajalein reserve. Division HQ place not stated.",
+     "src": [
+      "en:Battle of Kwajalein",
+      "en:Battle of Eniwetok"
+     ]
+    },
+    {
+     "from": "1944-06-16",
+     "to": "1944-07-09",
+     "place": "Saipan",
+     "ll": [
+      145.72,
+      15.18
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "vs": [
+      "d43",
+      "x-imb47"
+     ],
+     "ev": "marianas",
+     "note": "Held as Expeditionary Troops reserve; 165th and 105th ordered ashore 16 Jun, took Aslito Field 18 Jun, fought at Nafutan Point, Death Valley and Purple Heart Ridge (to 30 Jun) and Harakiri Gulch (5-6 Jul); Maj Gen R. Smith relieved 24 Jun. 105th hit in the 7 Jul banzai attack.",
+     "src": [
+      "en:Battle of Saipan",
+      "bk:rottman-usmc:110"
+     ]
+    },
+    {
+     "from": "1945-04-09",
+     "to": "1945-04-30",
+     "place": "Southwest Okinawa (west coast, Kakazu-Machinato)",
+     "ll": [
+      127.73,
+      26.28
+     ],
+     "q": "approx",
+     "r": 8,
+     "parent": "us-24corps",
+     "vs": [
+      "a32",
+      "d62"
+     ],
+     "ev": "okinawa",
+     "note": "Landed on Okinawa 9 Apr and took over the XXIV Corps' right (west-coast) flank; relieved by the 1st Marine Division at the end of April. Not stated whether the division stayed after 30 Apr.",
+     "src": [
+      "en:Battle of Okinawa"
+     ]
+    }
+   ],
+   "note": "Hawaii garrison 1941-43 and Espiritu Santo after Saipan are not dated in the cached sources; Rottman p.110-111 gives its VAC service as Makin and Saipan.",
+   "src": [
+    "bk:rottman-usmc:110",
+    "en:Battle of Makin",
+    "en:Battle of Saipan"
+   ]
+  },
+  {
+   "id": "us-77infdiv",
+   "name": "77th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-07-21",
+     "to": "1944-08-10",
+     "place": "Guam (Agat beachhead, then northern Guam)",
+     "ll": [
+      144.75,
+      13.44
+     ],
+     "q": "approx",
+     "r": 15,
+     "parent": "us-3amphcorps",
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "ev": "marianas",
+     "note": "305th RCT (attached to the 1st Provisional Marine Brigade 10 Jul) landed 21 Jul and returned to division control 24 Jul; rest of the division landed afterwards (date not in the cached text), then overran northern Guam; Mount Barrigada 2-4 Aug; island declared secure 10 Aug.",
+     "src": [
+      "bk:rottman-usmc:150",
+      "en:Battle of Guam (1944)",
+      "bk:rottman-usmc:334"
+     ]
+    },
+    {
+     "from": "1945-03-26",
+     "to": "1945-03-31",
+     "place": "Kerama Retto and Keise Shima",
+     "ll": [
+      127.3,
+      26.2
+     ],
+     "q": "sure",
+     "parent": "us-24corps",
+     "ev": "okinawa",
+     "note": "First Americans ashore: Zamami and other Kerama islands 26 Mar 1945 (secured 29 Mar); Long Tom guns on Keise Shima 31 Mar.",
+     "src": [
+      "bk:rottman-usmc:358",
+      "en:Battle of Okinawa",
+      "data/battles/okinawa.json"
+     ]
+    },
+    {
+     "from": "1945-04-16",
+     "to": "1945-04-21",
+     "place": "Ie Shima",
+     "ll": [
+      127.78,
+      26.72
+     ],
+     "q": "sure",
+     "parent": "us-24corps",
+     "vs": [
+      "a32"
+     ],
+     "ev": "okinawa",
+     "note": "Assaulted Ie Shima 16 Apr 1945 against about 2,000 defenders; secured 21 Apr.",
+     "src": [
+      "bk:rottman-usmc:358",
+      "en:Battle of Okinawa"
+     ]
+    },
+    {
+     "from": "1945-04-30",
+     "to": "1945-06-22",
+     "place": "Southern Okinawa (Maeda, Shuri)",
+     "ll": [
+      127.72,
+      26.22
+     ],
+     "q": "approx",
+     "r": 6,
+     "parent": "us-24corps",
+     "vs": [
+      "a32",
+      "d62"
+     ],
+     "ev": "okinawa",
+     "note": "Relieved the 96th Division at the end of April; Maeda (Hacksaw) Ridge taken 6 May; its staff stopped an American flag raising at Shuri Castle 30 May.",
+     "src": [
+      "en:Battle of Okinawa",
+      "data/battles/okinawa.json"
+     ]
+    }
+   ],
+   "note": "Floating reserve at Guam in Sep 1944 for Palau (not committed, Rottman p.342). Leyte (Dec 1944) not in this slice. Gap 1-15 Apr 1945 (afloat/area reserve) and Aug 1944-Mar 1945 not documented.",
+   "src": [
+    "bk:rottman-usmc:342",
+    "bk:rottman-usmc:358",
+    "en:Battle of Guam (1944)"
+   ]
+  },
+  {
+   "id": "us-81infdiv",
+   "name": "81st Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-09-17",
+     "to": "1944-10-14",
+     "place": "Angaur, Palau Islands",
+     "ll": [
+      134.15,
+      6.91
+     ],
+     "q": "disputed",
+     "parent": "us-3amphcorps",
+     "vs": [
+      "d14"
+     ],
+     "ev": "peleliu",
+     "note": "Demonstrated off Babelthuap 15 Sep; 321st and 322nd RCTs landed on Angaur 17 Sep 1944. Rottman: Angaur secured 20 Sep (the 321st left for Peleliu 22 Sep, 323rd to Ulithi 21-25 Sep); en wiki: fighting on Angaur ran to 22 Oct, with Maj Goto killed 19 Oct.",
+     "src": [
+      "bk:rottman-usmc:342",
+      "en:Battle of Angaur",
+      "bk:rottman-usmc:343"
+     ]
+    },
+    {
+     "from": "1944-10-15",
+     "to": "1944-11-27",
+     "place": "Peleliu, Palau Islands",
+     "ll": [
+      134.24,
+      7.0
+     ],
+     "q": "disputed",
+     "parent": "us-3amphcorps",
+     "vs": [
+      "d14"
+     ],
+     "ev": "peleliu",
+     "note": "Ordered 12 Oct to relieve the 1st Marine Division between 15 and 20 Oct and fought on until 27 Nov (island secured); Rottman: division took over 20 Oct; en wiki: 81st took command of Peleliu 30 Oct.",
+     "src": [
+      "bk:rottman-usmc:343",
+      "en:Battle of Peleliu"
+     ]
+    },
+    {
+     "from": "1945-03-26",
+     "to": "1945-04-30",
+     "place": "New Caledonia",
+     "ll": [
+      166.45,
+      -22.27
+     ],
+     "q": "approx",
+     "r": 300,
+     "note": "Held at New Caledonia as CINCPAC Area Reserve during the early Okinawa phase; dates inferred from the L-Day plan.",
+     "src": [
+      "bk:rottman-usmc:358"
+     ]
+    }
+   ],
+   "note": "Gaps: Dec 1944-Mar 1945 and after April 1945 not documented in cached sources.",
+   "src": [
+    "bk:rottman-usmc:342",
+    "bk:rottman-usmc:343",
+    "en:Battle of Angaur"
+   ]
+  },
+  {
+   "id": "us-96infdiv",
+   "name": "96th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-04-01",
+     "to": "1945-04-30",
+     "place": "Southern Okinawa (Cactus Ridge, Kakazu, central front)",
+     "ll": [
+      127.72,
+      26.22
+     ],
+     "q": "sure",
+     "parent": "us-24corps",
+     "vs": [
+      "a32",
+      "d62"
+     ],
+     "ev": "okinawa",
+     "note": "Landed southern Hagushi beaches 1 Apr 1945; met the Shuri outposts at Cactus Ridge 8 Apr; centre of three divisions in the 19 Apr offensive; relieved by the 77th at end of April.",
+     "src": [
+      "bk:rottman-usmc:358",
+      "en:Battle of Okinawa"
+     ]
+    },
+    {
+     "from": "1945-05-01",
+     "to": "1945-06-22",
+     "place": "Southern Okinawa (Conical Hill, Yonabaru, Hill 89 area)",
+     "ll": [
+      127.76,
+      26.2
+     ],
+     "q": "disputed",
+     "parent": "us-24corps",
+     "vs": [
+      "d24"
+     ],
+     "ev": "okinawa",
+     "note": "Per en wiki and data/battles/okinawa.json the 96th took Conical Hill 13 May (the Japanese-language account says about 21 May) against the 24th Division's 89th Infantry, although the same text says the 77th relieved the 96th at end of April; its status between 1 May and 22 Jun is therefore uncertain.",
+     "src": [
+      "en:Battle of Okinawa",
+      "data/battles/okinawa.json"
+     ]
+    }
+   ],
+   "note": "Leyte (Oct 1944) is outside this slice.",
+   "src": [
+    "en:Battle of Okinawa",
+    "bk:rottman-usmc:358"
+   ]
+  },
+  {
+   "id": "us-165inf",
+   "name": "165th Infantry Regiment (27th Division)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-23",
+     "place": "Butaritari, Makin Atoll",
+     "ll": [
+      172.79,
+      3.07
+     ],
+     "q": "sure",
+     "parent": "us-27infdiv",
+     "ev": "tarawa43",
+     "note": "Reinforced as the Northern Landing Force: landed 20 Nov 1943 on Red and Yellow Beaches; Makin secured 23 Nov (1030) per Rottman, 24 Nov per en wiki.",
+     "src": [
+      "bk:rottman-usmc:300",
+      "en:Battle of Makin"
+     ]
+    },
+    {
+     "from": "1944-06-16",
+     "to": "1944-07-09",
+     "place": "Saipan",
+     "ll": [
+      145.72,
+      15.18
+     ],
+     "q": "sure",
+     "parent": "us-27infdiv",
+     "vs": [
+      "d43"
+     ],
+     "ev": "marianas",
+     "note": "One of the two 27th Division regiments ordered ashore 16 Jun 1944; took Aslito Field 18 Jun.",
+     "src": [
+      "en:Battle of Saipan"
+     ]
+    }
+   ],
+   "note": "'Fighting 69th' of the New York National Guard.",
+   "src": [
+    "bk:rottman-usmc:300",
+    "en:Battle of Makin"
+   ]
+  },
+  {
+   "id": "us-106inf",
+   "name": "106th Infantry Regiment (27th Division)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-01-31",
+     "to": "1944-02-01",
+     "place": "Majuro Atoll (2nd Battalion)",
+     "ll": [
+      171.1,
+      7.1
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "ev": "marshalls",
+     "note": "The 2nd Battalion with the V Corps Reconnaissance Company took Majuro without casualties on 31 Jan 1944; the rest of the regiment was reserve at Kwajalein.",
+     "src": [
+      "en:Battle of Kwajalein"
+     ]
+    },
+    {
+     "from": "1944-02-17",
+     "to": "1944-02-22",
+     "place": "Eniwetok Island, Eniwetok Atoll",
+     "ll": [
+      162.34,
+      11.35
+     ],
+     "q": "sure",
+     "parent": "us-5amphcorps",
+     "vs": [
+      "x-amph1"
+     ],
+     "ev": "marshalls",
+     "note": "Took Eniwetok Island 19-21 Feb 1944 (3rd Bn landed 18 Feb afternoon on the main island); Parry was left to the 22nd Marines.",
+     "src": [
+      "en:Battle of Eniwetok",
+      "bk:rottman-usmc:315"
+     ]
+    }
+   ],
+   "note": "Row end dates are loose; the 106th is also listed under the 27th Division in Rottman as VAC 'Eniwetok' attachment.",
+   "src": [
+    "en:Battle of Eniwetok",
+    "en:Battle of Kwajalein"
+   ]
+  },
+  {
+   "id": "us-321inf",
+   "name": "321st Regimental Combat Team (81st Division)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-09-17",
+     "to": "1944-09-21",
+     "place": "Angaur (east beach)",
+     "ll": [
+      134.15,
+      6.91
+     ],
+     "q": "sure",
+     "parent": "us-81infdiv",
+     "vs": [
+      "d14"
+     ],
+     "ev": "peleliu",
+     "note": "Landed on Beach Blue, east Angaur, 17 Sep 1944 and overran the Green Beach defences.",
+     "src": [
+      "en:Battle of Angaur",
+      "bk:rottman-usmc:342"
+     ]
+    },
+    {
+     "from": "1944-09-22",
+     "to": "1944-11-27",
+     "place": "Peleliu (Umurbrogol pocket)",
+     "ll": [
+      134.24,
+      7.0
+     ],
+     "q": "disputed",
+     "parent": "us-1mardiv",
+     "vs": [
+      "d14"
+     ],
+     "ev": "peleliu",
+     "note": "Detached to relieve the 1st Marines: landed on the Orange Beaches 22 Sep per Rottman (23 Sep per en wiki), later relieved the 5th Marines; returned to 81st control 20 Oct and fought until 27 Nov.",
+     "src": [
+      "bk:rottman-usmc:343",
+      "en:Battle of Peleliu"
+     ]
+    }
+   ],
+   "note": "Rows are 'sure' only for Angaur; the Peleliu row's parent changes from 1st Marine Division to 81st Division on 20 Oct.",
+   "src": [
+    "bk:rottman-usmc:343",
+    "en:Battle of Angaur"
+   ]
+  },
+  {
+   "id": "us-147inf",
+   "name": "147th Infantry Regiment (separate, Ohio National Guard)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1945-02-27",
+     "to": "1945-05-31",
+     "place": "Iwo Jima",
+     "ll": [
+      141.32,
+      24.78
+     ],
+     "q": "approx",
+     "r": 10,
+     "parent": "us-5amphcorps",
+     "vs": [
+      "d109b"
+     ],
+     "ev": "iwojima",
+     "note": "Advance detachment of 1st Battalion landed 27 Feb 1945 under VAC; after the island was declared secure the regiment garrisoned and cleared the caves, killing 1,602 and capturing 867 by the end of May. Regimental arrival date not stated.",
+     "src": [
+      "bk:rottman-usmc:349",
+      "bk:rottman-usmc:358",
+      "en:Battle of Iwo Jima",
+      "data/battles/iwojima.json"
+     ]
+    }
+   ],
+   "note": "Army garrison force for Iwo Jima.",
+   "src": [
+    "bk:rottman-usmc:349",
+    "bk:rottman-usmc:358"
+   ]
+  },
+  {
+   "id": "us-2raiderbn",
+   "name": "2nd Marine Raider Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-08-17",
+     "to": "1942-08-18",
+     "place": "Butaritari, Makin Atoll",
+     "ll": [
+      172.79,
+      3.07
+     ],
+     "q": "sure",
+     "note": "Carlson's Raiders (211 men per en wiki) landed from submarines Nautilus and Argonaut 17 Aug 1942 and withdrew after killing many defenders; 21 Raiders killed, nine captured and later executed on Kwajalein.",
+     "src": [
+      "en:Battle of Makin",
+      "data/battles/tarawa.json"
+     ]
+    }
+   ],
+   "note": "Outside the main campaign period but part of the Gilberts story; raider battalions later became the 4th Marines.",
+   "src": [
+    "en:Battle of Makin"
+   ]
+  },
+  {
+   "id": "us-tf58",
+   "name": "Task Force 58 / Fast Carrier Force (5th Fleet; TF 38 under 3rd Fleet)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1944-01-30",
+     "to": "1944-02-08",
+     "place": "Marshall Islands",
+     "ll": [
+      170.0,
+      8.0
+     ],
+     "q": "approx",
+     "r": 300,
+     "ev": "marshalls",
+     "note": "About 750 carrier aircraft struck the Marshalls on 30 Jan 1944 ahead of the landings.",
+     "src": [
+      "data/battles/marshalls.json"
+     ]
+    },
+    {
+     "from": "1944-02-17",
+     "to": "1944-02-18",
+     "place": "Truk, Caroline Islands",
+     "ll": [
+      151.8,
+      7.4
+     ],
+     "q": "sure",
+     "ev": "marshalls",
+     "note": "Operation Hailstone against Truk under Spruance, destroying 39 warships and over 200 planes.",
+     "src": [
+      "en:Battle of Eniwetok",
+      "data/battles/marshalls.json"
+     ]
+    },
+    {
+     "from": "1944-06-11",
+     "to": "1944-08-10",
+     "place": "Mariana Islands",
+     "ll": [
+      145.0,
+      14.5
+     ],
+     "q": "approx",
+     "r": 500,
+     "ev": "marianas",
+     "note": "TF 58 under Mitscher: 15 carriers, 7 battleships, 11 cruisers and 86 destroyers; carrier aircraft attacked Guam 11-12 Jun and supported the later bombardment (8 Jul onward); Battle of the Philippine Sea took place 19-20 Jun.",
+     "src": [
+      "en:Mariana and Palau Islands campaign",
+      "en:Battle of Guam (1944)"
+     ]
+    },
+    {
+     "from": "1945-02-18",
+     "to": "1945-02-19",
+     "place": "Off Iwo Jima",
+     "ll": [
+      141.3,
+      24.8
+     ],
+     "q": "sure",
+     "ev": "iwojima",
+     "note": "Arrived off Iwo Jima the night of 18 Feb 1945 with Spruance aboard, after raiding the Japanese home islands.",
+     "src": [
+      "en:Battle of Iwo Jima"
+     ]
+    },
+    {
+     "from": "1945-03-23",
+     "to": "1945-04-27",
+     "place": "East of Okinawa",
+     "ll": [
+      129.5,
+      26.5
+     ],
+     "q": "approx",
+     "r": 150,
+     "ev": "okinawa",
+     "note": "Task Force 58 kept 13 carriers (7 fleet, 6 light) with a destroyer picket group east of Okinawa from 23 Mar to 27 Apr 1945; fewer thereafter.",
+     "src": [
+      "en:Battle of Okinawa"
+     ]
+    },
+    {
+     "from": "1945-04-28",
+     "to": "1945-06-22",
+     "place": "East of Okinawa",
+     "ll": [
+      129.5,
+      26.5
+     ],
+     "q": "approx",
+     "r": 150,
+     "ev": "okinawa",
+     "note": "'A smaller number' of carriers remained on station after 27 Apr.",
+     "src": [
+      "en:Battle of Okinawa"
+     ]
+    }
+   ],
+   "note": "TF 58 is the 5th Fleet carrier force; the same ships were TF 38 under the 3rd Fleet (Leyte, Oct-Dec 1944, see Philippines slice). British TF 57 covered the Sakishima airfields 26 Mar-23 Apr.",
+   "src": [
+    "en:Mariana and Palau Islands campaign",
+    "en:Battle of Okinawa"
+   ]
+  },
+  {
+   "id": "us-tf52",
+   "name": "Task Force 52 (Northern Attack Force / Amphibious Support Force)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1943-11-10",
+     "to": "1943-11-24",
+     "place": "Makin Atoll",
+     "ll": [
+      172.79,
+      3.07
+     ],
+     "q": "sure",
+     "ev": "tarawa43",
+     "note": "Turner's TF 52 left Pearl Harbor 10 Nov 1943 carrying the 27th Division's TG 52.6; Makin 20-24 Nov.",
+     "src": [
+      "en:Battle of Makin"
+     ]
+    },
+    {
+     "from": "1944-06-15",
+     "to": "1944-07-09",
+     "place": "Saipan",
+     "ll": [
+      145.72,
+      15.18
+     ],
+     "q": "sure",
+     "ev": "marianas",
+     "note": "Northern Attack Force under Turner for the Saipan landing.",
+     "src": [
+      "en:Battle of Saipan"
+     ]
+    },
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-26",
+     "place": "Iwo Jima",
+     "ll": [
+      141.32,
+      24.78
+     ],
+     "q": "approx",
+     "r": 10,
+     "ev": "iwojima",
+     "note": "Amphibious Support Force (TF 52) under Rear Adm. Blandy, who refused a 10-day pre-landing bombardment.",
+     "src": [
+      "en:Battle of Iwo Jima"
+     ]
+    }
+   ],
+   "note": "Assembled as the northern attack force each time. Dates for Saipan 'to' and Iwo 'to' follow the land battles.",
+   "src": [
+    "en:Battle of Makin",
+    "en:Battle of Saipan",
+    "en:Battle of Iwo Jima"
+   ]
+  },
+  {
+   "id": "us-tf53",
+   "name": "Task Force 53 (Southern Attack Force)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-23",
+     "place": "Tarawa Atoll",
+     "ll": [
+      172.93,
+      1.36
+     ],
+     "q": "sure",
+     "ev": "tarawa43",
+     "note": "Southern Attack Force embarking the 2nd Marine Division.",
+     "src": [
+      "en:Battle of Tarawa"
+     ]
+    },
+    {
+     "from": "1944-06-08",
+     "to": "1944-06-24",
+     "place": "Kwajalein staging, then east of Saipan",
+     "ll": [
+      160.0,
+      12.0
+     ],
+     "q": "approx",
+     "r": 1200,
+     "ev": "marianas",
+     "note": "TF 53 (IIIAC for Guam) reached Kwajalein staging 8 Jun 1944 and the assembly area east of Saipan 15 Jun; released 25 Jun to Eniwetok.",
+     "src": [
+      "en:Battle of Guam (1944)"
+     ]
+    },
+    {
+     "from": "1944-07-21",
+     "to": "1944-08-10",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.44
+     ],
+     "q": "sure",
+     "vs": [
+      "x-imb48",
+      "d29"
+     ],
+     "ev": "marianas",
+     "note": "Southern Attack Force for Guam under Rear Adm. Conolly.",
+     "src": [
+      "en:Battle of Guam (1944)"
+     ]
+    }
+   ],
+   "note": "Southern Attack Force each time.",
+   "src": [
+    "en:Battle of Tarawa",
+    "en:Battle of Guam (1944)"
+   ]
+  },
+  {
+   "id": "us-7af",
+   "name": "Seventh Air Force",
+   "nation": "US",
+   "branch": "aaf",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1943-11-13",
+     "to": "1943-11-19",
+     "place": "Ellice Islands (B-24 raids on Makin)",
+     "ll": [
+      176.0,
+      -8.5
+     ],
+     "q": "approx",
+     "r": 300,
+     "ev": "tarawa43",
+     "note": "B-24s of the Seventh Air Force flew air operations against Makin from the Ellice Islands starting 13 Nov 1943.",
+     "src": [
+      "en:Battle of Makin"
+     ]
+    },
+    {
+     "from": "1944-06-22",
+     "to": "1944-07-09",
+     "place": "Aslito Field, Saipan",
+     "ll": [
+      145.72,
+      15.12
+     ],
+     "q": "sure",
+     "ev": "marianas",
+     "note": "P-47s of the Seventh Air Force landed on Aslito Field on 22 Jun 1944 and began ground-attack missions at once.",
+     "src": [
+      "en:Battle of Saipan"
+     ]
+    }
+   ],
+   "note": "Seventh Air Force also supported Iwo Jima and Okinawa; no dated base rows in the cached text.",
+   "src": [
+    "en:Battle of Makin",
+    "en:Battle of Saipan"
+   ]
+  }
+ ],
+ "open": [
+  "Peleliu relief: Rottman p.130 says the 1st Marine Division was relieved by the 81st Division on 16 Oct 1944; Rottman p.343 says relief 15-20 Oct (not complete till 20 Oct, 5th Marines until 26 Oct); en:Battle of Peleliu says 81st took command 30 Oct. Rows for us-1mardiv and us-81infdiv are flagged disputed.",
+  "321st RCT landing on Peleliu: 22 Sep 1944 (Rottman p.343) versus 23 Sep (en:Battle of Peleliu).",
+  "Angaur end date: Rottman p.342 secured 20 Sep 1944; en:Battle of Angaur gives fighting to 22 Oct (the ja page and data/battles/peleliu.json do not settle it).",
+  "Makin end: Rottman p.300 secured 23 Nov 1943; en:Battle of Makin gives 20-24 Nov. Tarawa: Rottman p.301 secures Betio 23 Nov and gives the atoll operation to 4 Dec; data/battles/tarawa.json uses 28 Nov.",
+  "Tinian end: Rottman says 2nd and 4th Marine Divisions' operation ended 10 Aug 1944 (island secured 1 Aug); en wiki mop-up of 8th Marines from 8 Aug.",
+  "Rottman p.132 says the 2nd Marine Division 'departed Saipan in May' for Okinawa floating-reserve duty; evidently March 1945 (L-Day 1 Apr) - rows use late March.",
+  "Rottman p.150 says the 1st Provisional Marine Brigade landed on Guam 'under VAC'; Guam was an IIIAC operation (Rottman p.109), so rows use us-3amphcorps.",
+  "96th Division on Okinawa: en:Battle of Okinawa says the 77th relieved the 96th at the end of April, yet the 96th takes Conical Hill on 13 May (ja account: about 21 May); the 96th's May rows are flagged disputed.",
+  "Okinawa 27th Division: en wiki has it landing 9 Apr and relieved by the 1st Marine Division at the end of April; where the 27th was after that is not stated (it is not in cached sources for its Espiritu Santo and Hawaii periods either). The 27th's 1944 post-Saipan and 1945 pre-Okinawa locations are gaps.",
+  "Army division staging (Hawaii before Kwajalein for 7th; Hawaii/Espiritu Santo for 27th; New Caledonia/Hawaii for 81st; Leyte Oct 1944-Mar 1945 for 7th, 77th, 96th) is not covered by the cached sources; no rows were invented. The Leyte periods belong to the Philippines slice (event 'leyte').",
+  "Hawaii rest/staging for the Marine divisions is only partly dated: Camp Tarawa established Dec 1943 (2nd MD) and Kahului Harbor camp Jan 1944 (4th MD), but arrival and departure dates inside those months are inferred (approx).",
+  "No cached source gives V Amphibious Corps' headquarters location between operations; Pearl Harbor rows are inferred (approx, r 20-100 km).",
+  "Seventh Air Force, Fifth Fleet and the Third Fleet landing groups (TF 51, TF 56, TF 31/36) are only partially covered; Fifth/Twentieth Air Force and CVE groups were not extracted.",
+  "Japanese opponent ids: vs uses only ids that exist in data/units, data/armies. The Marshalls garrison on Kwajalein (6th Base Force) and Tarawa (3rd Special Base Force, Sasebo 7th SNLF) have no data/ unit ids, so no vs is given for the Kwajalein, Roi-Namur and Tarawa rows."
+ ]
+}

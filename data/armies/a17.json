@@ -1,0 +1,183 @@
+{
+ "id": "a17",
+ "name": "17th Army",
+ "ja": "第17軍",
+ "callsign": "沖 Oki (Offshore)",
+ "level": "army",
+ "theatre": "NGS",
+ "hq": "Davao → Rabaul → Guadalcanal → Buin, Bougainville",
+ "periods": [
+  {
+   "from": "1942-05-18",
+   "to": "1945-09"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1942-05-18",
+   "army": "ihq"
+  },
+  {
+   "from": "1942-11-16",
+   "army": "aa8"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Hyakutake Harukichi",
+   "ja": "百武晴吉",
+   "from": "1942-05-18"
+  },
+  {
+   "name": "Kanda Masatane",
+   "ja": "神田正種",
+   "from": "1945-04-01"
+  }
+ ],
+ "tag": "Broken on Guadalcanal, stranded on Bougainville",
+ "summary": "Raised with nine infantry battalions to take New Caledonia, Fiji and Samoa, and redirected to Port Moresby before it could start. The American landing on Guadalcanal then pulled it into a second campaign. It committed the Ichiki and Kawaguchi forces, the 2nd Division and the 38th Division one after another, and lost about two thirds of the men sent. After the evacuation it held Bougainville, where the 6th Division was defeated at Torokina in March 1944 and hunger killed more men than combat.",
+ "story": [
+  {
+   "date": "1942-05-18",
+   "title": "Formed for the South Pacific",
+   "text": "Imperial Headquarters issued the order of battle on 18 May. It was an army in name only: the 35th Infantry Brigade less one regiment, the South Seas Detachment, the Aoba Detachment (4th Infantry), the 41st Infantry and a few others, about nine infantry battalions, with the task of taking New Caledonia, Fiji and Samoa and also Port Moresby [[bk:hayashi-kogun:51]]. On 11 July IGHQ suspended the island operations because of Midway [[bk:hayashi-kogun:53]]."
+  },
+  {
+   "date": "1942-07-18",
+   "title": "Port Moresby by land",
+   "text": "The army ordered the South Seas Detachment to cross the Owen Stanley Range from the Buna coast."
+  },
+  {
+   "date": "1942-08-10",
+   "title": "Reinforcements and a double task",
+   "text": "On learning of the American landing IGHQ ordered the Ichiki and Aoba Detachments to join the army (10 August) and, three days later, to retake Guadalcanal and Tulagi in addition to the Moresby operation, although the two objectives were over 1,000 km apart [[bk:hayashi-kogun:58]]."
+  },
+  {
+   "date": "1942-08-21",
+   "title": "Ichiki destroyed",
+   "text": "The first unit sent to Guadalcanal attacked at night with about 900 men and was almost wiped out."
+  },
+  {
+   "date": "1942-09-15",
+   "title": "Kawaguchi defeated; Moresby halted",
+   "text": "News of the failure on the ridge south of the airfield reached Rabaul. Hyakutake stopped the Kokoda advance, then close to Port Moresby, to put everything into Guadalcanal. The Pacific War Companion dates his order for the South Seas Force to withdraw to the north coast to 18 September [[bk:pacific-companion:148-149]]."
+  },
+  {
+   "date": "1942-09-17",
+   "title": "38th Division joins",
+   "text": "The 38th Division under Sano entered the order of battle on 17 September. Part arrived on Guadalcanal on 10 November; on 14 November eleven supply ships were sunk by US aircraft and the army could not be sustained [[bk:hayashi-kogun:60]]."
+  },
+  {
+   "date": "1942-10-24",
+   "title": "Assault on Henderson Field",
+   "text": "Hyakutake, now on the island, sent the 2nd Division through the jungle against the southern perimeter. The attacks failed with 2,200 to 3,000 dead."
+  },
+  {
+   "date": "1942-11-16",
+   "title": "Under the 8th Area Army",
+   "text": "Imamura took overall command at Rabaul. New Guinea went to the 18th Army and the 17th kept the Solomons."
+  },
+  {
+   "date": "1943-01-16",
+   "title": "Ordered to withdraw",
+   "text": "A staff officer from Rabaul brought the evacuation order."
+  },
+  {
+   "date": "1943-02-07",
+   "title": "Evacuation complete",
+   "text": "Destroyers lifted 10,652 men in three runs, out of some 36,000 sent to the island. Rottman gives about 33,600 army and 3,100 naval landing force troops engaged, about 19,200 dead (8,500 in action), about 1,000 prisoners and 13,000 evacuated by 7 February [[bk:rottman-usmc:281]]."
+  },
+  {
+   "date": "1943-11-01",
+   "title": "Landing at Torokina",
+   "text": "American marines landed on the west coast of Bougainville. Imamura and Hyakutake at first took it for a diversion. Hayashi puts the Japanese on the island at about 35,000 men around the 6th Division and the 4th South Seas Garrison Unit; counter-landings behind the beachhead failed [[bk:hayashi-kogun:73]]. Rottman has only about 270 men at Cape Torokina itself on the first day and an 850-man counter-landing on 7 November [[bk:rottman-usmc:299]]."
+  },
+  {
+   "date": "1944-03-09",
+   "title": "Counter-attack fails",
+   "text": "The 6th Division attacked the Torokina perimeter for over two weeks and was driven off with about 5,400 killed. Hayashi has the assaults begin on 8 March, checked by mid-March and abandoned by the end of the month; the army then lived off cultivation, down to about 30,000 men by the surrender [[bk:hayashi-kogun:74]]."
+  },
+  {
+   "date": "1944-11",
+   "title": "Australians take over",
+   "text": "Australian troops relieved the Americans and pushed towards Buin, pressing a starving garrison until the end of the war."
+  },
+  {
+   "date": "1945-09-08",
+   "title": "Surrender at Torokina",
+   "text": "Kanda signed for the army together with the commander of the navy's 8th Fleet."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1942-05",
+   "title": "Planned South Pacific offensive",
+   "items": [
+    "South Seas Detachment",
+    "Kawaguchi Detachment",
+    "Aoba Detachment",
+    "Other units, nine infantry battalions in all"
+   ]
+  },
+  {
+   "date": "1942-10",
+   "title": "Guadalcanal offensive",
+   "items": [
+    "2nd Division",
+    "38th Division (elements)",
+    "Remnants of the Ichiki and Kawaguchi Detachments",
+    "South Seas Detachment (New Guinea)"
+   ]
+  },
+  {
+   "date": "1943-06",
+   "title": "New Georgia detachment",
+   "items": [
+    "Southeastern Detachment: 13th Infantry (6th Division) and 229th Infantry (38th Division), 10th Independent Mountain Artillery, 15th Field AA Unit, about 5,500 men, with 5,000 naval troops [[bk:rottman-usmc:283]]"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender, Bougainville",
+   "items": [
+    "6th Division",
+    "38th Independent Mixed Brigade",
+    "4th South Seas Garrison Unit"
+   ]
+  }
+ ],
+ "strengthNote": "About 36,000 troops went to Guadalcanal and 10,652 were evacuated. On Bougainville Australian estimates give 8,200 killed and 16,600 dead of disease or hunger during the American phase.",
+ "sources": [
+  "ja:第17軍 (日本軍)",
+  "en:Seventeenth Army (Japan)",
+  "en:South Seas Detachment",
+  "en:Guadalcanal campaign",
+  "en:Operation Ke",
+  "en:Bougainville campaign",
+  "ja:ポートモレスビー作戦",
+  "bk:hayashi-kogun:51",
+  "bk:hayashi-kogun:53",
+  "bk:hayashi-kogun:58",
+  "bk:hayashi-kogun:60",
+  "bk:hayashi-kogun:73",
+  "bk:hayashi-kogun:74",
+  "bk:hayashi-kogun:66",
+  "bk:rottman-usmc:281",
+  "bk:rottman-usmc:283",
+  "bk:rottman-usmc:299",
+  "bk:morton-strategy:369",
+  "bk:morton-strategy:552",
+  "bk:pacific-companion:148-149"
+ ],
+ "uncertain": [
+  "The English army page puts it under the 8th Area Army and the Southern Expeditionary Army Group from the start; that area army did not exist until November 1942.",
+  "The Japanese page gives Hyakutake's start as 5 May 1942, before activation [[ja:第17軍 (日本軍)]]. The English page gives 18 May [[en:Seventeenth Army (Japan)]]. The 18 May activation date is used.",
+  "The Japanese page says the army was first meant for Guadalcanal and moved to Bougainville after the withdrawal decision [[ja:第17軍 (日本軍)]]. It does not mention the Port Moresby task. The campaign pages are used for 1942.",
+  "The Aoba and Kawaguchi units in the May 1942 snapshot, the 1 November 1943 landing date and the Midway link are general knowledge.",
+  "Rottman: about 33,600 army troops plus 3,100 naval troops on Guadalcanal and 13,000 survivors evacuated by 7 February 1943 [[bk:rottman-usmc:281]], against 36,000 sent and 10,652 evacuated here.",
+  "Rottman estimates 35,000-44,000 Japanese on Bougainville in November 1943 and lists a '17th Division' among major units [[bk:rottman-usmc:299]]; this looks like a slip for the 17th Army (the 6th Division was the infantry), and Hayashi gives about 35,000 [[bk:hayashi-kogun:73]].",
+  "Morton has Hyakutake's 17th Army headquarters on Bougainville in 1943 with only the 6th Division and the 4th South Seas Garrison Unit, and the 38th Division reorganising on New Britain [[bk:morton-strategy:369; bk:morton-strategy:552]].",
+  "Kanda's appointment as army commander is April 1945 in Hayashi's biography [[bk:hayashi-kogun:226]]; Hayashi gives Hyakutake's appointment as May 1942 [[bk:hayashi-kogun:225]].",
+  "The Pacific War Companion has Hyakutake ordering the South Seas Force to withdraw on 18 September 1942, three days after the date used here [[bk:pacific-companion:148-149]]."
+ ]
+}

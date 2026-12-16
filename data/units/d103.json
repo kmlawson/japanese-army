@@ -1,0 +1,101 @@
+{
+ "id": "d103",
+ "name": "103rd Division",
+ "ja": "第103師団",
+ "callsign": "駿 Shun (Steed)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Kumamoto, Kyushu",
+ "raised": "1944-06-15",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Survivors surrendered in the mountains of northern Luzon",
+ "tag": "Northern Luzon's garrison, starved in the mountains",
+ "stays": [
+  {
+   "from": "1944-06-15",
+   "th": "PHI",
+   "army": "a14",
+   "place": "Northern Luzon (Aparri and the north-west coast)",
+   "note": "Formed from the 32nd Independent Mixed Brigade."
+  },
+  {
+   "from": "1944-07-28",
+   "th": "PHI",
+   "army": "aa14",
+   "place": "Northern Luzon (Aparri and the north-west coast)",
+   "note": "The 14th Army became 14th Area Army."
+  },
+  {
+   "from": "1945-01",
+   "th": "PHI",
+   "army": "aa14",
+   "place": "Cagayan",
+   "note": "Main body sent to the Cagayan front around Aparri and Tuguegarao [[ja:第103師団 (日本軍)]]. The month is approximate."
+  },
+  {
+   "from": "1945-06-23",
+   "th": "PHI",
+   "army": "aa14",
+   "place": "Kiangan",
+   "note": "Beaten near Aparri after the 23 June paratroop landing and withdrew into the mountains around the Magat River [[ja:ルソン島の戦い; en:103rd Division (Imperial Japanese Army)]]."
+  }
+ ],
+ "regiments": [
+  "79th Infantry Brigade (Kumamoto): independent infantry battalions 175, 176, 178, 356",
+  "80th Infantry Brigade (Kumamoto): independent infantry battalions 177, 179, 180, 357"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Muraoka Yutaka",
+   "ja": "村岡豊",
+   "from": "1944-06-21"
+  }
+ ],
+ "strengthNote": "About 15,500 men. The writer Yamamoto Shichihei, an officer in its artillery unit, described himself as one of few surviving officers.",
+ "summary": "The 103rd was formed from the 32nd Independent Mixed Brigade to hold the north of Luzon. It stayed there during the Leyte campaign and then became part of Yamashita's northern stronghold. After defeats in the Cagayan area in 1945 it held out, short of food, in the mountains.",
+ "story": [
+  {
+   "date": "1944-06-15",
+   "title": "Formed on Luzon",
+   "text": "The 32nd Independent Mixed Brigade was split into two brigades, the 79th covering the north-west and the 80th the north-east. Dunnigan also gives the 32nd Independent Mixed Brigade as its source [[bk:dunnigan-encyc:332]]."
+  },
+  {
+   "date": "1945-01",
+   "title": "Part of the northern stronghold",
+   "text": "In the reorganisation for the defence of Luzon it came directly under Yamashita's Shōbu Group, with Aparri and the north-west coast to hold."
+  },
+  {
+   "date": "1945",
+   "title": "Into the mountains",
+   "text": "Sent against the American advance from Lingayen, the main body was beaten near Cagayan and withdrew into the hills, where hunger set in."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:103rd Division (Imperial Japanese Army)",
+  "ja:第103師団 (日本軍)",
+  "ja:第14方面軍 (日本軍)",
+  "en:Battle of Luzon",
+  "ja:ルソン島の戦い",
+  "bk:ness-1:160",
+  "bk:dunnigan-encyc:332",
+  "bk:hayashi-kogun:189"
+ ],
+ "uncertain": [
+  "The parent was 14th Army until it was raised to 14th Area Army on 28 July 1944 [[ja:第14方面軍 (日本軍)]]; the second stay starts on that date. JA's 103rd Division page names the area army only retroactively.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Muraoka Yutaka.",
+  "Ness puts the 103rd at Baguio [[bk:ness-1:160]]; the Japanese and English division pages put it on the Cagayan front, and those are followed. The Kiangan point is the nearest gazetteer place to the Magat River, about 60 km off.",
+  "The 23 June date is that of the Aparri paratroop drop that caught the division on its way south [[ja:ルソン島の戦い]]; the sources do not date the withdrawal into the mountains.",
+  "Dunnigan says the division was only lightly engaged in the early part of the 1945 Luzon campaign, retired into the eastern mountains and surrendered 'relatively intact' [[bk:dunnigan-encyc:332]]. That reads differently from the weak period below (about 20% effective strength, short of food [[ja:ルソン島の戦い]]); neither source gives a surrender strength, so both are kept.",
+  "Hayashi's army war diary puts the raising of 14th Army headquarters to area army status in the August 1944 column, against the 9th [[bk:hayashi-kogun:189]]; JA gives 28 July [[ja:第14方面軍 (日本軍)]]. The scan of the diary column is jumbled, so the day is uncertain; JA's date is kept for the second stay."
+ ],
+ "weak": [
+  [
+   "1945-06-23",
+   "1945-08",
+   "Routed by the Aparri paratroop landing, starving in the mountains, effective strength about 20% [[ja:ルソン島の戦い; ja:第103師団 (日本軍)]]"
+  ]
+ ]
+}

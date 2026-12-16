@@ -1,0 +1,1549 @@
+{
+ "group": "Late divisions: Manchuria, Korea, China and other (1944-45)",
+ "forces": [
+  {
+   "id": "f-d108b",
+   "name": "108th Division (second)",
+   "ja": "第108師団",
+   "sh": "108D",
+   "kind": "latediv",
+   "army": "aa3",
+   "rows": [
+    [
+     "1944-07",
+     "Chengde",
+     117.94,
+     40.97,
+     "Raised in Rehe (second formation)"
+    ],
+    [
+     "1945-08-13",
+     "Jinzhou",
+     121.13,
+     41.1,
+     "Ordered towards Liaoyang on the Soviet attack; no real fighting. Disarmed at Jinzhou (one record gives 1 September), part at Liaoyang"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Second 108th Division, raised in Rehe in 1944. Disarmed with little or no fighting and interned in the USSR via Heihe from 30 October.",
+   "src": [
+    "bk:ness-1:54",
+    "bk:ness-1:168",
+    "ja:関東軍",
+    "ja:第3方面軍 (日本軍)",
+    "https://www.jacar.go.jp/exhibition/glossary/term/0100-0040-0070-0010-0010-0020-0010.html",
+    "bk:hayashi-kogun:174"
+   ],
+   "uncertain": [
+    "Station is only the 3rd Area Army HQ town (Mukden); no source names the division's own garrison. Dated 12 Sep 1944 by Ness; the bundle counts it from Oct 1944. Separate from the 1937-40 108th Division (unit d108).",
+    "Hayashi's final Kwantung Army organisation lists it under the Third Area Army directly (with the 136th) [[bk:hayashi-kogun:174]], which agrees with the army shown here."
+   ]
+  },
+  {
+   "id": "f-d111",
+   "name": "111th Division",
+   "ja": "第111師団",
+   "sh": "111D",
+   "kind": "latediv",
+   "army": "a3",
+   "rows": [
+    [
+     "1944-07-12",
+     "Suiyang",
+     130.9,
+     44.4,
+     "Raised in eastern Manchuria from the 9th Independent Garrison Unit; 3rd Army"
+    ],
+    [
+     "~1945-04",
+     "Korea (south)",
+     127,
+     36.5,
+     "Sent to southern Korea; 17th Area Army"
+    ],
+    [
+     "1945-05",
+     "Jeju",
+     126.55,
+     33.4,
+     "Moved to Jeju to dig in against a landing"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Shikoku-district division raised in Manchuria, moved to Jeju in 1945 and never fought. Ness lists it as destroyed in Manchuria, which JA contradicts.",
+   "src": [
+    "bk:ness-1:54",
+    "bk:ness-1:168",
+    "ja:第111師団 (日本軍)",
+    "ja:第17方面軍 (日本軍)",
+    "bk:hayashi-kogun:171",
+    "bk:hayashi-kogun:172"
+   ],
+   "uncertain": [
+    "Ness Table says destroyed in Manchuria, Aug 1945; [[ja:第111師団 (日本軍)]] and [[ja:第17方面軍 (日本軍)]] put it on Jeju under 58th Army at the end. Followed JA. Move date April 1945 is JA's; Korea stop at Seoul is a placeholder (no town given). Bundle counts the 111th in Manchuria at 1945-07-10 sent 1945-04-10, consistent.",
+    "Hayashi agrees with JA: the 111th and 121st Divisions were moved from Manchuria to South Korea [[bk:hayashi-kogun:171]] and were on Cheju-do in the 58th Army at the surrender [[bk:hayashi-kogun:172]]. Ness's \"destroyed in Manchuria\" is contradicted by both."
+   ]
+  },
+  {
+   "id": "f-d112",
+   "name": "112th Division",
+   "ja": "第112師団",
+   "sh": "112D",
+   "kind": "latediv",
+   "army": "a3",
+   "rows": [
+    [
+     "1944-07-10",
+     "Hunchun",
+     130.36,
+     42.86,
+     "Raised at Hunchun from the 9th Independent Garrison Unit and stay-behinds of the 28th Division; 3rd Army"
+    ],
+    [
+     "1945-08-09",
+     "Hunchun",
+     130.36,
+     42.86,
+     "Held Hunchun against the Soviet invasion"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "destroyed",
+   "into": null,
+   "weak": [
+    [
+     "1945-08-09",
+     "1945-08-17",
+     "Hard fighting at Hunchun with heavy losses; ceasefire 17 Aug"
+    ]
+   ],
+   "note": "Border division at the southern tip of the eastern front; its commander and chief of staff killed themselves on 18 Aug.",
+   "src": [
+    "bk:ness-1:54",
+    "bk:ness-1:165",
+    "ja:第112師団 (日本軍)",
+    "ja:第3軍 (日本軍)",
+    "bk:hayashi-kogun:174"
+   ],
+   "uncertain": [
+    "Ness dates it 10 Jul, JA 12 Jul 1944.",
+    "Hayashi's final Kwantung Army organisation lists it under the Third Army [[bk:hayashi-kogun:174]], which agrees with the army shown here."
+   ]
+  },
+  {
+   "id": "f-d119",
+   "name": "119th Division",
+   "ja": "第119師団",
+   "sh": "119D",
+   "kind": "latediv",
+   "army": "a4",
+   "rows": [
+    [
+     "1944-10-11",
+     "Hailar",
+     119.75,
+     49.21,
+     "Raised from the 8th Border Garrison Unit and stay-behinds of the 23rd Division; first under 6th Army"
+    ],
+    [
+     "1945-01-25",
+     "Hailar",
+     119.75,
+     49.21,
+     "Passed to 4th Army when 6th Army left for Central China"
+    ],
+    [
+     "1945-08-09",
+     "Greater Khingan (east)",
+     121,
+     48.9,
+     "Left Hailar fortress to the 80th IMB and fell back east into the mountains"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [
+    [
+     "1945-08-09",
+     "1945-08-17",
+     "Retreating under Soviet pursuit; disarmed 16-17 Aug"
+    ]
+   ],
+   "note": "Division holding the Hailar approaches in northwest Manchuria.",
+   "src": [
+    "bk:ness-1:54",
+    "bk:ness-1:169",
+    "bk:jowett-allies:37",
+    "ja:第119師団 (日本軍)",
+    "ja:第4軍 (日本軍)",
+    "bk:hayashi-kogun:174"
+   ],
+   "uncertain": [
+    "Ness says destroyed; JA says it fought a retreat and surrendered. The retreat point (Greater Khingan east of Hailar) is a rough placeholder.",
+    "Hayashi's final Kwantung Army organisation lists it under the Fourth Army [[bk:hayashi-kogun:174]], which agrees with the army shown here."
+   ]
+  },
+  {
+   "id": "f-d120",
+   "name": "120th Division",
+   "ja": "第120師団",
+   "sh": "120D",
+   "kind": "latediv",
+   "army": "aa17",
+   "rows": [
+    [
+     "1944-07",
+     "Dongning",
+     131.12,
+     44.07,
+     "Formed from stay-behinds of the 12th Division (completed Nov-Dec 1944); 3rd Army"
+    ],
+    [
+     "1945-03",
+     "Gyeongsan",
+     128.74,
+     35.83,
+     "Moved to southern Korea, HQ at Gyeongsan, covering Busan and Daegu; 17th Area Army"
+    ],
+    [
+     "1945-08-09",
+     "Seoul",
+     126.98,
+     37.55,
+     "Main body moved north to Seoul; 261st Regiment to Pyongyang"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Manchurian division moved to Korea in spring 1945; fought no one.",
+   "src": [
+    "bk:ness-1:54",
+    "bk:ness-1:168",
+    "bk:ness-1:177",
+    "ja:第120師団 (日本軍)",
+    "ja:第17方面軍 (日本軍)",
+    "bk:hayashi-kogun:172"
+   ],
+   "uncertain": [
+    "Ness table says destroyed in Manchuria; JA says it ended the war in Seoul. Followed JA. The bundle says it was raised in Korea; JA says Dongning. The 128th Division was formed from its stay-behinds.",
+    "Contradiction: Hayashi puts the 120th Division \"near Taegu\" in South Korea at the surrender [[bk:hayashi-kogun:172]], where this page has it at Gyeongsan (which is near Taegu) from March 1945 and then in Seoul on 9 August (JA). The book gives no move to Seoul. The Seoul row is kept as JA's but is doubtful."
+   ]
+  },
+  {
+   "id": "f-d121",
+   "name": "121st Division",
+   "ja": "第121師団",
+   "sh": "121D",
+   "kind": "latediv",
+   "army": "a58",
+   "rows": [
+    [
+     "1945-01-16",
+     "Harbin",
+     126.63,
+     45.75,
+     "Raised at Chenggaozi (Harbin) from stay-behinds of the 28th Division and the 3rd Cavalry Brigade's artillery"
+    ],
+    [
+     "1945-03-30",
+     "Korea (south)",
+     127,
+     36.5,
+     "Completed, then sent to southern Korea; 58th Army"
+    ],
+    [
+     "1945-06",
+     "Jeju",
+     126.55,
+     33.4,
+     "Moved to eastern Jeju to defend against a landing"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "One of the January 1945 Manchurian divisions that instead went to Jeju.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:177",
+    "ja:第121師団 (日本軍)",
+    "ja:第17方面軍 (日本軍)",
+    "bk:hayashi-kogun:171",
+    "bk:hayashi-kogun:172"
+   ],
+   "uncertain": [
+    "Ness table says destroyed in Manchuria; JA puts it on Jeju. Followed JA. Southern Korea stop has no named town.",
+    "Hayashi agrees with JA: ordered on 16 January 1945 as one of the eight divisions numbered 121 to 128, moved to South Korea [[bk:hayashi-kogun:171]] and listed on Cheju-do with the 58th Army [[bk:hayashi-kogun:172]].",
+    "Hayashi dates IGHQ's order turning the border garrisons into eight divisions (121st to 128th) plus four mixed brigades to 16 January 1945 [[bk:hayashi-kogun:171]]; this page's own dates run from January to March for completion."
+   ]
+  },
+  {
+   "id": "f-d122",
+   "name": "122nd Division",
+   "ja": "第122師団",
+   "sh": "122D",
+   "kind": "latediv",
+   "army": "aa1",
+   "rows": [
+    [
+     "1945-03-30",
+     "Mudanjiang",
+     129.6,
+     44.58,
+     "Formed near Mudanjiang"
+    ],
+    [
+     "1945-05-15",
+     "Ning'an",
+     129.0,
+     43.95,
+     "Moved to Nanhutou by Jingpo Lake (place approximate)"
+    ],
+    [
+     "1945-08-12",
+     "Yehe",
+     129.55,
+     44.5,
+     "Blocking action at Yehe; cease-fire order 17 August, disarmed intact at Nanhutou on 21 August"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Raised in 1945 near Mudanjiang. Fought a delaying action, was disarmed intact and went into the USSR via Suifenhe on 31 October.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:177",
+    "ja:関東軍",
+    "ja:第1方面軍 (日本軍)",
+    "https://www.jacar.go.jp/glossary/term/0100-0040-0070-0010-0010-0010-0010.html",
+    "bk:hayashi-kogun:174",
+    "bk:hayashi-kogun:171"
+   ],
+   "uncertain": [
+    "Manchuria station not given by Ness; approximated from the army HQ town in the August 1945 order of battle ([[ja:関東軍]] 終戦時の所属部隊). The 1st Area Army HQ was at Dunhua.",
+    "Hayashi's final Kwantung Army organisation lists it under the First Area Army directly [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi puts the First Area Army headquarters at Mutanchiang (Mudanjiang) in the final organisation [[bk:hayashi-kogun:173]], where this page gives Dunhua (JA). The place of the headquarters changed during the invasion; the approximate points above are not moved.",
+    "Hayashi dates IGHQ's order turning the border garrisons into eight divisions (121st to 128th) plus four mixed brigades to 16 January 1945 [[bk:hayashi-kogun:171]]; this page's own dates run from January to March for completion."
+   ]
+  },
+  {
+   "id": "f-d123",
+   "name": "123rd Division",
+   "ja": "第123師団",
+   "sh": "123D",
+   "kind": "latediv",
+   "army": "a4",
+   "rows": [
+    [
+     "1945-03-10",
+     "Sunwu",
+     127.33,
+     49.42,
+     "Formed from the 73rd Independent Mixed Brigade headquarters"
+    ],
+    [
+     "1945-08-11",
+     "Sunwu",
+     127.33,
+     49.42,
+     "Fought the Soviet 2nd Far East Front at Aihui and Sunwu from 11 August; disarmed north of Sunwu on 17 August"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Border division on the Amur at Sunwu. Fought, then was disarmed on 17 August and interned via Heihe.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:177",
+    "bk:ness-1:178",
+    "bk:ness-1:211",
+    "ja:関東軍",
+    "ja:第4軍 (日本軍)",
+    "https://www.jacar.go.jp/glossary/term/0100-0040-0070-0010-0010-0030-0020.html",
+    "bk:hayashi-kogun:174"
+   ],
+   "uncertain": [
+    "Manchuria station not given by Ness; approximated from the army HQ town in the August 1945 order of battle ([[ja:関東軍]] 終戦時の所属部隊). 4th Army HQ ended at Harbin; its units were on the northern front (Sunwu, Heihe area).",
+    "Hayashi's final Kwantung Army organisation lists it under the Fourth Army [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi dates IGHQ's 10 July 1945 mobilisation of eight divisions (134th-139th, 148th, 149th) plus seven mixed brigades [[bk:hayashi-kogun:171]]; the 123rd is not among them, being one of the January 1945 group."
+   ]
+  },
+  {
+   "id": "f-d124",
+   "name": "124th Division",
+   "ja": "第124師団",
+   "sh": "124D",
+   "kind": "latediv",
+   "army": "a5",
+   "rows": [
+    [
+     "1945-02-20",
+     "Suiyang",
+     130.9,
+     44.4,
+     "Headquarters formed at Suiyang"
+    ],
+    [
+     "1945-06",
+     "Muleng",
+     130.5,
+     44.92,
+     "Moved to Muleng"
+    ],
+    [
+     "1945-08-12",
+     "Muleng",
+     130.5,
+     44.92,
+     "Fought the Soviet 5th Army at Muleng from 9 August; broken through on 12 August"
+    ],
+    [
+     "1945-08-20",
+     "Ning'an",
+     129.47,
+     44.34,
+     "Fell back towards Mudanjiang; disarmed south of Ning'an on 23 August"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Eastern border division under the 5th Army. Fought the Soviet 5th Army at Muleng, fell back and was disarmed on 23 August; its men went to the USSR as labour battalions.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:177",
+    "ja:関東軍",
+    "ja:第5軍 (日本軍)",
+    "https://www.jacar.go.jp/glossary/term/0100-0040-0070-0010-0010-0010-0050-0010.html",
+    "bk:hayashi-kogun:174",
+    "bk:hayashi-kogun:171"
+   ],
+   "uncertain": [
+    "Manchuria station not given by Ness; approximated from the army HQ town in the August 1945 order of battle ([[ja:関東軍]] 終戦時の所属部隊). 5th Army HQ was at Jixi (Jining).",
+    "Hayashi's final Kwantung Army organisation lists it under the Fifth Army [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi says the Fifth Army headquarters was at Mutanchiang, not Jixi [[bk:hayashi-kogun:173]]; this page's Jixi note comes from the JA order of battle. The division's own August positions are from JACAR and are not changed.",
+    "Hayashi dates IGHQ's order turning the border garrisons into eight divisions (121st to 128th) plus four mixed brigades to 16 January 1945 [[bk:hayashi-kogun:171]]; this page's own dates run from January to March for completion."
+   ]
+  },
+  {
+   "id": "f-d125",
+   "name": "125th Division",
+   "ja": "第125師団",
+   "sh": "125D",
+   "kind": "latediv",
+   "army": "a30",
+   "rows": [
+    [
+     "1945-01-16",
+     "Heihe",
+     127.5,
+     50.24,
+     "Formed in Heihe province"
+    ],
+    [
+     "1945-06-15",
+     "Tonghua",
+     125.93,
+     41.73,
+     "Moved to Tonghua; 30th Army from 30 July"
+    ],
+    [
+     "1945-08-10",
+     "Tonghua",
+     125.93,
+     41.73,
+     "Tonghua Defence Force under the Kwantung Army; no recorded combat. Disarmed at Tonghua"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Raised near Heihe and moved to Tonghua in June 1945. Disarmed without recorded fighting and sent to the USSR via Heihe on 17 September.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:177",
+    "bk:ness-1:178",
+    "ja:関東軍",
+    "ja:第30軍 (日本軍)",
+    "https://www.jacar.go.jp/glossary/term/0100-0040-0070-0010-0010-0020-0070-0020.html",
+    "bk:hayashi-kogun:174",
+    "bk:hayashi-kogun:171"
+   ],
+   "uncertain": [
+    "Manchuria station not given by Ness; approximated from the army HQ town in the August 1945 order of battle ([[ja:関東軍]] 終戦時の所属部隊). The 13th Border Garrison Unit's own location is not given, so the formation town is also approximate. 30th Army HQ was at Changchun (Hsinking).",
+    "Hayashi's final Kwantung Army organisation lists it under the Thirtieth Army [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi dates IGHQ's order turning the border garrisons into eight divisions (121st to 128th) plus four mixed brigades to 16 January 1945 [[bk:hayashi-kogun:171]]; this page's own dates run from January to March for completion."
+   ]
+  },
+  {
+   "id": "f-d126",
+   "name": "126th Division",
+   "ja": "第126師団",
+   "sh": "126D",
+   "kind": "latediv",
+   "army": "a5",
+   "rows": [
+    [
+     "1945-03-10",
+     "Jixi",
+     130.97,
+     45.3,
+     "Headquarters completed at Pingyang, Jixi county"
+    ],
+    [
+     "1945-08-10",
+     "Yehe",
+     129.55,
+     44.5,
+     "Fought the Soviet 1st Red Banner Army at Yehe, 10 to 16 August"
+    ],
+    [
+     "1945-08-17",
+     "Hengdaohezi",
+     129.08,
+     44.8,
+     "Fell back via Hailin; cease-fire order on 17 August, disarmed by 18 August"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "About 19,000 men with 21 usable guns. Fought the Soviet 1st Red Banner Army west of Mudanjiang, then was disarmed; some 4,000 died in combat and internment.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:177",
+    "ja:関東軍",
+    "ja:第5軍 (日本軍)",
+    "https://www.jacar.go.jp/exhibition/glossary/term/0100-0040-0070-0010-0010-0010-0050-0020.html",
+    "bk:hayashi-kogun:174",
+    "bk:hayashi-kogun:171"
+   ],
+   "uncertain": [
+    "Manchuria station not given by Ness; approximated from the army HQ town in the August 1945 order of battle ([[ja:関東軍]] 終戦時の所属部隊). The 12th Border Garrison Unit sat at Hutou/Hulin (not confirmed here); Jixi is the 5th Army HQ.",
+    "Hayashi's final Kwantung Army organisation lists it under the Fifth Army [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi says the Fifth Army headquarters was at Mutanchiang, not Jixi [[bk:hayashi-kogun:173]]; this page's Jixi note comes from the JA order of battle. The division's own August positions are from JACAR and are not changed.",
+    "Hayashi dates IGHQ's order turning the border garrisons into eight divisions (121st to 128th) plus four mixed brigades to 16 January 1945 [[bk:hayashi-kogun:171]]; this page's own dates run from January to March for completion."
+   ]
+  },
+  {
+   "id": "f-d127",
+   "name": "127th Division",
+   "ja": "第127師団",
+   "sh": "127D",
+   "kind": "latediv",
+   "army": "a3",
+   "rows": [
+    [
+     "1945-03-20",
+     "Yanji",
+     129.51,
+     42.89,
+     "Headquarters completed; garrison town Tumen"
+    ],
+    [
+     "1945-08-17",
+     "Yanji",
+     129.51,
+     42.89,
+     "Limited fighting; cease-fire order 17 August, disarmed 19 August"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Raised in the Jiandao region. Saw limited fighting, was disarmed on 19 August and sent to the USSR via Hunchun.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:177",
+    "bk:ness-1:260",
+    "ja:関東軍",
+    "ja:第3軍 (日本軍)",
+    "https://www.jacar.go.jp/exhibition/glossary/term/0100-0040-0070-0010-0010-0010-0040-0030.html",
+    "bk:hayashi-kogun:174",
+    "bk:hayashi-kogun:171"
+   ],
+   "uncertain": [
+    "Manchuria station not given by Ness; approximated from the army HQ town in the August 1945 order of battle ([[ja:関東軍]] 終戦時の所属部隊). 3rd Army HQ ended at Yanji.",
+    "Hayashi's final Kwantung Army organisation lists it under the Third Army [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi dates IGHQ's order turning the border garrisons into eight divisions (121st to 128th) plus four mixed brigades to 16 January 1945 [[bk:hayashi-kogun:171]]; this page's own dates run from January to March for completion."
+   ]
+  },
+  {
+   "id": "f-d128",
+   "name": "128th Division",
+   "ja": "第128師団",
+   "sh": "128D",
+   "kind": "latediv",
+   "army": "a3",
+   "rows": [
+    [
+     "1945-01-16",
+     "Luozigou",
+     130.3,
+     43.65,
+     "Formed in the Dongning–Luozigou area (Chengzigou in JACAR)"
+    ],
+    [
+     "1945-08-13",
+     "Luozigou",
+     130.3,
+     43.65,
+     "Fought the Soviet 25th Army; Luozigou attacked 13 to 14 August. Fell back to Huapidianzi, disarmed 17 August"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Eastern border division under the 3rd Army. Fought the Soviet 25th Army at Luozigou and was disarmed on 17 August.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:177",
+    "ja:関東軍",
+    "ja:第3軍 (日本軍)",
+    "https://www.jacar.go.jp/glossary/term/0100-0040-0070-0010-0010-0010-0040-0040.html",
+    "bk:hayashi-kogun:174",
+    "bk:hayashi-kogun:171"
+   ],
+   "uncertain": [
+    "Formation place: Chengzigou in JACAR, Luozigou in other accounts.",
+    "Hayashi's final Kwantung Army organisation lists it under the Third Army [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi dates IGHQ's order turning the border garrisons into eight divisions (121st to 128th) plus four mixed brigades to 16 January 1945 [[bk:hayashi-kogun:171]]; this page's own dates run from January to March for completion."
+   ]
+  },
+  {
+   "id": "f-d134",
+   "name": "134th Division",
+   "ja": "第134師団",
+   "sh": "134D",
+   "kind": "latediv",
+   "army": "aa1",
+   "rows": [
+    [
+     "1945-07-30",
+     "Jiamusi",
+     130.37,
+     46.81,
+     "Headquarters formed"
+    ],
+    [
+     "1945-08-10",
+     "Fangzheng",
+     128.83,
+     45.83,
+     "Concentrated at Fangzheng; disarmed there on 25 August"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Raised at Jiamusi in July 1945. Disarmed at Fangzheng on 25 August; the men were interned around Khabarovsk.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:188",
+    "bk:ness-1:256",
+    "ja:大日本帝国陸軍師団一覧",
+    "ja:第1方面軍 (日本軍)",
+    "https://www.jacar.go.jp/glossary/term/0100-0040-0070-0010-0010-0010-0020.html",
+    "bk:hayashi-kogun:174",
+    "bk:hayashi-kogun:171"
+   ],
+   "uncertain": [
+    "Jiamusi is the home-district note in [[ja:大日本帝国陸軍師団一覧]] (満洲佳木斯); no deployment town is stated for August.",
+    "Hayashi's final Kwantung Army organisation lists it under the First Area Army directly [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi puts the First Area Army headquarters at Mutanchiang (Mudanjiang) in the final organisation [[bk:hayashi-kogun:173]], where this page gives Dunhua (JA). The place of the headquarters changed during the invasion; the approximate points above are not moved.",
+    "Hayashi says the 134th to 139th, 148th and 149th Divisions, with seven mixed brigades, were ordered by IGHQ on 10 July 1945 from about 250,000 of the 400,000 reservists in Manchuria [[bk:hayashi-kogun:171]]. This supports the July 1945 raising."
+   ]
+  },
+  {
+   "id": "f-d135",
+   "name": "135th Division",
+   "ja": "第135師団",
+   "sh": "135D",
+   "kind": "latediv",
+   "army": "a5",
+   "rows": [
+    [
+     "1945-07-20",
+     "Dong'an",
+     131.87,
+     45.53,
+     "Headquarters at Dong'an"
+    ],
+    [
+     "1945-08-12",
+     "Mudanjiang",
+     129.6,
+     44.58,
+     "Left Dong'an on 10 August via Boli, Linkou and Hualin; fought around Mudanjiang with the 124th and 126th"
+    ],
+    [
+     "1945-08-17",
+     "Hengdaohezi",
+     129.08,
+     44.8,
+     "Cease-fire order on 17 August; disarmed 17 or 18 August"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Raised at Dong'an under the 5th Army, short of artillery. Fought around Mudanjiang and was disarmed at Hengdaohezi.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:188",
+    "bk:ness-2:114",
+    "ja:関東軍",
+    "ja:第5軍 (日本軍)",
+    "https://www.jacar.go.jp/glossary/term/0100-0040-0070-0010-0010-0010-0050-0030.html",
+    "bk:hayashi-kogun:174",
+    "bk:hayashi-kogun:171"
+   ],
+   "uncertain": [
+    "Manchuria station not given by Ness; approximated from the army HQ town in the August 1945 order of battle ([[ja:関東軍]] 終戦時の所属部隊).",
+    "Hayashi's final Kwantung Army organisation lists it under the Fifth Army [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi says the Fifth Army headquarters was at Mutanchiang, not Jixi [[bk:hayashi-kogun:173]]; this page's Jixi note comes from the JA order of battle. The division's own August positions are from JACAR and are not changed.",
+    "Hayashi says the 134th to 139th, 148th and 149th Divisions, with seven mixed brigades, were ordered by IGHQ on 10 July 1945 from about 250,000 of the 400,000 reservists in Manchuria [[bk:hayashi-kogun:171]]. This supports the July 1945 raising."
+   ]
+  },
+  {
+   "id": "f-d136",
+   "name": "136th Division",
+   "ja": "第136師団",
+   "sh": "136D",
+   "kind": "latediv",
+   "army": "aa3",
+   "rows": [
+    [
+     "1945-07-10",
+     "Benxi",
+     123.77,
+     41.3,
+     "Formed (Benxi in JACAR, Haicheng in other accounts)"
+    ],
+    [
+     "1945-08-09",
+     "Mukden",
+     123.43,
+     41.8,
+     "No real fighting; disarmed at Mukden about 19 August"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Raised in July 1945. Disarmed at Mukden without fighting, made a work battalion and sent to the USSR via Heihe on 16 September.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:188",
+    "ja:関東軍",
+    "ja:第3方面軍 (日本軍)",
+    "https://www.jacar.go.jp/exhibition/glossary/term/0100-0040-0070-0010-0010-0020-0020.html",
+    "bk:hayashi-kogun:174",
+    "bk:hayashi-kogun:171"
+   ],
+   "uncertain": [
+    "Manchuria station not given by Ness; approximated from the army HQ town in the August 1945 order of battle ([[ja:関東軍]] 終戦時の所属部隊). 3rd Area Army HQ was at Mukden.",
+    "Hayashi's final Kwantung Army organisation lists it under the Third Area Army directly [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi says the 134th to 139th, 148th and 149th Divisions, with seven mixed brigades, were ordered by IGHQ on 10 July 1945 from about 250,000 of the 400,000 reservists in Manchuria [[bk:hayashi-kogun:171]]. This supports the July 1945 raising."
+   ]
+  },
+  {
+   "id": "f-d137",
+   "name": "137th Division",
+   "ja": "第137師団",
+   "sh": "137D",
+   "kind": "latediv",
+   "army": "a34",
+   "rows": [
+    [
+     "1945-07-10",
+     "Ranam",
+     129.69,
+     41.75,
+     "Raised; depot note puts it at Ranam; 34th Army in northern Korea"
+    ],
+    [
+     "1945-08-09",
+     "Hamhung",
+     127.54,
+     39.92,
+     "Under 34th Army, northern Korea"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Settler-conscript division of July 1945; JA puts it with the 34th Army in northern Korea, not on the Manchurian front.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:188",
+    "ja:関東軍",
+    "ja:第34軍 (日本軍)",
+    "bk:hayashi-kogun:174",
+    "bk:hayashi-kogun:171"
+   ],
+   "uncertain": [
+    "Ness table says destroyed in Manchuria; [[ja:関東軍]] lists it under 34th Army (HQ Hamhung, Korea). Depot note in [[ja:大日本帝国陸軍師団一覧]] says Ranam. Followed JA; the 34th Army fought little as the Soviet main force went to Manchuria.",
+    "Hayashi's final Kwantung Army organisation lists it under the Thirty-fourth Army in Hamhung [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi says the 134th to 139th, 148th and 149th Divisions, with seven mixed brigades, were ordered by IGHQ on 10 July 1945 from about 250,000 of the 400,000 reservists in Manchuria [[bk:hayashi-kogun:171]]. This supports the July 1945 raising."
+   ]
+  },
+  {
+   "id": "f-d138",
+   "name": "138th Division",
+   "ja": "第138師団",
+   "sh": "138D",
+   "kind": "latediv",
+   "army": "a30",
+   "rows": [
+    [
+     "1945-07-10",
+     "Panshi",
+     126.06,
+     42.94,
+     "Formed at Panshi under the 30th Army"
+    ],
+    [
+     "1945-08-09",
+     "Fushun",
+     123.95,
+     41.88,
+     "Moved to Fushun; disarmed there about 19 August without major fighting"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Raised at Panshi in July 1945. Disarmed at Fushun, then interned near Chita via Heihe.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:188",
+    "bk:ness-1:189",
+    "ja:関東軍",
+    "ja:第30軍 (日本軍)",
+    "https://www.jacar.go.jp/exhibition/glossary/term/0100-0040-0070-0010-0010-0020-0070-0030.html",
+    "bk:hayashi-kogun:174",
+    "bk:hayashi-kogun:171"
+   ],
+   "uncertain": [
+    "Manchuria station not given by Ness; approximated from the army HQ town in the August 1945 order of battle ([[ja:関東軍]] 終戦時の所属部隊).",
+    "Hayashi's final Kwantung Army organisation lists it under the Thirtieth Army [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi says the 134th to 139th, 148th and 149th Divisions, with seven mixed brigades, were ordered by IGHQ on 10 July 1945 from about 250,000 of the 400,000 reservists in Manchuria [[bk:hayashi-kogun:171]]. This supports the July 1945 raising."
+   ]
+  },
+  {
+   "id": "f-d139",
+   "name": "139th Division",
+   "ja": "第139師団",
+   "sh": "139D",
+   "kind": "latediv",
+   "army": "aa1",
+   "rows": [
+    [
+     "1945-07-10",
+     "Dunhua",
+     128.23,
+     43.37,
+     "Formed under the 1st Area Army; completed 1 August"
+    ],
+    [
+     "1945-08-09",
+     "Dunhua",
+     128.23,
+     43.37,
+     "No recorded combat; disarmed at Dunhua on 22 August"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Raised at Dunhua in July 1945. Disarmed there on 22 August without fighting; its men were interned in Siberia.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:188",
+    "ja:関東軍",
+    "ja:第1方面軍 (日本軍)",
+    "https://www.jacar.go.jp/glossary/term/0100-0040-0070-0010-0010-0010-0030.html",
+    "bk:hayashi-kogun:174",
+    "bk:hayashi-kogun:171"
+   ],
+   "uncertain": [
+    "Manchuria station not given by Ness; approximated from the army HQ town in the August 1945 order of battle ([[ja:関東軍]] 終戦時の所属部隊). The 1st Area Army HQ was at Dunhua.",
+    "Hayashi's final Kwantung Army organisation lists it under the First Area Army directly [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi puts the First Area Army headquarters at Mutanchiang (Mudanjiang) in the final organisation [[bk:hayashi-kogun:173]], where this page gives Dunhua (JA). The place of the headquarters changed during the invasion; the approximate points above are not moved.",
+    "Hayashi says the 134th to 139th, 148th and 149th Divisions, with seven mixed brigades, were ordered by IGHQ on 10 July 1945 from about 250,000 of the 400,000 reservists in Manchuria [[bk:hayashi-kogun:171]]. This supports the July 1945 raising."
+   ]
+  },
+  {
+   "id": "f-d148",
+   "name": "148th Division",
+   "ja": "第148師団",
+   "sh": "148D",
+   "kind": "latediv",
+   "army": "a30",
+   "rows": [
+    [
+     "1945-07-10",
+     "Changchun",
+     125.32,
+     43.88,
+     "Formed at Hsinking under the 30th Army"
+    ],
+    [
+     "1945-08-09",
+     "Changchun",
+     125.32,
+     43.88,
+     "No recorded combat; disarmed at Hsinking about 20 to 22 August"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Raised at Hsinking in July or August 1945. Disarmed there without fighting; its men entered the USSR via Heihe.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:188",
+    "bk:ness-1:189",
+    "ja:関東軍",
+    "ja:第30軍 (日本軍)",
+    "https://www.jacar.go.jp/glossary/term/0100-0040-0070-0010-0010-0020-0070-0040.html",
+    "bk:hayashi-kogun:174",
+    "bk:hayashi-kogun:171"
+   ],
+   "uncertain": [
+    "Manchuria station not given by Ness; approximated from the army HQ town in the August 1945 order of battle ([[ja:関東軍]] 終戦時の所属部隊).",
+    "Hayashi's final Kwantung Army organisation lists it under the Thirtieth Army [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi says the 134th to 139th, 148th and 149th Divisions, with seven mixed brigades, were ordered by IGHQ on 10 July 1945 from about 250,000 of the 400,000 reservists in Manchuria [[bk:hayashi-kogun:171]]. This supports the July 1945 raising."
+   ]
+  },
+  {
+   "id": "f-d149",
+   "name": "149th Division",
+   "ja": "第149師団",
+   "sh": "149D",
+   "kind": "latediv",
+   "army": "a4",
+   "rows": [
+    [
+     "1945-07-30",
+     "Qiqihar",
+     123.96,
+     47.35,
+     "Formed at Qiqihar"
+    ],
+    [
+     "1945-08-15",
+     "Harbin",
+     126.63,
+     45.75,
+     "Moved to Harbin on 15 August; disarmed at the Sunjia barracks on 23 August"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Raised at Qiqihar a week before the Soviet attack. Disarmed at Harbin and interned via Suifenhe.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:188",
+    "bk:ness-1:189",
+    "ja:関東軍",
+    "ja:第4軍 (日本軍)",
+    "https://www.jacar.go.jp/exhibition/glossary/term/0100-0040-0070-0010-0010-0030-0030.html",
+    "bk:hayashi-kogun:174",
+    "bk:hayashi-kogun:171"
+   ],
+   "uncertain": [
+    "Manchuria station not given by Ness; approximated from the army HQ town in the August 1945 order of battle ([[ja:関東軍]] 終戦時の所属部隊). 4th Army HQ ended at Harbin.",
+    "Hayashi's final Kwantung Army organisation lists it under the Fourth Army [[bk:hayashi-kogun:174]], which agrees with the army shown here.",
+    "Hayashi says the Fourth Army set up its headquarters at Tsitsihar [[bk:hayashi-kogun:174]]; this page has the Harbin end point from JA. Qiqihar is the formation point already used.",
+    "Hayashi says the 134th to 139th, 148th and 149th Divisions, with seven mixed brigades, were ordered by IGHQ on 10 July 1945 from about 250,000 of the 400,000 reservists in Manchuria [[bk:hayashi-kogun:171]]. This supports the July 1945 raising."
+   ]
+  },
+  {
+   "id": "f-d158",
+   "name": "158th Division",
+   "ja": "第158師団",
+   "sh": "158D",
+   "kind": "latediv",
+   "army": null,
+   "rows": [
+    [
+     "1945-08-10",
+     "Changchun",
+     125.32,
+     43.88,
+     "Formation ordered from training units; never completed"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "dissolved",
+   "into": null,
+   "weak": [],
+   "note": "Ordered formed on 10 August 1945 from officer and NCO training units at Hsinking; the war ended before it was complete.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:188",
+    "ja:大日本帝国陸軍師団一覧"
+   ],
+   "uncertain": [
+    "Ness gives no station and no fate; [[ja:大日本帝国陸軍師団一覧]] says only 満洲. Fate 'destroyed' is a judgment from the date, not a source. Not in the bundle count either (the bundle notes Ness adds it)."
+   ]
+  },
+  {
+   "id": "f-d96",
+   "name": "96th Division",
+   "ja": "第96師団",
+   "sh": "96D",
+   "kind": "latediv",
+   "army": "a58",
+   "rows": [
+    [
+     "1945-02-06",
+     "Jeju",
+     126.55,
+     33.4,
+     "Activated on Jeju; 58th Army, 17th Area Army"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Small triangular division of 8,745 men holding Jeju, with a trench-mortar battalion in place of artillery.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:180",
+    "ja:第17方面軍 (日本軍)",
+    "ja:関東軍",
+    "bk:hayashi-kogun:172"
+   ],
+   "uncertain": [
+    "Depot note in [[ja:大日本帝国陸軍師団一覧]] says Fukuoka; Ness says activated on Jeju. 58th Army was created later than February.",
+    "Hayashi lists the 96th with the 111th and 121st on Cheju-do in the 58th Army at the surrender [[bk:hayashi-kogun:172]]; he says the 96th was transferred from the homeland."
+   ]
+  },
+  {
+   "id": "f-d150",
+   "name": "150th Division",
+   "ja": "第150師団",
+   "sh": "150D",
+   "kind": "latediv",
+   "army": "aa17",
+   "rows": [
+    [
+     "1945-02-28",
+     "Seoul",
+     126.98,
+     37.55,
+     "Coastal division raised for Korea; 17th Area Army"
+    ],
+    [
+     "~1945-08",
+     "Southwestern Korea (coast)",
+     126.6,
+     35.0,
+     "Listed in the coastal area of southwestern Korea at the surrender [[bk:hayashi-kogun:172]]",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Static coastal division in Korea.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:184",
+    "ja:第17方面軍 (日本軍)",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:172"
+   ],
+   "uncertain": [
+    "Seoul comes from the depot note (京城) in [[ja:大日本帝国陸軍師団一覧]]; its coastal sector is not stated.",
+    "Hayashi lists the 150th and 160th in the coastal area of southwestern Korea [[bk:hayashi-kogun:172]]; no town is given, so the August row is an approximate point on that coast, drawn hollow."
+   ]
+  },
+  {
+   "id": "f-d320",
+   "name": "320th Division",
+   "ja": "第320師団",
+   "sh": "320D",
+   "kind": "latediv",
+   "army": "aa17",
+   "rows": [
+    [
+     "1945-05-23",
+     "Seoul",
+     126.98,
+     37.55,
+     "Coastal division raised for Korea; 17th Area Army"
+    ],
+    [
+     "~1945-08",
+     "Jeonju (Chonju)",
+     127.15,
+     35.82,
+     "Listed near Chonju at the surrender [[bk:hayashi-kogun:172]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Static coastal division in Korea.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:第17方面軍 (日本軍)",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:172"
+   ],
+   "uncertain": [
+    "Seoul comes from the depot note (京城) in [[ja:大日本帝国陸軍師団一覧]]; its coastal sector is not stated. The 160th Division is also on the Korean order of battle but is not in this group.",
+    "Hayashi puts the 320th \"near Chonju\" at the surrender [[bk:hayashi-kogun:172]]; the August row is taken from that, replacing no earlier row. The Seoul formation point is the JA depot."
+   ]
+  },
+  {
+   "id": "f-d118",
+   "name": "118th Division",
+   "ja": "第118師団",
+   "sh": "118D",
+   "kind": "latediv",
+   "army": "a13",
+   "rows": [
+    [
+     "1944-07-10",
+     "Datong",
+     113.3,
+     40.08,
+     "Raised from the 9th Independent Infantry Brigade; Mongolia Garrison Army"
+    ],
+    [
+     "1945-04",
+     "Shanghai",
+     121.47,
+     31.23,
+     "Moved to Central China to strengthen Shanghai; 13th Army"
+    ],
+    [
+     "1945-08-15",
+     "Zhangjiakou",
+     114.88,
+     40.81,
+     "Ordered north against the Soviets; reached Zhangjiakou when the war ended"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Occupation division of two four-battalion brigades.",
+   "src": [
+    "bk:ness-1:54",
+    "bk:ness-1:166",
+    "ja:第118師団 (日本軍)",
+    "ja:支那派遣軍"
+   ],
+   "uncertain": [
+    "[[ja:支那派遣軍]] lists the 118th under the Mongolia Garrison Army at the end, after the Shanghai move in the division's own page; the Shanghai stay's exact town is not given."
+   ]
+  },
+  {
+   "id": "f-d129",
+   "name": "129th Division",
+   "ja": "第129師団",
+   "sh": "129D",
+   "kind": "latediv",
+   "army": "a23",
+   "rows": [
+    [
+     "1945-04-12",
+     "Guangzhou",
+     113.26,
+     23.13,
+     "Raised from field replacement units and the disbanded 19th IMB; 23rd Army"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Smallest of the China occupation divisions, in Guangdong.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:178",
+    "bk:ness-1:179",
+    "ja:支那派遣軍",
+    "ja:第23軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Station is the 23rd Army HQ (Guangzhou); the 19th IMB was at Guangzhou in 1941 but no source names this division's garrison."
+   ]
+  },
+  {
+   "id": "f-d130",
+   "name": "130th Division",
+   "ja": "第130師団",
+   "sh": "130D",
+   "kind": "latediv",
+   "army": "a23",
+   "rows": [
+    [
+     "1945-04-12",
+     "Guangzhou",
+     113.26,
+     23.13,
+     "Raised from field replacement units and the disbanded 19th IMB; 23rd Army"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Occupation division in Guangdong.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:178",
+    "bk:ness-1:179",
+    "ja:支那派遣軍",
+    "ja:第23軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Station is the 23rd Army HQ (Guangzhou); no source names this division's garrison."
+   ]
+  },
+  {
+   "id": "f-d131",
+   "name": "131st Division",
+   "ja": "第131師団",
+   "sh": "131D",
+   "kind": "latediv",
+   "army": null,
+   "rows": [
+    [
+     "1945-02-01",
+     "China (central)",
+     114.3,
+     30.6,
+     "Raised from field replacement units; no army named",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Occupation division listed directly under the China Expeditionary Army.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:179",
+    "ja:支那派遣軍",
+    "bk:hayashi-kogun:146"
+   ],
+   "uncertain": [
+    "No station given anywhere; Wuhan is a placeholder for a division kept under the Expeditionary Army (the army had moved its HQ to Nanjing). Treat the point as a guess.",
+    "Hayashi says that from the beginning of February 1945 IGHQ began organising three combat divisions (131st to 133rd), twelve mixed brigades and seven independent guard units for China, completed in March [[bk:hayashi-kogun:146]], which agrees with the 1 February start date here."
+   ]
+  },
+  {
+   "id": "f-d132",
+   "name": "132nd Division",
+   "ja": "第132師団",
+   "sh": "132D",
+   "kind": "latediv",
+   "army": "aa6",
+   "rows": [
+    [
+     "1945-02-01",
+     "Wuhan",
+     114.3,
+     30.58,
+     "Raised from field replacement units; directly under 6th Area Army",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Occupation division in the Wuhan region.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:179",
+    "ja:支那派遣軍",
+    "ja:第6方面軍 (日本軍)",
+    "bk:hayashi-kogun:146"
+   ],
+   "uncertain": [
+    "6th Area Army had its HQ at Hankou; no source gives the division's garrison.",
+    "Hayashi says that from the beginning of February 1945 IGHQ began organising three combat divisions (131st to 133rd), twelve mixed brigades and seven independent guard units for China, completed in March [[bk:hayashi-kogun:146]], which agrees with the 1 February start date here."
+   ]
+  },
+  {
+   "id": "f-d133",
+   "name": "133rd Division",
+   "ja": "第133師団",
+   "sh": "133D",
+   "kind": "latediv",
+   "army": "a6",
+   "rows": [
+    [
+     "1945-02-01",
+     "Hangzhou",
+     120.17,
+     30.25,
+     "Raised from field replacement units; 6th Army"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Occupation division under 6th Army in Zhejiang.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:179",
+    "ja:支那派遣軍",
+    "ja:第6軍 (日本軍)",
+    "bk:hayashi-kogun:146"
+   ],
+   "uncertain": [
+    "Hangzhou is the 6th Army's final HQ; the army reached Central China from Manchuria in Jan 1945. The division's own garrison is not named.",
+    "Hayashi says that from the beginning of February 1945 IGHQ began organising three combat divisions (131st to 133rd), twelve mixed brigades and seven independent guard units for China, completed in March [[bk:hayashi-kogun:146]], which agrees with the 1 February start date here.",
+    "Hayashi says the Sixth Army headquarters was moved from Manchuria to the Shanghai-Hangzhou area for the lower Yangtze defence [[bk:hayashi-kogun:146]], supporting the 6th Army id."
+   ]
+  },
+  {
+   "id": "f-d161",
+   "name": "161st Division",
+   "ja": "第161師団",
+   "sh": "161D",
+   "kind": "latediv",
+   "army": "a13",
+   "rows": [
+    [
+     "1945-04-12",
+     "Shanghai",
+     121.47,
+     31.23,
+     "Raised from field replacement units; 13th Army"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Occupation division under 13th Army in the lower Yangtze region.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:179",
+    "ja:支那派遣軍",
+    "ja:第13軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Shanghai is the 13th Army HQ; the division's own garrison is not named."
+   ]
+  },
+  {
+   "id": "f-d44",
+   "name": "44th Division",
+   "ja": "第44師団",
+   "sh": "44D",
+   "kind": "latediv",
+   "army": "a36",
+   "rows": [
+    [
+     "1944-07-06",
+     "Osaka",
+     135.52,
+     34.68,
+     "Raised in the homeland; first under Central District Army"
+    ],
+    [
+     "1945-03",
+     "Hyakurigahara",
+     140.4,
+     36.2,
+     "Moved to the Kanto Plain as a mobile reserve in Ibaraki"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "dissolved",
+   "into": null,
+   "note": "Mobile homeland division kept near the Kanto coast for a landing.",
+   "src": [
+    "bk:ness-1:54",
+    "bk:ness-1:160",
+    "bk:ness-1:161",
+    "ja:第44師団 (日本軍)",
+    "bk:hayashi-kogun:114",
+    "bk:hayashi-kogun:164",
+    "bk:dunnigan-encyc"
+   ],
+   "uncertain": [
+    "Ness gives 6 Jul 1944; JA gives 4 Apr 1944 and 51st Army from 8 Apr 1945, Ness 36th Army. JA places it at Hyakurigahara (Ibaraki).",
+    "Hayashi lists the 44th among the nine divisions mobilised by IGHQ on 6 July 1944 [[bk:hayashi-kogun:114]], supporting the Ness date; Dunnigan says it was formed in April 1944 at Osaka (entry Japanese Army, Notable Divisions in [[bk:dunnigan-encyc]]), supporting the JA date of 4 April. The two dates differ by three months and are both kept.",
+    "Hayashi puts the 44th on the southern coast of Kashimanada in the 51st Army at the surrender [[bk:hayashi-kogun:164]]; Hyakurigahara is near but inland."
+   ]
+  },
+  {
+   "id": "f-d73",
+   "name": "73rd Division",
+   "ja": "第73師団",
+   "sh": "73D",
+   "kind": "latediv",
+   "army": "aa13",
+   "rows": [
+    [
+     "1944-07-10",
+     "Nagoya",
+     136.9,
+     35.18,
+     "Raised in the homeland",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "dissolved",
+   "into": null,
+   "note": "Homeland division under the 13th Area Army (Tokai district).",
+   "src": [
+    "bk:ness-1:54",
+    "bk:ness-1:160",
+    "ja:第1総軍 (日本軍)",
+    "ja:第13方面軍 (日本軍)",
+    "bk:hayashi-kogun:114"
+   ],
+   "uncertain": [
+    "No source gives a garrison town. Nagoya is the depot district and the 13th Area Army's seat.",
+    "Hayashi names the 73rd among the nine divisions IGHQ mobilised on 6 July 1944 [[bk:hayashi-kogun:114]], agreeing with the July raising date."
+   ]
+  },
+  {
+   "id": "f-d81",
+   "name": "81st Division",
+   "ja": "第81師団",
+   "sh": "81D",
+   "kind": "latediv",
+   "army": "a36",
+   "rows": [
+    [
+     "1944-07-10",
+     "Utsunomiya",
+     139.88,
+     36.55,
+     "Raised from army school units; later on the Kanto Plain under 36th Army"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "dissolved",
+   "into": null,
+   "note": "Elite homeland division of four-company battalions guarding the Kanto Plain.",
+   "src": [
+    "bk:ness-1:54",
+    "bk:ness-1:160",
+    "bk:ness-1:163",
+    "ja:第12方面軍 (日本軍)",
+    "bk:hayashi-kogun:114",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Only the depot district (Utsunomiya) is given; the Kanto Plain deployment point is not.",
+    "Hayashi says the 81st and 93rd Divisions were made from the cadre training units of the army schools and were excellent, and puts the 81st south of Utsunomiya in the 36th Army [[bk:hayashi-kogun:164]]; [[bk:hayashi-kogun:114]]. The 36th Army was given its order of battle on 21 July 1944."
+   ]
+  },
+  {
+   "id": "f-d89",
+   "name": "89th Division",
+   "ja": "第89師団",
+   "sh": "89D",
+   "kind": "latediv",
+   "army": "aa5",
+   "rows": [
+    [
+     "1945-03-27",
+     "Etorofu",
+     147.6,
+     45.3,
+     "Formed from the 3rd and 4th Mixed Brigades; 5th Area Army"
+    ],
+    [
+     "1945-08",
+     "Etorofu",
+     147.6,
+     45.3,
+     "Part sent to Shikotan"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Division garrisoning the southern Kurils, HQ at Tennei on Etorofu.",
+   "src": [
+    "bk:ness-1:62",
+    "bk:ness-1:180",
+    "bk:ness-1:181",
+    "ja:第89師団 (日本軍)",
+    "bk:hayashi-kogun:163"
+   ],
+   "uncertain": [
+    "Ness gives 8 Feb 1945; JA gives an order on 29 Feb and completion 27 Mar. The Tennei point is approximate.",
+    "Hayashi lists the 89th Division at Etorofu in the Fifth Area Army [[bk:hayashi-kogun:163]], agreeing with this page."
+   ]
+  },
+  {
+   "id": "f-d308",
+   "name": "308th Division",
+   "ja": "第308師団",
+   "sh": "308D",
+   "kind": "latediv",
+   "army": "a50",
+   "rows": [
+    [
+     "1945-06-10",
+     "Hirosaki",
+     140.47,
+     40.6,
+     "Raised in northern Honshu; 50th Army"
+    ],
+    [
+     "~1945-08",
+     "Shimokita Peninsula",
+     141.2,
+     41.3,
+     "Listed at Shimokita in the 50th Army in the August 1945 order of battle [[bk:hayashi-kogun:164]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "dissolved",
+   "into": null,
+   "note": "Third-wave coastal division in northern Honshu.",
+   "src": [
+    "bk:ness-1:67",
+    "bk:ness-1:186",
+    "ja:第11方面軍 (日本軍)",
+    "ja:大日本帝国陸軍師団一覧",
+    "bk:hayashi-kogun:164"
+   ],
+   "uncertain": [
+    "Only the depot district (Hirosaki) is given.",
+    "Hayashi puts the 308th at Shimokita in the 50th Army [[bk:hayashi-kogun:164]]; the August row is taken from that, the formation row is the Hirosaki depot."
+   ]
+  }
+ ]
+}

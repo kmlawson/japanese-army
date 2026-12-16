@@ -1,0 +1,111 @@
+{
+ "id": "a10",
+ "name": "10th Army",
+ "ja": "第10軍",
+ "callsign": null,
+ "level": "army",
+ "theatre": "CCH",
+ "hq": "Hangzhou Bay → Nanjing area → Hangzhou",
+ "periods": [
+  {
+   "from": "1937-10-20",
+   "to": "1938-02-14"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1937-10-20",
+   "army": "ihq"
+  },
+  {
+   "from": "1937-11-07",
+   "army": "cca"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Yanagawa Heisuke",
+   "ja": "柳川平助",
+   "from": "1937-10-14"
+  }
+ ],
+ "tag": "Landed behind Shanghai and raced to Nanjing without orders",
+ "summary": "The 10th Army was formed in October 1937 to break the stalemate at Shanghai by landing in Hangzhou Bay. The landing worked, and Chinese resistance around the city collapsed within a week. Yanagawa then pushed west past the line set by Tokyo and helped to force the decision to attack Nanjing. His columns lived off the country as they went, and the advance was marked by looting, arson, rape and killing well before they reached the capital. The army was abolished in February 1938.",
+ "story": [
+  {
+   "date": "1937-10-20",
+   "title": "Formed",
+   "text": "The army was built from the 6th Division in north China, the 18th and 114th from Japan, and the Kunisaki Detachment from the 5th Division."
+  },
+  {
+   "date": "1937-11-05",
+   "title": "Jinshanwei landing",
+   "text": "It came ashore against light resistance south of Shanghai. Chinese forces began a general retreat to avoid being cut off."
+  },
+  {
+   "date": "1937-11-07",
+   "title": "Under the area army",
+   "text": "The Central China Area Army was formed to direct this army together with the Shanghai Expeditionary Army."
+  },
+  {
+   "date": "1937-11-19",
+   "title": "Unauthorised pursuit",
+   "text": "Yanagawa ordered the army toward Nanjing in defiance of the limit line. Tokyo removed the line five days later."
+  },
+  {
+   "date": "1937-11-30",
+   "title": "Through Huzhou and Guangde",
+   "text": "The columns spread out south and west of Lake Tai, with one part making for Wuhu to cut the escape up the Yangtze. Troops plundered and killed along the way."
+  },
+  {
+   "date": "1937-12-12",
+   "title": "South walls of Nanjing",
+   "text": "The 6th and 114th Divisions stormed Yuhuatai and reached the Zhonghua Gate. The city fell the next day and the army's troops joined in the massacre."
+  },
+  {
+   "date": "1938-02-14",
+   "title": "Abolished",
+   "text": "The 114th Division went to north China on 10 February and the army was closed four days later."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1937-11",
+   "title": "Hangzhou Bay landing",
+   "items": [
+    "6th Division",
+    "18th Division",
+    "114th Division",
+    "Kunisaki Detachment (41st Regiment, 5th Division)",
+    "6th Heavy Field Artillery Brigade"
+   ]
+  },
+  {
+   "date": "1938-02",
+   "title": "At the end",
+   "items": [
+    "6th Division",
+    "18th Division",
+    "6th Heavy Field Artillery Brigade"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第10軍 (日本軍)",
+  "ja:中支那方面軍",
+  "en:Tenth Army (Japan)",
+  "en:Battle of Nanking",
+  "en:Battle of Shanghai",
+  "bk:hayashi-kogun:10",
+  "bk:senshi-086:388",
+  "bk:senshi-086:389"
+ ],
+ "uncertain": [
+  "The English page dates Yanagawa's appointment 20 October 1937; the Japanese list gives the 14th.",
+  "The date of the Huzhou and Guangde entry is approximate.",
+  "The final headquarters at Hangzhou is from general knowledge.",
+  "Hayashi says IGHQ was established on 17 November 1937, with Nanjing as the final objective, and that Nanjing was captured on 13 December 1937 [[bk:hayashi-kogun:10]], matching the fall date used here.",
+  "The 10th Army's headquarters (the 'No. 7 army headquarters') was mobilised by the order of 12 October 1937 along with the 114th Division, and the 6th and 18th Divisions were chosen on 9 October to land with part of the 5th Division as its guide force [[bk:senshi-086:388; bk:senshi-086:389]]."
+ ]
+}

@@ -1,0 +1,1213 @@
+{
+ "id": "tarawa",
+ "title": "Tarawa and Makin",
+ "ja": "タラワの戦い",
+ "from": "1943-11-20",
+ "to": "1943-11-28",
+ "place": "Gilbert Islands",
+ "events": [
+  "tarawa43"
+ ],
+ "lead": "On 20 November 1943 the U.S. 2nd Marine Division landed on Betio, the main island of Tarawa Atoll, and an Army regiment landed on Butaritari in Makin Atoll. Both were held by the navy alone: sailors of the special naval landing forces and construction workers, many of them Korean. About 4,500 Japanese died on Betio and only 17 soldiers were taken alive, while the Marines lost roughly 1,000 dead in about three days. The Army had tried to send a garrison and lost it to a submarine on the way, and the Marshalls followed ten weeks later.",
+ "why": [
+  "The Gilberts were British islands. In 1941 the plan was that only naval forces would take them, and the navy treated them as an outer guard for its Mandated islands and as a way to keep Allied air bases away from the Marshalls. After the war began no army unit was posted there. The army saw the navy's islands as the navy's business.",
+  "That attitude hardened after Guadalcanal. In March 1943 the two services agreed to send army troops to the Gilberts for up to one year, but the first unit was sunk at sea in May, and at the end of the month the Attu garrison died with almost no navy help. The Army Chief of Staff, General Sugiyama, said the army could send troops to the Andamans and Nicobars but the Gilberts were for the navy. The army later agreed to reinforce the Central Pacific in general, but the defense of the Gilberts stayed with the navy.",
+  "The navy therefore built the defense from its own men and what the islands offered. It wanted the Gilberts and Marshalls held as outer bases while its fleet and air groups waited for a decisive battle near the Marshalls. The Americans, for their part, had chosen a drive across the Central Pacific. Tarawa, with the airfield on Betio, was the main target, and the Army's 27th Division was given Makin."
+ ],
+ "facts": [
+  {
+   "label": "Garrison on Betio",
+   "value": "About 4,600: 2,601 fighting troops and about 2,000 construction workers, roughly 1,200 of them Korean",
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa"
+   ]
+  },
+  {
+   "label": "Army troops on Betio or Makin",
+   "value": "None. The one army garrison unit sent was sunk in May 1943",
+   "src": [
+    "ja:タラワの戦い",
+    "ja:マキンの戦い"
+   ]
+  },
+  {
+   "label": "Japanese dead on Betio",
+   "value": "About 4,455 to 4,500, including workers (4,690 in the English article)",
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa"
+   ]
+  },
+  {
+   "label": "Taken alive on Betio",
+   "value": "17 soldiers at most and 129 Korean workers (Rottman: 17 Japanese and 139 Koreans)",
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa",
+    "bk:drea-imperial:233",
+    "bk:rottman-usmc:305"
+   ]
+  },
+  {
+   "label": "U.S. dead and missing at Tarawa",
+   "value": "About 1,000 to 1,140, with about 2,100 to 2,300 wounded",
+   "src": [
+    "ja:タラワの戦い"
+   ]
+  },
+  {
+   "label": "Marines hit on the first day",
+   "value": "About a third of the 5,000 who got ashore",
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa"
+   ]
+  },
+  {
+   "label": "Garrison on Makin",
+   "value": "693: 353 service men and 340 workers. One sailor and 104 workers lived",
+   "src": [
+    "ja:マキンの戦い"
+   ]
+  },
+  {
+   "label": "Length of the fight on Betio",
+   "value": "About 76 hours, from the landing to the island being declared secure",
+   "src": [
+    "en:Battle of Tarawa"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "gilberts",
+   "title": "Makin and Tarawa atolls",
+   "labels": [
+    {
+     "n": "Butaritari (Makin)",
+     "at": [
+      172.79,
+      3.07
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Red Beach",
+     "at": [
+      172.755,
+      3.062
+     ],
+     "k": "beach",
+     "side": "l"
+    },
+    {
+     "n": "Yellow Beach",
+     "at": [
+      172.8,
+      3.078
+     ],
+     "k": "beach",
+     "side": "r"
+    },
+    {
+     "n": "East tank trench",
+     "at": [
+      172.835,
+      3.07
+     ],
+     "k": "point",
+     "side": "b"
+    },
+    {
+     "n": "Betio and its airfield",
+     "at": [
+      172.93,
+      1.357
+     ],
+     "k": "air",
+     "side": "l"
+    },
+    {
+     "n": "Tarawa lagoon",
+     "at": [
+      173.0,
+      1.45
+     ],
+     "k": "sea",
+     "side": "r"
+    },
+    {
+     "n": "Naa Island",
+     "at": [
+      172.99,
+      1.52
+     ],
+     "k": "point",
+     "side": "r"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       172.72,
+       3.38
+      ],
+      [
+       172.77,
+       3.09
+      ]
+     ],
+     "label": "51st Guard Force company, 8 Dec 1941"
+    },
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       172.66,
+       2.6
+      ],
+      [
+       172.92,
+       1.39
+      ]
+     ],
+     "label": "Betio, 10 Dec"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       172.7,
+       2.95
+      ],
+      [
+       172.76,
+       3.055
+      ]
+     ],
+     "label": "Raiders by submarine, 17 Aug 1942"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       172.72,
+       3.38
+      ],
+      [
+       172.78,
+       3.08
+      ]
+     ],
+     "label": "One company, 365 men"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       172.66,
+       2.6
+      ],
+      [
+       172.915,
+       1.385
+      ]
+     ],
+     "label": "Rest of Yokosuka 6th"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       172.68,
+       1.1
+      ],
+      [
+       172.8,
+       1.36
+      ],
+      [
+       172.905,
+       1.38
+      ]
+     ],
+     "label": "2nd Marine Division, into the lagoon"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       172.92,
+       1.365
+      ],
+      [
+       172.99,
+       1.52
+      ]
+     ],
+     "label": "Rest of the atoll cleared by 28 Nov"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       172.95,
+       2.85
+      ],
+      [
+       172.78,
+       3.05
+      ]
+     ],
+     "label": "165th Infantry"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       173.2,
+       3.3
+      ],
+      [
+       172.97,
+       3.12
+      ]
+     ],
+     "label": "I-175 sinks Liscome Bay, 24 Nov"
+    }
+   ]
+  },
+  {
+   "key": "betio",
+   "title": "Betio",
+   "labels": [
+    {
+     "n": "Red Beach 1",
+     "at": [
+      172.9238,
+      1.3592
+     ],
+     "k": "beach",
+     "side": "t"
+    },
+    {
+     "n": "Red Beach 2",
+     "at": [
+      172.9305,
+      1.3602
+     ],
+     "k": "beach",
+     "side": "t"
+    },
+    {
+     "n": "Red Beach 3",
+     "at": [
+      172.9375,
+      1.3572
+     ],
+     "k": "beach",
+     "side": "r"
+    },
+    {
+     "n": "Green Beach",
+     "at": [
+      172.9183,
+      1.3555
+     ],
+     "k": "beach",
+     "side": "l"
+    },
+    {
+     "n": "Long pier",
+     "at": [
+      172.9333,
+      1.3642
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Airfield",
+     "at": [
+      172.9355,
+      1.355
+     ],
+     "k": "air",
+     "side": "b"
+    },
+    {
+     "n": "Navy command post",
+     "at": [
+      172.9398,
+      1.3538
+     ],
+     "k": "point",
+     "side": "b"
+    },
+    {
+     "n": "Saida Maru wreck",
+     "at": [
+      172.9265,
+      1.365
+     ],
+     "k": "point",
+     "side": "l"
+    },
+    {
+     "n": "East end",
+     "at": [
+      172.9585,
+      1.3405
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Lagoon",
+     "at": [
+      172.945,
+      1.3665
+     ],
+     "k": "sea",
+     "side": "t"
+    },
+    {
+     "n": "Open sea",
+     "at": [
+      172.935,
+      1.3395
+     ],
+     "k": "sea",
+     "side": "b"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      2,
+      4
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       172.921,
+       1.3601
+      ],
+      [
+       172.9248,
+       1.3581
+      ],
+      [
+       172.9292,
+       1.3598
+      ],
+      [
+       172.933,
+       1.3592
+      ],
+      [
+       172.9362,
+       1.3575
+      ],
+      [
+       172.9405,
+       1.3553
+      ],
+      [
+       172.9466,
+       1.351
+      ],
+      [
+       172.9564,
+       1.3436
+      ]
+     ],
+     "label": "Log wall, pillboxes and wire"
+    },
+    {
+     "p": [
+      5,
+      6
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       172.9238,
+       1.3695
+      ],
+      [
+       172.924,
+       1.3588
+      ]
+     ],
+     "label": "Red 1"
+    },
+    {
+     "p": [
+      5,
+      6
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       172.9303,
+       1.3695
+      ],
+      [
+       172.9305,
+       1.36
+      ]
+     ],
+     "label": "Red 2"
+    },
+    {
+     "p": [
+      5,
+      6
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       172.9378,
+       1.3695
+      ],
+      [
+       172.9374,
+       1.357
+      ]
+     ],
+     "label": "Red 3"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       172.915,
+       1.368
+      ],
+      [
+       172.918,
+       1.3565
+      ]
+     ],
+     "label": "Ryan's group to Green Beach"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "us",
+     "kind": "line",
+     "pts": [
+      [
+       172.9312,
+       1.3598
+      ],
+      [
+       172.9312,
+       1.3577
+      ],
+      [
+       172.9357,
+       1.356
+      ],
+      [
+       172.9357,
+       1.3572
+      ]
+     ],
+     "label": "Foothold, night of 20 Nov"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       172.9318,
+       1.3588
+      ],
+      [
+       172.9336,
+       1.3562
+      ]
+     ],
+     "label": "Night raid on the tanks"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       172.9185,
+       1.3558
+      ],
+      [
+       172.9235,
+       1.3578
+      ]
+     ],
+     "label": "Ryan clears the west end"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       172.934,
+       1.3573
+      ],
+      [
+       172.9325,
+       1.3543
+      ]
+     ],
+     "label": "Across the airfield to the south coast"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       172.9395,
+       1.354
+      ],
+      [
+       172.9505,
+       1.347
+      ]
+     ],
+     "label": "Marines push east"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       172.9545,
+       1.343
+      ],
+      [
+       172.9505,
+       1.3465
+      ]
+     ],
+     "label": "Last attack, about 350 men"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       172.9205,
+       1.359
+      ],
+      [
+       172.9265,
+       1.3585
+      ]
+     ],
+     "label": "Pocket between Red 1 and Red 2"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       172.9305,
+       1.3598
+      ],
+      [
+       172.9275,
+       1.3588
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1941-12-08",
+   "to": "1942-09-03",
+   "title": "A navy company takes the Gilberts",
+   "text": "The Gilberts were a British colony with a few coastwatchers, no troops and no airfields. On 8 December 1941 a company of the navy's 51st Guard Force occupied Makin and set up a small seaplane base and radio station. It landed on Betio, in Tarawa Atoll, on the 10th, rounded up a few Europeans and left. It returned on 24 December and took seven coastwatchers. On 3 September 1942 it came back for 17 more coastwatchers and five other Europeans, who were murdered. The Yokosuka 6th Special Naval Landing Force then occupied Tarawa in force. The 1941 plan had said that only naval forces would secure the Gilberts, and no army unit took part.",
+   "units": [],
+   "at": [
+    172.93,
+    1.36
+   ],
+   "src": [
+    "bk:rottman-conquest:86",
+    "bk:rottman-conquest:14",
+    "ja:ギルバート・マーシャル諸島の戦い"
+   ]
+  },
+  {
+   "from": "1942-08-17",
+   "to": "1942-12-31",
+   "title": "The Makin raid of August 1942",
+   "text": "On 17 August 1942 two U.S. submarines landed the 2nd Raider Battalion on Butaritari, in Makin Atoll. The Japanese article counts 221 Marines. The English one counts 211, under Colonel Evans Carlson. The Japanese post held 73 men, 64 of them naval landing troops, and it was wiped out before a relief force arrived. The Raiders left with 21 dead and nine men captured, who were taken to Kwajalein and later beheaded. The raid showed Tokyo that the Gilberts mattered. In September the navy sent the Yokosuka 6th Special Naval Landing Force. One reinforced company of 365 men went to Makin and the rest went to Tarawa. In December the 111th Pioneers, a navy construction unit, joined them.",
+   "units": [],
+   "at": [
+    172.79,
+    3.07
+   ],
+   "src": [
+    "bk:ness-1:415",
+    "ja:マキンの戦い",
+    "ja:タラワの戦い",
+    "en:Battle of Makin"
+   ]
+  },
+  {
+   "from": "1942-12-01",
+   "to": "1943-07-19",
+   "title": "Building the fortress on Betio",
+   "text": "On 15 February 1943 the Yokosuka 6th became the 3rd Special Base Force. In March the Sasebo 7th Special Naval Landing Force arrived, with light tanks. Rear Admiral Tomonari Saichiro commanded. There was no cement or steel for permanent forts, so the men cut palm logs on Betio and the other islets. They built log walls along the beach, double log barriers in the water and half-buried pillboxes joined by tunnels, with no blind spots. The scarce concrete and rails went into an underground command post, four 20 cm guns taken from old warships, and twin anti-aircraft guns at the ends of the runway. The aim was to stop the landing at the water's edge.",
+   "units": [],
+   "at": [
+    172.93,
+    1.357
+   ],
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa",
+    "bk:ness-1:400"
+   ]
+  },
+  {
+   "from": "1943-03-12",
+   "to": "1943-09-30",
+   "title": "The army tries, then stays out",
+   "text": "In March 1943 army and navy planners agreed to send army troops to the Gilberts for up to one year. On 12 April the first South Seas Garrison Unit was ordered: 801 men from companies of four infantry regiments, under Lt. Col. Fujino Magohei. It sailed on 1 May in the auxiliary cruiser Bangkok Maru. On 23 May the U.S. submarine Pollack sank her near Jaluit, and about 500 men died. The 301 survivors stayed on Jaluit. At the end of the month the Attu garrison died almost alone. General Sugiyama said the army could send troops to the Andamans and Nicobars, but the navy should take the Gilberts. That stayed the rule.",
+   "units": [],
+   "at": [
+    172.93,
+    1.36
+   ],
+   "src": [
+    "ja:タラワの戦い",
+    "ja:マキンの戦い",
+    "bk:ness-1:243-244"
+   ]
+  },
+  {
+   "from": "1943-07-20",
+   "to": "1943-11-18",
+   "title": "Shibasaki takes over",
+   "text": "Rear Admiral Shibasaki Keiji replaced Tomonari on 20 July 1943. He had served on the staffs of landing forces in China. He drilled the garrison at dawn and at night and held sports meets and shows to keep tempers down. The force counted 2,601 fighting men, with 14 light tanks, and about 2,000 construction workers. About 1,200 of the workers were Korean. In mid-September U.S. carrier planes destroyed eight bombers, burned two of the three magazines and left 189 men killed or missing and 33 wounded. Shibasaki saw that the positions were weak against air attack and strengthened them. He boasted that a million men could not take the island.",
+   "units": [],
+   "at": [
+    172.93,
+    1.357
+   ],
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa"
+   ]
+  },
+  {
+   "from": "1943-11-19",
+   "to": "1943-11-20",
+   "title": "Bombardment, reef and tide",
+   "text": "On 19 November, the Japanese article says, about 750 carrier aircraft hit Betio, but most positions survived [[ja:タラワの戦い]]. The garrison was awake by 02:00 on landing day, with orders to meet the landing at the water's edge. At 02:59 Shibasaki burned his secret papers and the war flag, and men burned their letters. At about 05:00 the shore guns fired on the transports, and the battleship Maryland blew up one 20 cm gun's magazine. About 3,000 tons of shells fell on the island. They cut the telephone wires between posts and wrecked the generators. At 09:00 the first amphibious tractors crossed the reef. It was a neap tide. The reef was only 60 to 90 cm deep, and the boats needed 1.2 m.",
+   "units": [],
+   "at": [
+    172.925,
+    1.37
+   ],
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa"
+   ]
+  },
+  {
+   "from": "1943-11-20",
+   "to": "1943-11-20",
+   "title": "The sea wall, and Shibasaki's death",
+   "text": "The tractors met fire from the reef to the beach, and men from stranded boats waded in under machine guns. The survivors lay against a log wall about 1.2 m high on a beach about 60 m deep. At Red 1 a company under Lt. Taniguchi, with 14 cm guns and tanks, kept the Marines on the reef. Colonel Shoup set his command post under the long pier. Shibasaki sent runners because the wires were cut. His last signal went at 13:30. About 14:00 a destroyer's shell hit the shelter he had moved to and killed him and his staff. Units then fought alone. By night about a third of the 5,000 Marines ashore were dead or wounded, but there was no general counterattack.",
+   "units": [],
+   "at": [
+    172.9315,
+    1.358
+   ],
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa"
+   ]
+  },
+  {
+   "from": "1943-11-21",
+   "to": "1943-11-21",
+   "title": "Day two: fire from the wrecks",
+   "text": "At dawn Japanese riflemen in wrecked tractors and in the hulk of the freighter Saida Maru fired into the backs of the next wave wading in. One Marine battalion lost half its men before it reached the beach. Engineers blew up the hulk. At Green Beach, Major Ryan's mixed group cleared the west end. Marines crossed the airfield, held by workers because the guns had been moved to the beaches, and split the garrison at the south coast. Contact with the Combined Fleet was lost. The last message said the weapons were destroyed and all would charge.",
+   "units": [],
+   "at": [
+    172.93,
+    1.3585
+   ],
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa"
+   ]
+  },
+  {
+   "from": "1943-11-22",
+   "to": "1943-11-28",
+   "title": "The command post falls, and the last attack",
+   "text": "By the 22nd the neap tide had come back to normal, about 36 hours late by Baldwin's account [[ja:タラワの戦い]], and heavy equipment and tanks went ashore on Green Beach at 08:00 [[en:Battle of Tarawa]]. Engineers sealed the exits of the underground works beside the concrete command post and burned them out. By night about 350 men, led by a lieutenant because most officers were dead, gathered near the east end of the airfield. They attacked in three waves: about 50 men at 19:30, 50 at 23:00 and 300 at 04:00. The Marines, helped by destroyer gunfire, stopped them in about an hour and counted 300 bodies. On the 23rd the 6th Marines reached the east end and the Sasebo 7th's headquarters pocket fell. Holland Smith declared the island secure at 13:40. Rottman gives the hour the island was secured as 13:21 on 23 November, not 13:40.",
+   "units": [],
+   "at": [
+    172.9445,
+    1.35
+   ],
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa",
+    "bk:rottman-usmc:301"
+   ]
+  },
+  {
+   "from": "1943-11-20",
+   "to": "1943-11-24",
+   "title": "Makin: 693 men against a regiment",
+   "text": "Butaritari held 693 Japanese: 353 service men under a lieutenant, and 340 construction workers. About 6,400 U.S. troops came, mostly the 165th Infantry. They met no fire at Red Beach, then ran into guns at the south end, and Colonel Conroy was shot dead. Light tanks stuck in shell holes. At Yellow Beach 2,000 men were pinned at the water's edge by about 300 defenders. At night the Japanese dropped firecrackers from trees and called out in English, and the Americans shot at each other. The defenders fell back to the east tank trench. About 30 men attacked at 04:00 on the 23rd and died. On 24 November the submarine I-175 sank the carrier Liscome Bay, killing 701 men.",
+   "units": [],
+   "at": [
+    172.79,
+    3.07
+   ],
+   "src": [
+    "ja:マキンの戦い",
+    "en:Battle of Makin"
+   ]
+  },
+  {
+   "from": "1943-11-21",
+   "to": "1944-02-23",
+   "title": "Too late: relief and the Marshalls",
+   "text": "On the day of the landing the Combined Fleet ordered the Ko Detachment, a group built on the 52nd Division's 107th Infantry, to sail from Ponape. When Tarawa went silent, the plan was cancelled. Nine submarines went to the Gilberts. I-175 sank Liscome Bay, but six boats were lost. Land-based air attacks claimed eight carriers, and Imperial General Headquarters believed it to the end of the war. The army now sent troops, including the 1st Amphibious Brigade, formed on 16 November 1943 from Manchurian garrison units. On 15 January 1944 Kwajalein held 5,210 men. The brigade was destroyed at Kwajalein and Eniwetok in February. Rottman says the Ko Detachment, about 1,500 men of a battalion of the 107th Infantry with artillery, engineers and signals, was staged to Kwajalein under the 4th Fleet. After the Betio landing, a Marine battalion landing team wiped out about 176 Japanese on Buariki on 26 November.",
+   "units": [
+    "x-amph1",
+    "d52"
+   ],
+   "at": [
+    172.7,
+    3.3
+   ],
+   "src": [
+    "ja:タラワの戦い",
+    "ja:ギルバート・マーシャル諸島の戦い",
+    "ja:海上機動旅団",
+    "bk:rottman-usmc:305"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": null,
+   "name": "1st South Seas Garrison Unit",
+   "role": "One company each from the 34th, 6th, 68th and 18th Infantry; meant for the Gilberts",
+   "strength": "801 sailed",
+   "commander": "Lt. Col. Fujino Magohei",
+   "fate": "Sunk at sea on 23 May 1943; 301 men reached Jaluit and stayed there",
+   "src": [
+    "ja:タラワの戦い",
+    "ja:マキンの戦い"
+   ]
+  },
+  {
+   "unit": "d52",
+   "name": "Ko Detachment (107th Infantry, 52nd Division)",
+   "role": "Counter-landing group waiting at Ponape; ordered to the Gilberts and recalled (Rottman says it was staged at Kwajalein, not Ponape)",
+   "strength": "Three infantry battalions planned (ja); about 1,500 men, one battalion reinforced (Rottman)",
+   "commander": "Not given",
+   "fate": "Cancelled before it landed; rejoined the division on Truk",
+   "src": [
+    "ja:海上機動旅団",
+    "ja:タラワの戦い",
+    "bk:rottman-usmc:305"
+   ]
+  },
+  {
+   "unit": "x-amph1",
+   "name": "1st Amphibious Brigade",
+   "role": "Formed after Attu; sent to the Marshalls, not the Gilberts",
+   "strength": "About 5,500 planned",
+   "commander": "Maj. Gen. Nishida Yoshimi",
+   "fate": "Destroyed at Kwajalein and Eniwetok, February 1944",
+   "src": [
+    "ja:海上機動旅団",
+    "ja:ギルバート・マーシャル諸島の戦い"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "3rd Special Base Force (Betio)",
+   "role": "Garrison headquarters, with coast, anti-aircraft and service troops",
+   "strength": "902 to 1,059 (Rottman: 1,122)",
+   "commander": "Rear Adm. Shibasaki Keiji (killed)",
+   "fate": "Destroyed. Shibasaki and his staff were killed on 20 November",
+   "src": [
+    "ja:タラワの戦い",
+    "bk:ness-1:415",
+    "bk:rottman-usmc:305",
+    "bk:hayashi-kogun:205"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Sasebo 7th Special Naval Landing Force",
+   "role": "Rifle companies, guns and 14 Type 95 light tanks; held the Red Beaches",
+   "strength": "1,520 to 1,669",
+   "commander": "Cdr. Sugai Takeo",
+   "fate": "Destroyed; the English article gives 1,497 men",
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa",
+    "bk:ness-1:402",
+    "bk:rottman-usmc:305",
+    "bk:hayashi-kogun:205"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "755th Air Group base staff",
+   "role": "Ground crew for the Betio airfield",
+   "strength": "30 to 70",
+   "commander": "Lt. Cdr. Ishihara Kaoru",
+   "fate": "Destroyed",
+   "src": [
+    "ja:タラワの戦い"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "111th Construction Unit and 4th Construction Department detachment",
+   "role": "Workers on the airfield and defenses; about 1,200 were Korean",
+   "strength": "1,036 and 896 (Rottman and Morison: 1,247 and 970)",
+   "commander": "Lt. Murakami Isao (111th)",
+   "fate": "Most killed; 129 Koreans captured",
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa",
+    "bk:rottman-usmc:305",
+    "bk:hayashi-kogun:205"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "3rd Special Base Force detachment and air group staff (Makin)",
+   "role": "Makin garrison with the 111th Construction Unit",
+   "strength": "693 in all: 243 landing troops, 110 air staff, 340 workers",
+   "commander": "Lt. Ichikawa (the infobox and the English article give Fujino Saisuke)",
+   "fate": "352 service men dead; one sailor and 104 workers captured",
+   "src": [
+    "ja:マキンの戦い",
+    "en:Battle of Makin"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "2nd Marine Division",
+   "role": "Landed on Betio from three beaches, then Green Beach",
+   "strength": "About 18,600 landed (the English article says about 12,000); Rottman: landing force 18,313 Marine and Navy personnel",
+   "commander": "Maj. Gen. Julian Smith; Col. David Shoup in the assault",
+   "fate": "About 1,000 to 1,140 dead and missing, 2,100 to 2,300 wounded",
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa",
+    "bk:rottman-usmc:301"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "165th Infantry, 27th Infantry Division",
+   "role": "Took Butaritari in Makin Atoll",
+   "strength": "About 6,400 ground troops; Hayashi, after Morison, gives 6,472 assault troops: the 165th RCT and a battalion landing team of the 105th Infantry",
+   "commander": "Col. Gardiner Conroy (killed); Maj. Gen. Ralph Smith for the division",
+   "fate": "66 Army dead; the Navy lost 752 dead, mostly in Liscome Bay",
+   "src": [
+    "ja:マキンの戦い",
+    "bk:hayashi-kogun:205"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "Fifth Fleet and V Amphibious Corps",
+   "role": "Covering and bombardment force of about 200 ships",
+   "strength": "35,000 men; 19 carriers (Japanese article) or 17 (English article)",
+   "commander": "Vice Adm. Spruance; Rear Adm. Turner; Maj. Gen. Holland Smith",
+   "fate": "Won",
+   "src": [
+    "ja:タラワの戦い"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "Three army names with South Seas in them",
+   "text": [
+    "None of these fought at Tarawa. The South Seas Detachment (Nankai Shitai) was built on the 144th Infantry of the 55th Division under Horii. It took Guam and Rabaul and then marched on Port Moresby. The English article says it was first meant for Wake, Guam and the Gilberts, but it never went to the Gilberts. The South Seas Garrison Units (Nankai Shubitai) were small garrison units. The first was bound for the Gilberts and was sunk. The second went to Marcus, the third to Wake, and the fourth, also first meant for the Gilberts, went to Bougainville.",
+    "The third name is the army's South Seas detachments in the Marshalls, which held Jaluit and small parts of other atolls. The survivors of the sunk garrison unit landed on Jaluit. Large army reinforcements for the Marshalls came only after Tarawa, some of them from the Kwantung Army in Manchuria. At Kwajalein 1,000 army men were waiting for ships to take them on to Wotje."
+   ],
+   "src": [
+    "en:South Seas Detachment",
+    "bk:ness-1:243-244",
+    "ja:クェゼリンの戦い",
+    "ja:ギルバート・マーシャル諸島の戦い"
+   ]
+  },
+  {
+   "title": "What the defense was made of",
+   "text": [
+    "The wall along the lagoon shore was palm log. Double rows of logs were tied together in the water. Concrete tank blocks and underwater wire lay about 200 m out, and a thick minefield lay on the reef between steel tetrahedrons. The big guns were old and had no fire control: the 20 cm guns fired one round about every six minutes. There were no mortars or howitzers. Cement was short, and most pillboxes were logs filled with rock and earth.",
+    "A U.S. handbook of 1944 describes reinforced-concrete pillboxes, some 16 inches thick, within 100 feet of the high-tide mark. It also found prefabricated hexagonal steel command posts on every beach and double-apron wire. It notes that the reef at low tide made a flat field of fire. The English article says the inside of the island was not designed for a defense in depth: the large shelters had no firing ports."
+   ],
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa",
+    "bk:tm1944:138",
+    "bk:tm1944:153",
+    "bk:tm1944:161",
+    "bk:tm1944:130",
+    "bk:ness-2:226"
+   ]
+  },
+  {
+   "title": "Korean laborers",
+   "text": [
+    "About 1,200 of the 2,000 construction workers on Betio were Korean. They belonged to the construction units that built the defenses, and 129 were taken alive. Photographs of prisoners taken just after the fight show mostly Koreans. They told the Marines they were not soldiers, and they helped bury the American dead.",
+    "On Makin about 200 Koreans were put into a half-buried magazine before the landing and took no part in the fight. American soldiers who found it in a panic threw grenades inside, and the explosions killed about half of them. 104 were taken prisoner."
+   ],
+   "src": [
+    "ja:タラワの戦い",
+    "ja:マキンの戦い",
+    "en:Battle of Tarawa"
+   ]
+  },
+  {
+   "title": "Killings, surrender and the survivors",
+   "text": [
+    "In September 1942 Japanese troops on Tarawa picked up 17 coastwatchers and five other Europeans. Rottman says they were murdered. The nine Raiders captured on Makin were beheaded on Kwajalein, according to the English article. On Betio, orders to the wounded told them to take their own lives rather than leave a stain on their name. The Japanese article says that hundreds of wounded men were buried alive when Marine bulldozers filled trenches, and that at the east end the Marines did not call on survivors to surrender.",
+    "Seventeen soldiers lived on Betio. One was a messenger, Otone, knocked unconscious by a mortar shell in the last attack. Onuki, a petty officer and tank gunner, was burned but not killed when his shelter was flamed, hid on islets for three weeks and was found with seven others. He spent two years in U.S. camps. On Makin only one service man was taken, Sawami."
+   ],
+   "src": [
+    "ja:タラワの戦い",
+    "ja:マキンの戦い",
+    "en:Battle of Makin",
+    "bk:rottman-conquest:86",
+    "en:Battle of Tarawa"
+   ]
+  },
+  {
+   "title": "What the Japanese took from it",
+   "text": [
+    "The Army's confidential war diary called the battle of little significance, and the term gyokusai was dropped by early 1944 because Tarawa and Makin made defeat look certain. The Combined Fleet's claims of eight carriers sunk led headquarters to expect the American advance to be slow. The Japanese article says this affected when the army sent troops to the Central Pacific.",
+    "At Kwajalein Rear Admiral Akiyama ordered pillboxes and tank trenches inland, but the coral ground was sea level and flooded when dug. The Japanese article says the failure of the shore defense led to the defense in depth seen later at Guam, Peleliu and Iwo Jima. The Americans moved fast. Wood notes that the Gilberts and Marshalls after Tarawa were weakly held, and that Saipan was moved forward five months, to 15 June. Drea says the speed of the leap to the Marshalls caught the Japanese unprepared."
+   ],
+   "src": [
+    "bk:drea-imperial:231",
+    "bk:drea-imperial:233",
+    "bk:drea-imperial:234",
+    "ja:タラワの戦い",
+    "ja:クェゼリンの戦い",
+    "bk:wood-strategy:114"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Shibasaki Keiji",
+   "ja": "柴崎恵次",
+   "who": "Rear admiral commanding the 3rd Special Base Force from 20 July 1943. Killed about 14:00 on the first day",
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa"
+   ]
+  },
+  {
+   "name": "Tomonari Saichiro",
+   "ja": "友成佐市郎",
+   "who": "First commander of the base force, relieved on 20 July 1943",
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa"
+   ]
+  },
+  {
+   "name": "Sugai Takeo",
+   "ja": "菅井武雄",
+   "who": "Commander commanding the Sasebo 7th Special Naval Landing Force",
+   "src": [
+    "ja:タラワの戦い",
+    "en:Battle of Tarawa"
+   ]
+  },
+  {
+   "name": "Ichikawa (also given as Fujino Saisuke)",
+   "ja": "市河 / 藤野斉助",
+   "who": "Lieutenant who commanded the Makin garrison",
+   "src": [
+    "ja:マキンの戦い",
+    "en:Battle of Makin"
+   ]
+  },
+  {
+   "name": "Fujino Magohei",
+   "ja": "藤野孫平",
+   "who": "Army lieutenant colonel who led the garrison unit sunk in May 1943",
+   "src": [
+    "ja:タラワの戦い",
+    "ja:マキンの戦い"
+   ]
+  },
+  {
+   "name": "Sugiyama Hajime",
+   "ja": "杉山元",
+   "who": "Army Chief of Staff; said the navy should take the Gilberts",
+   "src": [
+    "ja:タラワの戦い",
+    "ja:マキンの戦い"
+   ]
+  },
+  {
+   "name": "Taniguchi Tameyoshi",
+   "ja": "谷口為吉",
+   "who": "Lieutenant whose company held Red Beach 1 (Japanese article)",
+   "src": [
+    "ja:タラワの戦い"
+   ]
+  },
+  {
+   "name": "Onuki Tadao",
+   "ja": "大貫唯男",
+   "who": "Petty officer and tank gunner; survived and was captured",
+   "src": [
+    "ja:タラワの戦い"
+   ]
+  }
+ ],
+ "differ": [
+  "Dates: the Japanese article's text calls landing day 21 November, but its infobox starts the battle on the 20th and the English article dates it 20 to 23 November. This page uses the English dates and moves the Japanese day-by-day account of the landing back one day. Its dating of the carrier raid to 19 November already agrees with the English dating and is kept.",
+  "Garrison on Betio: the Japanese article says about 4,600, with 2,601 fighting troops and about 2,000 workers. The English article says 3,636 Japanese and 1,200 Korean workers, and also gives 2,636 troops and 2,200 workers. Drea says nearly 4,700. Edgerton says about 4,000.",
+  "Japanese dead on Betio: the Japanese article gives 4,455 to about 4,500. The English article gives 4,690. Drea gives 4,000 to 5,000 in a note.",
+  "Prisoners: the Japanese article gives 14 to 17 soldiers and 129 to 132 Koreans. The English article and Drea give 17 soldiers and 129 Koreans.",
+  "U.S. dead at Tarawa: the Japanese article gives 1,009 to 1,140. The English article gives 894 killed and 84 who died of wounds. Edgerton gives about 1,300.",
+  "First-day losses: the Japanese article says about a third of 5,000 Marines, over 1,500. The English article says 1,500 of 5,000.",
+  "Tomonari: the Japanese article says he was a ship's captain with no experience of land forces, who was relieved for ill health after his chief staff officer, with whom he quarreled, killed himself. The English article calls him an experienced engineer who directed the building of the defenses.",
+  "Guns: the Japanese article says four 20 cm guns came from old cruisers, plus four 14 cm guns. The English article says four British 8-inch guns bought in the Russo-Japanese War, in 14 coast guns. Ness gives one pair of 20 cm guns in the base force and two 2-gun batteries on Betio.",
+  "The Sasebo 7th: the Japanese article says it arrived on 12 March 1943. Ness gives March in one place and May in another.",
+  "The Yokosuka 6th: Ness and Rottman place its arrival in September 1942. The English Tarawa article says it reinforced the island in February 1943, when it was renamed.",
+  "The lost garrison unit: the Japanese article gives 801 men. Ness gives 601 men per South Seas Garrison Unit.",
+  "Makin dead and prisoners: the Japanese article gives 352 service men and 236 workers dead and 105 captured (104 of them Korean workers), which fits 693 men. The English article says 395 killed and 104 prisoners in all, all but 3 of them Korean, and the English infobox says 17 soldiers and 129 Korean laborers captured. The 588 dead against 395 is not reconciled.",
+  "Makin: the Japanese article's text names Lt. Ichikawa as commander, but its infobox and the English article name Fujino Saisuke. The Japanese article counts 221 Raiders in 1942 and a garrison of 73, and the English one 211 Raiders and 83 to 160 defenders. The English article puts the 1943 garrison at 700 to 800 and the end of the fight on 24 November.",
+  "Murders in 1942: Rottman says 17 coastwatchers and five other Europeans were picked up on 3 September and 'murdered'. His wording can mean the five or all 22. The sources used here do not name the five or say whether any were missionaries.",
+  "Fifth Fleet: the Japanese article gives 19 carriers, 5 fast and 7 old battleships and 200 ships; the English article gives 17 carriers and 12 battleships.",
+  "Landing dates in 1941: Jowett says Tarawa and Makin were invaded on 9 December. Rottman says 8 December for Makin and 10 December for Betio. The English Tarawa and Makin articles carry no 1941 dates.",
+  "Defense force on Betio and Tarawa Atoll: Rottman gives 4,866 men in all (3rd Special Base Force 1,122, Sasebo 7th 1,497, 111th Construction Unit 1,247, 4th Fleet construction detachment 970, 755th Air Group 30). Morison, quoted by Hayashi, gives the same unit strengths and says over 4,500 troops were on the island. The Japanese article's lower figures for the base force (902 to 1,059) and the 111th (1,036) differ.",
+  "Prisoners: Rottman gives 17 Japanese and 139 Koreans on Tarawa. Morison, quoted by Hayashi, gives one officer, 16 enlisted men and 129 Koreans. The English article and Drea give 129 Koreans.",
+  "Where the Ko Detachment waited: the Japanese article says Ponape. Rottman says it was staged to Kwajalein under the 4th Fleet, as a battalion of about 1,500 men.",
+  "Date of the landing: Hayashi writes 21 November and says the Tarawa garrison was annihilated by the 25th. Rottman gives D-Day as 20 November, 08:45, with Betio secured at 13:21 on the 23rd.",
+  "U.S. losses on Makin: Hayashi, after Morison, gives 64 killed and 150 wounded among the ground troops. The Japanese article gives 66 Army dead. Hayashi counts a battalion landing team of the 105th Infantry with the 165th.",
+  "This page: 'Garrison on Betio about 4,600: 2,601 fighting troops and about 2,000 workers'. Morton says about 4,800 men, more than half of them effective combat troops [[bk:morton-strategy:572]]",
+  "This page: the account says I-175 sank Liscome Bay 'killing 701 men' and the Makin entry in the forces list says the Navy lost 752 dead. Morton says 642 men went down with the carrier; its Makin ground losses (66 killed, 152 wounded) match this page [[bk:morton-strategy:573]]",
+  "This page: forces list 'Fifth Fleet and V Amphibious Corps' names Spruance, Turner and Holland Smith only. Morton adds that Rear Adm. Hill commanded the Southern Attack Force (2d Marine Division, Tarawa) and Turner the Northern Attack Force (Makin) [[bk:morton-strategy:570]] [[bk:morton-strategy:571]]"
+ ],
+ "sources": [
+  "ja:タラワの戦い",
+  "ja:マキンの戦い",
+  "ja:ギルバート・マーシャル諸島の戦い",
+  "ja:海上機動旅団",
+  "ja:クェゼリンの戦い",
+  "en:Battle of Tarawa",
+  "en:Battle of Makin",
+  "en:South Seas Detachment",
+  "bk:rottman-conquest",
+  "bk:drea-imperial",
+  "bk:ness-1",
+  "bk:ness-2",
+  "bk:tm1944",
+  "bk:wood-strategy",
+  "bk:edgerton-warriors",
+  "bk:jowett-1",
+  "bk:rottman-usmc",
+  "bk:hayashi-kogun",
+  "bk:morton-strategy:570",
+  "bk:morton-strategy:571",
+  "bk:morton-strategy:572",
+  "bk:morton-strategy:573"
+ ]
+}

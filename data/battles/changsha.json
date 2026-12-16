@@ -1,0 +1,1228 @@
+{
+ "id": "changsha",
+ "title": "Changsha, 1939 to 1942",
+ "ja": "長沙作戦",
+ "from": "1939-09-14",
+ "to": "1944-06-18",
+ "place": "Hunan, China",
+ "group": "china",
+ "events": [
+  "changsha1",
+  "changsha2",
+  "changsha3",
+  "ichigo2"
+ ],
+ "lead": "Three times between 1939 and 1942 the 11th Army marched south from the Yangtze to Changsha, the capital of Hunan and the center of China's rice country. Each time General Xue Yue's Ninth War Zone gave ground, wrecked the roads and flooded the fields, then closed in on the Japanese columns from the sides and rear. The army reached the city in 1941 and fought at its walls in 1942, but it never held it and had to fight its way back out. In 1944 the 11th Army came again with far more men and took Changsha in three days, as the first step of Operation Ichi-Go.",
+ "why": [
+  "Changsha stood on the Xiang River, south of Dongting Lake, and lay on the railway from Wuhan to Guangzhou. Hunan fed much of unoccupied China. After Wuhan fell in October 1938 the 11th Army held the Yangtze and the Hubei plain, and Changsha was the nearest large Chinese base to its front. In April 1941 the new army commander, Anami Korechika, proposed to take it, destroy the Chinese defenders and seize the granary [[bk:drea-imperial:215]]. Staff officers in Tokyo kept arguing for cancelling each operation, because troops were wanted for Manchuria and the south. So every attack was told to be brief and not to occupy ground [[ja:第一次長沙作戦]].",
+  "The Chinese side wanted the opposite. General Chen Cheng's orders in 1939 were to lure the Japanese toward Changsha for a decisive fight, and the Chinese burned supplies and moved civilians out of their way. China presented each Japanese retreat as a victory and had few other victories to announce [[ja:大陸打通作戦]]. Anami was angered by that propaganda, and it fed his wish for a second and a third attack [[ja:第二次長沙作戦]]."
+ ],
+ "facts": [
+  {
+   "label": "Japanese force, 1939",
+   "value": "About 120,000 men of the 11th Army in six divisions (English article)",
+   "src": [
+    "en:Battle of Changsha (1939)"
+   ]
+  },
+  {
+   "label": "Japanese force, 1941",
+   "value": "45 infantry and 26 artillery battalions with 322 guns (Japanese article); 120,000 men (English article)",
+   "src": [
+    "ja:第一次長沙作戦",
+    "en:Battle of Changsha (1941)"
+   ]
+  },
+  {
+   "label": "Chinese Ninth War Zone, 1941",
+   "value": "About 300,000 men in some 30 divisions",
+   "src": [
+    "ja:第一次長沙作戦",
+    "en:Battle of Changsha (1941)"
+   ]
+  },
+  {
+   "label": "Japanese casualties, September 1941",
+   "value": "1,670 killed and 5,184 wounded, by the Japanese count",
+   "src": [
+    "ja:第一次長沙作戦",
+    "en:Battle of Changsha (1941)"
+   ]
+  },
+  {
+   "label": "Japanese casualties, January 1942",
+   "value": "1,591 killed and 4,412 wounded, by the Japanese count",
+   "src": [
+    "ja:第二次長沙作戦",
+    "en:Battle of Changsha (1941–1942)"
+   ]
+  },
+  {
+   "label": "Local people called up for the third battle",
+   "value": "More than 200,000 to wreck roads, dig positions and carry",
+   "src": [
+    "ja:第二次長沙作戦"
+   ]
+  },
+  {
+   "label": "Chinese divisions closing on the Japanese rear, January 1942",
+   "value": "About 30",
+   "src": [
+    "ja:第二次長沙作戦"
+   ]
+  },
+  {
+   "label": "Time taken in 1944",
+   "value": "Three days, 16 to 18 June, with 34th, 58th and 116th Divisions",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "changsha",
+   "title": "From the Xinqiang River to Changsha",
+   "labels": [
+    {
+     "n": "Changsha",
+     "at": [
+      112.97,
+      28.2
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Yuelu Mountain",
+     "at": [
+      112.92,
+      28.15
+     ],
+     "k": "hill",
+     "side": "b"
+    },
+    {
+     "n": "Yueyang",
+     "at": [
+      113.13,
+      29.37
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Xinqiang",
+     "at": [
+      113.12,
+      28.98
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Xinqiang River",
+     "at": [
+      113.3,
+      29.02
+     ],
+     "k": "sea",
+     "side": "t"
+    },
+    {
+     "n": "Miluo River",
+     "at": [
+      113.3,
+      28.78
+     ],
+     "k": "sea",
+     "side": "t"
+    },
+    {
+     "n": "Laodao River",
+     "at": [
+      113.18,
+      28.45
+     ],
+     "k": "sea",
+     "side": "t"
+    },
+    {
+     "n": "Liuyang River",
+     "at": [
+      113.4,
+      28.24
+     ],
+     "k": "sea",
+     "side": "t"
+    },
+    {
+     "n": "Xiang River",
+     "at": [
+      112.85,
+      27.55
+     ],
+     "k": "sea",
+     "side": "t"
+    },
+    {
+     "n": "Dongting Lake",
+     "at": [
+      112.55,
+      29.2
+     ],
+     "k": "sea",
+     "side": "t"
+    },
+    {
+     "n": "Pingjiang",
+     "at": [
+      113.58,
+      28.72
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Jinjing",
+     "at": [
+      113.4,
+      28.5
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Chunhua Mountain",
+     "at": [
+      113.28,
+      28.31
+     ],
+     "k": "hill",
+     "side": "t"
+    },
+    {
+     "n": "Yingzhu Mountain",
+     "at": [
+      113.55,
+      28.55
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Liuyang",
+     "at": [
+      113.64,
+      28.16
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Zhuzhou",
+     "at": [
+      113.13,
+      27.83
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Xiangtan",
+     "at": [
+      112.94,
+      27.83
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "To Yichang (off the map)",
+     "at": [
+      111.75,
+      29.82
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Wuhan to Guangzhou railway",
+     "at": [
+      113.05,
+      27.45
+     ],
+     "k": "point",
+     "side": "r"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      0,
+      1
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.1,
+       29.35
+      ],
+      [
+       113.1,
+       29.0
+      ],
+      [
+       113.05,
+       28.75
+      ],
+      [
+       112.99,
+       28.25
+      ]
+     ],
+     "label": "6th and 13th Divisions, 1939"
+    },
+    {
+     "p": [
+      0,
+      1
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       114.15,
+       28.95
+      ],
+      [
+       113.6,
+       28.7
+      ],
+      [
+       113.2,
+       28.4
+      ]
+     ],
+     "label": "101st and 106th, from Jiangxi"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       112.7,
+       27.7
+      ],
+      [
+       112.9,
+       28.1
+      ]
+     ],
+     "label": "Chinese counterattack"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       113.95,
+       28.3
+      ],
+      [
+       113.35,
+       28.3
+      ]
+     ],
+     "label": "Chinese from the east"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.1,
+       29.1
+      ],
+      [
+       113.05,
+       28.8
+      ],
+      [
+       113.03,
+       28.5
+      ]
+     ],
+     "label": "4th, 3rd and 6th Divisions"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.5,
+       29.0
+      ],
+      [
+       113.58,
+       28.72
+      ]
+     ],
+     "label": "40th toward Pingjiang"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.3,
+       28.78
+      ],
+      [
+       113.55,
+       28.6
+      ],
+      [
+       113.4,
+       28.48
+      ]
+     ],
+     "label": "6th, round to Jinjing"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.03,
+       28.5
+      ],
+      [
+       113.18,
+       28.27
+      ],
+      [
+       112.99,
+       28.2
+      ]
+     ],
+     "label": "Hayabuchi Detachment, 27 Sep"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       112.99,
+       28.18
+      ],
+      [
+       113.13,
+       27.85
+      ]
+     ],
+     "label": "3rd Division at Zhuzhou, 29 Sep"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       113.95,
+       28.35
+      ],
+      [
+       113.3,
+       28.3
+      ]
+     ],
+     "label": "74th Army"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       113.05,
+       28.3
+      ],
+      [
+       113.1,
+       28.7
+      ],
+      [
+       113.12,
+       29.05
+      ]
+     ],
+     "label": "Turn back, 1 Oct"
+    },
+    {
+     "p": [
+      6,
+      7
+     ],
+     "side": "us",
+     "kind": "line",
+     "pts": [
+      [
+       112.85,
+       28.72
+      ],
+      [
+       113.1,
+       28.78
+      ],
+      [
+       113.7,
+       28.8
+      ]
+     ],
+     "label": "Ambush zone, Xinqiang to Miluo"
+    },
+    {
+     "p": [
+      6,
+      7
+     ],
+     "side": "us",
+     "kind": "line",
+     "pts": [
+      [
+       113.15,
+       28.42
+      ],
+      [
+       113.0,
+       28.3
+      ],
+      [
+       112.92,
+       28.2
+      ]
+     ],
+     "label": "Decisive zone, Laodao to Liuyang"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.25,
+       29.0
+      ],
+      [
+       113.3,
+       28.75
+      ]
+     ],
+     "label": "6th and 40th, 24 Dec"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.05,
+       29.0
+      ],
+      [
+       113.0,
+       28.7
+      ],
+      [
+       113.1,
+       28.4
+      ],
+      [
+       113.0,
+       28.25
+      ]
+     ],
+     "label": "3rd Division dashes for Changsha"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.1,
+       28.4
+      ],
+      [
+       112.99,
+       28.22
+      ]
+     ],
+     "label": "3rd, 1 Jan"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.0,
+       28.55
+      ],
+      [
+       112.98,
+       28.27
+      ]
+     ],
+     "label": "6th, from 3 Jan"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       113.85,
+       28.15
+      ],
+      [
+       113.3,
+       28.2
+      ]
+     ],
+     "label": "Chinese closing from the east"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       113.0,
+       28.25
+      ],
+      [
+       113.2,
+       28.5
+      ],
+      [
+       113.12,
+       28.95
+      ]
+     ],
+     "label": "3rd and 6th fall back, from 4 Jan"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       113.13,
+       29.3
+      ],
+      [
+       113.0,
+       28.6
+      ],
+      [
+       112.97,
+       28.22
+      ]
+     ],
+     "label": "34th, 58th and 116th, 16 to 18 Jun 1944"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1939-09-14",
+   "to": "1939-09-22",
+   "title": "1939: six divisions converge",
+   "at": [
+    113.05,
+    28.9
+   ],
+   "units": [
+    "d3",
+    "d6",
+    "d13",
+    "d33",
+    "d101",
+    "d106"
+   ],
+   "text": "On 15 August 1939 the 11th Army drew up a plan for a campaign south of the Yangtze, and in September it set out to take Changsha. About 120,000 men in six divisions moved on converging roads. On the night of 14 September Nakai Ryotaro's 106th Division drove west from Fengxin in Jiangxi against the Chinese 60th Corps, and Amakasu Jutaro's 33rd Division struck the 15th Army Group from the south. On 17 September the 101st and 106th marched west into Hunan while the 3rd, 6th, 13th and 33rd advanced south from Hubei. The English article says the columns stretched too far apart and were counterattacked from north and south. On 19 September the Japanese used poison gas on the Xinqiang line. The Chinese official history lists the defenders as the 9th War Area under Chen Cheng with six army groups: the 19th (Luo Zhuoying), 1st (Lu Han), 30th (Wang Lingji), 27th (Yang Sen), 15th (Guan Linzheng, acting) and 20th (Shang Zhen). It says the 106th Division attacked the 60th Corps on 13 September and the 101st Division attacked the 58th and 32nd Corps on 15 September. The Japanese 33rd Division struck the 140th Division of the 79th Corps at Wangyajian on 22 September [[bk:hsu-chang:304]] [[bk:hsu-chang:305]] [[bk:hsu-chang:307]].",
+   "src": [
+    "en:Battle of Changsha (1939)",
+    "bk:hsu-chang:304",
+    "bk:hsu-chang:305",
+    "bk:hsu-chang:307"
+   ]
+  },
+  {
+   "from": "1939-09-23",
+   "to": "1939-10-10",
+   "title": "1939: the outskirts of Changsha, then back",
+   "at": [
+    113.0,
+    28.25
+   ],
+   "units": [
+    "d3",
+    "d6",
+    "d13",
+    "d33"
+   ],
+   "text": "On 23 September the 6th and 13th Divisions crossed the Xinqiang under heavy artillery and moved along the Miluo. East of Changsha, naval vessels landed Shanghai naval landing troops and part of the 3rd Division. By 29 September the vanguard of the 6th Division stood on the outskirts. The Chinese had planned to lure the Japanese toward the city and had burned supplies and moved civilians into the hills. A night attack on the 30th left the Japanese, in an American observer's words, facing 60,000 screaming Chinese on front, rear and both flanks. Xue Yue ordered a general counterattack on 3 October. On 5 October the order to call off the offensive went out, and by 10 October the Chinese had regained their old ground. Hsu and Chang describe the Chinese plan as mobile defense, with the main force held back at Mufu Mountain, Liuyang, Lukou and Changsha to strike the flanks. They say the 2nd Division fell back from the Xinqiang on 23 September, the 95th Division sank some twenty steel boats at the Miluo mouth, and the Chinese 4th, 52nd, 70th and 73rd Corps struck the Japanese as they came south. The Japanese began to retire on 5 October and had returned to their old positions at Jing'an and Wuning by 14 October [[bk:hsu-chang:305]] [[bk:hsu-chang:309]] [[bk:hsu-chang:310]] [[bk:hsu-chang:307]].",
+   "src": [
+    "en:Battle of Changsha (1939)",
+    "bk:hsu-chang:305",
+    "bk:hsu-chang:307",
+    "bk:hsu-chang:309",
+    "bk:hsu-chang:310"
+   ]
+  },
+  {
+   "from": "1941-04-10",
+   "to": "1941-09-17",
+   "title": "1941: Anami's plan",
+   "at": [
+    113.15,
+    29.35
+   ],
+   "units": [
+    "d3",
+    "d4",
+    "d6",
+    "d40",
+    "d13",
+    "d33"
+   ],
+   "text": "Lt. Gen. Anami took over the 11th Army on 10 April 1941. He wanted to hit the Ninth War Zone before troops were drawn off to the south and Manchuria, and he won approval on two conditions: the units set aside for the south would not be used, and the army would turn back quickly. Higher headquarters also stressed that the aim was to break the Chinese army, not to hold places. The army had 45 infantry battalions and 26 artillery battalions built around the 3rd, 4th, 6th and 40th Divisions, with the Hayabuchi Detachment of four battalions from the 13th and the Araki Detachment from the 33rd. Before the start the 6th Division swept the Dayun Mountains on 7 to 10 September, but not thoroughly, and the 40th met a Chinese ambush on the 13th. The Chinese official history says that in the second battle the 9th War Area was led by Xue Yue with Luo Zhuoying and Wang Lingji as deputy commanders. It puts the Japanese force at over 120,000 men, with a Dayun Mountain operation by two regiments of the 6th Division on 7 September, as the Japanese article does [[bk:hsu-chang:358]] [[bk:hsu-chang:359]] [[bk:hsu-chang:360]].",
+   "src": [
+    "ja:第一次長沙作戦",
+    "ja:第11軍 (日本軍)",
+    "bk:drea-imperial:215",
+    "bk:hsu-chang:358",
+    "bk:hsu-chang:359",
+    "bk:hsu-chang:360"
+   ]
+  },
+  {
+   "from": "1941-09-18",
+   "to": "1941-09-25",
+   "title": "1941: the Xinqiang and the Miluo",
+   "at": [
+    113.07,
+    28.85
+   ],
+   "units": [
+    "d3",
+    "d4",
+    "d6",
+    "d40"
+   ],
+   "text": "The attack began on 18 September. With 322 guns the army broke the 4th Army's deep line on the south bank of the Xinqiang in one day, and the Chinese fell back toward the eastern hills after wrecking the roads. By 20 September the 4th, 3rd and 6th Divisions stood on the south bank of the Miluo, facing four Chinese divisions in prepared positions, while the 26th Army came up from the south to hit their flank. Anami dropped the plan to take Pingjiang and ordered the 6th and 40th to encircle the 26th Army. The 6th Division marched far east through the hills to Jinjing. From 22 to 25 September the 26th Army was beaten, and the 3rd Division beat its relief, the 10th Army. The Chinese had flooded the paddy fields and torn up the roads, and the heavy guns and tanks never got south of the Miluo. Hsu and Chang date the Japanese crossing of the Xinqiang to 17 September, a day before the Japanese article, and the Miluo crossing to 20 September. They name the Chinese 37th, 10th and 26th Corps and the 92nd Division as the defenders of the Miluo line [[bk:hsu-chang:360]].",
+   "src": [
+    "ja:第一次長沙作戦",
+    "bk:hsu-chang:360"
+   ]
+  },
+  {
+   "from": "1941-09-26",
+   "to": "1941-10-06",
+   "title": "1941: Changsha entered, and left",
+   "at": [
+    112.99,
+    28.2
+   ],
+   "units": [
+    "d3",
+    "d4",
+    "d6",
+    "d13"
+   ],
+   "text": "On 21 September word came that the Chinese 74th Army, the best in the Central Army, was moving west. On 26 September the 3rd Division met it at Chunhua Mountain and took the high ground east of the city by the 27th, in grenade and bayonet fights. The 6th Division broke the 51st Division of the 74th the same day. That evening the Hayabuchi Detachment crossed the Laodao and Liuyang Rivers without a fight and entered a corner of Changsha. The Ninth War Zone staff had already left for Xiangtan. The 3rd Division went on to Zhuzhou on the 29th. On 30 September a plane brought five foreign reporters over the city, because China still said it held. The army turned back after sunset on 1 October. Chinese armies hit its supply line from the east, and by 6 October it was across the Xinqiang. The Chinese official history says a plainclothes detachment entered Changsha at 4 p.m. on 27 September, that airborne troops landed behind its lines were wiped out, and that the Japanese began breaking out north at 4 p.m. on 30 September. It then names the 79th, 72nd, 58th, 4th, 20th and 99th Corps as the pursuers. It says the Chinese pursuit crossed the Miluo on 5 October and the Xinqiang on 8 October [[bk:hsu-chang:360]] [[bk:hsu-chang:361]].",
+   "src": [
+    "ja:第一次長沙作戦",
+    "bk:drea-imperial:219",
+    "bk:hsu-chang:360",
+    "bk:hsu-chang:361"
+   ]
+  },
+  {
+   "from": "1941-09-28",
+   "to": "1941-10-26",
+   "title": "1941: Yichang nearly lost",
+   "at": [
+    111.75,
+    29.8
+   ],
+   "units": [
+    "d13",
+    "d39"
+   ],
+   "text": "While the army was away, about 15 divisions of Chen Cheng's Sixth War Zone attacked Yichang from 28 September. Chiang ordered it retaken within three days. The 13th Division under Uchiyama Eitaro had given a third of its strength, 7,711 men, to the Hayabuchi Detachment, and he did not tell army headquarters about the attack. On 2 October he found old trenches on the Dongshan Temple plateau and manned them with 388 clerks, medical staff, drivers and hospital patients, with three mountain guns on the flanks. Five Chinese divisions attacked there every night from 6 October. The staff burned the regimental colors on the 10th and wrote a farewell telegram. The 39th Division arrived on the 11th, but the Chinese had already pulled back.",
+   "src": [
+    "ja:第一次長沙作戦"
+   ]
+  },
+  {
+   "from": "1941-12-08",
+   "to": "1941-12-29",
+   "title": "1941: a hasty third attack",
+   "at": [
+    113.1,
+    28.9
+   ],
+   "units": [
+    "d3",
+    "d6",
+    "d40"
+   ],
+   "text": "When the 23rd Army attacked Hong Kong on 8 December, Chinese troops from the Changsha area started south, and the 11th Army decided on 13 December to pin them down. It had no time to stock ammunition, food, medicine or transport. The plan was for three divisions to beat the 20th Army at the Xinqiang and the 37th Army south of the Miluo and finish in two weeks. Xue Yue meant to meet it with what he called the Heavenly Furnace tactic: wreck the roads, burn off the middle ground, set ambushes in depth, then close on the Japanese around Changsha. More than 200,000 villagers dug and carried. The 6th and 40th crossed the Xinqiang on 24 December. On 29 December Anami ordered the pursuit toward Changsha without leave from China Expeditionary Army headquarters. Hsu and Chang say the Chinese ordered all-out guerrilla war on 9 December and moved the 4th and 74th Corps from Hunan to Guangdong and Guangxi, the 73rd Corps coming back toward Ningxiang. The Japanese 6th Division massed on the Xinqiang on 20 December and crossed on 24 December. The 9th War Area had the 20th and 58th Corps on the Xinqiang line, the 37th and 99th on the Miluo, and the 10th Corps in Changsha [[bk:hsu-chang:365]] [[bk:hsu-chang:366]] [[bk:hsu-chang:367]].",
+   "src": [
+    "ja:第二次長沙作戦",
+    "bk:hsu-chang:365",
+    "bk:hsu-chang:366",
+    "bk:hsu-chang:367"
+   ]
+  },
+  {
+   "from": "1942-01-01",
+   "to": "1942-01-03",
+   "title": "1942: at the walls of Changsha",
+   "at": [
+    112.99,
+    28.2
+   ],
+   "units": [
+    "d3",
+    "d6"
+   ],
+   "text": "The 3rd Division under Toyoshima Fusataro reached the city on 1 January 1942, and its commander had said he would celebrate New Year inside it. The first night attack failed. Major Kato, the battalion commander, was killed, and the Chinese took his orders from his body and learned how little ammunition the Japanese had. The defenders were the 10th Army under Li Yutang, with the 3rd, 10th Reserve and 190th Divisions. From 2 January mortars in the city and the heavy howitzers on Yuelu Mountain across the Xiang fired on the 3rd Division. Fighting went back and forth around the gates, and the English article says one hill changed hands 11 times in 72 hours. The 6th Division, whose commander Kanda Masatane resented the 3rd's dash, was ordered in from the north on 3 January. The Chinese history says the 10th Reserve Division held the outlying positions on 1 January, that the heavy guns on Yuelu Mountain broke up repeated attacks, and that the 77th Division of the 73rd Corps crossed the Xiang to reinforce the 10th Corps [[bk:hsu-chang:400]] [[bk:hsu-chang:401]].",
+   "src": [
+    "ja:第二次長沙作戦",
+    "en:Battle of Changsha (1941–1942)",
+    "bk:hsu-chang:400",
+    "bk:hsu-chang:401"
+   ]
+  },
+  {
+   "from": "1942-01-04",
+   "to": "1942-01-16",
+   "title": "1942: the way back",
+   "at": [
+    113.2,
+    28.55
+   ],
+   "units": [
+    "d3",
+    "d6",
+    "d40"
+   ],
+   "text": "On 3 January the staff urged Anami to stop. The 3rd Division had lost over 700 men and was short of shells. The army turned back on 4 January. The Chinese 79th Army already held the 3rd Division's crossing of the Liuyang, and the 6th had to cover it. On 6 January the 26th Army surrounded the 3rd Division's 26th Brigade, and aircraft helped it out. The 40th Division's 236th Regiment, left at Dashantang with under 20 percent of its ammunition, lost about 390 men before the division reached it on 9 January. A 200-man composite battalion of the 9th Independent Mixed Brigade attacked Yingzhu Mountain on the brigade's own decision and was wiped out. By the Japanese count the whole operation cost 1,591 killed and 4,412 wounded. Hsu and Chang name the pursuit: the 26th Corps retook Fulinpu on 11 January, the 37th Corps killed the commander of the Japanese 13th Infantry at Changling on 11 to 12 January, and the Chinese reached the Xinqiang on 15 January. They end the battle on 16 January [[bk:hsu-chang:403]] [[bk:hsu-chang:404]].",
+   "src": [
+    "ja:第二次長沙作戦",
+    "bk:hsu-chang:403",
+    "bk:hsu-chang:404"
+   ]
+  },
+  {
+   "from": "1944-05-27",
+   "to": "1944-06-18",
+   "title": "1944: the fourth Changsha",
+   "at": [
+    112.97,
+    28.22
+   ],
+   "units": [
+    "d34",
+    "d58",
+    "d116",
+    "d3",
+    "d13",
+    "d40"
+   ],
+   "text": "Changsha was taken once more in June 1944, but this was another kind of battle. The 11th Army, now under Yokoyama Isamu and larger than before, began Operation Ichi-Go on 27 May. It used three divisions on the city and kept the rest to chase the Chinese field army, which again would not stand. The 34th, 58th and 116th Divisions attacked on 16 June. The Chinese 4th Army held the hills around the city, then slipped away at night on 18 June after two 15 cm howitzers had been brought up by water. The English article says Xue Yue's defenders were outnumbered, 10,000 to 30,000. Yokoyama banned his men from the town, and that night American planes burned it. The rest of this story is on the Ichi-Go page.",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": null,
+   "name": "11th Army",
+   "role": "Struck south from the Yangtze in 1939, 1941 and 1942, then in 1944",
+   "strength": "About 120,000 men in 1939 and 1941; three divisions and a brigade in 1942",
+   "commander": "Okamura Yasuji (1939), Anami Korechika (1941 to 1942), Yokoyama Isamu (1944)",
+   "fate": "Reached Changsha in 1941, fought at its walls in 1942 and took it in 1944",
+   "src": [
+    "ja:第11軍 (日本軍)",
+    "en:Battle of Changsha (1939)",
+    "en:Battle of Changsha (1941)",
+    "ja:第二次長沙作戦"
+   ]
+  },
+  {
+   "unit": "d3",
+   "name": "3rd Division",
+   "role": "Landed east of Changsha in 1939; took Zhuzhou in 1941; assaulted the city on 1 January 1942",
+   "strength": "1942: six infantry battalions and four artillery battalions",
+   "commander": "Fujita Shinichi (1939), Toyoshima Fusataro (1942)",
+   "fate": "Lost over 700 men and most of its ammunition at Changsha in January 1942",
+   "src": [
+    "en:Battle of Changsha (1939)",
+    "ja:第一次長沙作戦",
+    "ja:第二次長沙作戦"
+   ]
+  },
+  {
+   "unit": "d6",
+   "name": "6th Division",
+   "role": "Led the 1939 crossing; swung east to Jinjing in 1941; attacked the city from the north in 1942",
+   "strength": "1942: nine infantry battalions, three artillery companies",
+   "commander": "Inaba Shiro (1939), Kanda Masatane (1942)",
+   "fate": "Covered the 3rd Division's retreat. Left China in late 1942",
+   "src": [
+    "en:Battle of Changsha (1939)",
+    "ja:第一次長沙作戦",
+    "ja:第二次長沙作戦"
+   ]
+  },
+  {
+   "unit": "d4",
+   "name": "4th Division",
+   "role": "Western column in 1941, with the Hayabuchi Detachment",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Not given in the battle articles",
+   "src": [
+    "ja:第一次長沙作戦"
+   ]
+  },
+  {
+   "unit": "d40",
+   "name": "40th Division",
+   "role": "Eastern column in 1941 toward Pingjiang; led the 1942 advance with the 6th",
+   "strength": "1942: seven infantry battalions, three artillery battalions",
+   "commander": "Aoki Seiichi (1942)",
+   "fate": "Its 236th Regiment was cut off at Dashantang in January 1942",
+   "src": [
+    "ja:第一次長沙作戦",
+    "ja:第二次長沙作戦"
+   ]
+  },
+  {
+   "unit": "d13",
+   "name": "13th Division",
+   "role": "Crossed the Xinqiang in 1939. In 1941 gave a third of its strength to the Hayabuchi Detachment and nearly lost Yichang",
+   "strength": "7,711 men in the Hayabuchi Detachment in 1941",
+   "commander": "Tanaka Shizuichi (1939), Uchiyama Eitaro (1941)",
+   "fate": "Back on guard at Yichang",
+   "src": [
+    "en:Battle of Changsha (1939)",
+    "ja:第一次長沙作戦"
+   ]
+  },
+  {
+   "unit": "d33",
+   "name": "33rd Division",
+   "role": "Attacked from the south in 1939; the Araki Detachment of three battalions served in 1941",
+   "strength": "Three battalions in 1941",
+   "commander": "Amakasu Jutaro (1939)",
+   "fate": "Not given in the battle articles",
+   "src": [
+    "en:Battle of Changsha (1939)",
+    "ja:第一次長沙作戦"
+   ]
+  },
+  {
+   "unit": "d101",
+   "name": "101st Division",
+   "role": "Marched west from Jiangxi in 1939",
+   "strength": "Not given",
+   "commander": "Saito Masatoshi",
+   "fate": "Not given in the cached article",
+   "src": [
+    "en:Battle of Changsha (1939)"
+   ]
+  },
+  {
+   "unit": "d106",
+   "name": "106th Division",
+   "role": "Drove west from Fengxin in 1939",
+   "strength": "Not given",
+   "commander": "Nakai Ryotaro",
+   "fate": "Not given in the cached article",
+   "src": [
+    "en:Battle of Changsha (1939)"
+   ]
+  },
+  {
+   "unit": "d39",
+   "name": "39th Division",
+   "role": "Relief of Yichang in October 1941",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Arrived on 11 October after the Chinese had left",
+   "src": [
+    "ja:第一次長沙作戦"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "9th Independent Mixed Brigade",
+   "role": "Guarded Wuhan, then covered the retreat in January 1942 and lost a composite battalion at Yingzhu Mountain",
+   "strength": "Two infantry battalions and two artillery companies",
+   "commander": "Ikenoue Kenkichi",
+   "fate": "Not given",
+   "src": [
+    "ja:第二次長沙作戦"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "1st and 3rd Air Brigades and part of the 1st China Fleet",
+   "role": "Bombed, supplied and rescued; river gunboats carried guns",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Not given",
+   "src": [
+    "ja:第一次長沙作戦",
+    "ja:第二次長沙作戦"
+   ]
+  },
+  {
+   "unit": "d34",
+   "name": "34th, 58th and 116th Divisions (1944)",
+   "role": "Took Changsha on 18 June 1944",
+   "strength": "Part of an army of 360,000",
+   "commander": "Not given",
+   "fate": "Went on to Hengyang. See Ichi-Go",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "Ninth War Zone",
+   "role": "Defense in depth: delaying zones north of the Miluo, a decisive zone around Changsha; Hsu and Chang list the 19th, 27th and 30th Army Groups and the 4th, 10th, 26th, 37th, 58th, 73rd, 74th, 78th, 79th and 99th Corps in the later battles",
+   "strength": "About 300,000 men in 1941; 19,623 officers and 249,058 men in 1942 (English article)",
+   "commander": "Xue Yue; army group commanders Yang Sen, Wang Lingji, Luo Zhuoying",
+   "fate": "Held the city in 1939 and 1942; lost it in 1944",
+   "src": [
+    "ja:第一次長沙作戦",
+    "ja:第二次長沙作戦",
+    "en:Battle of Changsha (1941–1942)",
+    "bk:hsu-chang:304",
+    "bk:hsu-chang:358",
+    "bk:hsu-chang:364"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "10th Army (Changsha garrison)",
+   "role": "Held the walls in 1942 with the 3rd, 10th Reserve and 190th Divisions, with heavy guns on Yuelu Mountain",
+   "strength": "Not given",
+   "commander": "Li Yutang",
+   "fate": "Fought on to Hengyang in 1944 under Fang Xianjue",
+   "src": [
+    "ja:第二次長沙作戦",
+    "en:Battle of Changsha (1941–1942)"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "Sixth War Zone",
+   "role": "Attacked Yichang in October 1941 with about 15 divisions",
+   "strength": "About 15 divisions and 140 guns",
+   "commander": "Chen Cheng",
+   "fate": "Pulled back on 10 and 11 October",
+   "src": [
+    "ja:第一次長沙作戦"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "How Xue Yue's defense worked",
+   "text": [
+    "Xue Yue called his method the Heavenly Furnace. The Ninth War Zone gave ground in the north, tore up every road, flooded the fields and carried the food away. The area between the Xinqiang and the Miluo was the ambush zone. The ground from the Liuyang River to the Laodao was the decisive zone, where the Japanese were to be surrounded like iron in a furnace. The 10th Army held the city itself, with heavy guns across the river on Yuelu Mountain, where the 11th Army could not reach them without crossing the Xiang. More than 200,000 villagers did the digging and carried supplies, and village militia also acted as scouts and lit signal fires. In 1941 the flooded fields and broken roads meant the Japanese heavy guns and tanks stopped at the Miluo [[ja:第二次長沙作戦]] [[ja:第一次長沙作戦]].",
+    "In 1939 and 1941 each side claimed the other had lost far more men than the other admitted, and the totals differ widely (see the notes below). In 1944 the defense failed. The Military Affairs Commission ordered Changsha held on 29 May, but the English article says Chiang sent it no supplies because he doubted Xue Yue's loyalty. The Japanese used 360,000 men in the whole operation, and the Chinese 4th Army fell back after two days at the hills [[ja:大陸打通作戦]] [[en:Operation Ichi-Go]]."
+   ],
+   "src": [
+    "ja:第一次長沙作戦",
+    "ja:第二次長沙作戦",
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "title": "Short operations and thin supply",
+   "text": [
+    "None of the three operations was meant to hold Changsha. Orders in 1941 said the aim was to break the Ninth War Zone, not to take places or goods. That left every column carrying a few days of food and shells. The third attack was decided in days, to relieve the pressure on Hong Kong, and the staff admitted that ammunition, food, medicine and transport were not ready. The rumor in the 40th Division that the operation would end at the Miluo made the men use their ammunition faster. When the 236th Regiment was cut off in January 1942 it had under 20 percent left, and an air drop of ammunition missed [[ja:第二次長沙作戦]].",
+    "Aircraft helped more than once. In October 1941 pilots of the 3rd Air Brigade landed at Yichang and flew in infantry under fire, and in January 1942 aircraft helped get the 26th Brigade out [[ja:第一次長沙作戦]] [[ja:第二次長沙作戦]]."
+   ],
+   "src": [
+    "ja:第一次長沙作戦",
+    "ja:第二次長沙作戦"
+   ]
+  },
+  {
+   "title": "Gas and the killing of prisoners",
+   "text": [
+    "The Japanese used gas at Yichang in October 1941. From 7 to 11 October the 1st Battalion of the 19th Mountain Artillery fired 1,500 vomiting-gas shells and 1,000 blister-gas shells at the Chinese attackers, and the Japanese report judged that the gas had worked very well. Chongqing said about 1,350 men were poisoned and 750 died. American and British officials were convinced after an American journalist's report and a U.S. chemical officer's study, and Secretary of War Stimson soon urged Roosevelt to station gas in the Philippines. The English article says gas was also used at the Xinqiang in 1939 [[ja:第一次長沙作戦]] [[en:Battle of Changsha (1939)]].",
+    "The Japanese article also tells of a company of a field artillery regiment of the 6th Division that made over 200 Chinese prisoners carry looted rice and then used them as targets. A soldier's diary was filed as evidence at the Tokyo trial. The scholar Hora Tomio found no sign that the company, battalion or regimental commanders were tried. The same article says the army ordered its men not to loot in Changsha in September 1941 [[ja:第一次長沙作戦]]."
+   ],
+   "src": [
+    "ja:第一次長沙作戦",
+    "en:Battle of Changsha (1939)"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Xue Yue",
+   "ja": "薛岳",
+   "who": "Commanded the Ninth War Zone through all three battles and devised the Heavenly Furnace defense",
+   "src": [
+    "ja:第二次長沙作戦",
+    "en:Battle of Changsha (1941–1942)"
+   ]
+  },
+  {
+   "name": "Anami Korechika",
+   "ja": "阿南惟幾",
+   "who": "Commander of the 11th Army from April 1941 to July 1942; he pushed for the second and third battles and ordered the 1942 advance on his own authority",
+   "src": [
+    "ja:第一次長沙作戦",
+    "ja:第二次長沙作戦",
+    "ja:第11軍 (日本軍)"
+   ]
+  },
+  {
+   "name": "Okamura Yasuji",
+   "ja": "岡村寧次",
+   "who": "11th Army commander in 1939, and from 1944 commander of the 6th Area Army in the Ichi-Go drive",
+   "src": [
+    "ja:第11軍 (日本軍)",
+    "en:Battle of Changsha (1939)",
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "name": "Toyoshima Fusataro",
+   "ja": "豊嶋房太郎",
+   "who": "Led the 3rd Division in the assault on Changsha in 1942",
+   "src": [
+    "ja:第二次長沙作戦"
+   ]
+  },
+  {
+   "name": "Kanda Masatane",
+   "ja": "神田正種",
+   "who": "Commanded the 6th Division in 1942 and resented the 3rd Division's rush on the city",
+   "src": [
+    "ja:第二次長沙作戦"
+   ]
+  },
+  {
+   "name": "Uchiyama Eitaro",
+   "ja": "内山英太郎",
+   "who": "Commanded the 13th Division at Yichang in October 1941, and led 12th Army in Henan in 1944",
+   "src": [
+    "ja:第一次長沙作戦",
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "name": "Li Yutang",
+   "ja": "李玉堂",
+   "who": "Chinese 10th Army commander who held Changsha in January 1942",
+   "src": [
+    "ja:第二次長沙作戦",
+    "en:Battle of Changsha (1941–1942)"
+   ]
+  }
+ ],
+ "differ": [
+  "Numbering: Japan counts two Changsha operations (September 1941 and December 1941 to January 1942) and gives 1939 no number. China counts three, so what Japan calls the first is the Chinese second, and 1939 is the Chinese first. This page and the events list follow the Chinese numbering (ja:長沙作戦).",
+  "Dates: the Japanese article dates the September 1941 operation 18 September to 6 October, and the English article 6 September to 8 October, counting from the mopping up at Dayun Mountain. The third battle runs 24 December to 16 January in the Japanese article and to 15 January in the English one.",
+  "1939 casualties: a Japanese claim of 850 killed and 2,700 wounded for itself and 44,000 killed and 4,000 captured for the Chinese; a Chinese claim of 33,480 Japanese killed or wounded and 40,193 Chinese lost; Western observers about 30,000 to 50,000 Japanese and 20,000 Chinese (English article).",
+  "1941 losses: the Japanese give 1,670 killed and 5,184 wounded for themselves and about 54,000 bodies and 4,300 prisoners for the Chinese (Japanese article). The English article gives the Chinese Ninth War Zone 23,858 killed, 35,220 wounded and 11,594 missing, and nearly 100,000 including the Yichang front and other zones.",
+  "1942 losses: the Japanese count 1,591 killed and 4,412 wounded and say they left 28,612 Chinese dead and took 1,065 prisoners. The English article gives a Chinese claim of 33,941 Japanese killed and 23,003 wounded and 401 officers and 11,176 men of their own killed.",
+  "Strength: 322 guns (Japanese article) against 326 (English article) in 1941. For 1942 the Japanese article gives three divisions and a brigade against about 200,000 Chinese, and the English article gives 120,000 Japanese against 19,623 officers and 249,058 men.",
+  "Changsha 1944: the Japanese article says the 4th Army's three divisions defended and the 34th, 58th and 116th attacked on 16 June. The English article says three understrength divisions under Zhang Deneng, 10,000 men against 30,000, and three days of fighting. Both agree on 18 June.",
+  "1939 dates and losses, the Chinese atlas: the map titled First Changsha Battle runs 14 September to 6 October 1939 [[bk:zh-atlas:129]], four days before the 10 October end of this page's second 1939 phase, and the text says the battle killed or wounded over 20,000 Japanese [[bk:zh-atlas:127]]. That is the Chinese claim set beside the Japanese claim of 850 killed and 2,700 wounded. The atlas also says the 11th Army at Wuhan then had seven divisions and two independent mixed brigades, facing 86 Chinese infantry divisions of the Fifth and Ninth War Zones [[bk:zh-atlas:127]].",
+  "1941 dates and losses, the Chinese atlas: the map titled Second Changsha Battle runs 7 September to 9 October 1941 [[bk:zh-atlas:134]], against 18 September to 6 October in the Japanese article and 6 September to 8 October in the English article. The atlas says over 20,000 Japanese were killed and that Chinese casualties and missing were over 70,000 [[bk:zh-atlas:128]]. The Japanese count for themselves is 1,670 killed and 5,184 wounded.",
+  "The January 1942 battle, the Chinese atlas: it calls this the Third Changsha Battle, says over 70,000 Japanese under Anami Korechika attacked north Hunan in December 1941, that the Ninth War Zone held Changsha with one army and posted nine armies outside it, that the Japanese reached the suburbs on 3 January 1942 and then broke out northward, and that they retreated over the Xinqiang River after more than ten days [[bk:zh-atlas:194]]. This page, from the Japanese article, has three divisions and a brigade.",
+  "The 1944 battle, the Chinese atlas: the map titled Chang-Heng Battle dates the whole operation from 27 May to 8 August 1944 and shows the Japanese 34th and 58th Divisions and the 68th and 116th Divisions pushing south from Changsha toward Hengyang, with Chinese armies on the flanks [[bk:zh-atlas:239]]. The atlas treats Changsha and Hengyang as one battle; this page, like the Japanese article, ends at Changsha on 18 June. Hayashi gives the same 27 May start and the fall of Changsha on 18 June and Hengyang on 8 August [[bk:hayashi-kogun:88]].",
+  "1941 Japanese losses: the Chinese official history says over 40,000 Japanese were casualties in the second battle [[bk:hsu-chang:361]], against the Japanese count of 1,670 killed and 5,184 wounded, and the atlas claim of over 20,000 [[ja:第一次長沙作戦]] [[bk:zh-atlas:128]].",
+  "Crossing of the Xinqiang in 1941: the Chinese official history gives 17 September, and the Japanese article gives 18 September [[bk:hsu-chang:360]] [[ja:第一次長沙作戦]]. The Chinese history also says a plainclothes party entered Changsha on 27 September, while the Japanese article says the Hayabuchi Detachment entered a corner of the city that evening.",
+  "Naming: Hsu and Chang give the 1939 battle as the First Battle of Changsha, the September 1941 one as the second, and the December 1941 to January 1942 one as the third. This is the same numbering as this page [[bk:hsu-chang:303]] [[bk:hsu-chang:357]] [[bk:hsu-chang:362]].",
+  "Dates of the third battle: the Chinese official history starts it in late December 1941 and ends it on 16 January 1942, the same end date as the Japanese article [[bk:hsu-chang:362]] [[bk:hsu-chang:404]]."
+ ],
+ "sources": [
+  "ja:第一次長沙作戦",
+  "ja:第二次長沙作戦",
+  "ja:長沙作戦",
+  "en:Battle of Changsha (1939)",
+  "en:Battle of Changsha (1941)",
+  "en:Battle of Changsha (1941–1942)",
+  "ja:第11軍 (日本軍)",
+  "ja:大陸打通作戦",
+  "en:Operation Ichi-Go",
+  "bk:drea-imperial",
+  "bk:zh-atlas",
+  "bk:hayashi-kogun",
+  "bk:hsu-chang"
+ ]
+}

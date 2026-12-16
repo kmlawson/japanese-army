@@ -1,0 +1,510 @@
+{
+ "agent": "A1",
+ "units": [
+  {
+   "id": "us-27infdiv",
+   "name": "27th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-06-16",
+     "to": "1944-06-20",
+     "place": "Saipan",
+     "ll": [
+      145.75,
+      15.2
+     ],
+     "q": "sure",
+     "vs": [
+      "d43"
+     ],
+     "note": "Landed on the beaches used by the 4th Marine Division: 165th RCT 16 June, 105th RCT 17 June, 106th RCT (reserve) 20 June.",
+     "src": [
+      "bk:rottman-usmc:327"
+     ]
+    },
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-22",
+     "place": "Okinawa",
+     "ll": [
+      127.8,
+      26.3
+     ],
+     "q": "sure",
+     "vs": [
+      "a32"
+     ],
+     "note": "Landed 9 April, floating reserve until then; assault strength 16,143; regiments 105th, 106th, 165th.",
+     "src": [
+      "bk:rottman-usmc:372",
+      "bk:rottman-usmc:373"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-7infdiv",
+   "name": "7th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-22",
+     "place": "Okinawa",
+     "ll": [
+      127.8,
+      26.3
+     ],
+     "q": "sure",
+     "vs": [
+      "a32"
+     ],
+     "note": "Landed 1 April 1945, assault strength 21,929; 17th, 32d, 184th Infantry.",
+     "src": [
+      "bk:rottman-usmc:372"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-96infdiv",
+   "name": "96th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-22",
+     "place": "Okinawa",
+     "ll": [
+      127.8,
+      26.3
+     ],
+     "q": "sure",
+     "vs": [
+      "a32"
+     ],
+     "note": "Landed 1 April 1945, assault strength 22,330; 381st, 382d, 383d Infantry.",
+     "src": [
+      "bk:rottman-usmc:372"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-77infdiv",
+   "name": "77th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-03-26",
+     "to": "1945-03-29",
+     "place": "Kerama Retto",
+     "ll": [
+      127.3,
+      26.2
+     ],
+     "q": "sure",
+     "vs": [
+      "a32"
+     ],
+     "note": "Elements seized Kerama Retto 26-29 March and Keise Shima on 31 March, before the main landing.",
+     "src": [
+      "bk:rottman-usmc:373"
+     ]
+    },
+    {
+     "from": "1945-04-16",
+     "to": "1945-04-21",
+     "place": "Ie Shima",
+     "ll": [
+      127.8,
+      26.7
+     ],
+     "q": "sure",
+     "vs": [
+      "a32"
+     ],
+     "note": "Elements took Ie Shima 16-21 April.",
+     "src": [
+      "bk:rottman-usmc:373"
+     ]
+    },
+    {
+     "from": "1945-04-27",
+     "to": "1945-06-22",
+     "place": "Okinawa",
+     "ll": [
+      127.8,
+      26.3
+     ],
+     "q": "sure",
+     "vs": [
+      "a32"
+     ],
+     "note": "Main body landed 27 April 1945, assault strength 20,981; 305th, 306th, 307th Infantry.",
+     "src": [
+      "bk:rottman-usmc:372",
+      "bk:rottman-usmc:373"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-xxivcorps",
+   "name": "XXIV Corps",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-22",
+     "place": "Okinawa",
+     "ll": [
+      127.8,
+      26.3
+     ],
+     "q": "sure",
+     "vs": [
+      "a32"
+     ],
+     "note": "Controlled the 7th, 27th, 77th and 96th Infantry Divisions on Okinawa, against the 32nd Army (77,199 Japanese troops by Rottman's count).",
+     "src": [
+      "bk:rottman-usmc:372",
+      "bk:rottman-usmc:373"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-37infdiv",
+   "name": "37th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-11-08",
+     "to": "1944-12",
+     "place": "Bougainville",
+     "ll": [
+      155.1,
+      -6.2
+     ],
+     "q": "sure",
+     "vs": [
+      "a17"
+     ],
+     "note": "145th and 148th Infantry arrived 8 November 1943 at Torokina and remained until December 1944; 1st Bn 145th attached to the 3d Marines as reserve.",
+     "src": [
+      "bk:rottman-usmc:299"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3mardiv",
+   "name": "3rd Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-11-01",
+     "to": "1943-12",
+     "place": "Cape Torokina, Bougainville",
+     "ll": [
+      155.05,
+      -6.25
+     ],
+     "q": "sure",
+     "vs": [
+      "a17"
+     ],
+     "note": "Landed 1 November 1943 against about 270 Japanese on the cape itself, with a 850-man counter-landing on 7 November; relieved by the 37th Infantry Division in December.",
+     "src": [
+      "bk:rottman-usmc:299"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2raider",
+   "name": "2nd Raider Battalion (Carlson's)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-11",
+     "to": "1942-12",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "approx",
+     "vs": [
+      "d38"
+     ],
+     "note": "The November 'Long Patrol' harassed the 230th Infantry and a battalion of the 228th, both 38th Division, killing 488.",
+     "src": [
+      "bk:rottman-usmc:281"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-25infdiv",
+   "name": "25th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-08",
+     "to": "1943-08",
+     "place": "Vella Lavella",
+     "ll": [
+      156.65,
+      -7.75
+     ],
+     "q": "approx",
+     "vs": [
+      "a17"
+     ],
+     "note": "The 35th Infantry was committed to Vella Lavella in August 1943.",
+     "src": [
+      "bk:rottman-usmc:283"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-14army",
+   "name": "British Fourteenth Army",
+   "nation": "UK",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1943-10",
+     "to": "1945-05",
+     "place": "Comilla / Burma front",
+     "ll": [
+      91.18,
+      23.46
+     ],
+     "q": "sure",
+     "vs": [
+      "a15",
+      "a28",
+      "a33"
+     ],
+     "note": "Slim took command of the newly formed Fourteenth Army in October 1943; headquarters at Comilla during the Admin Box battle.",
+     "src": [
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:ch15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-xvcorps",
+   "name": "XV Indian Corps",
+   "nation": "UK",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1943-11-15",
+     "to": "1944-03",
+     "place": "Arakan",
+     "ll": [
+      92.35,
+      20.8
+     ],
+     "q": "sure",
+     "vs": [
+      "a28"
+     ],
+     "note": "Christison took over the corps on 15 November 1943; it held the Arakan front during HA-GO.",
+     "src": [
+      "bk:holland-burma44:chTimeline"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-7div",
+   "name": "7th Indian Infantry Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-04",
+     "to": "1944-02-24",
+     "place": "Sinzweya (Admin Box), Arakan",
+     "ll": [
+      92.37,
+      20.78
+     ],
+     "q": "sure",
+     "vs": [
+      "a28",
+      "d55"
+     ],
+     "note": "Headquarters overrun near Taung Bazaar on 6 February; the division fell back into the Admin Box (Sinzweya), cut off from 7 February until the siege was broken on 22 February.",
+     "src": [
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:ch15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-5div",
+   "name": "5th Indian Infantry Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-06",
+     "to": "1944-02-22",
+     "place": "Ngakyedauk Pass, Arakan",
+     "ll": [
+      92.4,
+      20.75
+     ],
+     "q": "sure",
+     "vs": [
+      "a28",
+      "d55"
+     ],
+     "note": "Ordered to send the 2nd West Yorks across the pass to Sinzweya on 6 February; fought in the pass on 21 February; 3/7th Rajputs met the Box garrison on 22 February.",
+     "src": [
+      "bk:holland-burma44:chTimeline"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-26div",
+   "name": "26th Indian Infantry Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-06",
+     "to": "1944-02-24",
+     "place": "Arakan",
+     "ll": [
+      92.35,
+      20.8
+     ],
+     "q": "sure",
+     "vs": [
+      "a28",
+      "d55"
+     ],
+     "note": "71st Brigade reached Bawli Bazaar on 6 February with the rest following; elements (1st Lincolns, 81st West African Reconnaissance Regiment) pushed south towards Taung Bazaar.",
+     "src": [
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:ch20"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-2westyorks",
+   "name": "2nd Battalion, West Yorkshire Regiment",
+   "nation": "UK",
+   "branch": "army",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1944-02-06",
+     "to": "1944-02-22",
+     "place": "Sinzweya (Admin Box), Arakan",
+     "ll": [
+      92.37,
+      20.78
+     ],
+     "q": "sure",
+     "vs": [
+      "a28"
+     ],
+     "note": "Sent across the Ngakyedauk Pass on 6 February to the Box; stormed Gurkha Hill on 8 February.",
+     "src": [
+      "bk:holland-burma44:chTimeline"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-25dragoons",
+   "name": "25th Dragoons",
+   "nation": "UK",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-02-08",
+     "to": "1944-02-22",
+     "place": "Sinzweya (Admin Box), Arakan",
+     "ll": [
+      92.37,
+      20.78
+     ],
+     "q": "sure",
+     "vs": [
+      "a28"
+     ],
+     "note": "Tanks of the regiment supported the clearing of the old MDS and the break-out up the Ngakyedauk Pass on 21 February.",
+     "src": [
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:ch18"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-wainwright-corps",
+   "name": "Wainwright's corps, Bataan (Philippine Army)",
+   "nation": "PH",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-01",
+     "to": "1942-04-09",
+     "place": "Bataan, west side",
+     "ll": [
+      120.4,
+      14.5
+     ],
+     "q": "approx",
+     "vs": [
+      "a14"
+     ],
+     "note": "On the left of the Bataan line: three Philippine Army divisions, the 26th Cavalry (Philippine Scouts) and other troops, 22,500 men in all; Parker's corps on the right had four Philippine Army divisions and a Scout regiment, 25,000 men, with the Philippine Division in reserve.",
+     "src": [
+      "bk:morton-strategy:182"
+     ]
+    }
+   ]
+  }
+ ]
+}

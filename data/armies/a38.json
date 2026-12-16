@@ -1,0 +1,84 @@
+{
+ "id": "a38",
+ "name": "38th Army",
+ "ja": "第38軍",
+ "callsign": "信 Shin (Trust)",
+ "level": "army",
+ "theatre": "IDC",
+ "hq": "Saigon → Hanoi",
+ "periods": [
+  {
+   "from": "1942-11-09",
+   "to": "1945-09"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1942-11-09",
+   "army": "southern"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Machijiri Kazumoto",
+   "ja": "町尻量基",
+   "from": "1942-11-10"
+  },
+  {
+   "name": "Tsuchihashi Yuitsu",
+   "ja": "土橋勇逸",
+   "from": "1944-11-22"
+  }
+ ],
+ "tag": "Overthrew French rule in Indochina",
+ "summary": "Began as the Indochina Garrison Army, stationed beside a French colonial administration that was left in place. It became the 38th Army in December 1944, reinforced from China and Burma. On 9 March 1945 it attacked the French garrisons and ended colonial rule, opening the way for a nominally independent Vietnam. After the surrender Vietnam declared independence around it.",
+ "story": [
+  {
+   "date": "1942-11-09",
+   "title": "Indochina Garrison Army formed",
+   "text": "A separate headquarters takes over the garrison from the army group."
+  },
+  {
+   "date": "1944-12-11",
+   "title": "Renamed the 38th Army",
+   "text": "The 37th Division is assigned the same month after marching through from China. Hayashi dates the dispatch of the 22nd and 37th Divisions overland from south China to January 1945, and has Tsuchihashi commanding the 38th Army from December 1944 [[bk:hayashi-kogun:134; bk:hayashi-kogun:238]]."
+  },
+  {
+   "date": "1945-03-09",
+   "title": "Coup against the French",
+   "text": "Tsuchihashi gives Governor-General Decoux an ultimatum and attacks the same night. Hayashi: on 9 March the ambassador presented demands that the French army and police come under Japanese command; on refusal about 30,000 Japanese troops moved, operations at important railway points were complete by 11 March and about 70,000 French troops were disarmed by mid-March [[bk:hayashi-kogun:134]]. Operations last until 15 May, and Japanese troops murder prisoners in places such as Lang Son."
+  },
+  {
+   "date": "1945-09-02",
+   "title": "Surrender and revolution",
+   "text": "Vietnam declares independence. A number of Japanese soldiers join the Viet Minh; most are home by April 1946."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "2nd Division",
+    "21st Division",
+    "37th Division",
+    "55th Division",
+    "34th Independent Mixed Brigade"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第38軍 (日本軍)",
+  "en:Thirty-Eighth Army (Japan)",
+  "en:Japanese coup d'état in French Indochina",
+  "ja:第37師団 (日本軍)",
+  "bk:hayashi-kogun:134",
+  "bk:hayashi-kogun:238"
+ ],
+ "uncertain": [
+  "English dates are 9 September 1942 and 12 November 1944; Japanese dates are used.",
+  "English lists the 52nd Division in 1945; that division was on Truk.",
+  "Hayashi has the 22nd and 37th Divisions sent in January 1945 and assigned to Southern Army, with the 38th Army already in Indochina [[bk:hayashi-kogun:134]]; the Japanese page puts the 37th Division's assignment in December 1944. Hayashi's biography of Tsuchihashi has him commanding the Indochina Garrison Army from November 1944 and the 38th Army from December 1944 [[bk:hayashi-kogun:238]]; he counts French troops disarmed at about 70,000."
+ ]
+}

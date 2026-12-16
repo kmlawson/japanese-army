@@ -1,0 +1,95 @@
+{
+ "id": "a21",
+ "name": "21st Army",
+ "ja": "第21軍",
+ "callsign": "波 Nami",
+ "level": "army",
+ "theatre": "SCH",
+ "hq": "Guangzhou",
+ "periods": [
+  {
+   "from": "1938-09-19",
+   "to": "1940-02-09"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1938-09-19",
+   "army": "ihq"
+  },
+  {
+   "from": "1939-09-23",
+   "army": "cea"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Furusho Motoo",
+   "ja": "古荘幹郎",
+   "from": "1938-09-08"
+  },
+  {
+   "name": "Ando Rikichi",
+   "ja": "安藤利吉",
+   "from": "1938-11-09"
+  }
+ ],
+ "tag": "Took Guangzhou in October 1938 and Nanning a year later",
+ "summary": "The 21st Army was formed to seize Guangzhou and cut the supply line from Hong Kong while the main forces fought for Wuhan. It landed at Bias Bay in October 1938 and took the city in nine days against weak resistance. In November 1939 it landed in Guangxi and captured Nanning to close the route from Indochina. A Chinese counter-offensive at Kunlun Pass destroyed much of one brigade. In February 1940 the army was replaced by the South China Area Army and the 22nd Army.",
+ "story": [
+  {
+   "date": "1938-10-12",
+   "title": "Bias Bay",
+   "text": "The 18th and 104th Divisions landed east of Hong Kong at night and marched inland."
+  },
+  {
+   "date": "1938-10-21",
+   "title": "Guangzhou falls",
+   "text": "The city was taken after a rapid advance. The 5th Division cleared the Pearl River approaches and reached Foshan."
+  },
+  {
+   "date": "1939-11",
+   "title": "Nanning",
+   "text": "The 5th Division and the Taiwan Mixed Brigade landed on the Guangxi coast and took Nanning on 24 November."
+  },
+  {
+   "date": "1939-12",
+   "title": "Kunlun Pass",
+   "text": "Chinese forces with tanks and aircraft surrounded the 21st Infantry Brigade, whose commander was killed. Reinforcements ended the crisis at Binyang in early February 1940."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1938-10",
+   "title": "Canton operation",
+   "items": [
+    "5th, 18th, 104th Divisions"
+   ]
+  },
+  {
+   "date": "1939-12",
+   "title": "Guangdong and Guangxi",
+   "items": [
+    "5th, 18th, 38th, 104th Divisions",
+    "Guards Mixed Brigade",
+    "Taiwan Mixed Brigade"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第21軍 (日本軍)",
+  "en:Twenty-First Army (Japan)",
+  "en:Canton Operation",
+  "en:Battle of South Guangxi",
+  "bk:zh-atlas:127",
+  "bk:senshi-090:9",
+  "bk:senshi-090:88"
+ ],
+ "uncertain": [
+  "The death of the brigade commander at Kunlun Pass and the exact date of Nanning's fall are given partly from general knowledge.",
+  "The 106th Division is added in the final order of battle.",
+  "The Chinese atlas has Nanning taken on 24 November 1939 and Chinese forces retaking Kunlun Pass on 31 December after four days of fighting, with Japanese forces pulling back south from 9 February 1940 [[bk:zh-atlas:127]]; the story here has the crisis ended by reinforcement at Binyang in early February.",
+  "The official history confirms the army (Ando at Guangzhou) as one of those placed under the China Expeditionary Army on 23 September 1939, with the 5th (October), 18th, 38th (October) and 104th Divisions, the Guards Mixed Brigade (November) and the Taiwan Mixed Brigade; the 106th Division was lent to South China only from late December to January [[bk:senshi-090:9]]. Its order of battle was dissolved on 9 February 1940 (Army Order Rikkō 2, Imperial Order 415) when the South China Area Army and the 22nd Army were set up [[bk:senshi-090:88]]."
+ ]
+}

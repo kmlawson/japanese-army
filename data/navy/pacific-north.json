@@ -1,0 +1,3656 @@
+{
+ "group": "Navy ground forces: Central Pacific, South Seas, Solomons, Bismarcks, eastern New Guinea, Bonins, Okinawa, Kurils and Aleutians",
+ "forces": [
+  {
+   "id": "n-bf3",
+   "name": "3rd Base Force (Palau)",
+   "ja": "第3根拠地隊",
+   "sh": "3BF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "4th Fleet",
+   "rows": [
+    [
+     "1940-11-15",
+     "Palau",
+     134.5,
+     7.4,
+     "Formed under the 4th Fleet to defend the Palau group; takes over the 3rd Defense Unit",
+     true
+    ],
+    [
+     "1942-04-10",
+     "Palau",
+     134.5,
+     7.4,
+     "Renamed 3rd Special Base Force",
+     true
+    ]
+   ],
+   "end": "1942-06",
+   "fate": "dissolved",
+   "into": "",
+   "summary": "Formed in the autumn of 1940 as one of three base forces for the South Seas mandate, with its headquarters on the main island of Palau. It absorbed the existing 3rd Defense Unit [[bk:ness-1:412]]. It was renamed a special base force on 10 April 1942 and disbanded on 15 June 1942, after the fall of the Philippines left Palau a backwater [[bk:ness-1:415]];[[ja:海軍根拠地隊]]. The number was reused for the Tarawa force in 1943.",
+   "commanders": [
+    [
+     "1940-11-15",
+     "Rear Admiral Nakamura Kazuo (中村一夫)",
+     ""
+    ],
+    [
+     "1942-03-20",
+     "Rear Admiral Takeda Moriji (武田盛治)",
+     "last commander; the special base force is dated 10 Apr to 15 Jun 1942"
+    ]
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:第四艦隊 (日本海軍)",
+    "bk:ness-1:412",
+    "bk:ness-1:415"
+   ],
+   "uncertain": [
+    "The Japanese list gives the headquarters only as Palau; Koror is not named, so the point is approximate. [[ja:海軍根拠地隊]]",
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-bf4",
+   "name": "4th Base Force (Truk)",
+   "ja": "第4根拠地隊",
+   "sh": "4BF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "4th Fleet",
+   "rows": [
+    [
+     "1940-11-15",
+     "Truk",
+     151.8,
+     7.4,
+     "Formed to defend the Carolines; absorbs the 4th Defense Unit",
+     true
+    ],
+    [
+     "1944-05-01",
+     "Truk",
+     151.8,
+     7.4,
+     "Placed directly under the commander of the 4th Fleet",
+     true
+    ],
+    [
+     "1945-08-15",
+     "Truk",
+     151.8,
+     7.4,
+     "Still at Truk at the surrender, with guard units on Moen, Fefan, Param, Uman and Tol",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": "",
+   "weak": [
+    [
+     "1944-02-17",
+     "1945-08-15",
+     "Truk was hit by the US carrier raid of 17 February 1944 and left without reinforcement afterwards [[ja:ペリリューの戦い]];[[bk:ness-1:418]]"
+    ]
+   ],
+   "summary": "Base force for the Caroline Islands, headquartered at Truk. It began with the 4th Defense Unit and a detachment at Ponape, and its guard units (41st to 44th, then 47th to 49th and 67th) grew until a second and third headquarters were needed on the atoll [[bk:ness-1:412]];[[bk:ness-1:418]]. After the American carrier attack of February 1944 the atoll received no more reinforcement, and the force sat out the war there. The Ponape page names no guard unit for the island; Ness lists the 42nd. [[ja:ポンペイ島]][[bk:ness-1:414]]",
+   "strength": "Guard units on the atoll in August 1945: the 41st, 43rd, 47th, 48th and 49th, with batteries of old 15 cm and 20 cm guns [[bk:ness-1:418]];[[bk:ness-1:419]]",
+   "commanders": [
+    [
+     "1941-08-11",
+     "Rear Admiral Moizumi Shinichi (茂泉慎一)",
+     ""
+    ],
+    [
+     "1942-06-15",
+     "Vice Admiral Takeda Moriji (武田盛治)",
+     ""
+    ],
+    [
+     "1943-07-15",
+     "Vice Admiral Wakabayashi Seisaku (若林清作)",
+     ""
+    ],
+    [
+     "1944-02-19",
+     "Rear Admiral Arima Kaoru (有馬馨)",
+     ""
+    ],
+    [
+     "1944-05-01",
+     "Commander of the 4th Fleet directly",
+     "to the end of the war"
+    ]
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:第四艦隊 (日本海軍)",
+    "ja:中部太平洋方面艦隊",
+    "bk:ness-1:412",
+    "bk:ness-1:418",
+    "bk:ness-1:419",
+    "ja:ポンペイ島",
+    "bk:rottman-usmc:568"
+   ],
+   "uncertain": [
+    "The Japanese list gives no start date for the 4th Base Force (II); November 1940 is from Ness, who says three base forces were formed in October-November 1940. [[bk:ness-1:412]];[[ja:海軍根拠地隊]]",
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]",
+    "Rottman's list of base forces in the Marine theatres gives the 4th Base Force at Truk. [[bk:rottman-usmc:568]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-bf5",
+   "name": "5th Base Force (Saipan)",
+   "ja": "第5根拠地隊",
+   "sh": "5BF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "4th Fleet",
+   "rows": [
+    [
+     "1940-11-15",
+     "Saipan",
+     145.75,
+     15.18,
+     "Formed with its headquarters on Saipan; guard detachments across the Marianas",
+     true
+    ],
+    [
+     "1942-04-10",
+     "Saipan",
+     145.75,
+     15.18,
+     "Becomes the 5th Special Base Force",
+     true
+    ],
+    [
+     "1944-03-01",
+     "Saipan",
+     145.75,
+     15.18,
+     "Reverts to the title 5th Base Force (II) under the Central Pacific Area Fleet",
+     true
+    ],
+    [
+     "1944-07-08",
+     "Saipan",
+     145.75,
+     15.18,
+     "Commander Tsujimura killed; force destroyed in the battle of Saipan",
+     true
+    ]
+   ],
+   "end": "1944-07",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "Base force for the Marianas, headquartered on Saipan. It was an ordinary base force until 10 April 1942, a special base force until 1 March 1944, and a base force again until the battle of Saipan, when the Japanese list says it was wiped out [[ja:海軍根拠地隊]]. Its guard units were the 54th on Guam, the 55th on Saipan and the 56th on Tinian [[bk:ness-1:416]]. In the final Saipan fighting its Karashima unit and the 55th Guard Unit were held back as a mobile reserve, then fought in Garapan [[ja:サイパンの戦い]]. Rottman gives the Saipan naval force as 6,160 men under the Central Pacific Area Fleet headquarters combined with the 5th Special Base Force headquarters, with the 41st and 55th Guard Forces, the Yokosuka 1st SNLF (parachute), and construction, stores, air depot and communications units [[bk:rottman-usmc:327]].",
+   "commanders": [
+    [
+     "1940-11-15",
+     "Rear Admiral Motoizumi Takeshi (元泉威)",
+     ""
+    ],
+    [
+     "1941-01-15",
+     "Rear Admiral Higuchi Shuichiro (樋口修一郎)",
+     ""
+    ],
+    [
+     "1941-04-10",
+     "Rear Admiral Moizumi Shinichi (茂泉慎一)",
+     ""
+    ],
+    [
+     "1941-08-11",
+     "Reserve Rear Admiral Kasuga Atsushi (春日篤)",
+     ""
+    ],
+    [
+     "1942-09-15",
+     "Rear Admiral Tomonari Saichiro (友成佐市郎)",
+     "5th Special Base Force"
+    ],
+    [
+     "1943-02-16",
+     "Rear Admiral Fukuzawa Tsunekichi (福沢常吉)",
+     ""
+    ],
+    [
+     "1943-10-01",
+     "Rear Admiral Tsujimura Takehisa (辻村武久)",
+     "killed 8 Jul 1944"
+    ]
+   ],
+   "with": [
+    "d43"
+   ],
+   "events": [
+    "marianas"
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:中部太平洋方面艦隊",
+    "ja:サイパンの戦い",
+    "bk:ness-1:412",
+    "bk:ness-1:416",
+    "bk:rottman-usmc:327",
+    "bk:rottman-usmc:568"
+   ],
+   "uncertain": [
+    "The Japanese list shows the 5th Special Base Force (1942-43) between two base forces of the same number; the exact dates of the changes in name are from that list only. [[ja:海軍根拠地隊]]",
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]",
+    "Rottman still calls it the 5th Special Base Force in June 1944; the Japanese list says it was a plain base force again from 1 March 1944. [[bk:rottman-usmc:327]];[[ja:海軍根拠地隊]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-guard42",
+   "name": "42nd Guard Unit (Ponape)",
+   "ja": "第42警備隊",
+   "sh": "42GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "4th Base Force",
+   "rows": [
+    [
+     "~1940-06",
+     "Ponape",
+     158.22,
+     6.96,
+     "The navy first posts a garrison on Ponape, a detachment of the 4th Defense Unit",
+     false
+    ],
+    [
+     "~1942-06",
+     "Ponape",
+     158.22,
+     6.96,
+     "A proper guard unit is posted after the start of the war",
+     false
+    ],
+    [
+     "1944-02-15",
+     "Ponape",
+     158.22,
+     6.96,
+     "American carrier raids start and go on to May; Kolonia is badly damaged",
+     false
+    ],
+    [
+     "~1944-06",
+     "Ponape",
+     158.22,
+     6.96,
+     "Shipping is cut once Truk has lost its function and the fighting moves to the Marianas and the Philippines; the island feeds itself on fish and sweet potatoes and is not heavily attacked again",
+     false
+    ],
+    [
+     "1945-09-11",
+     "Ponape",
+     158.22,
+     6.96,
+     "The garrison signs the surrender; 190 navy and 116 army men had died, and 1,810 navy and 5,175 army men remain",
+     false
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "surrendered",
+   "into": "",
+   "summary": "Ponape, the administrative dependency of Truk, was garrisoned by the navy from 1940, and a proper guard unit was posted in 1942; Ness gives the unit as the 42nd Guard Unit under the 4th Base Force. [[ja:ポンペイ島]][[bk:ness-1:414]][[bk:ness-1:418]] Army troops were added, including the 3rd South Seas Detachment (later the 52nd Independent Mixed Brigade). American raids began on 15 February 1944 and went on to May. [[ja:ポンペイ島]] From June the island was cut off but could feed itself and was calm until the surrender on 11 September 1945. [[ja:ポンペイ島]]",
+   "strength": "1,810 navy men and 5,175 army men at the surrender; 190 navy and 116 army dead during the war [[ja:ポンペイ島]]",
+   "commanders": [],
+   "with": [
+    "f-ssd3",
+    "f-imb52"
+   ],
+   "events": [],
+   "note": "The Ponape naval garrison.",
+   "src": [
+    "ja:ポンペイ島",
+    "bk:ness-1:414",
+    "bk:ness-1:418"
+   ],
+   "uncertain": [
+    "The Ponape page does not name the guard unit; the 42nd is from Ness's list of the 4th Base Force's units. The navy total of 1,810 may include men outside the guard unit. [[ja:ポンペイ島]];[[bk:ness-1:414]]",
+    "The 1940 and mid-1942 dates give only the year in the page; months are estimates. [[ja:ポンペイ島]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-guard54",
+   "name": "54th Guard Unit (Guam)",
+   "ja": "第54警備隊",
+   "sh": "54GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "4th Fleet",
+   "rows": [
+    [
+     "1941-12",
+     "Guam",
+     144.78,
+     13.45,
+     "Navy landing party takes Guam with the Army South Seas Detachment; Guam renamed Omiya Jima",
+     false
+    ],
+    [
+     "1941-12",
+     "Agana",
+     144.75,
+     13.47,
+     "54th Guard Unit formed from the landing force under the 5th Base Force; headquarters at Agana",
+     false
+    ],
+    [
+     "1944-07-21",
+     "Guam",
+     144.78,
+     13.45,
+     "American landing; the guard unit is part of the defence under the 31st Army",
+     false
+    ]
+   ],
+   "end": "1944-08",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "Formed in December 1941 for Guam, under the 5th Base Force, out of the naval landing party that had helped take the island. Its first commander was Commander Hayashi Hiroshi (林弘), with headquarters at Agana. From early 1944 the Army 29th Division and other army units took over the main defence, and the naval units other than the landing troops were kept as a reserve [[ja:グアムの戦い (1944年)]];[[bk:ness-1:413]]. The Americans landed on 21 July and the island fell on 10 August 1944. Rottman says the first landing on Guam on 10 December 1941 was by the 370-man 5th Company of the Maizuru 2nd SNLF from Saipan at Dungcas Beach, with the Army's South Seas Detachment; Japanese losses in the landing were one dead and six wounded. In 1944 he counts about 4,600 naval land-force troops on Guam: the 54th Guard Force, the 60th Anti-aircraft Defence Unit, the 217th and 218th Construction Battalions and marooned sailors, with 3,000 air-service men of the 263rd, 521st and 755th Air Units [[bk:rottman-usmc:266]];[[bk:rottman-usmc:342]].",
+   "commanders": [
+    [
+     "1941-12",
+     "Commander Hayashi Hiroshi (林弘)",
+     "first commander, who had led the naval landing party"
+    ]
+   ],
+   "with": [
+    "d29",
+    "x-imb48"
+   ],
+   "events": [
+    "marianas"
+   ],
+   "src": [
+    "ja:グアムの戦い (1944年)",
+    "ja:中部太平洋方面艦隊",
+    "bk:ness-1:413",
+    "bk:ness-1:416",
+    "bk:rottman-usmc:266",
+    "bk:rottman-usmc:342"
+   ],
+   "uncertain": [
+    "Ness lists the 54th as active from December 1941 to October 1944, which is the paper date, not the date of its destruction. [[bk:ness-1:416]]",
+    "The Guam page names the first commander but not later ones. [[ja:グアムの戦い (1944年)]]",
+    "Rottman says the Maizuru 2nd SNLF's 5th Company took Guam in December 1941; this entry's earlier text says the 54th was formed from the naval landing party, and the Japanese page does not name the company. [[bk:rottman-usmc:266]];[[ja:グアムの戦い (1944年)]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-guard55",
+   "name": "55th Guard Unit (Saipan)",
+   "ja": "第55警備隊",
+   "sh": "55GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "Central Pacific Area Fleet",
+   "rows": [
+    [
+     "1944-03",
+     "Saipan",
+     145.75,
+     15.18,
+     "Raised under the 5th Base Force",
+     true
+    ],
+    [
+     "1944-07-02",
+     "Garapan",
+     145.7,
+     15.21,
+     "Defends Garapan town; strength down to a quarter",
+     false
+    ],
+    [
+     "1944-07-08",
+     "Saipan",
+     145.75,
+     15.18,
+     "Destroyed with the island's defenders",
+     true
+    ]
+   ],
+   "end": "1944-07",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "The main naval infantry unit on Saipan, under Captain Takashima Mitsuji (高島三治). Before the landing it was moved back from the coast as a counter-attack force. Along with the survivors of the Karashima unit it held the town of Garapan, and by the night of 2 July its strength was down to a quarter [[ja:サイパンの戦い]];[[ja:中部太平洋方面艦隊]]. The Central Pacific Area Fleet headquarters, under Vice Admiral Nagumo, was also on the island and was destroyed there. Rottman lists the 55th and a 41st Guard Force together in the 6,160-man naval land force on Saipan [[bk:rottman-usmc:327]].",
+   "commanders": [
+    [
+     "1944-03",
+     "Captain Takashima Mitsuji (高島三治)",
+     "named in the Saipan order of battle"
+    ]
+   ],
+   "with": [
+    "d43"
+   ],
+   "events": [
+    "marianas"
+   ],
+   "src": [
+    "ja:サイパンの戦い",
+    "ja:中部太平洋方面艦隊",
+    "bk:ness-1:416",
+    "bk:rottman-usmc:327"
+   ],
+   "uncertain": [
+    "Ness gives the 55th as active March to December 1944; the Garapan fighting ended in July. [[bk:ness-1:416]];[[ja:サイパンの戦い]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-guard56",
+   "name": "56th Guard Unit (Tinian)",
+   "ja": "第56警備隊",
+   "sh": "56GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "Central Pacific Area Fleet",
+   "rows": [
+    [
+     "1944-03",
+     "Tinian",
+     145.63,
+     15,
+     "Raised under the 5th Base Force as the naval garrison of Tinian",
+     true
+    ],
+    [
+     "1944-07-24",
+     "Tinian",
+     145.63,
+     15,
+     "Pepenogol and Nihon-yashi batteries (150 mm) hit the battleship Colorado 22 times",
+     false
+    ],
+    [
+     "1944-08-02",
+     "Tinian",
+     145.63,
+     15,
+     "Garrison overrun",
+     false
+    ]
+   ],
+   "end": "1944-08",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "The naval garrison of Tinian, about 950 men under Captain Oie Goichi (大家吾一), beside the Army's 50th Infantry (29th Division) and the air units. Its coastal batteries hit the battleship Colorado on 24 July 1944. Its men on the shore were nearly wiped out at the Chulu beach landing [[ja:テニアンの戦い]];[[bk:ness-1:416]]. Rottman counts 4,110 IJN land-force troops on Tinian: the 56th Guard Force with the 82nd and 83rd Anti-aircraft Defence Units, a detachment of the 5th Special Base Force, the 233rd Construction Unit and a coastal security force with patrol boats, besides air-service men of the 1st Air Fleet and 23rd Air Group; the Army had about 5,052 men there [[bk:rottman-usmc:333]];[[bk:rottman-usmc:334]].",
+   "strength": "about 950 men in the Tinian order of battle [[ja:テニアンの戦い]]",
+   "commanders": [
+    [
+     "1944-03",
+     "Captain Oie Goichi (大家吾一)",
+     ""
+    ]
+   ],
+   "with": [
+    "d29"
+   ],
+   "events": [
+    "marianas"
+   ],
+   "src": [
+    "ja:テニアンの戦い",
+    "ja:海軍陸戦隊",
+    "bk:ness-1:416",
+    "bk:rottman-usmc:333",
+    "bk:rottman-usmc:334"
+   ],
+   "uncertain": [
+    "Strength: about 950 for the guard unit itself in the Japanese battle page; Rottman's 4,110 is the whole naval land force on the island. [[ja:テニアンの戦い]];[[bk:rottman-usmc:334]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-bf6",
+   "name": "6th Base Force (Kwajalein)",
+   "ja": "第6根拠地隊",
+   "sh": "6BF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "4th Fleet",
+   "rows": [
+    [
+     "1941-01-15",
+     "Kwajalein",
+     167.6,
+     9,
+     "Activated; commands the Marshalls from Kwajalein",
+     false
+    ],
+    [
+     "1942-04-10",
+     "Kwajalein",
+     167.6,
+     9,
+     "Marshall guard units renumbered 61st to 65th under it",
+     false
+    ],
+    [
+     "1944-01-31",
+     "Kwajalein",
+     167.6,
+     9,
+     "American landings on the atoll begin",
+     false
+    ],
+    [
+     "1944-02-06",
+     "Kwajalein",
+     167.6,
+     9,
+     "Commander Akiyama killed; the base force is wiped out",
+     false
+    ]
+   ],
+   "end": "1944-02",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "Base force for the Marshall Islands, activated in January 1941 with its headquarters on Kwajalein. It took over the existing 6th Defense Unit and in 1941 armed Jaluit, Maloelap and Wotje from it [[bk:ness-1:412]];[[bk:ness-1:413]]. After April 1942 its guard units were the 61st at Kwajalein, 62nd at Jaluit, 63rd at Maloelap and 64th at Wotje, with later 65th and 66th numbers in the series [[bk:ness-1:415]];[[bk:ness-1:416]]. Kwajalein and Roi-Namur were taken in February 1944, and the force was wiped out there. The outer atolls were bypassed. The 66th Guard Unit, raised on 15 June 1943 for Mili, was put under it. [[ja:ミリ環礁]] Rottman has the Marshalls Area Defence Force at Kwajalein over the 61st Guard Force's Roi-Namur detachment [[bk:rottman-usmc:315]].",
+   "strength": "Kwajalein island in early 1944: about 1,500 of the 61st Guard Unit and about 670 of the Army 1st Amphibious Brigade, among some 7,000 people on the atoll, most of them air ground crew and labour [[ja:クェゼリンの戦い]]",
+   "commanders": [
+    [
+     "1941-01-15",
+     "Rear Admiral Yashiro Yukichi (八代祐吉)",
+     "killed 1 Feb 1942 per the list"
+    ],
+    [
+     "1942-02-05",
+     "Rear Admiral Abe Koso (阿部孝壮)",
+     ""
+    ],
+    [
+     "1943-11-29",
+     "Rear Admiral Akiyama Monzo (秋山門造)",
+     "killed 6 Feb 1944"
+    ]
+   ],
+   "with": [
+    "x-amph1"
+   ],
+   "events": [
+    "marshalls"
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:クェゼリンの戦い",
+    "ja:第四艦隊 (日本海軍)",
+    "bk:ness-1:412",
+    "bk:ness-1:413",
+    "bk:ness-1:415",
+    "ja:ミリ環礁",
+    "bk:rottman-usmc:315",
+    "bk:rottman-usmc:568"
+   ],
+   "uncertain": [
+    "Place of the headquarters: the Japanese base-force list says Roi-Namur, while the battle page, the 4th Fleet page and Ness say Kwajalein island. Kwajalein is used. [[ja:海軍根拠地隊]];[[ja:クェゼリンの戦い]];[[bk:ness-1:412]]",
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-guard61",
+   "name": "61st Guard Unit (Kwajalein and Roi-Namur)",
+   "ja": "第61警備隊",
+   "sh": "61GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "6th Base Force",
+   "rows": [
+    [
+     "1942-04-10",
+     "Kwajalein",
+     167.6,
+     9,
+     "Formed from the 6th Defense Unit",
+     false
+    ],
+    [
+     "1944-02-01",
+     "Roi-Namur",
+     167.47,
+     9.4,
+     "Detachment of about 400 men with the 24th Air Flotilla; island taken 2-3 Feb",
+     false
+    ],
+    [
+     "1944-02-06",
+     "Kwajalein",
+     167.6,
+     9,
+     "Main body, under Captain Yamagata, destroyed",
+     false
+    ]
+   ],
+   "end": "1944-02",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "The naval garrison of Kwajalein atoll. Commanded by Captain Yamagata Seiji (山形政二), with about 1,500 men on Kwajalein island itself, with a detachment of about 400 on Roi-Namur where Rear Admiral Yamada of the 24th Air Flotilla commanded all troops. Roi and Namur fell on 2-3 February 1944 and the rest of the atoll within days [[ja:クェゼリンの戦い]]. A small detachment of 49 men was also at Eniwetok [[ja:エニウェトクの戦い]]. Rottman's count for Roi-Namur is the 61st Guard Force's dispatched force of 345 men, the 24th Air Flotilla with the 275th, 281st and 753rd Air Units (2,150 grounded pilots and service men), a 357-man detachment of the 4th Fleet Construction Department and about 700 marooned sailors, all under the 6th Base Force; the Marines counted 3,472 dead and took 91 prisoners [[bk:rottman-usmc:315]].",
+   "strength": "about 1,500 on Kwajalein island and about 400 on Roi-Namur [[ja:クェゼリンの戦い]]",
+   "commanders": [
+    [
+     "1942-04-10",
+     "Captain Yamagata Seiji (山形政二)",
+     "commander in early 1944"
+    ]
+   ],
+   "with": [
+    "x-amph1"
+   ],
+   "events": [
+    "marshalls"
+   ],
+   "src": [
+    "ja:クェゼリンの戦い",
+    "ja:エニウェトクの戦い",
+    "ja:海軍根拠地隊",
+    "bk:ness-1:415",
+    "bk:rottman-usmc:315"
+   ],
+   "uncertain": [
+    "Roi-Namur: a detachment of about 400 in the Japanese battle page against 345 in Rottman. [[ja:クェゼリンの戦い]];[[bk:rottman-usmc:315]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-guard62",
+   "name": "62nd Guard Unit (Jaluit)",
+   "ja": "第62警備隊",
+   "sh": "62GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "6th Base Force",
+   "rows": [
+    [
+     "1941-12",
+     "Jaluit",
+     169.5,
+     5.9,
+     "Raised as the 51st Guard Unit from the 6th Defense Unit's gun units, with 12.7 cm dual-purpose guns",
+     false
+    ],
+    [
+     "1942-04-10",
+     "Jaluit",
+     169.5,
+     5.9,
+     "Renumbered 62nd Guard Unit under the 6th Base Force",
+     false
+    ],
+    [
+     "1942-08-28",
+     "Mili",
+     171.92,
+     6.13,
+     "A detachment arrives on the Ikuta Maru to push on the airfield; from 3 November a 600-man detachment under Lieutenant Tomita Yoshiharu garrisons Mili",
+     false
+    ],
+    [
+     "1944-02",
+     "Jaluit",
+     169.5,
+     5.9,
+     "Bypassed after Kwajalein and Eniwetok fall; bombed regularly",
+     false
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "surrendered",
+   "into": "",
+   "weak": [
+    [
+     "1944-02",
+     "1945-08",
+     "Cut off after the Americans passed it by; the bypassed atolls were bombed as training targets [[ja:エニウェトクの戦い]];[[ja:クェゼリンの戦い]]"
+    ]
+   ],
+   "summary": "One of the guard units that held the outer Marshall atolls. It was raised in December 1941 from the 6th Defense Unit's gun units, which took the 12.7 cm dual-purpose guns shipped in November, and was given its 60-series number in April 1942 [[bk:ness-1:413]];[[bk:ness-1:414]];[[bk:ness-1:415]]. The 61st to 64th Guard Units started with 557 men each [[bk:ness-1:417]]. After the fall of Kwajalein and Eniwetok in February 1944 the atoll was left alone and bombed until the end of the war [[ja:エニウェトクの戦い]]. Its Mili detachment landed on 28 August 1942 after the Makin raid, and from 3 November about 600 men drawn from two companies of the Shanghai SNLF and a company of the Yokosuka 4th SNLF took over the atoll from the Yokosuka 3rd. [[ja:ミリ環礁]][[ja:日本海軍空挺部隊]] The Mili garrison was rebuilt as the 66th Guard Unit in June 1943. [[ja:ミリ環礁]]",
+   "strength": "557 men at the start, rising a little in 1942-43 [[bk:ness-1:417]]",
+   "events": [
+    "marshalls"
+   ],
+   "src": [
+    "ja:エニウェトクの戦い",
+    "ja:クェゼリンの戦い",
+    "bk:ness-1:413",
+    "bk:ness-1:415",
+    "bk:ness-1:417",
+    "ja:ミリ環礁",
+    "ja:日本海軍空挺部隊"
+   ],
+   "uncertain": [
+    "The island pairing (62nd Jaluit, 63rd Maloelap, 64th Wotje) is read from the order of the places in Ness's table of 6th Base Force units, whose columns are separated in our text. [[bk:ness-1:415]]",
+    "Ness gives the 62nd-64th as active to September 1945, the official date, not necessarily the surrender date on the atolls. [[bk:ness-1:416]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-guard63",
+   "name": "63rd Guard Unit (Maloelap)",
+   "ja": "第63警備隊",
+   "sh": "63GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "6th Base Force",
+   "rows": [
+    [
+     "1941-12",
+     "Maloelap",
+     171.23,
+     8.72,
+     "Raised as the 52nd Guard Unit from the 6th Defense Unit's gun units, with 12.7 cm dual-purpose guns",
+     false
+    ],
+    [
+     "1942-04-10",
+     "Maloelap",
+     171.23,
+     8.72,
+     "Renumbered 63rd Guard Unit under the 6th Base Force",
+     false
+    ],
+    [
+     "1944-02",
+     "Maloelap",
+     171.23,
+     8.72,
+     "Bypassed after Kwajalein and Eniwetok fall; bombed regularly",
+     false
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "surrendered",
+   "into": "",
+   "weak": [
+    [
+     "1944-02",
+     "1945-08",
+     "Cut off after the Americans passed it by; the bypassed atolls were bombed as training targets [[ja:エニウェトクの戦い]];[[ja:クェゼリンの戦い]]"
+    ]
+   ],
+   "summary": "One of the guard units that held the outer Marshall atolls. It was raised in December 1941 from the 6th Defense Unit's gun units, which took the 12.7 cm dual-purpose guns shipped in November, and was given its 60-series number in April 1942 [[bk:ness-1:413]];[[bk:ness-1:414]];[[bk:ness-1:415]]. The 61st to 64th Guard Units started with 557 men each [[bk:ness-1:417]]. After the fall of Kwajalein and Eniwetok in February 1944 the atoll was left alone and bombed until the end of the war [[ja:エニウェトクの戦い]].",
+   "strength": "557 men at the start, rising a little in 1942-43 [[bk:ness-1:417]]",
+   "events": [
+    "marshalls"
+   ],
+   "src": [
+    "ja:エニウェトクの戦い",
+    "ja:クェゼリンの戦い",
+    "bk:ness-1:413",
+    "bk:ness-1:415",
+    "bk:ness-1:417"
+   ],
+   "uncertain": [
+    "The island pairing (62nd Jaluit, 63rd Maloelap, 64th Wotje) is read from the order of the places in Ness's table of 6th Base Force units, whose columns are separated in our text. [[bk:ness-1:415]]",
+    "Ness gives the 62nd-64th as active to September 1945, the official date, not necessarily the surrender date on the atolls. [[bk:ness-1:416]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-guard64",
+   "name": "64th Guard Unit (Wotje)",
+   "ja": "第64警備隊",
+   "sh": "64GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "6th Base Force",
+   "rows": [
+    [
+     "1941-12",
+     "Wotje",
+     170,
+     9.46,
+     "Raised as the 53rd Guard Unit from the 6th Defense Unit's gun units, with 12.7 cm dual-purpose guns",
+     false
+    ],
+    [
+     "1942-04-10",
+     "Wotje",
+     170,
+     9.46,
+     "Renumbered 64th Guard Unit under the 6th Base Force",
+     false
+    ],
+    [
+     "1944-02",
+     "Wotje",
+     170,
+     9.46,
+     "Bypassed after Kwajalein and Eniwetok fall; bombed regularly",
+     false
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "surrendered",
+   "into": "",
+   "weak": [
+    [
+     "1944-02",
+     "1945-08",
+     "Cut off after the Americans passed it by; the bypassed atolls were bombed as training targets [[ja:エニウェトクの戦い]];[[ja:クェゼリンの戦い]]"
+    ]
+   ],
+   "summary": "One of the guard units that held the outer Marshall atolls. It was raised in December 1941 from the 6th Defense Unit's gun units, which took the 12.7 cm dual-purpose guns shipped in November, and was given its 60-series number in April 1942 [[bk:ness-1:413]];[[bk:ness-1:414]];[[bk:ness-1:415]]. The 61st to 64th Guard Units started with 557 men each [[bk:ness-1:417]]. After the fall of Kwajalein and Eniwetok in February 1944 the atoll was left alone and bombed until the end of the war [[ja:エニウェトクの戦い]].",
+   "strength": "557 men at the start, rising a little in 1942-43 [[bk:ness-1:417]]",
+   "events": [
+    "marshalls"
+   ],
+   "src": [
+    "ja:エニウェトクの戦い",
+    "ja:クェゼリンの戦い",
+    "bk:ness-1:413",
+    "bk:ness-1:415",
+    "bk:ness-1:417"
+   ],
+   "uncertain": [
+    "The island pairing (62nd Jaluit, 63rd Maloelap, 64th Wotje) is read from the order of the places in Ness's table of 6th Base Force units, whose columns are separated in our text. [[bk:ness-1:415]]",
+    "Ness gives the 62nd-64th as active to September 1945, the official date, not necessarily the surrender date on the atolls. [[bk:ness-1:416]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-guard66",
+   "name": "66th Guard Unit (Mili)",
+   "ja": "第66警備隊",
+   "sh": "66GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "6th Base Force",
+   "rows": [
+    [
+     "1942-08-28",
+     "Mili",
+     171.92,
+     6.13,
+     "A 62nd Guard Unit detachment arrives on the Ikuta Maru to speed up the airfield after the Makin raid",
+     false
+    ],
+    [
+     "1942-11-03",
+     "Mili",
+     171.92,
+     6.13,
+     "A 600-man 62nd Guard detachment under Lieutenant Tomita Yoshiharu (two Shanghai SNLF companies and one Yokosuka 4th SNLF company) relieves the Yokosuka 3rd SNLF",
+     false
+    ],
+    [
+     "1943-03-13",
+     "Mili",
+     171.92,
+     6.13,
+     "One more naval landing company arrives",
+     false
+    ],
+    [
+     "1943-07-20",
+     "Mili",
+     171.92,
+     6.13,
+     "The newly raised 66th Guard Unit under Captain Shiga Masanari (authorised 1,417 men) arrives; the garrison is then about 1,200",
+     false
+    ],
+    [
+     "1943-09-20",
+     "Mili",
+     171.92,
+     6.13,
+     "The Army's 122nd Infantry 1st Battalion arrives and comes under the 66th's commander",
+     false
+    ],
+    [
+     "1943-12",
+     "Mili",
+     171.92,
+     6.13,
+     "With the Army's Detachment A and the 1st South Seas Detachment in, about 2,900 navy and 2,500 army men, about 5,500 in all",
+     false
+    ],
+    [
+     "1944-02",
+     "Mili",
+     171.92,
+     6.13,
+     "The Americans pass Mili by; Truk is raided on 17-18 February and the atoll is cut off",
+     false
+    ],
+    [
+     "1945-08-21",
+     "Mili",
+     171.92,
+     6.13,
+     "Surrenders; the hospital ship Hikawa Maru takes the men home from 29 September",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": "",
+   "weak": [
+    [
+     "1944-02",
+     "1945-08",
+     "Bypassed and cut off; supplies and communications were very hard to keep up, many men were malnourished and many starved, and the carrier pilots of the US task forces used the atoll for practice attacks [[ja:ミリ環礁]]"
+    ]
+   ],
+   "summary": "Mili (Mille) in the Marshalls was held by a succession of navy units. A 62nd Guard Unit detachment arrived on 28 August 1942 after the Makin raid, and the Yokosuka 3rd SNLF garrisoned the atoll from 2 September to 7 November 1942 until a 600-man 62nd Guard detachment took over. [[ja:ミリ環礁]][[ja:日本海軍空挺部隊]] The 66th Guard Unit was raised on 15 June 1943 under Captain Shiga Masanari, placed under the 6th Base Force, and reached Mili on 20 July, when the garrison was about 1,200. [[ja:ミリ環礁]] Army battalions of the 122nd and 107th Infantry joined it in the second half of 1943, making about 5,500 men. [[ja:ミリ環礁]] The Americans bypassed the atoll in 1944, and the garrison starved until it surrendered on 21 August 1945. [[ja:ミリ環礁]]",
+   "strength": "1,417 men authorised for the 66th; about 1,200 on Mili in July 1943; about 2,900 navy and 2,500 army in December 1943; at most 5,756 on the atoll; 5,328 on 15 January 1944 (1,128 navy) [[ja:ミリ環礁]]",
+   "commanders": [
+    [
+     "1942-11-03",
+     "Lieutenant Tomita Yoshiharu (富田良治)",
+     "62nd Guard Unit's Mili detachment; stayed on as a unit head in the 66th"
+    ],
+    [
+     "1943-06-15",
+     "Captain Shiga Masanari (志賀正成)",
+     "66th Guard Unit, also senior officer on Mili"
+    ]
+   ],
+   "with": [
+    "f-ssd1"
+   ],
+   "events": [],
+   "note": "Mili, the easternmost Japanese post, starved from 1944.",
+   "src": [
+    "ja:ミリ環礁",
+    "ja:日本海軍空挺部隊"
+   ],
+   "uncertain": [
+    "Losses and survivors: about 900 killed in action, 1,000 dead of illness and about 2,240 survivors in one record, while the Hikawa Maru is said to have taken 2,590 men home on 29 September 1945. [[ja:ミリ環礁]]",
+    "The 15 January 1944 total of 5,328 does not equal its parts (1,128 navy and about 2,500 army). [[ja:ミリ環礁]]",
+    "The Mili page says 'two companies' of the Shanghai SNLF in one place and an unclear 'ni-ko' company in another; two is used, following the paratroop page. [[ja:ミリ環礁]];[[ja:日本海軍空挺部隊]]",
+    "The Yokosuka 3rd SNLF is given as about 500 men on arrival at Mili and as 700 men dropped at Koepang. [[ja:ミリ環礁]];[[ja:日本海軍空挺部隊]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-guard65",
+   "name": "65th Guard Unit (Wake)",
+   "ja": "第65警備隊",
+   "sh": "65GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "4th Fleet",
+   "rows": [
+    [
+     "1941-12-23",
+     "Wake",
+     166.63,
+     19.29,
+     "Navy landing force (Maizuru 2nd SNLF and a 6th Base Force company) takes Wake after a failed landing on 11 December; about 144 Japanese casualties; the US garrison surrenders",
+     false
+    ],
+    [
+     "1942-01-12",
+     "Wake",
+     166.63,
+     19.29,
+     "A battalion of about 500 men from the Shanghai SNLF arrives with supplies on the Nita Maru and becomes the 65th Guard Unit",
+     false
+    ],
+    [
+     "~1942-10-03",
+     "Wake",
+     166.63,
+     19.29,
+     "Army 2nd Battalion, 170th Infantry arrives under the guard unit",
+     false
+    ],
+    [
+     "1942-12-10",
+     "Wake",
+     166.63,
+     19.29,
+     "Captain Sakaibara Shigematsu (酒井原繁松) takes command",
+     false
+    ],
+    [
+     "1943-10-07",
+     "Wake",
+     166.63,
+     19.29,
+     "US carrier raids of 6-7 October burn most of the food stocks",
+     false
+    ],
+    [
+     "1944-05",
+     "Wake",
+     166.63,
+     19.29,
+     "Supply from the Marshalls has ended and food rationing begins",
+     false
+    ],
+    [
+     "1945-09-04",
+     "Wake",
+     166.63,
+     19.29,
+     "Surrender signed aboard USS Levy",
+     false
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "surrendered",
+   "into": "",
+   "weak": [
+    [
+     "1943-10-07",
+     "1945-09-04",
+     "Most food stocks burned in the carrier raids of 6-7 October 1943; 1,340 men later died of malnutrition [[ja:ウェーク島の戦い]]"
+    ]
+   ],
+   "summary": "The garrison of Wake Island from January 1942 to the end of the war. A battalion drawn from the Shanghai Special Naval Landing Force relieved the assault troops and became the 65th Guard Unit; an Army battalion of the 170th Infantry came under it on 3 October (1942 by the order of the page), and Captain Sakaibara took command in December 1942 [[ja:ウェーク島の戦い]];[[bk:ness-1:413]]. In 1944 army and navy troops numbered nearly 4,000. By the end of the war 1,340 had died of starvation and disease and 291 in action. Sakaibara was tried on Guam for the killing of 98 American prisoners in October 1943 and was executed in 1947 [[ja:ウェーク島の戦い]].",
+   "strength": "nearly 4,000 army and navy in April-May 1944; 897 navy and 1,093 army men were repatriated in 1945 [[ja:ウェーク島の戦い]]",
+   "commanders": [
+    [
+     "1942-01-12",
+     "Commander not named",
+     "the Shanghai battalion was the first garrison"
+    ],
+    [
+     "1942-12-10",
+     "Captain Sakaibara Shigematsu (酒井原繁松)",
+     "to the surrender; later tried and executed"
+    ]
+   ],
+   "with": [
+    "f-ssgu3",
+    "f-imr13"
+   ],
+   "src": [
+    "ja:ウェーク島の戦い",
+    "bk:ness-1:413",
+    "bk:ness-1:415",
+    "bk:rottman-conquest:86",
+    "en:Battle of Wake Island",
+    "bk:rottman-usmc:267",
+    "bk:rottman-usmc:268",
+    "bk:rottman-usmc:381",
+    "bk:morton-strategy:133"
+   ],
+   "uncertain": [
+    "The strength of the assault force differs: the Japanese battle page gives one Maizuru 2nd SNLF company (350) and one 6th Base Force company (310) [[ja:ウェーク島の戦い]], while Rottman gives 1,000 Maizuru 2nd SNLF men landed from Kwajalein on 23 December [[bk:rottman-conquest:86]].",
+    "The year of the Army battalion's arrival on 3 October is not printed beside the date; 1942 is read from the order of the paragraphs. [[ja:ウェーク島の戦い]]",
+    "Deaths: about 75% of the Japanese garrison died, in the English page; 1,340 deaths from hunger and disease and 291 in action out of nearly 4,000 army and navy men (about 41%), in the Japanese page. [[en:Battle of Wake Island]];[[ja:ウェーク島の戦い]]",
+    "The Shanghai SNLF battalion that reinforced Wake was about 500 men in the English page; the Japanese pages do not give a figure. [[en:Battle of Wake Island]]",
+    "Rottman gives the assault as about 450 men on 11 December and some 1,000 of the Maizuru 2nd SNLF on 23 December, with about 280 Japanese dead and 333 wounded on Wake and total naval losses of 820 killed and 1,153 wounded for the operation; the Japanese page gives about 144 casualties. Rottman also dates the surrender to the Marines 4 September 1945 and the murder of 98 forced laborers 7 October 1943, as above. [[bk:rottman-usmc:267]];[[bk:rottman-usmc:268]];[[bk:rottman-usmc:381]]",
+    "Morton dates the first Wake landing attempt to the morning of 10 December 1941 and puts it at about 500 special naval landing troops; Rottman has 11 December and about 450 men, and says the second force was 1,000 men with the Maizuru 2nd SNLF. [[bk:morton-strategy:133]];[[bk:rottman-usmc:267]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-guard68",
+   "name": "68th Guard Unit (Eniwetok)",
+   "ja": "第68警備隊",
+   "sh": "68GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "6th Base Force",
+   "rows": [
+    [
+     "1943-12",
+     "Eniwetok",
+     162.3,
+     11.4,
+     "Formed on Eniwetok atoll",
+     false
+    ],
+    [
+     "1944-02-17",
+     "Eniwetok",
+     162.3,
+     11.4,
+     "American landing; Engebi, Eniwetok and Parry islands taken in the following days",
+     false
+    ]
+   ],
+   "end": "1944-02",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "Formed in December 1943 and destroyed two months later on Eniwetok [[bk:ness-1:418]]. The Japanese battle page lists only a 49-man detachment of the 61st Guard Unit (44 on Engebi, 5 on Eniwetok) as the naval garrison, beside the Army's 1st Amphibious Brigade main body of 2,763 men and a 150-man air group detachment [[ja:エニウェトクの戦い]].",
+   "strength": "49 naval guards in the Japanese order of battle for the 17 Feb 1944 landing [[ja:エニウェトクの戦い]]",
+   "with": [
+    "x-amph1"
+   ],
+   "events": [
+    "marshalls"
+   ],
+   "src": [
+    "ja:エニウェトクの戦い",
+    "bk:ness-1:416",
+    "bk:ness-1:418",
+    "bk:rottman-usmc:318"
+   ],
+   "uncertain": [
+    "Ness records a 68th Guard Unit on Eniwetok [[bk:ness-1:418]]; the Japanese order of battle names only a 61st Guard Unit detachment of 49 men [[ja:エニウェトクの戦い]]. The 68th may have been the detachment's formal name or a unit mostly on paper.",
+    "Rottman says 59 men of a detachment of the 61st Guard Force manned the coast guns at Eniwetok, beside the Army's 1st Amphibious Brigade of 2,586 men (five of nine rifle companies present, 1,276 on Parry Island) and about 850 non-combatants; the Japanese battle page says 49 men. [[bk:rottman-usmc:318]];[[ja:エニウェトクの戦い]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-yokosuka6",
+   "name": "Yokosuka 6th SNLF",
+   "ja": "横須賀鎮守府第6特別陸戦隊",
+   "sh": "Y6SNLF",
+   "kind": "navy",
+   "nk": "snlf",
+   "army": "4th Fleet",
+   "rows": [
+    [
+     "1942-09",
+     "Jaluit",
+     169.5,
+     5.9,
+     "Sent to the Gilberts after the US raid on Makin in August; stops at Jaluit",
+     false
+    ],
+    [
+     "1942-09-15",
+     "Tarawa",
+     173,
+     1.4,
+     "Main body garrisons Tarawa (15 September in Morton); one reinforced rifle company (365 men) goes to Makin",
+     false
+    ],
+    [
+     "1943-02-15",
+     "Tarawa",
+     173,
+     1.4,
+     "Redesignated the 3rd Special Base Force",
+     false
+    ]
+   ],
+   "end": "1943-02",
+   "fate": "merged",
+   "into": "n-sbf3",
+   "summary": "Raised on 15 August 1942 on the 1939 pattern, with a field anti-aircraft company and two light tanks, and sent to the Gilberts at once after the American submarine raid on Makin of 17 August. A rifle company (365 men) with the anti-tank platoon and tank section went to Makin and the rest to Tarawa. A coast-artillery battalion, an anti-aircraft battalion and a small sea unit were added, and on 15 February 1943 it was redesignated the 3rd Special Base Force [[bk:ness-1:399]];[[bk:ness-1:400]];[[bk:ness-1:415]]. Rottman prints the Tarawa base force as the 3rd Special Base Force, formerly the Yokosuka 6th SNLF, at 1,122 men [[bk:rottman-usmc:305]]. Morton says the Japanese took over Apamama in the first week of September 1942 and landed in force on Tarawa in mid-month, the unit occupying Tarawa on 15 September being the Yokosuka 6th SNLF, which had come directly from Japan with about 1,500 officers and men; before that Makin had only a detachment of under fifty men under a warrant officer [[bk:morton-strategy:445]]. He also says the Japanese had occupied Makin and Tarawa without resistance on 10 December 1941 [[bk:morton-strategy:133]].",
+   "strength": "Makin company of 365 men; main body reinforced to about 902 men by early 1943, later 1,122 [[bk:ness-1:415]];[[bk:ness-1:417]]",
+   "src": [
+    "bk:ness-1:399",
+    "bk:ness-1:400",
+    "bk:ness-1:415",
+    "ja:マキンの戦い",
+    "ja:海軍根拠地隊",
+    "bk:rottman-usmc:305",
+    "bk:hayashi-kogun:205",
+    "bk:morton-strategy:445",
+    "bk:morton-strategy:133"
+   ],
+   "uncertain": [
+    "Ness has the force go to Jaluit in September 1942 first [[bk:ness-1:415]] but says on another page that it was 'immediately dispatched to the Gilberts' [[bk:ness-1:400]]; the Tarawa date is therefore approximate.",
+    "Kogun, quoting Morison, says the 3rd Special Base Force had been on Tarawa 'since March 1943', while Ness has the Yokosuka 6th there from late 1942 and renamed on 15 February 1943. [[bk:hayashi-kogun:205]];[[bk:ness-1:415]]",
+    "Arrival on Tarawa: 15 September 1942 in Morton (about 1,500 men, direct from Japan) against about October 1942 in the earlier reading of this entry, which followed a stop at Jaluit in Ness; strength 1,500 in Morton, 1,122 for the later base force in Rottman. [[bk:morton-strategy:445]];[[bk:ness-1:415]];[[bk:rottman-usmc:305]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-sasebo7",
+   "name": "Sasebo 7th SNLF",
+   "ja": "佐世保鎮守府第7特別陸戦隊",
+   "sh": "S7SNLF",
+   "kind": "navy",
+   "nk": "snlf",
+   "army": "4th Fleet",
+   "rows": [
+    [
+     "1943-02",
+     "Sasebo",
+     129.72,
+     33.16,
+     "Raised on the 1939 pattern, 1,660 men, with a small tank unit",
+     true
+    ],
+    [
+     "1943-03",
+     "Tarawa",
+     173,
+     1.4,
+     "Arrives on Tarawa and becomes the combat core of the 3rd Special Base Force",
+     false
+    ],
+    [
+     "1943-11-20",
+     "Tarawa",
+     173,
+     1.4,
+     "US 2nd Marine Division lands; the SNLF holds the beaches",
+     false
+    ],
+    [
+     "1943-11-23",
+     "Tarawa",
+     173,
+     1.4,
+     "Organised resistance ends; almost all killed",
+     false
+    ]
+   ],
+   "end": "1943-11",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "Raised in February 1943 and sent to Tarawa, where it formed the main infantry force of the 3rd Special Base Force under Commander Sugai Takeo (菅井武雄). Its second company, under Lieutenant Taniguchi Tameyoshi (谷口為吉), held the westernmost landing beach with three light tanks and heavy anti-aircraft guns. It was destroyed in the fighting of 20-23 November 1943 [[ja:タラワの戦い]];[[bk:ness-1:402]]. Rottman lists it at 1,497 men and Kogun, quoting Morison, calls it the best unit on Tarawa, under 'Commander Takeo Sugai' (Sugai Takeo with the family name last) [[bk:rottman-usmc:305]];[[bk:hayashi-kogun:205]].",
+   "strength": "1,520 to 1,669 men depending on the source [[ja:タラワの戦い]]",
+   "commanders": [
+    [
+     "1943-02",
+     "Commander Sugai Takeo (菅井武雄)",
+     ""
+    ]
+   ],
+   "events": [
+    "tarawa43"
+   ],
+   "src": [
+    "ja:タラワの戦い",
+    "bk:ness-1:402",
+    "en:Special Naval Landing Forces",
+    "bk:rottman-usmc:305",
+    "bk:hayashi-kogun:205"
+   ],
+   "uncertain": [
+    "Arrival date: March 1943 on one page of Ness [[bk:ness-1:402]], May 1943 on another [[bk:ness-1:417]].",
+    "Ness says it was destroyed 'about a year later', but the battle was in November 1943, about eight months after arrival. [[bk:ness-1:402]];[[ja:タラワの戦い]]",
+    "The raising place (Sasebo) is assumed from the name; the sources do not print it. [[bk:ness-1:389]]",
+    "Strength: 1,660 authorised for the 1939 pattern (Ness) against 1,497 officers and men counted on Tarawa (Rottman and Kogun). [[bk:ness-1:402]];[[bk:rottman-usmc:305]];[[bk:hayashi-kogun:205]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-sbf3",
+   "name": "3rd Special Base Force (Tarawa)",
+   "ja": "第3特別根拠地隊",
+   "sh": "3SBF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "4th Fleet",
+   "rows": [
+    [
+     "1943-02-15",
+     "Tarawa",
+     173,
+     1.4,
+     "Formed from the Yokosuka 6th SNLF; garrison of the Gilbert Islands",
+     false
+    ],
+    [
+     "1943-07-20",
+     "Tarawa",
+     173,
+     1.4,
+     "Rear Admiral Shibazaki replaces Tomonari",
+     false
+    ],
+    [
+     "1943-11-20",
+     "Tarawa",
+     173,
+     1.4,
+     "US 2nd Marine Division lands on Betio",
+     false
+    ],
+    [
+     "1943-11-23",
+     "Tarawa",
+     173,
+     1.4,
+     "Garrison destroyed",
+     false
+    ]
+   ],
+   "end": "1944-01",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "Garrison of the Gilbert Islands, built from the Yokosuka 6th SNLF on 15 February 1943 and joined by the Sasebo 7th SNLF. The Army declined to send troops, so the defence was entirely naval. Rear Admiral Shibazaki Keiji took over in July 1943 and drilled the force hard. About 4,600 men were on the island, of whom some 2,600 were combat troops, plus about 2,000 construction workers. A detachment of 243 men under Lieutenant Ichikawa held Makin. Both atolls were taken in November 1943 and the base force was struck off on 5 January 1944 [[ja:タラワの戦い]];[[ja:マキンの戦い]];[[ja:海軍根拠地隊]]. Rottman puts the whole defence force on Betio and the nearby islets at 4,866 men with seven light tanks, and lists the base force itself at 1,122 men (formerly the Yokosuka 6th SNLF), the Sasebo 7th SNLF at 1,497, the 111th Construction Unit at 1,247 and the 4th Fleet construction detachment at 970 [[bk:rottman-usmc:305]]. The same figures are quoted from Morison in Kogun, with the note that over half the construction men were Korean and that over 4,500 troops were on the island on 20 November [[bk:hayashi-kogun:205]]. The Army's counter-landing force, the 1,500-man Ko Detachment (a battalion of the 107th Infantry, 52nd Division), was held at Kwajalein and never committed [[bk:rottman-usmc:305]]. Morton says the Gilbert garrison was reorganised as the 3rd Special Base Force in 1943 and that the Army regiment meant for the Gilberts was diverted to Bougainville and got no further than the Marshalls, leaving the Gilberts to the Navy [[bk:morton-strategy:446]];[[bk:morton-strategy:447]].",
+   "strength": "about 4,600 men on Betio, of whom 2,601 were combat troops; about 2,000 labourers; 243 at Makin; 693 navy men in all on Makin [[ja:タラワの戦い]];[[ja:マキンの戦い]]",
+   "commanders": [
+    [
+     "1943-02-16",
+     "Rear Admiral Tomonari Saichiro (友成佐市郎)",
+     "removed for ill health in July"
+    ],
+    [
+     "1943-07-20",
+     "Rear Admiral Shibazaki Keiji (柴崎恵次)",
+     "killed at Tarawa"
+    ]
+   ],
+   "events": [
+    "tarawa43"
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:タラワの戦い",
+    "ja:マキンの戦い",
+    "en:Battle of Tarawa",
+    "bk:ness-1:415",
+    "bk:ness-1:416",
+    "bk:rottman-usmc:305",
+    "bk:hayashi-kogun:205",
+    "bk:morton-strategy:446",
+    "bk:morton-strategy:447",
+    "bk:morton-strategy:133",
+    "bk:morton-strategy:445",
+    "bk:rottman-usmc:568"
+   ],
+   "uncertain": [
+    "Date of Shibazaki's death: the base-force list says 25 November 1943 [[ja:海軍根拠地隊]]; the battle page places it on the afternoon of the landing, when a destroyer shell hit his shelter [[ja:タラワの戦い]].",
+    "Strength: Ness gives 902 men growing to 1,122 for the base force itself [[bk:ness-1:417]]; the Japanese page gives 902 to 1,059 for the headquarters group [[ja:タラワの戦い]].",
+    "Date of Shibazaki's death: Kogun, quoting Morison, says he was killed on 21 November, the second day, in his concrete command post [[bk:hayashi-kogun:205]]; the base-force list says 25 November and the Japanese battle page the afternoon of the landing day, 20 November. [[ja:海軍根拠地隊]];[[ja:タラワの戦い]]",
+    "Strength: Rottman gives 4,866 men in the whole defence force [[bk:rottman-usmc:305]]; Kogun, quoting Morison, gives over 4,500 troops after subtracting construction men and earlier casualties [[bk:hayashi-kogun:205]]. The 3rd SBF's own 1,122 is the same figure Ness reaches by 1943 [[bk:ness-1:417]].",
+    "Morton says Japanese troops occupied Makin and Tarawa without resistance on 10 December 1941, nine months before the permanent garrison of September 1942, so the Gilberts were first held briefly in 1941. [[bk:morton-strategy:133]]",
+    "Rottman's list prints it as the 3rd Base Force at Tarawa Atoll, while his operations chapter says 3rd Special Base Force. [[bk:rottman-usmc:568]];[[bk:rottman-usmc:305]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-guard67",
+   "name": "67th Guard Unit (Nauru and Ocean Island)",
+   "ja": "第67警備隊",
+   "sh": "67GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "4th Fleet",
+   "rows": [
+    [
+     "1942-08-26",
+     "Ocean Island",
+     169.53,
+     -0.87,
+     "Japanese occupation of Banaba begins",
+     false
+    ],
+    [
+     "1942-08-29",
+     "Nauru",
+     166.93,
+     -0.53,
+     "Navy landing unopposed; the island is garrisoned",
+     false
+    ],
+    [
+     "1944-01",
+     "Nauru",
+     166.93,
+     -0.53,
+     "67th Guard Unit formed, with a detachment on Ocean Island",
+     false
+    ],
+    [
+     "1945-09-13",
+     "Nauru",
+     166.93,
+     -0.53,
+     "Surrenders aboard HMAS Diamantina",
+     false
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "surrendered",
+   "into": "",
+   "summary": "Naval garrison of Nauru and of Ocean Island (Banaba), both phosphate islands. Nauru was taken unopposed on 29 August 1942 by a company of the 43rd Guard Force with a company of the 5th Special Base Force from Makin. The 67th Guard Unit was formed in January 1944 with a main body on Nauru and a detachment on Ocean Island. The main body rose to 1,367 men and the island detachment to 760. The garrison was isolated by Allied sea and air control and did not surrender until 13 September 1945 [[en:Japanese occupation of Nauru]];[[bk:ness-1:418]].",
+   "strength": "Nauru 1,367 men, Ocean Island 760; about 1,388 military on Nauru in June 1943 [[bk:ness-1:418]];[[en:Japanese occupation of Nauru]]",
+   "commanders": [
+    [
+     "1945-09-13",
+     "Captain Soeda Hisayuki",
+     "handed his sword to the Australian commander"
+    ]
+   ],
+   "src": [
+    "en:Japanese occupation of Nauru",
+    "ja:バナバ島",
+    "bk:ness-1:416",
+    "bk:ness-1:418"
+   ],
+   "uncertain": [
+    "The English page names a Japanese commander 'Hisayuki Soeda' at the surrender without giving his rank or unit; the link to this guard unit is assumed. [[en:Japanese occupation of Nauru]]",
+    "Ness's table lists the 67th under the 4th Base Force (Truk), January 1944 to September 1945. [[bk:ness-1:416]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-maizuru2",
+   "name": "Maizuru 2nd SNLF",
+   "ja": "舞鶴鎮守府第2特別陸戦隊",
+   "sh": "M2SNLF",
+   "kind": "navy",
+   "nk": "snlf",
+   "army": "4th Fleet",
+   "rows": [
+    [
+     "1941-12-10",
+     "Guam",
+     144.75,
+     13.47,
+     "5th Company, 370 men, lands from Saipan at Dungcas Beach, captures the island guard at Agana, with the Army's South Seas Detachment",
+     false
+    ],
+    [
+     "1941-12-11",
+     "Wake",
+     166.63,
+     19.29,
+     "First landing attempt, about 450 men, breaks off after two destroyers are sunk and seven ships damaged",
+     false
+    ],
+    [
+     "1941-12-23",
+     "Wake",
+     166.63,
+     19.29,
+     "Part of the force that takes Wake Island",
+     false
+    ],
+    [
+     "1942-01-23",
+     "Kavieng",
+     150.8,
+     -2.57,
+     "Two companies occupy Kavieng, undefended, from Truk",
+     false
+    ],
+    [
+     "1942-02-01",
+     "Rabaul",
+     152.2,
+     -4.2,
+     "Becomes the land-defence department of the 8th Special Base Force",
+     false
+    ]
+   ],
+   "end": "1942-02",
+   "fate": "merged",
+   "into": "n-sbf8",
+   "summary": "Ness's list shows the Maizuru 2nd SNLF as one of the units of the 4th Fleet's South Seas Force. It joined the second landing at Wake in December 1941, occupied Kavieng on 23 January 1942, and in February 1942 was converted into the 8th Special Base Force at Rabaul. Its men also took Lae on 8 March 1942 and elements went to the Admiralty Islands on 8 April [[bk:ness-1:399]];[[bk:rottman-conquest:86]];[[ja:海軍根拠地隊]]. Rottman adds that the 5th Company, 370 men, took Guam from Saipan on 10 December 1941; and that about 450 of the force sailed from Kwajalein for the failed Wake attempt of 11 December, then some 1,000 men landed on 23 December with a reserve of 500 sailors from six destroyers that was not put ashore [[bk:rottman-usmc:266]];[[bk:rottman-usmc:267]];[[bk:rottman-usmc:268]]. Morton has two companies of special naval landing troops leave Truk on 20 January 1942 to take Kavieng on the 23rd [[bk:morton-strategy:200]]. Morton says Lae was taken on 8 March 1942 by a naval landing force of battalion size while Horii's detachment took Salamaua [[bk:morton-strategy:215]].",
+   "strength": "350 men in one company at Wake per the Japanese page; 450 then 1,000 men per Rottman [[ja:ウェーク島の戦い]];[[bk:rottman-conquest:86]]",
+   "src": [
+    "ja:ウェーク島の戦い",
+    "ja:海軍根拠地隊",
+    "ja:第四艦隊 (日本海軍)",
+    "bk:ness-1:399",
+    "bk:rottman-conquest:86",
+    "bk:rottman-usmc:266",
+    "bk:rottman-usmc:267",
+    "bk:rottman-usmc:268",
+    "bk:morton-strategy:200",
+    "bk:morton-strategy:133",
+    "bk:morton-strategy:215"
+   ],
+   "uncertain": [
+    "Strength at Wake: one company of 350 [[ja:ウェーク島の戦い]] against 450 in the first attempt and 1,000 in the second [[bk:rottman-conquest:86]].",
+    "Rottman and Ness place the Lae landing (8 March 1942) under the Maizuru 2nd SNLF name even though Ness has it converted to the 8th Special Base Force in February. [[bk:rottman-conquest:86]];[[bk:ness-1:399]]",
+    "Rottman puts total Japanese naval losses at Wake at 820 killed and 1,153 wounded, with 98 of 100 men landed on Wilkes Island killed, against about 144 casualties in the Japanese battle page; the page figures count only the landing force. [[bk:rottman-usmc:268]];[[ja:ウェーク島の戦い]]",
+    "Morton puts the Wake first attempt on 10 December with about 500 men; Rottman has 11 December and about 450. Morton has a force of about 5,000 men (the Army's South Seas Detachment and supporting naval units) landing on Guam on 10 December. [[bk:morton-strategy:133]];[[bk:rottman-usmc:267]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-sbf8",
+   "name": "8th Base Force (Rabaul)",
+   "ja": "第8根拠地隊",
+   "sh": "8BF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1942-02-01",
+     "Rabaul",
+     152.2,
+     -4.2,
+     "Formed as the 8th Special Base Force around the Maizuru 2nd SNLF",
+     false
+    ],
+    [
+     "1942-04-10",
+     "Rabaul",
+     152.2,
+     -4.2,
+     "Renamed 8th Base Force",
+     false
+    ],
+    [
+     "1943-11-08",
+     "Rabaul",
+     152.2,
+     -4.2,
+     "Rear Admiral Irifune takes command as Rabaul is bombed and then isolated",
+     false
+    ],
+    [
+     "1944-12-01",
+     "Rabaul",
+     152.2,
+     -4.2,
+     "Dissolved; its guard units stay under the 8th Fleet",
+     false
+    ]
+   ],
+   "end": "1944-12",
+   "fate": "dissolved",
+   "into": "",
+   "summary": "The naval base force at Rabaul, formed on 1 February 1942 to support the 8th Fleet. Its land department came from the Maizuru 2nd SNLF [[bk:ness-1:399]];[[ja:海軍根拠地隊]]. Its guard units were the 81st to 86th and 89th, spread over Rabaul, Lae, Buka and other posts, plus the 88th (Manus) and 89th (Namatanai) after the 8th Combined SNLF was split up [[bk:ness-1:414]];[[bk:ness-1:420]]. It was dissolved in December 1944, though several guard units and the Yokosuka 8th SNLF stayed at Rabaul to the end [[ja:南東方面艦隊]].",
+   "commanders": [
+    [
+     "1942-02-01",
+     "Rear Admiral Kanazawa Masao (金沢正夫)",
+     ""
+    ],
+    [
+     "1942-11-29",
+     "Rear Admiral Tokunaga Sakae (徳永栄)",
+     ""
+    ],
+    [
+     "1943-11-08",
+     "Rear Admiral Irifune Naozaburo (入船直三郎)",
+     "to dissolution"
+    ]
+   ],
+   "events": [
+    "guamrabaul"
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:第八艦隊 (日本海軍)",
+    "ja:南東方面艦隊",
+    "bk:ness-1:399",
+    "bk:ness-1:414",
+    "bk:ness-1:420",
+    "bk:rottman-usmc:568"
+   ],
+   "uncertain": [
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]",
+    "Rottman lists the 8th Base Force at New Britain (as a plain base force, as in the later Japanese list). [[bk:rottman-usmc:568]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-bf1",
+   "name": "1st Base Force (Buin)",
+   "ja": "第1根拠地隊",
+   "sh": "1BF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1942-10-31",
+     "Buin",
+     155.7,
+     -6.75,
+     "Formed at Buin under the 8th Fleet, with the Sasebo 6th SNLF and the 87th Guard Unit",
+     false
+    ],
+    [
+     "1943-11-01",
+     "Buin",
+     155.7,
+     -6.75,
+     "Rear Admiral Takeda takes command; Americans land at Torokina",
+     false
+    ],
+    [
+     "1945-09-08",
+     "Torokina",
+     155.05,
+     -6.25,
+     "8th Fleet commander signs the surrender with the Army 17th Army commander at the Australian base",
+     false
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "surrendered",
+   "into": "",
+   "summary": "The naval base force for the northern Solomons, at Buin on Bougainville, with a second base at Faisi in the Shortlands where the 8th Fleet headquarters sat. Under it were the 87th Guard Unit, the Sasebo 6th and Kure 7th SNLFs, anti-aircraft and construction units [[bk:rottman-south:70]];[[bk:ness-1:415]]. About 15,000 men were in the Buin area with the 1st Base Force, with 17th Army headquarters nearby [[bk:rottman-south:70]]. Navy units fared better than the Army in the long blockade; a paymaster lieutenant with the Sasebo 6th SNLF set up local farming [[ja:ブーゲンビル島の戦い]]. The 8th Fleet and 17th Army commanders surrendered on 8 September 1945 [[ja:第八艦隊 (日本海軍)]].",
+   "strength": "about 15,000 in the Buin area with the 1st Base Force in 1943, including Army 17th Army headquarters; about 6,800 base and SNLF personnel at Buin and nearby airfields [[bk:rottman-south:70]]",
+   "commanders": [
+    [
+     "1942-10-31",
+     "Rear Admiral Itagaki Mori (板垣盛)",
+     ""
+    ],
+    [
+     "1943-11-01",
+     "Rear Admiral Takeda Isamu (武田勇)",
+     "to the end of the war"
+    ]
+   ],
+   "with": [
+    "d6"
+   ],
+   "events": [
+    "bougainville"
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:第八艦隊 (日本海軍)",
+    "ja:南東方面艦隊",
+    "ja:ブーゲンビル島の戦い",
+    "bk:rottman-south:70",
+    "bk:ness-1:415",
+    "bk:rottman-usmc:381",
+    "bk:rottman-usmc:568"
+   ],
+   "uncertain": [
+    "Date of formation: 31 October 1942 in the Japanese list, 'Nov 42' in Ness's table, and 'six months' after 15 September 1942 in Ness's text. [[ja:海軍根拠地隊]];[[bk:ness-1:416]];[[bk:ness-1:415]]",
+    "The Shortland Islands share the force; Buin is used as the station. [[bk:rottman-south:70]]",
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]",
+    "Rottman says the Australian Army took the surrender of the Army and Navy forces on Bougainville at Torokina on 8 September 1945, the same date as the surrender row, and that Rabaul surrendered to the Australians on 6 September. [[bk:rottman-usmc:381]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-guard87",
+   "name": "87th Guard Unit (Buka)",
+   "ja": "第87警備隊",
+   "sh": "87GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1943-09",
+     "Buka",
+     154.6,
+     -5.4,
+     "Guards the north end of Bougainville under the 1st Base Force",
+     true
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "surrendered",
+   "into": "",
+   "summary": "Garrison of Buka Island at the north end of Bougainville, under the 1st Base Force. About 5,000 Army troops of the 17th Infantry Group were on Buka beside it [[bk:rottman-south:70]]. Ness's table shows it active from September 1943 to September 1945, and it is still in the 8th Fleet's last order of battle of 1 June 1945 [[bk:ness-1:416]];[[ja:第八艦隊 (日本海軍)]].",
+   "with": [
+    "d6"
+   ],
+   "events": [
+    "bougainville"
+   ],
+   "src": [
+    "bk:rottman-south:70",
+    "bk:ness-1:416",
+    "ja:第八艦隊 (日本海軍)"
+   ],
+   "uncertain": [
+    "Rottman places the 87th at Buka in 1943 [[bk:rottman-south:70]], but Ness's text gives the 87th as formed from the 8th Combined SNLF in December 1943 [[bk:ness-1:420]] and the table as September 1943 [[bk:ness-1:416]]. The station is approximate."
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-sasebo6",
+   "name": "Sasebo 6th SNLF",
+   "ja": "佐世保鎮守府第6特別陸戦隊",
+   "sh": "S6SNLF",
+   "kind": "navy",
+   "nk": "snlf",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1942-11",
+     "New Georgia",
+     157.3,
+     -8.3,
+     "Three companies search the New Georgia group for coastwatchers",
+     true
+    ],
+    [
+     "1943-04-01",
+     "Buin",
+     155.7,
+     -6.75,
+     "Listed under the 1st Base Force",
+     false
+    ],
+    [
+     "1945-06-01",
+     "Buin",
+     155.7,
+     -6.75,
+     "Still under the 1st Base Force",
+     false
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "surrendered",
+   "into": "",
+   "summary": "Raised on 15 August 1942 on the 1939 pattern with a field anti-aircraft company and two light tanks. In mid-November 1942 three of its companies searched the New Georgia group for coastwatchers. It was then posted to Bougainville and Buin, where its remnants finished the war under the 1st Base Force [[bk:ness-1:399]];[[bk:rottman-south:65]];[[ja:第八艦隊 (日本海軍)]].",
+   "with": [
+    "d6"
+   ],
+   "events": [
+    "bougainville"
+   ],
+   "src": [
+    "bk:ness-1:399",
+    "bk:rottman-south:65",
+    "ja:第八艦隊 (日本海軍)",
+    "ja:南東方面艦隊"
+   ],
+   "uncertain": [
+    "Ness says its first move after raising was to Bougainville; Rottman has three of its companies in New Georgia in November 1942. [[bk:ness-1:399]];[[bk:rottman-south:65]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-kure7",
+   "name": "Kure 7th SNLF",
+   "ja": "呉鎮守府第7特別陸戦隊",
+   "sh": "K7SNLF",
+   "kind": "navy",
+   "nk": "snlf",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1943-02",
+     "Kure",
+     132.56,
+     34.24,
+     "Raised, 1,660 men, with a small tank unit",
+     true
+    ],
+    [
+     "1943-06-30",
+     "Santa Isabel",
+     159.6,
+     -8,
+     "Garrisons Santa Isabel as the 7th Combined SNLF, with an Army infantry battalion",
+     true
+    ],
+    [
+     "1943-11-01",
+     "Buin",
+     155.7,
+     -6.75,
+     "Listed under the 1st Base Force; Americans land at Torokina",
+     false
+    ],
+    [
+     "1945-06-01",
+     "Buin",
+     155.7,
+     -6.75,
+     "Still under the 1st Base Force",
+     false
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "surrendered",
+   "into": "",
+   "summary": "Formed in February 1943 with the same pattern and 1,660 men as the Sasebo 7th SNLF. By June 1943 it was on Santa Isabel in the central Solomons, counted by Rottman at 3,400 men within a 7th Combined SNLF of 4,200. It later went to Buin, where it served out the war [[bk:ness-1:402]];[[bk:rottman-south:67]];[[ja:第八艦隊 (日本海軍)]]. The Kolombangara evacuation order of battle of September 1943 lists it with the landing-craft force under the Outer South Seas Force, with 40 Daihatsu landing craft and the Army's 2nd Shipping Group, but does not say where it was based. [[ja:ニュージョージア島の戦い]]",
+   "strength": "3,400 on Santa Isabel in June 1943 per Rottman; 1,660 authorised per Ness [[bk:rottman-south:67]];[[bk:ness-1:402]]",
+   "with": [
+    "d6"
+   ],
+   "events": [
+    "bougainville"
+   ],
+   "src": [
+    "bk:ness-1:402",
+    "bk:rottman-south:67",
+    "ja:第八艦隊 (日本海軍)",
+    "ja:ニュージョージア島の戦い"
+   ],
+   "uncertain": [
+    "The date of the move from Santa Isabel to Buin is not given in the sources; November 1943 is the 8th Fleet's first listing. [[ja:第八艦隊 (日本海軍)]]",
+    "Raising place (Kure) assumed from the name. [[bk:ness-1:389]]",
+    "Santa Isabel station is placed from the island's centre; the sources name only the island. [[bk:rottman-south:67]]",
+    "The Kolombangara order of battle puts it with the boat force of the Outer South Seas Force in September 1943, while Rottman has it on Santa Isabel in June. [[ja:ニュージョージア島の戦い]];[[bk:rottman-south:67]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-csnlf8",
+   "name": "8th Combined SNLF",
+   "ja": "第8連合特別陸戦隊",
+   "sh": "8CSNLF",
+   "kind": "navy",
+   "nk": "snlf",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1943-02-23",
+     "Kolombangara",
+     157,
+     -7.07,
+     "Yokosuka 7th SNLF arrives and garrisons Kolombangara",
+     false
+    ],
+    [
+     "1943-03-09",
+     "Munda",
+     157.27,
+     -8.33,
+     "Kure 6th SNLF defends the Munda, Bairoko and Enogai area of New Georgia; Ota's command post is at Munda beside the Army Southeast Detachment's",
+     false
+    ],
+    [
+     "1943-06-30",
+     "Munda",
+     157.27,
+     -8.33,
+     "The Americans land on Rendova; the navy about 5,500 under Ota in the New Georgia group by Rottman, with the Army Southeast Detachment; about 10,500 army and navy on New Georgia and Kolombangara by the end of June",
+     false
+    ],
+    [
+     "1943-06-30",
+     "Rendova",
+     157.3,
+     -8.55,
+     "Signal detachment of the Kure 6th SNLF with a company of the 229th Infantry, about 140 men in all, is wiped out by the American landing",
+     true
+    ],
+    [
+     "1943-06-30",
+     "Wickham Anchorage",
+     158.02,
+     -8.58,
+     "A company of the Kure 6th SNLF with a platoon of the 229th Infantry is beaten here by 3 July; about 120 killed",
+     true
+    ],
+    [
+     "1943-07-01",
+     "Viru Harbor",
+     157.72,
+     -8.72,
+     "A mixed detachment of the Kure 6th and Yokosuka 7th SNLFs with guns and the 229th Infantry's 4th Company loses 61 dead; 170 withdraw",
+     true
+    ],
+    [
+     "1943-07-03",
+     "Munda",
+     157.27,
+     -8.33,
+     "At a conference at the Southeast Detachment HQ Ota does not agree at once to a counter-landing on Rendova, as the landing craft were destroyed",
+     false
+    ],
+    [
+     "1943-07-05",
+     "Enogai",
+     157.22,
+     -8.13,
+     "A small Kure 6th detachment and a platoon of the 229th Infantry face the Marine raiders on Dragons Peninsula, with reinforcement by the 13th Infantry",
+     true
+    ],
+    [
+     "1943-08-30",
+     "Kolombangara",
+     157,
+     -7.07,
+     "The New Georgia troops have crossed to Kolombangara by landing craft",
+     false
+    ],
+    [
+     "1943-10-01",
+     "Kolombangara",
+     157,
+     -7.07,
+     "Evacuates Kolombangara by barge and destroyer, 28 September to 2 October, by way of Choiseul to Bougainville",
+     false
+    ],
+    [
+     "1943-12-01",
+     "Kavieng",
+     150.8,
+     -2.57,
+     "Disbanded: headquarters becomes the 14th Base Force, Kure 6th SNLF the 88th Guard Unit, Yokosuka 7th SNLF the 89th",
+     true
+    ]
+   ],
+   "end": "1943-12",
+   "fate": "merged",
+   "into": "n-bf14",
+   "summary": "Formed in November 1942 under Rear Admiral Ota Minoru from the Kure 6th and Yokosuka 7th SNLFs, with an authorised headquarters of 1,465 men that included a lookout company and a landing-craft company. The Yokosuka 7th went to Kolombangara in February 1943 and the Kure 6th to New Georgia in March. By June 1943 the force was 5,500 men beside the Army's Southeast Detachment. After the New Georgia campaign it withdrew; in December 1943 it was split into the 14th Base Force headquarters and the 88th and 89th Guard Units [[bk:ness-1:401]];[[bk:ness-1:402]];[[bk:rottman-south:65]];[[bk:rottman-south:67]];[[ja:大田実]]. In February 1943 about 4,000 men of the 8th Combined SNLF and 3,600 construction troops, with the Army's Southeast Detachment of 6,000 under Sasaki Noboru, were sent to the New Georgia group. [[ja:ニュージョージア島の戦い]] By the end of May the navy had about 6,100 men and the army 5,500 in the central Solomons. [[ja:ニュージョージア島の戦い]] Rottman describes the New Georgia group as held by 5,500 men from the 17th Army and 5,000 from the 8th Fleet, the navy part being the Kure 6th and Yokosuka 7th SNLFs consolidated under the 8th Combined SNLF [[bk:rottman-usmc:283]];[[bk:rottman-usmc:284]]. In the outlying fights of June and July 1943 the Kure 6th and Yokosuka 7th were present only as detachments: a mixed detachment with the Army's 229th Infantry at Viru Harbor (61 dead, 170 withdrew), a company at Wickham Anchorage (about 120 dead), a signal detachment at Rendova (about 140 men, all killed) and a small detachment on Dragons Peninsula [[bk:rottman-usmc:284]];[[bk:rottman-usmc:285]];[[bk:rottman-usmc:287]]. Its 21st Anti-aircraft Company, three coast artillery batteries and the 17th and 131st Pioneer Battalions held Arundel Island, and much of the force was evacuated [[bk:rottman-usmc:287]]. Morton has General Sasaki and Admiral Ota withdraw from Munda on 3 August 1943 and shift the remaining troops to Baanga, Arundel and Kolombangara, with Sasaki's headquarters on Kolombangara; about 1,500 Army and Navy reinforcements from Rabaul were destroyed in Vella Gulf on 6-7 August, and only about 300 reached Vella Lavella [[bk:morton-strategy:505]];[[bk:morton-strategy:560]].",
+   "strength": "5,500 men in the New Georgia group on 30 June 1943 [[bk:rottman-south:67]]; about 4,000 SNLF men and 3,600 construction men in February 1943, navy about 6,100 in the central Solomons at the end of May [[ja:ニュージョージア島の戦い]]",
+   "commanders": [
+    [
+     "1942-11-20",
+     "Rear Admiral Ota Minoru (大田実)",
+     "8th Combined SNLF commander; later Okinawa"
+    ]
+   ],
+   "with": [
+    "x-229inf"
+   ],
+   "events": [
+    "newgeorgia"
+   ],
+   "src": [
+    "bk:ness-1:401",
+    "bk:ness-1:402",
+    "bk:rottman-south:65",
+    "bk:rottman-south:67",
+    "ja:大田実",
+    "ja:海軍根拠地隊",
+    "ja:ニュージョージア島の戦い",
+    "en:New Georgia campaign",
+    "bk:rottman-usmc:283",
+    "bk:rottman-usmc:284",
+    "bk:rottman-usmc:285",
+    "bk:rottman-usmc:287",
+    "bk:morton-strategy:505",
+    "bk:morton-strategy:560"
+   ],
+   "uncertain": [
+    "The Japanese base-force list says the 14th Base Force was formed from the 8th Combined SNLF 'withdrawn from Bougainville' [[ja:海軍根拠地隊]]; Ness and Rottman place the force in the New Georgia area [[bk:ness-1:402]];[[bk:rottman-south:65]]. The New Georgia reading is used.",
+    "The destination of the October 1943 evacuation, and the Kavieng station in December, are from the 14th Base Force's station in the list and are approximate. [[ja:海軍根拠地隊]]",
+    "Strength: 5,500 navy men in the New Georgia group (Rottman) against about 6,100 navy and 5,500 army in the central Solomons at the end of May (Japanese battle page). [[bk:rottman-south:67]];[[ja:ニュージョージア島の戦い]]",
+    "Navy strength in the New Georgia group: 5,000 in Rottman's chapter on the Marine operations against 5,500 in the table-based entry from Rottman's Solomons book and 6,100 in the Japanese battle page for the end of May. [[bk:rottman-usmc:283]];[[bk:rottman-south:67]];[[ja:ニュージョージア島の戦い]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-bf14",
+   "name": "14th Base Force (Kavieng)",
+   "ja": "第14根拠地隊",
+   "sh": "14BF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1943-12-01",
+     "Kavieng",
+     150.8,
+     -2.57,
+     "Formed in New Ireland from the 8th Combined SNLF headquarters and the 83rd Guard Unit",
+     true
+    ],
+    [
+     "1944-02-10",
+     "Kavieng",
+     150.8,
+     -2.57,
+     "Captain Tamura Ryukichi takes command after Ota is recalled",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": "",
+   "summary": "Base force for New Ireland, formed on 1 December 1943 from the headquarters of the 8th Combined SNLF, which had come back from the New Georgia and Bougainville area, together with the 83rd Guard Unit. Its guard units were the 83rd and 88th (the 88th was destroyed in the Admiralty Islands). Rear Admiral Ota Minoru was the first commander [[ja:海軍根拠地隊]];[[bk:ness-1:416]];[[bk:ness-1:420]].",
+   "commanders": [
+    [
+     "1943-12-01",
+     "Rear Admiral Ota Minoru (大田実)",
+     ""
+    ],
+    [
+     "1944-02-10",
+     "Captain Tamura Ryukichi (田村劉吉)",
+     "to the end of the war"
+    ]
+   ],
+   "events": [
+    "adminbox"
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:第八艦隊 (日本海軍)",
+    "bk:ness-1:416",
+    "bk:ness-1:420",
+    "bk:rottman-usmc:568"
+   ],
+   "uncertain": [
+    "Kavieng is the station in Ness's table, and the Japanese list says only 'New Ireland'. [[bk:ness-1:416]];[[ja:海軍根拠地隊]]",
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]",
+    "Rottman lists the 14th Base Force at New Ireland and the 8th at New Britain. [[bk:rottman-usmc:568]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-guard88",
+   "name": "88th Guard Unit (Admiralty Islands)",
+   "ja": "第88警備隊",
+   "sh": "88GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1943-12",
+     "Manus",
+     147.27,
+     -2.03,
+     "Formed from the Kure 6th SNLF on the Admiralty Islands",
+     true
+    ],
+    [
+     "1944-02-29",
+     "Lorengau (Manus)",
+     147.27,
+     -2.02,
+     "US cavalry lands at Hyane Harbour on Los Negros, where the Army's 51st Transport Regiment is the main force; the navy's main strength is on Manus",
+     false
+    ],
+    [
+     "1944-03-13",
+     "Hauwei Island",
+     147.35,
+     -2.05,
+     "A 43-man naval landing party on Hauwei Island is wiped out by the Americans on 12-13 March",
+     true
+    ],
+    [
+     "1944-03-15",
+     "Lorengau (Manus)",
+     147.27,
+     -2.02,
+     "Americans land 5 km west of Lorengau; the 88th Guard Unit and two Army platoons lose half their men",
+     false
+    ],
+    [
+     "1944-03-25",
+     "Lorengau (Manus)",
+     147.27,
+     -2.05,
+     "Falls back to Rossum south of Lorengau, which is lost by 25 March",
+     true
+    ],
+    [
+     "1944-05-01",
+     "Manus",
+     147.27,
+     -2.03,
+     "About 500 navy and 1,050 army survivors report that they have no equipment or food; contact with higher command ends",
+     true
+    ],
+    [
+     "1944-05-18",
+     "Manus",
+     147.27,
+     -2.03,
+     "Admiralties campaign ends",
+     true
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "Formed in December 1943 from the Kure 6th SNLF as an Admiralty Islands garrison, about 750 men in a rifle company, a second security company, a 12 cm coastal battery, a sea-defence section and a 77-man observation unit [[bk:ness-1:421]]. The Japanese list says it was wiped out in the Admiralties [[ja:海軍根拠地隊]]. The Admiralties garrison was about 3,800 men with few heavy weapons, under Colonel Ezaki Yoshio of the 51st Transport Regiment, the Army on Los Negros and the navy on Manus; the navy had the 88th Guard Unit, the 36th Air Defence Unit and the 101st Construction Unit. [[ja:アドミラルティ諸島の戦い]] After the Manus landing of 15 March the 88th and two Army platoons lost half their men, and the garrison dissolved into small groups by late April. [[ja:アドミラルティ諸島の戦い]]",
+   "strength": "about 750 men [[bk:ness-1:421]]; about 3,800 men in the whole Admiralties garrison [[ja:アドミラルティ諸島の戦い]]",
+   "events": [
+    "adminbox"
+   ],
+   "src": [
+    "bk:ness-1:421",
+    "ja:海軍根拠地隊",
+    "en:Admiralty Islands campaign",
+    "ja:アドミラルティ諸島の戦い"
+   ],
+   "uncertain": [
+    "Dates of the destruction are taken from the campaign's end (18 May 1944); neither source gives the date of the guard unit's own end. [[en:Admiralty Islands campaign]]",
+    "The Japanese list names New Ireland for the base force and the Admiralties for the 88th, Ness places it at Manus. [[ja:海軍根拠地隊]];[[bk:ness-1:420]]",
+    "The Hauwei party is called the Umebayashi unit of the naval landing troops and is not named as part of the 88th Guard Unit. [[ja:アドミラルティ諸島の戦い]]"
+   ],
+   "approx": true,
+   "weak": [
+    [
+     "1944-03-25",
+     "1944-05-18",
+     "Organised defence gone by late March, with no supplies, and hunted down in small parties [[ja:アドミラルティ諸島の戦い]]"
+    ]
+   ]
+  },
+  {
+   "id": "n-kure3",
+   "name": "Kure 3rd SNLF",
+   "ja": "呉鎮守府第3特別陸戦隊",
+   "sh": "K3SNLF",
+   "kind": "navy",
+   "nk": "snlf",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1942-05-03",
+     "Tulagi",
+     160.15,
+     -9.1,
+     "Detachment takes Tulagi for the planned Port Moresby operation",
+     false
+    ],
+    [
+     "1942-08-07",
+     "Tulagi",
+     160.15,
+     -9.1,
+     "US Marines land: about 350 men on Tulagi, 50 on Gavutu, 247 on Guadalcanal with the 81st Guard Force",
+     false
+    ],
+    [
+     "1942-08-28",
+     "Milne Bay",
+     150.4,
+     -10.35,
+     "The main body, about 570 men under Yano, lands at Rabi from destroyers as the reinforcement, with part of the Yokosuka 5th",
+     false
+    ],
+    [
+     "1942-09-04",
+     "Milne Bay",
+     150.4,
+     -10.35,
+     "Yano is wounded and taken off by a supply destroyer; the adjutant leaves with 224 men",
+     false
+    ],
+    [
+     "1942-09-05",
+     "Milne Bay",
+     150.4,
+     -10.35,
+     "Survivors are taken off by the cruiser Tenryu; a second sweep on the night of 6 September finds none",
+     false
+    ]
+   ],
+   "end": "1942-09",
+   "fate": "withdrawn",
+   "into": "",
+   "summary": "Raised in February 1942 and meant for the invasion of Port Moresby, which was turned back at the Coral Sea. A detachment seized Tulagi on 3 May 1942 and was still there with small parties on Gavutu and Guadalcanal when the Marines landed on 7 August. The main body of about 570 men under Commander Yano Minoru (矢野実), newly arrived at Rabaul, reinforced the Milne Bay landing and went ashore at Rabi on 28 August; it took over the landing force when Hayashi was killed in the night attack of 30-31 August, lost its second company as rearguard, and was evacuated on 5 September [[bk:ness-1:399]];[[bk:rottman-south:50]];[[bk:rottman-south:51]];[[ja:ラビの戦い]];[[en:Battle of Milne Bay]]. Morton says the Port Moresby sea landing of 10 May was to be made by Horii's South Seas Detachment and a battalion of special naval landing troops, after Tulagi had been taken on 3 May [[bk:morton-strategy:274]]. On 7 August Rottman has 113 of its men landing west of the beachhead with part of the Yokosuka 5th; about 350 SNLF men on Tulagi lost over 300 dead, and some 550 SNLF, construction and air troops on Gavutu-Tanambogo were mostly killed [[bk:rottman-usmc:280]].",
+   "strength": "576 men at Milne Bay [[ja:ラビの戦い]] (567 in the English page [[en:Battle of Milne Bay]]); about 400 in detachments at Tulagi, Gavutu and Guadalcanal [[bk:rottman-south:51]]",
+   "commanders": [
+    [
+     "1942-08-28",
+     "Commander Yano Minoru (矢野実)",
+     "landed with the reinforcement; took over when Hayashi was killed; wounded and taken off before 4 September"
+    ]
+   ],
+   "events": [
+    "guadal1"
+   ],
+   "src": [
+    "ja:ラビの戦い",
+    "bk:ness-1:399",
+    "bk:rottman-south:50",
+    "bk:rottman-south:51",
+    "en:Battle of Milne Bay",
+    "bk:rottman-usmc:280",
+    "bk:morton-strategy:274"
+   ],
+   "uncertain": [
+    "Its later history after September 1942 is not in the sources used. [[bk:ness-1:399]]",
+    "The reinforcement landed on 28 August in the Japanese page and arrived on 29 August in the English page; an earlier version of this entry gave 25 August, the date of the first landing. [[ja:ラビの戦い]];[[en:Battle of Milne Bay]]",
+    "Strength: 576 in the Japanese page, 567 in the English one. [[ja:ラビの戦い]];[[en:Battle of Milne Bay]]",
+    "Tulagi was occupied on 3 May 1942 in Morton's account of the plan and its execution; an earlier reading of this entry gave 4 May, the day of the first American carrier strike on Tulagi. [[bk:morton-strategy:274]]",
+    "Gavutu-Tanambogo: the Solomons book of Rottman has about 50 men on Gavutu and 342 air group men on Gavutu-Tanambogo, while his USMC order of battle has about 550 SNLF, construction and air troops there, most killed, and 23 prisoners on the three islands, with about 70 escaping to Florida Island. [[bk:rottman-south:51]];[[bk:rottman-usmc:280]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-kure5",
+   "name": "Kure 5th SNLF",
+   "ja": "呉鎮守府第5特別陸戦隊",
+   "sh": "K5SNLF",
+   "kind": "navy",
+   "nk": "snlf",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1942-05",
+     "Kure",
+     132.56,
+     34.24,
+     "Raised, for the Midway operation with the Yokosuka 5th under a combined SNLF headquarters",
+     true
+    ],
+    [
+     "1942-08-25",
+     "Milne Bay",
+     150.4,
+     -10.35,
+     "Lands at Rabi with 612 men and two light tanks, under Commander Hayashi",
+     false
+    ],
+    [
+     "1942-08-31",
+     "Milne Bay",
+     150.4,
+     -10.35,
+     "Hayashi is killed in the night attack of 30-31 August and the unit is wrecked",
+     false
+    ],
+    [
+     "1942-09-05",
+     "Milne Bay",
+     150.4,
+     -10.35,
+     "Survivors evacuated",
+     false
+    ]
+   ],
+   "end": "1942-10",
+   "fate": "dissolved",
+   "into": "",
+   "summary": "Raised in May 1942 and combined with the Yokosuka 5th under a 647-man headquarters for the Midway invasion; after the Midway failure the headquarters was cancelled. The Kure 5th's main body, 612 men with two Type 95 light tanks under Commander Hayashi, led the Milne Bay assault of 25 August 1942 from a beach 10 km east of the planned landing point, and failed to reach the airfield on two night attacks. Hayashi and his officers were killed in the third attack on the night of 30-31 August. The survivors were evacuated by 5 September and the unit was deactivated in October 1942 [[bk:ness-1:399]];[[bk:ness-1:426]];[[ja:ラビの戦い]];[[en:Battle of Milne Bay]].",
+   "strength": "612 men at Milne Bay [[ja:ラビの戦い]]",
+   "commanders": [
+    [
+     "1942-08",
+     "Commander Hayashi Masajiro (林鉦次郎)",
+     "landing force commander at Milne Bay; killed 30-31 Aug 1942"
+    ]
+   ],
+   "src": [
+    "ja:ラビの戦い",
+    "bk:ness-1:399",
+    "bk:ness-1:426",
+    "en:Battle of Milne Bay",
+    "bk:rottman-usmc:272",
+    "bk:hayashi-kogun:55"
+   ],
+   "uncertain": [
+    "The raising place (Kure) is assumed from the name. [[bk:ness-1:389]]",
+    "The Japanese page prints the commander as Hayashi Masajiro (林鉦次郎) while the English Milne Bay page writes Shojiro Hayashi; the reading of the same kanji is not settled here. [[ja:ラビの戦い]];[[en:Battle of Milne Bay]]",
+    "Rottman names only the Yokosuka 5th (1,250 men) in the Midway landing force and does not mention the Kure 5th; Kogun names the 2nd Combined SNLF without unit numbers. [[bk:rottman-usmc:272]];[[bk:hayashi-kogun:55]]"
+   ],
+   "approx": true,
+   "weak": [
+    [
+     "1942-08-31",
+     "1942-10",
+     "Wrecked in the night attack of 30-31 August, commander killed, then evacuated and disbanded [[ja:ラビの戦い]]"
+    ]
+   ]
+  },
+  {
+   "id": "n-sasebo5",
+   "name": "Sasebo 5th SNLF",
+   "ja": "佐世保鎮守府第5特別陸戦隊",
+   "sh": "S5SNLF",
+   "kind": "navy",
+   "nk": "snlf",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1942-08-24",
+     "Buna",
+     148.4,
+     -8.67,
+     "Main body of 353 sails by landing craft for Milne Bay; wrecked by air attack at Goodenough Island",
+     false
+    ],
+    [
+     "1942-08-25",
+     "Milne Bay",
+     150.4,
+     -10.35,
+     "228 men land at Rabi and hold the beachhead",
+     false
+    ],
+    [
+     "1942-08-25",
+     "Goodenough Island",
+     150.28,
+     -9.28,
+     "The main body of 353 men, sailing from Buna in landing craft, is stranded when air attack wrecks the craft; it is out of contact for two months",
+     false
+    ],
+    [
+     "1942-10-24",
+     "Goodenough Island",
+     150.28,
+     -9.28,
+     "After an American landing on 23 October the remaining 261 men cross to Wele Island and are picked up by the cruiser Tenryu",
+     false
+    ],
+    [
+     "1942-11-18",
+     "Buna",
+     148.4,
+     -8.67,
+     "A detachment of 108 men is in the Buna garrison with the Yokosuka 5th",
+     false
+    ],
+    [
+     "1943-03-31",
+     "Lae",
+     147,
+     -6.73,
+     "About 1,000 men in the Lae-Salamaua area",
+     false
+    ],
+    [
+     "1943-09-16",
+     "Lae",
+     147,
+     -6.73,
+     "Falls back with the 51st Division over the Saruwaged range",
+     true
+    ],
+    [
+     "1943-11-15",
+     "Wewak",
+     143.65,
+     -3.55,
+     "Listed under the 9th Fleet",
+     false
+    ]
+   ],
+   "end": "1944-02",
+   "fate": "dissolved",
+   "into": "",
+   "summary": "Raised in May 1942. A part of 228 men landed at Milne Bay and the main body of 353 men was lost to air attack at Goodenough Island. By the spring of 1943 about 1,000 men were in the Lae-Salamaua area and in September the force went over the mountains with the Army, in the Saruwaged crossing, to Kiari. It appears in the 9th Fleet list of November 1943 and was deactivated in February 1944 [[ja:ラビの戦い]];[[ja:ラエ・サラモアの戦い]];[[ja:第九艦隊 (日本海軍)]];[[bk:ness-1:426]]. The Milne Bay page gives the main body's stay on Goodenough Island until 24 October: a submarine took off 71 sick on 3 October and 261 men were taken off from Wele Island after the Allied landing of 23 October. A detachment of 108 men was in the Buna garrison. [[ja:ラビの戦い]][[ja:ポートモレスビー作戦]] The English page also says the stranded troops numbered 350. [[en:Battle of Milne Bay]]",
+   "strength": "about 1,000 at Lae-Salamaua in March 1943 [[ja:ラエ・サラモアの戦い]]",
+   "with": [
+    "d51",
+    "d20",
+    "d41"
+   ],
+   "events": [
+    "lae"
+   ],
+   "src": [
+    "ja:ラビの戦い",
+    "ja:ラエ・サラモアの戦い",
+    "ja:第九艦隊 (日本海軍)",
+    "bk:ness-1:399",
+    "bk:ness-1:426",
+    "ja:ポートモレスビー作戦",
+    "en:Battle of Milne Bay"
+   ],
+   "uncertain": [
+    "The Lae-Salamaua page does not date the navy's retreat separately; 16 September follows the Army withdrawal order. [[ja:ラエ・サラモアの戦い]]",
+    "Place of raising and the Buna departure point are from the Milne Bay page. [[ja:ラビの戦い]]",
+    "The English page says about 50 sick were taken off by submarine on 3 and 13 October and the troops were rescued in late October; the Japanese page says 71 sick on 3 October. [[en:Battle of Milne Bay]];[[ja:ラビの戦い]]"
+   ],
+   "approx": true,
+   "weak": [
+    [
+     "1942-08-25",
+     "1942-10-24",
+     "Main body stranded on Goodenough Island after its landing craft were destroyed, out of contact for two months and rescued in part by a submarine [[ja:ラビの戦い]]"
+    ]
+   ]
+  },
+  {
+   "id": "n-yokosuka5",
+   "name": "Yokosuka 5th SNLF",
+   "ja": "横須賀鎮守府第5特別陸戦隊",
+   "sh": "Y5SNLF",
+   "kind": "navy",
+   "nk": "snlf",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1942-06-07",
+     "Midway",
+     177.37,
+     28.2,
+     "Planned landing day on Sand Island with the 2nd Combined SNLF and the Army's Ichiki Detachment; the carrier defeat of 4 June means no landing is attempted",
+     true
+    ],
+    [
+     "1942-08-16",
+     "Guadalcanal",
+     160,
+     -9.43,
+     "A company under Takahashi lands to join the airfield garrison",
+     false
+    ],
+    [
+     "1942-08-28",
+     "Milne Bay",
+     150.4,
+     -10.35,
+     "About 200 men under Captain Yasuda land at Rabi with the Kure 3rd; two later attempts to land 130 more fail",
+     false
+    ],
+    [
+     "1942-09-05",
+     "Milne Bay",
+     150.4,
+     -10.35,
+     "Sails with the cruiser Tenryu to take off the survivors",
+     false
+    ],
+    [
+     "1942-11-18",
+     "Buna",
+     148.4,
+     -8.67,
+     "285 men with the South Seas Detachment hold Buna, with 108 Sasebo 5th men and the 15th Construction Unit",
+     false
+    ],
+    [
+     "1943-01-02",
+     "Buna",
+     148.4,
+     -8.67,
+     "The garrison, reduced to about a dozen men, is destroyed; Captain Yasuda is killed",
+     false
+    ]
+   ],
+   "end": "1943-01",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "Raised in May 1942 and combined with the Kure 5th for the Midway invasion. A company went to Guadalcanal in August with the Ichiki Detachment. The main body of about 200 men under Captain Yasuda Yoshitatsu (安田義達), a landing-warfare specialist, went to Milne Bay as a reinforcement on 28 August and later helped to take off the survivors, and then was posted at Buna. Together with construction troops and the Army's South Seas Detachment they held Buna until early January 1943, when Yasuda was killed in a last charge. The unit was struck off in February 1943 [[bk:ness-1:399]];[[bk:rottman-south:54]];[[ja:ラビの戦い]];[[en:Battle of Milne Bay]];[[ja:ポートモレスビー作戦]];[[ja:海軍陸戦隊]];[[bk:ness-1:426]]. Rottman gives it 1,250 men in the 2nd Combined Special Landing Force of 5,000, due to land on Sand Island at Midway on 7 June 1942 with 1,200 men of the Ichiki Detachment; no landing was attempted [[bk:rottman-usmc:272]];[[bk:hayashi-kogun:55]]. He also says some 500 of its men landed west of the Marine beachhead on Guadalcanal in August, most of them lost when their transport was sunk by Navy scout-bombers [[bk:rottman-usmc:280]].",
+   "strength": "285 men at Buna in the order of battle; about 900 including construction troops by the Japanese list [[ja:ポートモレスビー作戦]];[[ja:海軍陸戦隊]]",
+   "commanders": [
+    [
+     "1942-08",
+     "Captain Yasuda Yoshitatsu (安田義達)",
+     "killed at Buna, early January 1943"
+    ]
+   ],
+   "with": [
+    "x-southseas",
+    "x-ichiki"
+   ],
+   "events": [
+    "buna",
+    "guadal1"
+   ],
+   "src": [
+    "ja:ラビの戦い",
+    "ja:ポートモレスビー作戦",
+    "ja:海軍陸戦隊",
+    "bk:ness-1:399",
+    "bk:ness-1:426",
+    "bk:rottman-south:54",
+    "en:Battle of Milne Bay",
+    "bk:rottman-usmc:272",
+    "bk:rottman-usmc:280",
+    "bk:hayashi-kogun:55"
+   ],
+   "uncertain": [
+    "Strength at Buna: 285 men in one order of battle and 'about 900' including construction units in another. [[ja:ポートモレスビー作戦]];[[ja:海軍陸戦隊]]",
+    "The Milne Bay page ends by saying that the Yokosuka 5th main body was rescued from Goodenough Island and posted at Buna; elsewhere the same page has the Sasebo 5th stranded on Goodenough and the Yokosuka 5th taking survivors off at Milne Bay on 5 September. The Goodenough row is therefore dropped. [[ja:ラビの戦い]]",
+    "The Milne Bay reinforcement landed on 28 August in the Japanese page and arrived 29 August in the English page. [[ja:ラビの戦い]];[[en:Battle of Milne Bay]]",
+    "Guadalcanal: a company under Takahashi in the Japanese sources against 'some 500' men landing west of the beachhead (with a 113-man Kure 3rd detachment) in Rottman, most lost when the transport was sunk. [[ja:海軍陸戦隊]];[[bk:rottman-usmc:280]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-maizuru4",
+   "name": "Maizuru 4th SNLF",
+   "ja": "舞鶴鎮守府第4特別陸戦隊",
+   "sh": "M4SNLF",
+   "kind": "navy",
+   "nk": "snlf",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "~1942-10",
+     "Guadalcanal",
+     160,
+     -9.43,
+     "More than 600 men delivered to reinforce the airfield garrison",
+     true
+    ]
+   ],
+   "end": "1943-02",
+   "fate": "withdrawn",
+   "into": "",
+   "summary": "Raised in September 1942, 963 men, probably two rifle companies with a coast-artillery unit. More than 600 of them were landed on Guadalcanal to support the Yokosuka 5th SNLF detachment already there [[bk:ness-1:400]];[[bk:rottman-south:61]]. Rottman notes it had been assigned to New Georgia but deployed elsewhere [[bk:rottman-south:67]].",
+   "strength": "963 men raised; over 600 delivered to Guadalcanal [[bk:ness-1:400]];[[bk:rottman-south:61]]",
+   "events": [
+    "guadal2"
+   ],
+   "src": [
+    "bk:ness-1:400",
+    "bk:rottman-south:61",
+    "bk:rottman-south:67"
+   ],
+   "uncertain": [
+    "The date of the Guadalcanal landing is only 'autumn 1942' in the sources used. The end date is the evacuation of Guadalcanal and is not stated for this unit. [[bk:rottman-south:61]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-def-gtul",
+   "name": "Guadalcanal and Tulagi Defence Force",
+   "ja": "ガダルカナル・ツラギ守備隊",
+   "sh": "GTDF",
+   "kind": "navy",
+   "nk": "defence",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1942-08-07",
+     "Tulagi",
+     160.15,
+     -9.1,
+     "US Marines land: about 350 men of the Kure 3rd SNLF and communications base on Tulagi, 342 air group men on Gavutu-Tanambogo",
+     false
+    ],
+    [
+     "1942-08-07",
+     "Guadalcanal",
+     160,
+     -9.43,
+     "About 2,800 construction and SNLF troops at the airfield under Captain Monzen Kanae or Commander Okuma; they leave the airfield and withdraw about 3 miles west to the Matanikau, leaving food, equipment and 13 dead",
+     false
+    ]
+   ],
+   "end": "1942-08",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "The Navy's garrison when the Marines landed on 7 August 1942: 3,704 naval personnel, of whom 650 were SNLF, spread across Tulagi, Gavutu-Tanambogo and Guadalcanal, where the 11th and 12th Construction Units built the airfield. There were no Army troops. Tulagi and the neighbouring islets fell in a hard fight; the Guadalcanal troops fled west unopposed. [[bk:rottman-south:50]];[[bk:rottman-south:51]];[[ja:ガダルカナル島の戦い]]. The English page counts 886 Japanese naval personnel on Tulagi, Gavutu and Tanambogo and says the Guadalcanal troops fell back west to the Matanikau on 7 August, leaving the airfield. [[en:Guadalcanal campaign]] Rottman's operations chapter says the Guadalcanal area held only 430 men of the 11th Air Fleet's ground service, detachments of the Kure 3rd SNLF and the 81st Guard Force, and 2,570 laborers of the 11th and 13th Construction Units, all of whom retreated west without resistance; on Tulagi 350 SNLF troops lost over 300 dead, and about 550 SNLF, construction and air troops on Gavutu-Tanambogo were mostly killed [[bk:rottman-usmc:280]].",
+   "strength": "3,704 naval personnel, 650 of them SNLF [[bk:rottman-south:50]]",
+   "commanders": [
+    [
+     "1942-08-07",
+     "Captain Miyazaki Shigetoshi",
+     "senior officer of the defence force"
+    ],
+    [
+     "1942-08-07",
+     "Captain Monzen Kanae",
+     "named by the English page as commander of the construction units and combat troops on Guadalcanal"
+    ]
+   ],
+   "events": [
+    "guadal1"
+   ],
+   "src": [
+    "bk:rottman-south:50",
+    "bk:rottman-south:51",
+    "ja:ガダルカナル島の戦い",
+    "en:Guadalcanal campaign",
+    "bk:rottman-usmc:280"
+   ],
+   "uncertain": [
+    "The Japanese battle page gives 'under 600' including an escort based on the 18th Guard Unit [[ja:ガダルカナル島の戦い]]; Rottman gives 3,704 and names Kure 3rd SNLF and 81st Guard Force detachments [[bk:rottman-south:51]].",
+    "The commander on Guadalcanal is Captain Monzen Kanae in the English page and Commander Okuma in this entry's earlier text; no cached page settles it. [[en:Guadalcanal campaign]]",
+    "The English page counts 886 men on the three Tulagi-area islands where Rottman has about 350 on Tulagi, 50 on Gavutu and 342 air group men on Gavutu-Tanambogo. [[en:Guadalcanal campaign]];[[bk:rottman-south:51]]",
+    "Rottman's chapter on the landing gives 430 air-fleet service men plus 2,570 laborers on Guadalcanal (3,000 in all), against about 2,800 construction and SNLF troops in the row above, and about 550 on Gavutu-Tanambogo against 342 air-group men. [[bk:rottman-usmc:280]];[[bk:rottman-south:51]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-bf7",
+   "name": "7th Base Force (Lae)",
+   "ja": "第7根拠地隊",
+   "sh": "7BF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1942-07-14",
+     "Lae",
+     147,
+     -6.73,
+     "Formed at Lae under the 8th Fleet; the Japanese list gives Lae as its station",
+     false
+    ],
+    [
+     "1943-09-16",
+     "Lae",
+     147,
+     -6.73,
+     "Lae falls; the navy men cross the Saruwaged range with the 51st Division",
+     false
+    ],
+    [
+     "~1943-10",
+     "Sio",
+     147.58,
+     -6,
+     "Route after the crossing",
+     true
+    ],
+    [
+     "1943-11-15",
+     "Wewak",
+     143.65,
+     -3.55,
+     "Listed under the new 9th Fleet at Wewak",
+     false
+    ],
+    [
+     "1944-03-25",
+     "Wewak",
+     143.65,
+     -3.55,
+     "Merged with the 2nd Special Base Force into the 27th Special Base Force",
+     false
+    ]
+   ],
+   "end": "1944-03",
+   "fate": "merged",
+   "into": "n-sbf27",
+   "weak": [
+    [
+     "1943-10",
+     "1944-03-25",
+     "Worn out by the Lae fighting and the mountain crossing; very little strength left by early 1944 [[ja:第九艦隊 (日本海軍)]];[[ja:ラエ・サラモアの戦い]]"
+    ]
+   ],
+   "summary": "Formed on 14 July 1942 as a base force for Lae under the 8th Fleet, with the 82nd and 85th Guard Units [[ja:海軍根拠地隊]];[[bk:ness-1:416]]. At Lae in 1943 it had about 1,100 men, of whom only about 100 could fight as mobile infantry. When Lae fell in September 1943 it joined the retreat over the Saruwaged range; the navy as a whole counted 2,500 on the march and 1,762 at the arrival point in October. It moved to Wewak under the 9th Fleet and was merged into the 27th Special Base Force in March 1944 [[ja:ラエ・サラモアの戦い]];[[ja:第九艦隊 (日本海軍)]].",
+   "strength": "about 1,100 men at Lae, of whom about 100 could do mobile land fighting [[ja:ラエ・サラモアの戦い]]",
+   "commanders": [
+    [
+     "1942-07-14",
+     "Rear Admiral Fujita Ruitaro (藤田類太郎)",
+     ""
+    ],
+    [
+     "1943-09-09",
+     "Rear Admiral Mori Kunizo (森国造)",
+     ""
+    ],
+    [
+     "1943-10-25",
+     "Rear Admiral Kudo Kyuhachi (工藤久八)",
+     "to the merger"
+    ]
+   ],
+   "with": [
+    "d51",
+    "d20",
+    "d41"
+   ],
+   "events": [
+    "lae"
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:ラエ・サラモアの戦い",
+    "ja:第九艦隊 (日本海軍)",
+    "bk:ness-1:416"
+   ],
+   "uncertain": [
+    "Ness's table puts the 7th Base Force at Lae and the 9th Fleet page has 'Lae, Sio, Wewak'; Sio is shown as an approximate route point. [[bk:ness-1:416]];[[ja:第九艦隊 (日本海軍)]]",
+    "The Lae-Salamaua page calls the commander a vice admiral in the order of battle but a rear admiral in the base-force list. [[ja:ラエ・サラモアの戦い]];[[ja:海軍根拠地隊]]",
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-guard85",
+   "name": "85th Guard Unit (Finschhafen)",
+   "ja": "第85警備隊",
+   "sh": "85GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "8th Fleet",
+   "rows": [
+    [
+     "1943-08-15",
+     "Finschhafen",
+     147.85,
+     -6.62,
+     "Formed under the 7th Base Force; its 400 landing troops have not arrived, so it is a 20-man headquarters and local odds and ends",
+     false
+    ],
+    [
+     "1943-09-23",
+     "Finschhafen",
+     147.85,
+     -6.62,
+     "Ordered by Major General Yamada to hold to the death; fights hard in the harbour area without contact with the Army, about 435-450 men",
+     false
+    ],
+    [
+     "1943-10-01",
+     "Sattelberg",
+     147.87,
+     -6.57,
+     "Retreats to the Sattelberg heights on a messenger's order; the Allies take Finschhafen next day",
+     true
+    ],
+    [
+     "1943-10-02",
+     "Sattelberg",
+     147.87,
+     -6.57,
+     "Ordered to retake the old position, refuses because it has lost most of its weapons, and goes on to rear-area security",
+     true
+    ],
+    [
+     "1944-03",
+     "Finschhafen",
+     147.85,
+     -6.62,
+     "Ness's table gives its end here",
+     true
+    ]
+   ],
+   "end": "1944-03",
+   "fate": "dissolved",
+   "into": "",
+   "summary": "Garrison of Finschhafen under the 7th Base Force, raised on 15 August 1943 without the 400 landing troops it was meant to have. [[ja:フィンシュハーフェンの戦い]] In September about 435 of its men were in the harbour area with the Army's 1st Shipping Group and a battalion of the 238th Infantry, and on 20 September the navy there was about 450. [[ja:フィンシュハーフェンの戦い]] It was ordered to hold to the death and fought from 23 September, then retreated to Sattelberg on 1 October and was left on rear duty after it refused to retake its position. [[ja:フィンシュハーフェンの戦い]][[ja:海軍陸戦隊]][[bk:ness-1:416]]",
+   "events": [
+    "lae"
+   ],
+   "src": [
+    "ja:海軍陸戦隊",
+    "bk:ness-1:416",
+    "ja:フィンシュハーフェンの戦い"
+   ],
+   "uncertain": [
+    "The Japanese page names the Finschhafen battle but not the unit's size or end; Ness's table gives August 1943 to March 1944 as its life. Both stations and the fate are approximate. [[ja:海軍陸戦隊]];[[bk:ness-1:416]]",
+    "The Sattelberg rows are placed at the heights' location; the page names no village for the retreat. [[ja:フィンシュハーフェンの戦い]]"
+   ],
+   "approx": true,
+   "weak": [
+    [
+     "1943-10-02",
+     "1944-03",
+     "Fell back with most weapons lost and refused to retake its position, so used for rear guard duty only [[ja:フィンシュハーフェンの戦い]]"
+    ]
+   ],
+   "strength": "435 men in September 1943, about 450 by 20 September; about 4,000 Army men there by then [[ja:フィンシュハーフェンの戦い]]",
+   "commanders": []
+  },
+  {
+   "id": "n-sbf2",
+   "name": "2nd Special Base Force (New Guinea)",
+   "ja": "第2特別根拠地隊",
+   "sh": "2SBF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "9th Fleet",
+   "rows": [
+    [
+     "1942-12-29",
+     "Wewak",
+     143.65,
+     -3.55,
+     "Formed for eastern New Guinea; station given only as the region",
+     true
+    ],
+    [
+     "1943-11-15",
+     "Wewak",
+     143.65,
+     -3.55,
+     "Main force of the new 9th Fleet, at Wewak",
+     false
+    ],
+    [
+     "1944-03-24",
+     "Wewak",
+     143.65,
+     -3.55,
+     "Dissolved: merged with the 7th Base Force into the 27th Special Base Force",
+     false
+    ]
+   ],
+   "end": "1944-03",
+   "fate": "merged",
+   "into": "n-sbf27",
+   "summary": "Special base force formed on 29 December 1942 for eastern New Guinea. In November 1943 it was one of the two main bodies of the new 9th Fleet, stationed at Wewak with the 26th and 34th submarine-chaser units. In March 1944 it was merged with the 7th Base Force into the 27th Special Base Force [[ja:海軍根拠地隊]];[[ja:第九艦隊 (日本海軍)]].",
+   "commanders": [
+    [
+     "1942-12-29",
+     "Rear Admiral Kamata Michiaki (鎌田道章)",
+     ""
+    ],
+    [
+     "1943-12-10",
+     "Rear Admiral Ogata Masaki (緒方真記)",
+     "concurrently, to 24 Mar 1944"
+    ]
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:第九艦隊 (日本海軍)",
+    "ja:南東方面艦隊"
+   ],
+   "uncertain": [
+    "The Japanese list says 'eastern New Guinea' only; Wewak is from the 9th Fleet order of battle for November 1943. [[ja:海軍根拠地隊]];[[ja:第九艦隊 (日本海軍)]]",
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-sbf27",
+   "name": "27th Special Base Force (Kairiru)",
+   "ja": "第27特別根拠地隊",
+   "sh": "27SBF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "9th Fleet",
+   "rows": [
+    [
+     "1944-03-25",
+     "Kairiru",
+     143.55,
+     -3.35,
+     "Formed on Kairiru from the 2nd Special Base Force and the 7th Base Force",
+     false
+    ],
+    [
+     "1944-04-22",
+     "Hollandia",
+     140.7,
+     -2.53,
+     "US landing at Hollandia; the 90th Guard Unit and the 9th Fleet headquarters fight there",
+     false
+    ],
+    [
+     "1944-07-10",
+     "Kairiru",
+     143.55,
+     -3.35,
+     "The 9th Fleet is dissolved; the force is left self-supporting under the Southwest Area Fleet",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": "",
+   "weak": [
+    [
+     "1944-07-10",
+     "1945-08",
+     "Cut off on Kairiru and left to feed itself under the Southwest Area Fleet [[ja:第九艦隊 (日本海軍)]]"
+    ]
+   ],
+   "summary": "Formed on 25 March 1944 on Kairiru Island, off Wewak, from the 2nd Special Base Force and the 7th Base Force. Its one guard unit, the 90th, was detached to Hollandia and was destroyed there. The 9th Fleet headquarters was wiped out on 3 May 1944 while retreating to Sarmi; after the fleet was dissolved on 10 July the 27th Special Base Force was left on its own under the Southwest Area Fleet until the end of the war [[ja:海軍根拠地隊]];[[ja:第九艦隊 (日本海軍)]]. About 1,000 men of the 9th Fleet were at Hollandia on 20 April 1944. [[ja:ホーランジアの戦い]]",
+   "commanders": [
+    [
+     "1944-03-25",
+     "Captain Sato Shiro (佐藤四郎)",
+     "to the end of the war"
+    ]
+   ],
+   "events": [
+    "hollandia"
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:第九艦隊 (日本海軍)",
+    "ja:ホーランジアの戦い"
+   ],
+   "uncertain": [
+    "Kairiru is read as 'Kairiru Island' in the lists; the exact base point on the island is not given. [[ja:第九艦隊 (日本海軍)]]",
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-guard90",
+   "name": "90th Guard Unit (Hollandia)",
+   "ja": "第90警備隊",
+   "sh": "90GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "9th Fleet",
+   "rows": [
+    [
+     "1944-02",
+     "Hollandia",
+     140.7,
+     -2.53,
+     "Raised from the communications unit and harbour office of the 2nd Special Base Force; sent to Hollandia",
+     false
+    ],
+    [
+     "1944-04-22",
+     "Hollandia",
+     140.7,
+     -2.53,
+     "Americans land at Humboldt and Tanahmerah bays; about 1,000 men of the 9th Fleet, with few weapons, are overrun, and the fleet commander is wounded",
+     false
+    ],
+    [
+     "1944-05-03",
+     "Sarmi",
+     138.75,
+     -1.87,
+     "Retreating to Sarmi, the 9th Fleet headquarters and the guard unit commander are killed",
+     true
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "The only guard unit of the 9th Fleet area, drawn from the communications unit and harbour department of the old 2nd Special Base Force and posted to Hollandia. When the Allies landed there on 22 April 1944 the whole 9th Fleet force of about 1,000 met them. During the retreat to Sarmi on 3 May the fleet headquarters was destroyed, and the guard unit commander Onitsuka Tetsuo (鬼束鉄夫) was among those killed [[ja:第九艦隊 (日本海軍)]];[[bk:ness-1:416]]. The Hollandia page puts the navy there at about 1,000 men, led by Vice Admiral Endo Kiichi of the 9th Fleet, who was wounded on the day of the landing and killed on 3 May, when the navy party was destroyed. The 9th Fleet had no ships left and was in effect a landing force. [[ja:ホーランジアの戦い]]",
+   "strength": "about 1,000 men of the whole 9th Fleet, other than the 27th SBF main body at Kairiru [[ja:第九艦隊 (日本海軍)]];[[ja:ホーランジアの戦い]]",
+   "commanders": [
+    [
+     "1944-02",
+     "Captain Onitsuka Tetsuo (鬼束鉄夫)",
+     "killed 3 May 1944"
+    ],
+    [
+     "1944-04-22",
+     "Vice Admiral Endo Kiichi (遠藤喜一)",
+     "9th Fleet commander at Hollandia; wounded 22 Apr, killed 3 May 1944"
+    ]
+   ],
+   "events": [
+    "hollandia"
+   ],
+   "src": [
+    "ja:第九艦隊 (日本海軍)",
+    "bk:ness-1:416",
+    "ja:ホーランジアの戦い"
+   ],
+   "uncertain": [
+    "Ness gives the 90th two lives: February-March 1944 under the 2nd SBF and March-July 1944 under the 27th. [[bk:ness-1:416]]",
+    "The Sarmi point is a rough place on the retreat route; the page says only 'retreating toward Sarmi'. [[ja:第九艦隊 (日本海軍)]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-bf30",
+   "name": "30th Base Force (Palau)",
+   "ja": "第30根拠地隊",
+   "sh": "30BF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "Central Pacific Area Fleet",
+   "rows": [
+    [
+     "1944-01-10",
+     "Palau",
+     134.5,
+     7.4,
+     "Formed as the 30th Special Base Force",
+     true
+    ],
+    [
+     "1944-03-01",
+     "Palau",
+     134.5,
+     7.4,
+     "Becomes the 30th Base Force; in April 1944 it commands the 45th and 46th Guard Units",
+     true
+    ],
+    [
+     "1944-03-30",
+     "Palau",
+     134.5,
+     7.4,
+     "American carrier raid on Palau puts the base out of use",
+     true
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "surrendered",
+   "into": "",
+   "weak": [
+    [
+     "1944-03-30",
+     "1945-08",
+     "Harbour and airfields put out of use by the carrier raid of 30 March 1944 [[ja:ペリリューの戦い]]"
+    ]
+   ],
+   "summary": "Base force for the Palau group in the last year of the war, formed in January 1944 and renamed on 1 March 1944. About May 1944 it controlled the 43rd Guard Unit and auxiliary minesweepers, and it had the 45th and 46th Guard Units from March 1944 to the end. The 45th was about 1,034 men with coastal guns, anti-aircraft guns and radar, 370 of them crew from sunken ships [[ja:海軍根拠地隊]];[[bk:ness-1:419]];[[bk:ness-1:420]]. Rottman has the Palau group under the 14th Division at Koror, with detachments of the 43rd and 45th Guard Forces, the 114th and 126th Anti-aircraft Units, three construction battalions and 1,400 air base men in the roughly 3,000 naval troops on Peleliu [[bk:rottman-usmc:347]]. The formal surrender in the Palaus and Yap to Marines was on 2 September 1945 [[bk:rottman-usmc:381]]. Eight sailors of the 45th Guard Force were among holdouts found on northern Peleliu who surrendered on 21-22 April 1947 [[bk:rottman-usmc:381]].",
+   "strength": "the 45th Guard Unit alone: about 1,034 men in spring 1944 [[bk:ness-1:419]]",
+   "commanders": [
+    [
+     "1944-01-10",
+     "Rear Admiral Ito Kenzo (伊藤賢三)",
+     "to the end of the war"
+    ]
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:ペリリューの戦い",
+    "bk:ness-1:416",
+    "bk:ness-1:419",
+    "bk:ness-1:420",
+    "bk:rottman-usmc:347",
+    "bk:rottman-usmc:381",
+    "bk:rottman-usmc:568"
+   ],
+   "uncertain": [
+    "Palau is given only as the island group; the headquarters point is approximate. [[ja:海軍根拠地隊]]",
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-bonin",
+   "name": "Bonin Area Special Base Force (Chichijima)",
+   "ja": "父島方面特別根拠地隊",
+   "sh": "Bonin",
+   "kind": "navy",
+   "nk": "base",
+   "army": "Yokosuka Naval District",
+   "rows": [
+    [
+     "1941-10-01",
+     "Chichijima",
+     142.2,
+     27.08,
+     "7th Base Force (I) formed on Chichijima; about 1,200 men at the outbreak of war",
+     false
+    ],
+    [
+     "1942-06-15",
+     "Chichijima",
+     142.2,
+     27.08,
+     "Renamed the Bonin Area Special Base Force",
+     false
+    ],
+    [
+     "1944-02-15",
+     "Chichijima",
+     142.2,
+     27.08,
+     "Rear Admiral Mori takes command",
+     false
+    ],
+    [
+     "1944-03",
+     "Iwo Jima",
+     141.32,
+     24.78,
+     "A detachment of the Chichijima guard unit is enlarged into the Iwo Jima Guard Unit",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": "",
+   "summary": "Naval base force of the Ogasawara (Bonin) Islands. It began as the 7th Base Force at Chichijima in October 1941 and became the Bonin Area Special Base Force in June 1942. Ness notes that because the Bonins counted as home territory its units were named, not numbered, and that a detachment of the Chichijima Guard Unit became the Iwo Jima Guard Unit in March 1944 [[ja:海軍根拠地隊]];[[bk:ness-1:410]]. The Japanese page on Iwo Jima gives about 1,200 base-force men at Chichijima in December 1941 under the 27th Air Flotilla's chain of command [[ja:硫黄島の戦い]]. Rottman has the Bonin District Group (Ogasawara Army Group) as the 109th Division, with its 1st Mixed Brigade on Chichijima, and the Japanese there surrendered to the Marines on 13 September 1945 [[bk:rottman-usmc:357]];[[bk:rottman-usmc:381]].",
+   "strength": "about 1,200 men in December 1941 [[ja:硫黄島の戦い]]",
+   "commanders": [
+    [
+     "1941-10-01",
+     "Rear Admiral Abe (阿部嘉輔)",
+     ""
+    ],
+    [
+     "1942-04-10",
+     "Reserve Rear Admiral Fujimori Seiichiro (藤森清一朗)",
+     ""
+    ],
+    [
+     "1942-11-01",
+     "Rear Admiral Nakamura Motoji (中邑元司)",
+     ""
+    ],
+    [
+     "1944-02-15",
+     "Rear Admiral Mori Kunizo (森国造)",
+     "to the end of the war"
+    ]
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:硫黄島の戦い",
+    "bk:ness-1:410",
+    "bk:rottman-usmc:357",
+    "bk:rottman-usmc:381"
+   ],
+   "uncertain": [
+    "Ness's table lists a '7th Base Force' at Chichijima as 'pre-war to June 1942'. [[bk:ness-1:416]]",
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-iwo",
+   "name": "Iwo Jima Guard Unit and naval units",
+   "ja": "硫黄島警備隊",
+   "sh": "IwoGU",
+   "kind": "navy",
+   "nk": "defence",
+   "army": "27th Air Flotilla",
+   "rows": [
+    [
+     "1944-03",
+     "Iwo Jima",
+     141.32,
+     24.78,
+     "Detachment of the Chichijima Guard Unit made the Iwo Jima Guard Unit, about 500 men, with a similar group arriving from Yokosuka",
+     false
+    ],
+    [
+     "1945-02-19",
+     "Iwo Jima",
+     141.32,
+     24.78,
+     "US Marines land",
+     false
+    ],
+    [
+     "1945-03-26",
+     "Iwo Jima",
+     141.32,
+     24.78,
+     "Organised resistance ends",
+     false
+    ]
+   ],
+   "end": "1945-03",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "Iwo Jima's naval garrison before and during the battle: the Iwo Jima Guard Unit of about 500 men (made a separate unit in March 1944 from a Chichijima detachment) and a second group of the same size from Yokosuka, with 12 cm anti-aircraft guns, 14 cm and 12 cm coast guns, plus air-group and construction troops. In March 1944 under Captain Wachi Tsunezo about 2,000 naval troops were there. Rear Admiral Ichimaru Toshinosuke of the 27th Air Flotilla was the senior naval officer. The Navy resisted full command by Lieutenant General Kuribayashi and kept to the shoreline and airfield defences he disliked [[bk:ness-1:410]];[[ja:硫黄島の戦い]]. Rottman names the Iwo Jima Guard Force's anti-aircraft defence units (125th, 132nd, 141st and 149th), the 204th Naval Construction Battalion, and 2,250 air-service men of the Nanpo Shoto Air Group reorganised into three or four battalions; he gives about 21,000 Japanese in all, with 7,347 navy and 13,586 army men as the more likely split [[bk:rottman-usmc:357]].",
+   "strength": "about 600 guard unit and 2,000 naval troops in March 1944 [[ja:硫黄島の戦い]]",
+   "commanders": [
+    [
+     "1944-03",
+     "Captain Wachi Tsunezo (和智恒蔵)",
+     "guard unit commander, as of March 1944"
+    ],
+    [
+     "1945-01",
+     "Rear Admiral Ichimaru Toshinosuke (市丸利之助)",
+     "senior naval officer; killed"
+    ]
+   ],
+   "with": [
+    "d109b"
+   ],
+   "events": [
+    "iwojima"
+   ],
+   "src": [
+    "bk:ness-1:410",
+    "ja:硫黄島の戦い",
+    "ja:海軍陸戦隊",
+    "bk:rottman-usmc:357"
+   ],
+   "uncertain": [
+    "The Japanese battle page says the navy reached about half of Iwo's strength but was never fully under Kuribayashi's orders. [[ja:硫黄島の戦い]]",
+    "Ness gives 'about 500 men' for the initial guard unit and the Japanese page '600' for the guard unit in March 1944. [[bk:ness-1:410]];[[ja:硫黄島の戦い]]",
+    "Navy share: 7,347 of about 21,000 (13,586 army) in Rottman's preferred figure, or 5,500 navy and 17,500 army in the other Japanese report he quotes; the Japanese page says the navy was about half. [[bk:rottman-usmc:357]];[[ja:硫黄島の戦い]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-okinawa",
+   "name": "Okinawa Area Base Force",
+   "ja": "沖縄方面根拠地隊",
+   "sh": "OkiBF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "Combined Fleet",
+   "rows": [
+    [
+     "1944-04-10",
+     "Naha",
+     127.68,
+     26.21,
+     "Formed; its commander also heads the 4th Escort Fleet headquarters",
+     true
+    ],
+    [
+     "1945-03-24",
+     "Okinawa",
+     127.75,
+     26.25,
+     "American carrier air raids; Rear Admiral Ota orders midget submarines out and later suicide boats against a decoy convoy",
+     false
+    ],
+    [
+     "1945-05-26",
+     "Maehira",
+     127.74,
+     26.24,
+     "Leaves Oroku on a misread order to cover the Army's move south",
+     true
+    ],
+    [
+     "1945-05-28",
+     "Oroku",
+     127.65,
+     26.19,
+     "Returns to its old positions at Oroku",
+     false
+    ],
+    [
+     "1945-06-11",
+     "Oroku",
+     127.65,
+     26.19,
+     "Encircled; the base force reports it will be destroyed at 23:30",
+     false
+    ],
+    [
+     "1945-06-13",
+     "Oroku",
+     127.65,
+     26.19,
+     "Ota kills himself in the naval headquarters tunnel",
+     false
+    ]
+   ],
+   "end": "1945-07",
+   "fate": "destroyed",
+   "into": "",
+   "summary": "Base force for Okinawa from April 1944, formed from airfield-construction troops, communications units and some guard units, and mostly poorly armed. About 10,000 men under Rear Admiral Ota Minoru held the Oroku peninsula in the south-west during the battle, with machine guns taken from anti-aircraft positions and wrecked aircraft at about one per three men. The fight for Oroku lasted ten days and cost the US 6th Marine Division 1,608 casualties. On 6 June Ota sent his farewell telegram to the Navy Ministry asking for special consideration for the people of Okinawa. The force was struck off on 30 July 1945 [[ja:沖縄戦]];[[ja:大田実]];[[ja:海軍根拠地隊]];[[bk:ness-1:409]]. Rottman counts about 3,825 navy men and 6,000 combatant civilian employees in the force, with 15 coast defence batteries under Army control, four anti-aircraft battery groups, the Oroku detachment of the 951st Air Group, the Nansei Shoto Air Group, the 226th and 3210th Construction Units and an 81 mm mortar battery; its headquarters was at Tomigusuku south of Naha, and air, construction and service men, including Okinawans and Koreans, were formed into small naval attack rifle battalions, with some 1,100 Boeitai [[bk:rottman-usmc:376]].",
+   "strength": "about 10,000 men at the US landing [[ja:大田実]]; Ness lists areas of 3,000, 800, 3,000 and 1,500 men [[bk:ness-1:409]]",
+   "commanders": [
+    [
+     "1944-04-10",
+     "Rear Admiral Niiba Teizo (新葉亭造)",
+     "concurrently, as 4th Escort Fleet commander"
+    ],
+    [
+     "1945-01-20",
+     "Rear Admiral Ota Minoru (大田実)",
+     "concurrently"
+    ],
+    [
+     "1945-02-25",
+     "Rear Admiral Ota Minoru (大田実)",
+     "full-time; killed 13 Jun 1945"
+    ]
+   ],
+   "events": [
+    "okinawa"
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "ja:大田実",
+    "ja:海軍根拠地隊",
+    "bk:ness-1:409",
+    "bk:rottman-usmc:376"
+   ],
+   "uncertain": [
+    "Strength: the Japanese page on Ota gives about 10,000; Ness's four areas listed (3,000, 800, 3,000, 1,500) sum to 8,300 and the text for the fourth area is cut off in our scan, so the totals may differ. [[ja:大田実]];[[bk:ness-1:409]]",
+    "The retreat on 26 May was a mistaken reading of the 32nd Army order; the page says Ota went back on 28 May, but whether he deliberately ignored the later order of 2 June is not known. [[ja:沖縄戦]];[[ja:大田実]]",
+    "The headquarters tunnel is placed at Oroku; the Japanese page on Ota says Toyomi-gusuku. [[ja:大田実]]",
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]",
+    "Headquarters tunnel: Oroku in this entry's rows, Tomigusuku (south of Naha) in Rottman and the Japanese page on Ota (as Toyomi-gusuku). [[bk:rottman-usmc:376]];[[ja:大田実]]",
+    "Strength: Rottman's 3,825 navy and 6,000 combatant civilian employees make about 9,800, close to the Japanese page's 10,000 and above Ness's 8,300. [[bk:rottman-usmc:376]];[[ja:大田実]];[[bk:ness-1:409]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-maizuru3",
+   "name": "Maizuru 3rd SNLF",
+   "ja": "舞鶴鎮守府第3特別陸戦隊",
+   "sh": "M3SNLF",
+   "kind": "navy",
+   "nk": "snlf",
+   "army": "5th Fleet",
+   "rows": [
+    [
+     "1942-06-06",
+     "Kiska",
+     177.5,
+     52,
+     "Lands on Kiska without opposition, the first foreign force on US soil since 1812",
+     false
+    ],
+    [
+     "1942-07-01",
+     "Kiska",
+     177.5,
+     52,
+     "Redesignated 5th Guard Unit",
+     false
+    ]
+   ],
+   "end": "1942-07",
+   "fate": "merged",
+   "into": "n-guard5",
+   "summary": "Raised in May 1942 for the Aleutian operation. Its men landed on Kiska on 6 June 1942 and took the island, and on 1 July 1942 the SNLF became the 5th Guard Unit [[bk:ness-1:399]];[[bk:ness-1:418]];[[en:Special Naval Landing Forces]].",
+   "events": [
+    "aleutians"
+   ],
+   "src": [
+    "bk:ness-1:399",
+    "bk:ness-1:418",
+    "en:Special Naval Landing Forces"
+   ],
+   "uncertain": [],
+   "approx": false
+  },
+  {
+   "id": "n-guard5",
+   "name": "5th Guard Unit (Kiska)",
+   "ja": "第5警備隊",
+   "sh": "5GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "5th Fleet",
+   "rows": [
+    [
+     "1942-07-01",
+     "Kiska",
+     177.5,
+     52,
+     "Formed from the Maizuru 3rd SNLF",
+     false
+    ],
+    [
+     "1942-09-15",
+     "Kiska",
+     177.5,
+     52,
+     "Core of the new 51st Base Force",
+     false
+    ]
+   ],
+   "end": "1942-09",
+   "fate": "merged",
+   "into": "n-bf51",
+   "summary": "Formed on Kiska on 1 July 1942 out of the Maizuru 3rd SNLF, with an authorised 711 men in two batteries of 15 cm coast guns, a battery each of 12 cm and 7.6 cm guns, a field anti-aircraft battery, a land-defence company of three machine-gun platoons, a sea-defence unit and a radar platoon. It reached 1,269 men before the evacuation. It became the core of the 51st Base Force in September 1942 [[bk:ness-1:418]];[[ja:海軍根拠地隊]].",
+   "strength": "711 authorised, 1,269 at the evacuation [[bk:ness-1:418]]",
+   "with": [
+    "x-hokkai"
+   ],
+   "events": [
+    "aleutians"
+   ],
+   "src": [
+    "bk:ness-1:418",
+    "ja:海軍根拠地隊"
+   ],
+   "uncertain": [],
+   "approx": false
+  },
+  {
+   "id": "n-bf51",
+   "name": "51st Base Force (Kiska)",
+   "ja": "第51根拠地隊",
+   "sh": "51BF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "5th Fleet",
+   "rows": [
+    [
+     "1942-09-15",
+     "Kiska",
+     177.5,
+     52,
+     "Formed around the 5th Guard Unit, with the 5th Air Group and the 51st Communications Unit",
+     false
+    ],
+    [
+     "1943-05-30",
+     "Kiska",
+     177.5,
+     52,
+     "Attu falls; Kiska is isolated with about 2,800 navy men and 2,700 Army",
+     false
+    ],
+    [
+     "1943-07-28",
+     "Kiska",
+     177.5,
+     52,
+     "Garrison evacuated by ships in fog before the American landing",
+     false
+    ]
+   ],
+   "end": "1943-08",
+   "fate": "withdrawn",
+   "into": "",
+   "weak": [
+    [
+     "1943-05-30",
+     "1943-07-28",
+     "Cut off after the loss of Attu and starved of supplies except by submarines [[ja:キスカ島撤退作戦]]"
+    ]
+   ],
+   "summary": "Base force for Kiska, formed on 15 September 1942 around the 5th Guard Unit under Rear Admiral Akiyama Katsuzo (秋山勝三). On 10 June 1943 Kiska held 2,429 Army men and 3,210 navy men, including 1,160 civilians attached to the navy. After the Attu garrison was wiped out in May 1943 the force was evacuated in the 'Ke' operation and disbanded [[ja:キスカ島撤退作戦]];[[ja:海軍根拠地隊]];[[bk:ness-1:418]].",
+   "strength": "3,210 navy men on 10 Jun 1943, of whom 1,160 were civilians [[ja:キスカ島撤退作戦]]",
+   "commanders": [
+    [
+     "1942-09-15",
+     "Rear Admiral Akiyama Katsuzo (秋山勝三)",
+     "to 5 Aug 1943"
+    ]
+   ],
+   "with": [
+    "x-hokkai"
+   ],
+   "events": [
+    "aleutians"
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:キスカ島撤退作戦",
+    "bk:ness-1:418",
+    "en:Special Naval Landing Forces"
+   ],
+   "uncertain": [
+    "Evacuation date: 28 July 1943 in the English page [[en:Special Naval Landing Forces]], while the campaign's event dates in this site end on 29 July [[ja:キスカ島撤退作戦]].",
+    "Ness says the 51st Base Force was formed for the Kuriles and lists 'Kuriles' as its place, while the Japanese list says Kiska. [[bk:ness-1:415]];[[bk:ness-1:416]];[[ja:海軍根拠地隊]]",
+    "The Japanese page gives the navy's strength as 2,800 under Akiyama in one list and 3,210 in another count that includes civilians. [[ja:キスカ島撤退作戦]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-kuril",
+   "name": "Kuril Area Base Force",
+   "ja": "千島方面根拠地隊",
+   "sh": "Kuril",
+   "kind": "navy",
+   "nk": "base",
+   "army": "Northeast Area Fleet",
+   "rows": [
+    [
+     "1943-08-05",
+     "Paramushir",
+     155.8,
+     50.3,
+     "Special base force becomes the Kuril Area Base Force under the new Northeast Area Fleet",
+     true
+    ],
+    [
+     "1944-12-05",
+     "Paramushir",
+     155.8,
+     50.3,
+     "Northeast Area Fleet dissolved; the base force stays",
+     true
+    ],
+    [
+     "1945-06-18",
+     "Paramushir",
+     155.8,
+     50.3,
+     "Dissolved; its units go to the Ominato Guard District",
+     true
+    ]
+   ],
+   "end": "1945-06",
+   "fate": "dissolved",
+   "into": "n-ominato",
+   "summary": "Base force for the Kuril Islands. The special base force that was there was turned into an ordinary base force on 5 August 1943 when the Northeast Area Fleet was formed; its units were the 51st, 52nd and 53rd Guard Units, the 3rd torpedo boat unit and the 15th transport unit. It was dissolved on 18 June 1945 and its units placed under the Ominato Guard District [[ja:北東方面艦隊]];[[ja:大湊警備府]];[[ja:海軍根拠地隊]]. The Shumshu page says that the base force moved its main body to Hokkaido and dissolved, as the Army had done, leaving only the 51st and 52nd Guard Units around Kataoka base in the south of Shumshu. [[ja:占守島の戦い]]",
+   "commanders": [
+    [
+     "1944-01-01",
+     "Rear Admiral Kubo Kuji (久保九次)",
+     "to 15 Jun 1945"
+    ]
+   ],
+   "with": [
+    "f-amph3",
+    "d91"
+   ],
+   "events": [
+    "shumshu"
+   ],
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:北東方面艦隊",
+    "ja:大湊警備府",
+    "ja:占守島の戦い"
+   ],
+   "uncertain": [
+    "The headquarters town is not named in the sources used; the Japanese pages name the Shumshu and Paramushir communications units, so Paramushir is a guess. [[ja:北東方面艦隊]]",
+    "The list gives Niiba Teizo for the special base force with dates '25 February 1945 to 1 January 1944', which cannot be right; it is left out. [[ja:海軍根拠地隊]]",
+    "Ness says the 51st Base Force of September 1942 was for the Kuriles; the Japanese list puts the 51st at Kiska. [[bk:ness-1:415]];[[ja:海軍根拠地隊]]",
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]"
+   ],
+   "approx": true
+  },
+  {
+   "id": "n-guard51",
+   "name": "51st and 52nd Guard Units (Shumshu)",
+   "ja": "第51・第52警備隊",
+   "sh": "51GU",
+   "kind": "navy",
+   "nk": "guard",
+   "army": "Northeast Area Fleet",
+   "rows": [
+    [
+     "1943-08-05",
+     "Paramushir",
+     155.8,
+     50.3,
+     "Under the Kuril Area Base Force",
+     true
+    ],
+    [
+     "1945-06-18",
+     "Kataoka naval base, Shumshu",
+     156.3,
+     50.7,
+     "The Kuril base force dissolves after moving its main body to Hokkaido; the 51st and 52nd Guard Units are left around Kataoka base in the south of Shumshu and are placed under the Ominato Guard District",
+     false
+    ],
+    [
+     "1945-08-18",
+     "Shumshu",
+     156.3,
+     50.7,
+     "Soviet landing on Shumshu; the guard units fight with the Army 91st Division and its tank regiment",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": "",
+   "summary": "Naval guard units of the northern Kurils, part of the Kuril Area Base Force and later the Ominato Guard District. In the Soviet landing on Shumshu in August 1945 the 51st and 52nd Guard Units, with the 91st Division and the Shumshu communications unit, met the landing with all their strength [[ja:海軍陸戦隊]];[[en:Soviet invasion of the Kuril Islands]];[[ja:北東方面艦隊]]. The navy had about 1,500 men on Shumshu under Commander Ito Haruki, and its Type 2 amphibious tanks joined the Army's 11th Tank Regiment in the counterattack of 18 August; some of them survived to be captured. The 51st Guard Unit's battery on Paramushir fired on Soviet ships entering the strait on 20 August. [[ja:占守島の戦い]]",
+   "with": [
+    "f-amph3",
+    "d91"
+   ],
+   "events": [
+    "shumshu"
+   ],
+   "src": [
+    "ja:海軍陸戦隊",
+    "en:Soviet invasion of the Kuril Islands",
+    "ja:北東方面艦隊",
+    "ja:大湊警備府",
+    "ja:占守島の戦い",
+    "bk:dunnigan-encyc:359"
+   ],
+   "uncertain": [
+    "Exact stations of the two guard units are not given; the first rows are placed on Paramushir and approximate. [[ja:北東方面艦隊]]",
+    "Kataoka naval base is named for the units' station in 1945; where the two guard units were in 1943-45 before that is not given. [[ja:占守島の戦い]]",
+    "Dunnigan dates the start of the Soviet offensive to occupy the Kurils 17 August 1945, the day before the Shumshu landing used here, and names Soviet forces of a rifle division, two independent rifle regiments and three naval infantry battalions. [[bk:dunnigan-encyc:359]]"
+   ],
+   "approx": true,
+   "strength": "About 1,500 navy men, including the Shumshu communications unit, under Commander Ito Haruki, in August 1945 [[ja:占守島の戦い]]",
+   "commanders": [
+    [
+     "1945-08",
+     "Commander Ito Haruki (伊藤春樹)",
+     "senior naval officer on Shumshu and commander of the Shumshu communications unit"
+    ]
+   ]
+  },
+  {
+   "id": "n-bf52",
+   "name": "52nd Base Force (Ominato)",
+   "ja": "第52根拠地隊",
+   "sh": "52BF",
+   "kind": "navy",
+   "nk": "base",
+   "army": "Northeast Area Fleet",
+   "rows": [
+    [
+     "1943-05-01",
+     "Ominato",
+     141.15,
+     41.25,
+     "Formed at Ominato with the old cruiser Tokiwa as flagship",
+     false
+    ],
+    [
+     "1944-01-20",
+     "Ominato",
+     141.15,
+     41.25,
+     "Dissolved",
+     false
+    ]
+   ],
+   "end": "1944-01",
+   "fate": "dissolved",
+   "into": "",
+   "summary": "A small base force at Ominato in northern Honshu, formed on 1 May 1943 and dissolved on 20 January 1944. It had the old minelayer Tokiwa as flagship, a gunboat unit, a minesweeping unit and two submarine chasers, and its commander was Rear Admiral Mizui Seiji (水井静治) [[ja:海軍根拠地隊]].",
+   "commanders": [
+    [
+     "1943-05-01",
+     "Rear Admiral Mizui Seiji (水井静治)",
+     "to dissolution"
+    ]
+   ],
+   "src": [
+    "ja:海軍根拠地隊"
+   ],
+   "uncertain": [
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-ominato",
+   "name": "Ominato Guard District",
+   "ja": "大湊警備府",
+   "sh": "Ominat",
+   "kind": "navy",
+   "nk": "district",
+   "army": "Yokosuka Naval District",
+   "rows": [
+    [
+     "1941-11-20",
+     "Ominato",
+     141.15,
+     41.25,
+     "Ominato Defence Station raised to a guard district, under Yokosuka Naval District",
+     false
+    ],
+    [
+     "1945-02-15",
+     "Ominato",
+     141.15,
+     41.25,
+     "Commander of the 12th Air Fleet also takes the guard district",
+     false
+    ],
+    [
+     "1945-06-18",
+     "Ominato",
+     141.15,
+     41.25,
+     "Takes over the Kuril units on dissolution of the Kuril Area Base Force",
+     false
+    ],
+    [
+     "1945-08-10",
+     "Ominato",
+     141.15,
+     41.25,
+     "Heavy air raid on Ominato, 9-10 August",
+     false
+    ]
+   ],
+   "end": "1945-11",
+   "fate": "dissolved",
+   "into": "",
+   "summary": "The Navy's guard district for the north: Hokkaido, Karafuto and northern Honshu. It was raised from the Ominato Defence Station on 20 November 1941, with only three escort ships and four old destroyers. It supported the northern fleet in the Aleutian and Kuril campaigns, and in 1945 gained the Kuril units, an Ominato Naval Guard Unit raised on 1 April and harbour guard units at Muroran, Otaru and Hakodate. It was abolished on 30 November 1945 [[ja:大湊警備府]].",
+   "src": [
+    "ja:大湊警備府",
+    "ja:北東方面艦隊"
+   ],
+   "uncertain": [],
+   "approx": false
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "x-hokkai",
+ "name": "North Seas Garrison",
+ "ja": "北海支隊 / 北海守備隊",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "Hokkaido (7th Division)",
+ "raised": "1942-05",
+ "ended": "1943-07-29",
+ "fate": "dissolved",
+ "fateNote": "Evacuated from Kiska under fog, 29 July 1943",
+ "tag": "Held Kiska, then vanished from it",
+ "stays": [
+  {
+   "from": "1942-06-07",
+   "th": "NOR",
+   "army": "ihq",
+   "place": "Attu",
+   "note": "Landed unopposed as the North Seas Detachment. Hayashi says the detachment, under Maj Hozumi Matsutoshi and built around a single infantry battalion, landed on Kiska on 7 June and on Attu the next day, and that the planned occupation of Adak was cancelled on 25 June [[bk:hayashi-kogun:56]]."
+  },
+  {
+   "from": "1942-09",
+   "th": "NOR",
+   "army": "ihq",
+   "place": "Kiska",
+   "note": "Moved from Attu; became the North Seas Garrison on 24 October. Hayashi says that on 24 October 1942 the detachment was reinforced and renamed the Hokkai Garrison Unit under Maj Gen Mineki Juichiro, with three infantry battalions, under the operational control of the Fifth Fleet commander [[bk:hayashi-kogun:57]]."
+  },
+  {
+   "from": "1943-02-05",
+   "th": "NOR",
+   "army": "district",
+   "place": "Kiska",
+   "note": "Passed from the navy's 5th Fleet to the army's Northern Army."
+  }
+ ],
+ "regiments": [
+  "301st Independent Infantry Battalion (1942)",
+  "1st Sector Unit, three battalions (1943)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Hozumi Matsutoshi",
+   "ja": "穂積松年",
+   "from": "1942-05"
+  },
+  {
+   "name": "Mineki Juichiro",
+   "ja": "峯木十一郎",
+   "from": "1942-10-24"
+  }
+ ],
+ "strengthNote": "About 1,150 men in the original detachment.",
+ "summary": "A battalion group from Hokkaido occupied Attu in the Aleutians and later moved to Kiska. Enlarged into a garrison for the whole chain, it was left exposed when the Americans retook Attu. It escaped from Kiska before the Allied landing.",
+ "story": [
+  {
+   "date": "1942-06-07",
+   "title": "Attu",
+   "text": "Hozumi's force of about 1,150 landed and secured the island the next day [[ja:アッツ島の戦い]]."
+  },
+  {
+   "date": "1942-08-25",
+   "title": "Move to Kiska",
+   "text": "Headquarters ordered Attu abandoned in favour of Kiska. About 40 Aleut inhabitants were taken along."
+  },
+  {
+   "date": "1942-10-24",
+   "title": "A larger garrison",
+   "text": "A new garrison command was created under Mineki. Attu was reoccupied days later."
+  },
+  {
+   "date": "1943-07-29",
+   "title": "Escape from Kiska",
+   "text": "The garrison was withdrawn unseen. Allied troops landed on an empty island on 15 August. EN gives the evacuation as 28 July in one place and 29 July in another [[en:Battle of Attu; en:Aleutian Islands campaign]]. Morton has the evacuation force anchoring in Kiska harbour at 1340 on 29 July, embarking over 5,000 men in 55 minutes and being back in the Kurils (Paramushiro) by 1 August [[bk:morton-strategy:433]]; Hayashi says all personnel reached Etorofu on 31 July and 1 August [[bk:hayashi-kogun:57]]."
+  }
+ ],
+ "detached": [
+  "x-attu"
+ ],
+ "splitFrom": {
+  "unit": "d7",
+  "date": "1942-05"
+ },
+ "mergeTo": null,
+ "sources": [
+  "ja:アッツ島の戦い",
+  "ja:第7師団 (日本軍)",
+  "en:Aleutian Islands campaign",
+  "bk:hayashi-kogun:56",
+  "bk:hayashi-kogun:57",
+  "bk:morton-strategy:283",
+  "bk:morton-strategy:433",
+  "bk:dunnigan-encyc"
+ ],
+ "uncertain": [
+  "The formation month is taken from the Aleutian order of 5 May 1942.",
+  "The return to the Kurils and the garrison's later fate are not in the sources used, so this page ends with the evacuation and 'dissolved' is an inference.",
+  "Until February 1943 operational command lay mostly with the navy's 5th Fleet; 'ihq' is used because the schema has no naval code.",
+  "The reading of Hozumi's given name (松年) is uncertain.",
+  "The Kiska evacuation date differs inside EN: 28 July [[en:Battle of Attu]] and in one passage of [[en:Aleutian Islands campaign]], 29 July in another passage of the same article. The 29 July date is used for this page's end.",
+  "Evacuation date: Morton gives 29 July for the arrival of the evacuation force in Kiska harbour [[bk:morton-strategy:433]], supporting the 29 July end date above over EN's 28 July; Dunnigan and Nofi say the force took out 5,100 men at the end of July [[bk:dunnigan-encyc]] (entry 'Aleutian Islands, Alaska').",
+  "Where the garrison landed: Hayashi says Etorofu [[bk:hayashi-kogun:57]], Morton says Paramushiro, in the northern Kurils [[bk:morton-strategy:433]]; Dunnigan and Nofi say 'the Kuriles'. Not resolved.",
+  "Landing places and strength: Hayashi has the first landing on Kiska on 7 June and the Attu landing the next day, with a force built around one battalion [[bk:hayashi-kogun:56]]; JA (used in the first stay) has Attu on 7 June with about 1,150 men [[ja:アッツ島の戦い]]; Morton has both islands on 7 June [[bk:morton-strategy:283]]. Dunnigan and Nofi say about 1,200 troops landed on each island [[bk:dunnigan-encyc]], which is double the single-battalion figure in Hayashi and JA. Kiska's garrison before the evacuation is given as about 5,400 by Dunnigan and Nofi and 'almost 6,000' by Morton [[bk:dunnigan-encyc; bk:morton-strategy:433]]."
+ ]
+}

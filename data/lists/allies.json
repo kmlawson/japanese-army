@@ -1,0 +1,656 @@
+{
+ "id": "allies",
+ "title": "Armies of the client states in China",
+ "ja": null,
+ "lead": "Japan raised armies for the states it set up in Manchuria, Inner Mongolia and occupied China. They numbered several hundred thousand men on paper. This page lists them by regime, with strengths and the Japanese units they worked with.",
+ "intro": [
+  "These forces freed Japanese troops for other fronts. They guarded railways, hunted guerrillas and policed towns. Their quality was low, and Japanese advisers controlled their ammunition.",
+  "Manchukuo's army came first, in 1932, though the Xing'an Mongol and Pacification forces date from 1931. In North China Prince De's guard dates from 1929, East Hebei's force from 1935 and the Provisional Government's army from 1938. The Nanjing government's army grew from 1940. Figures come from Jowett's survey, which leans on Allied intelligence reports and is uncertain."
+ ],
+ "introSrc": [
+  "bk:jowett-allies:8",
+  "bk:jowett-allies:9",
+  "bk:jowett-allies:14",
+  "bk:li-north-china:210"
+ ],
+ "groups": [
+  {
+   "title": "Manchukuo Army, by year and district army",
+   "text": "Strength fell from a 1932 core taken over from the Young Marshal's army to a 1935 district system, then rose again with conscription after 1940. Japanese advisers sat at every level.",
+   "src": [
+    "bk:jowett-allies:8",
+    "bk:jowett-allies:10",
+    "bk:jowett-allies:36"
+   ],
+   "rows": [
+    {
+     "name": "Manchukuo Army, 1932 establishment",
+     "formed": "1932-04",
+     "from": "About 60,000 surrendered troops of Zhang Xueliang's Northeastern Army (Chang Hsueh-liang), cut from 300,000",
+     "where": "Seven provincial guard armies: Fengtian, Jilin, Heilongjiang, East, North and South Xing'an, Rehe (Jehol), plus a capital cavalry brigade and River Fleet",
+     "fate": "Reorganised Aug 1934",
+     "note": "111,044 men by the book's table; Fengtian guard army 20,541, Jilin 34,287, Heilongjiang 25,162, Rehe 17,945. Army and Navy Act of 15 Apr 1932",
+     "src": [
+      "bk:jowett-allies:8",
+      "bk:jowett-allies:9"
+     ]
+    },
+    {
+     "name": "Manchukuo Army, 1935 establishment",
+     "formed": "1934-08",
+     "from": "The 1932 guard armies regrouped into five districts of two or three zones",
+     "where": "1st Fengtian (Yu Zhishan), 2nd Jilin (Qi Xing), 3rd Qiqihar (Zhang Wentao), 4th Harbin (Yu Chengshen), 5th Chengde (Zhang Haipeng)",
+     "fate": "Expanded by conscription from April 1940",
+     "note": "79,329 men; each district had a Teaching Unit, mixed brigades (1st-26th) and cavalry brigades. Mixed brigade 1,515-2,414 men, cavalry brigade 1,075-1,500, infantry regiment 899",
+     "src": [
+      "bk:jowett-allies:10",
+      "bk:jowett-allies:11"
+     ]
+    },
+    {
+     "name": "1st District Army, Fengtian (Mukden)",
+     "formed": "1934-08",
+     "from": "Fengtian Guard Army",
+     "where": "Fengtian",
+     "fate": null,
+     "note": "Commander Gen Yu Zhishan; 12,321 men; 1st Teaching Unit, 1st-6th Mixed Brigades",
+     "src": [
+      "bk:jowett-allies:10"
+     ]
+    },
+    {
+     "name": "2nd District Army, Jilin",
+     "formed": "1934-08",
+     "from": "Jilin Guard Army",
+     "where": "Jilin",
+     "fate": null,
+     "note": "Commander Gen Qi Xing (Chi Hsing); 7th-10th Mixed, 2nd-4th Cavalry Brigades; strength about 13,185 or 13,938 (scan order uncertain)",
+     "src": [
+      "bk:jowett-allies:10"
+     ]
+    },
+    {
+     "name": "3rd District Army, Qiqihar",
+     "formed": "1934-08",
+     "from": "Heilongjiang Guard Army",
+     "where": "Qiqihar",
+     "fate": null,
+     "note": "Commander Gen Zhang Wentao; 11th-15th Mixed and 5th Cavalry Brigades",
+     "src": [
+      "bk:jowett-allies:10"
+     ]
+    },
+    {
+     "name": "4th District Army, Harbin",
+     "formed": "1934-08",
+     "from": "Jilin and Heilongjiang elements",
+     "where": "Harbin",
+     "fate": null,
+     "note": "Commander Gen Yu Chengshen; 16th-23rd Mixed and 6th Cavalry Brigades; about 17,827 men",
+     "src": [
+      "bk:jowett-allies:10"
+     ]
+    },
+    {
+     "name": "5th District Army, Chengde",
+     "formed": "1934-08",
+     "from": "Rehe Guard Army",
+     "where": "Chengde (Jehol)",
+     "fate": null,
+     "note": "Commander Gen Zhang Haipeng (Chang Hai-peng); 24th-26th Mixed and 7th Cavalry Brigades; 9,294 men",
+     "src": [
+      "bk:jowett-allies:10",
+      "bk:jowett-allies:11"
+     ]
+    },
+    {
+     "name": "Manchukuo Army, 1944",
+     "formed": "1944",
+     "from": "Conscription law of April 1940, fully in force April 1941",
+     "where": "Manchukuo",
+     "fate": "Dissolved Aug 1945",
+     "note": "200,000-220,000 by Soviet intelligence: 1 Pacification Division, 1 Guards Brigade, about 21 mixed brigades, 6 cavalry brigades, 1 cavalry division, 11 heavy artillery units, 5 AA regiments. Dunnigan notes a lot of horse cavalry in the Manchukuoan and collaborationist armies, kept mounted to the end of the war.",
+     "src": [
+      "bk:jowett-allies:36",
+      "bk:dunnigan-encyc:147"
+     ]
+    },
+    {
+     "name": "Manchukuo Army, August 1945",
+     "formed": "1945-08",
+     "from": "As above",
+     "where": "Manchukuo; cavalry met the Soviets at Hailar, Fuchin, Jiamusi",
+     "fate": "Collapsed 8-21 Aug 1945; about 75,000 men absorbed by the Communists",
+     "note": "About 200,000 men; Leavenworth Papers say 8 infantry and 7 cavalry divisions. Worked with the 80th Independent Mixed Brigade and 119th Division at Hailar",
+     "src": [
+      "bk:jowett-allies:36",
+      "bk:jowett-allies:37",
+      "bk:jowett-allies:38"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Manchukuo Army, special units",
+   "text": null,
+   "src": [
+    "bk:jowett-allies:31",
+    "bk:jowett-allies:34"
+   ],
+   "rows": [
+    {
+     "name": "Xing'an Army (Hsing An Chun), Mongol",
+     "formed": "1931",
+     "from": "3,000 Fengtian-arsenal rifles given to Mongol malcontents; later the Mongolian school cadre",
+     "where": "Xing'an Province garrisons: west (3rd-4th Cav Regts), east (5th-6th), north (7th-8th); 1938 Xing'an Military District; 12 cavalry regiments by 1938-39",
+     "fate": "Absorbed into the Manchukuo Army 1940 as 9th and 10th Military Districts; 3rd, 4th and 11th Cav Regts went to the Iron Stone Unit in 1944",
+     "note": "About 2,000 men per 'army' at first; 1st, 2nd, 6th Cav Regts fought in the Three Rivers region 1936-37; reinforced 5th Cav Regt fought with the Japanese in the Great Wall passes in late 1937",
+     "src": [
+      "bk:jowett-allies:32",
+      "bk:jowett-allies:33",
+      "bk:jowett-allies:34"
+     ]
+    },
+    {
+     "name": "Pacification Army / 1st Division (Jing'an Dui, Ching An Tui)",
+     "formed": "1931-10",
+     "from": "Raised in Mukden by a retired Japanese officer from ex-Young Marshal soldiers and vagrants",
+     "where": "Mukden arsenal quarters",
+     "fate": "Pacification Army Mar 1932; Division Feb 1938; 1st Division June 1940 to Aug 1945",
+     "note": "Two infantry regiments, a cavalry regiment, an artillery battalion in 1932; paid three times a month",
+     "src": [
+      "bk:jowett-allies:34"
+     ]
+    },
+    {
+     "name": "Asano Brigade (White Russian)",
+     "formed": "1938",
+     "from": "White Russian volunteers, idea of Col Kawabe in 1936; led by adviser Col Asano Takashi",
+     "where": "Erchan on the Sungari, 60 miles from Harbin",
+     "fate": "Almost destroyed at Nomonhan 1939; rebuilt for sabotage; in the Soviet invasion in 1945, fate unknown",
+     "note": "200 men, then 700 in five companies; reported 4,000 with Cossacks by 1945; fought with the 23rd Division at Nomonhan as scouts. Dunnigan says the White Russian contingent raised for special operations in Manchuria apparently was never employed, which differs from the Nomonhan service here.",
+     "src": [
+      "bk:jowett-allies:29",
+      "bk:jowett-allies:30",
+      "bk:dunnigan-encyc:335"
+     ]
+    },
+    {
+     "name": "Unit 53 / Unit 868",
+     "formed": "1941-09",
+     "from": "2nd Manchukuo Guerrilla Detachment; first 100 recruits mostly Mongols",
+     "where": "Under the Kwantung Army intelligence section",
+     "fate": null,
+     "note": "Covert raids into Siberia",
+     "src": [
+      "bk:jowett-allies:34"
+     ]
+    },
+    {
+     "name": "Jiandao Dui (Chientao Tui), Korean Special Detachment",
+     "formed": "1938-12-15",
+     "from": "Ethnic Koreans of Jiandao Province, idea of a Korean businessman, Nov 1937",
+     "where": "Jiandao, then Hebei from 1944",
+     "fate": "Fate unknown after 1945",
+     "note": "Headquarters, two infantry companies, a mortar battery; about 700 recruits a year; fought guerrillas, reported ruthless",
+     "src": [
+      "bk:jowett-allies:34",
+      "bk:jowett-allies:35"
+     ]
+    },
+    {
+     "name": "Iron Stone Unit (Tesseki Butai)",
+     "formed": "1944-09",
+     "from": "Chinese, Korean and Japanese infantry plus Mongol cavalry, with Xing'an cavalry regiments",
+     "where": "South-western Manchukuo",
+     "fate": "Heavy losses, probably destroyed Aug 1945",
+     "note": "Infantry brigade about 4,750, cavalry brigade about 5,000; Type 99 rifles and Type 93 heavy machine guns",
+     "src": [
+      "bk:jowett-allies:35"
+     ]
+    },
+    {
+     "name": "Special Guard Corps and capital guard units",
+     "formed": "1932",
+     "from": "Chief Executive's guard corps of Manchu men; Independent Cavalry Corps (ex-4th Cavalry Brigade)",
+     "where": "Hsinking (Xinjing, Changchun); cavalry moved there Mar 1933",
+     "fate": null,
+     "note": "Garrison also included the Kirin Railway Corps",
+     "src": [
+      "bk:jowett-allies:31"
+     ]
+    },
+    {
+     "name": "Local defence guards (Japanese settlers)",
+     "formed": "1930s",
+     "from": "Japanese immigrant farmers",
+     "where": "Settlement villages",
+     "fate": null,
+     "note": "Armed with Snider and captured rifles",
+     "src": [
+      "bk:jowett-allies:30",
+      "bk:jowett-allies:31"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Inner Mongolian Army",
+   "text": "Prince De's Mongols were Japan's proxy force in Chahar and Suiyuan, backed by Kwantung Army staff officers.",
+   "src": [
+    "bk:jowett-allies:50",
+    "bk:jowett-allies:55",
+    "bk:jowett-allies:88"
+   ],
+   "rows": [
+    {
+     "name": "Prince De's security force (Bao'an Dui, Pao An Tui)",
+     "formed": "1929",
+     "from": "Prince De of West Sunid (De Wang, Teh Wang), with arms from the Young Marshal",
+     "where": "Chahar",
+     "fate": "Grew into the army below",
+     "note": "About 900 men with two Japanese advisers",
+     "src": [
+      "bk:jowett-allies:52"
+     ]
+    },
+    {
+     "name": "Inner Mongolian Army, Suiyuan campaign",
+     "formed": "1936-08",
+     "from": "Mongols, deserters, bandits and Li Shouxin's Manchukuo contingent",
+     "where": "Suiyuan; beaten at Hongor and Bailingmiao Nov-Dec 1936; retook Bailingmiao 3 Oct 1937",
+     "fate": "Disbanded into later divisions",
+     "note": "9-10,000 men: Li Shouxin 3,000 Rehe Mongols, Bao Yueqing 1,000 Chahar Mongols and 2,000 8th Division, De's own 1,000, irregulars 2-3,000. Japanese staff officers ran the attack; Japanese planes, tanks and armoured cars supported. Kogun calls it the Kwantung Army's own Inner Mongolia Army and dates its defeat by General Fu Zuoyi's army to Nov 1936.",
+     "src": [
+      "bk:jowett-allies:55",
+      "bk:jowett-allies:56",
+      "bk:hayashi-kogun:9"
+     ]
+    },
+    {
+     "name": "Inner Mongolian Army, 1940-45",
+     "formed": "1937",
+     "from": "Federated government under Prince De (Oct 1937)",
+     "where": "Zhangjiakou (Kalgan) and Chahar",
+     "fate": "Overrun by Soviet-Mongol forces Aug 1945",
+     "note": "About 18,000 per Allied intelligence in 1941, 4,000-10,000 in 1943, 4,400 in the 1943 British list. Commander in chief Li Shouxin. Final: 6 divisions, 3 independent brigades, 5 defence divisions. Kogun has Outer Mongolian cavalry and a small Soviet force appear near Kalgan in Aug 1945.",
+     "src": [
+      "bk:jowett-allies:88",
+      "bk:jowett-allies:89",
+      "bk:jowett-allies:133",
+      "bk:hayashi-kogun:175"
+     ]
+    },
+    {
+     "name": "Great Han Righteous Army (Wang Ying)",
+     "formed": "1936",
+     "from": "Two divisions recruited in south Chahar",
+     "where": "North of the Great Wall; attacked east Suiyuan Jan 1937",
+     "fate": "Heavy losses; later Western Suiyuan Army",
+     "note": "Commander Wang Ying",
+     "src": [
+      "bk:jowett-allies:57"
+     ]
+    },
+    {
+     "name": "Western Suiyuan (Self-Government) Army",
+     "formed": "1940",
+     "from": "Wang Ying's force",
+     "where": "Baotou",
+     "fate": null,
+     "note": "2,230 men in three divisions (1,000, 630, 600)",
+     "src": [
+      "bk:jowett-allies:85",
+      "bk:jowett-allies:133"
+     ]
+    },
+    {
+     "name": "Kanbao fight, Aug 1945",
+     "formed": "1945-08-15",
+     "from": "3rd, 5th and 7th Inner Mongolian cavalry 'divisions'",
+     "where": "Kanbao",
+     "fate": "Defeated in two days; 1,635 captured",
+     "note": "Against the Soviet-Mongol cavalry mechanised group; 1st Cavalry Division north of Zhangjiakou brushed aside earlier",
+     "src": [
+      "bk:jowett-allies:89",
+      "bk:hayashi-kogun:175"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "East Hebei (East Hopei)",
+   "text": "A demilitarized-zone regime set up by the Kwantung Army after the Tanggu Truce of 31 May 1933 and ended by a mutiny.",
+   "src": [
+    "bk:jowett-allies:41",
+    "bk:jowett-allies:43",
+    "bk:li-north-china:6"
+   ],
+   "rows": [
+    {
+     "name": "East Hebei Autonomous Government forces (Peace Preservation Corps)",
+     "formed": "1935-11-25",
+     "from": "Peace Preservation Corps (Bao'an Dui) of the demilitarized zone; Yin Rugeng",
+     "where": "Tongzhou (Tungchow), 25 percent of Hebei, 4 million people",
+     "fate": "Mutinied 29 Jul 1937; some stayed as a 4,000-man force on the Beijing-Shanhaiguan railway",
+     "note": "About 18,000 in May 1937: four corps (Tongzhou, Zunhua, Wanzhou, Tangshan) of 4,000 and a training corps of 2,000. Rifles only. Each sub-brigade had a Japanese adviser",
+     "src": [
+      "bk:jowett-allies:43",
+      "bk:jowett-allies:44",
+      "bk:li-north-china:210"
+     ]
+    },
+    {
+     "name": "Tongzhou mutiny",
+     "formed": "1937-07-29",
+     "from": "Several thousand men of the East Hebei 1st and 2nd Corps, with remnants of 800 Nationalist 29th Army troops",
+     "where": "Tongzhou",
+     "fate": "End of the separate state",
+     "note": "Over 250 civilians killed in the massacre of the Japanese population, about 60 survived; about 20 soldiers killed, including Lt Col Hosoki. The attackers were reported at over 5,000. Yin Rugeng was rescued while the mutineers expected to hand him to the 29th Army. Afterward the bulk of the East Hebei army served beside the 5th and 20th Divisions near Beijing-Tianjin",
+     "src": [
+      "bk:jowett-allies:43",
+      "bk:jowett-allies:44",
+      "bk:li-north-china:50"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Provisional Government and North China forces",
+   "text": "Japan kept the Beijing regime unarmed after Tongzhou, then built an army after the Hundred Regiments Offensive.",
+   "src": [
+    "bk:jowett-allies:44",
+    "bk:jowett-allies:87",
+    "bk:li-north-china:210"
+   ],
+   "rows": [
+    {
+     "name": "Provisional Government police",
+     "formed": "1937-12-14",
+     "from": "Police force of about 5,000",
+     "where": "Beijing and North China",
+     "fate": "Replaced by the army below",
+     "note": "Lightly armed; 400-man bodyguard added",
+     "src": [
+      "bk:jowett-allies:44",
+      "bk:jowett-allies:47",
+      "bk:li-north-china:210"
+     ]
+    },
+    {
+     "name": "Provisional Government Army",
+     "formed": "1938-05",
+     "from": "Tongzhou academy graduates plus ex-Nationalist officers",
+     "where": "1st Brigade Beijing (Liu Fengzhi), 2nd Baoding (Huang Nanpeng), 3rd Kaiping (Lu Chengsheng); 7th Indep Regt Tianjin, 8th Jinan, Sept 1939",
+     "fate": "Became the North China Political Council army 1940",
+     "note": "Target 13,200 men in eight regiments of 1,650; each brigade had a Japanese adviser. Pay 15-18 dollars a month",
+     "src": [
+      "bk:jowett-allies:44",
+      "bk:jowett-allies:45"
+     ]
+    },
+    {
+     "name": "North China Political Council Army",
+     "formed": "1940-03",
+     "from": "Provisional Government army",
+     "where": "North China, guarding railways and roads",
+     "fate": "1,500-man unit shot its officers and joined guerrillas",
+     "note": "22 regiments Oct 1940 (26,000 men, aim 41,000); 30 regiments Nov 1942, each under 1,000 men. Regiment of 1,650 men in May 1941. Divisions capped at 5,000 in 1943",
+     "src": [
+      "bk:jowett-allies:86",
+      "bk:jowett-allies:87",
+      "bk:jowett-allies:88"
+     ]
+    },
+    {
+     "name": "North China Armed Militia",
+     "formed": "1943-09-28",
+     "from": "Reservists, Xin Min youth corps (Hsin Min), Red Spears",
+     "where": "North China",
+     "fate": null,
+     "note": "200,000 of all militia types, many with spears; some stood in for Japanese divisions sent away",
+     "src": [
+      "bk:jowett-allies:87"
+     ]
+    },
+    {
+     "name": "Special Security Unit (Japanese)",
+     "formed": "1943-09",
+     "from": "Regular Japanese infantry kept in East Hebei",
+     "where": "Cities and railways, East Hebei",
+     "fate": null,
+     "note": "About 6,000 armed men by October 1943; Li says its terror aided Communist infiltration",
+     "src": [
+      "bk:li-north-china:223",
+      "bk:li-north-china:224"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reformed Government",
+   "text": null,
+   "src": [
+    "bk:jowett-allies:47",
+    "bk:jowett-allies:49"
+   ],
+   "rows": [
+    {
+     "name": "Reformed Government Army",
+     "formed": "1938-03-28",
+     "from": "Ex-Nationalist soldiers under the Pacification Ministry (Ren Yuandao; Huang Qixing)",
+     "where": "Nanjing; five Pacification Districts (1st Zhejiang-Jiangxi, 2nd-4th south and 5th north of the Yangtze)",
+     "fate": "Absorbed Mar 1940 into the 1st Front Army",
+     "note": "About 10,000 men Dec 1938, 30,000 in 10 regiments of 3,000 by Nov 1939; academy of 320 cadets with 20 Japanese instructors",
+     "src": [
+      "bk:jowett-allies:47",
+      "bk:jowett-allies:49"
+     ]
+    },
+    {
+     "name": "Dadao Police (Ta-Tao), Greater Shanghai",
+     "formed": "1937-12-05",
+     "from": "Surrendered guerrillas and ex-prisoners",
+     "where": "Shanghai outside the Concessions",
+     "fate": "Expanded under Nanjing",
+     "note": "64 men Jan 1939, 5,662 June, 6,125 July 1939, 7,501 Jan 1941",
+     "src": [
+      "bk:jowett-allies:58",
+      "bk:jowett-allies:59"
+     ]
+    },
+    {
+     "name": "Water Patrol Corps",
+     "formed": "1939-06",
+     "from": "Vice-Adm Xu Jianding (Hsu Chien-ting)",
+     "where": "Coast, Yangtze, Lake Tai",
+     "fate": null,
+     "note": "Few vessels",
+     "src": [
+      "bk:jowett-allies:49"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nanjing government's armies (from March 1940)",
+   "text": "Most growth came from whole Nationalist units defecting with their commanders.",
+   "src": [
+    "bk:jowett-allies:66",
+    "bk:jowett-allies:72"
+   ],
+   "rows": [
+    {
+     "name": "1st Front Army (Su-Zhe-Wan)",
+     "formed": "1940-03",
+     "from": "Reformed Government army under Ren Yuandao",
+     "where": "Nanjing and Shanghai area",
+     "fate": "In 1943 listed as Ren's army",
+     "note": "About 20,000 in 1940; seven divisions; 25,343 as printed in March 1943 (components 22,823)",
+     "src": [
+      "bk:jowett-allies:66",
+      "bk:jowett-allies:131"
+     ]
+    },
+    {
+     "name": "Capital Garrison divisions",
+     "formed": "1941-05",
+     "from": "Brigade of May 1941; 2nd Division Sept 1942, plus 1st and 3rd",
+     "where": "Nanjing",
+     "fate": null,
+     "note": "Best equipped; Arisaka rifles; about 30,000 as 'Metropolitan Defence Army' Jan 1943",
+     "src": [
+      "bk:jowett-allies:76",
+      "bk:jowett-allies:72"
+     ]
+    },
+    {
+     "name": "Salt Tax Police",
+     "formed": "1940-07",
+     "from": "Loyal and Righteous Army men and prisoners, under Zhou Fohai",
+     "where": "Shanghai, then Jiangsu and Zhejiang",
+     "fate": "Moved out because Japan distrusted it",
+     "note": "Up to 20-30,000 men",
+     "src": [
+      "bk:jowett-allies:77"
+     ]
+    },
+    {
+     "name": "1st Group Army (Li Changjiang)",
+     "formed": "1941-03",
+     "from": "Nationalist guerrilla deputy commander, defected with 30,000",
+     "where": "North Jiangsu",
+     "fate": "Used against the New Fourth Army",
+     "note": "24th-27th Divisions; 4 divisions and brigades in 1943; 34,400 as printed 1943",
+     "src": [
+      "bk:jowett-allies:67",
+      "bk:jowett-allies:72"
+     ]
+    },
+    {
+     "name": "2nd Front Army (Sun Liangcheng)",
+     "formed": "1942-04",
+     "from": "Defector with 25,000",
+     "where": "Shandong-Hebei, then Yangzhou-Huai'an",
+     "fate": null,
+     "note": "IV and V Corps of five divisions; later about 18,000 or 20,000",
+     "src": [
+      "bk:jowett-allies:68",
+      "bk:jowett-allies:136"
+     ]
+    },
+    {
+     "name": "Wu Huawen's army (Wu Wen-hua in the book)",
+     "formed": "1943-01",
+     "from": "Nationalist defector, 40,000 men",
+     "where": "South Shandong, Tianjin-Pukou railway",
+     "fate": null,
+     "note": "Fought with the Japanese at Lonan, May 1943; 1,200 killed, 3,000 wounded",
+     "src": [
+      "bk:jowett-allies:82",
+      "bk:jowett-allies:137"
+     ]
+    },
+    {
+     "name": "Nanjing forces, October 1943",
+     "formed": "1943-10",
+     "from": "Nanjing sources",
+     "where": "Central and South China",
+     "fate": null,
+     "note": "42 divisions, 5 independent brigades, 15 independent regiments. Dunnigan puts the whole Wang Jingwei army at about 20 divisions, up to a million men by some estimates, of whom nearly 500,000 were former Nationalist or warlord troops, about 300,000 were recruited by the Wang government, and the rest were police and militia.",
+     "src": [
+      "bk:jowett-allies:72",
+      "bk:dunnigan-encyc:163"
+     ]
+    },
+    {
+     "name": "Order of battle, March 1943 (British)",
+     "formed": "1943-03",
+     "from": "British intelligence report of 17 Mar 1943",
+     "where": "North, East, Central and South China, Inner Mongolia, Manchukuo",
+     "fate": null,
+     "note": "North China 93,280; East 159,570; Central 49,000; South 47,000; Inner Mongolia 17,130; Manchukuo 349,510; total 694,640",
+     "src": [
+      "bk:jowett-allies:130",
+      "bk:jowett-allies:133"
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "Japanese control through advisers",
+   "text": [
+    "Every Manchukuo unit had Japanese officers. The top tier were Kwantung Army officers who kept the ammunition stores. Below them came reserve officers, one at each regiment and battalion, and former NCOs as platoon leaders. The book adds that Manchukuo's Military Adviser Department dates from July 1932.",
+    "In China the pattern repeated. East Hebei sub-brigades and Provisional Government brigades each had a Japanese adviser. Li adds a Sino-Japanese treaty of 27 April 1938 that let Japan place advisers in administration, police and military posts, and adviser corps at every level by 1942. Ammunition was the main lever: Nanjing units got 5 to 30 rounds a man, and artillery stayed with advisers."
+   ],
+   "src": [
+    "bk:jowett-allies:13",
+    "bk:jowett-allies:14",
+    "bk:jowett-allies:76",
+    "bk:li-north-china:89",
+    "bk:li-north-china:229"
+   ]
+  },
+  {
+   "title": "Why men served",
+   "text": [
+    "Pay and food. The book says most puppet soldiers fought to fill a rice bowl, and many came over with a commander they were loyal to. Manchukuo recruits sent to China had their families registered as hostages. Conscription began in Manchukuo in April 1940, with about 10 percent of each age class taken.",
+    "Li notes the North China Army first disarmed units that declared for Japan, then built its army from new recruits instead."
+   ],
+   "src": [
+    "bk:jowett-allies:4",
+    "bk:jowett-allies:5",
+    "bk:jowett-allies:27",
+    "bk:jowett-allies:28",
+    "bk:li-north-china:201"
+   ]
+  },
+  {
+   "title": "Mutinies and desertion",
+   "text": [
+    "Mutinies were common. 2,000 men at Wukimiho and the 7th Cavalry went over in 1932. A Chinese commander killed all his Japanese advisers and defected in January 1940. At Nomonhan the Shihlan Detachment broke on 19 Aug 1939. Manchukuo pilots mutinied in January 1941 and river-fleet crews killed Japanese officers in August 1945. In North China the Tongzhou mutiny of 29 July 1937 was the worst case, and a 1,500-man Council unit later shot its officers.",
+    "Nanjing defections ran the other way: 12, 15 and 42 generals in 1941-43 by Nationalist count. Some Communists and Nationalists claimed many defected on Chongqing's orders. The book treats this as a claim."
+   ],
+   "src": [
+    "bk:jowett-allies:8",
+    "bk:jowett-allies:27",
+    "bk:jowett-allies:87",
+    "bk:jowett-allies:91",
+    "bk:jowett-allies:101"
+   ]
+  },
+  {
+   "title": "The end in August 1945",
+   "text": [
+    "The Soviet attack began 8 Aug 1945. Manchukuoan cavalry surrendered at Hailar, Fuchin fell on 11 Aug and Jiamusi on 16 Aug. In Hsinking the Manchukuoans and Japanese fought each other 13-19 Aug; surrender came 21 Aug. The Soviets claimed 30,700 non-Japanese prisoners. The Communists took about 75,000 ex-Manchukuo soldiers.",
+    "Inner Mongolians lost at Kanbao on 15 Aug. In China most Nanjing units handed over arms to the Nationalists after 2 Sept 1945, and several generals were told to hold ground against the Communists."
+   ],
+   "src": [
+    "bk:jowett-allies:36",
+    "bk:jowett-allies:37",
+    "bk:jowett-allies:38",
+    "bk:jowett-allies:74"
+   ]
+  }
+ ],
+ "differ": [
+  "Jowett gives the Manchukuo Army as 79,329 in 1935 and 200,000-220,000 in 1944, but his March 1943 British table lists 328,000 in the body and 349,510 in its totals.",
+  "Jowett counts regular North China Council troops as 22 regiments, then 41,000 men (Oct-Nov 1940); Li gives the regular army as 41,000 but a total puppet army of about 52,000 in 1941 that did not rise.",
+  "Jowett says the Provisional Government Army began in 1938; Li says the Japanese abandoned the unarmed policy only after the Hundred Regiments Offensive (1940) and cites an IGHQ instruction of 30 Jan 1941, so the 1938 force was small.",
+  "Jowett lists Inner Mongolian strength as 50,000 (propaganda), 18,000, 4,000-10,000, 4,400 and 44,000 (Leavenworth, Aug 1945) for different dates.",
+  "Printed appendix totals do not always add up, such as the 1st Area Army (25,343 printed, 22,823 added).",
+  "Wang Jingwei's death is given as 10 Nov 1944 in the text and 1943 in Appendix B.",
+  "Best vol. 2 cites Boyle for the Reformed Government as March 1938 and the Mongol federation as October 1937 at Huhehot (Hohhot); Jowett dates Prince De's break with Nanjing to February 1936.",
+  "Dunnigan counts about 20 divisions in the Nanjing army and up to a million men; Jowett's October 1943 table here lists 42 divisions and the British list of March 1943 about 694,640 men for all areas. [[bk:dunnigan-encyc:163]]",
+  "Dunnigan says the White Russian force was apparently never used; the Asano Brigade here fought at Nomonhan as scouts. [[bk:dunnigan-encyc:335]]",
+  "Dunnigan puts the total raised in all Japanese satellite formations, from China to Burma, India and Indonesia, at about 1.5 million, mostly dragooned and poorly led. [[bk:dunnigan-encyc:335]]"
+ ],
+ "sources": [
+  "bk:jowett-allies",
+  "bk:li-north-china",
+  "bk:hayashi-kogun",
+  "bk:dunnigan-encyc"
+ ]
+}

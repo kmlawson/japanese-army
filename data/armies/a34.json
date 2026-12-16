@@ -1,0 +1,101 @@
+{
+ "id": "a34",
+ "name": "34th Army",
+ "ja": "第34軍",
+ "callsign": "呂武 Robu, later 展 Ten",
+ "level": "army",
+ "theatre": "CCH",
+ "hq": "Hankou → Hamhung (northern Korea)",
+ "periods": [
+  {
+   "from": "1944-07-03",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1944-07-03",
+   "army": "cea"
+  },
+  {
+   "from": "1944-08-26",
+   "army": "aa6"
+  },
+  {
+   "from": "1945-06-18",
+   "army": "kwantung"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Sano Tadayoshi",
+   "ja": "佐野忠義",
+   "from": "1944-07-05"
+  },
+  {
+   "name": "Kushibuchi Senichi",
+   "ja": "櫛淵鍹一",
+   "from": "1945-01-12"
+  }
+ ],
+ "tag": "Guarded Wuhan during Ichi-Go, then moved to northern Korea",
+ "summary": "The 34th Army was made from the Wuhan Defence Army in July 1944, when the 11th Army marched south for Ichi-Go. It protected Hankou and the Yangtze supply line against ground attack, while American bombers hit the city from the air. In June 1945 its headquarters was transferred to the Kwantung Army and moved to Hamhung in northern Korea. Two divisions were assigned to it there to block a Soviet advance down the east coast. Only a small part of its forces was in action before the surrender.",
+ "story": [
+  {
+   "date": "1944-07-03",
+   "title": "Formed at Hankou",
+   "text": "The army took over security in Hubei, with the 39th Division and garrison brigades. IGHQ ordered the Wuchang-Hankow Defence Army reorganised as the 34th Army on 3 July 1944 [[bk:hayashi-kogun:188]]."
+  },
+  {
+   "date": "1945-03-21",
+   "title": "Laohekou diversion",
+   "text": "The 39th Division attacked north from Jingmen to tie down Chinese troops while the 12th Army advanced from Henan, and took Xiangyang for a time. Hayashi gives the Laohokow operation as opening on 11 March and ending with the town occupied on 8 April, with the 39th Division lent from this army to the 12th Army [[bk:hayashi-kogun:147]]."
+  },
+  {
+   "date": "1945-06-18",
+   "title": "Transferred to the Kwantung Army",
+   "text": "The headquarters went to Hamhung. Hayashi says IGHQ ordered the 34th Army headquarters and four divisions (39th, 59th, 63rd and 117th) transferred from China to Manchuria on 5 May 1945 [[bk:hayashi-kogun:171]]; his final order of battle has Kushibuchi Senichi at Hamhung with the 59th and 137th Divisions [[bk:hayashi-kogun:174]]. The 59th Division arrived by rail from Shandong in July, and the 137th was newly raised."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1944-07",
+   "title": "Wuhan garrison",
+   "items": [
+    "39th Division",
+    "Independent brigades"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "Northern Korea",
+   "items": [
+    "59th, 137th Divisions",
+    "133rd Independent Mixed Brigade",
+    "Yonghung Bay Fortress"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第34軍 (日本軍)",
+  "ja:第39師団 (日本軍)",
+  "ja:第59師団 (日本軍)",
+  "ja:第6方面軍 (日本軍)",
+  "en:Thirty-Fourth Army (Japan)",
+  "en:Battle of West Henan–North Hubei",
+  "bk:hayashi-kogun:171",
+  "bk:hayashi-kogun:174",
+  "bk:hayashi-kogun:147",
+  "bk:hayashi-kogun:188",
+  "bk:hayashi-kogun:90"
+ ],
+ "uncertain": [
+  "The English page says the army was overrun by Soviet forces; the Japanese page says its main body did not fight. The Japanese account is used.",
+  "The English page places it in Hebei, evidently a mistake for Hubei.",
+  "The theatre code covers the Hankou period; from June 1945 the army was in Korea (KOR).",
+  "The 1944 snapshot is partial: the brigades are not itemised.",
+  "Hayashi dates the order to move the 34th Army headquarters and four divisions to Manchuria to 5 May 1945, six weeks before the 18 June date used here; of the four, the 63rd and 117th went to the 44th Army and the 39th to the 30th, with only the 59th reaching northern Korea [[bk:hayashi-kogun:171; bk:hayashi-kogun:174]].",
+  "Hayashi lists the 34th Army (Sano Tadayoshi) in the Sixth Area Army's order of battle at its formation in August 1944, with the 39th Division as its core [[bk:hayashi-kogun:90]]."
+ ]
+}

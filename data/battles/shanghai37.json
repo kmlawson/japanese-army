@@ -1,0 +1,1326 @@
+{
+ "id": "shanghai37",
+ "group": "china",
+ "title": "Shanghai and Nanjing",
+ "ja": "第二次上海事変と南京戦",
+ "from": "1937-08-13",
+ "to": "1937-12-31",
+ "place": "Shanghai, the Yangtze delta and Nanjing, China",
+ "events": [
+  "shanghai",
+  "hangzhoubay",
+  "nanjing"
+ ],
+ "lead": "On 13 August 1937 fighting broke out in Shanghai between Chinese troops and a small Japanese naval garrison. Two army divisions were sent to rescue it and were followed by more, and the battle lasted three months. It ended when the new 10th Army landed in Hangzhou Bay on 5 November and the Chinese line gave way. The Japanese armies then pushed on past the line the General Staff had set, which Tokyo lifted on 24 November, and took Nanjing on 13 December and killed prisoners and civilians there for weeks. Both the scale of the Shanghai fighting and the number of dead at Nanjing are still argued over.",
+ "why": [
+  "Japan had kept a naval landing force in Shanghai since 1932, and about 4,000 to 5,000 sailors held the Japanese quarter in August 1937 [[ja:第二次上海事変]]. The fighting in north China that began in July had not yet reached the Yangtze. The General Staff, led in operations by Ishiwara Kanji, wanted to avoid a second front and feared the Soviet Union. The navy pressed for army troops to protect Japanese residents. On 13 August the cabinet agreed to send them, with the number of men to be set later [[ja:第二次上海事変]].",
+  "Chiang Kai-shek wanted the opposite. By the Japanese article's account he planned to draw the Japanese into a battle at Shanghai, away from north China, where he could bring in his best divisions, and to bring in outside powers [[ja:南京戦]]. German advisers helped build the lines on the approaches [[ja:第二次上海事変]]. The army sent to Shanghai therefore met the best-equipped part of the Chinese army, and was too small for the job until the autumn."
+ ],
+ "facts": [
+  {
+   "label": "Navy garrison at the start",
+   "value": "About 4,000 to 5,000 men, about 6,300 by 19 August after reinforcements",
+   "src": [
+    "ja:第二次上海事変"
+   ]
+  },
+  {
+   "label": "Chinese troops around Shanghai",
+   "value": "About 50,000 on 12 August, about 70,000 by 17 August, more later",
+   "src": [
+    "ja:第二次上海事変"
+   ]
+  },
+  {
+   "label": "Army dead and wounded, 23 August to 8 November",
+   "value": "9,115 killed and 31,257 wounded (Japanese article)",
+   "src": [
+    "ja:第二次上海事変"
+   ]
+  },
+  {
+   "label": "Chinese losses at Shanghai",
+   "value": "A Chinese report of 5 November gives 187,200 killed and wounded; Chinese and Japanese estimates run from 250,000 to 300,000",
+   "src": [
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "label": "Hangzhou Bay landing",
+   "value": "Began 5 November, about 60 km south of Shanghai, with almost no resistance",
+   "src": [
+    "ja:第二次上海事変"
+   ]
+  },
+  {
+   "label": "Defenders of Nanjing",
+   "value": "From 35,000 to 150,000 depending on the source",
+   "src": [
+    "ja:南京戦"
+   ]
+  },
+  {
+   "label": "Japanese dead and wounded at Nanjing",
+   "value": "1,558 killed and 4,619 wounded, not counting the Yamada Detachment",
+   "src": [
+    "ja:南京戦"
+   ]
+  },
+  {
+   "label": "Dead in the Nanjing massacre",
+   "value": "From under 50,000 within the city walls to 300,000 across the whole delta; see below",
+   "src": [
+    "en:Nanjing Massacre",
+    "ja:南京戦"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "shanghai",
+   "title": "Shanghai, Hangzhou Bay and the road west",
+   "labels": [
+    {
+     "n": "Shanghai",
+     "at": [
+      121.47,
+      31.23
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Hongkou (naval garrison)",
+     "at": [
+      121.49,
+      31.28
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Wusong",
+     "at": [
+      121.5,
+      31.38
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Baoshan",
+     "at": [
+      121.49,
+      31.41
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Chuansha",
+     "at": [
+      121.7,
+      31.19
+     ],
+     "k": "beach",
+     "side": "r"
+    },
+    {
+     "n": "Luodian",
+     "at": [
+      121.35,
+      31.43
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Dachang",
+     "at": [
+      121.4,
+      31.3
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Nanxiang",
+     "at": [
+      121.31,
+      31.28
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Liuhe",
+     "at": [
+      121.1,
+      31.45
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Jinshanwei",
+     "at": [
+      121.34,
+      30.73
+     ],
+     "k": "beach",
+     "side": "b"
+    },
+    {
+     "n": "Songjiang",
+     "at": [
+      121.23,
+      31.03
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Kunshan",
+     "at": [
+      121,
+      31.39
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Baimaokou",
+     "at": [
+      120.97,
+      31.77
+     ],
+     "k": "beach",
+     "side": "t"
+    },
+    {
+     "n": "Suzhou",
+     "at": [
+      120.62,
+      31.3
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Jiaxing",
+     "at": [
+      120.75,
+      30.75
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Huzhou",
+     "at": [
+      120.09,
+      30.87
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Wuxi",
+     "at": [
+      120.3,
+      31.57
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Changzhou",
+     "at": [
+      119.97,
+      31.81
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Danyang",
+     "at": [
+      119.58,
+      32
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Zhenjiang",
+     "at": [
+      119.45,
+      32.19
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Nanjing",
+     "at": [
+      118.78,
+      32.06
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Lake Tai",
+     "at": [
+      120.2,
+      31.2
+     ],
+     "k": "sea"
+    },
+    {
+     "n": "Hangzhou Bay",
+     "at": [
+      121.6,
+      30.55
+     ],
+     "k": "sea"
+    },
+    {
+     "n": "Yangtze",
+     "at": [
+      121.2,
+      31.85
+     ],
+     "k": "sea"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       121.46,
+       31.3
+      ],
+      [
+       121.49,
+       31.3
+      ],
+      [
+       121.51,
+       31.26
+      ]
+     ],
+     "label": "Navy defence of Hongkou and Yangshupu"
+    },
+    {
+     "p": [
+      0
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       121.4,
+       31.33
+      ],
+      [
+       121.47,
+       31.29
+      ]
+     ],
+     "label": "Chinese 87th and 88th Divisions"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       122.1,
+       31.45
+      ],
+      [
+       121.55,
+       31.4
+      ]
+     ],
+     "label": "3rd Division, Wusong, 23 Aug"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       122.15,
+       31.2
+      ],
+      [
+       121.72,
+       31.2
+      ]
+     ],
+     "label": "11th Division, Chuansha, 23 Aug"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       121.7,
+       31.2
+      ],
+      [
+       121.35,
+       31.42
+      ]
+     ],
+     "label": "11th Division toward Luodian"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       121.5,
+       31.38
+      ],
+      [
+       121.42,
+       31.33
+      ],
+      [
+       121.4,
+       31.3
+      ]
+     ],
+     "label": "3rd Division toward Dachang"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       121.35,
+       31.43
+      ],
+      [
+       121.31,
+       31.31
+      ]
+     ],
+     "label": "11th Division toward Nanxiang"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       121.46,
+       31.38
+      ],
+      [
+       121.38,
+       31.31
+      ],
+      [
+       121.32,
+       31.24
+      ]
+     ],
+     "label": "9th, 3rd and 101st Divisions: Dachang and Suzhou Creek"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       121.9,
+       30.5
+      ],
+      [
+       121.34,
+       30.72
+      ]
+     ],
+     "label": "10th Army, 5 Nov"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       121.34,
+       30.73
+      ],
+      [
+       121.23,
+       31.03
+      ]
+     ],
+     "label": "6th Division toward Songjiang"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       121.34,
+       30.73
+      ],
+      [
+       120.75,
+       30.75
+      ]
+     ],
+     "label": "18th Division toward Jiaxing"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "us",
+     "kind": "move",
+     "pts": [
+      [
+       121.4,
+       31.25
+      ],
+      [
+       121,
+       31.3
+      ],
+      [
+       120.62,
+       31.3
+      ]
+     ],
+     "label": "Chinese retreat from Shanghai"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       121.23,
+       31.03
+      ],
+      [
+       121,
+       31.39
+      ]
+     ],
+     "label": "6th Division to Kunshan, 15 Nov"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       121.9,
+       31.85
+      ],
+      [
+       120.97,
+       31.77
+      ]
+     ],
+     "label": "Shigeto Detachment and 16th Division, Baimaokou, 13 Nov"
+    },
+    {
+     "p": [
+      5,
+      6
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       120.62,
+       31.3
+      ],
+      [
+       120.75,
+       30.75
+      ]
+     ],
+     "label": "Control line, Suzhou to Jiaxing"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "us",
+     "kind": "line",
+     "pts": [
+      [
+       120.62,
+       31.3
+      ],
+      [
+       120.8,
+       31.55
+      ],
+      [
+       120.97,
+       31.76
+      ]
+     ],
+     "label": "Chinese Wu-Fu line (Suzhou to Fushan)"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "us",
+     "kind": "line",
+     "pts": [
+      [
+       120.3,
+       31.57
+      ],
+      [
+       120.28,
+       31.91
+      ]
+     ],
+     "label": "Chinese Xicheng line (Wuxi to Jiangyin)"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       120.62,
+       31.3
+      ],
+      [
+       120.3,
+       31.57
+      ],
+      [
+       119.97,
+       31.81
+      ],
+      [
+       119.58,
+       32
+      ],
+      [
+       118.82,
+       32.05
+      ]
+     ],
+     "label": "Shanghai Expeditionary Army toward Nanjing"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       120.75,
+       30.75
+      ],
+      [
+       120.09,
+       30.87
+      ],
+      [
+       119.42,
+       30.9
+      ]
+     ],
+     "label": "18th Division and Kunisaki Detachment toward Guangde"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       120.3,
+       31.57
+      ],
+      [
+       119.95,
+       31.35
+      ],
+      [
+       119.48,
+       31.43
+      ]
+     ],
+     "label": "114th Division toward Yixing and Liyang"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       119.58,
+       32
+      ],
+      [
+       118.82,
+       32.05
+      ]
+     ],
+     "label": "16th Division and 9th Division, 9 to 12 Dec"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       119.46,
+       32.2
+      ],
+      [
+       119.25,
+       32.22
+      ]
+     ],
+     "label": "Yamada Detachment (13th Division) by the Yangtze"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1937-08-13",
+   "to": "1937-08-22",
+   "title": "The naval garrison holds on",
+   "at": [
+    121.49,
+    31.28
+   ],
+   "units": [],
+   "text": "The only Japanese ground force in Shanghai was the navy's Special Naval Landing Force under Rear Admiral Okochi, with about 2,400 men in the city and some 300 more brought from Hankou. On 13 August, at 4:54 p.m., a Chinese battalion blew up bridges at Bazi Bridge and the fight began. Chinese forces numbered about 50,000 on 12 August and about 70,000 by 17 August. Landing parties from Yokosuka, Kure and Sasebo brought the garrison to about 6,300 by 19 August. It had four tanks and a few guns. With help from ship gunfire and navy aircraft it held the Hongkou and Yangshupu districts. The army was told on 15 August to form the Shanghai Expeditionary Army under General Matsui Iwane. On the Chinese side, the National Defense Council decided on 7 August to fight an all-out war. On 11 August it ordered Zhang Zhizhong to move the 36th, 87th and 88th Divisions toward the siege line around Shanghai, and the 55th, 56th and 57th Divisions and the 20th Separate Brigade followed [[bk:hsu-chang:202]] [[bk:hsu-chang:203]]. The Chinese offensive began on 14 August by Chiang's order. The 88th Division took Chizhi University and Baoshan Bridge area on the 13th, and heavy street fighting lasted to 19 August [[bk:hsu-chang:203]].",
+   "src": [
+    "ja:第二次上海事変",
+    "ja:上海海軍特別陸戦隊",
+    "bk:ness-1:390",
+    "bk:hsu-chang:202",
+    "bk:hsu-chang:203"
+   ]
+  },
+  {
+   "from": "1937-08-23",
+   "to": "1937-09-06",
+   "title": "Landings at Wusong and Chuansha",
+   "at": [
+    121.55,
+    31.4
+   ],
+   "units": [
+    "d3",
+    "d11"
+   ],
+   "text": "Advance parties of the 3rd Division (Nagoya) and 11th Division (Zentsuji) were carried from Japan by battleships and cruisers and put into destroyers off the Ma'an Islands. On 23 August they landed under navy gunfire, the 3rd Division at the Wusong railway pier and the 11th Division near Chuansha. Each had only part of its strength. Three of the twelve rifle companies in each regiment, much of the artillery, the cavalry and the trains came later. The 3rd Division fought for the beachhead for a week. Later landings brought the rest of both divisions and the Amaya Detachment. Baoshan town fell on 6 September after its Chinese battalion was killed almost to the last man. The Japanese were short of heavy weapons and fought hard just to reach their first objectives. Hsu and Chang date the landing to the night of 22 August and say the 3rd and 11th Divisions came ashore at Wusong, Chuansha and Shizilin. The Chinese 3rd War Area, set up on 20 August with Chiang Kai-shek as its commander, answered with the 15th Army Group under Chen Cheng (11th, 14th and 98th Divisions). Its counterattack began on 24 August and lasted 14 days without result [[bk:hsu-chang:204]] [[bk:hsu-chang:206]].",
+   "src": [
+    "ja:第二次上海事変",
+    "en:Battle of Shanghai",
+    "en:Shanghai Expeditionary Army",
+    "bk:hsu-chang:204",
+    "bk:hsu-chang:206"
+   ]
+  },
+  {
+   "from": "1937-09-07",
+   "to": "1937-09-30",
+   "title": "Creeks, mud and reinforcement",
+   "at": [
+    121.35,
+    31.4
+   ],
+   "units": [
+    "d3",
+    "d11",
+    "x-formosa"
+   ],
+   "text": "The 11th Division took Luodian and pushed on toward Nanxiang. The 3rd Division fought along Wusong Creek and took Yanghang. Chinese troops fought from concrete positions laid out with German advice, and from the many creeks. Japanese infantry battalion commanders fell one after another. The 2nd Battalion of the 44th Infantry lost its first commander wounded and three more killed, on 6 September, 3 October and 19 October. By the end of September the 11th Division had lost 1,560 dead and 3,980 wounded, and the 3rd Division 1,080 dead and 3,589 wounded. On 9 September Tokyo ordered mobilization of the 9th, 13th and 101st Divisions and the Shigeto Detachment from the Formosa garrison. Ishiwara offered to resign as head of operations and was moved to the Kwantung Army on 27 September. On the Chinese side, Chiang split the 3rd War Area on 21 September into a right wing under Zhang Fakui (8th and 10th Army Groups), a center under Zhu Shaoliang (9th Army Group) and a left wing under Chen Cheng (15th and 19th Army Groups). Hsu and Chang put the Japanese at over 100,000 men on 17 September and about 200,000 by the end of the month [[bk:hsu-chang:208]].",
+   "src": [
+    "ja:第二次上海事変",
+    "ja:南京戦",
+    "bk:hsu-chang:207",
+    "bk:hsu-chang:208"
+   ]
+  },
+  {
+   "from": "1937-10-01",
+   "to": "1937-11-04",
+   "title": "The October offensive and Dachang",
+   "at": [
+    121.4,
+    31.3
+   ],
+   "units": [
+    "d9",
+    "d13",
+    "d101",
+    "d3"
+   ],
+   "text": "With the three new divisions ashore, the Shanghai Expeditionary Army turned its line to face south. It put the 9th Division on the right, the 3rd in the center and the 101st on the left, and crossed Wusong Creek in heavy rain. Fighting was worst around Zhangjialou and Dachang. The 6th Infantry Regiment of the 3rd Division lost every battalion commander killed or wounded and was reduced to a composite battalion of under 200 men. The 13th Division attacked west along the Yangjing Creek. Dachang fell on 26 October, and the 9th and 3rd Divisions pursued to Suzhou Creek by the 30th. Navy units cleared Zhabei. The 3rd and 9th Divisions began crossing Suzhou Creek from 31 October. The Chinese atlas says the 524th Regiment of the Chinese 88th Division, the \"Eight Hundred Heroes\" under Xie Jinyuan, held the Sihang warehouse on the north bank of Suzhou Creek for several days in late October and early November. Hsu and Chang say the Chinese counterattack of 21 to 23 October used the 48th and 66th Corps and the 98th Division, with the 21st Army Group under Liao Lei arriving as a reinforcement. It failed, and the Chinese fell back to the Suzhou Creek line on 25 October [[bk:hsu-chang:209]].",
+   "src": [
+    "ja:第二次上海事変",
+    "en:Battle of Shanghai",
+    "bk:zh-atlas:77",
+    "bk:hsu-chang:209"
+   ]
+  },
+  {
+   "from": "1937-11-05",
+   "to": "1937-11-08",
+   "title": "The Hangzhou Bay landing",
+   "at": [
+    121.34,
+    30.73
+   ],
+   "units": [
+    "d6",
+    "d18",
+    "d114",
+    "x-kunisaki"
+   ],
+   "text": "The 10th Army was formed on 20 October under Lieutenant General Yanagawa Heisuke from the 6th Division, which came from north China, the 18th and 114th Divisions, newly raised for the war, and the Kunisaki Detachment from the 5th Division. It landed at Jinshanwei on 5 November, 60 km south of Shanghai, and found almost no opposition. Fog kept aircraft from supporting the landing. The 6th Division went ashore west of the town and pushed on to Songjiang. The 18th went toward Jiaxing. The 114th Division landed behind them on 10 November. Heavy stores were hard to land on the shallow coast, so many ships had to go to Shanghai to unload, and supplies were short. The Chinese atlas map shows the 6th and 18th Divisions and the Kunisaki Detachment landing together near Jinshanwei, with the 114th Division landing behind them, and the Chinese 10th Army Group and 57th Army (111th and 112th Divisions, on the north bank of the Yangtze) holding the flank positions. Hsu and Chang name the Chinese answer: the 62nd Division and 45th Separate Brigade, with the 79th Division, attacked the landing in a converging move, and the 11th Reserve Division came by rail. Long distances and ambushes cost them heavily, and the 67th Corps, just arrived from northern Henan, was beaten before it could assemble [[bk:hsu-chang:210]].",
+   "src": [
+    "ja:第二次上海事変",
+    "ja:第10軍 (日本軍)",
+    "ja:南京戦",
+    "bk:zh-atlas:76",
+    "bk:hsu-chang:210"
+   ]
+  },
+  {
+   "from": "1937-11-09",
+   "to": "1937-11-19",
+   "title": "The Chinese line collapses",
+   "at": [
+    121,
+    31.39
+   ],
+   "units": [
+    "d6",
+    "d11",
+    "d101",
+    "d16",
+    "x-formosa"
+   ],
+   "text": "The Chinese army feared being cut off by the landing and began a general retreat on 9 November. Japanese troops took Nanshi, the Chinese quarter of Shanghai, on 11 to 12 November and cleared Nanxiang on the 12th. On 13 November the Shigeto Detachment and the 16th Division, which had come from north China, landed at Baimaokou on the Yangtze. The 6th Division reached Kunshan on 15 November and failed to trap the Chinese, who moved faster. On 19 November the army took Suzhou, Jiaxing and Changshu, on the control line set by the General Staff, which ran from Suzhou to Jiaxing. The line followed the Chinese Wu-Fu defences. On the Yangtze the atlas shows the Shigeto Detachment landing with the 16th Division at Baimaokou against the Chinese 54th Army (11th, 14th and 67th Divisions) on the right bank. Hsu and Chang say the 3rd War Area gave the move order on 8 November. The Central Army Corps pulled back to the Qingpu to Baihe line on the 9th with much confusion from bombing and late orders. The Chinese 15th and 21st Army Groups then went to the Anji, Ningguo and Xuancheng area southwest of Lake Tai [[bk:hsu-chang:211]].",
+   "src": [
+    "ja:第二次上海事変",
+    "ja:南京戦",
+    "bk:zh-atlas:76",
+    "bk:hsu-chang:211"
+   ]
+  },
+  {
+   "from": "1937-11-20",
+   "to": "1937-12-08",
+   "title": "The race to Nanjing",
+   "at": [
+    120.3,
+    31.57
+   ],
+   "units": [
+    "d16",
+    "d9",
+    "d13",
+    "d3",
+    "d6",
+    "d18",
+    "d114",
+    "x-kunisaki"
+   ],
+   "text": "The 10th Army began to pursue on its own on 15 November, and on 22 November Matsui asked to take Nanjing. On 24 November the General Staff lifted the control line, and on 1 December it gave the order to attack the capital. About 100,000 men in two armies moved on three roads, supported by tanks, aircraft and the navy. The Shanghai Expeditionary Army, now led by Prince Asaka Yasuhiko from 2 December, took Wuxi on 26 November and reached Changzhou on 29 November. The 16th Division took Jurong on 5 December. The 10th Army came on from the south through Huzhou, Guangde and Liyang. Chiang Kai-shek had named Tang Shengzhi garrison commander of Nanjing on 20 November. The Japanese were mostly repairing blown bridges and roads. Hsu and Chang list Tang's garrison as the 72nd Corps (88th Division), the 78th Corps (36th Division), the Training Division and military police, named on 26 November. The 2nd Army, 66th, 71st, 74th and 83rd Corps and the 103rd and 112th Divisions were sent in later [[bk:hsu-chang:212]] [[bk:hsu-chang:213]].",
+   "src": [
+    "ja:南京戦",
+    "ja:中支那方面軍",
+    "en:Battle of Nanking",
+    "bk:hsu-chang:212",
+    "bk:hsu-chang:213"
+   ]
+  },
+  {
+   "from": "1937-12-09",
+   "to": "1937-12-12",
+   "title": "The assault on Nanjing",
+   "at": [
+    118.8,
+    32.05
+   ],
+   "units": [
+    "d16",
+    "d9",
+    "d6",
+    "d114"
+   ],
+   "text": "On 9 December the 114th Division took Jiangjun Hill, and the 9th Division reached the Guanghua Gate. That evening the Japanese dropped leaflets calling on the garrison to surrender. When the noon deadline passed on the 10th, the army began the general assault at 1 p.m. The 16th Division attacked Purple Mountain and held it by the evening of 12 December. The 9th Division held the Guanghua Gate by 5:30 p.m. on the 10th. On 12 December the 6th Division took part of the wall near the Zhonghua Gate, and by evening Chinese units began to break up. That night Tang Shengzhi told his troops to break out and crossed the Yangtze himself. Many soldiers rushed to the river at Xiaguan, and there was no way across. The Chinese book names the 88th Division's brigade commanders Zhu Zhi and Gao Zhisong, killed at Yuhuatai on 12 December, and says only the 66th Corps got out to the east [[bk:hsu-chang:213]].",
+   "src": [
+    "ja:南京戦",
+    "en:Battle of Nanking",
+    "bk:hsu-chang:213"
+   ]
+  },
+  {
+   "from": "1937-12-13",
+   "to": "1937-12-17",
+   "title": "The city falls and the killing begins",
+   "at": [
+    118.8,
+    32.05
+   ],
+   "units": [
+    "d16",
+    "d9",
+    "d13",
+    "d6",
+    "d114",
+    "x-kunisaki"
+   ],
+   "text": "The 16th Division took the Zhongshan Gate at 3:10 a.m. on 13 December. The Kunisaki Detachment took Pukou across the Yangtze and cut the escape route. By evening the city was in Japanese hands. Army and navy units then swept it for soldiers who had put on civilian clothes. Orders for the sweep were that units must be led by officers and must respect foreign property. From 14 December mass killings of captured soldiers began at many places, and civilians were killed, robbed and raped, as foreign witnesses recorded. The Yamada Detachment of the 13th Division took 14,777 prisoners at Mufu Hill on 14 December. On 16 December the Japanese headquarters announced that 25,000 disarmed soldiers in plain clothes were in the city. The formal entry took place on 17 December. Hayashi says the Army captured Nanjing on 13 December and that this shook the Nationalist government but did not deal it a death blow.",
+   "src": [
+    "ja:南京戦",
+    "en:Nanjing Massacre",
+    "bk:hayashi-kogun:10"
+   ]
+  },
+  {
+   "from": "1937-12-18",
+   "to": "1938-02-14",
+   "title": "Garrison, recall and reshuffle",
+   "at": [
+    119.45,
+    32.19
+   ],
+   "units": [
+    "d16",
+    "d114",
+    "d6",
+    "d18"
+   ],
+   "text": "On 21 December units began to leave the city, and on 22 December one brigade of the 16th Division took over the guard. A local committee was set up on 23 December. From 24 December the 16th Division's military police and the Safety Zone committee screened refugees for soldiers, and there were further killings. On 14 February 1938 the Central China Area Army and its two armies were abolished, and the units were put under a new Central China Expeditionary Army. The 114th Division had gone to north China on 10 February. Matsui and Prince Asaka were recalled that month. The men of the 6th, 9th, 13th and 16th Divisions were spread across China within months.",
+   "src": [
+    "ja:南京戦",
+    "en:Nanjing Massacre",
+    "ja:中支那方面軍",
+    "ja:上海派遣軍"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": null,
+   "name": "Shanghai Expeditionary Army",
+   "role": "Army headquarters formed 15 August 1937 with the 3rd and 11th Divisions, to which the 9th, 13th, 16th, 101st and others were added",
+   "strength": "No full total in the sources used",
+   "commander": "Gen. Matsui Iwane; Lt. Gen. Prince Asaka Yasuhiko from 2 December",
+   "fate": "Abolished 14 February 1938",
+   "src": [
+    "ja:上海派遣軍",
+    "ja:第二次上海事変"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Shanghai Special Naval Landing Force and reinforcing landing parties",
+   "role": "Held the Hongkou quarter from 13 August",
+   "strength": "About 4,000 to 5,000 at first, about 6,300 by 19 August",
+   "commander": "Rear Adm. Okochi Denshichi",
+   "fate": "Relieved by the army from late August",
+   "src": [
+    "ja:第二次上海事変",
+    "ja:上海海軍特別陸戦隊"
+   ]
+  },
+  {
+   "unit": "d3",
+   "name": "3rd Division",
+   "role": "Landed at Wusong 23 August; Dachang; Suzhou Creek",
+   "strength": "Killed 1,080 and wounded 3,589 by end of September",
+   "commander": "Lt. Gen. Fujita Susumu",
+   "fate": "Took part in the Xuzhou and Wuhan campaigns in 1938",
+   "src": [
+    "ja:第二次上海事変",
+    "ja:南京戦",
+    "ja:徐州会戦",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "unit": "d11",
+   "name": "11th Division",
+   "role": "Landed at Chuansha 23 August; Luodian and Nanxiang",
+   "strength": "Killed 1,560 and wounded 3,980 by end of September",
+   "commander": "Lt. Gen. Yamamuro Munetake",
+   "fate": "Not named in the Xuzhou or Wuhan orders of battle used here",
+   "src": [
+    "ja:第二次上海事変",
+    "ja:南京戦",
+    "ja:徐州会戦",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "unit": "d9",
+   "name": "9th Division",
+   "role": "Right wing in the October offensive; Nanjing",
+   "strength": "12,360 dead and wounded by Suzhou Creek crossing",
+   "commander": "Lt. Gen. Yoshizumi Ryosuke",
+   "fate": "Fought at Xuzhou and Wuhan in 1938",
+   "src": [
+    "ja:南京戦",
+    "ja:徐州会戦",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "unit": "d13",
+   "name": "13th Division",
+   "role": "Yangjing Creek in October; the Yamada Detachment at Mufu Hill",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Ogisu Ritsuhei",
+   "fate": "Fought at Xuzhou and Wuhan in 1938",
+   "src": [
+    "ja:第二次上海事変",
+    "ja:南京戦",
+    "ja:徐州会戦",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "unit": "d101",
+   "name": "101st Division",
+   "role": "Left wing in the October offensive; took Jiading 13 November",
+   "strength": "Not given in the sources used",
+   "commander": "",
+   "fate": "Fought in the Wuhan campaign, 1938",
+   "src": [
+    "ja:第二次上海事変",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "unit": "x-formosa",
+   "name": "Shigeto Detachment (Formosa garrison)",
+   "role": "Landed at Baimaokou 13 November",
+   "strength": "Not given in the sources used",
+   "commander": "",
+   "fate": "Not given in the sources used",
+   "src": [
+    "ja:第二次上海事変",
+    "ja:南京戦"
+   ]
+  },
+  {
+   "unit": "d16",
+   "name": "16th Division",
+   "role": "Landed at Baimaokou 13 November; Purple Mountain and the Zhongshan Gate",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Nakajima Kesago",
+   "fate": "Fought at Xuzhou and Wuhan in 1938",
+   "src": [
+    "ja:第二次上海事変",
+    "ja:南京戦",
+    "ja:徐州会戦",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "10th Army",
+   "role": "Landed at Hangzhou Bay 5 November; formed 20 October",
+   "strength": "Four formations; no total in the sources used",
+   "commander": "Lt. Gen. Yanagawa Heisuke",
+   "fate": "Abolished 14 February 1938",
+   "src": [
+    "ja:第10軍 (日本軍)"
+   ]
+  },
+  {
+   "unit": "d6",
+   "name": "6th Division",
+   "role": "Landed at Jinshanwei; Kunshan; Zhonghua Gate",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Tani Hisao",
+   "fate": "Fought in the Wuhan campaign, 1938",
+   "src": [
+    "ja:第二次上海事変",
+    "ja:南京戦",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "unit": "d18",
+   "name": "18th Division",
+   "role": "Landed at Jinshanwei; Jiaxing; Guangde",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Ushijima Sadao",
+   "fate": "Went on to the Guangzhou landing, October 1938",
+   "src": [
+    "ja:第二次上海事変",
+    "ja:南京戦",
+    "bk:ness-1:34"
+   ]
+  },
+  {
+   "unit": "d114",
+   "name": "114th Division (first)",
+   "role": "Landed 10 November; Jiangjun Hill",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Suematsu Shigeji",
+   "fate": "Sent to north China on 10 February 1938",
+   "src": [
+    "ja:第10軍 (日本軍)",
+    "ja:南京戦"
+   ]
+  },
+  {
+   "unit": "x-kunisaki",
+   "name": "Kunisaki Detachment (5th Division)",
+   "role": "Guangde; Pukou, 13 December",
+   "strength": "The 41st Infantry and the 3rd Independent Mountain Artillery Regiment",
+   "commander": "Maj. Gen. Kunisaki Noboru",
+   "fate": "Fought at Linyi in the Xuzhou campaign as part of the 5th Division",
+   "src": [
+    "ja:第10軍 (日本軍)",
+    "ja:南京戦",
+    "ja:徐州会戦",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "Chinese armies at Shanghai",
+   "role": "Central Army divisions, joined by Guangxi troops from 14 October; the Chinese atlas says China called up over 70 divisions, and names the 88th and 87th Divisions in the Shanghai city defense and the 54th Army on the Yangtze right bank; Hsu and Chang list the 3rd War Area from 20 August with the 8th, 9th, 10th, 15th, 19th and 21st Army Groups, plus the 23rd Army Group (Liu Xiang) at Nanjing",
+   "strength": "About 50,000 on 12 August; more than 200,000 in the area",
+   "commander": "Zhang Zhizhong, then Chen Cheng",
+   "fate": "Withdrew from 9 November",
+   "src": [
+    "ja:第二次上海事変",
+    "en:Battle of Shanghai",
+    "bk:zh-atlas:74",
+    "bk:zh-atlas:76",
+    "bk:zh-atlas:77",
+    "bk:hsu-chang:203",
+    "bk:hsu-chang:204",
+    "bk:hsu-chang:208"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "Nanjing garrison",
+   "role": "Defended Nanjing 9 to 12 December; the 72nd Corps (88th Division), 78th Corps (36th Division) and Training Division, later reinforced by the 2nd Army and the 66th, 71st, 74th and 83rd Corps",
+   "strength": "35,000 to 150,000 by different counts",
+   "commander": "Tang Shengzhi",
+   "fate": "Broke up on 12 to 13 December; many killed after surrender",
+   "src": [
+    "ja:南京戦",
+    "bk:hsu-chang:212",
+    "bk:hsu-chang:213"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "What the fighting cost",
+   "text": [
+    "The Japanese commanders found Shanghai harder than they had planned. The advance parties had few heavy guns, and Chinese positions were concrete and well sited. Officers were picked off by snipers, and many took off their rank badges. The army's deputy chief of staff wrote on 9 October that a body found at the front might be a Soviet officer. Most Japanese accounts do not mention German advisers, who in fact worked with Chinese units [[ja:第二次上海事変]].",
+    "The article quotes one account that cholera at Baoshan killed more men in a few days than the fighting did, and blames Chinese troops for putting germs in the creeks. It gives this as a quoted account, not as established. The English article says Japanese forces used poison gas at least thirteen times at Shanghai [[en:Battle of Shanghai]].",
+    "The army's figure for the first phase was 9,115 killed and 31,257 wounded to 8 November. After the Nanjing pursuit and battle the article gives a total of 65,310 killed and wounded [[ja:第二次上海事変]]."
+   ],
+   "src": [
+    "ja:第二次上海事変",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "title": "Nanjing: the defence and the Safety Zone",
+   "text": [
+    "On 20 November the Chinese government announced a move to Chongqing. Tang Shengzhi was named garrison commander and took 13 divisions and 15 regiments, about 150,000 men by one count [[ja:南京戦]]. Most of the city's people left. Foreigners who stayed set up the Nanking Safety Zone in the west of the city under John Rabe. The Chinese army agreed to withdraw its men, but the Japanese article says Tang delayed. Chinese troops also burned buildings outside and near the gates [[ja:南京戦,en:Nanjing Massacre]].",
+    "On the night of 12 December Tang ordered a breakout and left by boat. Troops crowded the Yijiang Gate and the Xiaguan waterfront, where there were few boats and where guards at the gate fired on fleeing men. Many took off their uniforms and went into the Safety Zone [[ja:南京戦]]. The same day Japanese aircraft sank the U.S. gunboat Panay, and army guns hit the British gunboat Ladybird [[ja:南京戦]]."
+   ],
+   "src": [
+    "ja:南京戦",
+    "en:Nanjing Massacre"
+   ]
+  },
+  {
+   "title": "The massacre",
+   "text": [
+    "After the city fell, Japanese troops killed many prisoners and unarmed men taken as suspected soldiers. They also killed civilians and raped women, and burned and looted widely. The Tokyo trial found that at least 200,000 people were killed in the first six weeks and that about 20,000 rapes took place in the first month. A Chinese court at Nanjing in 1947 gave more than 300,000 [[en:Nanjing Massacre]].",
+    "Japanese units reported their own tallies. The army's combat reports list about 27,000 prisoners and stragglers, of whom about 12,000 were shot or otherwise dealt with, 7,450 held and 7,850 released. The Japanese article says that these were combat reports, which tended to inflate results, and that the figures are only a rough guide [[ja:南京戦]]. The 16th Division commander Nakajima wrote in his diary on 13 December that the policy was not to take prisoners. A Japanese scholar disputes how to read this entry [[ja:南京戦]]. At Mufu Hill the Yamada Detachment held 14,777 prisoners, and many were killed on 15 to 17 December. The sources disagree on how many and on whether the killing was planned or followed a revolt [[ja:南京戦,en:Nanjing Massacre]].",
+    "Prince Asaka was the commander at the time. Some authors say that an order to kill all captives went out over his seal, and others say that a staff officer, Cho Isamu, sent it without him. Both Asaka and Matsui were recalled in February 1938. Matsui was tried in Tokyo, sentenced and hanged on 23 December 1948 [[en:Nanjing Massacre]]. Asaka was given immunity and was not tried."
+   ],
+   "src": [
+    "ja:南京戦",
+    "en:Nanjing Massacre"
+   ]
+  },
+  {
+   "title": "After Nanjing",
+   "text": [
+    "The divisions did not stay together. The 114th went to north China for the Xuzhou campaign. The 9th, 13th and 6th were committed to Wuhan in 1938, and the 18th to the landing near Guangzhou [[bk:ness-1:34]]. Ness counts 16 divisions and 600,000 men in China by the end of 1937 [[bk:ness-1:32]]. The war did not end with the capture of the capital. Chiang Kai-shek had withdrawn farther inland [[bk:ness-1:34]]."
+   ],
+   "src": [
+    "bk:ness-1:32",
+    "bk:ness-1:34"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Matsui Iwane",
+   "ja": "松井石根",
+   "who": "Commanded the Shanghai Expeditionary Army and then the Central China Area Army; asked to take Nanjing; hanged in 1948",
+   "src": [
+    "ja:上海派遣軍",
+    "ja:中支那方面軍",
+    "en:Nanjing Massacre"
+   ]
+  },
+  {
+   "name": "Asaka Yasuhiko",
+   "ja": "朝香宮鳩彦王",
+   "who": "Imperial prince; commanded the Shanghai Expeditionary Army from 2 December 1937",
+   "src": [
+    "ja:上海派遣軍",
+    "en:Nanjing Massacre"
+   ]
+  },
+  {
+   "name": "Yanagawa Heisuke",
+   "ja": "柳川平助",
+   "who": "Commanded the 10th Army, which landed at Hangzhou Bay",
+   "src": [
+    "ja:第10軍 (日本軍)"
+   ]
+  },
+  {
+   "name": "Nakajima Kesago",
+   "ja": "中島今朝吾",
+   "who": "Commanded the 16th Division, which entered Nanjing first; his diary is a main source on the policy toward prisoners",
+   "src": [
+    "ja:南京戦"
+   ]
+  },
+  {
+   "name": "Ishiwara Kanji",
+   "ja": "石原莞爾",
+   "who": "Head of operations at the General Staff; opposed sending more troops to Shanghai and was moved to the Kwantung Army in September",
+   "src": [
+    "ja:第二次上海事変"
+   ]
+  },
+  {
+   "name": "Tang Shengzhi",
+   "ja": "唐生智",
+   "who": "Chinese commander of the Nanjing garrison; ordered a breakout on 12 December and crossed the Yangtze himself",
+   "src": [
+    "ja:南京戦"
+   ]
+  },
+  {
+   "name": "John Rabe",
+   "ja": "ジョン・ラーベ",
+   "who": "German businessman who led the international committee of the Nanking Safety Zone",
+   "src": [
+    "ja:南京戦",
+    "en:Nanjing Massacre"
+   ]
+  },
+  {
+   "name": "Zhang Zhizhong",
+   "ja": "張治中",
+   "who": "Chinese commander at the opening of the Shanghai battle",
+   "src": [
+    "ja:第二次上海事変",
+    "en:Battle of Shanghai"
+   ]
+  }
+ ],
+ "differ": [
+  "Navy garrison: the Japanese article says most sources give about 4,000 to 5,000 men on 13 August, and 6,300 by 19 August after reinforcements, while its portrait of the navy force gives 2,400 in Shanghai plus 300 from Hankou at the start [[ja:第二次上海事変]] [[ja:上海海軍特別陸戦隊]].",
+  "Japanese army losses at Shanghai: the Japanese article gives 9,115 killed and 31,257 wounded to 8 November [[ja:第二次上海事変]]. Its infobox gives at least 14,960 killed in action to 12 November. The English article gives at least 11,072 killed before 8 November in official Japanese records, and 18,800 killed in a 2017 Western estimate [[en:Battle of Shanghai]].",
+  "3rd and 11th Divisions to the end of September: 10,209 killed and wounded by the divisions' own figures in the Shanghai article, against 12,388 in the Nanjing article [[ja:第二次上海事変]] [[ja:南京戦]].",
+  "Chinese losses: a Chinese report of 5 November gives 187,200 killed and wounded, the Chinese ministry estimated 300,000, and a Japanese estimate gave 250,000 by late October [[en:Battle of Shanghai]]. The Japanese article lists 187,200 killed and 83,500 wounded [[ja:第二次上海事変]].",
+  "Nanjing garrison: the Tokyo trial said about 50,000 stayed; the Nationalist side gave about 100,000 or more; Tang Shengzhi's command was said to be 150,000; Hata Ikuhiko, from Taiwan's official history, gives 100,000 at the start and 35,000 to 50,000 at the fall [[ja:南京戦]].",
+  "Death toll: the Tokyo trial said over 200,000, the Nanjing tribunal said over 300,000, and China's official figure is 300,000. Rabe's estimate was 50,000 to 60,000 civilians. Smythe's survey counted 12,000 civilians killed in the city and 26,780 in the surrounding counties. Wakabayashi estimates under 50,000 in the city and between 100,000 and 200,000 in the whole area over three months [[en:Nanjing Massacre]].",
+  "Prisoners at Mufu Hill: the Japanese official history says about 1,000 were shot on 16 December after a revolt, while the Chinese side says about 20,000 were killed [[ja:南京戦]]. The English article gives 17,000 to 20,000 killed by the 65th Infantry, and says the 57,418 used at the Chinese trial is not supported, with the latest research at 4,000 to 20,000 [[en:Nanjing Massacre]].",
+  "Japanese strength and losses: the Chinese atlas says Japan committed 280,000 men at Shanghai, that China called up over 70 divisions, and that more than 40,000 Japanese were killed or wounded [[bk:zh-atlas:74]]. The Japanese article gives 9,115 killed and 31,257 wounded to 8 November, which is also about 40,000. The atlas dates the battle 13 August to 12 November and says 42 Japanese aircraft were shot down.",
+  "Hayashi says Imperial headquarters was set up on 17 November 1937 and chose Nanjing as the final objective of the operations, and that over 20 divisions were held back for use against the Soviet Union while the rest fought China [[bk:hayashi-kogun:10]]. Ness counts 16 divisions in China at the end of 1937, as quoted in the sections below.",
+  "The Chinese atlas gives the end of the battle as 12 November. The Japanese article gives the Chinese retreat from 9 November and the campaign's turning point as the 5 November landing.",
+  "Japanese losses at Shanghai: the Chinese official history says Chinese forces inflicted over 60,000 casualties on the Japanese in three months [[bk:hsu-chang:176]], against about 40,000 killed and wounded to 8 November in the Japanese article [[ja:第二次上海事変]].",
+  "Nanjing dead: the Chinese official history says more than 100,000 civilians and soldiers were massacred [[bk:hsu-chang:176]] [[bk:hsu-chang:213]]. This sits between the lower scholarly estimates and the 300,000 figure of the Nanjing tribunal given above.",
+  "Chinese order of battle: the Chinese official history names the 8th Army Group (Zhang Fakui) at Hangzhou Bay and Pudong and the 10th Army Group (Liu Jianxu) in eastern Zhejiang, with the 54th Corps (11th, 14th, 67th Divisions) on the Yangtze right bank [[bk:hsu-chang:204]]. The Chinese atlas calls the same force the 54th Army and the Hangzhou Bay force the 10th Army Group [[bk:zh-atlas:76]].",
+  "The Chinese official history says the Chinese general offensive began on 14 August and the Japanese 3rd and 11th Divisions landed on the night of 22 August [[bk:hsu-chang:203]] [[bk:hsu-chang:206]]. The Japanese article dates the landing to 23 August [[ja:第二次上海事変]]."
+ ],
+ "sources": [
+  "ja:第二次上海事変",
+  "ja:南京戦",
+  "ja:上海派遣軍",
+  "ja:中支那方面軍",
+  "ja:第10軍 (日本軍)",
+  "ja:上海海軍特別陸戦隊",
+  "en:Battle of Shanghai",
+  "en:Battle of Nanking",
+  "en:Nanjing Massacre",
+  "en:Shanghai Expeditionary Army",
+  "bk:ness-1",
+  "bk:zh-atlas",
+  "bk:hayashi-kogun",
+  "bk:hsu-chang"
+ ]
+}

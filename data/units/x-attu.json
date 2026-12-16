@@ -1,0 +1,94 @@
+{
+ "id": "x-attu",
+ "name": "Attu Garrison (2nd Sector Unit)",
+ "ja": "北海守備隊第二地区隊",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "Northern Kurils / Hokkaido",
+ "raised": "1942-10",
+ "ended": "1943-05-29",
+ "fate": "destroyed",
+ "fateNote": "Wiped out on Attu, 29 May 1943",
+ "tag": "The first garrison publicly mourned as 'gyokusai'",
+ "stays": [
+  {
+   "from": "1942-10-29",
+   "th": "NOR",
+   "army": "ihq",
+   "place": "Attu",
+   "note": "Fortress infantry from the northern Kurils reoccupied the island."
+  },
+  {
+   "from": "1943-02-05",
+   "th": "NOR",
+   "army": "district",
+   "place": "Attu",
+   "note": "Under the Northern Army; became the 2nd Sector Unit on 11 February. Hayashi gives the Attu Garrison Unit as over 2,000 men under Col Yamazaki Yasuyo, who ordered the last attack on the night of 29 May; the US landing began on 12 May and IGHQ could take no action for lack of ships and aircraft [[bk:hayashi-kogun:57]]. Dunnigan and Nofi count 2,500 Japanese on Attu in May 1943 [[bk:dunnigan-encyc]] (entry 'Aleutian Islands, Alaska')."
+  }
+ ],
+ "regiments": [
+  "Northern Kuril Fortress Infantry"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Yonekawa Hiroshi",
+   "ja": "米川浩",
+   "from": "1942-10"
+  },
+  {
+   "name": "Yamasaki Yasuyo",
+   "ja": "山崎保代",
+   "from": "1943-02-11"
+  }
+ ],
+ "strengthNote": "About 2,500–2,600 men. EN counts 2,351 dead and 28 captured.",
+ "summary": "Attu was reoccupied in a hurry on a false report of an American landing nearby. Its garrison was cut off by air and sea in early 1943. It fought an American division for more than two weeks and ended with a mass charge.",
+ "story": [
+  {
+   "date": "1942-10-29",
+   "title": "Reoccupied",
+   "text": "Yonekawa's troops landed from destroyers and cruisers and began work on an airfield that was never used."
+  },
+  {
+   "date": "1943-04-18",
+   "title": "Yamasaki arrives",
+   "text": "The new commander reached the island by submarine because surface ships could no longer get through."
+  },
+  {
+   "date": "1943-05-12",
+   "title": "American landing",
+   "text": "The US 7th Division came ashore. On 20 May headquarters gave up hope of relief."
+  },
+  {
+   "date": "1943-05-29",
+   "title": "Final charge",
+   "text": "Yamasaki led the survivors into the American rear areas, where almost all were killed. Newspapers used the word 'gyokusai' for a destroyed garrison for the first time."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "x-hokkai",
+  "date": "1942-10"
+ },
+ "mergeTo": null,
+ "sources": [
+  "ja:アッツ島の戦い",
+  "en:Battle of Attu",
+  "en:Aleutian Islands campaign",
+  "bk:hayashi-kogun:56",
+  "bk:hayashi-kogun:57",
+  "bk:morton-strategy:431",
+  "bk:morton-strategy:283",
+  "bk:dunnigan-encyc"
+ ],
+ "uncertain": [
+  "The troops came from the northern Kurils rather than from Kiska; the split is shown because Attu was a sector of the North Seas Garrison.",
+  "EN dates the landing to 11 May; JA to 12 May (Japanese time).",
+  "Readings of Yonekawa's given name are uncertain.",
+  "Landing date: Hayashi says 12 May [[bk:hayashi-kogun:57]], agreeing with JA; Morton's narrative says by 12 May it was already clear that reducing the defences would be slow, which fits an American-date landing on 11 May [[bk:morton-strategy:431]]. This page keeps 12 May (Japanese date).",
+  "Strength: Hayashi has over 2,000, Dunnigan and Nofi 2,500 [[bk:dunnigan-encyc]]; this page's 2,500-2,600 is within these.",
+  "The 1942 landings: Hayashi puts the first landing on Kiska on 7 June and on Attu the next day [[bk:hayashi-kogun:56]], whereas Morton and Dunnigan and Nofi have landings on both islands on 7 June [[bk:morton-strategy:283; bk:dunnigan-encyc]]. See the North Seas Garrison file."
+ ]
+}

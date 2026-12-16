@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en" class="app">
+<head>
+<meta charset="UTF-8">
+<!-- BEGIN csp -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-fyQ7LFdEBFVjfR0TRFlib7h7Rc8cPLxMGmjQ0uLr5yQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<!-- END csp -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Interactive map for revising the geography of the Japanese Empire: colonies, occupied territories, neighbouring states, cities and battles, 1853-1945.">
+<title>The Japanese Empire</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 8l9-3v20l-9 3z' fill='%23e9e2d2'/%3E%3Cpath d='M12 5l8 3v20l-8-3z' fill='%23d6ccb6'/%3E%3Cpath d='M20 8l9-3v20l-9 3z' fill='%23e9e2d2'/%3E%3Cpath d='M5 21c3-1 4-4 7-4s5 2 8-1 5-5 7-5' fill='none' stroke='%237f95a1' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpath d='M3 8l9-3 8 3 9-3v20l-9 3-8-3-9 3z' fill='none' stroke='%236b5b47' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=56ff148a72">
+</head>
+<body>
+
+<header id="bar">
+  <h1><a href="./" id="brand" title="Back to the opening view">The Japanese Empire</a></h1>
+
+  <!-- The quiz is switched off for now. Nothing here is deleted: map.js
+       guards every quiz path on `state.mode === 'quiz'`, and with no way
+       to reach that mode the whole of it lies dormant. Drop the `hidden`
+       to bring it back. -->
+  <div class="seg" role="group" aria-label="Mode" hidden>
+    <button type="button" data-mode="explore" class="on" title="Read the map: point at anything to find out what it was">Explore</button>
+    <button type="button" data-mode="quiz" title="Be asked to find places on the map, and told how you did">Quiz</button>
+  </div>
+
+  <div class="seg" role="group" aria-label="Date shown" id="epoch-seg"></div>
+
+  <div class="seg toggles" role="group" aria-label="What is shown" id="layer-seg">
+    <button type="button" data-cat="city" class="on" aria-pressed="true" aria-label="Cities" title="Towns and cities, with their names as they were used at the time"><span class="wide">Cities</span><span class="mid">Cities</span><span class="narrow"><i class="g dot"></i></span></button>
+    <button type="button" data-cat="territory" class="on" aria-pressed="true" aria-label="Administrative" title="Provinces, prefectures and other divisions inside each country"><span class="wide">Admin</span><span class="mid">Admin</span><span class="narrow"><i class="g block"></i></span></button>
+    <!-- Topography rides in the bar on a wide screen only: it is a fifth
+         button and a phone bar already wraps at four. `map.js` hides it
+         below `BAR_EXTRAS_MIN`, the same width the 1942 controls use, and
+         the Layers dialog carries it at every width. -->
+    <button type="button" data-opt="relief" id="btn-topo" aria-pressed="false" aria-label="Topography" title="Shaded relief under the political colours. It fades out as you zoom in."><span class="wide">Topo</span><span class="mid">Topo</span><span class="narrow"><i class="g block"></i></span></button>
+    <button type="button" data-cat="battle" class="on" aria-pressed="true" aria-label="Events" title="Battles, incidents and other dated events"><span class="wide">Events</span><span class="mid">Events</span><span class="narrow"><i class="g diamond"></i></span></button>
+    <button type="button" data-opt="labels" aria-pressed="false" aria-label="Other" title="Names of countries, regions and physical features on the map"><span class="wide">Other</span><span class="mid">Other</span><span class="narrow"><i class="g name"></i></span></button>
+  </div>
+
+  <!-- The two 1942 controls, in the bar rather than three presses deep in the
+       Layers dialog: they are the ones a class actually reaches for while a
+       map is on the screen. They appear on the December 1942 map only, and
+       only when there is width for them; `map.js` decides both. The Layers
+       dialog keeps them too, with the fuller wording. -->
+  <div class="seg toggles" role="group" aria-label="The 1942 line of control"
+       id="extent-seg" hidden>
+    <button type="button" data-opt="extent" aria-pressed="true"
+            title="The dashed perimeter of Japanese control, December 1942">Extent line</button>
+  </div>
+  <div class="seg" role="group" aria-label="Occupied China" id="occ-seg" hidden>
+    <button type="button" data-occ="traced" class="on"
+            title="The simplified maximum extent of Japanese control in China">Max</button>
+    <button type="button" data-occ="nca"
+            title="The North China Area Army’s own map of pacified and un-pacified areas, September 1942">Army Report</button>
+    <button type="button" data-occ="none"
+            title="Draw no occupation layer over China at all">Hide</button>
+  </div>
+
+  <!-- The two annotation actions, in the bar rather than two presses deep in
+       the Layers dialog: a teacher setting up a lesson reaches for them first,
+       and until now had to know they lived under Layers. Wide screens only —
+       `map.js` decides — because on a narrow one the bar has no room and the
+       Layers dialog still has both. -->
+  <div class="seg" role="group" aria-label="Annotations" id="ann-seg" hidden>
+    <button type="button" id="bar-ann-create"
+            title="Draw your own points, arrows, lines, areas and text over the map">Create</button>
+    <button type="button" id="bar-ann-load"
+            title="Open a GeoJSON file of annotations you or somebody else saved">Load</button>
+  </div>
+
+  <span class="spacer"></span>
+  <!-- The update number, small, just before Layers. It is the one thing a
+       reader has to quote to say *which* map they are looking at, and it was
+       three presses deep in About. Hidden when the bar is tight, because it is
+       the least important thing on it; `map.js` decides, at the same width the
+       1942 controls use. The number itself is stamped by build_texts.py, in
+       the same pass that stamps the one in About. -->
+  <span id="bar-version" class="bar-version" hidden
+        title="Which build of the map this is. The whole version, the date it was made and the sources are in About."></span>
+  <button type="button" id="btn-options" class="plain" aria-haspopup="dialog" title="Projection, rivers, the occupation layers, and what the map covers">Layers</button>
+  <button type="button" id="btn-about" class="plain" aria-haspopup="dialog" title="What this map is, where it comes from, and the sources behind it">About</button>
+  <button type="button" id="btn-help" class="plain icon" aria-haspopup="dialog" aria-label="How to use this map" title="How to use this map, and how to draw on it">?</button>
+  <!-- The fold. It is the way out and the way back in one control, so the bar
+       can never be away with nothing to say how to return it. -->
+  <button type="button" id="btn-bar-fold" class="plain icon" aria-expanded="true"
+          aria-controls="bar" aria-label="Hide the buttons"
+          title="Hide the buttons and give the map the room"><span class="fold-mark">⌃</span></button>
+</header>
+
+<main id="stage">
+  <div id="map-container" aria-label="Map of East Asia and the Pacific" role="application">
+    <div id="map-svg"><p id="loading">Loading map…</p></div>
+
+
+    <div id="zoom-controls">
+      <button type="button" id="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+      <button type="button" id="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+      <button type="button" id="zoom-reset" aria-label="Reset the view" title="Reset the view">⤢</button>
+      <!-- Two switches that belong beside the map rather than in a dialog,
+           because both are used while looking at the thing they change. Each
+           appears only where it means something: the stations where a railway
+           is drawn, the train tools where there is a timetable to run. map.js
+           shows and hides them; they are hidden here so that a build with no
+           script does not offer buttons that do nothing. -->
+      <!-- The railway of wherever the reader has zoomed to: Korea's over
+           Korea, Taiwan's over Taiwan. It is in the Layers panel as well, and
+           this is the same switch — a reader looking at the ground the line
+           crosses should not have to go and find a dialog to draw it. -->
+      <button type="button" id="btn-rail" hidden aria-pressed="false"
+              aria-label="Show the railways" title="Show the railways">
+        <!-- Track: two rails and the sleepers under them. -->
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M8.6 2.5 6.2 21.5M15.4 2.5l2.4 19" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <path d="M5.2 6.4h13.6M4.7 11.9h14.6M4.2 17.4h15.6" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <!-- The air routes. Under the track button because it is the same kind
+           of thing — a network laid over the ground — and unlike the railways
+           it is offered at every zoom, so it does not come and go. -->
+      <button type="button" id="btn-air" aria-pressed="false"
+              aria-label="Show the air routes" title="The scheduled air routes, 1929–1940">
+        <!-- **The button wears the aeroplane the sheet flies.** A Fokker
+             F.VII on the 1930 map and a Nakajima Ki-34 on the 1942 one, which
+             is what `air-play.js` puts in the air on each: the switch and the
+             thing it switches on are one mark, and a button showing a
+             trimotor over a map full of twin-engined transports is a small
+             lie about what the reader is looking at. `map.js` sets
+             `data-epoch` and styles.css shows one of the two.
+
+             Both sets of shapes are copied from `TYPES` in `air-play.js`
+             character for character, and `tools/test/air.js` compares them —
+             two copies of a drawing drift, and a guard is cheaper than
+             noticing. The artwork points north in its own box and is placed
+             by its own centre, because the box has air round the wing. -->
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+          <g class="air-icon air-icon-e1930" transform="translate(12,12) scale(0.355) translate(-31.9,-29.9)">
+          <path d="M 3.924 19.775 C 3.924 17.775 4.924 16.608 6.924 16.275 L 29.924 12.775 L 33.924 12.775 L 56.924 16.275 C 58.924 16.608 59.924 17.775 59.924 19.775 L 59.924 23.775 C 59.924 25.442 58.924 26.275 56.924 26.275 L 6.924 26.275 C 4.924 26.275 3.924 25.442 3.924 23.775 L 3.924 19.775 Z"/>
+          <path d="M 27.424 10.275 C 27.757 6.275 29.257 3.608 31.924 2.275 C 34.591 3.608 36.091 6.275 36.424 10.275 L 36.308 26.539 L 32.861 57.459 L 30.842 57.434 L 27.741 26.641 L 27.424 10.275 Z"/>
+          <path d="M 19.424 50.775 C 19.424 49.442 20.091 48.608 21.424 48.275 L 29.424 45.775 L 34.424 45.775 L 42.424 48.275 C 43.757 48.608 44.424 49.442 44.424 50.775 L 44.424 53.275 L 19.424 53.275 L 19.424 50.775 Z"/>
+          <path d="M 15.22 13.39 L 17.417 13.39 L 17.732 25.602 C 17.732 27.823 17.261 28.933 16.319 28.933 C 15.377 28.933 14.906 27.823 14.906 25.602 L 15.22 13.39 Z"/>
+          <path d="M 47.221 13.446 L 49.418 13.446 L 49.733 25.658 C 49.733 27.879 49.262 28.989 48.32 28.989 C 47.378 28.989 46.907 27.879 46.907 25.658 L 47.221 13.446 Z"/>
+          <rect x="7.924" y="20.275" width="16" height="2" rx="1"/>
+          <rect x="39.924" y="17.275" width="16" height="2" rx="1"/>
+          <circle cx="15.924" cy="21.275" r="2.2"/>
+          <circle cx="47.924" cy="21.275" r="2.2"/>
+          <circle cx="31.924" cy="7.275" r="2.4"/>
+          </g>
+          <g class="air-icon air-icon-e1942" transform="translate(12,12) scale(0.066) translate(-199.2,-137)">
+          <path d="M 190.2,75.1 C 161.6,78.8 131.1,84.0 99.6,90.8 C 77.8,95.5 59.3,98.5 45.2,100.3 C 39.6,101.0 36.4,104.4 36.7,108.8 C 37.0,113.2 40.5,116.1 46.5,117.9 C 83.4,122.6 125.5,126.7 185.9,132.0 C 189.6,132.3 192.2,129.5 192.2,125.8 L 192.2,82.7 C 192.2,78.9 191.7,76.5 190.2,75.1 Z M 207.9,75.4 C 236.6,79.0 267.0,84.5 299.0,91.2 C 320.5,95.7 339.1,98.5 353.2,100.2 C 358.7,100.9 362.1,104.3 361.8,108.8 C 361.5,113.3 357.9,116.2 352.0,118.0 C 315.0,122.7 272.8,126.8 212.5,132.0 C 208.8,132.3 206.2,129.6 206.2,125.9 L 206.2,82.9 C 206.2,79.1 206.7,76.7 207.9,75.4 Z"/>
+          <path d="M 160.8,45.7 C 155.2,45.7 151.6,49.0 151.3,54.1 L 152.4,77.2 C 152.8,89.5 155.7,100.4 160.9,108.4 C 166.0,100.4 169.0,89.5 169.4,77.2 L 170.4,54.1 C 170.2,49.0 166.5,45.7 160.8,45.7 Z M 238.7,45.8 C 233.0,45.8 229.4,49.1 229.2,54.2 L 230.2,77.4 C 230.7,89.6 233.6,100.5 238.8,108.5 C 243.9,100.5 246.8,89.6 247.3,77.4 L 248.3,54.2 C 248.0,49.1 244.4,45.8 238.7,45.8 Z"/>
+          <path d="M 196.2,223.3 C 180.5,225.4 166.2,229.4 155.5,234.5 C 150.4,236.9 148.7,240.6 150.5,244.7 C 152.5,249.2 158.0,251.3 165.0,251.4 C 176.5,251.4 187.7,249.9 198.2,247.2 L 200.1,247.2 C 210.6,249.9 221.8,251.4 233.3,251.4 C 240.3,251.3 245.8,249.2 247.8,244.7 C 249.6,240.6 247.9,236.9 242.8,234.5 C 232.1,229.4 217.8,225.4 202.1,223.3 Z"/>
+          <path d="M 199.2,9.4 C 195.5,11.2 193.2,17.1 192.0,25.9 C 190.1,39.4 188.9,55.1 188.2,71.6 C 187.3,91.3 187.0,109.1 187.2,126.0 C 187.5,146.8 188.5,165.4 190.0,181.9 C 191.7,200.7 193.6,217.9 195.8,233.7 L 198.3,258.3 C 198.5,261.0 198.8,263.3 199.2,265.1 C 199.7,263.3 200.0,261.0 200.2,258.3 L 202.7,233.7 C 204.9,217.9 206.8,200.7 208.5,181.9 C 210.0,165.4 211.0,146.8 211.2,126.0 C 211.5,109.1 211.2,91.3 210.3,71.6 C 209.6,55.1 208.3,39.4 206.4,25.9 C 205.2,17.1 202.9,11.2 199.2,9.4 Z"/>
+          <rect x="139.0" y="47.5" width="43.8" height="2.4" rx="1.2"/>
+          <rect x="216.9" y="47.6" width="43.8" height="2.4" rx="1.2"/>
+          </g>
+        </svg>
+      </button>
+      <!-- Plane tools. Hidden until the air routes are on, the way the train
+           tools are hidden until the railways are: a button that plays a
+           timetable is meaningless without the network it plays over. -->
+      <button type="button" id="btn-planes" hidden aria-pressed="false"
+              aria-label="Plane tools" title="Plane tools: fly the timetable">
+        <!-- The same aeroplane, climbing away from a runway: the tools are
+             about the network in motion rather than the network. Turned
+             thirty-five degrees and lifted clear of the ground line, which is
+             what a take-off looks like from the side of the field. It was a
+             generic airliner glyph with two speed lines before this, drawn by
+             hand and to a different eye from everything else here. -->
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <g transform="translate(13.8,9.4) rotate(35) scale(0.29) translate(-31.9,-29.9)">
+          <path fill="currentColor" d="M 3.924 19.775 C 3.924 17.775 4.924 16.608 6.924 16.275 L 29.924 12.775 L 33.924 12.775 L 56.924 16.275 C 58.924 16.608 59.924 17.775 59.924 19.775 L 59.924 23.775 C 59.924 25.442 58.924 26.275 56.924 26.275 L 6.924 26.275 C 4.924 26.275 3.924 25.442 3.924 23.775 Z"/>
+          <path fill="currentColor" d="M 27.424 10.275 C 27.757 6.275 29.257 3.608 31.924 2.275 C 34.591 3.608 36.091 6.275 36.424 10.275 L 36.308 26.539 L 32.861 57.459 L 30.842 57.434 L 27.741 26.641 Z"/>
+          <path fill="currentColor" d="M 19.424 50.775 C 19.424 49.442 20.091 48.608 21.424 48.275 L 29.424 45.775 L 34.424 45.775 L 42.424 48.275 C 43.757 48.608 44.424 49.442 44.424 50.775 L 44.424 53.275 L 19.424 53.275 Z"/>
+          <path fill="currentColor" d="M 15.22 13.39 L 17.417 13.39 L 17.732 25.602 C 17.732 27.823 17.261 28.933 16.319 28.933 C 15.377 28.933 14.906 27.823 14.906 25.602 Z"/>
+          <path fill="currentColor" d="M 47.221 13.446 L 49.418 13.446 L 49.733 25.658 C 49.733 27.879 49.262 28.989 48.32 28.989 C 47.378 28.989 46.907 27.879 46.907 25.658 Z"/>
+          <rect x="7.924" y="20.275" width="16" height="2" rx="1" fill="currentColor"/>
+          <rect x="39.924" y="17.275" width="16" height="2" rx="1" fill="currentColor"/>
+          <circle cx="15.924" cy="21.275" r="2.2" fill="currentColor"/>
+          <circle cx="47.924" cy="21.275" r="2.2" fill="currentColor"/>
+          <circle cx="31.924" cy="7.275" r="2.4" fill="currentColor"/>
+          </g>
+          <path d="M3 21h12" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+        </svg>
+      </button>
+      <button type="button" id="btn-stations" hidden aria-pressed="false"
+              aria-label="Show railway stations" title="Show railway stations">
+        <!-- The mark the button puts on the map, and nothing else: a square
+             on a line, which is exactly how a station is drawn. Two small
+             squares read as a dumbbell at 21 px; the line stops either side
+             of the square rather than running through it, so no fill has to
+             be kept in step with the button's background in four states. -->
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M2.5 12h5M16.5 12h5" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round"/>
+          <rect x="7.9" y="7.9" width="8.2" height="8.2" fill="none"
+                stroke="currentColor" stroke-width="2.3"/>
+        </svg>
+      </button>
+      <button type="button" id="btn-trains" hidden aria-pressed="false"
+              aria-label="Train tools" title="Train tools: run the timetable">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect x="5" y="3.5" width="14" height="12" rx="3.2" fill="none"
+                stroke="currentColor" stroke-width="2"/>
+          <path d="M8.4 8.2h7.2" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round"/>
+          <circle cx="9" cy="12.3" r="1.1" fill="currentColor"/>
+          <circle cx="15" cy="12.3" r="1.1" fill="currentColor"/>
+          <path d="M8.6 18.6 6 21.5M15.4 18.6 18 21.5" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <path d="M5 18.6h14" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- **The bottom corner: what this is, and how big.**
+         Apart from the zoom cluster at the top because these two are not about
+         the view — one says what a layer is and the other says how much of the
+         screen the map gets — and because a reader reaching for full screen is
+         reaching for a corner, not for a stack of controls. -->
+    <div id="corner-controls">
+      <!-- Appears only when a layer that has something to say is switched on,
+           and flashes once, two seconds in, so that a reader who has just
+           turned a layer on knows there is something here to read. map.js
+           builds the contents. -->
+      <button type="button" id="btn-layer-info" hidden
+              aria-label="About the layers you have switched on"
+              aria-haspopup="dialog"
+              title="About the layers you have switched on">i</button>
+      <!-- Not offered on a phone: the browser chrome there is already the
+           whole screen, and the API is either absent or hands back something
+           the reader cannot leave. map.js unhides it where it works. -->
+      <button type="button" id="btn-fullscreen" hidden aria-pressed="false"
+              aria-label="Full screen" title="Full screen">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"
+             fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round">
+          <path class="fs-out" d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/>
+          <path class="fs-in" d="M9 4v4a1 1 0 0 1-1 1H4M20 9h-4a1 1 0 0 1-1-1V4M15 20v-4a1 1 0 0 1 1-1h4M4 15h4a1 1 0 0 1 1 1v4"/>
+        </svg>
+      </button>
+    </div>
+    <!-- Beside the zoom column rather than under it: the stack is three deep
+         already, and this one belongs to the ground rather than to the view.
+         It appears only over Taiwan with its railways drawn and the train
+         tools away — see syncMapButtons. -->
+    <div id="map-extras">
+      <!-- A theme is a question somebody asked of a place — how Burma was
+           actually governed, not what its districts were called — so it gets
+           a book rather than a map symbol. Hidden until the ground under the
+           view has one; see syncMapButtons and THEME_OF. -->
+      <button type="button" id="btn-theme" hidden aria-pressed="false"
+              aria-label="Thematic layers" title="Thematic layers for this place">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <!-- An open book: two leaves off a spine. Solid rather than
+               stroked, like the mill beside it — at 22 px a stroked book is a
+               smudge. -->
+          <path d="M11.2 6.4C9.4 5.2 7.1 4.7 4.2 4.8a1 1 0 0 0-1 1v11.3a1 1 0 0 0 1 1c2.7-.1 4.9.3 6.6 1.4a1 1 0 0 0 .4.1z"
+                fill="currentColor"/>
+          <path d="M12.8 6.4c1.8-1.2 4.1-1.7 7-1.6a1 1 0 0 1 1 1v11.3a1 1 0 0 1-1 1c-2.7-.1-4.9.3-6.6 1.4a1 1 0 0 1-.4.1z"
+                fill="currentColor" opacity=".72"/>
+        </svg>
+      </button>
+      <button type="button" id="btn-sugar" hidden aria-pressed="false"
+              aria-label="Sugar railways" title="The sugar company railways, 1929">
+        <!-- The mill and the line that fed it: a shed with a chimney, and
+             track curving in from the field. That is what this layer is —
+             plantation track laid to bring cane to a factory — where a stalk
+             of cane alone said only "sugar". -->
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <!-- Solid, not drawn in line: at 22 px a stroked shed with a stroked
+               chimney over stroked track is a scribble, and the button is read
+               at a glance rather than examined. -->
+          <!-- the shed and its chimney, standing on one sill -->
+          <path d="M4.4 15.2V10.9L10.3 7.3l5.9 3.6v4.3z" fill="currentColor"/>
+          <rect x="17.4" y="4.6" width="2.8" height="10.6" fill="currentColor"/>
+          <rect x="3.4" y="15.2" width="17.6" height="1.9" fill="currentColor"/>
+          <!-- and the line that fed it, curving away towards the reader -->
+          <path d="M2 22.4c2.2-2.6 5-4.6 8.4-6" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M5.6 23c1.9-2.2 4.4-4 7.4-5.2" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M3.2 20.6l2.6 1M5.6 18.5l2.6 1M8.4 16.9l2.6 1"
+                fill="none" stroke="currentColor" stroke-width="1.3"
+                stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="tooltip" role="status" aria-live="off" hidden></div>
+
+  <aside id="side">
+  <div id="legend" hidden></div>
+
+
+  <section id="info" hidden aria-live="polite">
+    <button type="button" id="info-close" aria-label="Close">×</button>
+    <p class="chip"></p>
+    <h2 class="primary"></h2>
+    <p class="alt"></p>
+    <p class="prov" hidden></p>
+    <p class="when"></p>
+    <!-- What this place is, and under it what the group it belongs to is:
+         Singapore, then the Straits Settlements. The second is set apart
+         because a reader who already knows the group should be able to see at
+         a glance which half is new. -->
+    <p class="note note-own" hidden></p>
+    <!-- What was counted here: the population figures a field to a line,
+         one block per date, and the button that shades the map by them.
+         Written by map.js from data/population/, empty where nothing has
+         been counted.
+
+         Above the group block, not below it: on a province card the block
+         below is about Chōsen, and the figures are about the province. What
+         the reader asked about comes first and what it belongs to comes
+         after — the same order the rest of the card is in. -->
+    <div id="info-pop" hidden></div>
+    <p class="note note-group" hidden></p>
+    <!-- With the train tools up, what called at this station: written by
+         map.js, empty and hidden the rest of the time. -->
+    <div id="info-trains" class="note" hidden></div>
+    <!-- On records that draw the same ground on both dates, a way straight to
+         the other one. Which records offer it is set in texts/, not here. -->
+    <button type="button" id="info-flip" class="plain epoch-jump" hidden></button>
+    <!-- While a thematic layer that is one view of a larger work is up, the way
+         to that work, under whatever card is open. See syncThemeFoot in map.js. -->
+    <p id="info-theme-foot" hidden><a target="_blank" rel="noopener noreferrer"></a></p>
+    <!-- On a phone the sheet is over the map, so it opens as the name alone
+         and this opens the rest. It is hidden on anything wider. -->
+    <button type="button" class="more" aria-expanded="false">More</button>
+  </section>
+
+  <!-- The printed timetable, over the map rather than in another tab. Empty
+       until it is opened: the page inside it is 215 KB and a reader who never
+       asks for it should not fetch it. On a small screen the link is left as a
+       link, because a two-hundred-column table in a box on a phone is worse
+       than the same table with the whole screen to itself. -->
+  <dialog id="dlg-table" aria-label="The printed timetable">
+    <div class="table-head">
+      <p class="table-title"></p>
+      <a class="table-open plain" target="_blank" rel="noopener noreferrer">Open in a new tab</a>
+      <button type="button" class="table-close plain" aria-label="Close">×</button>
+    </div>
+    <div class="table-body"></div>
+  </dialog>
+
+  <section id="quiz" hidden>
+    <div class="quiz-head">
+      <p class="score"><span id="q-correct">0</span> / <span id="q-asked">0</span><span id="q-total"></span></p>
+      <button type="button" id="q-end" class="plain">End quiz</button>
+    </div>
+    <p class="prompt"><span class="lead">Find:</span> <strong id="q-target"></strong></p>
+    <p class="feedback" id="q-feedback"></p>
+    <div class="quiz-actions">
+      <button type="button" id="q-reveal">Show me</button>
+      <button type="button" id="q-skip" class="plain">Skip</button>
+    </div>
+  </section>
+  </aside>
+</main>
+
+<!-- What a long press or an option-click on the Other button opens: the same
+     five rows as the Layers panel, at the button rather than three clicks
+     away. Positioned by map.js against the button it belongs to. -->
+<div id="label-menu" class="pick-menu" role="group" aria-label="Which names to show" hidden></div>
+
+<dialog id="dlg-options">
+  <form method="dialog"><button class="x" aria-label="Close">×</button></form>
+  <h2>Layers</h2>
+  <!-- A live filter over the rows below. There are fifty-odd switches here
+       and a reader looking for one of them should not have to read all of
+       them. It hides with a class rather than the `hidden` attribute, because
+       half these rows carry a hidden state of their own — the station rows
+       wait for their railway, the relief detail waits for Topography — and
+       clearing the search must not switch those back on. -->
+  <div class="lay-find">
+    <input type="search" id="layers-find" autocomplete="off"
+           placeholder="Search layers" aria-label="Search layers">
+    <button type="button" id="layers-clear" class="lay-clear" hidden
+            aria-label="Clear the search">&times;</button>
+  </div>
+  <p class="hint" id="layers-none" hidden>Nothing here matches that.</p>
+  <!-- The quiz's difficulty control, out of sight until the quiz is reworked.
+       It stays in the DOM because map.js reads these buttons at startup and
+       writes the `on` class back to them; `hidden` is the whole of the change,
+       so putting it back is a one-word edit. -->
+  <div class="seg" role="group" aria-label="Level" id="level-seg" hidden>
+    <button type="button" data-level="1" class="on" title="The countries and the largest places only">Basic</button>
+    <button type="button" data-level="2" title="More cities, islands and events">Intermediate</button>
+    <button type="button" data-level="3" title="Everything the map carries, including the smallest places">Advanced</button>
+  </div>
+  <!-- Said once, at the top, rather than on each switch that could cause it:
+       the cost is in having several on together and the reader can only weigh
+       that here. -->
+  <p class="pane-note">Note: Map performance will be impacted by showing
+     multiple layers at once, especially transport layers and topography.</p>
+  <label class="row"><input type="checkbox" id="opt-rivers" checked> Show the Yangzi and Yellow rivers</label>
+  <label class="row"><input type="checkbox" id="opt-extent" checked> Show the 1942 approximate line of control</label>
+  <label class="row"><input type="checkbox" id="opt-india-rivers"> Show the rivers of India</label>
+  <label class="row" title="Natural Earth's shaded relief under the political colours. It fades out as you zoom in, because these are coarse sheets and magnifying one shows its pixels."><input type="checkbox" id="opt-relief"> Topography <span class="row-note" id="relief-note" hidden></span></label>
+  <!-- Which of the three sheets. The same `seg` the Level control uses,
+       and hidden until Topography is ticked: choosing between three
+       images none of which is on screen is choosing nothing. The titles
+       are written by map.js from relief.js, so the sizes quoted are the
+       files that were actually built. -->
+  <div class="seg" role="group" aria-label="Topography detail" id="relief-seg" hidden>
+    <button type="button" class="on" aria-pressed="true">Coarse</button>
+    <button type="button" aria-pressed="false">Fine</button>
+    <button type="button" aria-pressed="false">Finest</button>
+  </div>
+  <label class="row"><input type="checkbox" id="opt-graticule"> Show the graticule</label>
+
+  <!-- The five kinds of name behind the Other button. Written by map.js from
+       LABEL_CATS, so the panel, the menu the button itself opens and the
+       layers code all read one table and cannot drift apart. -->
+  <h3>Labels</h3>
+  <p class="pane-note">Note: These are the names the <strong>Other</strong>
+     button writes, and they are all on when it is. Ticking one here turns
+     Other on; unticking the last one turns it off again.</p>
+  <div id="label-rows"></div>
+  <!-- Not one of the five behind Other: those are the map's own places, and an
+       airport is a thing the air layer draws. Its own switch, off by default,
+       and it needs Air Routes on to have anything to name. -->
+  <label class="row"><input type="checkbox" id="opt-airport-names"> Airport names</label>
+
+  <h3>Transport</h3>
+  <!-- One row per railway system: the line, and the stations that hang off
+       it beside rather than under it. The station switch is hidden until its
+       railway is on, because a station with no line under it is a dot in a
+       field; map.js does that from the same table it builds the squares
+       from. -->
+  <div class="row pair">
+    <label class="half" title="The colonial railway network, drawn per date: the 1930 network on the 1930 map and the 1944 one on the December 1942 map."><input type="checkbox" id="opt-tw-rail"> Taiwan Railways</label>
+    <label class="half" id="row-tw-stations" hidden title="A small square at every station on those lines. Point at one for its name and what it was: Pinyin, or with Japanese names on the Japanese reading where a source gives one and the characters where none does."><input type="checkbox" id="opt-tw-stations"> Show Taiwan Stations</label>
+  </div>
+  <div class="row pair">
+    <label class="half" title="The colonial railway network of Korea, drawn per date: the network of 1930 on the 1930 map and of 1942 on the December 1942 map. From the NIKH historical GIS."><input type="checkbox" id="opt-kr-rail"> Korea Railways</label>
+    <label class="half" id="row-kr-stations" hidden title="A small square at every station on those lines — 636 in 1930 and 918 in 1942. Point at one for its name and the line it stood on: McCune–Reischauer, or with Japanese names on the Japanese reading, with the hanja under it."><input type="checkbox" id="opt-kr-stations"> Show Korea Stations</label>
+  </div>
+  <div class="row pair">
+    <label class="half" title="The railways of Karafuto, southern Sakhalin: the state lines and the two private companies, traced from the network of 1935 and drawn on both dates, the rails having barely moved between them."><input type="checkbox" id="opt-kf-rail"> Karafuto Railways</label>
+    <label class="half" id="row-kf-stations" hidden title="A small square at every station on those lines — 97 of them. Point at one for its name in 1935 and the Russian name of the place today, with the reading and the characters under it."><input type="checkbox" id="opt-kf-stations"> Show Karafuto Stations</label>
+  </div>
+  <div class="row pair">
+    <label class="half" title="The railways of Manchuria as the July 1942 timetable has them, traced for this map and drawn on the 1942 map only: the South Manchuria Railway, the Manchukuo National Railways and three private lines. Not every line is traced yet."><input type="checkbox" id="opt-mn-rail"> Manchuria Railways</label>
+    <label class="half" id="row-mn-stations" hidden title="A small square at every station on those lines that could be placed — 614 of them. Point at one for its name as the timetable prints it, the Japanese reading, the pinyin and the name of the place today."><input type="checkbox" id="opt-mn-stations"> Show Manchuria Stations</label>
+  </div>
+  <div class="row pair">
+    <label class="half" title="The railways of Japan proper, drawn per date: lines whose service had begun by 1930 on the 1930 map, and those plus the lines opened between 1931 and 1942 on the December 1942 map. Press a line for its name and the year it opened."><input type="checkbox" id="opt-jp-rail"> Japan Railways</label>
+    <label class="half" id="row-jp-stations" hidden title="A small square at every station on those lines &mdash; 10,639 on the 1930 map and 12,800 on the 1942 one. Point at one for its name and the year it opened. A large table: it is fetched only when this is switched on."><input type="checkbox" id="opt-jp-stations"> Show Japan Stations</label>
+  </div>
+  <!-- Burma's, on its own row: it has no stations to put beside it. The trace
+       names none of its thirty lines, so there is nothing to press and nothing
+       to count, and the layer offers the shape of the network and no more. -->
+  <label class="row" title="The railways of Burma, traced for this map and drawn on both dates: the metre-gauge network was complete by the 1920s and stood in December 1942 where it had stood in 1930. Lines only \u2014 the trace carries no station or line names."><input type="checkbox" id="opt-burma-rail"> Burma Railways</label>
+  <!-- **Whether the railways fade out when the reader zooms out.** They always
+       did: a network read at the whole-empire view is a smear rather than a
+       line, and keeping several of them in the document costs real time on
+       every pan and every hover. Since the railway button stopped switching
+       on all five at once, the reader chooses what is drawn, so the fade is
+       theirs to choose too — and the default is now *drawn at every zoom*,
+       which is what somebody who has asked for a railway expects. -->
+  <label class="row" title="Railways drawn only once you are zoomed in. They are hidden at wide views, which makes panning and hovering faster when several networks are switched on."><input type="checkbox" id="opt-rail-zoom"> Show active railway lines only at closer zoom for better performance.</label>
+  <!-- The scheduled air services, which are not railways and are not faded by
+       the zoom: they cross the whole map, and the widest view is where they
+       read best. -->
+  <label class="row" title="The scheduled air services of the Japanese empire, drawn as great-circle courses: five routes between 1929 and 1939. Press a line for what it was and when it opened."><input type="checkbox" id="opt-air"> Air Routes</label>
+  <label class="row"><input type="checkbox" id="opt-air-all"> Make all flights active on 1942 map</label>
+  <p class="hint">Our 1942 map flight paths are usually from late 1930s sources and unlikely to be
+     flying during the Japanese occupation so they are &ldquo;grounded&rdquo; in the animation. If you
+     would like to see those pre-war lines with times available all animated, select this option.</p>
+  <label class="row" id="row-train-tools" title="A working timetable over the railway it ran on — Taiwan’s of February 1936, Korea’s of early 1938, Karafuto’s of April 1935, Manchuria’s of July 1942: the lines in the colours the timetable gives them, the day’s trains moving along it at a rate you choose, and the trains that called at a station in its card."><input type="checkbox" id="opt-train-tools"> Train Tools</label>
+  <!-- Said here rather than found out: a reader who ticks this at the
+       whole-empire view sees nothing happen, and without a word about why,
+       that reads as a broken switch. -->
+  <p class="pane-note">Note: The train tools appear once you zoom in to a
+     railway that has a timetable &mdash; Taiwan, Korea, Karafuto or Manchuria &mdash; and are put
+     away again when you zoom back out.</p>
+  <hr>
+  <!-- One row per dataset in data/population/ that has densities in it,
+       written by map.js: the section hides itself when there are none. -->
+  <!-- One sub-heading per place and the maps of it under it, written by
+       map.js from data/population/. A map that date cannot draw is offered
+       greyed rather than left to be pressed and do nothing. -->
+  <div id="pop-section" hidden>
+    <h3>Demography</h3>
+    <div id="pop-rows"></div>
+  </div>
+  <hr>
+  <h3>Projection</h3>
+  <label class="row"><input type="radio" name="projection" id="proj-mercator" value="mercator" checked>
+     Web Mercator</label>
+  <label class="row"><input type="radio" name="projection" id="proj-albers" value="albers">
+     Equal area, conic (Albers, 117.5°E, standard parallels 12.5°N and 37.5°N)</label>
+  <label class="row"><input type="radio" name="projection" id="proj-laea" value="laea">
+     Equal area, azimuthal (Lambert, 25°N 115°E)</label>
+  <hr>
+  <h3>Occupied China, Dec 1942</h3>
+  <label class="row"><input type="radio" name="occ-src" id="occ-traced" value="traced" checked>
+     1942 general occupation extent</label>
+  <label class="row"><input type="radio" name="occ-src" id="occ-nca" value="nca">
+     North China Area Army report September 1942</label>
+  <label class="row"><input type="radio" name="occ-src" id="occ-none" value="none">
+     Hide the Japanese occupation map</label>
+  <p class="hint">The default map shows a simplified representation of the maximum extent at around
+     1942 but hides the fragmented and partial nature of that occupation. The North China Area
+     military report better shows that fragmented occupation, but includes only the area the map
+     covered in the north.</p>
+  <label class="row"><input type="checkbox" id="opt-ccp" checked> Show resistance base areas</label>
+  <label class="row"><input type="checkbox" id="opt-manchukuo" checked> Show Manchukuo</label>
+  <label class="row"><input type="checkbox" id="opt-mengjiang" checked> Show Mengjiang</label>
+  <hr>
+  <h3>What the map covers</h3>
+  <label class="row"><input type="checkbox" id="opt-world" checked> Show the whole map</label>
+  <p class="hint">Turning off switches to an East Asia only focused map.</p>
+  <label class="row" title="The names an official document or a railway timetable of the period would print. Unticked, Korea reads in McCune–Reischauer and Taiwan, Kwantung, Manchukuo and Mengjiang in Pinyin, with the Japanese name after. The colonies’ own names do not change."><input type="checkbox" id="opt-jpnames" checked> Use Japanese city and administrative names within the empire</label>
+  <!-- Under Use Japanese names because it is the same question one step
+       further on: that switch chooses which romanisation, this one says not to
+       romanise at all where the characters are known. "When available" is the
+       whole of its contract — a place the map has no characters for keeps its
+       romanisation rather than going blank. -->
+  <label class="row" title="Traditional characters for Chinese and Taiwanese names, hanja for Korean, kanji for Japan and Karafuto. Japanese names are in modern character forms for now. Anything the map has no characters for keeps its romanisation."><input type="checkbox" id="opt-han-labels"> When available, show labels and names in Kanji/Hanzi/Hanja</label>
+  <p class="hint">For now limited to Japan, Korea, Taiwan, China, Karafuto.</p>
+  <div class="row pair">
+    <label class="half"><input type="checkbox" id="opt-mono"> Make the map a single colour</label>
+    <!-- Its own colours, one at a time, rather than all of them at once. The
+         rows are written by map.js from the categories the map is actually
+         carrying, so a category added to the tables turns up here without
+         anything being said twice. -->
+    <span class="half">
+      <button type="button" id="opt-colours-open" class="plain" aria-expanded="false"
+              aria-controls="colour-editor"
+              title="Change any colour the map draws with, including the sea. Save the set to a file, load one back, or send the link.">Adjust Colours</button>
+    </span>
+  </div>
+  <div id="colour-editor" hidden>
+    <p class="pane-note">Every colour the map draws with. Changes show at once
+       and travel in the address, so sending the link sends the colours.</p>
+    <div id="colour-rows"></div>
+    <div class="colour-actions">
+      <button type="button" id="colour-save" class="plain" title="Download this set as a small .json file">Save</button>
+      <button type="button" id="colour-load" class="plain" title="Load a set from a .json file">Load</button>
+      <button type="button" id="colour-reset" class="plain" title="Back to the map's own colours">Reset all</button>
+      <input type="file" id="colour-file" accept=".json,application/json" hidden>
+      <span class="colour-say" id="colour-say"></span>
+    </div>
+  </div>
+  <!-- The colour it is drawn in, hidden until the switch is on. A picker for
+       something that is not on screen is a control with nothing to show for
+       itself. Reset appears only once a colour has been chosen, because the
+       default is a *pair* — parchment in the light scheme, slate in the dark —
+       which a single hex value cannot express, so there has to be a way back
+       to having none. -->
+  <div class="row mono-row" id="mono-colour-row" hidden>
+    <label for="opt-mono-colour">Colour</label>
+    <input type="color" id="opt-mono-colour" value="#ded7c4"
+           title="The colour every state and province is drawn in. The outline follows it.">
+    <button type="button" id="opt-mono-reset" hidden
+            title="Back to the map's own colour, which follows light and dark mode">Reset</button>
+  </div>
+  <hr>
+  <h3>Annotations</h3>
+  <div class="row ann-row" id="ann-row">
+    <button type="button" id="ann-create" class="plain" title="Draw your own points, arrows, lines and areas over the map">Create annotations</button>
+    <button type="button" id="ann-load" class="plain" title="Open a GeoJSON file you or somebody else saved">Load annotations…</button>
+  </div>
+  <p class="hint" id="ann-toosmall" hidden>Annotating works on a phone, but a desktop or a tablet is easier.</p>
+  <input type="file" id="ann-file" accept=".geojson,.json,application/geo+json,application/json" hidden>
+  <hr>
+  <!-- Last, because it is about the screen and not about the map. The page
+       has followed the reader's system setting since it shipped and offered
+       no way past it; this is that way. Auto is the default and hands the
+       question back to `prefers-color-scheme`. -->
+  <h3>Colour scheme</h3>
+  <div class="seg" role="group" aria-label="Colour scheme" id="theme-seg">
+    <button type="button" data-theme="auto" class="on" aria-pressed="true"
+            title="Follow the setting on this device">Auto</button>
+    <button type="button" data-theme="light" aria-pressed="false"
+            title="Always the light scheme, whatever this device is set to">Light</button>
+    <button type="button" data-theme="dark" aria-pressed="false"
+            title="Always the dark scheme, whatever this device is set to">Dark</button>
+  </div>
+  <div id="about-slot" hidden></div>
+</dialog>
+
+<!-- **What the layers you have switched on are, and are not.**
+     One block per layer, newest at the top, the older ones pushed down and
+     still readable — a reader who turns on three layers has three things to
+     read and no reason to have lost the first two. map.js fills it. -->
+<dialog id="dlg-layer-info" aria-label="About the layers you have switched on">
+  <form method="dialog"><button class="x" aria-label="Close">×</button></form>
+  <h2>About these layers</h2>
+  <div id="layer-info-body"></div>
+</dialog>
+
+<dialog id="dlg-about">
+  <form method="dialog"><button class="x" aria-label="Close">×</button></form>
+  <!-- BEGIN about -->
+  <h2>About this map</h2>
+
+  <p>This interactive map is for exploring the geography of the Japanese Empire. It allows you to compare two moments: Japan's colonial empire in 1930, prior to the invasion of northeast China and the establishment of a nominally independent Manchurian state, and around December 1942, just after the peak of Japanese expansion in the Pacific War and not long before Japanese forces withdrew from the island of Guadalcanal.</p>
+
+  <p>For how to work the map and how to draw on it, press the <strong>?</strong> button beside About.</p>
+
+  <h3>Caution Around the Maps</h3>
+
+  <ul>
+    <li>Some of the coastlines, island shapes, and rivers are taken from the coastlines of today. This means you will be looking at coastlines and river courses in many, but not all cases, which are anachronistic and reflect land reclamation efforts, etc. </li>
+    <li>Georeferencing is tricky, and assembling georeferenced sources together is a matter of judgement and minute detail work, some of which was deferred in order to get this map to viewers earlier. You will notice in places that the borders between different units, drawn as they are from different historical maps, do not quite match up perfectly. These flaws will become increasingly visible as you zoom in.</li>
+  </ul>
+
+  <h3>A Todo List</h3>
+
+  <p>A few things planned but not yet implemented.</p>
+
+  <p>In Progress:</p>
+
+  <ul>
+    <li><strong>Air lines</strong> - adding major airline routes for Japan and rest of southeast Asia</li>
+    <li><strong>Rail lines</strong> - adding major lines for Manchuria (1930 vs 1942 or nearest available dates) and rest of China</li>
+    <li><strong>Ocean liners</strong> - major lines for east and southeast Asia (1930 vs 1942 or nearest available dates)</li>
+    <li><strong>Statistics</strong> - Incorporating population statistics at national, colonial, provincial, and city levels.</li>
+    <li><strong>Quality Control</strong> - Cleaning up generated descriptions and instructions</li>
+  </ul>
+
+  <p>Planned:</p>
+
+  <ul>
+    <li><strong>Missing Admin Boundaries</strong> - There are still some places that have missing administrative units at the sub-national level, or which have not been carefully checked for period accuracy. </li>
+    <li><strong>More India Options</strong> - While not key for a map on Japanese empire, the map could be more useful for students of European empire if the India side of the map better captured the multiple ways of depicting its complex territories.</li>
+    <li><strong>More rivers</strong> - Only two major rivers currently shown in China, and none of the important rivers that connect into it or others. Need to explore more what these look like at the time and which to include without cluttering the map up too much.</li>
+    <li><strong>Events and Cities</strong> - The current set is not great. More improvements in what settlements are shown and what events are depicted for both the 1930 and 1942 view.</li>
+    <li><strong>Slides</strong> - An option to walk through slides that jump from one point on the map to another, with custom descriptions, layer settings, and custom layers. Will be useful to walk someone through a series of events.</li>
+    <li><strong>Sets</strong> - A set of special extra layers that can be loaded, perhaps for use in combination with <strong>slides</strong>.</li>
+    <li><strong>Annotate</strong> - Allow the user to add their own dots, polygons, and custom labels (but this won't be saved on the server) and load/download a set of these.</li>
+    <li><strong>Additional Moments</strong> - I'd like to add two or three more moments. One early post-1945 early postwar moment, and at least one earlier moment in late 19th century or early 20th century. </li>
+    <li><strong>Topography</strong> - This is hard in a simple SVG based map like this because performance of panning and zooming is heavily impacted by the data being loaded. However, it might be nice to add some kind of topography visibility. Needs careful feasibility testing.</li>
+  </ul>
+
+  <p>_</p>
+
+  <h3>Sources and credits</h3>
+
+  <p><strong><a href="sources.html">See the sources used for this map here</a></strong>. Some maps make use of existing GIS datasets, some modify these while comparing with historical maps, and some historical maps were georeferenced.</p>
+
+  <p>Built with Anthropic's Claude, with <a href="https://muninn.net/">Konrad M. Lawson</a> at the prompt, primarily as a tool for students in his University of St Andrews honours module, <a href="https://github.com/kmlawson/japanese-empire-mo3335/">MO3335</a>.</p>
+
+  <p>Code for the website may be found <a href="https://github.com/kmlawson/japanese-empire-student-map">here</a>.</p>
+
+  <h3>Feedback</h3>
+
+  <p>If you have comments, suggestions, or corrections, please send them to: Konrad M. Lawson  kl@muninn.net</p>  <p class="version">Version 1 update <span id="jem-version">384</span> · last updated 07 November 2026, 01:09</p>
+
+<!-- END about -->
+</dialog>
+
+<dialog id="dlg-help">
+  <form method="dialog"><button class="x" aria-label="Close">×</button></form>
+  <h2>How to use this map</h2>
+  <!-- BEGIN help -->
+  <h3>How to use it</h3>
+
+  <ul>
+    <li><strong>1930 / Dec 1942</strong> — which map you are looking at. In 1930 the colours show whose empire each place belonged to, on the eve of the Manchurian Incident. In December 1942 they show how Japan held what it had taken. You may may also choose to view the general approximate extent of Japanese occupation in China (which hides the fragmented nature of that occupation), or switch to a layer which shows a version of a September, 1942 Japanese military report's depiction of so-called "pacified" and "un-pacified" areas.</li>
+    <li><strong>Explore</strong> — hover over, or tap, any territory or marker to see what it is, what it was called, when it changed hands, and why it matters. Many entries also provide links to Wikipedia entries when these are available.</li>
+    <li><strong>Pinning an outline</strong> — every line this map draws round a shape answers the question <em>where is the pointer now</em>, so it goes the moment you pan or zoom away. <strong>Cmd-click</strong> (<strong>Ctrl-click</strong> on Windows) to keep one: the shape is outlined in thick bright yellow, and that outline stays put through any amount of panning and zooming, which is what you want when the point of the exercise is <em>here is Shandong — now look at the rest of the country</em>. With <strong>Admin</strong> off it holds the country; with <strong>Admin</strong> on it holds the division under the pointer. Click anywhere inside it to take it off again.</li>
+  </ul>
+
+  <ul>
+    <li><strong> Cities, Events, Administrative boundaries, and other labels</strong> - Buttons at the top of the screen allow you to toggle the visibility of cities, some historical events, administrative boundaries for some of the countries shown and other labels. These may be the same in the 1930 and 1942 maps or may differ somewhat.</li>
+    <li><strong>Which names</strong> - <strong>Other</strong> writes five kinds of name at once: countries and colonies, cities, provinces, places of interest, and seas, mountains and other natural features. They can be had separately. Hold the <strong>Other</strong> button down for half a second — or option-click it — for a short menu of the five, and the same five rows are under <strong>Labels</strong> in the Layers pane. Ticking one with Other off turns Other on; unticking the last one turns it off again.</li>
+    <li><strong>The key as a set of switches</strong> - Hold down the year at the top of the key for half a second, or option-click it, and every row that stands for something on the map grows a tick box. Untick <strong>Colonies &amp; leased territory</strong> and the colonies come off — or press the arrow beside it to open the six out and untick Kwantung alone, leaving Chōsen and Taiwan on. Rows that already have a switch elsewhere — Cities, Events, Places of interest, the rivers, the line of control — are that switch, so the Layers pane follows along. <strong>Reset map</strong> appears under the list once something has been taken off.</li>
+    <li><strong>Other Layers</strong> - See the Layers pane for options to add or swap out layers to display.</li>
+    <li><strong>Island Details</strong> - Some islands will get swapped out with a more detailed one as you zoom in closer to them. </li>
+    <li><strong>Train Tools</strong> - Open <strong>Layers</strong> and tick <strong>Train Tools</strong> under Transport, then zoom in to a railway that has a timetable — Taiwan or Korea. The lines are drawn in the colours the timetable gives them, and a bar at the foot of the map runs the day: press play and the trains move at the rate you choose, from two minutes a second to twenty. Tap a station for the trains that called there, a moving train for what it is and where it is going, or the track itself for the line and a day's working on it — each with a link to its own printed table. On a large screen that table opens over the map rather than in another tab. It reads in English, Chinese or Japanese at the press of a button, and gives each station's reading under its name. Station and line names in the cards follow <strong>Use Japanese names</strong>: Mandarin with the characters after it by default, the Japanese reading when that is ticked. Taiwan's timetable is February 1936 and Korea's early 1938, neither of them one of this map's two dates. Korea's bar has a box for the lines beyond the peninsula — the Manchurian and Japanese connections and the ferries, drawn as straight lines between cities because their track is not yet sourced — and it is off until you tick it. Zooming back out puts the tools away, and so does the train button beside the zoom controls; the railway stays, drawn plainly in one colour. The button above it marks the stations on any railway you have switched on.</li>
+    <li><strong>Demography</strong> - Open <strong>Layers</strong> and choose one of the maps under <strong>Demography</strong> — Korea has three: population density, citizenship, occupation — or press <strong>Provinces by Population Density</strong> at the foot of any Korean province's card — they are the same switch. The thirteen provinces are shaded by people per square kilometre in five classes, with the figure itself written on each one — dark on the pale bands, white on the deep. Taiwan's fifty-five districts are numbered the same way, the larger ones from the island view and the rest as you zoom in far enough to letter them. A unit the source has no figure for is left white and says so. Which year is drawn follows the map you are on, and the key at the left names it, says where each class begins and gives the source. Point at a province — or, on a phone, tap the country and then the province — for its population, the sex ratio, its share of Korea and its density; the same figures are in the card. Cheju carries Zenranan-dō's, because the 1942 returns count it there and do not break the island out. A Taiwanese 郡 or 市 carries the resident population of its date — the household registers at the end of 1930 on one map and of 1941 on the other — the prefecture it belonged to, and how many of its people were counted as Japanese, Taiwanese, Korean, Chinese or other foreign, and a Taiwanese city dot carries the 市 itself — seven of them in 1930 and eleven in 1941, four of the eleven raised to 市 after the boundaries this map draws, so the shape under those dots is still the district with the city inside it and the card says so. The two dates count the Government-General's demarcated "Aborigine Territory" differently and each card says which: in 1930 the Indigenous Peoples — 「蕃人」 in the source's own word — are counted there and nowhere else, so the fifty-five districts and that territory divide the colony between them exactly; in 1941 the same people are counted again in the district their ground lies in. The territory itself is left white on both, the source giving it no area to divide by. On the 1930 map the card also carries what the Korean census counted: the ages, the household registers and nationalities, and the nine categories of occupation — for the colony, for each province, and for each of the fourteen 府. Every table in that box has a <strong>Download CSV</strong> under it, and the file carries the figures themselves rather than the screen's wording, with the notes and the source at the foot of it. <strong>Population Table</strong> under the figures opens the whole column — the colony, then the provinces by size — with the source at the foot. It is one wide table — scroll it sideways for the ages, the registers and the trades, with the names held at the left. Press any column head to sort by it, and again to turn it over; Korea stays at the top, being the total rather than one of the thirteen. Japan has two dates now — the census of 1930 on the 1930 map and the census of 1940 on the December 1942 one — and the 1940 card carries what that census divided its people into: those registered in Japan proper, those registered in the 外地 (1,265,049 of them, most of them Koreans), foreign nationals, and the service personnel, who are counted inside the total rather than beside it. Japan's own card breaks the last two open: the 1,241,315 Koreans, 22,499 Taiwanese, 986 from Karafuto and 249 from the South Seas Mandate, and then every foreign nationality of a hundred or more by name — 19,453 Chinese, 4,755 Americans, 3,787 from Manchukuo, 2,713 Germans, and the 537 White Russians the census counted as a nationality of their own — with the remaining fifty countries in one line. Manchukuo has one map, its population in May 1943, and it is the one place where the shading and the shapes are of different years: the provinces here are traced from a 1935 sheet and there were fourteen of them then, where the May 1943 report has nineteen. Five had been made out of those fourteen in between and none of them out of a single parent, so they cannot be put back — they are in the table with no shape of their own, each card says which of the two years its outline and its figure belong to, and every density is the report's own rather than one worked out over the polygon. The classes are the report's too: it drew this map itself and the key uses its five steps. Six of the fourteen are left blank rather than shaded — 奉天, 安東, 濱江, 龍江, 三江 and 吉林, the six the later provinces were taken out of — because a 1943 density drawn on any of them would spread its people over ground that had stopped being theirs; their cards still carry the population and the sex ratio. At the foot of each table are the other tables — the other date, and the cities — and under them the two dates set against each other on the figures they share, with the change and the percentage worked out. The columns are named for the year the figures are of rather than the map they are drawn on, so Taiwan's reads 1930 and 1941: its later return is the register at the end of 1941. Where the two dates do not count the same thing the same way the table says so, and a row whose two figures are over different ground carries a dagger and an explanation under it — 臺東廳 and 花蓮港廳, which the 1930 return gives as the coastal strip the map draws and the 1941 one as the whole prefecture.</li>
+    <li><strong>Railways beside the map</strong> - Zoom in to ground a railway crossed and a track button appears under the reset, with the station button beside it: Korea's railways over Korea, Taiwan's over Taiwan. It is the same switch as the one in <strong>Layers</strong>, and it is filled when the line is drawn.</li>
+    <li><strong>Sugar railways</strong> - With Taiwan's railways on and the train tools away, zoom in to the island and a cane-stalk button appears beside the zoom controls. It draws the sugar company lines of 1929: 762 mm plantation track, thousands of kilometres of it across the western plain, under the government railway and much quieter than it.</li>
+    <li><strong>Annotations</strong> - Draw your own marks over the map, name them, describe them and share them. See <strong>Drawing your own annotations</strong> below.</li>
+    <li><strong>Links</strong> - If you pan or zoom to a location, and copy the URL, it will keep the bounding box information in the link allowing the person you are sharing the link with to view roughly the same location you are looking at. Useful if you want to share a specific view. Click on the page title in the top left to load the default view.</li>
+  </ul>
+
+  <h3>Shortcuts</h3>
+
+  <p>Keys work while you are looking at the map, and never while you are typing in a box — a space in a description stays a space.</p>
+
+  <p><strong>Spacebar</strong> - Hold it and the mouse pans the map without clicking, over anything, including your own annotations.</p>
+
+  <p><strong>Shift-drag</strong> - Draws a box and zooms to it. With the annotation tools out it selects the marks inside instead.</p>
+
+  <p><strong>Ctrl</strong> - Hold it with the Administrative layer on and every administrative boundary the map has appears at once, instead of only the country under the pointer. Let go and they go.</p>
+
+  <p><strong>Double-click</strong> - Zooms in a step. Drag up or down after the second press for smooth zoom.</p>
+
+  <p><strong>+ / −</strong> - Zoom in and out a step.</p>
+
+  <p><strong>Escape</strong> - Closes the card if one is open; otherwise returns to the opening view.</p>
+
+  <p><strong>c</strong> - Cities on or off.</p>
+
+  <p><strong>a</strong> - Administrative on or off.</p>
+
+  <p><strong>e</strong> - Events on or off.</p>
+
+  <p><strong>t</strong> - Topography on or off.</p>
+
+  <p><strong>o</strong> - Other names on or off.</p>
+
+  <p><strong>r</strong> - Railways on or off.</p>
+
+  <p><strong>f</strong> - Air routes on or off.</p>
+
+  <p><strong>g</strong> - The graticule on or off.</p>
+
+  <p><strong>0</strong> - The 1930 map.</p>
+
+  <p><strong>2</strong> - The other date.</p>
+
+  <p><strong>l</strong> - Opens Layers.</p>
+
+  <p><strong>n</strong> - Starts annotations.</p>
+
+  <p><strong>?</strong> - This help.</p>
+
+  <p>While the annotation tools are open:</p>
+
+  <p><strong>Enter</strong> - Finishes the shape you are drawing.</p>
+
+  <p><strong>Escape</strong> - Cancels the shape, or puts the tool away.</p>
+
+  <p><strong>Delete</strong> - Removes the selected mark.</p>
+
+  <p><strong>Ctrl-Z / ⌘Z</strong> - Undoes the last change.</p>
+
+  <h3>Drawing your own annotations</h3>
+
+  <p>Press <strong>Create</strong> at the top of the screen, or open <strong>Layers</strong> and press <strong>Create annotations</strong>. Nothing is sent anywhere: the file is written by your own browser and read back by it, and a map you load stays on your machine. It works on a phone, but a desktop or a tablet is easier.</p>
+
+  <p><strong>Locked and unlocked.</strong> Marks that arrive with a shared link open <strong>locked</strong>: they can be read by clicking but a stray press cannot move them. A pencil button at the right of the map unlocks the tools. Your own marks open unlocked, and the small padlock at the top of the panel locks them — worth doing before showing a set to a class, so that a misplaced click does not redraw the lesson.</p>
+
+  <ul>
+    <li><strong>The five tools</strong> - <strong>Point</strong> places a single mark, <strong>Arrow</strong> takes a start and an end, <strong>Line</strong> takes as many corners as you like, <strong>Area</strong> closes into a shape, and <strong>Text</strong> drags out a box of writing. Press a tool once and it draws one thing and then steps back; <strong>press it a second time and it stays out</strong> until you put it away — a tool left out is marked with a thick line under it.</li>
+    <li><strong>Finishing and undoing</strong> - For a line or an area, <strong>Enter</strong> finishes the shape and so does the <strong>Finish</strong> button; <strong>Escape</strong> abandons it. <strong>Backspace</strong> takes back the last corner while you are drawing, and removes the selected mark when you are not. <strong>Undo</strong> takes back one step of anything — a shape, a move, a deletion, or a burst of typing — and there is no redo, so it is worth saving before an experiment.</li>
+    <li><strong>Naming and describing</strong> - A <strong>Name</strong> is written on the map beside the mark, and can be kept off it for one mark without hiding the rest. A <strong>Short note</strong> is what the pointer shows. A <strong>Description</strong> is the longer account, and it opens in the panel on the right when the mark is clicked.</li>
+    <li><strong>Dates</strong> - Optional <strong>Start</strong> and <strong>End</strong>, read leniently: <code>1937</code>, <code>Sept 1931</code> and <code>1941-12-08</code> all work. Once two dates are in play, a small clock appears on the map beside the zoom buttons: <strong>‹</strong> and <strong>›</strong> step through the dates at which something changes, showing only the marks that are in scope at that moment — together with every mark that carries no date at all, so the background of the argument stays put. <strong>▶</strong> runs it, two seconds a stage, and <strong>×</strong> puts everything back. The map does not move while it runs: you set the view, and the shapes appear and disappear over it.</li>
+    <li><strong>Style</strong> - Colour, weight, opacity, and for an area a separate fill. A <strong>Point</strong> can be one of twenty-five shapes, including military unit symbols and formation sizes. A <strong>Line</strong> can be dashed six ways and can label its own length, leg by leg or as a total. An <strong>Arrow</strong> can be curved, and can end in a solid head, a barbed one, an open one, a dot, or a bar meaning an advance that was stopped.</li>
+    <li><strong>Text</strong> - Drag out a box for a note. The <strong>Description</strong> fills it and the <strong>Name</strong> becomes a bold heading at the top; with no name there is no heading and the description starts at the top instead. Its three colours — text, box and border — can all be changed, and the size a little. Drag the corner to resize it, or anywhere in the middle to move it.</li>
+    <li><strong>Whether a text box belongs to the ground</strong> - <strong>Scales</strong> decides what happens when you zoom, and it is on to begin with. <strong>On</strong>, the box belongs to the ground it covers: pull back and it shrinks, its words go when they get too small to read, and eventually it becomes a small square that behaves like a city — still there, still clickable, and it opens back out when you zoom in. <strong>Off</strong>, it keeps its size on screen however far you zoom, like a caption pinned to the map. Switching between the two never changes how the box looks at that moment; it only changes what happens next.</li>
+    <li><strong>Smooth</strong> - Lines and areas can have their corners rounded off, by eight degrees. The points you placed stay on the line; only the pieces between them bend, so smoothing never moves a corner you put somewhere deliberately.</li>
+    <li><strong>Approximate areas</strong> - An area can have a <strong>Blurred</strong> edge, which says "about here" rather than drawing a frontier the source never had.</li>
+    <li><strong>Editing</strong> - Click a mark to select it. <strong>Drag a corner</strong> to move that corner; <strong>drag the middle of an area, a text box or a line</strong> to move the whole thing; <strong>right-click a corner</strong> to remove it, and press <strong>Duplicate</strong> for another one like it. Shift-drag a box over several marks to select them together.</li>
+    <li><strong>Where a set should be looked at from</strong> - <strong>Set default view</strong> at the top of the panel remembers the frame the map is showing now, and saves it with the annotations. Anyone who opens the file or the link starts there, and once they wander off, a button appears under the map's own reset control to bring them back to it.</li>
+    <li><strong>Keeping it</strong> - <strong>Save file</strong> writes a GeoJSON file. <strong>Copy link</strong> puts the whole set into a web address if it is small enough, and a counter above the buttons says how close you are. <strong>Add file…</strong> merges another set into this one rather than replacing it.</li>
+    <li><strong>Sharing</strong> - Someone who opens your link sees the marks locked, so a stray press cannot move them, and can read any of them by clicking. A pencil button unlocks the tools. Their own annotations are set aside, not overwritten, and one press brings them back.</li>
+    <li><strong>A warning about large files</strong> - This is a drawing tool, not a GIS. A GeoJSON exported from QGIS can carry tens of thousands of points in a single shape, and loading one will make the whole map slow to draw, slow to pan and slow to answer — on a school laptop or a phone, badly so. Simplify a layer before bringing it here, or cut it down to the part you actually want to talk about. Anything up to a few hundred marks is comfortable.</li>
+  </ul>
+<!-- END help -->
+</dialog>
+
+<script src="data.js?v=217f0d6756"></script>
+<script src="cities-gaz.js?v=3ad3d9391c"></script>
+<script src="relief.js?v=973543f5e4"></script>
+<!-- The cache key of every file map.js fetches for itself, written by
+     build_texts.py. It lives here and not in map.js so that a new relief
+     tile or timetable does not change map.js's own key and make every
+     reader fetch the largest script again. -->
+<!-- BEGIN assets -->
+<script>window.JEM_ASSETS = {"admin.js": "515700d72c", "air-play.js": "3982bfbe96", "annotate.js": "303f9a64b3", "japan-empire-map-admin.svg": "b1d357c119", "japan-empire-map-fine.svg": "8fd8d46e2f", "japan-empire-map-korea.svg": "319dfc74dc", "japan-empire-map-roc.svg": "e771102ff9", "japan-empire-map.svg": "921c25cad9", "jp-rails.js": "0a7c906436", "jp-stations.js": "94e1778527", "kf-stations.js": "5b813d9ab0", "kf-times.js": "7794238211", "kf-trains.js": "dfbd657f59", "kr-stations.js": "bbf1264e10", "kr-times.js": "7a858023f2", "kr-trains.js": "e2c5d88077", "mn-stations.js": "d41a9297bf", "mn-times.js": "675d237296", "mn-trains.js": "f23db9ccfd", "relief/relief-coarse-albers.webp": "1e3ab64fa3", "relief/relief-coarse-laea.webp": "bf27ea4fb1", "relief/relief-coarse-mercator.webp": "604adce5f8", "relief/relief-fine-albers.webp": "7d23605ed5", "relief/relief-fine-laea.webp": "1d40b5a687", "relief/relief-fine-mercator.webp": "9cc32e7085", "relief/relief-finest-albers.webp": "d3fbb3bbd3", "relief/relief-finest-laea.webp": "504f757fe7", "relief/relief-finest-mercator.webp": "d1579d5fa4", "table-link.js": "4872266033", "theme-census-district.js": "cd950c09ab", "theme-census-langs.js": "9ae9c0fe66", "theme-census-province.js": "93f2d7afaa", "theme-census.js": "63456362bf", "themes.js": "988d0b6c11", "timetable/karafuto-1935.html": "5348193a83", "timetable/korea-1938.html": "6bd9860643", "timetable/manchuria-1942.html": "3c8fc53102", "timetable/taiwan-1936.html": "1ce3ba8518", "trains.js": "2cc31c1c65", "tw-stations.js": "1c5f5eb043", "tw-times.js": "dbd80c98cb", "tw-trains.js": "0534b63f8f"};</script>
+<!-- END assets -->
+<script src="lean/map.js?v=87cbd05f72"></script>
+</body>
+</html>

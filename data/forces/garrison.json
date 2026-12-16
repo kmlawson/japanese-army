@@ -1,0 +1,1677 @@
+{
+ "group": "Independent garrison units and guard units",
+ "forces": [
+  {
+   "id": "f-igu1",
+   "name": "1st Independent Garrison Unit",
+   "ja": "第1独立守備隊",
+   "sh": "1IGU",
+   "kind": "garrison",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1937",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Raised as the 1st Independent Garrison Command, Bns 1-6 (the old railway guard)"
+    ],
+    [
+     "1941-07",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Under the Kwantung Defense Army at Hsinking"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Oldest garrison command, successor of the South Manchurian Railway guard.",
+   "src": [
+    "bk:ness-1:241",
+    "bk:ness-1:244",
+    "ja:第44軍 (日本軍)",
+    "ja:第3方面軍 (日本軍)",
+    "bk:hayashi-kogun:4"
+   ],
+   "uncertain": [
+    "Ness says the 1st IGU was eventually redesignated the 101st; the 101st Garrison Unit of Aug 1944 is listed separately as a new formation. [[bk:ness-1:244]] [[bk:ness-1:245]]",
+    "Station after 1941 not given; the Japanese Wikipedia puts it under the 3rd Area Army in 1945 without a place. [[ja:第3方面軍 (日本軍)]]",
+    "Ness gives no station for the commands before 1941; Hsinking is a placeholder for the Kwantung Army's rear area. [[bk:ness-1:241]]",
+    "Hayashi describes the Kwantung Army of September 1931 as one infantry division and six battalions of the Independent Garrison Unit, with the unit headquarters at Mukden, about 10,400 men in all [[bk:hayashi-kogun:4]]. This is the pre-1937 railway guard that Ness says the 1st to 6th commands grew from; the 1931 headquarters at Mukden differs from the Hsinking point used from 1937, which stays as this page has it."
+   ]
+  },
+  {
+   "id": "f-igu2",
+   "name": "2nd Independent Garrison Unit",
+   "ja": "第2独立守備隊",
+   "sh": "2IGU",
+   "kind": "garrison",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1937",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Raised as the 2nd Independent Garrison Command, Bns 7-12"
+    ],
+    [
+     "1941-07",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Under the Kwantung Defense Army at Hsinking"
+    ]
+   ],
+   "end": "1944",
+   "fate": "converted",
+   "into": "f-eu8",
+   "note": "Railway guard command; its headquarters became the 8th Expeditionary Unit in 1944.",
+   "src": [
+    "bk:ness-1:241",
+    "bk:ness-1:244",
+    "ja:第44軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Exact 1944 date not given; the 8th Expeditionary Unit is built by another builder. [[bk:ness-1:244]]",
+    "The Japanese Wikipedia also lists a 2nd IGU under the 3rd Area Army in 1945. [[ja:第3方面軍 (日本軍)]]",
+    "Ness gives no station for the commands before 1941; Hsinking is a placeholder for the Kwantung Army's rear area. [[bk:ness-1:241]]"
+   ]
+  },
+  {
+   "id": "f-igu3",
+   "name": "3rd Independent Garrison Unit",
+   "ja": "第3独立守備隊",
+   "sh": "3IGU",
+   "kind": "garrison",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1937",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Raised as the 3rd Independent Garrison Command, Bns 13-18"
+    ],
+    [
+     "1941-07",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Under the Kwantung Defense Army at Hsinking"
+    ]
+   ],
+   "end": "1943-11-16",
+   "fate": "converted",
+   "into": "x-amph1",
+   "note": "Railway guard command; became the 1st Amphibious Brigade in autumn 1943.",
+   "src": [
+    "bk:ness-1:241",
+    "bk:ness-1:244",
+    "ja:第44軍 (日本軍)",
+    "ja:海上機動旅団"
+   ],
+   "uncertain": [
+    "Ness gives October 1943 for the conversion and November 1943 for the brigade; the brigade unit starts 1943-11-16. [[bk:ness-1:244]]",
+    "Ness gives no station for the commands before 1941; Hsinking is a placeholder for the Kwantung Army's rear area. [[bk:ness-1:241]]"
+   ]
+  },
+  {
+   "id": "f-igu4",
+   "name": "4th Independent Garrison Unit",
+   "ja": "第4独立守備隊",
+   "sh": "4IGU",
+   "kind": "garrison",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1937",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Raised as the 4th Independent Garrison Command, Bns 19-24"
+    ],
+    [
+     "1941-12",
+     "Dongning",
+     131.12,
+     44.07,
+     "Under the 3rd Army, eastern Manchuria"
+    ]
+   ],
+   "end": "1943-10",
+   "fate": "converted",
+   "into": "f-ssd2",
+   "note": "Railway guard command; its personnel formed the 2nd South Seas Detachment in October 1943.",
+   "src": [
+    "bk:ness-1:241",
+    "bk:ness-1:244",
+    "ja:関東軍"
+   ],
+   "uncertain": [
+    "Exact station not given; Dongning is the 3rd Army's main fortress area, used as a placeholder. [[ja:関東軍]]",
+    "Ness gives Oct 1943 for the conversion; the 2nd South Seas Detachment is dated 16 Nov 1943 elsewhere. [[bk:ness-1:244]]",
+    "Ness gives no station for the commands before 1941; Hsinking is a placeholder for the Kwantung Army's rear area. [[bk:ness-1:241]]"
+   ]
+  },
+  {
+   "id": "f-igu5",
+   "name": "5th Independent Garrison Unit",
+   "ja": "第5独立守備隊",
+   "sh": "5IGU",
+   "kind": "garrison",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1937",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Raised as the 5th Independent Garrison Command, Bns 25-30"
+    ],
+    [
+     "1941-07",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Under the Kwantung Defense Army at Hsinking"
+    ]
+   ],
+   "end": "1944-04-04",
+   "fate": "converted",
+   "into": "f-eu11",
+   "note": "Railway guard command; converted into the 11th Expeditionary Unit in 1944.",
+   "src": [
+    "bk:ness-1:241",
+    "bk:ness-1:244",
+    "ja:第44軍 (日本軍)"
+   ],
+   "uncertain": [
+    "The conversion date is taken from the 11th Expeditionary Unit's formation date in the lists page. [[bk:ness-1:237]]",
+    "Ness gives no station for the commands before 1941; Hsinking is a placeholder for the Kwantung Army's rear area. [[bk:ness-1:241]]"
+   ]
+  },
+  {
+   "id": "f-igu6",
+   "name": "6th Independent Garrison Unit",
+   "ja": "第6独立守備隊",
+   "sh": "6IGU",
+   "kind": "garrison",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1941-12",
+     "Aigun (Heihe)",
+     127.5,
+     50.24,
+     "Under the 5th Army; the Aigun fortress on the Amur",
+     true
+    ]
+   ],
+   "end": "1944-04",
+   "fate": "converted",
+   "into": "f-eu10",
+   "note": "Small command (1,622 men in 1941) holding the Aigun fortress; became the 10th Expeditionary Unit.",
+   "src": [
+    "bk:ness-1:241",
+    "bk:ness-1:244",
+    "ja:第5軍 (日本軍)"
+   ],
+   "uncertain": [
+    "The formation date of the 6th command is not given; the first row is the earliest station found (Dec 1941). [[ja:第5軍 (日本軍)]]",
+    "The conversion date is estimated from the 10th Expeditionary Unit's 1944 formation. [[bk:ness-1:244]]",
+    "Heihe coordinates are used for Aigun."
+   ]
+  },
+  {
+   "id": "f-igu7",
+   "name": "7th Independent Garrison Unit",
+   "ja": "第7独立守備隊",
+   "sh": "7IGU",
+   "kind": "garrison",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1939-08",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Headquarters added over existing garrison battalions",
+     true
+    ]
+   ],
+   "end": "1944-06",
+   "fate": "converted",
+   "into": "f-bg14",
+   "note": "Command of 3,972 men; two of its battalions made the 14th Border Garrison in 1944.",
+   "src": [
+    "bk:ness-1:241",
+    "bk:ness-1:244",
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "No station is given anywhere; Hsinking is a placeholder. [[bk:ness-1:241]]",
+    "Ness says the 7th IGU became the 14th Border Garrison; the border-garrison list says two of its battalions did. [[bk:ness-1:244]] [[bk:ness-1:260]]"
+   ]
+  },
+  {
+   "id": "f-igu8",
+   "name": "8th Independent Garrison Unit",
+   "ja": "第8独立守備隊",
+   "sh": "8IGU",
+   "kind": "garrison",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1939-08",
+     "Sunwu",
+     127.33,
+     49.42,
+     "Headquarters added over existing garrison battalions; later under the 4th Army (Dec 1941)",
+     true
+    ]
+   ],
+   "end": "1944-04",
+   "fate": "converted",
+   "into": "f-eu9",
+   "note": "Command of 2,417 men in the 4th Army area; became the 9th Expeditionary Unit in 1944.",
+   "src": [
+    "bk:ness-1:241",
+    "bk:ness-1:244",
+    "ja:第4軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Station in 1939 is not given; the 4th Army's headquarters at Sunwu is used from the Dec 1941 order of battle. [[ja:第4軍 (日本軍)]]",
+    "Conversion date estimated as spring 1944. [[bk:ness-1:244]]"
+   ]
+  },
+  {
+   "id": "f-igu9",
+   "name": "9th Independent Garrison Unit",
+   "ja": "第9独立守備隊",
+   "sh": "9IGU",
+   "kind": "garrison",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1939-08",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Headquarters added over existing garrison battalions"
+    ],
+    [
+     "1941-07",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Under the Kwantung Defense Army at Hsinking"
+    ]
+   ],
+   "end": "1944-07",
+   "fate": "converted",
+   "into": "f-d108b",
+   "note": "Command of 3,315 men; made the core of a new 108th Division in 1944.",
+   "src": [
+    "bk:ness-1:241",
+    "bk:ness-1:244",
+    "ja:第108師団 (日本軍)",
+    "ja:第111師団 (日本軍)",
+    "ja:第112師団 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness names the 108th Division as successor; the Japanese pages also make it the core of the 111th and 112th Divisions (July 1944, Suiyang and Hunchun). [[ja:第111師団 (日本軍)]] [[ja:第112師団 (日本軍)]]",
+    "'f-d108' is a guessed id for the late 108th Division, which another builder writes."
+   ]
+  },
+  {
+   "id": "f-igu10",
+   "name": "10th Independent Garrison Unit",
+   "ja": "第10独立守備隊",
+   "sh": "10IGU",
+   "kind": "garrison",
+   "army": "a14",
+   "rows": [
+    [
+     "1940-12",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Headquarters raised in Manchuria as the 10th Independent Garrison Command"
+    ],
+    [
+     "1942-01",
+     "Manila",
+     120.98,
+     14.6,
+     "Headquarters sent to the Philippines as a garrison unit (Ind Garr Inf Bns 31-35)"
+    ],
+    [
+     "~1943-11",
+     "Davao, Mindanao",
+     125.6,
+     7.07,
+     "Held Mindanao; became the 30th IMB"
+    ]
+   ],
+   "end": "1943-11",
+   "fate": "converted",
+   "into": "f-imb30",
+   "note": "Philippine garrison unit with five battalions (3,833 men); the 30th IMB and then the 100th Division came from it.",
+   "src": [
+    "bk:ness-1:241",
+    "bk:ness-1:242",
+    "bk:ness-1:57",
+    "ja:第14方面軍 (日本軍)",
+    "en:Fourteenth Area Army"
+   ],
+   "uncertain": [
+    "The Mindanao row is inferred: the 30th IMB became the 100th Division at Davao, but no source gives the IGU's own station. [[bk:ness-1:128]]",
+    "Ness says the HQ came from Manchuria in Jan-Mar 1942; the exact arrival date is not given. [[bk:ness-1:242]]",
+    "Ness's 100th Division note gives June 1943 for the 100th Division; this page has 1944-06-15. [[bk:ness-1:128]]",
+    "Ness and the JA 14th Area Army page date the conversion only to November 1943; 16 November is the date of the central Pacific order, not shown for the Philippine units. [[bk:ness-1:200]][[ja:第14方面軍 (日本軍)]]"
+   ]
+  },
+  {
+   "id": "f-igu11",
+   "name": "11th Independent Garrison Unit",
+   "ja": "第11独立守備隊",
+   "sh": "11IGU",
+   "kind": "garrison",
+   "army": "a14",
+   "rows": [
+    [
+     "1942-01",
+     "Luzon",
+     120.9,
+     15.6,
+     "Raised in the Philippines (Ind Garr Inf Bns 36-39)"
+    ],
+    [
+     "~1943-11",
+     "Cebu",
+     123.9,
+     10.32,
+     "In the Visayas; became the 31st IMB"
+    ]
+   ],
+   "end": "1943-11",
+   "fate": "converted",
+   "into": "f-imb31",
+   "note": "Philippine garrison unit with four battalions (2,971 men); became the 31st IMB, later the 102nd Division in the Visayas.",
+   "src": [
+    "bk:ness-1:242",
+    "bk:ness-1:57",
+    "ja:第14方面軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Only 'Philippines' is given for the raising; Luzon is a placeholder. [[bk:ness-1:242]]",
+    "The Visayas row is inferred from the 31st IMB becoming the 102nd Division there; Cebu is the main town. [[bk:ness-1:159]]",
+    "Ness and the JA 14th Area Army page date the conversion only to November 1943; 16 November is the date of the central Pacific order, not shown for the Philippine units. [[bk:ness-1:200]][[ja:第14方面軍 (日本軍)]]"
+   ]
+  },
+  {
+   "id": "f-igu12",
+   "name": "12th Independent Garrison Unit",
+   "ja": "第12独立守備隊",
+   "sh": "12IGU",
+   "kind": "garrison",
+   "army": "a25",
+   "rows": [
+    [
+     "1942-01",
+     "Malaya",
+     101.9,
+     3.9,
+     "Raised in Malaya (Ind Garr Inf Bns 43-47)"
+    ],
+    [
+     "~1944-10",
+     "Kuala Lumpur",
+     101.69,
+     3.14,
+     "At Kuala Lumpur when the 94th Division was formed from it"
+    ]
+   ],
+   "end": "1944-10-14",
+   "fate": "converted",
+   "into": "d94",
+   "note": "Malayan garrison unit with five battalions (3,708 men); with the 18th it formed the 94th Division.",
+   "src": [
+    "bk:ness-1:242",
+    "bk:ness-1:114",
+    "ja:第94師団 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness's table dates the 94th Division Oct 1943; this page and the Japanese page say Oct 1944. [[bk:ness-1:130]] [[ja:第94師団 (日本軍)]]",
+    "Station before 1944 is only 'Malaya'. [[bk:ness-1:242]]"
+   ]
+  },
+  {
+   "id": "f-igu13",
+   "name": "13th Independent Garrison Unit",
+   "ja": "第13独立守備隊",
+   "sh": "13IGU",
+   "kind": "garrison",
+   "army": "a16",
+   "rows": [
+    [
+     "1942-01",
+     "Java",
+     108.5,
+     -7.0,
+     "Raised on Java (Ind Garr Inf Bns 48-51); the 51st Mountain Artillery Bn attached",
+     true
+    ]
+   ],
+   "end": "1943-11",
+   "fate": "converted",
+   "into": "f-imb27",
+   "note": "Java garrison unit with four battalions (2,971 men); became the 27th IMB.",
+   "src": [
+    "bk:ness-1:242",
+    "bk:ness-1:200"
+   ],
+   "uncertain": [
+    "Station in Java not given; the island point is used. [[bk:ness-1:242]]",
+    "Ness gives the IMB order as Nov 1943; the 'shortly after Sept 1943' wording of p. 243 is looser. [[bk:ness-1:200]]"
+   ]
+  },
+  {
+   "id": "f-igu14",
+   "name": "14th Independent Garrison Unit",
+   "ja": "第14独立守備隊",
+   "sh": "14IGU",
+   "kind": "garrison",
+   "army": "a16",
+   "rows": [
+    [
+     "1942-01",
+     "Java",
+     108.5,
+     -7.0,
+     "Raised on Java (Ind Garr Inf Bns 52-55); the 52nd Mountain Artillery Bn attached",
+     true
+    ]
+   ],
+   "end": "1943-11",
+   "fate": "converted",
+   "into": "f-imb28",
+   "note": "Java garrison unit with four battalions (2,971 men); became the 28th IMB.",
+   "src": [
+    "bk:ness-1:242",
+    "bk:ness-1:200"
+   ],
+   "uncertain": [
+    "Station in Java not given; the island point is used. [[bk:ness-1:242]]"
+   ]
+  },
+  {
+   "id": "f-igu15",
+   "name": "15th Independent Garrison Unit",
+   "ja": "第15独立守備隊",
+   "sh": "15IGU",
+   "kind": "garrison",
+   "army": "a25",
+   "rows": [
+    [
+     "1942-09",
+     "Sumatra",
+     101.0,
+     -0.5,
+     "Raised on Sumatra (Ind Garr Inf Bns 56-59)",
+     true
+    ]
+   ],
+   "end": "1943-09",
+   "fate": "converted",
+   "into": "f-imb25",
+   "note": "Sumatra garrison unit with four battalions (2,971 men); became the 25th IMB.",
+   "src": [
+    "bk:ness-1:242",
+    "bk:ness-1:243",
+    "bk:ness-1:200"
+   ],
+   "uncertain": [
+    "Station on Sumatra not given; a central point is used. [[bk:ness-1:242]]",
+    "Ness gives Sept 1943 for the conversion; the brigade list gives Nov 1943. [[bk:ness-1:243]] [[bk:ness-1:200]]"
+   ]
+  },
+  {
+   "id": "f-igu16",
+   "name": "16th Independent Garrison Unit",
+   "ja": "第16独立守備隊",
+   "sh": "16IGU",
+   "kind": "garrison",
+   "army": "a25",
+   "rows": [
+    [
+     "1942-09",
+     "Sumatra",
+     101.0,
+     -0.5,
+     "Raised on Sumatra (Ind Garr Inf Bns 60-61)",
+     true
+    ]
+   ],
+   "end": "1943-09",
+   "fate": "converted",
+   "into": "f-imb26",
+   "note": "Small Sumatra garrison unit with two battalions (1,497 men); became the 26th IMB.",
+   "src": [
+    "bk:ness-1:242",
+    "bk:ness-1:243",
+    "bk:ness-1:200"
+   ],
+   "uncertain": [
+    "Station on Sumatra not given; a central point is used. [[bk:ness-1:242]]",
+    "The brigade list says the 26th IMB also took in two LoC garrison units. [[bk:ness-1:200]]"
+   ]
+  },
+  {
+   "id": "f-igu17",
+   "name": "17th Independent Garrison Unit",
+   "ja": "第17独立守備隊",
+   "sh": "17IGU",
+   "kind": "garrison",
+   "army": "a14",
+   "rows": [
+    [
+     "1942-12",
+     "Manila",
+     120.98,
+     14.6,
+     "Raised to garrison Manila (Ind Garr Inf Bns 62-64)"
+    ]
+   ],
+   "end": "1943-11",
+   "fate": "converted",
+   "into": "f-imb32",
+   "note": "Garrison of Manila with three battalions (3,041 men); became the 32nd IMB, later the 103rd Division.",
+   "src": [
+    "bk:ness-1:242",
+    "bk:ness-1:243",
+    "bk:ness-1:57"
+   ],
+   "uncertain": [
+    "Ness and the JA 14th Area Army page date the conversion only to November 1943; 16 November is the date of the central Pacific order, not shown for the Philippine units. [[bk:ness-1:200]][[ja:第14方面軍 (日本軍)]]"
+   ]
+  },
+  {
+   "id": "f-igu18",
+   "name": "18th Independent Garrison Unit",
+   "ja": "第18独立守備隊",
+   "sh": "18IGU",
+   "kind": "garrison",
+   "army": "a25",
+   "rows": [
+    [
+     "1943-04",
+     "Singapore",
+     103.85,
+     1.29,
+     "Raised to guard Singapore (Ind Garr Inf Bns 65-66)"
+    ],
+    [
+     "~1944-10",
+     "Kuala Lumpur",
+     101.69,
+     3.14,
+     "Joined the 12th IGU at Kuala Lumpur to form the 94th Division"
+    ]
+   ],
+   "end": "1944-10-14",
+   "fate": "converted",
+   "into": "d94",
+   "note": "Singapore garrison unit with two battalions; with the 12th it formed the 94th Division.",
+   "src": [
+    "bk:ness-1:243",
+    "bk:ness-1:114",
+    "ja:第94師団 (日本軍)"
+   ],
+   "uncertain": [
+    "Strength not given. When and whether it moved from Singapore to Kuala Lumpur is not stated; the Japanese page only says both units were at Kuala Lumpur. [[ja:第94師団 (日本軍)]]",
+    "The 94th Division's date differs between Ness (1943) and this page (1944). [[bk:ness-1:130]]"
+   ]
+  },
+  {
+   "id": "f-igib40",
+   "name": "40th Independent Garrison Infantry Battalion",
+   "ja": "独立守備歩兵第40大隊",
+   "sh": "40IGIB",
+   "kind": "garrison",
+   "army": "a16",
+   "rows": [
+    [
+     "1942-07",
+     "Balikpapan",
+     116.83,
+     -1.27,
+     "Formed from the 4th Independent Mixed Regiment on Borneo",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "One of two Borneo garrison battalions made from the 4th IMR (549 men).",
+   "src": [
+    "bk:ness-1:225",
+    "bk:ness-1:226",
+    "bk:ness-1:242"
+   ],
+   "uncertain": [
+    "Ness p. 242 says the 40th and 41st came from the '5th IMR in Borneo'; p. 225 and the list say the 4th IMR. [[bk:ness-1:225]] [[bk:ness-1:242]]",
+    "No station on Borneo or later fate is given; Balikpapan is a placeholder and the end date is the general surrender."
+   ]
+  },
+  {
+   "id": "f-igib41",
+   "name": "41st Independent Garrison Infantry Battalion",
+   "ja": "独立守備歩兵第41大隊",
+   "sh": "41IGIB",
+   "kind": "garrison",
+   "army": "a16",
+   "rows": [
+    [
+     "1942-07",
+     "Balikpapan",
+     116.83,
+     -1.27,
+     "Formed from the 4th Independent Mixed Regiment on Borneo",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "One of two Borneo garrison battalions made from the 4th IMR (549 men).",
+   "src": [
+    "bk:ness-1:225",
+    "bk:ness-1:226",
+    "bk:ness-1:242"
+   ],
+   "uncertain": [
+    "Same source conflict on the parent (4th or 5th IMR) as the 40th. [[bk:ness-1:225]] [[bk:ness-1:242]]",
+    "No station on Borneo or later fate is given; Balikpapan is a placeholder and the end date is the general surrender."
+   ]
+  },
+  {
+   "id": "f-igib42",
+   "name": "42nd Independent Garrison Infantry Battalion",
+   "ja": "独立守備歩兵第42大隊",
+   "sh": "42IGIB",
+   "kind": "garrison",
+   "army": "a15",
+   "rows": [
+    [
+     "~1942-07",
+     "Rangoon",
+     96.16,
+     16.8,
+     "Activated for the 15th Army in Burma",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Single garrison battalion of 737 men raised for the 15th Army.",
+   "src": [
+    "bk:ness-1:242"
+   ],
+   "uncertain": [
+    "Ness gives neither a date, a station nor a fate; Rangoon and the date are placeholders. [[bk:ness-1:242]]"
+   ]
+  },
+  {
+   "id": "f-swgu1",
+   "name": "1st Southwestern Garrison Unit",
+   "ja": "第1南西守備隊",
+   "sh": "1SWGU",
+   "kind": "garrison",
+   "army": null,
+   "rows": [
+    [
+     "1943-08",
+     "Port Blair",
+     92.74,
+     11.62,
+     "Formed from 2nd Guards Division elements in the Andamans (78 officers, 1,888 men)"
+    ]
+   ],
+   "end": "1944-01",
+   "fate": "converted",
+   "into": "f-imb35",
+   "note": "Andaman garrison of two infantry battalions, an artillery battalion and a signal company; became the 35th IMB.",
+   "src": [
+    "bk:ness-1:243",
+    "bk:ness-1:201"
+   ],
+   "uncertain": [
+    "The Japanese name is a rendering of Ness's English title."
+   ]
+  },
+  {
+   "id": "f-swgu2",
+   "name": "2nd Southwestern Garrison Unit",
+   "ja": "第2南西守備隊",
+   "sh": "2SWGU",
+   "kind": "garrison",
+   "army": null,
+   "rows": [
+    [
+     "1943-08",
+     "Car Nicobar",
+     92.78,
+     9.15,
+     "Formed from 2nd Guards Division elements in the Nicobars (36 officers, 898 men)"
+    ]
+   ],
+   "end": "1944-01",
+   "fate": "converted",
+   "into": "f-imb36",
+   "note": "Nicobar garrison of two rifle companies and a field battery; became the 36th IMB.",
+   "src": [
+    "bk:ness-1:243",
+    "bk:ness-1:201"
+   ],
+   "uncertain": [
+    "Ness puts the 36th IMB in the southern Nicobars; Car Nicobar is in the north. [[bk:ness-1:201]]",
+    "The Japanese name is a rendering of Ness's English title."
+   ]
+  },
+  {
+   "id": "f-ssgu1",
+   "name": "1st South Seas Garrison Unit",
+   "ja": "第1南洋守備隊",
+   "sh": "1SSGU",
+   "kind": "garrison",
+   "army": null,
+   "rows": [
+    [
+     "1943-04",
+     "Tarawa",
+     173.0,
+     1.4,
+     "Dispatched to the Gilbert Islands (601 men)",
+     true
+    ]
+   ],
+   "end": "1943-05",
+   "fate": "destroyed",
+   "into": null,
+   "note": "Gilberts garrison unit lost at sea to US submarines on its way out.",
+   "src": [
+    "bk:ness-1:243",
+    "bk:ness-1:244"
+   ],
+   "uncertain": [
+    "Never reached the Gilberts; the row is its destination, and the end date is estimated. [[bk:ness-1:244]]",
+    "Date of the sinking is not given."
+   ]
+  },
+  {
+   "id": "f-ssgu2",
+   "name": "2nd South Seas Garrison Unit",
+   "ja": "第2南洋守備隊",
+   "sh": "2SSGU",
+   "kind": "garrison",
+   "army": null,
+   "rows": [
+    [
+     "1943-04",
+     "Marcus",
+     154.0,
+     24.3,
+     "Sent to Marcus Island (601 men)",
+     true
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "converted",
+   "into": "f-imr12",
+   "note": "Marcus garrison of 601 men; became the 1st Battalion of the 12th IMR in May 1944.",
+   "src": [
+    "bk:ness-1:243",
+    "bk:ness-1:244",
+    "bk:ness-1:227"
+   ],
+   "uncertain": [
+    "Marcus coordinates are approximate; Marcus is not in the gazetteer."
+   ]
+  },
+  {
+   "id": "f-ssgu3",
+   "name": "3rd South Seas Garrison Unit",
+   "ja": "第3南洋守備隊",
+   "sh": "3SSGU",
+   "kind": "garrison",
+   "army": null,
+   "rows": [
+    [
+     "1943-06",
+     "Wake",
+     166.6,
+     19.3,
+     "Sent to Wake Island (989 men with a light tank company)",
+     true
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "converted",
+   "into": "f-imr13",
+   "note": "Wake garrison of 989 men; became the 1st Battalion of the 13th IMR in May 1944.",
+   "src": [
+    "bk:ness-1:244",
+    "bk:ness-1:227"
+   ],
+   "uncertain": [
+    "Wake is not in the gazetteer; coordinates are approximate."
+   ]
+  },
+  {
+   "id": "f-ssgu4",
+   "name": "4th South Seas Garrison Unit",
+   "ja": "第4南洋守備隊",
+   "sh": "4SSGU",
+   "kind": "garrison",
+   "army": "a17",
+   "rows": [
+    [
+     "1943-06",
+     "Bougainville",
+     155.3,
+     -6.2,
+     "Diverted from the Gilberts to Bougainville (128 officers, 2,780 men)"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [
+    [
+     "1944-03",
+     "1945-08",
+     "Depleted by combat losses, as Ness puts it"
+    ]
+   ],
+   "note": "Regimental-size garrison with three battalions; stayed on Bougainville to the end, depleted by combat.",
+   "src": [
+    "bk:ness-1:243",
+    "bk:ness-1:244",
+    "bk:ness-1:242",
+    "bk:rottman-usmc:299"
+   ],
+   "uncertain": [
+    "Ness gives no later stations on the island. [[bk:ness-1:244]]",
+    "Ness says it remained 'through to the end of the war'; the army id a17 is inferred from the Bougainville command.",
+    "Rottman lists the 4th South Seas Garrison Unit among the major units of the 17th Army on Bougainville in November 1943, with the 17th Division, the 2nd Shipping Group and the 15th Antiaircraft Group, for a total of 35,000 to 44,000 men [[bk:rottman-usmc:299]]. This confirms its presence there and the army id a17."
+   ]
+  },
+  {
+   "id": "f-kgu1",
+   "name": "1st Kuriles Garrison Unit",
+   "ja": "第1千島守備隊",
+   "sh": "1KGU",
+   "kind": "garrison",
+   "army": null,
+   "rows": [
+    [
+     "1943-08-08",
+     "Shumshu",
+     156.3,
+     50.7,
+     "Formed by order of 8 Aug 1943 for the northern Kuriles (nine infantry battalions)"
+    ]
+   ],
+   "end": "1944-04-12",
+   "fate": "converted",
+   "into": "d91",
+   "note": "Largest garrison unit: three infantry groups, nine field and mountain batteries and two heavy batteries; became the 91st Division.",
+   "src": [
+    "bk:ness-1:243",
+    "bk:ness-1:244",
+    "bk:ness-1:242",
+    "bk:hayashi-kogun:163",
+    "bk:dunnigan-encyc"
+   ],
+   "uncertain": [
+    "Ness says only 'northern Kuril Islands'; Shumshu is taken from the 91st Division's station. [[bk:ness-1:244]]",
+    "The list says the 11th Expeditionary Unit was absorbed into it in April 1944. [[bk:ness-1:237]]",
+    "Hayashi places the 91st Division, the successor, at Paramushiro in August 1945 [[bk:hayashi-kogun:163]]; Dunnigan says it formed in April 1944 on Shimushu from miscellaneous small garrison units, which agrees with the Shumshu row and the April 1944 date (entry Japanese Army, Notable Divisions in [[bk:dunnigan-encyc]]). The headquarters island differs by period: Shumshu at formation, Paramushiro at the end."
+   ]
+  },
+  {
+   "id": "f-kgu2",
+   "name": "2nd Kuriles Garrison Unit",
+   "ja": "第2千島守備隊",
+   "sh": "2KGU",
+   "kind": "garrison",
+   "army": null,
+   "rows": [
+    [
+     "1943-09",
+     "Matsuwa",
+     153.9,
+     48.1,
+     "Garrison of Matsuwa: one infantry battalion and a 15cm gun battery",
+     true
+    ]
+   ],
+   "end": "1944-04",
+   "fate": "converted",
+   "into": "f-imr43",
+   "note": "One-battalion Matsuwa garrison; merged into the 43rd IMR in April 1944.",
+   "src": [
+    "bk:ness-1:243",
+    "bk:ness-1:244",
+    "bk:ness-1:242"
+   ],
+   "uncertain": [
+    "Matsuwa is not in the gazetteer; coordinates are approximate.",
+    "Ness says the 43rd IMR formed 'a few days' after 12 Apr 1944, but the list dates the regiment May 1945. [[bk:ness-1:229]]"
+   ]
+  },
+  {
+   "id": "f-kgu3",
+   "name": "3rd Kuriles Garrison Unit",
+   "ja": "第3千島守備隊",
+   "sh": "3KGU",
+   "kind": "garrison",
+   "army": null,
+   "rows": [
+    [
+     "1943-09",
+     "Etorofu",
+     147.9,
+     45.2,
+     "Garrison of Uruppu and Etorofu: two infantry battalions, a field battery and two 105mm batteries",
+     true
+    ]
+   ],
+   "end": "1944-04",
+   "fate": "converted",
+   "into": "f-imr43",
+   "note": "Two-battalion garrison of Uruppu and Etorofu; merged into the 43rd IMR in April 1944.",
+   "src": [
+    "bk:ness-1:243",
+    "bk:ness-1:244",
+    "bk:ness-1:242"
+   ],
+   "uncertain": [
+    "Spread over two islands; the row is at Etorofu (point not in the gazetteer, approximate).",
+    "Same 43rd IMR date problem as the 2nd Kuriles unit. [[bk:ness-1:229]]"
+   ]
+  },
+  {
+   "id": "f-agu",
+   "name": "Aershan Garrison Unit",
+   "ja": "阿爾山守備隊",
+   "sh": "ArGU",
+   "kind": "garrison",
+   "army": "kwantung",
+   "rows": [
+    [
+     "~1943",
+     "Arxan",
+     119.95,
+     47.17,
+     "Named Kwantung Army garrison unit: 90th Infantry plus gunners, engineers, signals and transport"
+    ]
+   ],
+   "end": "1944-05-16",
+   "fate": "converted",
+   "into": "d107",
+   "note": "Named garrison unit on the Mongolian border; it was the nucleus of the 107th Division.",
+   "src": [
+    "bk:ness-1:243",
+    "bk:ness-1:154",
+    "ja:第108師団 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives no formation date; the first row date is a guess. [[bk:ness-1:243]]",
+    "Arxan is not in the gazetteer; the d107 site file uses the same place name."
+   ]
+  },
+  {
+   "id": "f-gu101",
+   "name": "101st Garrison Unit",
+   "ja": "第101警備隊",
+   "sh": "101GU",
+   "kind": "garrison",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1944-08-05",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Ordered by IGHQ for the Kwantung Army from LoC Garrison Units 62, 69, 79 and Special Garrison Bns 604 (B), 652 (A), 653 (A)",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Makeshift internal-security unit of line-of-communication garrisons and elderly reservists.",
+   "src": [
+    "bk:ness-1:245"
+   ],
+   "uncertain": [
+    "Ness gives no station in Manchuria; Hsinking is a placeholder. [[bk:ness-1:245]]",
+    "The Japanese name is a rendering of Ness's English title.",
+    "The end date is the general surrender; Ness gives no later detail."
+   ]
+  },
+  {
+   "id": "f-gu102",
+   "name": "102nd Garrison Unit",
+   "ja": "第102警備隊",
+   "sh": "102GU",
+   "kind": "garrison",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1944-08-05",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Ordered by IGHQ for the Kwantung Army from LoC Garrison Units 74, 77 and Special Garrison Bns 601 (B), 654 (A)",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Makeshift internal-security unit of line-of-communication garrisons and elderly reservists.",
+   "src": [
+    "bk:ness-1:245"
+   ],
+   "uncertain": [
+    "Ness gives no station in Manchuria; Hsinking is a placeholder. [[bk:ness-1:245]]",
+    "The Japanese name is a rendering of Ness's English title.",
+    "The end date is the general surrender; Ness gives no later detail."
+   ]
+  },
+  {
+   "id": "f-gu103",
+   "name": "103rd Garrison Unit",
+   "ja": "第103警備隊",
+   "sh": "103GU",
+   "kind": "garrison",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1944-08-05",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Ordered by IGHQ for the Kwantung Army from LoC Garrison Unit 60 and Special Garrison Bns 605 (B), 655 (A)",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Makeshift internal-security unit of line-of-communication garrisons and elderly reservists.",
+   "src": [
+    "bk:ness-1:245"
+   ],
+   "uncertain": [
+    "Ness gives no station in Manchuria; Hsinking is a placeholder. [[bk:ness-1:245]]",
+    "The Japanese name is a rendering of Ness's English title.",
+    "The end date is the general surrender; Ness gives no later detail."
+   ]
+  },
+  {
+   "id": "f-gu104",
+   "name": "104th Garrison Unit",
+   "ja": "第104警備隊",
+   "sh": "104GU",
+   "kind": "garrison",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1944-08-05",
+     "Hsinking",
+     125.32,
+     43.88,
+     "Ordered by IGHQ for the Kwantung Army from LoC Garrison Unit 46 and Special Garrison Bn 602 (B)",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Makeshift internal-security unit of line-of-communication garrisons and elderly reservists.",
+   "src": [
+    "bk:ness-1:245"
+   ],
+   "uncertain": [
+    "Ness gives no station in Manchuria; Hsinking is a placeholder. [[bk:ness-1:245]]",
+    "The Japanese name is a rendering of Ness's English title.",
+    "The end date is the general surrender; Ness gives no later detail."
+   ]
+  },
+  {
+   "id": "f-igdu1",
+   "name": "1st Independent Guard Unit",
+   "ja": "第1独立警備隊",
+   "sh": "1IGdU",
+   "kind": "garrison",
+   "army": "a13",
+   "rows": [
+    [
+     "1945-03-06",
+     "Shanghai",
+     121.47,
+     31.23,
+     "Raised with Guard Inf Bns 1-6 (about 8,800 men); assigned to the 13th Army",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "src": [
+    "bk:ness-1:246",
+    "bk:ness-1:63",
+    "ja:第13軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives no station; the place is the headquarters of the 13th Army, from the Japanese order of battle. [[ja:第13軍 (日本軍)]]",
+    "Formation date is the 'raised' date from Ness; ordered 1 Feb (units 1-7) or 4 Apr (9-14) 1945. [[bk:ness-1:246]]"
+   ]
+  },
+  {
+   "id": "f-igdu2",
+   "name": "2nd Independent Guard Unit",
+   "ja": "第2独立警備隊",
+   "sh": "2IGdU",
+   "kind": "garrison",
+   "army": "a20",
+   "rows": [
+    [
+     "1945-03-06",
+     "Hengyang",
+     112.6,
+     26.9,
+     "Raised with Guard Inf Bns 7-12 (about 8,800 men); assigned to the 20th Army (also listed under the 6th Area Army)",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "src": [
+    "bk:ness-1:246",
+    "bk:ness-1:63",
+    "ja:第20軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives no station; the place is the headquarters of the 20th Army (also listed under the 6th Area Army), from the Japanese order of battle. [[ja:第20軍 (日本軍)]]",
+    "Formation date is the 'raised' date from Ness; ordered 1 Feb (units 1-7) or 4 Apr (9-14) 1945. [[bk:ness-1:246]]"
+   ]
+  },
+  {
+   "id": "f-igdu3",
+   "name": "3rd Independent Guard Unit",
+   "ja": "第3独立警備隊",
+   "sh": "3IGdU",
+   "kind": "garrison",
+   "army": "nca",
+   "rows": [
+    [
+     "1945-03-06",
+     "Beijing",
+     116.4,
+     39.9,
+     "Raised with Guard Inf Bns 13-18 (about 8,800 men); assigned to the North China Area Army",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "src": [
+    "bk:ness-1:246",
+    "bk:ness-1:63",
+    "ja:北支那方面軍"
+   ],
+   "uncertain": [
+    "Ness gives no station; the place is the headquarters of the North China Area Army, from the Japanese order of battle. [[ja:北支那方面軍]]",
+    "Formation date is the 'raised' date from Ness; ordered 1 Feb (units 1-7) or 4 Apr (9-14) 1945. [[bk:ness-1:246]]"
+   ]
+  },
+  {
+   "id": "f-igdu4",
+   "name": "4th Independent Guard Unit",
+   "ja": "第4独立警備隊",
+   "sh": "4IGdU",
+   "kind": "garrison",
+   "army": "mongolia",
+   "rows": [
+    [
+     "1945-03-06",
+     "Zhangjiakou",
+     114.88,
+     40.81,
+     "Raised with Guard Inf Bns 19-24 (about 8,800 men); assigned to the Mongolia Garrison Army",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "src": [
+    "bk:ness-1:246",
+    "bk:ness-1:63",
+    "ja:駐蒙軍"
+   ],
+   "uncertain": [
+    "Ness gives no station; the place is the headquarters of the Mongolia Garrison Army, from the Japanese order of battle. [[ja:駐蒙軍]]",
+    "Formation date is the 'raised' date from Ness; ordered 1 Feb (units 1-7) or 4 Apr (9-14) 1945. [[bk:ness-1:246]]"
+   ]
+  },
+  {
+   "id": "f-igdu5",
+   "name": "5th Independent Guard Unit",
+   "ja": "第5独立警備隊",
+   "sh": "5IGdU",
+   "kind": "garrison",
+   "army": "a1",
+   "rows": [
+    [
+     "1945-03-06",
+     "Taiyuan",
+     112.55,
+     37.87,
+     "Raised with Guard Inf Bns 25-30 (about 8,800 men); assigned to the 1st Army",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "src": [
+    "bk:ness-1:246",
+    "bk:ness-1:63",
+    "ja:第1軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives no station; the place is the headquarters of the 1st Army, from the Japanese order of battle. [[ja:第1軍 (日本軍)]]",
+    "Formation date is the 'raised' date from Ness; ordered 1 Feb (units 1-7) or 4 Apr (9-14) 1945. [[bk:ness-1:246]]"
+   ]
+  },
+  {
+   "id": "f-igdu6",
+   "name": "6th Independent Guard Unit",
+   "ja": "第6独立警備隊",
+   "sh": "6IGdU",
+   "kind": "garrison",
+   "army": "a12",
+   "rows": [
+    [
+     "1945-03-06",
+     "Kaifeng",
+     114.31,
+     34.8,
+     "Raised with Guard Inf Bns 31-36 (about 8,800 men); assigned to the 12th Army",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "src": [
+    "bk:ness-1:246",
+    "bk:ness-1:63",
+    "ja:第12軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives no station; the place is the headquarters of the 12th Army, from the Japanese order of battle. [[ja:第12軍 (日本軍)]]",
+    "Formation date is the 'raised' date from Ness; ordered 1 Feb (units 1-7) or 4 Apr (9-14) 1945. [[bk:ness-1:246]]"
+   ]
+  },
+  {
+   "id": "f-igdu7",
+   "name": "7th Independent Guard Unit",
+   "ja": "第7独立警備隊",
+   "sh": "7IGdU",
+   "kind": "garrison",
+   "army": "nca",
+   "rows": [
+    [
+     "1945-03-06",
+     "Beijing",
+     116.4,
+     39.9,
+     "Raised with Guard Inf Bns 37-42 (about 8,800 men); assigned to the North China Area Army",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "src": [
+    "bk:ness-1:246",
+    "bk:ness-1:63",
+    "ja:北支那方面軍"
+   ],
+   "uncertain": [
+    "Ness gives no station; the place is the headquarters of the North China Area Army, from the Japanese order of battle. [[ja:北支那方面軍]]",
+    "Formation date is the 'raised' date from Ness; ordered 1 Feb (units 1-7) or 4 Apr (9-14) 1945. [[bk:ness-1:246]]"
+   ]
+  },
+  {
+   "id": "f-igdu9",
+   "name": "9th Independent Guard Unit",
+   "ja": "第9独立警備隊",
+   "sh": "9IGdU",
+   "kind": "garrison",
+   "army": "a43",
+   "rows": [
+    [
+     "1945-04",
+     "Qingdao",
+     120.38,
+     36.07,
+     "Raised with Guard Inf Bns 43-48 (about 8,800 men); assigned to the 43rd Army (Shandong)",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "src": [
+    "bk:ness-1:246",
+    "bk:ness-1:63",
+    "ja:第43軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives no station; the place is the headquarters of the 43rd Army (Shandong), from the Japanese order of battle. [[ja:第43軍 (日本軍)]]",
+    "Formation date is the 'raised' date from Ness; ordered 1 Feb (units 1-7) or 4 Apr (9-14) 1945. [[bk:ness-1:246]]"
+   ]
+  },
+  {
+   "id": "f-igdu10",
+   "name": "10th Independent Guard Unit",
+   "ja": "第10独立警備隊",
+   "sh": "10IGdU",
+   "kind": "garrison",
+   "army": "a12",
+   "rows": [
+    [
+     "1945-04",
+     "Kaifeng",
+     114.31,
+     34.8,
+     "Raised with Guard Inf Bns 49-54 (about 8,800 men); assigned to the 12th Army",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "src": [
+    "bk:ness-1:246",
+    "bk:ness-1:63",
+    "ja:第12軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives no station; the place is the headquarters of the 12th Army, from the Japanese order of battle. [[ja:第12軍 (日本軍)]]",
+    "Formation date is the 'raised' date from Ness; ordered 1 Feb (units 1-7) or 4 Apr (9-14) 1945. [[bk:ness-1:246]]"
+   ]
+  },
+  {
+   "id": "f-igdu11",
+   "name": "11th Independent Guard Unit",
+   "ja": "第11独立警備隊",
+   "sh": "11IGdU",
+   "kind": "garrison",
+   "army": "a43",
+   "rows": [
+    [
+     "1945-04",
+     "Qingdao",
+     120.38,
+     36.07,
+     "Raised with Guard Inf Bns 55-60 (about 8,800 men); assigned to the 43rd Army (Shandong)",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "src": [
+    "bk:ness-1:246",
+    "bk:ness-1:63",
+    "ja:第43軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives no station; the place is the headquarters of the 43rd Army (Shandong), from the Japanese order of battle. [[ja:第43軍 (日本軍)]]",
+    "Formation date is the 'raised' date from Ness; ordered 1 Feb (units 1-7) or 4 Apr (9-14) 1945. [[bk:ness-1:246]]"
+   ]
+  },
+  {
+   "id": "f-igdu12",
+   "name": "12th Independent Guard Unit",
+   "ja": "第12独立警備隊",
+   "sh": "12IGdU",
+   "kind": "garrison",
+   "army": "a43",
+   "rows": [
+    [
+     "1945-04",
+     "Qingdao",
+     120.38,
+     36.07,
+     "Raised with Guard Inf Bns 61-66 (about 8,800 men); assigned to the 43rd Army (Shandong)",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "src": [
+    "bk:ness-1:246",
+    "bk:ness-1:63",
+    "ja:第43軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives no station; the place is the headquarters of the 43rd Army (Shandong), from the Japanese order of battle. [[ja:第43軍 (日本軍)]]",
+    "Formation date is the 'raised' date from Ness; ordered 1 Feb (units 1-7) or 4 Apr (9-14) 1945. [[bk:ness-1:246]]"
+   ]
+  },
+  {
+   "id": "f-igdu13",
+   "name": "13th Independent Guard Unit",
+   "ja": "第13独立警備隊",
+   "sh": "13IGdU",
+   "kind": "garrison",
+   "army": "a12",
+   "rows": [
+    [
+     "1945-04",
+     "Kaifeng",
+     114.31,
+     34.8,
+     "Raised with Guard Inf Bns 67-72 (about 8,800 men); assigned to the 12th Army",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "src": [
+    "bk:ness-1:246",
+    "bk:ness-1:63",
+    "ja:第12軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives no station; the place is the headquarters of the 12th Army, from the Japanese order of battle. [[ja:第12軍 (日本軍)]]",
+    "Formation date is the 'raised' date from Ness; ordered 1 Feb (units 1-7) or 4 Apr (9-14) 1945. [[bk:ness-1:246]]"
+   ]
+  },
+  {
+   "id": "f-igdu14",
+   "name": "14th Independent Guard Unit",
+   "ja": "第14独立警備隊",
+   "sh": "14IGdU",
+   "kind": "garrison",
+   "army": "a12",
+   "rows": [
+    [
+     "1945-04",
+     "Kaifeng",
+     114.31,
+     34.8,
+     "Raised with Guard Inf Bns 73-78 (about 8,800 men); assigned to the 12th Army",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "src": [
+    "bk:ness-1:246",
+    "bk:ness-1:63",
+    "ja:第12軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Ness gives no station; the place is the headquarters of the 12th Army, from the Japanese order of battle. [[ja:第12軍 (日本軍)]]",
+    "Formation date is the 'raised' date from Ness; ordered 1 Feb (units 1-7) or 4 Apr (9-14) 1945. [[bk:ness-1:246]]"
+   ]
+  },
+  {
+   "id": "f-igdu8",
+   "name": "8th Independent Guard Unit",
+   "ja": "第8独立警備隊",
+   "sh": "8IGdU",
+   "kind": "garrison",
+   "army": "aa5",
+   "rows": [
+    [
+     "1945-02-01",
+     "Sapporo",
+     141.35,
+     43.06,
+     "Ordered with the 33rd Guard Bn and the 5th Battery of the Tsugaru Fortress Heavy Artillery Regiment (1,644 men)"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Anomalous small guard unit for Hokkaido, not a China unit.",
+   "src": [
+    "bk:ness-1:246",
+    "bk:ness-1:247",
+    "ja:第5方面軍 (日本軍)"
+   ],
+   "uncertain": [
+    "The Japanese page puts the 8th Independent Guard Unit at Muroran under a major, not at Sapporo. [[ja:第5方面軍 (日本軍)]]",
+    "Ness's lists page gives 1945-02-01 as the order date, not the raising date."
+   ]
+  },
+  {
+   "id": "f-gb1",
+   "name": "1st Guard Brigade",
+   "ja": "第1警備旅団",
+   "sh": "1GB",
+   "kind": "garrison",
+   "army": "district",
+   "rows": [
+    [
+     "1945-02-06",
+     "Tokyo",
+     139.75,
+     35.68,
+     "Formed with Guard Inf Bns 1-6 (4,078 men); under the Tokyo Defense HQ from June 1945"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Light homeland security brigade for Tokyo, with unarmored rifle-only guard battalions.",
+   "src": [
+    "bk:ness-1:247"
+   ],
+   "uncertain": [
+    "Ness names Tokyo only for June 1945; Tokyo is also used for the February formation. [[bk:ness-1:247]]",
+    "The Japanese name is a rendering of Ness's English title."
+   ]
+  },
+  {
+   "id": "f-gb2",
+   "name": "2nd Guard Brigade",
+   "ja": "第2警備旅団",
+   "sh": "2GB",
+   "kind": "garrison",
+   "army": "district",
+   "rows": [
+    [
+     "1945-02-06",
+     "Tokyo",
+     139.75,
+     35.68,
+     "Formed with Guard Inf Bns 7-12 (4,078 men); under the Tokyo Defense HQ from June 1945"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Light homeland security brigade for Tokyo, with unarmored rifle-only guard battalions.",
+   "src": [
+    "bk:ness-1:247"
+   ],
+   "uncertain": [
+    "Ness names Tokyo only for June 1945; Tokyo is also used for the February formation. [[bk:ness-1:247]]",
+    "The Japanese name is a rendering of Ness's English title."
+   ]
+  },
+  {
+   "id": "f-gb3",
+   "name": "3rd Guard Brigade",
+   "ja": "第3警備旅団",
+   "sh": "3GB",
+   "kind": "garrison",
+   "army": "district",
+   "rows": [
+    [
+     "1945-02-06",
+     "Tokyo",
+     139.75,
+     35.68,
+     "Formed with Guard Inf Bns 13-18 (4,078 men); under the Tokyo Defense HQ from June 1945"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Light homeland security brigade for Tokyo, with unarmored rifle-only guard battalions.",
+   "src": [
+    "bk:ness-1:247"
+   ],
+   "uncertain": [
+    "Ness names Tokyo only for June 1945; Tokyo is also used for the February formation. [[bk:ness-1:247]]",
+    "The Japanese name is a rendering of Ness's English title."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "a20",
+ "name": "20th Army",
+ "ja": "第20軍",
+ "callsign": "桜 Sakura",
+ "level": "army",
+ "theatre": "CCH",
+ "hq": "Jixi (eastern Manchuria) → Hengyang",
+ "periods": [
+  {
+   "from": "1941-09-10",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1941-09-19",
+   "army": "kwantung"
+  },
+  {
+   "from": "1942-07-04",
+   "army": "aa1"
+  },
+  {
+   "from": "1944-10-19",
+   "army": "aa6"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Seki Kameji",
+   "ja": "関亀治",
+   "from": "1941-09-11"
+  },
+  {
+   "name": "Honda Masaki",
+   "ja": "本多政材",
+   "from": "1943-03-11"
+  },
+  {
+   "name": "Sakanishi Ichiro",
+   "ja": "坂西一良",
+   "from": "1944-04-08"
+  }
+ ],
+ "tag": "Moved from Manchuria to Hunan and beaten in the Zhijiang campaign",
+ "summary": "The 20th Army was one of the headquarters added to the Kwantung Army during the 1941 build-up. It guarded a stretch of the eastern border until 1944. That autumn it was moved to Hunan to hold the ground won in Ichi-Go and the railways behind the front. In April 1945 it attacked toward the American air base at Zhijiang in western Hunan. The attack failed against well-equipped Chinese divisions with strong air support, and it was one of the last large Japanese offensives in China.",
+ "story": [
+  {
+   "date": "1941-09-10",
+   "title": "Formed in eastern Manchuria",
+   "text": "The army took over the 8th and 25th Divisions and a line of border garrisons in the Jixi area."
+  },
+  {
+   "date": "1944-10-19",
+   "title": "Moved to Hunan",
+   "text": "The headquarters passed to the 6th Area Army and took control of central Hunan, based at Hengyang. Hayashi has the headquarters joining the 6th Area Army's order of battle on 27 September 1944 under Banzai Kazuyoshi, having been 'stationed west of Lake Hanka', with the 27th, 64th, 68th and 116th Divisions [[bk:hayashi-kogun:90]]; his chronology has it transferred to the Hengyang area on the 27th [[bk:hayashi-kogun:189]]."
+  },
+  {
+   "date": "1945-01",
+   "title": "Canton-Hankou railway",
+   "text": "Its troops attacked from the north to clear the southern part of the railway and the airfields at Suichuan."
+  },
+  {
+   "date": "1945-04-09",
+   "title": "Zhijiang",
+   "text": "The 116th Division and others pushed through the mountains and were cut up on the way back. Medical returns show 1,720 killed, 2,691 wounded and 27,372 sick. Hayashi dates the Chihchiang campaign from 15 April, with the 47th and 116th Divisions and the 58th Independent Mixed Brigade, and says the offensive was abandoned on 9 May after heavy losses [[bk:hayashi-kogun:147; bk:hayashi-kogun:148]]."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1941-12",
+   "title": "Eastern border of Manchuria",
+   "items": [
+    "8th, 25th Divisions",
+    "Border garrison units"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "Hunan",
+   "items": [
+    "64th, 68th, 116th Divisions",
+    "81st, 82nd, 86th, 87th Independent Mixed Brigades"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第20軍 (日本軍)",
+  "ja:第6方面軍 (日本軍)",
+  "en:Twentieth Army (Japan)",
+  "en:Battle of West Hunan",
+  "en:Operation Ichi-Go",
+  "bk:hayashi-kogun:90",
+  "bk:hayashi-kogun:147",
+  "bk:hayashi-kogun:148",
+  "bk:hayashi-kogun:189"
+ ],
+ "uncertain": [
+  "The Japanese infobox gives 1942 for the formation, which conflicts with its own text; 1941 is used.",
+  "The last commander's name is also read Banzai Ichiro.",
+  "The start of the Zhijiang operation is given as 6 or 9 April 1945; Chinese casualty claims are far higher than the Japanese returns.",
+  "Hayashi says the army joined the 6th Area Army on 27 September 1944 [[bk:hayashi-kogun:90]], against 19 October here; he names its commander Banzai Kazuyoshi (see also the Banzai Ichiro reading). He gives 15 April 1945 for the start of the Chihchiang campaign (9 April here) and 9 May for its abandonment [[bk:hayashi-kogun:147; bk:hayashi-kogun:148]]; the 47th Division, named in his order, is absent from the final list here."
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "sea",
+ "name": "Shanghai Expeditionary Army",
+ "ja": "上海派遣軍",
+ "callsign": null,
+ "level": "army",
+ "theatre": "CCH",
+ "hq": "Shanghai → Nanjing",
+ "periods": [
+  {
+   "from": "1937-08-15",
+   "to": "1938-02-14"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1937-08-15",
+   "army": "ihq"
+  },
+  {
+   "from": "1937-11-07",
+   "army": "cca"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Matsui Iwane",
+   "ja": "松井石根",
+   "from": "1937-08-15"
+  },
+  {
+   "name": "Asaka Yasuhiko (Prince)",
+   "ja": "朝香宮鳩彦王",
+   "from": "1937-12-02"
+  }
+ ],
+ "tag": "Fought the battle of Shanghai, then took part in the Nanjing massacre",
+ "summary": "The army was sent to Shanghai in August 1937 to rescue the naval landing force and protect the Japanese settlement. It landed with two divisions and met some of the best troops China had, dug in among creeks and villages. Three more divisions and other units were poured in before the front finally broke in November. It then advanced along the Yangtze to Nanjing, where its troops took a leading part in the massacre of prisoners and civilians. An earlier force of the same name had fought at Shanghai in 1932.",
+ "story": [
+  {
+   "date": "1937-08-15",
+   "title": "Formed for Shanghai",
+   "text": "Matsui was recalled from the reserve and given the 3rd and 11th Divisions with a limited mission to protect residents."
+  },
+  {
+   "date": "1937-08-23",
+   "title": "Landings under fire",
+   "text": "The two divisions came ashore north of the city near Wusong and Chuansha. They were held to a narrow strip by repeated counter-attacks."
+  },
+  {
+   "date": "1937-09",
+   "title": "Reinforcements",
+   "text": "The 9th, 13th and 101st Divisions and a brigade from Formosa were sent during September and October. Shanghai had become the main theatre of the war."
+  },
+  {
+   "date": "1937-10",
+   "title": "Dachang and Suzhou Creek",
+   "text": "The army broke through at Dachang in late October and forced Suzhou Creek. Japanese casualties to 8 November were officially more than 42,000, at least 11,072 of them dead."
+  },
+  {
+   "date": "1937-11-12",
+   "title": "Shanghai falls",
+   "text": "The landing of the 10th Army in Hangzhou Bay made the Chinese position hopeless. The army turned to pursuit toward Suzhou, Wuxi and Zhenjiang. The Chinese atlas map shows the Shanghai Expeditionary Army's 3rd, 11th, 13th and 16th Divisions on the Yangtze flank, the 11th near Liuhe and the 16th Division with the Shigeto Detachment landing at Baimaohe mouth, and the 10th Army's 6th, 18th and 114th Divisions and the Kunisaki Detachment coming ashore in Hangzhou Bay [[bk:zh-atlas:76]]."
+  },
+  {
+   "date": "1937-12-02",
+   "title": "Prince Asaka takes command",
+   "text": "Matsui kept only the area army, and the emperor's uncle by marriage took over for the last stage of the advance."
+  },
+  {
+   "date": "1937-12-13",
+   "title": "Nanjing",
+   "text": "The 9th and 16th Divisions and other troops entered the capital. Units executed prisoners in thousands along the Yangtze and inside the city, and killed and raped civilians for weeks."
+  },
+  {
+   "date": "1938-02-14",
+   "title": "Dissolved",
+   "text": "The army was abolished with the Central China Area Army. Most of its divisions stayed in China."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1937-08",
+   "title": "First landings",
+   "items": [
+    "3rd Division",
+    "11th Division"
+   ]
+  },
+  {
+   "date": "1937-10",
+   "title": "At Shanghai after reinforcement",
+   "items": [
+    "3rd, 9th, 11th, 13th, 101st Divisions",
+    "Formosa (Shigeto) Detachment",
+    "5th Heavy Field Artillery Brigade"
+   ]
+  },
+  {
+   "date": "1938-02",
+   "title": "At dissolution",
+   "items": [
+    "3rd, 9th, 13th, 101st Divisions",
+    "Formosa (Shigeto) Detachment",
+    "5th Heavy Field Artillery Brigade"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:上海派遣軍",
+  "ja:中支那方面軍",
+  "en:Shanghai Expeditionary Army",
+  "en:Battle of Shanghai",
+  "en:Battle of Nanking",
+  "bk:zh-atlas:76"
+ ],
+ "uncertain": [
+  "The English page gives 1 February 1938 for the end; the Japanese 14 February is used.",
+  "Shanghai casualties are the official figure up to 8 November and are likely to be low.",
+  "Responsibility for orders to kill prisoners at Nanjing, including Prince Asaka's part, is disputed; he was never tried.",
+  "The place names of the August landings and Matsui's recall from the reserve are partly from general knowledge.",
+  "The 16th Division joined from north China for the advance on Nanjing; its exact dates under this army are not in the cached army pages.",
+  "The 16th Division: the Chinese atlas map shows it landing with the Shigeto Detachment on the Yangtze at Baimaohe mouth during the November pursuit [[bk:zh-atlas:76]], while the 11th Division is shown at Liuhe and Chuanshakou with the Shanghai army. This fills the gap in the 16th Division's dates only in part; no day is given on the map."
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "d77",
+ "name": "77th Division",
+ "ja": "第77師団",
+ "callsign": "稔 Nen (Ripe)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Asahikawa, Hokkaido",
+ "raised": "1944-03-27",
+ "ended": "1945-08",
+ "fate": "demobilised",
+ "fateNote": "Disbanded at Kajiki, Kagoshima, September 1945",
+ "tag": "From the beaches of Hokkaido to the beaches of Kyushu",
+ "stays": [
+  {
+   "from": "1944-03-27",
+   "th": "JPN",
+   "army": "aa5",
+   "place": "Asahikawa → Yūfutsu coast, Hokkaido",
+   "note": "Took over western Hokkaido from the 7th Division. IGHQ's chronology lists the order to organise the 77th among its March 1944 entries [[bk:hayashi-kogun:188]]."
+  },
+  {
+   "from": "1945-05",
+   "th": "JPN",
+   "army": "a40",
+   "place": "Satsuma-Sendai → Kajiki, Kagoshima",
+   "note": "Sent to Kyushu to meet the expected American invasion. Hayashi lists the division at Kajiki in the Fortieth Army (headquarters Ijuin, moved from Formosa in May 1945), under the Sixteenth Area Army [[bk:hayashi-kogun:167]]."
+  }
+ ],
+ "regiments": [
+  "98th Infantry (Asahikawa)",
+  "99th Infantry (Asahikawa)",
+  "100th Infantry (Asahikawa)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Ochiai Chūkichi",
+   "ja": "落合忠吉",
+   "from": "1944-04-01"
+  },
+  {
+   "name": "Nakayama Masayasu",
+   "ja": "中山政康",
+   "from": "1945-05-05"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "Formed from the depot of the 7th Division when that division moved to eastern Hokkaido, the 77th fortified the southern coast of the island. In May 1945 it was sent the length of Japan to Kagoshima, one sign of how far the defence of Kyushu took priority.",
+ "story": [
+  {
+   "date": "1944-03-27",
+   "title": "Takes over western Hokkaido",
+   "text": "The 7th Division's depot supplied the core, and the new division dug in along the Yūfutsu coast."
+  },
+  {
+   "date": "1945-02-11",
+   "title": "Into reserve",
+   "text": "The newly formed 147th Division took over the Tomakomai defences and the 77th concentrated at Asahikawa."
+  },
+  {
+   "date": "1945-05",
+   "title": "Sent to Kyushu",
+   "text": "It moved to the Sendai district of Kagoshima and later to Kajiki, where the war ended."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:77th Division (Imperial Japanese Army)",
+  "ja:第77師団 (日本軍)",
+  "ja:第7師団 (日本軍)",
+  "ja:第16方面軍 (日本軍)",
+  "bk:hayashi-kogun:167",
+  "bk:hayashi-kogun:188",
+  "bk:pacific-companion:236"
+ ],
+ "uncertain": [
+  "EN says the division came under 5th Area Army on '8 October 1945', evidently a slip for 1944; JA has it there from its formation.",
+  "The February 1945 move into reserve is from EN only.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Ochiai Chūkichi, Nakayama Masayasu.",
+  "Ness's Table 1.4 gives 6 July 1944 for the activation of the 77th, with a 1,540-man mountain artillery regiment, against 27 March 1944 on this page, which follows the Japanese and English division pages [[bk:ness-1:54]].",
+  "Immediate command in Kyushu: this page first had the 16th Area Army, following JA, which says the division was incorporated into that area army [[ja:第77師団 (日本軍)]]. Hayashi puts the 77th at Kajiki in the Fortieth Army, which came from Formosa in May 1945 [[bk:hayashi-kogun:167]], and the Pacific War Companion's Olympic table lists the 77th with the 146th, 206th and 303rd under the Fortieth Army for south-west Kyushu [[bk:pacific-companion:236]]. The stay now names the 40th Army (a40), itself under the 16th Area Army; the two readings are not strictly in conflict.",
+  "Hayashi's chronology lists '77th Division ordered organized' under March 1944, among the last entries of the month, which agrees with 27 March; the exact day is not printed against it [[bk:hayashi-kogun:188]]."
+ ]
+}

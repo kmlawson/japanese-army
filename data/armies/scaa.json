@@ -1,0 +1,101 @@
+{
+ "id": "scaa",
+ "name": "South China Area Army",
+ "ja": "南支那方面軍",
+ "callsign": "波 Nami",
+ "level": "area",
+ "theatre": "SCH",
+ "hq": "Guangzhou",
+ "periods": [
+  {
+   "from": "1940-02-09",
+   "to": "1941-06-28"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1940-02-09",
+   "army": "cea"
+  },
+  {
+   "from": "1940-07-23",
+   "army": "ihq"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Ando Rikichi",
+   "ja": "安藤利吉",
+   "from": "1940-02-10"
+  },
+  {
+   "name": "Ushiroku Jun",
+   "ja": "後宮淳",
+   "from": "1940-10-05"
+  }
+ ],
+ "tag": "Ran the war in Guangdong and Guangxi and the move into Indochina",
+ "summary": "The South China Area Army replaced the 21st Army at Guangzhou when the 22nd Army was formed for Guangxi. Its purpose was to close China's remaining supply routes from the south. In September 1940 its troops entered northern French Indochina, partly by agreement and partly by an attack that went beyond the agreed terms. With Indochina in Japanese hands it gave up Nanning and turned to raids on the coast. In June 1941 it was reduced to the 23rd Army.",
+ "story": [
+  {
+   "date": "1940-06-22",
+   "title": "Hong Kong border",
+   "text": "Troops were moved along the frontier with the British territory to cut the traffic from Hong Kong into China."
+  },
+  {
+   "date": "1940-09-22",
+   "title": "Northern Indochina",
+   "text": "The 5th Division crossed the border at Dong Dang hours after an agreement with the French and fought at Lang Son. A separate force landed near Haiphong on the 26th. Ando was replaced soon afterwards. Dunnigan says it was Ando who made an unauthorised move into French Indochina after the fall of France, which hardened the break with the West [[bk:dunnigan-encyc:59]]."
+  },
+  {
+   "date": "1940-10-30",
+   "title": "Nanning given up",
+   "text": "Forces left Guangxi once the route through Indochina had been closed. The 22nd Army was abolished in November."
+  },
+  {
+   "date": "1941-03-03",
+   "title": "Raids on the coast",
+   "text": "Landings were made along the Leizhou peninsula and nearby ports to stop supplies. In April a force took Fuzhou."
+  },
+  {
+   "date": "1941-06-28",
+   "title": "Reduced to the 23rd Army",
+   "text": "The area army headquarters was abolished and the 23rd Army took over at Guangzhou."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1940-02",
+   "title": "On formation",
+   "items": [
+    "22nd Army: 5th Division, Guards and Taiwan Mixed Brigades",
+    "Direct: 18th, 38th, 104th, 106th Divisions"
+   ]
+  },
+  {
+   "date": "1941-06",
+   "title": "At the end",
+   "items": [
+    "Indochina Expeditionary Army",
+    "Guards, 18th, 38th Divisions",
+    "19th Independent Mixed Brigade",
+    "1st Independent Infantry Unit"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:南支那方面軍",
+  "ja:第21軍 (日本軍)",
+  "ja:第22軍 (日本軍)",
+  "en:Japanese invasion of French Indochina",
+  "bk:dunnigan-encyc:59",
+  "bk:hayashi-kogun:221"
+ ],
+ "uncertain": [
+  "There is no English page in the cache.",
+  "The direct divisions in the February 1940 snapshot are inferred from the final order of battle of the 21st Army.",
+  "The headquarters water-purification unit, Unit 8604 at Guangzhou, is linked to biological warfare; the army page records only its existence.",
+  "Ando's command dates from Kogun's digest: South China Area Army from February 1940, retired to the reserve list in January 1941 [[bk:hayashi-kogun:221]]; he is followed on the list here by Ushiroku from October 1940."
+ ]
+}

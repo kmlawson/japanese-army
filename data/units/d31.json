@@ -1,0 +1,163 @@
+{
+ "id": "d31",
+ "name": "31st Division",
+ "ja": "第31師団",
+ "callsign": "烈 Retsu (Furious)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Kofu replacement district; formed at Bangkok",
+ "raised": "1943-03-22",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Near Thaton, southern Burma, at the surrender.",
+ "tag": "Reached Kohima, starved there, and retreated unordered",
+ "stays": [
+  {
+   "from": "1943-03-22",
+   "th": "IDC",
+   "army": "a15",
+   "place": "Bangkok, Thailand",
+   "note": "Assembled from units drawn from China, Guadalcanal and Burma and assigned at once to 15th Army."
+  },
+  {
+   "from": "1943-08",
+   "th": "BUR",
+   "army": "a15",
+   "place": "Upper Burma, east of the Chindwin",
+   "note": "Moved up to the Indian frontier and prepared for the 1944 offensive."
+  },
+  {
+   "from": "1944-03-15",
+   "th": "BUR",
+   "army": "a15",
+   "place": "Homalin → Kohima",
+   "note": "Crossed the Chindwin to cut the road to Imphal and took Kohima in April. Hayashi gives 15 March for the start of the advance and 6 April for the occupation of Kohima [[bk:hayashi-kogun:96]]. Marston has the division's task as to seize Kohima and push on toward Dimapur, the railhead supplying IV Corps [[bk:pacific-companion:109]]."
+  },
+  {
+   "from": "1944-06-01",
+   "th": "BUR",
+   "army": "a15",
+   "place": "Ukhrul",
+   "note": "Withdrew from Kohima without orders from 31 May [[en:Battle of Kohima]]; [[ja:ビルマの戦い]]. Hayashi says Sato cut off wireless contact with army headquarters, sent a bitter telegram to the area army and led the main body back toward the supply dumps on the Chindwin; he was relieved and, in Hayashi's words, courtmartialled for insubordination, though many staff officers sympathised [[bk:hayashi-kogun:97]]."
+  },
+  {
+   "from": "1944-07",
+   "th": "BUR",
+   "army": "a15",
+   "place": "Chindwin → Irrawaddy west of Mandalay",
+   "note": "Remnants rebuilt; opposed the Irrawaddy crossings in February 1945."
+  },
+  {
+   "from": "1945-04",
+   "th": "BUR",
+   "army": "burma",
+   "place": "Shan hills → Thaton",
+   "note": "Retreated into southern Burma, finally directly under Burma Area Army."
+  }
+ ],
+ "regiments": [
+  "58th Infantry (Takada)",
+  "124th Infantry (Fukuoka)",
+  "138th Infantry (Nara)"
+ ],
+ "regimentNote": "124th Infantry came from the former Kawaguchi Detachment, rebuilt after Guadalcanal; 58th came from the 13th Division and 138th from the 116th.",
+ "commanders": [
+  {
+   "name": "Satō Kōtoku",
+   "ja": "佐藤幸徳",
+   "from": "1943-03-25"
+  },
+  {
+   "name": "Kawada Tsuchitarō",
+   "ja": "河田槌太郎",
+   "from": "1944-07-05"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "Created at Bangkok in 1943 from regiments with service in China and on Guadalcanal, the 31st had one great battle. In spring 1944 it crossed the mountains and cut the road at Kohima, but received almost no supplies. Its commander pulled it out against orders. The remains fought on the Irrawaddy and withdrew to southern Burma.",
+ "story": [
+  {
+   "date": "1943-03-22",
+   "title": "Formed at Bangkok",
+   "text": "The infantry came from the 13th and 116th Divisions and the Kawaguchi Detachment, the mountain guns from the 40th Division."
+  },
+  {
+   "date": "1944-03-15",
+   "title": "Across the Chindwin",
+   "text": "The division crossed near Homalin on a front of almost 100 km with three weeks of food."
+  },
+  {
+   "date": "1944-03-20",
+   "title": "Sangshak",
+   "text": "Miyazaki's column turned aside to attack an Indian parachute brigade. The six-day fight delayed the advance on Kohima."
+  },
+  {
+   "date": "1944-04-05",
+   "title": "Into Kohima",
+   "text": "The 58th Infantry entered Kohima and pressed the garrison into a small area around Garrison Hill, with fighting across the tennis court."
+  },
+  {
+   "date": "1944-04-18",
+   "title": "Siege lifted",
+   "text": "A relief force from Dimapur reached the garrison. The Japanese went over to defence on the ridge for another six weeks."
+  },
+  {
+   "date": "1944-05-31",
+   "title": "Satō withdraws",
+   "text": "With his men starving and no supplies arriving, Satō abandoned the northern positions in defiance of Mutaguchi's orders."
+  },
+  {
+   "date": "1944-06-22",
+   "title": "Road reopened",
+   "text": "Miyazaki's rearguard had delayed the British down the Kohima road, but the forces from Kohima and Imphal now met."
+  },
+  {
+   "date": "1944-07-05",
+   "title": "Satō dismissed",
+   "text": "He asked for a court martial to air his case but was declared mentally unfit to stand trial."
+  },
+  {
+   "date": "1945-02",
+   "title": "On the Irrawaddy",
+   "text": "The weakened division counter-attacked the 20th Indian Division's bridgehead nightly for nearly two weeks without removing it."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:31st Division (Imperial Japanese Army)",
+  "ja:第31師団 (日本軍)",
+  "ja:ビルマの戦い",
+  "ja:緬甸方面軍",
+  "en:Battle of Kohima",
+  "en:Battle of Meiktila and Mandalay",
+  "en:Kawaguchi Detachment",
+  "bk:ness-1:53",
+  "bk:hayashi-kogun:96",
+  "bk:hayashi-kogun:97",
+  "bk:pacific-companion:109",
+  "bk:dunnigan-encyc:330"
+ ],
+ "uncertain": [
+  "Ness lists the 31st among the reinforcements sent to Burma in August 1943 [[bk:ness-1:53]]; that month is used for the move from Thailand. No Japanese or English page gives a date.",
+  "April 1945 for the move south and direct Burma Area Army control is inferred from 15th Army's collapse and the final order of battle.",
+  "JA's location line ends in Thailand, but its stated final position is Thaton, Burma; the latter is used.",
+  "EN's infobox ends the division in 1944; both texts show it existing in 1945.",
+  "The Kohima stay is split so the unit leaves Kohima at the 31 May withdrawal rather than in early May; the June start of the Ukhrul stay is an estimate [[ja:ビルマの戦い]]. The faded period starts at the withdrawal and runs to the end; EN's remark covers the whole later period, but the 1944-07 stay says remnants were rebuilt and fought in February 1945, so the 1945 end of the first period is a judgment (JA: one regiment's strength in January 1945 [[ja:ビルマの戦い]]).",
+  "Kohima entry date: Hayashi has the 31st occupying Kohima on 6 April 1944 [[bk:hayashi-kogun:96]]; the story entry here uses 5 April, when the 58th Infantry entered the town [[en:Battle of Kohima]]. Not resolved.",
+  "Whether the withdrawal was ordered: Hayashi writes of the 31st Division 'which he [Mutaguchi] had ordered to evacuate Kohima' while also saying Sato cut his wireless link and retreated rather than keep obeying orders [[bk:hayashi-kogun:97]]; EN and JA have Sato leaving on 31 May against Mutaguchi's orders [[en:Battle of Kohima; ja:ビルマの戦い]]. The data follow EN/JA.",
+  "Sato's fate: Hayashi says he was relieved and courtmartialled [[bk:hayashi-kogun:97]]; the story entry says he was declared mentally unfit to stand trial [[en:31st Division (Imperial Japanese Army)]]. Both are kept.",
+  "Dunnigan says the division was activated in China in March 1943 and arrived in Burma in October 1943 [[bk:dunnigan-encyc:330]]; the stays here have it formed at Bangkok and moving to Upper Burma in August (Ness) [[bk:ness-1:53]]. Dunnigan is not followed on either point."
+ ],
+ "weak": [
+  [
+   "1944-05-31",
+   "1945-03",
+   "Starving at Kohima; withdrew without orders on 31 May. EN says the division had largely ceased to exist as a strong fighting force [[en:31st Division (Imperial Japanese Army)]]; 5,764 battle casualties at Kohima plus many deaths from disease and starvation [[en:Battle of Kohima]]"
+  ],
+  [
+   "1945-04",
+   "1945-08",
+   "About one regiment's strength by January 1945 [[ja:ビルマの戦い]]; medium confidence"
+  ]
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "southern",
+ "name": "Southern Expeditionary Army Group",
+ "ja": "南方軍",
+ "callsign": "威 I (Authority)",
+ "level": "general",
+ "theatre": "MAL",
+ "hq": "Saigon → Singapore → Manila (May 1944) → Saigon/Dalat (Nov 1944)",
+ "periods": [
+  {
+   "from": "1941-11-06",
+   "to": "1945-09"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1941-11-06",
+   "army": "ihq"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Terauchi Hisaichi",
+   "ja": "寺内寿一",
+   "from": "1941-11-06"
+  }
+ ],
+ "tag": "One headquarters for the whole war in the south",
+ "summary": "Created a month before Pearl Harbor to run every army operation in South-East Asia except Hong Kong, which was left to the China Expeditionary Army. Its four armies took the Philippines, Malaya, Singapore, Java and Burma in under six months. It then became an occupation and defence command stretching at times from Burma to New Guinea, with Field Marshal Terauchi in charge throughout. From 1944 it presided over the defeats at Imphal, in the Philippines and in Burma, and it ended the war at Dalat in Indochina with area armies cut off from one another.",
+ "story": [
+  {
+   "date": "1941-11-06",
+   "title": "Formed for the southern offensive",
+   "text": "Imperial General Headquarters sets up the army group under Terauchi and issues the orders of battle of the 14th, 15th, 16th and 25th Armies on the same day. Kogun says Terauchi left Tokyo and arrived at Saigon on 5 December [[bk:hayashi-kogun:184]]."
+  },
+  {
+   "date": "1941-12-08",
+   "title": "Offensive opens",
+   "text": "The 25th Army lands in southern Thailand and at Kota Bharu, the 15th Army enters Thailand, and the first 14th Army detachments go ashore in the Philippines."
+  },
+  {
+   "date": "1942-01",
+   "title": "Java moved forward",
+   "text": "With the timetable ahead of plan, the army group pulls the 48th Division and most of the 5th Air Group out of the Philippines for Java and Burma. The 14th Army is left short of troops in front of Bataan."
+  },
+  {
+   "date": "1942-03-09",
+   "title": "Dutch East Indies surrender",
+   "text": "Allied forces on Java capitulate to the 16th Army, nine days after the main landings."
+  },
+  {
+   "date": "1942-06",
+   "title": "Philippines taken away",
+   "text": "The 14th Army is placed directly under Imperial General Headquarters so that the army group can concentrate on the outer perimeter and on military government elsewhere. It returns in March 1944."
+  },
+  {
+   "date": "1943-12-23",
+   "title": "Imphal approved",
+   "text": "After a map exercise in Singapore, Terauchi backs the 15th Army plan to invade Manipur and sends his vice chief of staff to Tokyo for final consent."
+  },
+  {
+   "date": "1944-03-27",
+   "title": "Command reorganised",
+   "text": "A revised order of battle brings the Philippines back and groups Malaya, Sumatra, Java and Borneo under the new 7th Area Army in Singapore. Kogun puts the return of the 14th Army to Southern Army's order of battle on 17 March, and the activation of the 7th Area Army at Singapore on the same day [[bk:hayashi-kogun:128-129]]."
+  },
+  {
+   "date": "1944-05-21",
+   "title": "Headquarters in Manila",
+   "text": "Terauchi moves from Singapore to Manila to direct the coming defence of the Philippines. Kogun says the move was made at IGHQ's wish in the middle of May, with Southern Army arguing that only its combat headquarters should go and the over-all headquarters stay in Singapore [[bk:hayashi-kogun:128-129]]."
+  },
+  {
+   "date": "1944-11-17",
+   "title": "Withdrawal to Indochina",
+   "text": "With the Leyte battle failing and a Luzon landing expected, the headquarters leaves Manila for French Indochina and settles at Dalat. Kogun says Terauchi had asked in August to return to Singapore, or else Saigon, that IGHQ objected, and that headquarters left Manila for Saigon on 17 November [[bk:hayashi-kogun:129]]."
+  },
+  {
+   "date": "1945-03-09",
+   "title": "Coup in Indochina",
+   "text": "The 38th Army disarms the French garrison and overturns the colonial administration."
+  },
+  {
+   "date": "1945-08-17",
+   "title": "Surrender order delivered",
+   "text": "A prince of the imperial house flies to Saigon with the emperor's order to surrender, then carries it on to Singapore."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1941-12",
+   "title": "Opening offensive",
+   "items": [
+    "14th Army (Philippines)",
+    "15th Army (Thailand, Burma)",
+    "16th Army (Dutch East Indies)",
+    "25th Army (Malaya)",
+    "21st Division (direct control)"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "Burma Area Army: 28th and 33rd Armies; 31st, 33rd, 49th, 53rd Divisions",
+    "7th Area Army: 16th, 25th and 29th Armies; 46th Division",
+    "14th Area Army: 35th and 41st Armies; divisions on Luzon",
+    "18th Area Army: 15th Army; 15th and 22nd Divisions",
+    "2nd Army: 5th, 32nd, 35th, 36th Divisions",
+    "18th Army: 20th, 41st, 51st Divisions",
+    "37th Army (Borneo)",
+    "38th Army (Indochina): 2nd, 21st, 37th, 55th Divisions",
+    "14th Division and two mixed brigades (Palau area)",
+    "3rd Air Army"
+   ]
+  }
+ ],
+ "strengthNote": "The English article gives about 1,000,000 personnel, without a source or date.",
+ "sources": [
+  "ja:南方軍 (日本軍)",
+  "en:Southern Expeditionary Army Group",
+  "ja:フィリピンの戦い (1941年-1942年)",
+  "ja:ビルマの戦い",
+  "en:Operation U-Go",
+  "ja:第14方面軍 (日本軍)",
+  "bk:hayashi-kogun:128-129",
+  "bk:hayashi-kogun:129",
+  "bk:hayashi-kogun:184",
+  "bk:hayashi-kogun:237",
+  "bk:dunnigan-encyc:327"
+ ],
+ "uncertain": [
+  "Theatre is set to MAL because its headquarters sat longest in Singapore; its area covered BUR, MAL, DEI, IDC, PHI and, late in the war, NGS.",
+  "The date of the first move from Saigon to Singapore is not given; the Japanese page only says it followed the opening offensive.",
+  "The English article lists Saigon as the garrison throughout and does not mention Manila or Dalat.",
+  "The Japanese page puts the arrival of the imperial envoy on 17 August 1945; this may be the date of the order rather than of the flight.",
+  "Where the headquarters sat after November 1944: Kogun says it left Manila for Saigon [[bk:hayashi-kogun:129]] and that Terauchi formally surrendered his command at Saigon in November 1945 [[bk:hayashi-kogun:237]]; the Dalat site comes from the Japanese page. Dunnigan places the Burma Area Army outside Southern Army 'at times' [[bk:dunnigan-encyc:327]].",
+  "Kogun's war diary has the 14th Army put back in Southern Army's order of battle on 17 March 1944 [[bk:hayashi-kogun:128]] and 7th Area Army on 17 March [[bk:hayashi-kogun:129]], where the story line above uses 27 March."
+ ]
+}

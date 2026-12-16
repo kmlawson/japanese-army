@@ -1,0 +1,129 @@
+{
+ "id": "d109",
+ "name": "109th Division (first)",
+ "ja": "第109師団",
+ "callsign": null,
+ "kind": "division",
+ "cohort": "wartime37",
+ "home": "Kanazawa",
+ "raised": "1937-08-24",
+ "ended": "1939-12-24",
+ "fate": "demobilised",
+ "fateNote": "Disbanded at Kanazawa, December 1939",
+ "tag": "Two years in Shanxi; number reused for Iwo Jima",
+ "stays": [
+  {
+   "from": "1937-08-24",
+   "th": "JPN",
+   "army": "district",
+   "place": "Kanazawa",
+   "note": "Raised by the 9th Division’s depot."
+  },
+  {
+   "from": "1937-09-18",
+   "th": "NCH",
+   "army": "a2",
+   "place": "Tianjin → southern Hebei",
+   "note": "Listed directly under North China Area Army on 31 August [[bk:senshi-086:290-291]]; on 11 September it was attached to 2nd Army and its headquarters reached Tianjin on 18 September [[bk:senshi-086:332-333]]. With the 16th Division it crossed the Fuyang River on 5 October, took Xinji on 10 October and Nanhe on 17 October [[bk:senshi-086:366-367]]. In the Shandong campaign its 118th (Honkawa) Brigade stayed with 2nd Army, cleared the north bank of the Yellow River from 9 November and was ordered back to the division on 8 January 1938; it left for Shanxi on 25 January [[bk:senshi-086:438-439;bk:senshi-086:442-443]]."
+  },
+  {
+   "from": "1937-10-27",
+   "th": "NCH",
+   "army": "a1",
+   "place": "Niangziguan → Taiyuan",
+   "note": "Attached to 1st Army on 27 October (its Xiyang detachment, the 31st Brigade less one battalion with mountain guns, had been put under 1st Army on 21 October and entered Xiyang on 3 November). The main body reached Yuanshi on 29 October, left on 4 November, reached Shouyang on 9 November and Yuci on 16 November. Peattie puts the division directly under North China Area Army headquarters, still on its way from Japan at the end of August [[bk:peattie-battle:161]], which fits the 31 August listing. The atlas map of the Taiyuan battle shows the 109th Division's main body on the Zhengtai railway east of Shouyang and Pingding in October-November 1937 [[bk:zh-atlas:079]] [[bk:senshi-086:368-369;bk:senshi-086:370-371;bk:senshi-086:372-373]]."
+  },
+  {
+   "from": "1938-02-12",
+   "th": "NCH",
+   "army": "a1",
+   "place": "Shanxi",
+   "note": "In January the division lay north of Taiyuan on the Tongpu railway. It began the advance on 12 February from Taiyuan and Qingyuan, took Fenyang about 17 February and Lishi on 24 February, reaching the Yellow River on 7 March, then security duty across the province; on 10 March it was told to guard the Taiyuan plain and the Lishi area [[bk:senshi-086:488-489;bk:senshi-086:492-493]]. The atlas map of the February-April 1938 north-west Shanxi operations has the 109th advancing from Fenyang to Lishi towards the Yellow River, with 1st Army headquarters at Taiyuan [[bk:zh-atlas:067]]; in April its headquarters is at Taiyuan, with two battalions at Yuci and a regiment at Taigu [[bk:zh-atlas:069]]. Anami took command in November 1938 [[bk:hayashi-kogun:221]]."
+  },
+  {
+   "from": "1939-11",
+   "th": "JPN",
+   "army": "district",
+   "place": "Kanazawa",
+   "note": "Returned for demobilisation."
+  }
+ ],
+ "regiments": [
+  "69th Infantry (Toyama)",
+  "107th Infantry (Kanazawa)",
+  "119th Infantry (Tsuruga)",
+  "136th Infantry (Sabae)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Yamaoka Shigeatsu",
+   "ja": "山岡重厚",
+   "from": "1937-08-26"
+  },
+  {
+   "name": "Anami Korechika",
+   "ja": "阿南惟幾",
+   "from": "1938-11-09"
+  },
+  {
+   "name": "Sakai Koji",
+   "ja": "酒井鎬次",
+   "from": "1939-09-12"
+  }
+ ],
+ "strengthNote": "944 killed, 2,363 wounded and 289 dead of illness; 50,600 cases of sickness were recorded.",
+ "summary": "A reserve division from the Hokuriku coast that fought in the Taiyuan campaign and then garrisoned Shanxi against Nationalist and Communist forces. Anami, later the last war minister of the empire, commanded it in 1938-39.",
+ "story": [
+  {
+   "date": "1937-10-27",
+   "title": "Niangziguan",
+   "text": "Its arrival allowed a two-pronged attack on the pass that had held up the 20th Division."
+  },
+  {
+   "date": "1937-11",
+   "title": "Taiyuan",
+   "text": "The division reached the city from the east as other forces attacked from the north. It reported only 93 casualties."
+  },
+  {
+   "date": "1938-11-04",
+   "title": "Ambush at Wutai",
+   "text": "The Eighth Route Army attacked one of its battalions in the mountains. The division reported about 200 killed and wounded."
+  },
+  {
+   "date": "1939-11",
+   "title": "Home",
+   "text": "It left China in November and was disbanded on Christmas Eve."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:109th Division (Imperial Japanese Army)",
+  "ja:第109師団 (日本軍)",
+  "en:Battle of Taiyuan",
+  "en:Battle of Wuhan",
+  "ja:北支那方面軍",
+  "bk:peattie-battle:161",
+  "bk:ness-1:88",
+  "bk:zh-atlas:067",
+  "bk:zh-atlas:069",
+  "bk:zh-atlas:079",
+  "bk:hayashi-kogun:221",
+  "bk:senshi-086:290-291",
+  "bk:senshi-086:332-333",
+  "bk:senshi-086:366-367",
+  "bk:senshi-086:370-371",
+  "bk:senshi-086:438-439",
+  "bk:senshi-086:492-493"
+ ],
+ "uncertain": [
+  "JA says it was first under the North China Area Army and last under 1st Army; the date of the change is not given and February 1938 is a placeholder tied to the Linfen operation.",
+  "The Iwo Jima 109th Division, raised in May 1944, is a separate unit.",
+  "Peattie confirms the North China Area Army as its first higher command [[bk:peattie-battle:161]]; the change to 1st Army remains undated.",
+  "Ness says the 109th was demobilised in September 1939 [[bk:ness-1:88]]; the unit file keeps JA's November departure and 24 December abolition.",
+  "The February 1938 stay is tied to the Linfen operation, but the Chinese atlas shows the 109th that spring in the Fenyang-Lishi drive and around Taiyuan, not at Linfen [[bk:zh-atlas:067; bk:zh-atlas:069]]. It confirms 1st Army as the higher command on the map of February-April 1938 [[bk:zh-atlas:067]]. The Linfen link is therefore weaker than the stay text says, but no source gives a better date for the move from the North China Area Army to 1st Army.",
+  "Hayashi's biographical digest gives Anami as commander of the 109th Division in China from November 1938 [[bk:hayashi-kogun:221]], agreeing with the commander list.",
+  "Higher command: the official history lists the division under the Area Army on 31 August, under 2nd Army from 11 September and under 1st Army from 27 October [[bk:senshi-086:290-291;bk:senshi-086:332-333;bk:senshi-086:370-371]]. The earlier version of this page showed it under the Area Army throughout October; Peattie's Area Army listing is correct only for the end of August.",
+  "The Niangziguan attack: the earlier version of this page had the division's arrival on 27 October allowing a two-pronged attack; the official history says only a detachment (31st Brigade) had joined the 20th Division by 21 October and the main body reached Yuanshi on 29 October [[bk:senshi-086:368-369;bk:senshi-086:370-371]]."
+ ]
+}

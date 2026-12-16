@@ -1,0 +1,2620 @@
+{
+ "group": "1944-45",
+ "units": [
+  {
+   "id": "c-ag28",
+   "name": "28th Army Group",
+   "zh": "第二十八集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-04-17",
+     "to": "1944-05-25",
+     "place": "Central Henan, Beijing-Hankou railway (First War Area)",
+     "ll": [
+      113.4,
+      34.2
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a12"
+     ],
+     "ev": "ichigo1",
+     "note": "Named only for its losses: Tang Enbo reported the 28th and 31st Army Groups together lost 58,036 killed, wounded or missing in the Henan fighting; no sector is given.",
+     "src": [
+      "en:Operation Ichi-Go"
+     ]
+    }
+   ],
+   "note": "First War Area army group on the Beijing-Hankou line in Henan.",
+   "src": [
+    "en:Operation Ichi-Go"
+   ]
+  },
+  {
+   "id": "c-ag31",
+   "name": "31st Army Group",
+   "zh": "第三十一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-04-17",
+     "to": "1944-05-25",
+     "place": "Central Henan, Beijing-Hankou railway (First War Area)",
+     "ll": [
+      113.4,
+      34.2
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a12"
+     ],
+     "ev": "ichigo1",
+     "note": "Named only for its losses: Tang Enbo reported the 28th and 31st Army Groups together lost 58,036 killed, wounded or missing in the Henan fighting; no sector is given.",
+     "src": [
+      "en:Operation Ichi-Go"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Operation Ichi-Go"
+   ]
+  },
+  {
+   "id": "c-d23",
+   "name": "23rd Division",
+   "zh": "第二十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-04-20",
+     "to": "1944-04-25",
+     "place": "Mixian (Xinmi), Henan",
+     "ll": [
+      113.4,
+      34.5
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "d37",
+      "a12"
+     ],
+     "ev": "ichigo1",
+     "note": "Japanese account: the 23rd Division defending Mixian was destroyed when the 225th Regiment of the 37th Division took the town in the pursuit after Zhengzhou. Dates inferred from the 20 April opening of the 12th Army's attack.",
+     "src": [
+      "ja:大陸打通作戦"
+     ]
+    }
+   ],
+   "note": "Division of the 85th Army defending the Beijing-Hankou line.",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "id": "c-a12",
+   "name": "12th Army",
+   "zh": "第十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-04-30",
+     "to": "1944-05-07",
+     "place": "Relief of Xuchang, central Henan",
+     "ll": [
+      113.8,
+      34.0
+     ],
+     "q": "disputed",
+     "r": 80,
+     "vs": [
+      "a12",
+      "d37"
+     ],
+     "ev": "ichigo1",
+     "note": "ja:大陸打通作戦 says the relief force of '12th Army (Tang Enbo)' and 29th Army was caught and the 12th was destroyed by 7 May; zh:抗日战争第一战区 says the 12th, 13th and 29th Armies lost contact but restored it by about 20 May and were not wiped out. ja may mean Tang Enbo's army group.",
+     "src": [
+      "ja:大陸打通作戦",
+      "zh:抗日战争第一战区"
+     ]
+    }
+   ],
+   "note": "Army under Tang Enbo's First War Area command (Henan, 1944).",
+   "src": [
+    "ja:大陸打通作戦",
+    "zh:抗日战争第一战区"
+   ]
+  },
+  {
+   "id": "c-a29",
+   "name": "29th Army",
+   "zh": "第二十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-04-26",
+     "to": "1944-04-29",
+     "place": "Mi County, Henan",
+     "ll": [
+      113.4,
+      34.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "ichigo1",
+     "note": "With the 13th Corps it counterattacked Mi County on Tang Enbo's orders after 26 April.",
+     "src": [
+      "bk:hsu-chang:419"
+     ]
+    },
+    {
+     "from": "1944-04-30",
+     "to": "1944-05-07",
+     "place": "Relief of Xuchang, central Henan",
+     "ll": [
+      113.8,
+      34.0
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "a12"
+     ],
+     "ev": "ichigo1",
+     "note": "Japanese account: the relief force of 12th Army and 29th Army was intercepted by the Japanese 12th Army; zh:抗日战争第一战区 has the 29th restoring contact with Tang by about 20 May.",
+     "src": [
+      "ja:大陸打通作戦",
+      "zh:抗日战争第一战区"
+     ]
+    },
+    {
+     "from": "1944-11-01",
+     "to": "1944-11-24",
+     "place": "Guizhou-Guangxi-Hunan Border Area, northern Guangxi",
+     "ll": [
+      109.5,
+      25.5
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Its 91st Division is listed among units under Zhang Fakui's command in the Guilin-Liuzhou casualty note (as '29th Corps of the Guizhou-Guangxi-Hunan Border Area'); no sector given.",
+     "src": [
+      "en:Battle of Guilin–Liuzhou"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:大陸打通作戦",
+    "zh:抗日战争第一战区",
+    "en:Battle of Guilin–Liuzhou"
+   ]
+  },
+  {
+   "id": "c-a55",
+   "name": "55th Army",
+   "zh": "第五十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-05-12",
+     "to": "1944-05-25",
+     "place": "Lushan - Xiangcheng, southern Henan",
+     "ll": [
+      113.0,
+      33.7
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "ichigo1",
+     "note": "Li Zongren sent the 55th Army from the Fifth War Area to support the western Henan counter-attack; the Lushan-Xiangcheng direction was Chen Cheng's proposal, so the place is a guess.",
+     "src": [
+      "zh:抗日战争第一战区"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:抗日战争第一战区"
+   ]
+  },
+  {
+   "id": "c-ag24",
+   "name": "24th Army Group",
+   "zh": "第二十四集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-05-27",
+     "to": "1944-08-08",
+     "place": "Changsha - Hengyang, Hunan",
+     "ll": [
+      112.8,
+      27.6
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "Its 73rd, 74th and 100th Armies suffered 17,622 casualties in the whole Changsha-Hengyang campaign; no sector given.",
+     "src": [
+      "en:Battle of Hengyang"
+     ]
+    }
+   ],
+   "note": "Army group of Ninth War Area (73rd, 74th, 100th Armies in the sources).",
+   "src": [
+    "en:Battle of Hengyang"
+   ]
+  },
+  {
+   "id": "c-a73",
+   "name": "73rd Army",
+   "zh": "第七十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag24",
+   "rows": [
+    {
+     "from": "1944-05-27",
+     "to": "1944-06-12",
+     "place": "Yuanjiang - Yiyang, west of Dongting Lake, Hunan",
+     "ll": [
+      112.35,
+      28.6
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d40"
+     ],
+     "ev": "ichigo2",
+     "note": "The atlas campaign map shows the 73rd Army assembled on the Yuanjiang-Yiyang line with a blocking position at Yiyang against the Japanese advance dated 12 Jun 1944 (40th Division and 17th Brigade symbol at Yuanjiang) [[bk:zh-atlas:239]]. The earlier reading was only 'Changsha - Hengyang' with a 120 km radius [[en:Battle of Hengyang]]. The atlas map labels the 73rd Army at Yuanjiang and Yiyang (Japanese at Yiyang 12 June). The atlas dates the Changsha-Hengyang battle 27 May-8 Aug 1944 and prints no unit-level dates, so each window is bounded by the Japanese dates printed beside it [[bk:zh-atlas:239]].",
+     "src": [
+      "en:Battle of Hengyang",
+      "bk:zh-atlas:239"
+     ]
+    },
+    {
+     "from": "1944-06-13",
+     "to": "1944-08-08",
+     "place": "Changsha - Hengyang, Hunan",
+     "ll": [
+      112.8,
+      27.6
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "Named among the units whose losses are counted for the whole campaign; no sector given. Window starts 13 Jun after the Yiyang row split off.",
+     "src": [
+      "en:Battle of Hengyang"
+     ]
+    },
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-07",
+     "place": "West Hunan (4th Front Army)",
+     "ll": [
+      110.2,
+      27.0
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed in the 4th Front Army order of battle (15th, 77th, 193rd Divisions); no sector is given.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Army of the 24th Army Group.",
+   "src": [
+    "en:Battle of Hengyang",
+    "en:Battle of West Hunan",
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-a100",
+   "name": "100th Army",
+   "zh": "第一百軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag24",
+   "rows": [
+    {
+     "from": "1944-05-27",
+     "to": "1944-08-08",
+     "place": "Changsha - Hengyang, Hunan",
+     "ll": [
+      112.8,
+      27.6
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "Named among the units whose losses are counted for the whole campaign; no sector given.",
+     "src": [
+      "en:Battle of Hengyang"
+     ]
+    },
+    {
+     "from": "1944-09-01",
+     "to": "1944-11-24",
+     "place": "Guangxi (Fourth War Area)",
+     "ll": [
+      110.0,
+      25.0
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Named among units under Zhang Fakui's command in the casualty note of the Guilin-Liuzhou article; no sector given.",
+     "src": [
+      "en:Battle of Guilin–Liuzhou"
+     ]
+    },
+    {
+     "from": "1945-04-25",
+     "to": "1945-06-07",
+     "place": "North of the Japanese advance, west Hunan",
+     "ll": [
+      110.4,
+      27.6
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "The 100th (with the 18th) Army moved into the Japanese rear in the counter-offensive; 19th and 63rd Divisions.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Army of the 24th Army Group.",
+   "src": [
+    "en:Battle of Hengyang",
+    "en:Battle of West Hunan",
+    "en:Battle of Guilin–Liuzhou"
+   ]
+  },
+  {
+   "id": "c-a74",
+   "name": "74th Army",
+   "zh": "第七十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-05-27",
+     "to": "1944-08-08",
+     "place": "Changde, Hunan",
+     "ll": [
+      111.7,
+      29.0
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "ichigo2",
+     "note": "Chinese review: the main force of the 74th Army stayed at Changde for a long time instead of reaching the Hengyang battlefield.",
+     "src": [
+      "en:Battle of Hengyang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Hengyang"
+   ]
+  },
+  {
+   "id": "c-a46",
+   "name": "46th Army",
+   "zh": "第四十六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-06-14",
+     "to": "1944-08-08",
+     "place": "Hengshan, north of Hengyang",
+     "ll": [
+      112.9,
+      27.2
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "A battalion of about 700 men was sent to Hengshan on 14 June under Fang Xianjue's command; the rest of the army arrived from Guangxi only at the end of the battle (369 killed, 619 wounded).",
+     "src": [
+      "en:Battle of Hengyang"
+     ]
+    },
+    {
+     "from": "1944-11-01",
+     "to": "1944-11-24",
+     "place": "Yishan, Guangxi",
+     "ll": [
+      108.7,
+      24.5
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d13"
+     ],
+     "ev": "ichigo3",
+     "note": "Zh page: the 46th Army (Li Xingshu) held Yishan in the Guilin-Liuzhou campaign; dates inferred from the battle.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Hengyang",
+    "zh:抗日战争第四战区"
+   ]
+  },
+  {
+   "id": "c-d3",
+   "name": "3rd Division",
+   "zh": "第三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a10",
+   "rows": [
+    {
+     "from": "1944-06-01",
+     "to": "1944-08-08",
+     "place": "Hengyang, Hunan",
+     "ll": [
+      112.6,
+      26.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d68",
+      "d116"
+     ],
+     "ev": "ichigo2",
+     "note": "Full-strength division of the 10th Army; its 8th Regiment fought at North Wugui Hill on 4-6 August; the divisional commander Zhou Qingxiang broke out of captivity in October.",
+     "src": [
+      "en:Battle of Hengyang",
+      "ja:衡陽の戦い"
+     ]
+    }
+   ],
+   "note": "Division of the 10th Army at Hengyang.",
+   "src": [
+    "en:Battle of Hengyang"
+   ]
+  },
+  {
+   "id": "c-d10r",
+   "name": "10th Reserve Division",
+   "zh": "預備第十師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a10",
+   "rows": [
+    {
+     "from": "1944-06-01",
+     "to": "1944-08-08",
+     "place": "Hengyang, Hunan",
+     "ll": [
+      112.6,
+      26.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d68",
+      "d116"
+     ],
+     "ev": "ichigo2",
+     "note": "Held the southern hills (Zhangjia, Wugui, Fengshu); badly worn by mid July, it fell back to the second line on 16 July.",
+     "src": [
+      "en:Battle of Hengyang"
+     ]
+    }
+   ],
+   "note": "Division of the 10th Army at Hengyang (Zhangjia Mountain).",
+   "src": [
+    "en:Battle of Hengyang"
+   ]
+  },
+  {
+   "id": "c-d190",
+   "name": "190th Division",
+   "zh": "第一九〇師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a10",
+   "rows": [
+    {
+     "from": "1944-06-01",
+     "to": "1944-08-08",
+     "place": "Hengyang, Hunan (east of the Xiang)",
+     "ll": [
+      112.6,
+      26.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d68",
+      "d58"
+     ],
+     "ev": "ichigo2",
+     "note": "Understrength, with one regiment complete; its battalion fired the first shots on 23 June.",
+     "src": [
+      "en:Battle of Hengyang"
+     ]
+    }
+   ],
+   "note": "Division of the 10th Army, east of the Xiang at Hengyang.",
+   "src": [
+    "en:Battle of Hengyang"
+   ]
+  },
+  {
+   "id": "c-d54",
+   "name": "54th Division",
+   "zh": "第五十四師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a10",
+   "rows": [
+    {
+     "from": "1944-06-01",
+     "to": "1944-08-08",
+     "place": "Hengyang airfield, Hunan",
+     "ll": [
+      112.6,
+      26.9
+     ],
+     "q": "disputed",
+     "r": 5,
+     "vs": [
+      "d68"
+     ],
+     "ev": "ichigo2",
+     "note": "The article says the 10th Army's four divisions included an understrength 54th defending the airfield, but also that only one regiment of the 54th happened to be stationed at Hengyang and was put under Fang; two of three battalions fled on 25 June.",
+     "src": [
+      "en:Battle of Hengyang"
+     ]
+    }
+   ],
+   "note": "Division whose elements were at Hengyang airfield.",
+   "src": [
+    "en:Battle of Hengyang"
+   ]
+  },
+  {
+   "id": "c-d151",
+   "name": "151st Division",
+   "zh": "第一五一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a62",
+   "rows": [
+    {
+     "from": "1944-07-13",
+     "to": "1944-07-21",
+     "place": "Baihepu, southwest of Hengyang",
+     "ll": [
+      112.5,
+      26.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "Took Baihepu (about 20 miles from Hengyang) on 13 July and, with the 157th Division, fought towards Hengyang West Station before being driven back to Mt. Yumu on 21 July.",
+     "src": [
+      "en:Battle of Hengyang"
+     ]
+    }
+   ],
+   "note": "Division of the 62nd Army.",
+   "src": [
+    "en:Battle of Hengyang"
+   ]
+  },
+  {
+   "id": "c-d157",
+   "name": "157th Division",
+   "zh": "第一五七師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a62",
+   "rows": [
+    {
+     "from": "1944-07-17",
+     "to": "1944-07-21",
+     "place": "Hengyang West Station approach",
+     "ll": [
+      112.5,
+      26.85
+     ],
+     "q": "approx",
+     "r": 10,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "With the 151st Division it fought towards Hengyang West Station; its 471st Regiment commander was killed on 21 July. Date from the sequence in the article.",
+     "src": [
+      "en:Battle of Hengyang"
+     ]
+    }
+   ],
+   "note": "Division of the 62nd Army.",
+   "src": [
+    "en:Battle of Hengyang"
+   ]
+  },
+  {
+   "id": "c-d194",
+   "name": "194th Division",
+   "zh": "第一九四師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a79",
+   "rows": [
+    {
+     "from": "1944-07-14",
+     "to": "1944-07-21",
+     "place": "Xinqiao, west of Hengyang",
+     "ll": [
+      112.3,
+      26.9
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "Fought its way to Xinqiao (ten miles from Hengyang) on 14 July; the 79th Army stopped advancing after counter-attacks on 21 July.",
+     "src": [
+      "en:Battle of Hengyang"
+     ]
+    }
+   ],
+   "note": "Division of the 79th Army.",
+   "src": [
+    "en:Battle of Hengyang"
+   ]
+  },
+  {
+   "id": "c-ag16",
+   "name": "16th Army Group (Guangxi)",
+   "zh": "第十六集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-09-01",
+     "to": "1944-11-10",
+     "place": "Yongfu / Guilin, Guangxi",
+     "ll": [
+      110.0,
+      25.0
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a11",
+      "d58"
+     ],
+     "ev": "ichigo3",
+     "note": "Zh page: HQ at Yongfu, with deputy commander Wei Yunsong as Guilin garrison commander; the 31st Army was wiped out at Guilin.",
+     "src": [
+      "zh:抗日战争第四战区",
+      "en:Battle of Guilin–Liuzhou"
+     ]
+    }
+   ],
+   "note": "Guangxi army group (31st, 46th, 93rd Armies) under Xia Wei.",
+   "src": [
+    "zh:抗日战争第四战区",
+    "en:Battle of Guilin–Liuzhou"
+   ]
+  },
+  {
+   "id": "c-d131",
+   "name": "131st Division",
+   "zh": "第一三一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a31",
+   "rows": [
+    {
+     "from": "1944-11-01",
+     "to": "1944-11-10",
+     "place": "Guilin, Guangxi",
+     "ll": [
+      110.3,
+      25.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d58",
+      "d3"
+     ],
+     "ev": "ichigo3",
+     "note": "Division commander Kan Weiyong refused to retreat, held out in Guilin and was killed; the city fell on 10 November.",
+     "src": [
+      "ja:大陸打通作戦",
+      "en:Battle of Guilin–Liuzhou"
+     ]
+    }
+   ],
+   "note": "Guangxi division of the 31st Army at Guilin.",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Battle of Guilin–Liuzhou"
+   ]
+  },
+  {
+   "id": "c-d135",
+   "name": "135th Division",
+   "zh": "第一三五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a31",
+   "rows": [
+    {
+     "from": "1944-11-01",
+     "to": "1944-11-10",
+     "place": "Guilin, Guangxi",
+     "ll": [
+      110.3,
+      25.3
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d58"
+     ],
+     "ev": "ichigo3",
+     "note": "Listed with the 131st under the 31st Army, which was wiped out defending Guilin; the division's own fate is not stated.",
+     "src": [
+      "zh:抗日战争第四战区",
+      "en:Battle of Guilin–Liuzhou"
+     ]
+    }
+   ],
+   "note": "Division of the 31st Army (Guangxi).",
+   "src": [
+    "zh:抗日战争第四战区"
+   ]
+  },
+  {
+   "id": "c-d188",
+   "name": "188th Division",
+   "zh": "第一八八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a46",
+   "rows": [
+    {
+     "from": "1944-11-01",
+     "to": "1944-11-24",
+     "place": "Yishan, Guangxi",
+     "ll": [
+      108.7,
+      24.5
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d13"
+     ],
+     "ev": "ichigo3",
+     "note": "Listed with the 46th Army, which held Yishan.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    }
+   ],
+   "note": "Division of the 46th Army.",
+   "src": [
+    "zh:抗日战争第四战区"
+   ]
+  },
+  {
+   "id": "c-a93",
+   "name": "93rd Army",
+   "zh": "第九十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag16",
+   "rows": [
+    {
+     "from": "1944-09-01",
+     "to": "1944-12-10",
+     "place": "Guangxi (Fourth War Area)",
+     "ll": [
+      109.8,
+      24.9
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Listed in the 16th Army Group; no sector or dates given.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    }
+   ],
+   "note": "Guangxi army of the 16th Army Group.",
+   "src": [
+    "zh:抗日战争第四战区"
+   ]
+  },
+  {
+   "id": "c-ag27",
+   "name": "27th Army Group",
+   "zh": "第二十七集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-09-01",
+     "to": "1944-11-10",
+     "place": "Pingle, eastern Guangxi",
+     "ll": [
+      110.6,
+      24.6
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Zh page: retreated from the Changsha-Hengyang battle to Pingle with under 30,000 men (20th, 26th, 37th, 79th Armies). Dates inferred.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:抗日战争第四战区",
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-a20-44",
+   "name": "20th Army (1944)",
+   "zh": "第二十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag27",
+   "rows": [
+    {
+     "from": "1944-09-01",
+     "to": "1944-11-10",
+     "place": "Pingle, eastern Guangxi",
+     "ll": [
+      110.6,
+      24.6
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Listed with the 27th Army Group's retreat to Pingle; no sector given.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    }
+   ],
+   "note": "Army of the 27th Army Group (Yang Hanyu); unrelated to the 1938 '20th Army Corps' (c-a20).",
+   "src": [
+    "zh:抗日战争第四战区"
+   ]
+  },
+  {
+   "id": "c-a26",
+   "name": "26th Army",
+   "zh": "第二十六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-06-24",
+     "to": "1944-07-06",
+     "place": "Chaling - Youxian, eastern Hunan",
+     "ll": [
+      113.5,
+      26.95
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "Grouped with the 20th, 37th and 44th Armies; see the 20th Army row. Window and position read from the Changsha-Hengyang campaign map, whose Chinese symbols are undated [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    },
+    {
+     "from": "1944-09-01",
+     "to": "1944-11-10",
+     "place": "Liuzhou, Guangxi",
+     "ll": [
+      109.4,
+      24.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Zh page: Ding Zhipan's 26th Army 'stationed at Liuzhou' as part of the 27th Army Group; dates inferred.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    },
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-07",
+     "place": "West Hunan (27th Army Group)",
+     "ll": [
+      110.2,
+      27.0
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed under the 27th Army Group (4th and 41st Divisions); no sector given.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:抗日战争第四战区",
+    "en:Battle of West Hunan",
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-a37",
+   "name": "37th Army",
+   "zh": "第三十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-05-27",
+     "to": "1944-06-18",
+     "place": "East of Xiangyin, between Xiangjiang and Pingjiang, Hunan",
+     "ll": [
+      113.0,
+      28.55
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "37th Army assembly area (oval) north-east of Changsha. Window and position read from the Changsha-Hengyang campaign map, whose Chinese symbols are undated [[bk:zh-atlas:239]]. The atlas map labels the 37th Army in an assembly area at Sanzhaqiao between Xiangyin and Changsha. The atlas dates the Changsha-Hengyang battle 27 May-8 Aug 1944 and prints no unit-level dates, so each window is bounded by the Japanese dates printed beside it [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    },
+    {
+     "from": "1944-06-24",
+     "to": "1944-07-06",
+     "place": "Chaling - Youxian, eastern Hunan",
+     "ll": [
+      113.5,
+      26.95
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "Grouped with the 20th, 26th and 44th Armies; see the 20th Army row. Window and position read from the Changsha-Hengyang campaign map, whose Chinese symbols are undated [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    },
+    {
+     "from": "1944-09-01",
+     "to": "1944-11-10",
+     "place": "Guangxi (attached to the 35th Army Group)",
+     "ll": [
+      109.4,
+      24.3
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Zh page: attached to Deng Longguang's group; no sector or dates given.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:抗日战争第四战区",
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-a79",
+   "name": "79th Army",
+   "zh": "第七十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-06-23",
+     "to": "1944-07-13",
+     "place": "Yongfeng - Yanlingqiao, northwest of Hengyang, Hunan",
+     "ll": [
+      112.3,
+      27.3
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "79th Army blocking positions at Yongfeng (Japanese arrival at Xiangxiang 23 Jun); it reached Xinqiao west of Hengyang on 14 Jul (see the next row in the Hengyang file). Window and position read from the Changsha-Hengyang campaign map, whose Chinese symbols are undated [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    },
+    {
+     "from": "1944-09-01",
+     "to": "1944-11-10",
+     "place": "Pingle, eastern Guangxi",
+     "ll": [
+      110.6,
+      24.6
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Zh page lists it in the 27th Army Group retreating to Pingle; no sector given.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:抗日战争第四战区",
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-ag35",
+   "name": "35th Army Group",
+   "zh": "第三十五集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-09-01",
+     "to": "1944-12-01",
+     "place": "Liuzhou, then retreat southwest to Tiandong",
+     "ll": [
+      109.4,
+      24.3
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "a11",
+      "a23"
+     ],
+     "ev": "ichigo3",
+     "note": "Zh page: after Liuzhou it retreated via Xincheng and Du'an to the Tiandong region by 1 December.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    }
+   ],
+   "note": "Guangdong army group (62nd, 64th Armies) under Deng Longguang.",
+   "src": [
+    "zh:抗日战争第四战区"
+   ]
+  },
+  {
+   "id": "c-a62",
+   "name": "62nd Army",
+   "zh": "第六十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag35",
+   "rows": [
+    {
+     "from": "1944-09-01",
+     "to": "1944-11-10",
+     "place": "Guilin then Liuzhou, Guangxi",
+     "ll": [
+      109.9,
+      24.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Zh page: refitted at Guilin to about 7,000 men, then ordered to hold Liuzhou.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    },
+    {
+     "from": "1944-11-11",
+     "to": "1944-12-01",
+     "place": "Retreat Xincheng - Du'an - Tiandong, Guangxi",
+     "ll": [
+      108.0,
+      23.9
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Ambushed east of Xincheng (a whole regiment lost) and retreated to the Tiandong area by 1 December.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:抗日战争第四战区"
+   ]
+  },
+  {
+   "id": "c-a64",
+   "name": "64th Army",
+   "zh": "第六十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag35",
+   "rows": [
+    {
+     "from": "1944-11-01",
+     "to": "1944-12-01",
+     "place": "Guixian - Guiping, Guangxi",
+     "ll": [
+      109.8,
+      23.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a23"
+     ],
+     "ev": "ichigo3",
+     "note": "Ordered to hold the Guixian-Guiping area against the Japanese 23rd Independent Mixed Brigade, then joined the 62nd at Datang and retreated to Guoyuan area (by 1 December). Dates inferred.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "zh:抗日战争第四战区"
+   ]
+  },
+  {
+   "id": "c-a97",
+   "name": "97th Army",
+   "zh": "第九十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-11-01",
+     "to": "1944-11-24",
+     "place": "Guizhou-Guangxi border, north Guangxi",
+     "ll": [
+      109.5,
+      25.5
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Named among units under Zhang Fakui's command in the Guilin-Liuzhou casualty note; no sector given.",
+     "src": [
+      "en:Battle of Guilin–Liuzhou"
+     ]
+    }
+   ],
+   "note": "Army of the Guizhou-Guangxi-Hunan Border Area command.",
+   "src": [
+    "en:Battle of Guilin–Liuzhou"
+   ]
+  },
+  {
+   "id": "c-a98",
+   "name": "98th Army",
+   "zh": "第九十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-11-01",
+     "to": "1944-11-24",
+     "place": "Guizhou-Guangxi border, north Guangxi",
+     "ll": [
+      109.5,
+      25.5
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Named among units under Zhang Fakui's command in the Guilin-Liuzhou casualty note (Border Area); no sector given.",
+     "src": [
+      "en:Battle of Guilin–Liuzhou"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Guilin–Liuzhou"
+   ]
+  },
+  {
+   "id": "c-d91",
+   "name": "91st Division",
+   "zh": "第九十一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a29",
+   "rows": [
+    {
+     "from": "1944-11-01",
+     "to": "1944-11-24",
+     "place": "Guizhou-Guangxi border, north Guangxi",
+     "ll": [
+      109.5,
+      25.5
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Casualties (365 killed, 350 wounded) counted separately in the Guilin-Liuzhou article; no sector given.",
+     "src": [
+      "en:Battle of Guilin–Liuzhou"
+     ]
+    }
+   ],
+   "note": "Division of the 29th Army.",
+   "src": [
+    "en:Battle of Guilin–Liuzhou"
+   ]
+  },
+  {
+   "id": "c-a68",
+   "name": "68th Army",
+   "zh": "第六十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-04-05",
+     "to": "1945-05-10",
+     "place": "North of Xixia, western Henan",
+     "ll": [
+      111.5,
+      33.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d110"
+     ],
+     "ev": "laohekou",
+     "note": "With the 85th and 89th Armies attacked the Japanese 110th Division on 5 April about 110 km north of Xixia. Zh lists the 68th under the 2nd Army Group (Liu Ruming), en under the 31st Army Group.",
+     "src": [
+      "en:Battle of West Henan–North Hubei",
+      "zh:第五戰區"
+     ]
+    }
+   ],
+   "note": "Army (143rd Division) of the Fifth War Area.",
+   "src": [
+    "en:Battle of West Henan–North Hubei",
+    "zh:第五戰區"
+   ]
+  },
+  {
+   "id": "c-a85",
+   "name": "85th Army",
+   "zh": "第八十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-04-05",
+     "to": "1945-05-10",
+     "place": "North of Xixia, western Henan",
+     "ll": [
+      111.5,
+      33.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d110"
+     ],
+     "ev": "laohekou",
+     "note": "With the 68th and 89th Armies attacked the Japanese 110th Division on 5 April about 110 km north of Xixia.",
+     "src": [
+      "en:Battle of West Henan–North Hubei"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of West Henan–North Hubei"
+   ]
+  },
+  {
+   "id": "c-a89",
+   "name": "89th Army",
+   "zh": "第八十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-04-05",
+     "to": "1945-05-10",
+     "place": "North of Xixia, western Henan",
+     "ll": [
+      111.5,
+      33.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d110"
+     ],
+     "ev": "laohekou",
+     "note": "With the 68th and 85th Armies attacked the Japanese 110th Division on 5 April about 110 km north of Xixia.",
+     "src": [
+      "en:Battle of West Henan–North Hubei",
+      "zh:第五戰區"
+     ]
+    }
+   ],
+   "note": "Army of the Fifth War Area.",
+   "src": [
+    "en:Battle of West Henan–North Hubei",
+    "zh:第五戰區"
+   ]
+  },
+  {
+   "id": "c-d143",
+   "name": "143rd Division",
+   "zh": "第一四三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a68",
+   "rows": [
+    {
+     "from": "1945-03-22",
+     "to": "1945-03-22",
+     "place": "Nanyang, Henan",
+     "ll": [
+      112.5,
+      33.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d110",
+      "d115"
+     ],
+     "ev": "laohekou",
+     "note": "On 22 March the Japanese 110th and 115th Divisions advanced west towards Laohekou avoiding Nanyang, where the Chinese 143rd Division was.",
+     "src": [
+      "en:Battle of West Henan–North Hubei"
+     ]
+    }
+   ],
+   "note": "Division of the 68th Army.",
+   "src": [
+    "en:Battle of West Henan–North Hubei",
+    "zh:第五戰區"
+   ]
+  },
+  {
+   "id": "c-fa3",
+   "name": "3rd Front Army",
+   "zh": "第三方面軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-07",
+     "place": "West Hunan (Zhijiang area)",
+     "ll": [
+      110.2,
+      27.0
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Commander Tang Enbo; held the 27th Army Group (26th, 94th, New 6th Armies).",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Tang Enbo's front army (27th Army Group) in west Hunan.",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-fa4",
+   "name": "4th Front Army",
+   "zh": "第四方面軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-07",
+     "place": "West Hunan",
+     "ll": [
+      110.2,
+      27.0
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Commander Wang Yaowu; held the 18th, 73rd, 74th, 100th Armies plus the 13th and 6th Provincial Divisions.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Wang Yaowu's front army in west Hunan (18th, 73rd, 74th, 100th Armies).",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-ag10",
+   "name": "10th Army Group",
+   "zh": "第十集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-07",
+     "place": "West Hunan",
+     "ll": [
+      110.2,
+      27.0
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Under Wang Jingjiu; its 39th Army was uncommitted, the 92nd Army was engaged.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-a92",
+   "name": "92nd Army",
+   "zh": "第九十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag10",
+   "rows": [],
+   "note": "Army of the 10th Army Group.",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-d21",
+   "name": "21st Division",
+   "zh": "第二十一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a92",
+   "rows": [
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-07",
+     "place": "West Hunan",
+     "ll": [
+      110.2,
+      27.0
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed in the order of battle.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Division of the 92nd Army.",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-d4",
+   "name": "4th Division",
+   "zh": "第四師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a26",
+   "rows": [
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-07",
+     "place": "West Hunan",
+     "ll": [
+      110.2,
+      27.0
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed in the 26th Army (27th Army Group).",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Listed in the 26th Army (27th Army Group).",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-d41",
+   "name": "41st Division",
+   "zh": "第四十一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a26",
+   "rows": [
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-07",
+     "place": "West Hunan",
+     "ll": [
+      110.2,
+      27.0
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed in the 26th Army (27th Army Group).",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Listed in the 26th Army (27th Army Group).",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-d5",
+   "name": "5th Division",
+   "zh": "第五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a94",
+   "rows": [
+    {
+     "from": "1945-05-05",
+     "to": "1945-06-07",
+     "place": "Wuyang, southeast of Zhijiang",
+     "ll": [
+      110.3,
+      26.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Counter-attacked a Japanese detachment near Wuyang on 5-6 May.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Counter-attacked a Japanese detachment near Wuyang on 5-6 May.",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-d43",
+   "name": "43rd Division",
+   "zh": "第四十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a94",
+   "rows": [
+    {
+     "from": "1945-04-20",
+     "to": "1945-06-07",
+     "place": "Wuligai (Xinning approach), west Hunan",
+     "ll": [
+      110.95,
+      26.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed in the 94th Army. The map labels the 43rd Division on the Wuligai-Xinning road. Earlier reading, kept: South of Zhijiang, west Hunan at [110.0, 26.8] r 100 km (listed in the order of battle only, no sector) [[bk:zh-atlas:253]].",
+     "src": [
+      "en:Battle of West Hunan",
+      "bk:zh-atlas:253"
+     ]
+    }
+   ],
+   "note": "Listed in the 94th Army.",
+   "src": [
+    "en:Battle of West Hunan",
+    "bk:zh-atlas:253"
+   ]
+  },
+  {
+   "id": "c-d121",
+   "name": "121st Division",
+   "zh": "第一二一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a94",
+   "rows": [
+    {
+     "from": "1945-05-05",
+     "to": "1945-06-07",
+     "place": "Wuyang, southeast of Zhijiang",
+     "ll": [
+      110.3,
+      26.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "With the 5th Division outflanked the Japanese and pushed them north.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "With the 5th Division outflanked the Japanese and pushed them north.",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-d118",
+   "name": "118th Division",
+   "zh": "第一一八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a18",
+   "rows": [
+    {
+     "from": "1945-04-25",
+     "to": "1945-06-07",
+     "place": "North of the Japanese advance, west Hunan",
+     "ll": [
+      110.4,
+      27.6
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed in the 18th Army.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Listed in the 18th Army.",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-d18",
+   "name": "18th Division",
+   "zh": "第十八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a18",
+   "rows": [
+    {
+     "from": "1945-04-25",
+     "to": "1945-06-07",
+     "place": "North of the Japanese advance, west Hunan",
+     "ll": [
+      110.4,
+      27.6
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed in the 18th Army.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Listed in the 18th Army.",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-d15",
+   "name": "15th Division",
+   "zh": "第十五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a73",
+   "rows": [
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-07",
+     "place": "Sankouguan - Qiaoxi, northeast of Longhui, west Hunan",
+     "ll": [
+      111.55,
+      27.55
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed in the 73rd Army. The map labels the 15th Division at Sankouguan on the Qiaoxi road, the eastern end of the line. Earlier reading, kept: West Hunan at [110.2, 27.0] r 120 km (listed in the order of battle only, no sector) [[bk:zh-atlas:253]].",
+     "src": [
+      "en:Battle of West Hunan",
+      "bk:zh-atlas:253"
+     ]
+    }
+   ],
+   "note": "Listed in the 73rd Army.",
+   "src": [
+    "en:Battle of West Hunan",
+    "bk:zh-atlas:253"
+   ]
+  },
+  {
+   "id": "c-d77",
+   "name": "77th Division",
+   "zh": "第七十七師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a73",
+   "rows": [
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-07",
+     "place": "Yangxiqiao - Jukoupu, northeast Hunan front",
+     "ll": [
+      111.2,
+      27.55
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed in the 73rd Army. The map labels the 77th Division twice, at Yangxiqiao/Weishan and near Jukoupu, on the north-eastern front. Earlier reading, kept: West Hunan at [110.2, 27.0] r 120 km (listed in the order of battle only, no sector) [[bk:zh-atlas:253]].",
+     "src": [
+      "en:Battle of West Hunan",
+      "bk:zh-atlas:253"
+     ]
+    }
+   ],
+   "note": "Listed in the 73rd Army.",
+   "src": [
+    "en:Battle of West Hunan",
+    "bk:zh-atlas:253"
+   ]
+  },
+  {
+   "id": "c-d193",
+   "name": "193rd Division",
+   "zh": "第一九三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a73",
+   "rows": [
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-07",
+     "place": "Shuikou - Baijiafang, west Hunan",
+     "ll": [
+      110.3,
+      26.9
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed in the 73rd Army. The map labels the 193rd Division at Shuikou, Wawu and Baijiafang. Earlier reading, kept: West Hunan at [110.2, 27.0] r 120 km (listed in the order of battle only, no sector) [[bk:zh-atlas:253]].",
+     "src": [
+      "en:Battle of West Hunan",
+      "bk:zh-atlas:253"
+     ]
+    }
+   ],
+   "note": "Listed in the 73rd Army.",
+   "src": [
+    "en:Battle of West Hunan",
+    "bk:zh-atlas:253"
+   ]
+  },
+  {
+   "id": "c-d51",
+   "name": "51st Division",
+   "zh": "第五十一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a74",
+   "rows": [
+    {
+     "from": "1945-04-06",
+     "to": "1945-06-07",
+     "place": "East of Longtansi, Longhui, west Hunan",
+     "ll": [
+      110.9,
+      27.1
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "d116"
+     ],
+     "ev": "zhijiang",
+     "note": "Blocked over 6,000 Japanese east of Longtansi for more than 20 days (Fangdong, Hongyan, Dahuangsha) and ambushed with Yao militia; later awarded the Flying Tiger flag. Place from the narrative; the 20 days are within the window.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Blocked over 6,000 Japanese east of Longtansi for more than 20 days (Fangdong, Hongyan, Dahuangsha) and ambushed with Yao militia; later awarded the Flying Tiger flag. Place from the narrative; the 20 days are within the window.",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-d57",
+   "name": "57th Division",
+   "zh": "第五十七師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a74",
+   "rows": [
+    {
+     "from": "1945-04-06",
+     "to": "1945-06-07",
+     "place": "Jiangkou - Qingyan, west Hunan",
+     "ll": [
+      110.4,
+      27.2
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed in the 74th Army. The west Hunan campaign map labels the 57th Division with the Jiangkou-Qingyan blocking line (about 110.4E 27.2N), beside the 58th Division. Earlier reading, kept: West Hunan (74th Army) at [110.6, 26.7] r 60 km (listed in the order of battle only, no sector) [[bk:zh-atlas:253]].",
+     "src": [
+      "en:Battle of West Hunan",
+      "bk:zh-atlas:253"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of West Hunan",
+    "bk:zh-atlas:253"
+   ]
+  },
+  {
+   "id": "c-d58",
+   "name": "58th Division",
+   "zh": "第五十八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a74",
+   "rows": [
+    {
+     "from": "1945-04-06",
+     "to": "1945-06-07",
+     "place": "Jiangkou - Qingyan, west Hunan",
+     "ll": [
+      110.3,
+      27.15
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed in the 74th Army. The west Hunan campaign map labels the 58th Division at Jiangkou-Qingyan, with a second 58th Division label on the Wuyang approach further south. Earlier reading, kept: West Hunan (74th Army) at [110.6, 26.7] r 60 km (listed in the order of battle only, no sector) [[bk:zh-atlas:253]].",
+     "src": [
+      "en:Battle of West Hunan",
+      "bk:zh-atlas:253"
+     ]
+    }
+   ],
+   "note": "Listed in the 74th Army.",
+   "src": [
+    "en:Battle of West Hunan",
+    "bk:zh-atlas:253"
+   ]
+  },
+  {
+   "id": "c-d19",
+   "name": "19th Division",
+   "zh": "第十九師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a100",
+   "rows": [
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-07",
+     "place": "Xiaoshajiang, Longhui, west Hunan",
+     "ll": [
+      111.0,
+      27.1
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Its 56th Regiment fought with Yao militia at Xiaoshajiang; the Yao account gives no exact dates.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Its 56th Regiment fought with Yao militia at Xiaoshajiang; the Yao account gives no exact dates.",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-d63",
+   "name": "63rd Division",
+   "zh": "第六十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a100",
+   "rows": [
+    {
+     "from": "1945-04-25",
+     "to": "1945-06-07",
+     "place": "North of the Japanese advance, west Hunan",
+     "ll": [
+      110.4,
+      27.6
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed in the 100th Army.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Listed in the 100th Army.",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-d13",
+   "name": "13th Division",
+   "zh": "第十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-fa4",
+   "rows": [
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-07",
+     "place": "West Hunan",
+     "ll": [
+      110.2,
+      27.0
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed as an independent division of the 4th Front Army.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Listed as an independent division of the 4th Front Army.",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-d6pv",
+   "name": "6th Provincial Division",
+   "zh": "暫編第六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-fa4",
+   "rows": [
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-07",
+     "place": "West Hunan",
+     "ll": [
+      110.2,
+      27.0
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed as an independent unit of the 4th Front Army ('6th Provincial Division').",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Listed as an independent unit of the 4th Front Army ('6th Provincial Division').",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-d11",
+   "name": "11th Division",
+   "zh": "第十一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a18",
+   "rows": [
+    {
+     "from": "1945-04-25",
+     "to": "1945-06-07",
+     "place": "North of the Japanese advance, west Hunan",
+     "ll": [
+      110.4,
+      27.6
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Listed in the 18th Army.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-a72",
+   "name": "72nd Army",
+   "zh": "第七十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-05-29",
+     "to": "1944-06-11",
+     "place": "Zhajin - Changshoujie - Yonghe, east of Liuyang, Hunan",
+     "ll": [
+      113.7,
+      28.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "72nd Army symbols at Zhajin and Yonghe on the Hunan-Jiangxi side of the Liuyang approach, where the map dates Japanese arrivals at Tongcheng 29 May, Changshoujie 1 Jun and Liuyang 11 Jun. Window and position read from the Changsha-Hengyang campaign map, whose Chinese symbols are undated [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-a58",
+   "name": "58th Army",
+   "zh": "第五十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag27",
+   "rows": [
+    {
+     "from": "1944-06-20",
+     "to": "1944-07-29",
+     "place": "Liling - Pingxiang, Hunan-Jiangxi border",
+     "ll": [
+      113.7,
+      27.65
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "58th Army symbol south of the Japanese axis between Liling (20 Jun) and Pingxiang (29 Jul). Window and position read from the Changsha-Hengyang campaign map, whose Chinese symbols are undated [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-a20b",
+   "name": "20th Army",
+   "zh": "第二十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-05-27",
+     "to": "1944-06-04",
+     "place": "North of Changsha, between Xinqiang and Pingjiang, Hunan",
+     "ll": [
+      113.2,
+      28.85
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "20th Army assembly area (oval) north of Changsha. Window and position read from the Changsha-Hengyang campaign map, whose Chinese symbols are undated [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    },
+    {
+     "from": "1944-06-05",
+     "to": "1944-06-11",
+     "place": "Gugang - Liuyang, Hunan",
+     "ll": [
+      113.6,
+      28.3
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "20th Army symbol at Gugang with the Japanese date 7 Jun at Liuyang approach. Window and position read from the Changsha-Hengyang campaign map, whose Chinese symbols are undated [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    },
+    {
+     "from": "1944-06-24",
+     "to": "1944-07-06",
+     "place": "Chaling - Youxian, eastern Hunan",
+     "ll": [
+      113.5,
+      26.95
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "The 20th, 26th, 37th and 44th Armies are marked together in two assembly ovals south of Youxian (Japanese date 24 Jun) and Guantian (6 Jul); no date for the Chinese assembly, window taken from the Japanese arrows. Window and position read from the Changsha-Hengyang campaign map, whose Chinese symbols are undated [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-a44",
+   "name": "44th Army",
+   "zh": "第四十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag29",
+   "rows": [
+    {
+     "from": "1944-06-24",
+     "to": "1944-07-06",
+     "place": "Chaling - Youxian, eastern Hunan",
+     "ll": [
+      113.5,
+      26.95
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "Grouped with the 20th, 26th and 37th Armies; see the 20th Army row. Window and position read from the Changsha-Hengyang campaign map, whose Chinese symbols are undated [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-a99",
+   "name": "99th Army",
+   "zh": "第九十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-05-27",
+     "to": "1944-06-18",
+     "place": "Qiaokou - Ningxiang, west of the Xiang, northwest of Changsha",
+     "ll": [
+      112.6,
+      28.55
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "99th Army assembly oval between Yuanjiang-Qiaokou and Ningxiang. Window and position read from the Changsha-Hengyang campaign map, whose Chinese symbols are undated [[bk:zh-atlas:239]]. The atlas map labels the 99th Army in an assembly area at Qiaokou on the Xiang River west of Changsha. The atlas dates the Changsha-Hengyang battle 27 May-8 Aug 1944 and prints no unit-level dates, so each window is bounded by the Japanese dates printed beside it [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-a13",
+   "name": "13th Army",
+   "zh": "第十三軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1944-04-26",
+     "to": "1944-04-29",
+     "place": "Mi County, Henan",
+     "ll": [
+      113.4,
+      34.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "ichigo1",
+     "note": "With the 29th Corps it counterattacked Mi County on Tang Enbo's orders after 26 April.",
+     "src": [
+      "bk:hsu-chang:419"
+     ]
+    }
+   ],
+   "note": "Central Army corps under Tang Enbo, who was made frontline commander in Chahar."
+  },
+  {
+   "id": "c-ag4",
+   "name": "4th Army Group",
+   "zh": "第四集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1944-04-24",
+     "to": "1944-05-06",
+     "place": "Machuling to Hulaoguan line, Henan",
+     "ll": [
+      113.1,
+      34.75
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d63"
+     ],
+     "ev": "ichigo1",
+     "note": "Held the line from Machuling to Hulaoguan against the Japanese 63rd Division. Its 9th Corps hit the 63rd Division hard, but the group was outflanked and fell back to Yanshi on 6 May.",
+     "src": [
+      "bk:hsu-chang:419"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "c-a15",
+   "name": "15th Army",
+   "zh": "第十五軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1944-05-13",
+     "to": "1944-05-25",
+     "place": "Luoyang, Henan",
+     "ll": [
+      112.45,
+      34.65
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d63",
+      "t3"
+     ],
+     "ev": "ichigo1",
+     "note": "The 15th Corps, with the 94th Division attached, defended Luoyang and fought for every inch; it broke out in several columns on the night of 25 May.",
+     "src": [
+      "bk:hsu-chang:420",
+      "bk:hsu-chang:421"
+     ]
+    }
+   ],
+   "note": "Central Army corps on the right flank at Xinkou with the 17th and 33rd Armies."
+  },
+  {
+   "id": "c-d94",
+   "name": "94th Division",
+   "zh": "第九十四師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1944-05-13",
+     "to": "1944-05-25",
+     "place": "Luoyang, Henan",
+     "ll": [
+      112.45,
+      34.65
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d63",
+      "t3"
+     ],
+     "ev": "ichigo1",
+     "note": "Attached to the 15th Corps, it defended Luoyang until the breakout of 25 May.",
+     "src": [
+      "bk:hsu-chang:420",
+      "bk:hsu-chang:421"
+     ]
+    }
+   ],
+   "parent": "c-a14",
+   "note": ""
+  }
+ ],
+ "open": [
+  "Soviet invasion of Manchuria (august): neither en:Soviet invasion of Manchuria nor ja:ソ連対日参戦 names any Chinese formation as fighting in August 1945, so no rows were written.",
+  "Order-of-battle pages en:Order of battle Operation Ichi-Go and en:Order of battle for the Battle of West Hunan are not cached; the Ichi-Go formations come from the prose pages and zh war-area pages only, so many Henan/Hunan armies (e.g. those defending Luoyang and Changsha) are unnamed.",
+  "Luoyang (May 1944): en says three divisions defended the city but names none; ja names only the 36th Army Group (already recorded).",
+  "Xuchang date: en says Xuchang fell 'a week' after 17 April, ja puts the siege on 30 April-1 May; ja names '12th Army (Tang Enbo)' and 29th Army as the relief force but zh:抗日战争第一战区 says the 12th, 13th and 29th Armies survived to restore contact by 20 May. ja may mean Tang Enbo's army group. The 13th Army has no row.",
+  "zh:第五戰區 puts the 68th Army (143rd Division) in the 2nd Army Group of Liu Ruming and the 55th Army there too, while en:Battle of West Henan–North Hubei puts the 68th, 85th and 89th Armies in the 31st Army Group; the existing c-ag31 row follows en. zh also puts the 125th Division in the 45th Army (22nd Army Group), not recorded here.",
+  "ja:大陸打通作戦 / ja:衡陽の戦い say a Chinese '27th Army' and '30th Army' (written 第27軍団/第30軍団) resisted at Liling and Chaling before Hengyang; not recorded because the ranks and numbers look unreliable.",
+  "Hengyang: whether the 54th was a full defending division or one regiment is unclear (en says both). The 151st and 157th Divisions of the 62nd Army and the 79th Army's 194th are timed from en dates only.",
+  "Guilin-Liuzhou: the Chinese order of battle is only in zh:抗日战争第四战区 (no dates); Guangxi rows are approximate. Which of the 97th/98th/100th Armies and the 29th Army's 91st Division actually stood at Guilin is not stated.",
+  "zh:抗日战争第四战区 puts the 79th Army in the 27th Army Group in Guangxi while the 24th Army Group relief force of July (en:Battle of Hengyang) included it; the two rows follow their sources.",
+  "The en page gives Chinese strength for Laohekou as '5 army groups' is not itemised in the cached en page; only the 31st Army Group, 68th, 85th, 89th Armies and 125th/143rd Divisions are named.",
+  "The 3rd/4th Front Army ids (c-fa3, c-fa4) use 'agroup' level; the 4th Front Army list includes the 13th and 6th Provincial Divisions as 'assorted independent units'.",
+  "Atlas map p239 (Changsha-Hengyang) places 20th, 26th, 37th, 44th, 58th, 72nd and 99th Armies; their en/zh-sourced rows were absent for 1944, so new rows are approximate (undated Chinese symbols, window from nearby Japanese arrow dates). Atlas p253 (West Hunan) labels divisions only; which arrows are Chinese and which Japanese cannot be separated in some sectors, so only labelled-place divisions were refined.",
+  "Atlas p239 does not show the 74th Army (our row places it at Changde): not contradicted, not confirmed."
+ ]
+}

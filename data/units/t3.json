@@ -1,0 +1,161 @@
+{
+ "id": "t3",
+ "name": "3rd Tank Division",
+ "ja": "戦車第3師団",
+ "callsign": "滝 Taki (Waterfall)",
+ "kind": "tank",
+ "cohort": "late",
+ "home": "Narashino, Chiba",
+ "raised": "1942-06-24",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered in north China; final position Beijing",
+ "tag": "Armour in the Henan phase of Ichi-Go",
+ "stays": [
+  {
+   "from": "1942-06-24",
+   "th": "NCH",
+   "army": "mongolia",
+   "place": "Baotou, Suiyuan",
+   "note": "Converted from the Cavalry Group in Inner Mongolia."
+  },
+  {
+   "from": "1944-03-25",
+   "th": "NCH",
+   "army": "mongolia",
+   "place": "Baotou → Xinxiang",
+   "at": [
+    "1944-03-25",
+    "1944-04-10"
+   ],
+   "note": "Its Baotou duties passed to the 26th Division from 25 March 1944 [[bk:senshi-050:514-515]]. For Ichi-Go it came from Baotou to gather in the Ji County and Xinxiang area north of the Yellow River, where it was placed under 12th Army [[bk:guo-zhengmian:p1248; bk:guo-zhengmian:p1249]]."
+  },
+  {
+   "from": "1944-04-14",
+   "th": "NCH",
+   "army": "a12",
+   "place": "Zhengzhou → Luoyang",
+   "note": "Crossed the Yellow River on the repaired railway bridge from 14 April and took Luoyang with 12th Army on 25 May [[ja:大陸打通作戦]]. Dunnigan and Nofi count a tank division among the roughly 400,000 Japanese troops in the Henan phase of Ichi-Go, but do not name it [[bk:dunnigan-encyc:278]]. Guo has the tanks' 13th Regiment entering Xuchang with the 37th Division on 30 April and the division reaching Jia County on 3 May [[bk:guo-zhengmian:p1253; bk:guo-zhengmian:p1254]]. On 24 May tanks and mobile infantry broke into the north-west corner of Luoyang and the 63rd Division the north-east corner [[bk:guo-zhengmian:p1257]]; Hsu has the assault on 22 to 25 May [[bk:hsu-chang:420]].",
+   "at": [
+    "1944-04-14",
+    "1944-05-25"
+   ]
+  },
+  {
+   "from": "1944-07",
+   "th": "NCH",
+   "army": "a12",
+   "place": "Henan",
+   "note": "In early June 1944 it joined 1st Army's operation in Shanxi, and in mid-June it returned to the Luoyang area to prepare a move to Wuhan; the order changed, and only a force built on the 6th Tank Brigade was sent on to the Hunan phase of Ichi-Go from July [[bk:senshi-050:502-503; ja:戦車第3師団 (日本軍)]]. The main body took over the 62nd Division's security duties and moved up to the Xiangcheng and Lushan area on about 6 July [[bk:senshi-050:502-503]]."
+  },
+  {
+   "from": "1945-03-11",
+   "th": "NCH",
+   "army": "a12",
+   "place": "Laohekou",
+   "note": "Formed the centre of the Laohekou attack with the 4th Cavalry Brigade; the airbase fell on 27 March [[en:Battle of West Henan–North Hubei]]. Hayashi has the Laohekou operation opening on 11 March, with the 3rd Tank Division and 4th Cavalry Brigade in the 12th Army's main force beside the 110th and 115th Divisions, and the airfield completely occupied on 8 April [[bk:hayashi-kogun:147]]. The Chinese atlas shows the division with the 4th Cavalry Brigade and the main body of the 11th Independent Infantry Brigade pressing south from the Ye County and Wuyang area in the late-March to late-May operation [[bk:zh-atlas:252]]. The stay starts on Hayashi's 11 March, as for the 110th and 115th Divisions; the English article dates the offensive from 21 March."
+  },
+  {
+   "from": "1945-07",
+   "th": "NCH",
+   "army": "a12",
+   "place": "Beijing",
+   "note": "Ended the war at Beijing (JA). Senshi has the North China Area Army ordering the division to Beijing and Tianjin in June 1945, with preparations starting from early July; an earlier China Expeditionary Army plan of 27 April had already named Beijing-Tianjin as the assembly area for it and the 63rd Division [[bk:senshi-050:554-555; bk:senshi-050:546-547]]."
+  }
+ ],
+ "regiments": [
+  "8th Tank Regiment (to Rabaul)",
+  "12th Tank Regiment (to Korea, 1945)",
+  "13th Tank Regiment",
+  "17th Tank Regiment",
+  "3rd Mobile Infantry Regiment"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Nishihara Issaku",
+   "ja": "西原一策",
+   "from": "1942-12-01"
+  },
+  {
+   "name": "Yamaji Hideo",
+   "ja": "山路秀男",
+   "from": "1944-01-07"
+  }
+ ],
+ "strengthNote": "255 tanks took part in Operation Ichi-Go [[en:3rd Tank Division (Imperial Japanese Army)]].",
+ "summary": "The 3rd was the tank division that replaced the army's horsemen in Inner Mongolia. In 1944 it crossed the Yellow River and swept through Henan, though a third of its tanks were out of action by the end, and one brigade went on to the Hunan phase. It fought again at Laohekou in 1945. Ness stresses that it otherwise served as China's mobile reserve and rarely moved far [[bk:ness-1:300]].",
+ "story": [
+  {
+   "date": "1942-06-24",
+   "title": "From horses to tanks",
+   "text": "The Cavalry Group of the Mongolia Garrison Army was converted into a tank division at Baotou."
+  },
+  {
+   "date": "1944-04",
+   "title": "Across the Yellow River",
+   "text": "Transferred to 12th Army, it crossed by the repaired railway bridge and drove through Henan with the 4th Cavalry Brigade."
+  },
+  {
+   "date": "1944-05-25",
+   "title": "Luoyang taken",
+   "text": "After a first attack by the 63rd Division and an independent brigade had stalled, the tanks joined the army's main body in a three-day assault that captured the city."
+  },
+  {
+   "date": "1944-06",
+   "title": "Worn down",
+   "text": "Units were lent to 1st Army for the Lingbao fighting. Of 255 tanks, a third were out of action after the campaign, though only nine had been destroyed."
+  },
+  {
+   "date": "1944-07",
+   "title": "A brigade goes south",
+   "text": "The 6th Tank Brigade took part in the next phase of the offensive, in Hunan."
+  },
+  {
+   "date": "1945-03-22",
+   "title": "Laohekou",
+   "text": "With the 4th Cavalry Brigade it formed the centre of the attack on the airbase, which fell on 27 March; the town followed on 8 April."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:3rd Tank Division (Imperial Japanese Army)",
+  "ja:戦車第3師団 (日本軍)",
+  "ja:大陸打通作戦",
+  "en:Operation Ichi-Go",
+  "ja:駐蒙軍",
+  "en:Battle of West Henan–North Hubei",
+  "bk:ness-1:300",
+  "bk:ness-1:297",
+  "bk:hayashi-kogun:147",
+  "bk:hayashi-kogun:145",
+  "bk:zh-atlas:252",
+  "bk:zh-atlas:250",
+  "bk:dunnigan-encyc:278",
+  "bk:dunnigan-encyc:332",
+  "bk:senshi-050:502-503",
+  "bk:senshi-050:514-515",
+  "bk:senshi-050:546-547",
+  "bk:senshi-050:554-555",
+  "bk:hsu-chang:420",
+  "bk:guo-zhengmian:p1248",
+  "bk:guo-zhengmian:p1249",
+  "bk:guo-zhengmian:p1253",
+  "bk:guo-zhengmian:p1254",
+  "bk:guo-zhengmian:p1257",
+  "bk:guo-zhengmian:p1260"
+ ],
+ "uncertain": [
+  "The 8th Tank Regiment's transfer to Rabaul is dated September 1942 by JA and June 1944 by EN [[en:3rd Tank Division (Imperial Japanese Army)]]. Ness says it was already gone by February 1944 [[bk:ness-1:297]], which fits JA better. JA followed.",
+  "The 'spearhead of Ichi-Go' description rests on EN and JA for the Henan phase in April-June 1944 and the 6th Tank Brigade in the Hunan phase; Ness calls the division the theatre's mobile reserve that rarely moved far [[bk:ness-1:300]].",
+  "JA says the 12th Tank Regiment went to 17th Area Army in Korea in April 1945; EN adds that it fought the Soviets in Manchuria, which JA does not support.",
+  "EN describes the early task as patrolling Manchuria's western border; JA places the division under the Mongolia Garrison Army at Baotou.",
+  "The 6th Tank Brigade is not drawn separately: the cached pages say only that it joined the Hunan-Guangxi operation in July 1944 [[ja:戦車第3師団 (日本軍)]], with no place or return date.",
+  "Laohekou dates: Hayashi has the operation beginning on 11 March and the airfield fully occupied on 8 April [[bk:hayashi-kogun:147]]; the stay above uses 21 March and 27 March from the English article [[en:Battle of West Henan–North Hubei]]. Both are kept; the atlas gives the whole operation as late March to late May [[bk:zh-atlas:252]].",
+  "Dunnigan and Nofi say the 3rd Tank Division was raised in Manchuria in August 1942 from the 3rd Tank Group and disbanded shortly before the war ended [[bk:dunnigan-encyc:332]]. This page has it formed at Baotou from the Cavalry Group and surrendering at Beijing; the JA and EN pages are followed. Hayashi lists one tank division in China at the end of 1944 [[bk:hayashi-kogun:145]] and the Chinese atlas one tank division among Japanese forces in China at the end of the war [[bk:zh-atlas:250]], which fits the 3rd.",
+  "Start of the Laohekou operation: 11 March 1945 (Hayashi) [[bk:hayashi-kogun:147]] or 21 March (English article) [[en:Battle of West Henan–North Hubei]]; the map uses 11 March.",
+  "Final move to Beijing: the earlier version placed it on 11 May 1945, a placeholder for the end of the Laohekou fighting. Senshi gives the order in June and the start of movement in early July [[bk:senshi-050:554-555]]; the stay now starts in July. The completion date is still not given.",
+  "Luoyang: the tanks broke in on 24 May by Guo's account [[bk:guo-zhengmian:p1257]], and the city fell on 25 May by the Japanese and Hsu accounts [[bk:hsu-chang:420]]; 25 May is kept.",
+  "Guo says that a '3rd Tank Regiment', described as coming from the Kwantung Army's 3rd Tank Division, was lent to 11th Army before the Hunan offensive [[bk:guo-zhengmian:p1260]]. Senshi has the division's 6th Tank Brigade going south from July [[bk:senshi-050:502-503]]; these may be the same detachment under different names, and the Senshi reading is followed."
+ ]
+}

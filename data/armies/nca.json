@@ -1,0 +1,194 @@
+{
+ "id": "nca",
+ "name": "North China Area Army",
+ "ja": "北支那方面軍",
+ "callsign": "甲 Ko",
+ "level": "area",
+ "theatre": "NCH",
+ "hq": "Beijing (Beiping)",
+ "periods": [
+  {
+   "from": "1937-08-31",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1937-08-31",
+   "army": "ihq"
+  },
+  {
+   "from": "1939-09-23",
+   "army": "cea"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Terauchi Hisaichi",
+   "ja": "寺内寿一",
+   "from": "1937-08-26"
+  },
+  {
+   "name": "Sugiyama Hajime",
+   "ja": "杉山元",
+   "from": "1938-12-09"
+  },
+  {
+   "name": "Tada Hayao",
+   "ja": "多田駿",
+   "from": "1939-09-12"
+  },
+  {
+   "name": "Okamura Yasuji",
+   "ja": "岡村寧次",
+   "from": "1941-07-07"
+  },
+  {
+   "name": "Okabe Naozaburo",
+   "ja": "岡部直三郎",
+   "from": "1944-08-25"
+  },
+  {
+   "name": "Shimomura Sadamu",
+   "ja": "下村定",
+   "from": "1944-11-22"
+  },
+  {
+   "name": "Nemoto Hiroshi",
+   "ja": "根本博",
+   "from": "1945-08-19"
+  }
+ ],
+ "tag": "Occupied the north China plain and fought a long anti-guerrilla war",
+ "summary": "The North China Area Army took over the campaign in the north once fighting around Beiping had turned into open war. It drove down the railways in 1937-38, took Taiyuan and joined in the Xuzhou campaign, and then settled into occupation of Hebei, Shandong, Shanxi and northern Henan. Most of its war was fought against Communist and Nationalist guerrillas, with brigades and security divisions strung along the railways. Its pacification campaigns burned villages, drove out or killed civilians and stripped districts of food; from 1941, under Okamura Yasuji, the policy was known as the \"Three Alls\" (kill all, burn all, take all) [[bk:li-north-china:146]]. In 1944 it opened the Ichi-Go offensive by clearing the Beiping-Hankou railway through Henan.",
+ "story": [
+  {
+   "date": "1937-08-31",
+   "title": "Formed at the start of full-scale war",
+   "text": "The area army was created under Terauchi with the 1st and 2nd Armies, to push south along the two main railways."
+  },
+  {
+   "date": "1937-11",
+   "title": "Taiyuan falls",
+   "text": "After hard fighting at Xinkou and Niangziguan, the 5th and 20th Divisions and other forces took the capital of Shanxi on 8-9 November. The Chinese atlas map of the Xinkou-Taiyuan battle shows the 5th, 20th, 108th and 109th Divisions and the 2nd and 15th Independent Mixed Brigades on the Japanese side [[bk:zh-atlas:79]], and claims more than 20,000 Japanese killed and wounded in a month [[bk:zh-atlas:78]]."
+  },
+  {
+   "date": "1938-04",
+   "title": "Taierzhuang and Xuzhou",
+   "text": "Detachments of the 2nd Army were beaten back at Taierzhuang. The area army then joined with the forces from central China to take Xuzhou in May, but the main Chinese armies escaped the encirclement."
+  },
+  {
+   "date": "1938-06",
+   "title": "The Yellow River flood",
+   "text": "Chinese forces breached the dikes to stop the advance on Zhengzhou. The flood halted the Japanese and killed very large numbers of Chinese civilians."
+  },
+  {
+   "date": "1939-09-23",
+   "title": "Under the China Expeditionary Army",
+   "text": "Command in China was unified at Nanjing. The area army kept the 1st and 12th Armies and the Mongolia Garrison Army."
+  },
+  {
+   "date": "1940-08",
+   "title": "Hundred Regiments",
+   "text": "Communist forces attacked railways, mines and posts across the north. The Japanese answered with harsher punitive campaigns against the base areas and the people living in them."
+  },
+  {
+   "date": "1941-05-07",
+   "title": "South Shanxi",
+   "text": "In under three weeks the 1st Army and attached divisions broke the Nationalist forces in the Zhongtiao mountains. Japanese returns give 673 killed and 2,292 wounded."
+  },
+  {
+   "date": "1944-04-17",
+   "title": "Ichi-Go opens in Henan",
+   "text": "The 12th Army crossed the Yellow River with a tank division and cavalry, took Xuchang on 1 May and Luoyang on 25 May, and joined up with troops from Hankou. Kogun names Okamura as the North China Area Army commander in January 1944 and dates the opening of the Beiping-Hankou operation by the 12th Army (Uchiyama Eitaro, four divisions) to 18 April, with the link-up between north and central China on 9 May [[bk:hayashi-kogun:88]]."
+  },
+  {
+   "date": "1945-03-22",
+   "title": "Laohekou",
+   "text": "The 12th Army attacked toward the American airfields around Laohekou. It was the last large offensive in the north."
+  },
+  {
+   "date": "1945-08",
+   "title": "Surrender",
+   "text": "Soviet and Mongolian forces entered Inner Mongolia while the rest of the area army waited for the ceasefire. Its troops surrendered to the Nationalist government, and some in Shanxi stayed on to fight for Yan Xishan."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1937-08-31",
+   "title": "On formation",
+   "items": [
+    "1st Army: 6th, 14th, 20th Divisions",
+    "2nd Army: 10th, 16th, 108th Divisions",
+    "Direct: 5th, 109th Divisions, China Garrison Mixed Brigade"
+   ]
+  },
+  {
+   "date": "1939-12",
+   "title": "Occupation force",
+   "items": [
+    "1st Army: 36th, 37th, 41st Divisions; 3rd, 4th, 9th, 16th Ind. Mixed Brigades",
+    "12th Army: 21st, 32nd Divisions; 5th, 6th, 7th, 10th Ind. Mixed Brigades",
+    "Mongolia Garrison Army: 26th Division, Cavalry Group, 2nd Ind. Mixed Brigade",
+    "Direct: 27th, 35th, 110th Divisions; 1st, 8th, 15th Ind. Mixed Brigades"
+   ]
+  },
+  {
+   "date": "1943-04",
+   "title": "Area army in April 1943",
+   "items": [
+    "1st Army (Yoshimoto): 36th, 37th, 69th Divisions; 3rd, 4th Ind. Mixed Brigades; the 62nd Division joined it on formation in June",
+    "12th Army (Kita): 32nd, 35th, 59th Divisions; 5th, 6th, 7th Ind. Mixed Brigades; 4th Cavalry Brigade",
+    "Mongolia Garrison Army: 26th Division, 2nd Ind. Mixed Brigade",
+    "Direct: 27th, 110th Divisions; 1st, 8th, 9th, 15th Ind. Mixed Brigades"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "1st Army: 114th Division; 3rd Ind. Mixed Brigade; 10th, 14th Ind. Infantry Brigades",
+    "12th Army: 110th, 115th Divisions; 3rd Tank Division; 4th Cavalry Brigade",
+    "43rd Army: 47th Division; 5th, 9th Ind. Mixed Brigades; 1st Ind. Infantry Brigade",
+    "Mongolia Garrison Army: 2nd Ind. Mixed Brigade",
+    "Direct: 1st, 8th Ind. Mixed Brigades; 2nd Ind. Infantry Brigade; North China Special Guard"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:北支那方面軍",
+  "ja:大陸打通作戦",
+  "en:Japanese North China Area Army",
+  "en:Battle of Taiyuan",
+  "en:Battle of Taierzhuang",
+  "en:Battle of Xuzhou",
+  "en:Battle of South Shanxi",
+  "en:Operation Ichi-Go",
+  "en:Hundred Regiments Offensive",
+  "bk:li-north-china:146",
+  "bk:hayashi-kogun:88",
+  "bk:hayashi-kogun:233",
+  "bk:hayashi-kogun:235",
+  "bk:hayashi-kogun:237",
+  "bk:zh-atlas:78",
+  "bk:zh-atlas:79",
+  "bk:senshi-086:290",
+  "bk:senshi-090:7",
+  "bk:senshi-050:342-343",
+  "bk:senshi-050:504-505",
+  "bk:senshi-050:542-543",
+  "bk:senshi-050:550-551"
+ ],
+ "uncertain": [
+  "The English page dates the formation 21 August 1937; the Japanese 31 August is used.",
+  "The 118th Division is shown under the Mongolia Garrison Army in August 1945 by English and China-command lists, but the Japanese page has it already transferred.",
+  "The death toll of the 1938 Yellow River flood is disputed and no figure is given here.",
+  "The \"Three Alls\" description rests partly on general knowledge; the army pages themselves say little about it.",
+  "Commanders in Kogun's digests: Terauchi at the head of the North China Area Army from August 1937 [[bk:hayashi-kogun:237]], Sugiyama from December 1938 [[bk:hayashi-kogun:235]], Okamura from July 1941 [[bk:hayashi-kogun:233]]; all consistent with the list. The Chinese atlas gives Japanese casualties at Taiyuan as 'more than 20,000' [[bk:zh-atlas:78]], a Chinese claim not found in Japanese sources here.",
+  "The official history dates the formation of the headquarters and its two armies 31 August 1937 (Army Order Rikkō 13) and shows Terauchi as the first commander, chosen over the expected Abe Nobuyuki [[bk:senshi-086:290; bk:senshi-086:516]]. The 26 August date for Terauchi in the commander list is his appointment.",
+  "The official history's end-1939 list puts the 7th Independent Mixed Brigade under the 12th Army, not directly under the area army; the earlier snapshot had it in the wrong place [[bk:senshi-090:7]]. The same list dates the 41st Division and the 16th Independent Mixed Brigade to October and November 1939 and notes that the 20th and 108th Divisions were ordered home in November [[bk:senshi-090:7]].",
+  "The official history lists the commanders as Okamura to 25 August 1944, Okabe to 22 November 1944, then Shimomura (full general from 5 May 1945), and gives Nemoto as the last commander from 19 August 1945; all agree with the list here [[bk:senshi-050:504-505; bk:senshi-050:562-563]].",
+  "In 1945 the 43rd Army's order of battle was issued on 22 March and on 10 April the 59th Division, the 5th and 9th Independent Mixed Brigades and the 1st Independent Infantry Brigade came under it [[bk:senshi-050:542-543]]. In June the 59th, 63rd and 117th Divisions were sent to Manchuria and Korea under the Kwantung Army; the 47th Division was ordered under the 43rd Army on 27 June but its main body was still near Wuhan in mid-August [[bk:senshi-050:550-551]]. The 47th Division in the August 1945 snapshot is therefore nominal."
+ ]
+}

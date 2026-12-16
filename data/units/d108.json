@@ -1,0 +1,115 @@
+{
+ "id": "d108",
+ "name": "108th Division (first)",
+ "ja": "第108師団",
+ "callsign": null,
+ "kind": "division",
+ "cohort": "wartime37",
+ "home": "Hirosaki, northern Honshu",
+ "raised": "1937-08-24",
+ "ended": "1940-02-21",
+ "fate": "demobilised",
+ "fateNote": "Disbanded at Hirosaki, February 1940",
+ "tag": "Northern reservists on guard in Shanxi",
+ "stays": [
+  {
+   "from": "1937-08-24",
+   "th": "JPN",
+   "army": "district",
+   "place": "Hirosaki",
+   "note": "Raised by the 8th Division’s depot."
+  },
+  {
+   "from": "1937-09-24",
+   "th": "NCH",
+   "army": "a1",
+   "place": "Baoding → Shijiazhuang",
+   "note": "Mobilisation was complete and the division was in transit by 11 September. On 31 August it had been listed in 2nd Army, was placed under the Area Army on 21 September and was attached to 1st Army on 24 September; its lead units were due at Xushui, south-west of Beijing, about 30 September, and by 9 October it was the army's second-line division north of Zhengding [[bk:senshi-086:290-291;bk:senshi-086:320-321;bk:senshi-086:326-327;bk:senshi-086:332-333;bk:senshi-086:362-363]]. The Chinese atlas map of the Taiyuan battle (October-November 1937) shows the 108th Division with its 104th Brigade at Shijiazhuang [[bk:zh-atlas:079]]. On 6 November it was attacked by Song Zheyuan's army, counter-attacked the next day, took Guangping on 13 November and sent detachments to Linqing (21 November) and Guantao (about 27 November); on 10 December it was told to hold the Gaoyi-Shunde line with a detachment at Linqing [[bk:senshi-086:376-377;bk:senshi-086:378-379]].",
+   "at": [
+    "1937-09-24",
+    "1937-10-09"
+   ]
+  },
+  {
+   "from": "1938-02-13",
+   "th": "NCH",
+   "army": "a1",
+   "place": "Changzhi, south-eastern Shanxi",
+   "note": "On 13 February an advance detachment (Tomabechi) and a right-flank detachment left Wu'an, beat the defenders at Dongyangguan on the 16th and took Changzhi (Lu'an) on 20 February; the Tomabechi group (the Linfen Detachment) was then sent towards Linfen. On 10 March the division was told to guard the Lu'an plain and the Taiyuan-Shijiazhuang railway around Xiyang [[bk:senshi-086:490-491;bk:senshi-086:492-493]]. The Chinese atlas map of the Eighth Route Army's April 1938 counter to the 'nine-route' drive shows the 108th Division, with its 105th and 117th Infantry, at Changzhi, Lucheng and Tunliu in south-east Shanxi, and a 108th detachment at Handan [[bk:zh-atlas:069]]. Linfen as its station until January 1940, as in the JA division page, is not supported by the official history [[ja:第108師団 (日本軍)]]."
+  },
+  {
+   "from": "1940-01",
+   "th": "JPN",
+   "army": "district",
+   "place": "Hirosaki",
+   "note": "Returned for demobilisation."
+  }
+ ],
+ "regiments": [
+  "52nd Infantry (Hirosaki)",
+  "105th Infantry (Aomori)",
+  "117th Infantry (Akita)",
+  "132nd Infantry (Yamagata)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Shimomoto Kumaya",
+   "ja": "下元熊弥",
+   "from": "1937-08-26"
+  },
+  {
+   "name": "Taniguchi Motojiro",
+   "ja": "谷口元治郎",
+   "from": "1938-06-22"
+  }
+ ],
+ "strengthNote": "2,205 killed, 452 dead of illness and 5,575 wounded in China.",
+ "summary": "A reserve division from northern Honshu sent to North China in September 1937. It took Changzhi in south-east Shanxi in February 1938, sent a detachment towards Linfen, a base of Yan Xishan’s army, and spent the rest of its service on security duty in Shanxi.",
+ "story": [
+  {
+   "date": "1937-09",
+   "title": "To North China",
+   "text": "The division joined the advance down the Beijing-Hankou railway at the end of September, as 1st Army's second line."
+  },
+  {
+   "date": "1938-02-20",
+   "title": "Changzhi",
+   "text": "It stormed through the Dongyangguan pass and took Changzhi in the south-east of Shanxi, where the Eighth Route Army later met it. A detachment from the division went on towards Linfen."
+  },
+  {
+   "date": "1940-01",
+   "title": "Home",
+   "text": "After more than two years of anti-guerrilla duty the division returned to Japan and was disbanded in February."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:108th Division (Imperial Japanese Army)",
+  "ja:第108師団 (日本軍)",
+  "ja:北支那方面軍",
+  "ja:第2軍 (日本軍)",
+  "bk:peattie-battle:161",
+  "bk:ness-1:88",
+  "bk:zh-atlas:069",
+  "bk:zh-atlas:079",
+  "bk:hayashi-kogun:174",
+  "bk:senshi-086:290-291",
+  "bk:senshi-086:326-327",
+  "bk:senshi-086:376-377",
+  "bk:senshi-086:490-491",
+  "bk:senshi-086:492-493"
+ ],
+ "uncertain": [
+  "Unit pages put it in 1st Army. The JA North China Area Army and 2nd Army pages list it under 2nd Army at first; the date of any change is not given.",
+  "The English and Japanese pages do not date the capture of Linfen [[ja:第108師団 (日本軍)]]; early 1938 is general knowledge.",
+  "A new 108th Division was raised in Manchuria in July 1944 and is a separate unit.",
+  "Peattie's 31 August 1937 order of battle puts a '106th' division in 2nd Army with the 10th and 16th [[bk:peattie-battle:161]]; the 106th did not exist yet, so this is most likely the 108th, which fits JA's 2nd Army listing [[ja:北支那方面軍]].",
+  "Ness says the 108th was brought back to Japan and demobilised in November 1939 [[bk:ness-1:88]]; the unit file follows JA (return January 1940, abolished 21 February 1940). Ness groups it with the 101st, 109th and 114th, and says their infantry stayed in depot divisions as two-battalion regiments until 1941 [[bk:ness-1:88]].",
+  "The Chinese atlas places the 108th Division in south-east Shanxi (Changzhi, Lucheng, Tunliu) during 4-27 April 1938, with the 105th and 117th Infantry named [[bk:zh-atlas:069]]. That is east of Linfen and shows the division moved about within Shanxi after Linfen; the stay keeps Linfen as the main place because the sources give no other dated base [[ja:第108師団 (日本軍)]].",
+  "The same atlas shows the 108th's 104th Brigade at Shijiazhuang in October-November 1937 [[bk:zh-atlas:079]], which agrees with the October stay. The 108th Division listed under Third Area Army in Hayashi's August 1945 order of battle [[bk:hayashi-kogun:174]] is the second formation raised in 1944 [[ja:第108師団 (日本軍)]], not this unit.",
+  "Arrival: the earlier version of this page had the division landing in October. The official history shows it attached to 1st Army on 24 September and due at Xushui about 30 September [[bk:senshi-086:326-327;bk:senshi-086:332-333]]; the landing day itself is not given.",
+  "Linfen: the earlier version of this page, after the JA division page, had the 108th take Linfen in February 1938 [[ja:第108師団 (日本軍)]]. The official history has it take Changzhi on 20 February and only send a detachment towards Linfen, which the 20th Division reached on 28 February [[bk:senshi-086:490-491;bk:senshi-086:492-493]].",
+  "Higher command: the official history lists the 108th in 2nd Army on 31 August [[bk:senshi-086:290-291]], moved to 1st Army on 24 September [[bk:senshi-086:326-327]]; the earlier 'unit pages put it in 1st Army' reading dates from that move."
+ ]
+}

@@ -1,0 +1,240 @@
+{
+  "id": "d4",
+  "name": "4th Division",
+  "ja": "第4師団",
+  "callsign": "淀 Yodo (Yodo River)",
+  "kind": "division",
+  "cohort": "standing",
+  "home": "Osaka",
+  "raised": "1888-05-14",
+  "ended": "1945-08",
+  "fate": "surrendered",
+  "fateNote": "At Lampang, northern Thailand; repatriated by June 1946",
+  "tag": "Osaka's division: Bataan, Corregidor, then garrisons",
+  "stays": [
+    {
+      "from": "1937-01",
+      "th": "JPN",
+      "army": "district",
+      "place": "Osaka",
+      "note": "Home station."
+    },
+    {
+      "from": "1937-04",
+      "th": "MAN",
+      "army": "kwantung",
+      "place": "Jiamusi",
+      "note": "Border and garrison duty for three years. Moved towards Nomonhan in September 1939. Stationed at Liaoyang and Jiamusi; a July 1937 order-of-battle map (research/maps) places it at Jiamusi."
+    },
+    {
+      "from": "1940-07-01",
+      "th": "CCH",
+      "army": "a11",
+      "place": "Anlu and central Hubei",
+      "note": "Mobilised at Jiamusi under Yamashita Tomoyuki and attached to 11th Army from 1 July 1940; it reached the Anlu area in mid-July, where the Kurahashi and Ogawa detachments handed the district over to it [[bk:senshi-090:214-215]]. On 13 July Yichang was added to 11th Army's zone and the division took the Anlu district [[bk:senshi-090:348-349]]. Han River, South Henan and Jiangbei operations, then the first 1941 drive on Changsha. By the Han River operation of 24 November 1940 it was in 11th Army, advancing east of the Han with the 3rd Division; Peattie calls it a guard (security) division brought from Manchuria [[bk:peattie-battle:224; bk:peattie-battle:225]]. On 8-15 May 1941 it moved north of Anlu in the Jiangbei operation [[bk:peattie-battle:226]]. The Han River operation ended with the division back in its starting line on 2 December 1940 [[bk:senshi-090:352-353]]; in May 1941 it pushed 40-50 km north of Anlu from 8 May and was back in position about 15 May [[bk:senshi-090:362-363]]."
+    },
+    {
+      "from": "1941-09-27",
+      "th": "CCH",
+      "army": "a11",
+      "place": "Changsha",
+      "note": "Second Changsha battle with the 3rd and 6th Divisions; Changsha reached on 27 September. Peattie has the 4th, 3rd, 6th and 40th Divisions leaving Yueyang on 18 September, crushing the 74th Army and taking Changsha on 28 September [[bk:peattie-battle:227]]. The army ordered the 3rd and 4th Divisions to pursue on the night of 24 September; the 4th advanced in three columns, one detachment entered the north-east corner of Changsha on 27 September and the city was cleared next day, with the division's main body in east Changsha on 29 September [[bk:senshi-090:408-409]]; [[bk:senshi-090:410-411]]."
+    },
+    {
+      "from": "1941-10-10",
+      "th": "CCH",
+      "army": "a11",
+      "place": "Anlu and central Hubei",
+      "note": "Withdrew to base after the battle. The army turned back from the evening of 1 October and was mostly north of the Xintang River by about 6 October [[bk:senshi-090:410-411]]; the 10 October return to Anlu remains a guess."
+    },
+    {
+      "from": "1941-11-08",
+      "th": "CCH",
+      "army": "ihq",
+      "place": "Shanghai area",
+      "note": "On 8 November 1941 Imperial General Headquarters took the division out of 11th Army and ordered it to assemble at Shanghai as a direct reserve (Army Order 562) [[bk:senshi-090:454-455]]; on 3 December part of it was cleared for use in Shanghai's International Settlement [[bk:senshi-090:472-473]]. Pulled out as a strategic reserve and completed its change to three regiments. Hayashi calls it the IGHQ reserve sent from Shanghai to reinforce 14th Army [[bk:hayashi-kogun:38]]; Kitano's biography has him taking it from Shanghai to the Philippines in February 1942 [[bk:hayashi-kogun:228]]."
+    },
+    {
+      "from": "1942-02-27",
+      "th": "PHI",
+      "army": "a14",
+      "place": "Lingayen → Bataan → Corregidor",
+      "note": "Arrived in stages between 27 February and 3 April for the final assault on Bataan, then took Corregidor. Rottman: 14th Army ordered the 4th Division to take Corregidor on 5 May 1942 (X-Day); the 1st and 2nd Battalions, 61st Infantry (790 and 785 men) landed near the island's tail with a platoon of the 7th Tank Regiment, and the left-flank force missed its planned north-shore beaches after a pounding from the coast guns [[bk:rottman-usmc:270]]. Hayashi dates the Bataan offensive from 3 April and the fall of the peninsula to 9 April [[bk:hayashi-kogun:38]]."
+    },
+    {
+      "from": "1942-07",
+      "th": "JPN",
+      "army": "district",
+      "place": "Osaka",
+      "note": "Sent home and demobilised."
+    },
+    {
+      "from": "1943-11",
+      "th": "MAL",
+      "army": "a25",
+      "place": "Padang, Sumatra",
+      "note": "Remobilised in September 1943 and sailed from Moji on 10 October."
+    },
+    {
+      "from": "1945-01-14",
+      "th": "IDC",
+      "army": "a15",
+      "place": "Lampang, northern Thailand",
+      "note": "Transferred to 15th Army. Some units had already been sent to help the retreat from Burma."
+    }
+  ],
+  "regiments": [
+    "8th Infantry (Osaka)",
+    "37th Infantry (Osaka)",
+    "61st Infantry (Wakayama)"
+  ],
+  "regimentNote": "70th Infantry (Sasayama) passed to the 25th Division when the division became triangular.",
+  "commanders": [
+    {
+      "name": "Imai Kiyoshi",
+      "ja": "今井清",
+      "from": "1936-08"
+    },
+    {
+      "name": "Matsui Mikoto",
+      "ja": "松井命",
+      "from": "1937-03"
+    },
+    {
+      "name": "Sawada Shigeru",
+      "ja": "沢田茂",
+      "from": "1938-07"
+    },
+    {
+      "name": "Yamashita Tomoyuki",
+      "ja": "山下奉文",
+      "from": "1939-09"
+    },
+    {
+      "name": "Kitano Kenzo",
+      "ja": "北野憲造",
+      "from": "1940-07"
+    },
+    {
+      "name": "Sekihara Roku",
+      "ja": "関原六",
+      "from": "1942-07"
+    },
+    {
+      "name": "Baba Masao",
+      "ja": "馬場正郎",
+      "from": "1943-09"
+    },
+    {
+      "name": "Kimura Matsujiro",
+      "ja": "木村松治郎",
+      "from": "1944-12"
+    }
+  ],
+  "strengthNote": null,
+  "summary": "The Osaka division guarded Manchuria until 1940 and then joined 11th Army in Hubei. In spring 1942 it supplied the fresh troops that broke the Bataan line and landed on Corregidor. After a year at home it garrisoned Sumatra and ended the war in northern Thailand without another major battle.",
+  "story": [
+    {
+      "date": "1937-04",
+      "title": "To Manchuria",
+      "text": "Units took up garrison posts at places such as Liaoyang and Jiamusi."
+    },
+    {
+      "date": "1939-03-01",
+      "title": "Kinya arsenal explosion",
+      "text": "Troops left at the home depot were rushed to Hirakata when the army powder magazine there blew up."
+    },
+    {
+      "date": "1940-07-01",
+      "title": "Joins 11th Army",
+      "text": "The division moved to central China and spent the next year in sweeps north of the Yangtze and in South Henan."
+    },
+    {
+      "date": "1941-09",
+      "title": "Changsha",
+      "text": "Advanced across the Miluo with the 3rd and 6th Divisions in the September offensive."
+    },
+    {
+      "date": "1941-11-08",
+      "title": "Pulled out of 11th Army",
+      "text": "Imperial General Headquarters took the division from the Hubei front and sent it to assemble at Shanghai for tropical training and the southern operations [[bk:senshi-090:454-455]]."
+    },
+    {
+      "date": "1942-04-03",
+      "title": "Breaking Bataan",
+      "text": "After a massive bombardment it attacked at Mount Samat beside the 65th Brigade. The peninsula surrendered on 9 April."
+    },
+    {
+      "date": "1942-05-05",
+      "title": "Corregidor",
+      "text": "The 61st Infantry landed at night on the island's tail with tank support. The fortress surrendered the next day."
+    },
+    {
+      "date": "1942-07",
+      "title": "Home",
+      "text": "The division returned to Osaka and was stood down."
+    },
+    {
+      "date": "1943-10-10",
+      "title": "Back overseas",
+      "text": "Sailed from Moji for Sumatra. The transport Chicago Maru was sunk on 15 October, and some units were held up in Taiwan."
+    },
+    {
+      "date": "1943-11",
+      "title": "Padang",
+      "text": "Guarded the west coast of Sumatra, where it also helped train local militia."
+    },
+    {
+      "date": "1945-01-14",
+      "title": "To 15th Army",
+      "text": "Assigned to 15th Army and sent to Thailand, where its headquarters ended the war at Lampang."
+    }
+  ],
+  "detached": [],
+  "sources": [
+    "en:4th Division (Imperial Japanese Army)",
+    "ja:第4師団 (日本軍)",
+    "ja:歩兵第61連隊",
+    "ja:フィリピンの戦い (1941年-1942年)",
+    "ja:第14方面軍 (日本軍)",
+    "ja:第15軍 (日本軍)",
+    "en:Battle of Bataan",
+    "en:Battle of Corregidor",
+    "en:Battle of Changsha (1941)",
+    "bk:peattie-battle:224",
+    "bk:peattie-battle:227",
+    "bk:hayashi-kogun:38",
+    "bk:hayashi-kogun:187",
+    "bk:hayashi-kogun:228",
+    "bk:hayashi-kogun:240",
+    "bk:rottman-usmc:269",
+    "bk:rottman-usmc:270",
+    "bk:dunnigan-encyc:329",
+    "bk:senshi-090:214-215",
+    "bk:senshi-090:348-349",
+    "bk:senshi-090:410-411",
+    "bk:senshi-090:454-455",
+    "bk:hsu-chang:334",
+    "bk:hsu-chang:346"
+  ],
+  "uncertain": [
+    "Move to Manchuria: EN dates the assignment to 10 February 1937 but has the division leaving Osaka in September 1937. JA says February and the 61st Infantry page April 1937, which is used.",
+    "JA says it became an IGHQ reserve after Changsha but gives no date or place. November 1941 and Shanghai are general knowledge; it is absent from the 11th Army list for December 1941. The Japanese official history now supplies both: Imperial General Headquarters took it out of 11th Army on 8 November 1941 and told it to assemble at Shanghai [[bk:senshi-090:454-455]].",
+    "JA skips Sumatra and has it joining 15th Army in September 1943. EN and the JA 61st Infantry page both give the Sumatra garrison.",
+    "The 61st Infantry page has that regiment moving to the Burma front in June 1944, earlier than the division.",
+    "EN puts the division at Nomonhan under 6th Army only on the 2nd Division page.",
+    "The Changsha excursion follows [[en:Battle of Changsha (1941)]]; the return date to Anlu is a guess.",
+    "Second Changsha: Peattie gives 28 September for the fall of Changsha and 1 October for the start of the withdrawal [[bk:peattie-battle:227]]; the stay keeps 27 September from the EN battle page [[en:Battle of Changsha (1941)]]. The Japanese official history also has the city cleared on 28 September, with the division's main body arriving on the 29th [[bk:senshi-090:410-411]].",
+    "Corregidor: the story entry has the surrender on 6 May, which agrees with Rottman's span of the defence, 26 December 1941 to 6 May 1942 [[bk:rottman-usmc:269]]; Hayashi gives 7 May for the fall of Corregidor [[bk:hayashi-kogun:38]].",
+    "Sumatra and Thailand dates: Dunnigan has the division sent to Sumatra in September 1943 and moved to Bangkok in April 1945 [[bk:dunnigan-encyc:329]]; the stays here have it sailing on 10 October 1943 (in Sumatra from November) and passing to 15th Army on 14 January 1945 [[ja:第4師団 (日本軍)]]. Hayashi's chronology lists the 4th Division as ordered mobilised in September 1943 [[bk:hayashi-kogun:187]], which fits the 'remobilised in September' reading.",
+    "Commanders: Hayashi's biographies agree with Yamashita Tomoyuki from September 1939 and Kitano Kenzo from July 1940 [[bk:hayashi-kogun:240; bk:hayashi-kogun:228]].",
+    "Arrival in China: Hsu and Chang's order-of-battle chart lists the 4th Division under Kitano Kenzo among the forces at Zaoyang-Yichang in mid-April 1940, 'transferred from Manchuria in May and June', and puts part of it in southern Henan in January-February 1940 [[bk:hsu-chang:334]]; [[bk:hsu-chang:346]]. The Japanese official history has the division mobilised at Jiamusi under Yamashita Tomoyuki, attached to 11th Army on 1 July 1940 and arriving near Anlu in mid-July [[bk:senshi-090:214-215]], which agrees with the stays and commander list here; the Chinese dating (and Kitano's earlier command) is not followed."
+  ],
+  "weak": [
+    [
+      "1942-07",
+      "1943-09",
+      "Stood down in Japan after the Philippines; no division existed until it was re-mobilised in September 1943 [[ja:第4師団 (日本軍)]]"
+    ]
+  ]
+}

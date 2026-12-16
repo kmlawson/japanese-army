@@ -1,0 +1,104 @@
+{
+ "id": "imb68",
+ "name": "68th Brigade",
+ "ja": "第68旅団",
+ "callsign": "星 Hoshi (Star)",
+ "kind": "brigade",
+ "cohort": "detached",
+ "home": "Kungchuling, Manchuria (military school training regiment)",
+ "raised": "1944-06-19",
+ "ended": "1945-02",
+ "fate": "destroyed",
+ "fateNote": "Destroyed on Leyte, 1945",
+ "tag": "A late reinforcement swallowed by Leyte",
+ "stays": [
+  {
+   "from": "1944-06-19",
+   "th": "MAN",
+   "army": "kwantung",
+   "place": "Kungchuling, Manchuria",
+   "note": "Formed from the Kungchuling Military School training regiment."
+  },
+  {
+   "from": "1944-07",
+   "th": "FOR",
+   "army": "taiwan",
+   "place": "Keelung, Taiwan",
+   "note": "Moved to the Formosa Army; the 126th Infantry gained a third battalion in September."
+  },
+  {
+   "from": "1944-12-07",
+   "th": "PHI",
+   "army": "a35",
+   "place": "Western Leyte",
+   "note": "Landed at San Isidro on 7 December with most heavy equipment lost to bombing [[ja:レイテ島の戦い]]. Hayashi places the brigade in the mid-November Leyte narrative: it had been expected to advance on the left of the 1st Division after landing at San Isidro but 'did not even reach the battlefield' [[bk:hayashi-kogun:125]]."
+  }
+ ],
+ "regiments": [
+  "126th Infantry"
+ ],
+ "regimentNote": "The brigade was built round the 126th Infantry, which began with two battalions and received a third in September 1944. A brigade artillery unit grew to regimental size in the same month.",
+ "commanders": [
+  {
+   "name": "Kurisu Takeo",
+   "ja": "栗栖猛夫",
+   "from": "1944-07"
+  },
+  {
+   "name": "Oki Shizuo",
+   "ja": "沖静夫",
+   "from": "1945-02"
+  }
+ ],
+ "strengthNote": "Ness gives 4,376 men at formation and 5,992 on 22 September 1944 [[bk:ness-1:192]].",
+ "summary": "Formed in Manchuria in June 1944 from a military school training regiment, the brigade was sent to Taiwan and then to Leyte in December 1944 under the 35th Army. The battle was by then close to its end, and Ness says the brigade was destroyed in the Philippines.",
+ "story": [
+  {
+   "date": "1944-06-19",
+   "title": "Formed in Manchuria",
+   "text": "The brigade was raised from the Kungchuling training regiment around the 126th Infantry, with an artillery unit and engineers [[bk:ness-1:192]]."
+  },
+  {
+   "date": "1944-12",
+   "title": "Sent to Leyte",
+   "text": "The brigade is listed on Leyte from December 1944, under the operational control of the 35th Army."
+  },
+  {
+   "date": "1945-02-07",
+   "title": "Kurisu leaves for the 26th Division; Oki succeeds",
+   "text": "After the 26th Division's commander was killed, Kurisu is listed as its acting commander; he was killed on 17 July. JA's Leyte table names Major General Oki Shizuo as his successor at the brigade, killed in action [[ja:レイテ島の戦い]]."
+  }
+ ],
+ "detached": [],
+ "splitFrom": null,
+ "mergeTo": null,
+ "sources": [
+  "en:Independent Mixed Brigades",
+  "ja:第35軍 (日本軍)",
+  "ja:第14方面軍 (日本軍)",
+  "ja:第26師団 (日本軍)",
+  "bk:ness-1:192",
+  "bk:ness-1:192-193",
+  "bk:ness-1:193",
+  "ja:レイテ島の戦い",
+  "bk:hayashi-kogun:125"
+ ],
+ "uncertain": [
+  "The cache supports only a thin outline: EN's table (Keelung, July 1944; Leyte, December 1944) [[en:Independent Mixed Brigades]] and two JA orders of battle [[ja:第35軍 (日本軍); ja:第14方面軍 (日本軍)]].",
+  "Ness dates the move to the Formosa Army to June 1944 [[bk:ness-1:192-193]]; EN's table gives July 1944 for Keelung [[en:Independent Mixed Brigades]]. July is used for the stay.",
+  "The Manchuria stay's army (Kwantung) is inferred from the place; Ness gives only 'Manchuria'.",
+  "EN calls it an Independent Mixed Brigade, but JA lists it simply as the 68th Brigade (第68旅団), and Ness calls it the 68th Brigade.",
+  "Kurisu's command of this brigade is from general knowledge, not the cache; the cache only shows him as acting commander of the 26th Division from 1945-02-07 [[ja:第26師団 (日本軍)]]. The 'destroyed' verdict rests on Ness [[bk:ness-1:193]]; the end date is not given.",
+  "The Taiwan Army became the 10th Area Army during this stay; the pure renaming is not shown.",
+  "The end date of February 1945 is inferred: the brigade commander Kurisu became acting commander of the 26th Division on 7 February 1945 [[ja:第26師団 (日本軍)]], and no source here dates the brigade's own end. The map no longer draws the brigade to August 1945.",
+  "Kurisu left the brigade for the 26th Division on 7 February 1945; JA names Maj. Gen. Oki Shizuo as his successor, killed in action, with no date given, so 'from 1945-02' is approximate [[ja:レイテ島の戦い]]. The brigade's end date is approximate for the same reason.",
+  "Timing of the brigade's arrival on Leyte: this stay uses 7 December from the JA battle page [[ja:レイテ島の戦い]], but Hayashi mentions the brigade, already landed at San Isidro and failing to join the front, in the account of 14 to 18 November and before the 26th Division's mid-November arrival [[bk:hayashi-kogun:125]]. Hayashi's phrasing may describe the plan rather than a landing date; the 7 December date is kept and the discrepancy left open."
+ ],
+ "weak": [
+  [
+   "1944-12-07",
+   "1945-02",
+   "Convoy bombed just before landing on 7 December and most heavy equipment lost; 6,302 of 6,392 died on Leyte [[ja:レイテ島の戦い]]"
+  ]
+ ]
+}

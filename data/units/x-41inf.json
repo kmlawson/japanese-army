@@ -1,0 +1,156 @@
+{
+ "id": "x-41inf",
+ "name": "41st Infantry Regiment",
+ "ja": "歩兵第41連隊",
+ "callsign": null,
+ "kind": "regiment",
+ "cohort": "detached",
+ "home": "Fukuyama, Hiroshima",
+ "raised": "1896",
+ "ended": "1943-08",
+ "fate": "merged",
+ "fateNote": "Joined the 30th Division; went to Leyte in Oct 1944 and was destroyed there by mid-1945",
+ "tag": "From Malaya to Kokoda, then death on Leyte",
+ "stays": [
+  {
+   "from": "1942-04-16",
+   "th": "PHI",
+   "army": "a14",
+   "place": "Panay",
+   "note": "Landed on Panay 16-18 April as the Kawamura Detachment [[en:5th Division (Imperial Japanese Army)]]."
+  },
+  {
+   "from": "1942-05-03",
+   "th": "PHI",
+   "army": "a14",
+   "place": "Cagayan, Mindanao",
+   "note": "Landed on Mindanao's north coast; the American commander surrendered on 10 May."
+  },
+  {
+   "from": "1942-06-28",
+   "th": "PHI",
+   "army": "a17",
+   "place": "Davao",
+   "note": "Became the Yazawa Detachment; reached Davao on 28 June."
+  },
+  {
+   "from": "1942-08-21",
+   "th": "NGS",
+   "army": "a17",
+   "place": "Gona → Isurava → Oivi",
+   "note": "Attached to the South Seas Detachment for the Port Moresby march."
+  },
+  {
+   "from": "1942-11",
+   "th": "NGS",
+   "army": "a18",
+   "place": "Kumusi → Buna–Giruwa",
+   "note": "Shattered at Oivi–Gorari, then fought on the coast until January 1943."
+  },
+  {
+   "from": "1943-02",
+   "th": "NGS",
+   "army": "a18",
+   "place": "Buna–Giruwa",
+   "note": "Survivors only, left after the Giruwa position fell; rebuilt in the 30th Division from August."
+  }
+ ],
+ "regiments": [
+  "41st Infantry (Fukuyama)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Yazawa Kiyomi",
+   "ja": "矢沢清美",
+   "from": "1942-02-08"
+  },
+  {
+   "name": "Sumitani Takayoshi",
+   "ja": "炭谷鷹義",
+   "from": "1943-02-09"
+  }
+ ],
+ "strengthNote": "Sources differ on the Kawamura Detachment (HQ 9th Infantry Brigade and the 41st Infantry): 4,160 in EN [[en:5th Division (Imperial Japanese Army)]], 2,667 in Rottman [[bk:rottman-conquest:69]]. EN cites Milner for about 900 men gathered at the coast under Yazawa after the Kumusi crossing, and about 1,200 are said to have crossed the river [[en:Kokoda Track campaign]]. About 80 men were left on Leyte by mid-June 1945.",
+ "summary": "Taken from the 5th Division after Singapore, the regiment never went back. It fought in the Philippines and was then wrecked in Papua. Rebuilt as part of the 30th Division, it was sent to Leyte and died there.",
+ "story": [
+  {
+   "date": "1942-04-16",
+   "title": "Panay",
+   "text": "With a 5th Division brigade headquarters, the regiment landed to clear the central Philippines."
+  },
+  {
+   "date": "1942-05-10",
+   "title": "Mindanao surrenders",
+   "text": "A week after it landed at Cagayan, the American commander on Mindanao gave up."
+  },
+  {
+   "date": "1942-08-21",
+   "title": "Landing at Basabua (Gona)",
+   "text": "The regiment reached Papua at the Buna area to reinforce the South Seas Detachment [[ja:ポートモレスビー作戦]]. It joined the fighting at Isurava at the end of the month."
+  },
+  {
+   "date": "1942-11-10",
+   "title": "Oivi–Gorari",
+   "text": "Holding the rear, it was routed and lost its heavy weapons. EN reports about 900 survivors gathered at the coast under Colonel Yazawa [[en:Kokoda Track campaign]]."
+  },
+  {
+   "date": "1943-01-20",
+   "title": "End in Papua",
+   "text": "Only a few survivors got away after the position at Giruwa collapsed. JA gives Yazawa's death as 5 February 1943 [[ja:歩兵第41連隊]]."
+  },
+  {
+   "date": "1943-08",
+   "title": "Joins the 30th Division",
+   "text": "The regiment was rebuilt under a division assembled at Pyongyang from regiments of other divisions."
+  },
+  {
+   "date": "1944-10-26",
+   "title": "Leyte",
+   "text": "Battalions landed on Leyte and were ordered to Jaro, which fell before they could hold it. They fought on in the central mountains."
+  },
+  {
+   "date": "1945-07-15",
+   "title": "Last stand",
+   "text": "By mid-June about 80 men were left. Colonel Sumitani is said to have burned the colours and killed himself about this date."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d5",
+  "date": "1942-03"
+ },
+ "mergeTo": {
+  "unit": "d30",
+  "date": "1943-08"
+ },
+ "sources": [
+  "ja:歩兵第41連隊",
+  "ja:第5師団 (日本軍)",
+  "en:5th Division (Imperial Japanese Army)",
+  "ja:フィリピンの戦い (1941年-1942年)",
+  "ja:ポートモレスビー作戦",
+  "en:Kokoda Track campaign",
+  "ja:第30師団 (日本軍)",
+  "en:30th Division (Imperial Japanese Army)"
+ ],
+ "uncertain": [
+  "The 30th Division was ordered formed on 1943-05-14, but the regiment's own page dates the transfer to August 1943; the latter is used.",
+  "The cache does not say where the regiment was between January and August 1943 or when it reached Korea, so no Korea stay is shown. Leyte is told in the story because the regiment was then part of the 30th Division.",
+  "EN says the regiment was held in reserve at Isurava; JA says the regiment joined the fighting there on 30 August.",
+  "Yazawa is recorded as killed on 1943-02-05.",
+  "Stories after August 1943 are told for the 30th Division period, after the regiment's own entry here ends in a merger.",
+  "The Kawamura Detachment strength is 4,160 in EN and 2,667 in Rottman; neither is chosen. The earlier figure of 1,900 at the start of the Kokoda advance is not in any source here and was dropped.",
+  "Landing dates: the regiment is shown on Panay from 16 April and Cagayan from 3 May, not from March, because it was still in Malaya or at sea in March [[en:5th Division (Imperial Japanese Army)]]. The stay at Davao begins on 28 June, the arrival date in the stay note. The cache is silent on the survivors between February and August 1943; the last Papua stay is an assumption.",
+  "EN's 5th Division page puts the Yazawa Detachment 'in Cagayan on north coast of Luzon'; Cagayan de Oro on Mindanao is used because the Kawamura Detachment landed on Mindanao's north coast on 3 May [[en:5th Division (Imperial Japanese Army); bk:rottman-conquest:72]].",
+  "JA lists Sumitani's death as 17 June 1945 in the commander table and as a suicide about 15 July in the text [[ja:歩兵第41連隊]]; the story uses the hearsay date.",
+  "The 41st landed on Leyte on 20 October (EN) or after sailing on 24 October (JA) [[en:30th Division (Imperial Japanese Army); ja:レイテ島の戦い]]; 26 October is the order to Jaro."
+ ],
+ "weak": [
+  [
+   "1942-11-10",
+   "1943-08",
+   "Routed at Oivi-Gorari (about 900 of about 1,900 got out), then destroyed at Giruwa by 20 January 1943; only survivors remained until the regiment was rebuilt in the 30th Division [[en:Kokoda Track campaign; en:5th Division (Imperial Japanese Army); ja:歩兵第41連隊]]"
+  ]
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "gd3",
+ "name": "3rd Guards Division",
+ "ja": "近衛第3師団",
+ "callsign": "範 Han",
+ "kind": "guards",
+ "cohort": "late",
+ "home": "Tokyo",
+ "raised": "1944-07-18",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "At Naruto, Chiba, at the surrender",
+ "tag": "Guards reserve posted to the Chiba beaches",
+ "stays": [
+  {
+   "from": "1944-07-18",
+   "th": "JPN",
+   "army": "district",
+   "place": "Tokyo",
+   "note": "Raised from the 2nd Guards Division’s depot."
+  },
+  {
+   "from": "1945-04",
+   "th": "JPN",
+   "army": "a52",
+   "place": "Naruto, eastern Chiba",
+   "note": "Prepared to oppose an Allied landing in the Kanto. Hayashi's list of August 1945 puts it near Naruto in 52nd Army (Shigeta, Susui, Chiba) with the 152nd, 234th and 147th Divisions [[bk:hayashi-kogun:164]]; Rottman's order of battle for the expected invasion shows the 52nd Army, under 12th Area Army, defending Kujukuri Beach with the same four divisions and the 3rd Tank Brigade [[bk:rottman-usmc:380]]."
+  }
+ ],
+ "regiments": [
+  "8th Guards Infantry (Tokyo)",
+  "9th Guards Infantry (Kofu)",
+  "10th Guards Infantry (Sakura)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Hayashi Yoshitaro",
+   "ja": "林芳太郎",
+   "from": "1944-07-18"
+  },
+  {
+   "name": "Yamazaki Seiji",
+   "ja": "山崎清次",
+   "from": "1945-05-23"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The last Guards division, raised in Tokyo in July 1944 and kept in Japan. In 1945 it belonged to 52nd Army in Chiba, waiting for an invasion that never came.",
+ "story": [
+  {
+   "date": "1944-07-18",
+   "title": "Raised from depot troops",
+   "text": "The depot of the 2nd Guards Division, then on Sumatra, supplied the core."
+  },
+  {
+   "date": "1945-04",
+   "title": "Coast defence in Chiba",
+   "text": "Under 52nd Army the division prepared for the decisive battle planned on the home islands."
+  },
+  {
+   "date": "1945-08-15",
+   "title": "War ends without combat",
+   "text": "It was around Naruto, in Chiba, when Japan surrendered."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "ja:近衛師団",
+  "en:3rd Guards Division (Imperial Japanese Army)",
+  "ja:第12方面軍 (日本軍)",
+  "ja:第1総軍 (日本軍)",
+  "bk:ness-1:54",
+  "bk:rottman-south:18-19",
+  "bk:hayashi-kogun:164",
+  "bk:hayashi-kogun:229",
+  "bk:rottman-usmc:380",
+  "bk:dunnigan-encyc:328"
+ ],
+ "uncertain": [
+  "The raising date is given as 18 July 1944 by JA [[ja:近衛師団]], 6 July 1944 by Ness's table [[bk:ness-1:54]], and April 1944 by Rottman [[bk:rottman-south:18-19]]. JA is used.",
+  "The date of its transfer to 52nd Army is inferred from that army’s appearance under 12th Area Army in April 1945. Higher command before then (Eastern District) is also inferred.",
+  "The date of the move to Chiba is not given.",
+  "Raising date: Dunnigan gives April 1944 at Tokyo [[bk:dunnigan-encyc:328]], which agrees with Rottman's April and not with JA's 18 July [[ja:近衛師団; bk:rottman-south:18-19]].",
+  "Origin: Hayashi's biography of Kuribayashi has him commanding the 2nd Imperial Guard Depot Division from June 1943 until his move to the 109th Division in May 1944 [[bk:hayashi-kogun:229]]; if the 3rd Guards grew from that depot as the JA page says, he led its nucleus. Hayashi does not make the link."
+ ]
+}

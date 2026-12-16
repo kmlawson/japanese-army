@@ -1,0 +1,139 @@
+{
+ "id": "aa6",
+ "name": "6th Area Army",
+ "ja": "第6方面軍",
+ "callsign": "統 To",
+ "level": "area",
+ "theatre": "CCH",
+ "hq": "Hankou",
+ "periods": [
+  {
+   "from": "1944-08-25",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1944-08-25",
+   "army": "cea"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Okamura Yasuji",
+   "ja": "岡村寧次",
+   "from": "1944-08-25"
+  },
+  {
+   "name": "Okabe Naozaburo",
+   "ja": "岡部直三郎",
+   "from": "1944-11-22"
+  }
+ ],
+ "tag": "Directed the second half of Ichi-Go, from Hengyang to Guangxi",
+ "summary": "The 6th Area Army was formed at Hankou in August 1944, after the long siege of Hengyang. Its job was to carry Ichi-Go on into Guangxi with the 11th Army from the north and the 23rd Army from Guangdong. Guilin and Liuzhou fell on the same day in November, and the link with Indochina was made in December. The gains could not be supplied or defended. By the summer of 1945 the area army was pulling out of Guangxi, and a second offensive toward Zhijiang had failed.",
+ "story": [
+  {
+   "date": "1944-08-25",
+   "title": "Formed at Hankou",
+   "text": "Okamura was moved from north China to command it, with the 11th and 34th Armies. The 20th Army headquarters joined in October. Kogun dates the creation to 23 August and says the first order of battle held the 11th Army (3rd, 13th, 34th, 40th, 58th and 116th Divisions), the 23rd Army (22nd and 104th), the 34th Army (39th Division) and the 27th, 64th and 68th Divisions directly, with the 20th Army joining on 27 September [[bk:hayashi-kogun:89-90; bk:hayashi-kogun:189]]."
+  },
+  {
+   "date": "1944-09",
+   "title": "Advance to the Guangxi border",
+   "text": "The 11th Army moved down the railway from Hengyang, outrunning its orders more than once. The area army halted it to wait for supplies."
+  },
+  {
+   "date": "1944-11-03",
+   "title": "Guilin and Liuzhou",
+   "text": "The general attack began on 3 November. Yokoyama sent divisions to Liuzhou that were meant for Guilin, and both cities fell on the 10th."
+  },
+  {
+   "date": "1944-11-24",
+   "title": "Nanning and the Indochina link",
+   "text": "Part of the 11th Army took Nanning, the last American air base in the area, on 24 November. A force from the Southern Army crossed the Indochina frontier on 28 November and met the troops pushing south from Nanning on 10 December [[bk:hayashi-kogun:89]]."
+  },
+  {
+   "date": "1944-12",
+   "title": "Into Guizhou",
+   "text": "Forward troops reached Dushan, which caused alarm in Chongqing, and then turned back. Others met a column from Indochina on 10 December."
+  },
+  {
+   "date": "1945-01",
+   "title": "Canton-Hankou railway",
+   "text": "The 20th and 23rd Armies cleared the southern part of the line. The airfield at Suichuan was taken at the end of the month."
+  },
+  {
+   "date": "1945-04-09",
+   "title": "Zhijiang",
+   "text": "The 20th Army attacked toward the air base in western Hunan and was driven back with heavy losses by early June."
+  },
+  {
+   "date": "1945-05-28",
+   "title": "Order to withdraw",
+   "text": "Tokyo and Nanjing ordered Guangxi to be given up. The 11th Army fell back through Liuzhou and Guilin, followed by Chinese troops."
+  },
+  {
+   "date": "1945-08",
+   "title": "Surrender",
+   "text": "Okabe surrendered at Hankou. He was held for trial as a war criminal and died in custody in 1946."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1944-08",
+   "title": "First order of battle (Kogun)",
+   "items": [
+    "11th Army (Yokoyama Isamu): 3rd, 13th, 34th, 40th, 58th, 116th Divisions",
+    "23rd Army (Tanaka Kyuichi): 22nd, 104th Divisions",
+    "34th Army (Sano Tadayoshi): 39th Division",
+    "Direct: 27th, 64th, 68th Divisions",
+    "20th Army (Banzai Kazuyoshi) added 27 September: 27th, 64th, 68th, 116th Divisions"
+   ]
+  },
+  {
+   "date": "1944-09",
+   "title": "Before the Guangxi offensive",
+   "items": [
+    "11th Army",
+    "34th Army",
+    "23rd Army cooperating from Guangdong",
+    "20th Army from October"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "11th Army: 58th Division",
+    "20th Army: 64th, 68th, 116th Divisions",
+    "Direct: 132nd Division; 17th, 83rd, 84th, 85th Independent Mixed Brigades; 5th Independent Infantry Brigade and others"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第6方面軍 (日本軍)",
+  "ja:第11軍 (日本軍)",
+  "ja:第20軍 (日本軍)",
+  "ja:大陸打通作戦",
+  "en:Sixth Area Army",
+  "en:Operation Ichi-Go",
+  "en:Battle of West Hunan",
+  "bk:hayashi-kogun:88-89",
+  "bk:hayashi-kogun:89",
+  "bk:hayashi-kogun:89-90",
+  "bk:hayashi-kogun:90",
+  "bk:hayashi-kogun:189",
+  "bk:hayashi-kogun:233"
+ ],
+ "uncertain": [
+  "The English page says the area army saw no significant combat; the Japanese page and the campaign pages contradict this.",
+  "The numbering of the direct infantry brigades differs between the Japanese lists.",
+  "Okabe's death in custody in 1946 is from general knowledge.",
+  "Commander at formation: Kogun's text names Okabe Naosaburo as commander of the new area army [[bk:hayashi-kogun:89]], while its biographical digest says Okamura commanded the Sixth Area Army from August 1944 [[bk:hayashi-kogun:233]] and Kogun puts Okamura at the head of the China Expeditionary Army from November 1944. The story follows the Japanese page: Okamura first, Okabe from 22 November. Contradictory evidence inside one book.",
+  "Creation date: 23 August 1944 in Kogun's text and war diary [[bk:hayashi-kogun:89; bk:hayashi-kogun:189]], 25 August on the Japanese page (used).",
+  "The 20th Army: Kogun dates its joining to 27 September 1944, with its move from Manchuria to the Hengyang area on the same day [[bk:hayashi-kogun:90; bk:hayashi-kogun:189]], where the story says October. The 23rd and 34th Armies were in the first order of battle in Kogun, but the September snapshot calls the 23rd Army only cooperating and shows the 34th without divisions; contradictory evidence.",
+  "Kogun's dates for the 11th Army: it moved on 27 May, took Changsha on 18 June and Hengyang on 8 August, and went on again about 28 August; Lingling airfield fell on 6 September and Guilin and Liuzhou on 10 November [[bk:hayashi-kogun:88-89]]. Kogun does not say that the area army halted the advance for supplies."
+ ]
+}

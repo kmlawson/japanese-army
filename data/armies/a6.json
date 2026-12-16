@@ -1,0 +1,129 @@
+{
+ "id": "a6",
+ "name": "6th Army",
+ "ja": "第6軍",
+ "callsign": "守 Mamoru",
+ "level": "army",
+ "theatre": "MAN",
+ "hq": "Hailar → Hangzhou (1945)",
+ "periods": [
+  {
+   "from": "1939-08-04",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1939-08-04",
+   "army": "kwantung"
+  },
+  {
+   "from": "1942-07-04",
+   "army": "aa2"
+  },
+  {
+   "from": "1943-10-29",
+   "army": "aa3"
+  },
+  {
+   "from": "1945-01-25",
+   "army": "cea"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Ogisu Rippei",
+   "ja": "荻洲立兵",
+   "from": "1939-08-01"
+  },
+  {
+   "name": "Yasui Toji",
+   "ja": "安井藤治",
+   "from": "1939-11-06"
+  },
+  {
+   "name": "Kita Seiichi",
+   "ja": "喜多誠一",
+   "from": "1941-10-15"
+  },
+  {
+   "name": "Ishiguro Teizo",
+   "ja": "石黒貞蔵",
+   "from": "1943-03-01"
+  },
+  {
+   "name": "Sogawa Jiro",
+   "ja": "十川次郎",
+   "from": "1944-01-07"
+  }
+ ],
+ "tag": "Created for Nomonhan and beaten there within weeks",
+ "summary": "The 6th Army was formed in August 1939 to take over the fighting at Nomonhan. Before it was ready, the Soviet offensive of 20 August surrounded its main division. It stayed at Hailar for the next five years to guard western Manchuria. In January 1945 the headquarters was moved to China to prepare against an American landing on the coast south of Shanghai. It surrendered there without a major battle.",
+ "story": [
+  {
+   "date": "1939-08-04",
+   "title": "Formed during the battle",
+   "text": "Ogisu took command of the 23rd Division and the other troops on the Khalkha River. The army was still assembling when Zhukov attacked."
+  },
+  {
+   "date": "1939-08-20",
+   "title": "Destroyed on the Khalkha",
+   "text": "Soviet armour closed behind the 23rd Division by the end of the month, and relief attacks failed. Army medical returns give 7,696 killed, 8,647 wounded, 1,021 missing and 2,350 sick."
+  },
+  {
+   "date": "1941-12",
+   "title": "Western frontier",
+   "text": "The army covered the Hailar sector with the 14th and 23rd Divisions and cavalry. Plans for war with the USSR kept it on the defensive."
+  },
+  {
+   "date": "1945-01-25",
+   "title": "Moved to China",
+   "text": "The headquarters was put under the China Expeditionary Army and sent to the Hangzhou area. Its former divisions had already gone to Palau and Luzon. Hayashi's chronology lists the order moving the 6th Army headquarters from Manchuria to the Shanghai area among the January 1945 entries, and says it was one of the forces concentrated around Shanghai and Hangzhou to meet an expected landing on the lower Yangtze [[bk:hayashi-kogun:167; bk:hayashi-kogun:190]]."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1939-08",
+   "title": "At Nomonhan",
+   "items": [
+    "23rd Division",
+    "8th Border Garrison Unit"
+   ]
+  },
+  {
+   "date": "1941-12",
+   "title": "Western Manchuria",
+   "items": [
+    "14th, 23rd Divisions",
+    "3rd Cavalry Brigade"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "Zhejiang",
+   "items": [
+    "70th, 133rd Divisions",
+    "62nd, 89th, 91st Independent Mixed Brigades"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第6軍 (日本軍)",
+  "ja:第14師団 (日本軍)",
+  "ja:第23師団 (日本軍)",
+  "ja:関東軍",
+  "en:Sixth Army (Japan)",
+  "en:Battles of Khalkhin Gol",
+  "bk:ness-1:46",
+  "bk:hayashi-kogun:167",
+  "bk:hayashi-kogun:190"
+ ],
+ "uncertain": [
+  "The English page places the army on the Wuhan-Changsha front in 1945; the Japanese page has it at Hangzhou, which is used here.",
+  "The English page dates the transfer 26 January 1945.",
+  "Nomonhan losses vary by source; these are the army's medical returns for the whole campaign.",
+  "Ness shows the 2nd Area Army over the 4th and 6th Armies from its activation on 4 July 1942 until the 3rd Area Army replaced it [[bk:ness-1:46]]. The Japanese pages cited here give only the Kwantung Army and, later, the 3rd Area Army, so the aa2 interval rests on Ness alone.",
+  "Hayashi dates the order to January 1945 but gives no day [[bk:hayashi-kogun:190]]; the 25 January date here is from the Japanese page."
+ ]
+}

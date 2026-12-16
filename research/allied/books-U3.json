@@ -1,0 +1,293 @@
+{
+ "agent": "U3",
+ "units": [
+  {
+   "id": "us-24infdiv",
+   "name": "24th Infantry Division (US)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-04-22",
+     "to": "1944-05-04",
+     "place": "Tanahmerah Bay, Hollandia",
+     "ll": [
+      140.2,
+      -2.6
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Landed at Tanahmerah Bay as Task Force NOISELESS, with a tank company of Marines attached for a few days.",
+     "src": [
+      "bk:rottman-usmc:311"
+     ]
+    },
+    {
+     "from": "1944-10-20",
+     "to": "",
+     "place": "Leyte (north, Tacloban side)",
+     "ll": [
+      125.0,
+      11.2
+     ],
+     "q": "sure",
+     "vs": [
+      "d16",
+      "d26"
+     ],
+     "note": "X Corps (1st Cavalry and 24th Infantry Divisions) landed north of the XXIV Corps beaches on 20 October; the opposing 35th Army included the reinforced 16th Division, and the 26th arrived in mid-November.",
+     "src": [
+      "bk:rottman-usmc:347",
+      "bk:rottman-usmc:348"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-25infdiv",
+   "name": "25th Infantry Division (US)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-07-22",
+     "to": "1943-08",
+     "place": "New Georgia (Munda)",
+     "ll": [
+      157.25,
+      -8.33
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "First elements arrived to reinforce the 37th Division at Munda; a regiment (35th Infantry) went to Vella Lavella in August.",
+     "src": [
+      "bk:rottman-usmc:283",
+      "bk:rottman-usmc:286"
+     ]
+    },
+    {
+     "from": "1945-04-19",
+     "to": "",
+     "place": "Balete Pass, Luzon",
+     "ll": [
+      121.0,
+      16.2
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Artillery of the division bombarding Japanese positions at Balete Pass on 19 April 1945 (photograph caption).",
+     "src": [
+      "bk:dunnigan-encyc:63"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-27infdiv",
+   "name": "27th Infantry Division (US)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-03",
+     "to": "1943-09",
+     "place": "Oahu, Hawaii",
+     "ll": [
+      -157.95,
+      21.45
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Whole division on Oahu by March 1942; offered to the Gilberts operation in July 1943.",
+     "src": [
+      "bk:dunnigan-encyc:263",
+      "bk:morton-strategy:472"
+     ]
+    },
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-23",
+     "place": "Makin Atoll (Butaritari)",
+     "ll": [
+      172.99,
+      3.07
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "165th Infantry (combat team) took Makin with a battalion of the 105th Infantry.",
+     "src": [
+      "bk:dunnigan-encyc:249",
+      "bk:hayashi-kogun:205"
+     ]
+    },
+    {
+     "from": "1944-06-16",
+     "to": "",
+     "place": "Saipan",
+     "ll": [
+      145.75,
+      15.2
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Landed from floating reserve on D+1 between two Marine divisions; criticised for slow progress.",
+     "src": [
+      "bk:pacific-companion:167"
+     ]
+    },
+    {
+     "from": "1945-04-09",
+     "to": "",
+     "place": "Okinawa (western sector)",
+     "ll": [
+      127.75,
+      26.3
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Landed from floating reserve on 9 April, relieved the 96th Division in the western sector and was in position by 15 April (XXIV Corps).",
+     "src": [
+      "bk:hayashi-kogun:213"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-32infdiv",
+   "name": "32nd Infantry Division (US)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-10",
+     "to": "1943-01-13",
+     "place": "Buna-Sanananda, Papua",
+     "ll": [
+      148.95,
+      -8.65
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Two regiments reached the north coast of New Guinea by air and boat by October 1942 to join the Australian 7th Division; Sanananda fell on 13 January 1943.",
+     "src": [
+      "bk:dunnigan-encyc:119",
+      "bk:morton-strategy:337"
+     ]
+    },
+    {
+     "from": "1945-10-14",
+     "to": "1946-02-28",
+     "place": "Kyushu, Japan",
+     "ll": [
+      130.6,
+      32.6
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Occupation duty under V Amphibious Corps with the 2nd and 5th Marine Divisions.",
+     "src": [
+      "bk:rottman-usmc:378"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-33infdiv",
+   "name": "33rd Infantry Division (US)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-01",
+     "to": "1945-04-26",
+     "place": "Baguio, northern Luzon",
+     "ll": [
+      120.6,
+      16.4
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Fought for Baguio in early 1945, improvising a pack train of 48 horses with captured Japanese gear.",
+     "src": [
+      "bk:dunnigan-encyc:275"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-26div",
+   "name": "26th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-06",
+     "to": "1942-12",
+     "place": "Bengal (internal security)",
+     "ll": [
+      88.4,
+      22.6
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "One of two divisions of the new XV Corps in summer 1942, tasked with internal security in Bengal and north-east India; its commander Lomax took over the Arakan front when Lloyd was removed.",
+     "src": [
+      "bk:holland-burma44:ch1"
+     ]
+    },
+    {
+     "from": "1944-02-05",
+     "to": "1944-02-16",
+     "place": "Chittagong -> Bawli Bazaar (Arakan)",
+     "ll": [
+      92.2,
+      21.0
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Placed under XV Corps on 5 February and sent south from Chittagong; 1st Lincolns of the 71st Brigade met the Admin Box tanks on 15-16 February; 4th Brigade followed from the north and an entire brigade of the division was in the Kalapanzin Valley by the end.",
+     "src": [
+      "bk:holland-burma44:ch15",
+      "bk:holland-burma44:ch20",
+      "bk:holland-burma44:ch24",
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:chOOB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-36div",
+   "name": "36th British Division",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-06",
+     "to": "1944-02-20",
+     "place": "Calcutta -> Chittagong, then north of the Goppe Pass",
+     "ll": [
+      91.8,
+      22.35
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "In Calcutta at the end of January; ordered to Chittagong (due by 15 February) to replace 26th Indian Division as reserve; reported advancing from the north and clearing the Goppe Pass towards the end of the Admin Box battle.",
+     "src": [
+      "bk:holland-burma44:ch15",
+      "bk:holland-burma44:ch24",
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:chOOB"
+     ]
+    }
+   ]
+  }
+ ]
+}

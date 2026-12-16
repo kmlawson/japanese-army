@@ -1,0 +1,2892 @@
+{
+ "group": "nra-north-3738",
+ "units": [
+  {
+   "id": "c-a29",
+   "name": "29th Army",
+   "zh": "第二十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-07-07",
+     "to": "1937-07-28",
+     "place": "Beiping and Wanping, west of Beiping",
+     "ll": [
+      116.3,
+      39.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d20",
+      "imb1",
+      "imb11"
+     ],
+     "ev": "beiping",
+     "note": "Song Zheyuan's army held the Beiping area after the Marco Polo Bridge incident; heavy fighting at Nanyuan on 28 July. Hsu and Chang give Song Zheyuan's 29th Corps as four divisions (37th, 38th, 132nd, 143rd), four separate brigades, two cavalry divisions, a cavalry brigade and the Hebei peace-preservation units; the 143rd stayed in Chahar and took no part [[bk:hsu-chang:178]] [[bk:hsu-chang:179]].",
+     "src": [
+      "en:Battle of Beiping–Tianjin",
+      "bk:hsu-chang:178",
+      "bk:hsu-chang:179"
+     ]
+    },
+    {
+     "from": "1937-07-29",
+     "to": "1937-07-31",
+     "place": "Right bank of the Yongding River, south-west of Beiping",
+     "ll": [
+      116.2,
+      39.5
+     ],
+     "q": "approx",
+     "r": 40,
+     "ev": "beiping",
+     "note": "On the night of 28 July Song Zheyuan led the main force out of Beiping to the right bank of the Yongding River, leaving Zhang Zizhong in the city [[bk:hsu-chang:180]]. The Baoding retreat in the Li account is the later stage of the same move [[bk:li-north-china:45]].",
+     "src": [
+      "en:Battle of Beiping–Tianjin",
+      "bk:hsu-chang:180",
+      "bk:li-north-china:45"
+     ]
+    },
+    {
+     "from": "1937-08-01",
+     "to": "1937-09-05",
+     "place": "Jinghai and Machang, on the Tianjin-Pukow railway south of Tianjin",
+     "ll": [
+      116.9,
+      38.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d10"
+     ],
+     "ev": "railways",
+     "note": "In early August the 29th Corps (less the 143rd Division) shifted to the Tianjin-Pukow railway and held Jinghai and Machang against the Japanese 10th Division, the front line facing the enemy north of Jinghai [[bk:hsu-chang:187]] [[bk:hsu-chang:193]]. On 6 September the corps and the Hebei-Chahar peace-preservation units were reorganised into the 59th, 68th and 77th Corps and the 181st Division [[bk:hsu-chang:193]].",
+     "src": [
+      "bk:hsu-chang:187",
+      "bk:hsu-chang:193"
+     ]
+    }
+   ],
+   "note": "Song Zheyuan's army, the Chinese garrison of Beiping and Tianjin in July 1937 (the 'Corps' of Hsu and Chang). From mid-August 1937 Song also commanded the 1st Army Group along the Tianjin-Pukow railway, and on 6 September the 29th Corps was split into the 59th, 68th and 77th Corps and the 181st Division [[bk:hsu-chang:193]] [[bk:hsu-chang:216]].",
+   "src": [
+    "en:Battle of Beiping–Tianjin",
+    "en:Battle of Xuzhou",
+    "zh:抗日战争第一战区",
+    "bk:peattie-battle:161",
+    "bk:li-north-china:42",
+    "bk:li-north-china:45",
+    "bk:zh-atlas:23",
+    "bk:hsu-chang:178",
+    "bk:hsu-chang:179",
+    "bk:hsu-chang:180",
+    "bk:hsu-chang:187",
+    "bk:hsu-chang:193",
+    "bk:hsu-chang:216"
+   ]
+  },
+  {
+   "id": "c-d38-29",
+   "name": "38th Division",
+   "zh": "第三十八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a29",
+   "rows": [
+    {
+     "from": "1937-07-29",
+     "to": "1937-07-30",
+     "place": "Tianjin and Tanggu (Taku Forts)",
+     "ll": [
+      117.2,
+      39.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "ev": "beiping",
+     "note": "Defended Tianjin and the Taku Forts with the city's peace-preservation units; the division's acting commander Li Wentian held Tianjin and Huang Weigang's brigade held Taku [[bk:hsu-chang:180]]. Zhang Zizhong was ordered to withdraw toward Machang and Yangliuqing that night.",
+     "src": [
+      "en:Battle of Beiping–Tianjin",
+      "bk:hsu-chang:180"
+     ]
+    }
+   ],
+   "note": "Division of the 29th Army that held Tianjin under Zhang Zizhong's overall direction. Zhang Zizhong's name is also tied to Beiping: Song left him as acting chairman of the Hebei-Chahar Political Council and acting mayor when the army pulled out [[bk:li-north-china:45]], and Peattie says he was held in contempt from July 1937 for 'surrendering Peking without a fight' [[bk:peattie-battle:193]]. En has his division at Tianjin; the two are not in conflict.",
+   "src": [
+    "en:Battle of Beiping–Tianjin",
+    "bk:li-north-china:45",
+    "bk:peattie-battle:193",
+    "bk:hsu-chang:180"
+   ]
+  },
+  {
+   "id": "c-d132",
+   "name": "132nd Division",
+   "zh": "第一三二師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a29",
+   "rows": [
+    {
+     "from": "1937-07-28",
+     "to": "1937-07-28",
+     "place": "Nanyuan, south of Beiping",
+     "ll": [
+      116.4,
+      39.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d20",
+      "imb1",
+      "imb11"
+     ],
+     "ev": "beiping",
+     "note": "Its commander Zhao Dengyu was killed in the main Japanese attack on Nanyuan on 28 July. The corps deputy commander Dong Linge also died the same day [[bk:hsu-chang:180]]; the division later served in the 77th Corps [[bk:hsu-chang:193]].",
+     "src": [
+      "en:Battle of Beiping–Tianjin",
+      "bk:hsu-chang:180",
+      "bk:hsu-chang:193"
+     ]
+    }
+   ],
+   "note": "29th Army division destroyed in the first day of the main assault on Beiping.",
+   "src": [
+    "en:Battle of Beiping–Tianjin",
+    "bk:hsu-chang:180",
+    "bk:hsu-chang:193"
+   ]
+  },
+  {
+   "id": "c-ag1",
+   "name": "1st Army Group",
+   "zh": "第一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-12-01",
+     "to": "1938-02-06",
+     "place": "Neihuang-Taokou line and the Wei River, north bank of the Yellow River",
+     "ll": [
+      114.7,
+      35.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "After the 1st Army Group fell back from Daming (lost 11 November) to the south bank of the Wei River, it held the line Longwangmiao-Neihuang-Taokou-right bank of the Wei River through the winter [[bk:hsu-chang:191]] [[bk:hsu-chang:232]].",
+     "src": [
+      "bk:hsu-chang:191",
+      "bk:hsu-chang:232"
+     ]
+    },
+    {
+     "from": "1938-02-07",
+     "to": "1938-03-03",
+     "place": "Baolian Temple, Qixian and Xinxiang, then west to Jiyuan, Yangcheng and southern Shanxi",
+     "ll": [
+      112.8,
+      35.4
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "d14",
+      "a1"
+     ],
+     "note": "The Japanese 14th Division (1st Army) attacked the Baolian Temple position on 7 February; the group fell back on Qixian and Xinxiang (15-17 February) and then west by Jiyuan and Yangcheng, reaching Jiangxian, Maojinduo and Xiaxian in southern Shanxi on 3 March [[bk:hsu-chang:232]].",
+     "src": [
+      "bk:hsu-chang:232"
+     ]
+    },
+    {
+     "from": "1938-03-04",
+     "to": "1938-05-31",
+     "place": "Taihang mountains (Linxian and Linchuan), then the south bank of the Yellow River",
+     "ll": [
+      113.9,
+      35.7
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Sent into the mountains of Linxian and Linchuan for guerrilla work southeast of the Taihang range, then withdrawn to the south bank of the Yellow River for replenishment; its 59th Corps had already gone to the 5th War Area in January and the 77th and 68th Corps were pulled east in March [[bk:hsu-chang:232]] [[bk:hsu-chang:233]]. The zh 1st War Area page also has the group on the Pinghan line in northern Henan.",
+     "src": [
+      "bk:hsu-chang:232",
+      "bk:hsu-chang:233",
+      "zh:抗日战争第一战区"
+     ]
+    }
+   ],
+   "note": "Song Zheyuan's command from August 1937 (appointed mid-August 1937 [[bk:hsu-chang:193]]), with the 59th, 68th, 77th and 53rd Corps under it in autumn 1937 [[bk:hsu-chang:185]] [[bk:hsu-chang:186]]. On the Tianjin-Pukow railway until mid-October, then Daming and the Wei River; the separate row in the north-1937 battle file puts its August-November place at Baoding, which Hsu and Chang do not support [[bk:hsu-chang:187]] [[bk:hsu-chang:191]].",
+   "src": [
+    "zh:抗日战争第一战区",
+    "en:Battle of Xuzhou",
+    "bk:li-north-china:53",
+    "bk:hsu-chang:185",
+    "bk:hsu-chang:186",
+    "bk:hsu-chang:187",
+    "bk:hsu-chang:191",
+    "bk:hsu-chang:232",
+    "bk:hsu-chang:233"
+   ]
+  },
+  {
+   "id": "c-a53",
+   "name": "53rd Army",
+   "zh": "第五十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag1",
+   "rows": [
+    {
+     "from": "1937-08-01",
+     "to": "1937-09-18",
+     "place": "Yongqing, Bazhou and Gu'an, Yongding River line",
+     "ll": [
+      116.4,
+      39.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6",
+      "d14",
+      "a1"
+     ],
+     "ev": "railways",
+     "note": "Faced the enemy across the Yongding River at Yongqing, Bazhou and Gu'an with the 3rd Cavalry Corps; from 14 September it fought the Japanese 1st Army's main force (6th, 14th and 20th Divisions) there until the line was outflanked on 18 September [[bk:hsu-chang:187]] [[bk:hsu-chang:193]] [[bk:hsu-chang:188]]. Peattie has the corps pulling out from the 6th Division's front in mid-September [[bk:peattie-battle:162]].",
+     "src": [
+      "bk:hsu-chang:187",
+      "bk:hsu-chang:188",
+      "bk:hsu-chang:193",
+      "bk:peattie-battle:162",
+      "bk:peattie-battle:163"
+     ]
+    },
+    {
+     "from": "1937-09-19",
+     "to": "1937-10-14",
+     "place": "Xiongxian-Renqiu, then north of the Hutuo River",
+     "ll": [
+      115.9,
+      38.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a1"
+     ],
+     "ev": "railways",
+     "note": "Shifted to Xiongxian, Baigouhe and Renqiu on 18 September; delayed by floods on the Chulong and Hutuo rivers it stayed north of the Hutuo and took no part in the Baoding fighting [[bk:hsu-chang:188]] [[bk:hsu-chang:189]].",
+     "src": [
+      "bk:hsu-chang:188",
+      "bk:hsu-chang:189"
+     ]
+    },
+    {
+     "from": "1937-10-15",
+     "to": "1937-11-30",
+     "place": "Wu'an, Shahe and Renxian, Pinghan railway in southern Hebei",
+     "ll": [
+      114.4,
+      36.9
+     ],
+     "q": "approx",
+     "r": 70,
+     "ev": "railways",
+     "note": "Withdrew on 15 October by Renxian and Shahe to Wu'an, leaving Lu Chengcao's regiment as a guerrilla column in central Hebei; on 6 November the group retook Shahe and Renxian and the corps pushed to Gucheng [[bk:hsu-chang:190]] [[bk:hsu-chang:191]].",
+     "src": [
+      "bk:hsu-chang:190",
+      "bk:hsu-chang:191"
+     ]
+    },
+    {
+     "from": "1937-12-01",
+     "to": "1938-02-11",
+     "place": "Baolian Temple, north of Tangyin",
+     "ll": [
+      114.3,
+      36.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d14",
+      "a1"
+     ],
+     "note": "Took over the Baolian Temple advance position on 1 December; the 53rd Corps and the New 9th Division held it against the Japanese 14th Division until the flanks were turned on 11 February [[bk:hsu-chang:191]] [[bk:hsu-chang:232]].",
+     "src": [
+      "bk:hsu-chang:191",
+      "bk:hsu-chang:232"
+     ]
+    },
+    {
+     "from": "1938-02-12",
+     "to": "1938-03-03",
+     "place": "Jiyuan, Yangcheng and Jiangxian, on the Henan-Shanxi border",
+     "ll": [
+      112.3,
+      35.4
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d14"
+     ],
+     "note": "Withdrew with the 1st Army Group west of the Yangcheng line (Yangcheng fell on 28 February), reaching Jiangxian, Maojinduo and Xiaxian in southern Shanxi on 3 March [[bk:hsu-chang:232]].",
+     "src": [
+      "bk:hsu-chang:232"
+     ]
+    },
+    {
+     "from": "1938-03-04",
+     "to": "1938-05",
+     "place": "Southern Taihang foothills, Linxian area, northern Henan",
+     "ll": [
+      113.8,
+      36.0
+     ],
+     "q": "approx",
+     "r": 120,
+     "note": "Peattie places Wan Fulin's forces (former Northeastern Army) in the southern reaches of the Taihang foothills after the Hebei fighting [[bk:peattie-battle:313]] [[bk:peattie-battle:314]]. Hsu and Chang name the exact place: after the February fighting at Baolian Temple the corps was sent with the 1st Army Group into the mountains of Linxian and Linchuan [[bk:hsu-chang:232]].",
+     "src": [
+      "zh:抗日战争第一战区",
+      "bk:peattie-battle:313",
+      "bk:peattie-battle:314",
+      "bk:hsu-chang:232"
+     ]
+    }
+   ],
+   "note": "Army led by Wan Fulin, Northeastern Army origin. Also named in the fighting at Beiping on 28 July 1937 as a brigade of the 53rd Army. The 53rd Army is also among the four armies named for the 1933 Great Wall fighting [[bk:zh-atlas:23]]. Hsu and Chang's 53rd Corps under Wan Fulin took part in the Fengtai attack on 28 July (one brigade) [[bk:hsu-chang:178]]; it was under the 1st Army Group from September and held the Baolian Temple position from December.",
+   "src": [
+    "zh:抗日战争第一战区",
+    "en:Battle of Beiping–Tianjin",
+    "bk:peattie-battle:162",
+    "bk:peattie-battle:313",
+    "bk:peattie-battle:314",
+    "bk:zh-atlas:23",
+    "bk:hsu-chang:178",
+    "bk:hsu-chang:187",
+    "bk:hsu-chang:188",
+    "bk:hsu-chang:189",
+    "bk:hsu-chang:190",
+    "bk:hsu-chang:191",
+    "bk:hsu-chang:193",
+    "bk:hsu-chang:232"
+   ]
+  },
+  {
+   "id": "c-a77",
+   "name": "77th Army",
+   "zh": "第七十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag1",
+   "rows": [
+    {
+     "from": "1937-09-10",
+     "to": "1937-09-25",
+     "place": "Cangxian line, Tianjin-Pukow railway",
+     "ll": [
+      116.9,
+      38.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d10"
+     ],
+     "ev": "railways",
+     "note": "The 132nd Division of the newly formed 77th Corps (Feng Zhi'an) held the line Lijiamu-Yaoguantun-Xiaozimu north of Cangxian with the 38th Division, the 39th Division and the 49th Corps; it fell back to Shahejiao and Nanpi on 25 September [[bk:hsu-chang:193]] [[bk:hsu-chang:194]].",
+     "src": [
+      "bk:hsu-chang:193",
+      "bk:hsu-chang:194"
+     ]
+    },
+    {
+     "from": "1937-10-22",
+     "to": "1938-02-06",
+     "place": "Neihuang and Taokou, north bank of the Yellow River",
+     "ll": [
+      114.7,
+      35.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "After the Hebei fighting the 29th Corps remnants were reorganised into the 59th, 68th and 77th Corps and an 88th Division (so printed) to defend Neihuang and Taokou; by mid-November the 1st Army Group stood on the Wei River line Longwangmiao-Neihuang-Taokou [[bk:hsu-chang:190]] [[bk:hsu-chang:191]] [[bk:hsu-chang:232]].",
+     "src": [
+      "bk:hsu-chang:190",
+      "bk:hsu-chang:191",
+      "bk:hsu-chang:232"
+     ]
+    },
+    {
+     "from": "1938-03-01",
+     "to": "1938-04-30",
+     "place": "Xuzhou area, reserve of the 5th War Area",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "In early March the 1st War Area pulled the 68th, 69th and 77th Corps and the 139th Division east to reinforce the 5th War Area [[bk:hsu-chang:233]]; the 77th Corps was at Xuzhou before it moved to Suxian in May [[bk:hsu-chang:229]].",
+     "src": [
+      "bk:hsu-chang:233",
+      "bk:hsu-chang:229"
+     ]
+    },
+    {
+     "from": "1938-05",
+     "to": "1938-05",
+     "place": "North of the Huai River near Bengbu",
+     "ll": [
+      117.2,
+      33.2
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "With the 21st Army Group and 68th Army it counterattacked north of the Huai to relieve the southern flank before Xuzhou was given up. Ja page groups it under Liao Lei's Huaibei command. The atlas Xuzhou map instead places the 77th Army at Fuliji on the Jin-Pu railway south of Xuzhou, with the Japanese date 19 May 1938 [[bk:zh-atlas:80]]: a second reading of its position in the last days (south of Xuzhou rather than north of the Huai); the 77th Army sits with the 20th Army Corps and the 2nd Army Group in the atlas's drawing. Hsu and Chang have the 77th Corps moved from Xuzhou to Suxian in early May to stop the advance there [[bk:hsu-chang:229]], a different place from the Huai-front reading above; both are kept in view by the 100 km radius.",
+     "src": [
+      "en:Battle of Xuzhou",
+      "ja:徐州会戦",
+      "bk:zh-atlas:80",
+      "bk:hsu-chang:229"
+     ]
+    }
+   ],
+   "note": "Army of Feng Zhi'an, a former 29th Army unit, in the 1st Army Group in 1938. Hsu and Chang name Feng Zhi'an's 77th Corps (37th, 132nd, 179th Divisions) as part of Song Zheyuan's 1st Army Group from September 1937 [[bk:hsu-chang:193]] [[bk:hsu-chang:216]].",
+   "src": [
+    "zh:抗日战争第一战区",
+    "en:Battle of Xuzhou",
+    "ja:徐州会戦",
+    "bk:hsu-chang:193",
+    "bk:hsu-chang:194",
+    "bk:hsu-chang:190",
+    "bk:hsu-chang:191",
+    "bk:hsu-chang:232",
+    "bk:hsu-chang:233",
+    "bk:hsu-chang:229"
+   ]
+  },
+  {
+   "id": "c-a13",
+   "name": "13th Army",
+   "zh": "第十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-08-08",
+     "to": "1937-08-26",
+     "place": "Nankou and Juyongguan, northwest of Beiping",
+     "ll": [
+      116.1,
+      40.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "imb11",
+      "d5"
+     ],
+     "ev": "chahar",
+     "note": "Tang Enbo's army (4th and 89th Divisions) held Nankou, then Juyong Pass; ordered to break out on 26 August. Van de Ven has Tang Enbo invest Nankou and says the town was lost on 15 August [[bk:vandeven-war:71]] (en has the army held at Juyongguan until the 26 August breakout), and Peattie notes the 89th Division moved south of the Great Wall to Nankou in early August [[bk:peattie-battle:163]]. Hsu and Chang have the 13th Corps (4th and 89th Divisions) at Juyongguan and Nankou in early August under Tang Enbo as front commander; it lost over half its men by 21 August and was ordered out toward Anyang on 26 August [[bk:hsu-chang:181]] [[bk:hsu-chang:183]] [[bk:hsu-chang:184]].",
+     "src": [
+      "en:Operation Chahar",
+      "bk:vandeven-war:71",
+      "bk:peattie-battle:163",
+      "bk:hsu-chang:181",
+      "bk:hsu-chang:183",
+      "bk:hsu-chang:184"
+     ]
+    },
+    {
+     "from": "1937-10-16",
+     "to": "1937-11-02",
+     "place": "Anyang and the Zhang River, northern Henan",
+     "ll": [
+      114.35,
+      36.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6",
+      "d14"
+     ],
+     "ev": "railways",
+     "note": "Tang Enbo reached Anyang and the south bank of the Zhang River on 16 October; the 13th Corps defended Anyang and the 52nd Corps Shuiyezhen while the Japanese 6th and 14th Divisions crossed the Zhang from 19 October [[bk:hsu-chang:190]]. He-8years has the same Japanese divisions on the Pinghan front and the Wu'an flank [[bk:he-8years:p0034]].",
+     "src": [
+      "bk:hsu-chang:190",
+      "bk:he-8years:p0034"
+     ]
+    },
+    {
+     "from": "1937-11-09",
+     "to": "1937-11-12",
+     "place": "Taigu and Dongyangzhen, central Shanxi",
+     "ll": [
+      112.5,
+      37.4
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "Sent west by rail to relieve Taiyuan from 2 November, its advance elements were met and beaten by the Japanese columns moving down the Tongpu railway at Taigu and Dongyangzhen after Taiyuan fell [[bk:hsu-chang:230]]; transport delays meant the corps never joined the fight [[bk:he-8years:p0038]].",
+     "src": [
+      "bk:hsu-chang:230",
+      "bk:he-8years:p0038"
+     ]
+    }
+   ],
+   "note": "Central Army corps under Tang Enbo, who was made frontline commander in Chahar. In the Xuzhou chart the 4th and 89th Divisions appear under Wang Zhonglian's 85th Corps [[bk:hsu-chang:223]] (see c-a85); Hsu and Chang's separate '13th Army' under Liu Maoen (15th Corps and others) [[bk:hsu-chang:185]] is a different formation.",
+   "src": [
+    "en:Operation Chahar",
+    "zh:抗日战争第二战区",
+    "bk:hsu-chang:181",
+    "bk:hsu-chang:183",
+    "bk:hsu-chang:184",
+    "bk:hsu-chang:185",
+    "bk:hsu-chang:190",
+    "bk:hsu-chang:223",
+    "bk:hsu-chang:230",
+    "bk:he-8years:p0034",
+    "bk:he-8years:p0038"
+   ]
+  },
+  {
+   "id": "c-a17",
+   "name": "17th Army",
+   "zh": "第十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag14",
+   "rows": [
+    {
+     "from": "1937-08-16",
+     "to": "1937-08-30",
+     "place": "Chicheng, Yanqing and Longguan, northwest of Beiping",
+     "ll": [
+      115.9,
+      40.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "chahar",
+     "note": "The 84th Division of the 17th Army covered the flank of the 13th Army; it repulsed the Ohizumi Detachment at Yanqing on 30 August. Hsu and Chang put the 17th Corps (21st and 84th Divisions) at Chicheng, Yanqing and Huailai in early August and have it withdraw to the right bank of the Sangqian River on 30 August [[bk:hsu-chang:181]] [[bk:hsu-chang:184]].",
+     "src": [
+      "en:Operation Chahar",
+      "bk:hsu-chang:181",
+      "bk:hsu-chang:184"
+     ]
+    },
+    {
+     "from": "1937-09-24",
+     "to": "1937-09-26",
+     "place": "Tuanchengkou, north of Pingxingguan",
+     "ll": [
+      114.1,
+      39.5
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "Was to flank the Japanese at Tuanchengkou but left its position for fear of encirclement. Peattie differs on the detail: the 84th Division was west of the pass and was driven from its positions by a Japanese night assault on 25 September, the 71st and 84th Divisions being surprised there [[bk:peattie-battle:165]]; fighting at the pass lasted to 29 September [[bk:peattie-battle:167]]. The atlas Taiyuan map (11 Sep-8 Nov 1937) draws the 84th and 21st Divisions in the Lingqiu-Pingxingguan sector north-east of the pass and the 73rd Division near it [[bk:zh-atlas:78]]; the atlas Pingxingguan map shows the 33rd Army and Shanxi-Suiyuan troops in the Nationalist defensive positions at the pass on 25 Sep [[bk:zh-atlas:63]].",
+     "src": [
+      "en:Battle of Pingxingguan",
+      "bk:peattie-battle:165",
+      "bk:peattie-battle:167",
+      "bk:zh-atlas:78",
+      "bk:zh-atlas:63"
+     ]
+    },
+    {
+     "from": "1937-10-02",
+     "to": "1937-11-05",
+     "place": "Right flank at Xinkou (Wutaishan), or general reserve",
+     "ll": [
+      113.6,
+      39.0
+     ],
+     "q": "disputed",
+     "r": 50,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "Right flank of the Xinkou line with the 33rd and 15th Armies, under Wei Lihuang, in the Xinkou page and in Hsu and Chang's Right Flank Army (15th, 17th and 33rd Corps under Liu Maoen) [[bk:hsu-chang:198]]; the atlas lists the three together as the right group [[bk:zh-atlas:78]]. Guo and Huang differ: their Xinkou deployment gives the right sector only to the 15th Army and puts the 17th Army and the remains of the 34th Army's 203rd Brigade in the general reserve (about five regiments) [[bk:guo-zhengmian:p0401]].",
+     "src": [
+      "en:Battle of Xinkou",
+      "zh:抗日战争第二战区",
+      "bk:zh-atlas:78",
+      "bk:hsu-chang:198",
+      "bk:guo-zhengmian:p0401"
+     ]
+    }
+   ],
+   "note": "Army of Gao Guizi (Shaanxi) with the 84th and 21st Divisions; part of the 14th Army Group by the time of Xinkou. Also named among the armies of the 1933 Great Wall fighting [[bk:zh-atlas:23]]. Weixian-Guangling-Lingqiu row (13-23 September, 17th Corps and 73rd Division) is in the north-1937 battle file [[bk:hsu-chang:197]].",
+   "src": [
+    "en:Operation Chahar",
+    "en:Battle of Pingxingguan",
+    "en:Battle of Xinkou",
+    "zh:抗日战争第二战区",
+    "bk:zh-atlas:23",
+    "bk:hsu-chang:181",
+    "bk:hsu-chang:184",
+    "bk:hsu-chang:197",
+    "bk:hsu-chang:198",
+    "bk:guo-zhengmian:p0401"
+   ]
+  },
+  {
+   "id": "c-ag14",
+   "name": "14th Army Group",
+   "zh": "第十四集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-08-11",
+     "to": "1937-08-22",
+     "place": "Yi County, Hebei, then west of Beiping",
+     "ll": [
+      115.5,
+      39.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "chahar",
+     "note": "Activated 11 August under Wei Lihuang; went by rail to Yi County, then a ten-day march on the plains west of Beiping. Hsu and Chang give the same activation date and the force (14th Corps, 10th, 83rd and 85th Divisions), moved by rail from Shijiazhuang to Yixian in about ten days [[bk:hsu-chang:183]].",
+     "src": [
+      "en:Operation Chahar",
+      "bk:hsu-chang:183",
+      "bk:hsu-chang:217"
+     ]
+    },
+    {
+     "from": "1937-08-23",
+     "to": "1937-08-26",
+     "place": "Qingbaikou, west of Beiping, at the Yongding River crossing",
+     "ll": [
+      116.0,
+      39.9
+     ],
+     "q": "disputed",
+     "r": 80,
+     "ev": "chahar",
+     "note": "Chahar page gives two readings: elements reached the Japanese flank on 23 August but were delayed at the Yongding; and, from a Japanese map, the group did not arrive until September and clashed 9-17 September. Either way it failed to link up with Tang Enbo. Hsu and Chang have its advance elements reach Qingbaikou on 23 August, drive off a small Japanese force and meet the enemy in Chenbiancheng, but they were delayed in crossing the Yongding and could not open the attack in time; on 26 August it was ordered back to Shijiazhuang [[bk:hsu-chang:183]] [[bk:hsu-chang:184]] [[bk:hsu-chang:188]].",
+     "src": [
+      "en:Operation Chahar",
+      "bk:hsu-chang:183",
+      "bk:hsu-chang:184",
+      "bk:hsu-chang:188"
+     ]
+    },
+    {
+     "from": "1937-08-27",
+     "to": "1937-10-01",
+     "place": "Shijiazhuang and Chengding, Pinghan railway",
+     "ll": [
+      114.5,
+      38.05
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a1"
+     ],
+     "ev": "railways",
+     "note": "Pulled back to Shijiazhuang after the Nankou front collapsed; from 19 September it held Chengding, Shijiazhuang and the right bank of the Hutuo River under Wei Lihuang with the 3rd and 14th Corps and the 14th Army [[bk:hsu-chang:188]] [[bk:hsu-chang:189]].",
+     "src": [
+      "bk:hsu-chang:188",
+      "bk:hsu-chang:189"
+     ]
+    },
+    {
+     "from": "1937-10-02",
+     "to": "1937-11-01",
+     "place": "Xinkou, Shanxi",
+     "ll": [
+      112.7,
+      38.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "Moved by the Military Commission to Xinkou; Wei Lihuang's army group held the centre with Yan Xishan's armies. The atlas Taiyuan map draws the 'left army group' at Xinkou-Nanhuaihua with the 14th, 19th, 35th, 61st and 9th Armies and the 15th, 17th and 33rd Armies on the right [[bk:zh-atlas:78]]; it does not label a 14th Army Group. Hsu and Chang, Guo and Huang and He Yingqin all describe Wei Lihuang commanding three groups at Xinkou: Liu Maoen (right), Wang Jingguo (centre) and Li Moan (left) [[bk:hsu-chang:198]] [[bk:guo-zhengmian:p0401]] [[bk:he-8years:p0037]]. The Japanese official history rated the Chinese at about fourteen divisions (nine Central Army, three Shanxi, two Sichuan) [[bk:senshi-086:370]].",
+     "src": [
+      "en:Battle of Xinkou",
+      "zh:抗日战争第二战区",
+      "bk:zh-atlas:78",
+      "bk:hsu-chang:198",
+      "bk:guo-zhengmian:p0401",
+      "bk:he-8years:p0037",
+      "bk:senshi-086:370"
+     ]
+    },
+    {
+     "from": "1937-11-02",
+     "to": "1937-11-09",
+     "place": "Southern Shanxi, after Niangziguan fell",
+     "ll": [
+      111.5,
+      36.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "taiyuan",
+     "note": "Zh source: retired to southern Shanxi as the South Route Army when Niangziguan was in danger.",
+     "src": [
+      "zh:抗日战争第二战区"
+     ]
+    },
+    {
+     "from": "1937-11-10",
+     "to": "1938-01-31",
+     "place": "Southern Shanxi (South Route Army)",
+     "ll": [
+      111.6,
+      35.9
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "After Taiyuan fell Wei Lihuang's forces withdrew to southern Shanxi; Hsu and Chang's January 1938 order of battle lists him as South Route commander-in-chief under the 2nd War Area with the 3rd, 9th, 14th, 15th, 17th, 19th, 47th, 61st and 93rd Corps and the 14th Army [[bk:hsu-chang:217]].",
+     "src": [
+      "bk:hsu-chang:217",
+      "bk:hsu-chang:230"
+     ]
+    }
+   ],
+   "note": "Central Army group formed 10 September 1937 from the 3rd Army and the 83rd and 85th Divisions under Wei Lihuang (zh page); Wei was also front commander at Xinkou.",
+   "src": [
+    "en:Operation Chahar",
+    "en:Battle of Xinkou",
+    "zh:抗日战争第二战区",
+    "en:Battle of Taiyuan",
+    "bk:hsu-chang:183",
+    "bk:hsu-chang:184",
+    "bk:hsu-chang:188",
+    "bk:hsu-chang:189",
+    "bk:hsu-chang:198",
+    "bk:hsu-chang:217",
+    "bk:guo-zhengmian:p0401",
+    "bk:senshi-086:370"
+   ]
+  },
+  {
+   "id": "c-a9",
+   "name": "9th Army",
+   "zh": "第九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag14",
+   "rows": [
+    {
+     "from": "1937-10-02",
+     "to": "1937-10-16",
+     "place": "Nanhuaihua, Xinkou line",
+     "ll": [
+      112.7,
+      38.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "Held the centre of the Xinkou line; its commander Hao Mengling was killed on 16 October at Nanhuaihua, the first Chinese army commander killed in the war. Named on the atlas Taiyuan map among the armies (14th, 19th, 35th, 61st, 9th) of the 'left army group' on the Daniushui-Nanhuaihua-Xinkou line [[bk:zh-atlas:78]]. Guo and Huang have Hao Mengling commanding the central group (9th Army, 21st Division, artillery) with Chen Changjie of the 61st Army as his deputy [[bk:guo-zhengmian:p0401]]; Hsu and Chang give his death after the fighting to 18 October [[bk:hsu-chang:198]].",
+     "src": [
+      "en:Battle of Xinkou",
+      "bk:zh-atlas:78",
+      "bk:guo-zhengmian:p0401",
+      "bk:hsu-chang:198"
+     ]
+    }
+   ],
+   "note": "Central Army corps under Hao Mengling.",
+   "src": [
+    "en:Battle of Xinkou",
+    "bk:guo-zhengmian:p0401",
+    "bk:hsu-chang:198"
+   ]
+  },
+  {
+   "id": "c-a14",
+   "name": "14th Army",
+   "zh": "第十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag14",
+   "rows": [
+    {
+     "from": "1937-10-02",
+     "to": "1937-11-05",
+     "place": "Yunzhongshan, left flank at Xinkou",
+     "ll": [
+      112.9,
+      38.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "Left flank of the Xinkou line with the 71st and 66th Divisions, under Li Mo'an. On the atlas Taiyuan map the 14th Army (with the 66th and 71st Divisions) is on the Daniushui-Xinkou line of the 'left army group', 11 Sep-8 Nov 1937 [[bk:zh-atlas:78]]. Hsu and Chang name the Left Flank Army of 14th Corps, 85th Division, 66th and 71st Divisions under Li Moan [[bk:hsu-chang:198]]; Guo and Huang give it 15 regiments of the 14th Army, four of the 94th Division and detachments of the 33rd and 34th Armies [[bk:guo-zhengmian:p0401]].",
+     "src": [
+      "en:Battle of Xinkou",
+      "bk:zh-atlas:78",
+      "bk:hsu-chang:198",
+      "bk:guo-zhengmian:p0401"
+     ]
+    }
+   ],
+   "note": "Central Army corps commanded by Li Mo'an.",
+   "src": [
+    "en:Battle of Xinkou",
+    "bk:guo-zhengmian:p0401",
+    "bk:hsu-chang:198"
+   ]
+  },
+  {
+   "id": "c-a3",
+   "name": "3rd Army",
+   "zh": "第三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag14",
+   "rows": [
+    {
+     "from": "1937-10-11",
+     "to": "1937-10-27",
+     "place": "Niangziguan and Ceyuzhen, Shanxi-Hebei border",
+     "ll": [
+      113.9,
+      38.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d20",
+      "d109"
+     ],
+     "ev": "taiyuan",
+     "note": "Held the right wing at Niangziguan; broken at Ceyuzhen on 26 October and fell back toward Pingding. The atlas Taiyuan map puts the 3rd Army (3军) at Pingding on the road from Niangziguan, and the 26th and 27th Route Armies beside it at Pingding-Yangquan with a Japanese entry at Pingding on 30 Oct [[bk:zh-atlas:78]]; the 20th and 14th Divisions (Japanese) lie to the north at Jingxing. Guo and Huang describe it as Zeng Wanzhong's two divisions (7th and 12th, with the 169th arriving) covering Niangziguan to Jiulongguan with the 27th Route Army, Sun Lianzhong's 26th Route Army returning on 12 October to counterattack at Jiuguan [[bk:guo-zhengmian:p0398]] [[bk:guo-zhengmian:p0420]] [[bk:guo-zhengmian:p0421]]; Hsu and Chang say the Japanese 77th Regiment was surrounded by the 26th Route Army and 3rd Corps from 14 to 22 October [[bk:hsu-chang:199]].",
+     "src": [
+      "en:Battle of Xinkou",
+      "en:Battle of Taiyuan",
+      "bk:zh-atlas:78",
+      "bk:guo-zhengmian:p0398",
+      "bk:guo-zhengmian:p0420",
+      "bk:guo-zhengmian:p0421",
+      "bk:hsu-chang:199"
+     ]
+    }
+   ],
+   "note": "Army under Zeng Wanzhong, part of the 14th Army Group formed in September 1937; the Taiyuan page calls it the '3rd Corps' and has it retreating on 27 October, the Xinkou page says the breach was on 26 October.",
+   "src": [
+    "en:Battle of Xinkou",
+    "en:Battle of Taiyuan",
+    "zh:抗日战争第二战区",
+    "bk:guo-zhengmian:p0398",
+    "bk:guo-zhengmian:p0420",
+    "bk:guo-zhengmian:p0421",
+    "bk:hsu-chang:199"
+   ]
+  },
+  {
+   "id": "c-ag6",
+   "name": "6th Army Group",
+   "zh": "第六集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-09-22",
+     "to": "1937-09-30",
+     "place": "Yanmen Pass to Pingxingguan line, northern Shanxi",
+     "ll": [
+      113.2,
+      39.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "Under Yang Aiyuan (Shanxi army), deployed with the 7th Army Group on the Great Wall line from Pingxing Pass to Yanmen. Peattie names the Sixth and Seventh Army Groups, with the 71st Division, as the force attacking the Japanese task force west of the pass, and has the Japanese withdrawing southwest on 30 September [[bk:peattie-battle:166]].",
+     "src": [
+      "en:Battle of Taiyuan",
+      "en:Battle of Pingxingguan",
+      "bk:peattie-battle:166"
+     ]
+    },
+    {
+     "from": "1937-10-02",
+     "to": "1937-11-05",
+     "place": "Heiyu and Yangfangkou, left flank at Xinkou",
+     "ll": [
+      112.8,
+      38.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "Two divisions and a brigade with the 120th Division on the left flank of the Xinkou line.",
+     "src": [
+      "en:Battle of Xinkou"
+     ]
+    }
+   ],
+   "note": "Yan Xishan's Shanxi army group, commanded by Yang Aiyuan with 33rd and 34th Armies (zh 2nd War Area page).",
+   "src": [
+    "en:Battle of Taiyuan",
+    "en:Battle of Pingxingguan",
+    "en:Battle of Xinkou",
+    "zh:抗日战争第二战区"
+   ]
+  },
+  {
+   "id": "c-ag7",
+   "name": "7th Army Group",
+   "zh": "第七集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-08-17",
+     "to": "1937-08-27",
+     "place": "Huailai to Kalgan (Zhangjiakou), Chahar",
+     "ll": [
+      115.2,
+      40.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d5",
+      "imb1"
+     ],
+     "ev": "chahar",
+     "note": "Fu Zuoyi's group sent its 72nd Division and brigades by rail from Datong to Huailai, and the 200th and 211th Brigades back to Kalgan; Kalgan fell on 27 August.",
+     "src": [
+      "en:Operation Chahar"
+     ]
+    },
+    {
+     "from": "1937-09-25",
+     "to": "1937-09-30",
+     "place": "Pingxingguan and Tuanchengkou, northern Shanxi",
+     "ll": [
+      113.8,
+      39.4
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "Fu took overall command at Pingxingguan and ordered a counterattack on 25 September; the 35th Army was shifted to Tuanchengkou. Peattie adds that Central Army forces on the inner Great Wall about fifty miles northwest of the pass held until the Japanese 21st Regiment broke them on 28 September [[bk:peattie-battle:166]]. The atlas Taiyuan map shows the 61st Army on the Chahar-Shanxi border at Yanggao-Tianzhen and the 34th Army around Yingxian and Yanmen Pass in September 1937 [[bk:zh-atlas:78]].",
+     "src": [
+      "en:Battle of Taiyuan",
+      "en:Battle of Pingxingguan",
+      "bk:peattie-battle:166",
+      "bk:peattie-battle:167",
+      "bk:zh-atlas:78"
+     ]
+    },
+    {
+     "from": "1937-10-02",
+     "to": "1937-11-01",
+     "place": "Dingxiang and Xinxian, reserve behind Xinkou",
+     "ll": [
+      112.8,
+      38.4
+     ],
+     "q": "approx",
+     "r": 40,
+     "ev": "taiyuan",
+     "note": "Fu Zuoyi commanded the reserve (34th and 35th Armies) around Dingxiang and Xinxian. Atlas: the 34th and 35th Armies are shown in the 'left army group' Xinkou line [[bk:zh-atlas:78]]. Guo and Huang have Fu Zuoyi as deputy commander of the central group and his general reserve brought into the central sector (35th Army eight regiments, 33rd five, 19th nine) [[bk:guo-zhengmian:p0401]]; Hsu and Chang put the 35th Corps in Wang Jingguo's central army [[bk:hsu-chang:198]].",
+     "src": [
+      "en:Battle of Xinkou",
+      "bk:zh-atlas:78",
+      "bk:guo-zhengmian:p0401",
+      "bk:hsu-chang:198"
+     ]
+    },
+    {
+     "from": "1937-11-02",
+     "to": "1937-11-08",
+     "place": "Taiyuan city",
+     "ll": [
+      112.55,
+      37.87
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "Fu Zuoyi's forces were told to hold Taiyuan while the Xinkou armies pulled back; the city fell on 8 November after the Japanese 5th Division and the Chahar force linked up on 7 November [[bk:hsu-chang:229]] [[bk:hsu-chang:230]] [[bk:he-8years:p0038]].",
+     "src": [
+      "bk:hsu-chang:229",
+      "bk:hsu-chang:230",
+      "bk:he-8years:p0038"
+     ]
+    }
+   ],
+   "note": "Fu Zuoyi's Suiyuan army group, with the 35th Army, 61st Army and cavalry.",
+   "src": [
+    "en:Operation Chahar",
+    "en:Battle of Pingxingguan",
+    "en:Battle of Xinkou",
+    "zh:抗日战争第二战区",
+    "bk:hsu-chang:181",
+    "bk:hsu-chang:198",
+    "bk:hsu-chang:229",
+    "bk:hsu-chang:230",
+    "bk:guo-zhengmian:p0401",
+    "bk:he-8years:p0038"
+   ]
+  },
+  {
+   "id": "c-a19",
+   "name": "19th Army",
+   "zh": "第十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-10-04",
+     "to": "1937-10-09",
+     "place": "Guoxian (modern Yuanping), Shanxi",
+     "ll": [
+      112.7,
+      38.73
+     ],
+     "q": "disputed",
+     "r": 20,
+     "ev": "taiyuan",
+     "note": "The army held Guoxian against the Japanese attack of 4 October, losing two regiments on 6-7 October [[bk:guo-zhengmian:p0398]] [[bk:guo-zhengmian:p0400]]. End date differs: Guo and Huang have the town fall on 7 October, He-8years on 8 October [[bk:he-8years:p0037]], the en page has the 19th Army hold it until 9 October. The en 'Gouxian' is Guoxian.",
+     "src": [
+      "en:Battle of Xinkou",
+      "bk:guo-zhengmian:p0398",
+      "bk:guo-zhengmian:p0400",
+      "bk:he-8years:p0037"
+     ]
+    },
+    {
+     "from": "1937-10-10",
+     "to": "1937-11-05",
+     "place": "Xinkou, central sector",
+     "ll": [
+      112.7,
+      38.6
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "Nine regiments of the 19th Army reinforced the central sector at Xinkou; Hsu and Chang list it with the 35th, 61st and 9th Corps in Wang Jingguo's central army [[bk:guo-zhengmian:p0401]] [[bk:hsu-chang:198]].",
+     "src": [
+      "bk:guo-zhengmian:p0401",
+      "bk:hsu-chang:198"
+     ]
+    }
+   ],
+   "note": "Shanxi army of Wang Jingguo, also commander of the central group at Xinkou after the 9th Army commander was killed [[bk:hsu-chang:198]].",
+   "src": [
+    "en:Battle of Xinkou",
+    "bk:guo-zhengmian:p0398",
+    "bk:guo-zhengmian:p0400",
+    "bk:guo-zhengmian:p0401",
+    "bk:hsu-chang:198",
+    "bk:he-8years:p0037"
+   ]
+  },
+  {
+   "id": "c-ag22",
+   "name": "22nd Army Group",
+   "zh": "第二十二集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-10",
+     "to": "1937-11",
+     "place": "Yangquan, Shanxi",
+     "ll": [
+      113.6,
+      37.85
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "taiyuan",
+     "note": "Sichuan army group (41st and 45th Armies) marched into Shanxi and fought about ten days at Yangquan with heavy losses; dates given only as after a 50-day march from 1 September. He-8years says Sun Zhen's army, first meant for northern Shanxi, was shifted to eastern Shanxi, with Niangziguan falling on 26 October [[bk:he-8years:p0038]]; the Japanese official history counts two Sichuan divisions among the defenders at Xinkou [[bk:senshi-086:370]]. Hsu and Chang call it the 22nd Army Group under Deng Xihou (41st Corps Sun Zhen, 45th Corps) [[bk:hsu-chang:219]].",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "bk:he-8years:p0038",
+      "bk:senshi-086:370"
+     ]
+    },
+    {
+     "from": "1938-02-12",
+     "to": "1938-02-25",
+     "place": "South of Zouxian and Jining, southern Shandong",
+     "ll": [
+      116.9,
+      35.4
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d10"
+     ],
+     "note": "Under Sun Zhen, attacked Zouxian from the south in the 5th War Area's counteroffensive against the 10th Division.",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "en:Battle of Xuzhou"
+     ]
+    },
+    {
+     "from": "1938-03-14",
+     "to": "1938-04-07",
+     "place": "Tengxian, Lincheng and Taierzhuang front",
+     "ll": [
+      117.3,
+      34.9
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d10"
+     ],
+     "ev": "taierzhuang",
+     "note": "Sichuan units took the first blow at Tengxian and Lincheng; Chinese records list 2,415 casualties for the group in the Tengxian-Taierzhuang fighting. Peattie independently has Sichuan troops under Wang Mingzhang holding Tengxian, about 75 miles north of Xuzhou, until mid-March when artillery overwhelmed them and Wang was killed [[bk:peattie-battle:193]]. The atlas Xuzhou map labels the 22nd Army Group at Tengxian-Zouxian [[bk:zh-atlas:80]]. Hsu and Chang put the 122nd Division of the group in Tengxian on 15-17 March [[bk:hsu-chang:226]], and Guo and Huang give the group as the 5th field army of 3 February, ordered north from Tengxian to retake Zouxian [[bk:guo-zhengmian:p0622]].",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "en:Battle of Xuzhou",
+      "bk:peattie-battle:193",
+      "bk:zh-atlas:80",
+      "bk:hsu-chang:226",
+      "bk:guo-zhengmian:p0622"
+     ]
+    }
+   ],
+   "note": "Sichuan clique army group of Sun Zhen with 41st and 45th Armies; rejected by both Yan Xishan and Cheng Qian in 1937 and sent to the 5th War Area.",
+   "src": [
+    "en:Battle of Taierzhuang",
+    "en:Battle of Xuzhou",
+    "zh:第五戰區",
+    "bk:peattie-battle:193",
+    "bk:hsu-chang:219",
+    "bk:hsu-chang:226",
+    "bk:guo-zhengmian:p0622",
+    "bk:he-8years:p0038",
+    "bk:senshi-086:370"
+   ]
+  },
+  {
+   "id": "c-d122",
+   "name": "122nd Division",
+   "zh": "第一二二師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag22",
+   "rows": [
+    {
+     "from": "1938-03-15",
+     "to": "1938-03-18",
+     "place": "Tengxian and Lincheng",
+     "ll": [
+      117.15,
+      35.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d10"
+     ],
+     "note": "Attacked by the 10th Division on 15 March, broken through on 18 March; its commander Wang Mingzhang was killed (Xuzhou page names only 'Sichuan units under Wang').",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "Sichuan division of the 41st Army; the link between the division and Wang Mingzhang is read from two pages, not stated in one. Peattie confirms Wang Mingzhang commanded the Sichuan defenders of Tengxian and died there in mid-March, but does not name his division [[bk:peattie-battle:193]].",
+   "src": [
+    "en:Battle of Taierzhuang",
+    "en:Battle of Xuzhou",
+    "bk:peattie-battle:193"
+   ]
+  },
+  {
+   "id": "c-ag2",
+   "name": "2nd Army Group",
+   "zh": "第二集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-11-10",
+     "to": "1938-03-10",
+     "place": "Southern Shanxi, then Henan",
+     "ll": [
+      111.5,
+      35.5
+     ],
+     "q": "approx",
+     "r": 110,
+     "note": "After Niangziguan and Taiyuan fell the group stayed in southern Shanxi until it was sent by rail to Xuzhou under the 5th War Area in March [[bk:hsu-chang:256]]. Hsu and Chang's note has the 2nd Army moved from the 2nd War Area to the 1st War Area in December 1937 and later to the 5th [[bk:hsu-chang:231]].",
+     "src": [
+      "bk:hsu-chang:256",
+      "bk:hsu-chang:231"
+     ]
+    },
+    {
+     "from": "1938-03-22",
+     "to": "1938-04-07",
+     "place": "Taierzhuang",
+     "ll": [
+      117.7,
+      34.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d10",
+      "d5"
+     ],
+     "ev": "taierzhuang",
+     "note": "Sun Lianzhong's northwestern army held the town; the 31st Division arrived on 22 March and the group took the main Japanese attack until the Japanese broke off on 7 April. Dates differ by book: Peattie gives 22 March-7 April in ch. 7 [[bk:peattie-battle:193]], 24 March-7 April in ch. 1 [[bk:peattie-battle:33]] and 23 March-6 April in the chronology [[bk:peattie-battle:9]]; van de Ven has the Japanese 10th Division order a retreat on 7 April [[bk:vandeven-war:102]]. Peattie ch. 1 names the 'Twentieth and Second army groups' as the troops that met the two Japanese columns, which supports the 'army group' reading used here and for c-a20 [[bk:peattie-battle:33]]. The atlas Xuzhou map labels the 2nd Army Group around Zouxian-Tengxian-Taierzhuang, the 22nd Army Group at Tengxian-Zouxian, the 3rd Army Corps (3军团) at Linyi and the 20th Army Corps (20军团) at Taierzhuang-Xuzhou [[bk:zh-atlas:80]]; this is the atlas's own naming, 'army corps' for the 3rd and 20th. Guo and Huang add that on 24 March the 31st Division was returned to the 2nd Army Group and Sun Lianzhong took direct command at Taierzhuang, with the 27th Division east of the town at Huanglinzhuang and the 30th Division and 44th Brigade to the west at Dunzhuangzha and Wanlizha [[bk:guo-zhengmian:p0644]] [[bk:guo-zhengmian:p0645]].",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "ja:台児荘の戦い",
+      "bk:peattie-battle:193",
+      "bk:peattie-battle:33",
+      "bk:peattie-battle:9",
+      "bk:vandeven-war:102",
+      "bk:zh-atlas:80",
+      "bk:guo-zhengmian:p0644",
+      "bk:guo-zhengmian:p0645",
+      "bk:hsu-chang:227"
+     ]
+    }
+   ],
+   "note": "Northwestern Army group of Sun Lianzhong with three divisions (ja) at Taierzhuang. At Xuzhou in May the ja page places Sun's 2nd and 22nd Army Groups in the Lunan command; no place given.",
+   "src": [
+    "en:Battle of Taierzhuang",
+    "ja:台児荘の戦い",
+    "ja:徐州会戦",
+    "bk:peattie-battle:33",
+    "bk:guo-zhengmian:p0644",
+    "bk:guo-zhengmian:p0645",
+    "bk:hsu-chang:227",
+    "bk:hsu-chang:231",
+    "bk:hsu-chang:256"
+   ]
+  },
+  {
+   "id": "c-d31",
+   "name": "31st Division",
+   "zh": "第三十一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag2",
+   "rows": [
+    {
+     "from": "1938-03-22",
+     "to": "1938-04-07",
+     "place": "Taierzhuang",
+     "ll": [
+      117.7,
+      34.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d10"
+     ],
+     "ev": "taierzhuang",
+     "note": "Under Chi Fengcheng; first to reach Taierzhuang, fought house to house inside the town. Guo and Huang give the order of 22 March (93rd Brigade to Beiluo, 91st Brigade at the town, 188th Regiment garrison), the first Japanese attack on 24 March, a loss of about 2,800 men in four days and a reorganisation into three regiments [[bk:guo-zhengmian:p0643]] [[bk:guo-zhengmian:p0645]]; Hsu and Chang place it under Chi Fengcheng in street fighting [[bk:hsu-chang:227]].",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "bk:guo-zhengmian:p0643",
+      "bk:guo-zhengmian:p0645",
+      "bk:hsu-chang:227"
+     ]
+    }
+   ],
+   "note": "Northwestern Army division that defended Taierzhuang.",
+   "src": [
+    "en:Battle of Taierzhuang",
+    "bk:guo-zhengmian:p0643",
+    "bk:guo-zhengmian:p0645",
+    "bk:hsu-chang:227"
+   ]
+  },
+  {
+   "id": "c-a20",
+   "name": "20th Army Corps",
+   "zh": "第二十軍團",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-01-15",
+     "to": "1938-03-12",
+     "place": "Guide and Bozhou, eastern Henan",
+     "ll": [
+      115.7,
+      34.1
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Tang Enbo's 20th Army (52nd, 13th and 85th Corps) was held in readiness at Guide (Shangqiu) and Bozhou to cover the rear of the 5th War Area; in March it was sent by rail to Xuzhou [[bk:hsu-chang:232]] [[bk:hsu-chang:254]] [[bk:hsu-chang:256]].",
+     "src": [
+      "bk:hsu-chang:232",
+      "bk:hsu-chang:254",
+      "bk:hsu-chang:256"
+     ]
+    },
+    {
+     "from": "1938-03-13",
+     "to": "1938-03-25",
+     "place": "Guanqiao, Hanzhuang and Yixian, then the Baodugu hills north-east of Zaozhuang",
+     "ll": [
+      117.5,
+      34.9
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d10"
+     ],
+     "note": "On 16 March the advance elements of the 85th Corps reached Guanqiao, north of Lincheng; the 52nd Corps took the canal line at Hanzhuang and the 85th Corps held Yixian, which fell on 19 March [[bk:hsu-chang:226]]. By 22 March the 52nd Corps had passed the canal to the 110th Division and moved to Xiangzhuang while the 85th Corps withdrew into the Baodugu hills, where the army HQ stayed until 24 March [[bk:guo-zhengmian:p0642]] [[bk:guo-zhengmian:p0643]] [[bk:guo-zhengmian:p0644]].",
+     "src": [
+      "bk:hsu-chang:226",
+      "bk:guo-zhengmian:p0642",
+      "bk:guo-zhengmian:p0643",
+      "bk:guo-zhengmian:p0644"
+     ]
+    },
+    {
+     "from": "1938-03-26",
+     "to": "1938-04-07",
+     "place": "Yixian and northeast of Taierzhuang",
+     "ll": [
+      117.6,
+      34.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d10",
+      "d5"
+     ],
+     "ev": "taierzhuang",
+     "note": "Tang Enbo's corps attacked Yixian on 26 March and then turned south onto the Japanese flank, cutting off the 10th Division; the 5th Division relief brigade was blocked and driven into the encirclement. Van de Ven says Tang's four German-trained divisions got behind the Japanese 10th Division, trapping it between the town garrison and Tang's forces on its rear and flank [[bk:vandeven-war:102]]; Peattie adds that Tang was reluctant to commit his artillery until Li Zongren threatened a court-martial [[bk:peattie-battle:193]]. Naming: the atlas Xuzhou map writes '20军团' (army corps) for Tang Enbo's command, agreeing with the ja 第20軍団 reading and against the 'army group' reading [[bk:zh-atlas:80]].",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "ja:台児荘の戦い",
+      "bk:vandeven-war:102",
+      "bk:peattie-battle:193",
+      "bk:zh-atlas:80"
+     ]
+    },
+    {
+     "from": "1938-04-08",
+     "to": "1938-04-17",
+     "place": "Yixian, Caozhuang and Xiangcheng, north of Taierzhuang",
+     "ll": [
+      117.65,
+      34.75
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d10",
+      "d5"
+     ],
+     "ev": "xuzhou",
+     "note": "After the 10th Division broke out on 6 April the Chinese attacked the high ground at Xiangcheng, Shuiguo, Caozhuang, Yixian and Jiushan, but Japanese reinforcements arrived and neither side made progress [[bk:hsu-chang:257]].",
+     "src": [
+      "bk:hsu-chang:257"
+     ]
+    },
+    {
+     "from": "1938-04-18",
+     "to": "1938-04-30",
+     "place": "Pizhou front, north of Xuzhou",
+     "ll": [
+      117.95,
+      34.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "xuzhou",
+     "note": "With the 2nd, 22nd, 46th and 59th Armies held the Japanese advancing toward Pizhou to a stalemate by end of April.",
+     "src": [
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "Central Army corps of Tang Enbo (about 72,000 men in seven divisions with attached units at Taierzhuang). Called a corps (ja 第20軍団), an army (ja Xuzhou page 第20軍) and an army group in different sources. On 16 May ja names Tang commander of the Longhai command. Peattie ch. 1 calls it the Twentieth Army Group [[bk:peattie-battle:33]]; ch. 7 gives only Tang Enbo's 'units' [[bk:peattie-battle:193]]. Hsu and Chang call the formation Tang Enbo's '20th Army' (52nd, 13th and 85th Corps) [[bk:hsu-chang:221]]; Guo and Huang write '20th Army Corps' throughout [[bk:guo-zhengmian:p0642]].",
+   "src": [
+    "en:Battle of Taierzhuang",
+    "ja:台児荘の戦い",
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou",
+    "bk:peattie-battle:33",
+    "bk:peattie-battle:193",
+    "bk:hsu-chang:216",
+    "bk:hsu-chang:221",
+    "bk:hsu-chang:226",
+    "bk:hsu-chang:227",
+    "bk:hsu-chang:232",
+    "bk:hsu-chang:254",
+    "bk:hsu-chang:256",
+    "bk:hsu-chang:257",
+    "bk:guo-zhengmian:p0642",
+    "bk:guo-zhengmian:p0643",
+    "bk:guo-zhengmian:p0644"
+   ]
+  },
+  {
+   "id": "c-a55",
+   "name": "55th Army",
+   "zh": "第五十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-a20",
+   "rows": [
+    {
+     "from": "1938-03-26",
+     "to": "1938-04-07",
+     "place": "Grand Canal near Lincheng",
+     "ll": [
+      117.25,
+      34.8
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d10"
+     ],
+     "ev": "taierzhuang",
+     "note": "Two divisions crossed the Grand Canal in a surprise move and cut the railway near Lincheng, severing Japanese supply lines; end date is not given. Hsu and Chang confirm that the 55th Corps crossed the lake from western Shandong and cut the railway north of Lincheng [[bk:hsu-chang:227]]; it belonged to the 3rd Army Group (Cao Fulin) [[bk:hsu-chang:219]].",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "bk:hsu-chang:227"
+     ]
+    }
+   ],
+   "note": "Army that raided the Japanese rear at Lincheng.",
+   "src": [
+    "en:Battle of Taierzhuang",
+    "bk:hsu-chang:219",
+    "bk:hsu-chang:227"
+   ]
+  },
+  {
+   "id": "c-a52",
+   "name": "52nd Army",
+   "zh": "第五十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-a20",
+   "rows": [
+    {
+     "from": "1937-10-19",
+     "to": "1937-11-04",
+     "place": "Zhang River south bank, Anyang and Shuiyezhen",
+     "ll": [
+      114.2,
+      36.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6",
+      "d14"
+     ],
+     "ev": "railways",
+     "note": "Fought the Japanese 6th and 14th Divisions for two days and nights after 19 October when they crossed the Zhang River; on 22 October the corps held the Shuiyezhen area, and in November a part of it pushed toward Handan [[bk:hsu-chang:190]] [[bk:hsu-chang:191]] [[bk:he-8years:p0034]].",
+     "src": [
+      "bk:hsu-chang:190",
+      "bk:hsu-chang:191",
+      "bk:he-8years:p0034"
+     ]
+    },
+    {
+     "from": "1938-03-18",
+     "to": "1938-03-21",
+     "place": "Hanzhuang and Yixian, Grand Canal",
+     "ll": [
+      117.6,
+      34.8
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d10"
+     ],
+     "ev": "taierzhuang",
+     "note": "Retreated to Yixian on 18 March with 85th Army help; Hsu and Chang have an advance brigade of the 52nd Corps at Shakou on 17-18 March and the main body on the canal line at Hanzhuang [[bk:hsu-chang:226]].",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "bk:hsu-chang:226"
+     ]
+    },
+    {
+     "from": "1938-03-22",
+     "to": "1938-03-29",
+     "place": "Xiangzhuang, Guolijii and Bogewo, north-east of Zaozhuang",
+     "ll": [
+      117.5,
+      34.95
+     ],
+     "q": "approx",
+     "r": 25,
+     "vs": [
+      "d10"
+     ],
+     "ev": "taierzhuang",
+     "note": "On the night of 22 March the corps handed the canal line to the 110th Division and moved to Xiangzhuang; on 25 March the 25th Division's 75th Brigade surrounded and mostly destroyed a Japanese company in the tower at Guolijii, and the 2nd Division attacked Zaozhuang from Bogewo [[bk:guo-zhengmian:p0643]] [[bk:guo-zhengmian:p0644]].",
+     "src": [
+      "bk:guo-zhengmian:p0643",
+      "bk:guo-zhengmian:p0644"
+     ]
+    },
+    {
+     "from": "1938-03-30",
+     "to": "1938-04-07",
+     "place": "Nigou and Beiluo, then Taodun west of Lanling",
+     "ll": [
+      117.8,
+      34.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d10"
+     ],
+     "ev": "taierzhuang",
+     "note": "From the night of 27 March the corps was ordered south to pincer the Japanese at Taierzhuang with the 2nd Army Group [[bk:guo-zhengmian:p0646]]; on 6 April the 85th and 52nd linked up at Taodun, west of Lanling, and took Ganlugou [[en:Battle of Taierzhuang]].",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "bk:guo-zhengmian:p0646"
+     ]
+    }
+   ],
+   "note": "Central Army corps of Guan Linzheng.",
+   "src": [
+    "en:Battle of Taierzhuang",
+    "ja:台児荘の戦い",
+    "bk:hsu-chang:190",
+    "bk:hsu-chang:191",
+    "bk:hsu-chang:226",
+    "bk:guo-zhengmian:p0643",
+    "bk:guo-zhengmian:p0644",
+    "bk:he-8years:p0034"
+   ]
+  },
+  {
+   "id": "c-a59",
+   "name": "59th Army",
+   "zh": "第五十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-09-10",
+     "to": "1937-09-25",
+     "place": "Cangxian line, Tianjin-Pukow railway",
+     "ll": [
+      116.9,
+      38.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d10"
+     ],
+     "ev": "railways",
+     "note": "The 38th Division of the 59th Corps (Zhang Zizhong) held the Cangxian line against the Japanese 10th Division; Cangxian fell on 25 September and the defenders withdrew to Shahejiao and Nanpi [[bk:hsu-chang:193]] [[bk:hsu-chang:194]].",
+     "src": [
+      "bk:hsu-chang:193",
+      "bk:hsu-chang:194"
+     ]
+    },
+    {
+     "from": "1937-09-26",
+     "to": "1937-09-30",
+     "place": "Nanpi and Fengjiakou, Tianjin-Pukow railway",
+     "ll": [
+      116.7,
+      38.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d10"
+     ],
+     "ev": "railways",
+     "note": "On 29 September the deputy commander of the 6th War Area directed a turning attack on the Japanese left flank with the 59th and 49th Corps and the 23rd Division; Fengjiakou, Beixiakou and Taizhuang were recovered on the morning of 30 September before the force fell back east of Dexian [[bk:hsu-chang:194]].",
+     "src": [
+      "bk:hsu-chang:194"
+     ]
+    },
+    {
+     "from": "1937-10-22",
+     "to": "1938-01-26",
+     "place": "Neihuang and Taokou, north bank of the Yellow River",
+     "ll": [
+      114.7,
+      35.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Reorganised from the 29th Corps and the Hebei peace-preservation units for the defence of Neihuang and Taokou [[bk:hsu-chang:190]]; on 27 January 1938 the 59th Corps was transferred to the 5th War Area [[bk:hsu-chang:231]].",
+     "src": [
+      "bk:hsu-chang:190",
+      "bk:hsu-chang:231"
+     ]
+    },
+    {
+     "from": "1938-02-13",
+     "to": "1938-02-17",
+     "place": "Guzhen, west of Bengbu, and the Xiaobengbu bank of the Huai",
+     "ll": [
+      117.3,
+      33.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d13"
+     ],
+     "note": "Brought under the 5th War Area; Zhang Zizhong's 59th Army relieved the 51st Army at Guzhen on 13 February (38th Division at Wadanji-Yangdianzi, 180th Division to the south-east, HQ at Renqiao), and on 15 February two reinforced regiments retook Xiaobengbu, clearing the Japanese from the north bank by 17 February [[bk:guo-zhengmian:p0624]]. Hsu and Chang agree that the corps recovered the north bank of the Huai except Huaiyuan by 16 February and was then sent north to Tengxian [[bk:hsu-chang:225]].",
+     "src": [
+      "en:Battle of Xuzhou",
+      "bk:guo-zhengmian:p0624",
+      "bk:hsu-chang:225"
+     ]
+    },
+    {
+     "from": "1938-02-18",
+     "to": "1938-03-11",
+     "place": "Tengxian, then marching east to Linyi",
+     "ll": [
+      117.2,
+      35.1
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "After clearing the Huai bank the 59th Corps was ordered north to Tengxian [[bk:hsu-chang:225]] and then to Linyi, whose northern outskirts it reached on 12 March [[bk:hsu-chang:225]].",
+     "src": [
+      "bk:hsu-chang:225"
+     ]
+    },
+    {
+     "from": "1938-03-12",
+     "to": "1938-03-18",
+     "place": "Linyi, Shandong",
+     "ll": [
+      118.3,
+      35.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "note": "Zhang Zizhong's army crossed the Yi River on 12 March and with the 39th Division beat back the 5th Division's Sakamoto and Katano columns. Peattie calls Linyi a three-week battle in which Pang Bingxun's and Zhang Zizhong's units stopped Itagaki's 5th Division after taking a heavy pounding [[bk:peattie-battle:193]]; Li Zongren had given Zhang his Fifth War Zone command in January 1938 [[bk:peattie-battle:193]]. The atlas Xuzhou map shows the 59th Army beside the 3rd Army Corps at Linyi [[bk:zh-atlas:80]].",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "en:Battle of Xuzhou",
+      "ja:台児荘の戦い",
+      "bk:peattie-battle:193",
+      "bk:zh-atlas:80"
+     ]
+    },
+    {
+     "from": "1938-04-18",
+     "to": "1938-04-30",
+     "place": "Pizhou front, north of Xuzhou",
+     "ll": [
+      117.95,
+      34.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "xuzhou",
+     "note": "Named with the 20th, 2nd, 22nd and 46th Armies holding the Japanese advance.",
+     "src": [
+      "en:Battle of Xuzhou"
+     ]
+    },
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-19",
+     "place": "Around Xuzhou",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d13"
+     ],
+     "ev": "xuzhou",
+     "note": "Left as the rear guard (five divisions) covering the withdrawal; its 21st Division lost Bawang Hill on 17 May to the 13th Division, and Xuzhou fell empty on 19 May. Peattie dates Li Zongren's decision to withdraw to 15 May, the troops crossing the Jinpu railway on 18 May under fog and sandstorm, and Hata's entry on 19 May [[bk:peattie-battle:194]]; van de Ven agrees on the 15 May order [[bk:vandeven-war:104]]. Contradictory detail: the atlas Xuzhou map also draws a '59军' defensive position at Donghai near Lianyungang, with the Japanese date 20 May 1938 [[bk:zh-atlas:80]]; i.e. part of the army ended up in northern Jiangsu rather than at Xuzhou. Row kept as sourced.",
+     "src": [
+      "ja:徐州会戦",
+      "bk:peattie-battle:194",
+      "bk:vandeven-war:104",
+      "bk:zh-atlas:80"
+     ]
+    }
+   ],
+   "note": "Northwestern Army corps of Zhang Zizhong, the Tianjin commander of 1937. Hsu and Chang call it the 59th Corps, formed on 6 September 1937 out of Zhang Zizhong's 38th Division and 180th Division [[bk:hsu-chang:193]] [[bk:hsu-chang:216]].",
+   "src": [
+    "en:Battle of Taierzhuang",
+    "en:Battle of Xuzhou",
+    "ja:徐州会戦",
+    "en:Battle of Beiping–Tianjin",
+    "bk:hsu-chang:193",
+    "bk:hsu-chang:194",
+    "bk:hsu-chang:190",
+    "bk:hsu-chang:225",
+    "bk:hsu-chang:231",
+    "bk:guo-zhengmian:p0624"
+   ]
+  },
+  {
+   "id": "c-c3",
+   "name": "3rd Army Corps",
+   "zh": "第三軍團",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-02-22",
+     "to": "1938-03-18",
+     "place": "Linyi, Shandong",
+     "ll": [
+      118.3,
+      35.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "note": "Pang Bingxun's northwestern force held Linyi; the 39th Division delayed the 5th Division for over a month and with the 59th Army forced it back on 13-18 March. Naming: the atlas Xuzhou map writes '3军团' (3rd Army Corps) at Linyi, supporting the ja/zh 軍團 reading over en's '3rd Group Army' [[bk:zh-atlas:80]]; it draws the 59th Army beside it at Linyi.",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "ja:台児荘の戦い",
+      "en:Battle of Xuzhou",
+      "bk:zh-atlas:80"
+     ]
+    },
+    {
+     "from": "1938-03-30",
+     "to": "1938-04-17",
+     "place": "Linyi, Shandong",
+     "ll": [
+      118.3,
+      35.1
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "d5"
+     ],
+     "ev": "xuzhou",
+     "note": "Hsu and Chang say the Japanese 5th Division renewed its offensive at Linyi in mid-April and that, after bitter fighting for more than a month in all, Linyi was abandoned on 17 April [[bk:hsu-chang:258]]. The 24-29 March battle rows are in the 1938 battle file.",
+     "src": [
+      "bk:hsu-chang:258"
+     ]
+    },
+    {
+     "from": "1938-04-18",
+     "to": "1938-04-24",
+     "place": "Tancheng and Matouzhen, southern Shandong",
+     "ll": [
+      118.35,
+      34.6
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d5"
+     ],
+     "ev": "xuzhou",
+     "note": "After Linyi was given up the forces retreated toward Tancheng and Matouzhen, and the Japanese took Tancheng on 24 April [[bk:hsu-chang:258]] [[bk:hsu-chang:259]].",
+     "src": [
+      "bk:hsu-chang:258",
+      "bk:hsu-chang:259"
+     ]
+    },
+    {
+     "from": "1938-04-25",
+     "to": "1938-05-16",
+     "place": "Peixian, north-west of Xuzhou",
+     "ll": [
+      116.95,
+      34.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d16"
+     ],
+     "ev": "xuzhou",
+     "note": "The 3rd Army, having lost half its men, was moved to Peixian for replenishment; on 12-16 May the Japanese 16th Division crossed the Nanyang lake to attack it and it fell back west on 16 May [[bk:hsu-chang:229]] [[bk:hsu-chang:230]] [[bk:hsu-chang:263]].",
+     "src": [
+      "bk:hsu-chang:229",
+      "bk:hsu-chang:230",
+      "bk:hsu-chang:263"
+     ]
+    }
+   ],
+   "note": "Pang Bingxun's command. Names differ: en Taierzhuang calls it a '3rd Group Army' made of a single 40th Army with 39th Division, ja calls it 第3軍団, and the zh 5th War Area page lists a 第三軍團 and separately a 3rd Army Group. Peattie calls Pang Bingxun's force the Fortieth Army, operating in southern Shandong [[bk:peattie-battle:313]], and later gives him as commander of the Twenty-fourth Army Group, with the Taihang guerrilla headquarters [[bk:peattie-battle:316]]. So the cluster of names is probably successive: 40th Army in 1938, army group (3rd Army Group per en, 24th Army Group per Peattie) after reorganisation; this is an inference. Guo and Huang give Pang Bingxun the command of a 2nd guerrilla zone in the Lunan mountains with the marines in February 1938 [[bk:guo-zhengmian:p0622]]; Hsu and Chang call the formation the 3rd Army (Pang Bingxun) with the 40th Corps and 39th Division [[bk:hsu-chang:219]] [[bk:hsu-chang:222]].",
+   "src": [
+    "en:Battle of Taierzhuang",
+    "ja:台児荘の戦い",
+    "zh:第五戰區",
+    "bk:peattie-battle:313",
+    "bk:peattie-battle:316",
+    "bk:hsu-chang:219",
+    "bk:hsu-chang:222",
+    "bk:hsu-chang:229",
+    "bk:hsu-chang:230",
+    "bk:hsu-chang:258",
+    "bk:hsu-chang:259",
+    "bk:hsu-chang:263",
+    "bk:guo-zhengmian:p0622"
+   ]
+  },
+  {
+   "id": "c-ag3",
+   "name": "3rd Army Group",
+   "zh": "第三集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-10-03",
+     "to": "1937-10-15",
+     "place": "Dexian and Pingyuan, northern Shandong",
+     "ll": [
+      116.4,
+      37.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d10"
+     ],
+     "ev": "railways",
+     "note": "Dexian fell on 5 October after the 81st Division's 485th Regiment fought to the end (the group had been slow to send reinforcements); the Japanese 10th Division crossed the Old Yellow River on 12 October, took Pingyuan on 13 October and Zhangzhuang on 15 October, and Han Fuju fell back behind the Tuhai River [[bk:hsu-chang:224]].",
+     "src": [
+      "bk:hsu-chang:224"
+     ]
+    },
+    {
+     "from": "1937-11-13",
+     "to": "1937-12-22",
+     "place": "South bank of the Yellow River, Jinan sector",
+     "ll": [
+      117.0,
+      36.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d10"
+     ],
+     "ev": "railways",
+     "note": "After the Japanese took Huimin and Jiyang (11 and 13 November) the group withdrew to the south bank of the Yellow River, blew up the bridge and faced the 10th Division across the river [[bk:hsu-chang:225]] [[bk:hsu-chang:252]].",
+     "src": [
+      "bk:hsu-chang:225",
+      "bk:hsu-chang:252"
+     ]
+    },
+    {
+     "from": "1937-12-23",
+     "to": "1938-01",
+     "place": "Jinan, then south-west to Shanxian, Chengwu and Caoxian, western Shandong",
+     "ll": [
+      116.3,
+      35.6
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "d10"
+     ],
+     "note": "Han Fuju's Shandong army fell back without fighting when the 10th Division crossed the Yellow River; Han was executed on 24 January 1938. Peattie: Han ordered by Chiang to resist, instead retreated rather than risk his 80,000-man army [[bk:peattie-battle:181]]; Japanese entered Jinan and Qingdao on 27 and 28 December [[bk:peattie-battle:182]] (the Peattie chronology has Jinan on 25 December and Qingdao evacuated on 31 December [[bk:peattie-battle:9]]). Han left the army in southern Shandong and flew to Kaifeng on 5 January, was arrested next day, condemned on 16 January [[bk:peattie-battle:182]] and shot on 26 January [[bk:peattie-battle:181]]; the en reading in this row is 24 January. Van de Ven has him arrested at the 11 January meeting [[bk:vandeven-war:100]]. The atlas Xuzhou map shows the 3rd Army Group in a defensive line at Tai'an (Japanese at Jinan 27 Dec 1937, Tai'an 31 Dec) [[bk:zh-atlas:80]]. Hsu and Chang date the Japanese crossing of the Yellow River to 23 December, the fall of Jinan and Tai'an to 27 and 31 December, and put Han's retreat at Shan, Chengwu and Cao counties without a fight [[bk:hsu-chang:224]].",
+     "src": [
+      "en:Battle of Taiyuan",
+      "en:Battle of Xuzhou",
+      "en:Battle of Taierzhuang",
+      "bk:peattie-battle:181",
+      "bk:peattie-battle:182",
+      "bk:peattie-battle:9",
+      "bk:vandeven-war:100",
+      "bk:zh-atlas:80",
+      "bk:hsu-chang:224"
+     ]
+    },
+    {
+     "from": "1938-02-12",
+     "to": "1938-02-25",
+     "place": "South of Jining and Wenshang, Shandong",
+     "ll": [
+      116.6,
+      35.4
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d10"
+     ],
+     "note": "Attacked Jining from the south, with Sichuan troops, against the 10th Division, which counterattacked and took Jiaxiang on 25 February.",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "Shandong army group under Han Fuju (zh 5th War Area page) and from 1938 under Sun Tongxuan (en Taierzhuang). The zh 5th War Area page names Yu Xuezhong as its 1938 commander, which conflicts. Peattie names Sun Tongxuan's Third Army Group as in southern Shandong after Han's fall [[bk:peattie-battle:313]], which supports the en reading over the zh Yu Xuezhong; Yu is placed in Shandong later as a guerrilla-base commander [[bk:peattie-battle:316]]. Hsu and Chang settle the command question: Yu Xuezhong was named commander after Han was condemned but never took over, and Sun Tongxuan acted as commander [[bk:hsu-chang:224]]; Guo and Huang call Sun Tongxuan the 3rd Army Group commander in February 1938, with his 12th and 55th Armies in the south-west Shandong guerrilla zone [[bk:guo-zhengmian:p0622]].",
+   "src": [
+    "en:Battle of Taiyuan",
+    "en:Battle of Xuzhou",
+    "en:Battle of Taierzhuang",
+    "zh:第五戰區",
+    "bk:peattie-battle:313",
+    "bk:peattie-battle:316",
+    "bk:hsu-chang:224",
+    "bk:hsu-chang:225",
+    "bk:hsu-chang:252",
+    "bk:guo-zhengmian:p0622"
+   ]
+  },
+  {
+   "id": "c-ag21",
+   "name": "21st Army Group",
+   "zh": "第二十一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-02-05",
+     "to": "1938-02-20",
+     "place": "Dingyuan and Hefei, Anhui",
+     "ll": [
+      117.3,
+      32.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d13"
+     ],
+     "note": "Liao Lei's Guangxi army (7th and 31st Armies) struck the 13th Division's flank at Dingyuan and blocked it south of the Huai. Van de Ven says the 13th Division was stopped at the Huai [[bk:vandeven-war:102]]; Peattie has the Chinese blocking the pincer with major battles around Bengbu in the south [[bk:peattie-battle:192]]. The atlas Xuzhou map labels the 21st Army Group and the 31st Army on the Huai-Dingyuan front facing the Japanese 13th Division (Bengbu, 23 Feb 1938) [[bk:zh-atlas:80]]. Guo and Huang give the group as the 4th field army, assembling at Hefei and Zhangqiaozhen on 3 February to thrust toward Hanshan and Quanjiao, and its 7th Army moving from Hefei toward Mingguang and Dingyuan on 13 February [[bk:guo-zhengmian:p0621]] [[bk:guo-zhengmian:p0624]]; Hsu and Chang have the group brought from south of the Yangtze to the 5th War Area [[bk:hsu-chang:254]].",
+     "src": [
+      "en:Battle of Xuzhou",
+      "en:Battle of Taierzhuang",
+      "bk:vandeven-war:102",
+      "bk:peattie-battle:192",
+      "bk:zh-atlas:80",
+      "bk:hsu-chang:254",
+      "bk:guo-zhengmian:p0621",
+      "bk:guo-zhengmian:p0624"
+     ]
+    },
+    {
+     "from": "1938-05",
+     "to": "1938-05",
+     "place": "North of the Huai River",
+     "ll": [
+      117.2,
+      33.2
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "d13"
+     ],
+     "ev": "xuzhou",
+     "note": "Counterattacked with the 77th and 68th Armies north of the Huai; called off when Xuzhou was abandoned. Peattie dates the Japanese capture of Mengcheng, well north of the Huai, to 9 May, after which half the southern force went west to cut the Longhai line and half north up the railway to Suxian [[bk:peattie-battle:194]].",
+     "src": [
+      "en:Battle of Xuzhou",
+      "bk:peattie-battle:194"
+     ]
+    }
+   ],
+   "note": "Guangxi army group of Liao Lei sent from the 3rd War Area to the 5th War Area.",
+   "src": [
+    "en:Battle of Xuzhou",
+    "en:Battle of Taierzhuang",
+    "zh:第五戰區",
+    "bk:hsu-chang:254",
+    "bk:guo-zhengmian:p0621",
+    "bk:guo-zhengmian:p0624"
+   ]
+  },
+  {
+   "id": "c-a31",
+   "name": "31st Army",
+   "zh": "第三十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag21",
+   "rows": [
+    {
+     "from": "1938-01-15",
+     "to": "1938-02-05",
+     "place": "Mingguang, Chihe and the Huainan railway west of Bengbu",
+     "ll": [
+      117.6,
+      32.7
+     ],
+     "q": "disputed",
+     "r": 40,
+     "vs": [
+      "d13"
+     ],
+     "note": "Checked the 13th Division in the hills at Banta, Zilaiqiao and Ouyang until 15-18 January (Mingguang fell on 18 January) and then, from 26 January, retreated west of the Chi River and on to the Huainan railway west of Bengbu while the Japanese took Linhuaiguan and Bengbu on 1-2 February, Fengyang on 2 February and Dingyuan on 2 February [[bk:guo-zhengmian:p0623]]. Hsu and Chang put the first attack on Mingguang and Chihe on 25 January and the withdrawal west of Dingyuan on 31 January [[bk:hsu-chang:254]]; the en page says over a month of fighting. Dates differ by up to ten days between the books.",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "bk:guo-zhengmian:p0623",
+      "bk:hsu-chang:254"
+     ]
+    },
+    {
+     "from": "1938-02-13",
+     "to": "1938-02-20",
+     "place": "Shangyao and Fengyang, south of the Huai",
+     "ll": [
+      117.55,
+      32.9
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d13"
+     ],
+     "note": "On 13 February Li Zongren ordered the 31st Army by the Huainan railway to Shangyao and Fengyang to strike the Japanese rear while the 7th Army moved on Mingguang [[bk:guo-zhengmian:p0624]].",
+     "src": [
+      "bk:guo-zhengmian:p0624"
+     ]
+    }
+   ],
+   "note": "Guangxi army that guarded the southern Jinpu line.",
+   "src": [
+    "en:Battle of Taierzhuang",
+    "en:Battle of Xuzhou",
+    "bk:guo-zhengmian:p0623",
+    "bk:guo-zhengmian:p0624",
+    "bk:hsu-chang:254"
+   ]
+  },
+  {
+   "id": "c-a51",
+   "name": "51st Army",
+   "zh": "第五十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-02-02",
+     "to": "1938-02-11",
+     "place": "North bank of the Huai, Bengbu to Huaiyuan (Xiaobengbu and Linhuaiguan)",
+     "ll": [
+      117.35,
+      33.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d13"
+     ],
+     "note": "Yu Xuezhong's army was brought south from Dangshan: the 114th Division held the north bank between Bengbu and Wuhe from 2 February, the 113th Division arrived on 4 February, and the corps HQ was at Guzhen; Xiaobengbu fell on 10 February and the line was given up on the night of 11 February [[bk:guo-zhengmian:p0623]] [[bk:guo-zhengmian:p0624]]. Hsu and Chang have the 114th Division at Bengbu falling back on 3 February and the corps pulled from Qingdao to Bengbu, a different origin [[bk:hsu-chang:222]] [[bk:hsu-chang:254]].",
+     "src": [
+      "en:Battle of Taierzhuang",
+      "en:Battle of Xuzhou",
+      "bk:zh-atlas:80",
+      "bk:guo-zhengmian:p0623",
+      "bk:guo-zhengmian:p0624",
+      "bk:hsu-chang:222",
+      "bk:hsu-chang:254"
+     ]
+    },
+    {
+     "from": "1938-02-12",
+     "to": "1938-02-20",
+     "place": "Feihe line (Heji and Xinmaqiao), then Xisipo station",
+     "ll": [
+      117.25,
+      33.35
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d13"
+     ],
+     "note": "Ordered to the Fei River line at Heji and Xinmaqiao on the night of 11 February, then withdrawn to Xisipo station to rest after the 59th Army took its place on 13 February [[bk:guo-zhengmian:p0624]]. Hsu and Chang say instead that the corps continued to hold the Huai north bank [[bk:hsu-chang:255]].",
+     "src": [
+      "bk:guo-zhengmian:p0624",
+      "bk:hsu-chang:255"
+     ]
+    }
+   ],
+   "note": "Northeastern Army corps of Yu Xuezhong.",
+   "src": [
+    "en:Battle of Taierzhuang",
+    "en:Battle of Xuzhou",
+    "bk:guo-zhengmian:p0623",
+    "bk:guo-zhengmian:p0624",
+    "bk:hsu-chang:222",
+    "bk:hsu-chang:254",
+    "bk:hsu-chang:255"
+   ]
+  },
+  {
+   "id": "c-a33",
+   "name": "33rd Army",
+   "zh": "第三十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-09-25",
+     "place": "Pingxingguan, northern Shanxi",
+     "ll": [
+      114.1,
+      39.3
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "The atlas Pingxingguan map labels the 33rd Army (and Shanxi-Suiyuan troops) in the Nationalist defensive positions at the pass on the day of the Eighth Route Army ambush; exact position within the pass area is not drawn [[bk:zh-atlas:63]].",
+     "src": [
+      "bk:zh-atlas:63"
+     ]
+    }
+   ],
+   "note": "Shanxi army (Sun Chu); on the right wing of the Xinkou line with the 15th and 17th Armies. The atlas also shows it at Pingxingguan on 25 Sep 1937. Xinkou: Hsu and Chang put it on the right flank under Liu Maoen with the 15th and 17th Corps [[bk:hsu-chang:198]]; Guo and Huang have only part of it in the central (five regiments) and left (three regiments) sectors [[bk:guo-zhengmian:p0401]]. The Xinkou row is in the north-1937 battle file.",
+   "src": [
+    "bk:zh-atlas:78",
+    "bk:zh-atlas:63",
+    "en:Battle of Xinkou",
+    "bk:hsu-chang:198",
+    "bk:guo-zhengmian:p0401"
+   ]
+  },
+  {
+   "id": "c-a15",
+   "name": "15th Army",
+   "zh": "第十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-09-20",
+     "to": "1937-09-30",
+     "place": "Pingxingguan and Tuanchengkou, northern Shanxi",
+     "ll": [
+      114.1,
+      39.4
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "The 15th Corps (Liu Maoen, 64th and 65th Divisions), shifted from Shijiazhuang, joined the 17th Corps and 73rd Division at Pingxingguan and Tuanchengkou [[bk:hsu-chang:197]].",
+     "src": [
+      "bk:hsu-chang:197"
+     ]
+    }
+   ],
+   "note": "Central Army corps on the right flank at Xinkou with the 17th and 33rd Armies. At Xinkou Liu Maoen led the right wing; Guo and Huang give the 15th Army the whole right sector from Longwangtang to Jiehepu with HQ at Shoulucun [[bk:guo-zhengmian:p0401]]. The Xinkou row is in the north-1937 battle file.",
+   "src": [
+    "bk:zh-atlas:78",
+    "en:Battle of Xinkou",
+    "bk:hsu-chang:197",
+    "bk:hsu-chang:198",
+    "bk:guo-zhengmian:p0401"
+   ]
+  },
+  {
+   "id": "c-a61",
+   "name": "61st Army",
+   "zh": "第六十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-09-03",
+     "to": "1937-09-14",
+     "place": "Yanggao and Tianzhen, Shanxi-Chahar border",
+     "ll": [
+      113.8,
+      40.4
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "The atlas Taiyuan map (11 Sep-8 Nov 1937) shows the 61st Army in a defensive line at Yanggao, with Japanese 5th Division columns advancing through Tianzhen towards Datong (14 Sep); later in the map it is listed among the Xinkou-line armies [[bk:zh-atlas:78]]. No unit-level dates are printed; window from the Japanese dates on the map. Hsu and Chang say the 61st Corps fought heavily there from 3 to 11 September before being forced south, after which the Japanese entered Datong [[bk:hsu-chang:197]].",
+     "src": [
+      "bk:zh-atlas:78",
+      "bk:hsu-chang:197"
+     ]
+    }
+   ],
+   "note": "Army of Fu Zuoyi's Suiyuan group (7th Army Group) in the 2nd War Area, per its position on the atlas Taiyuan map. At Xinkou Guo and Huang have it deputy commander of the central group, with 8 regiments in the line [[bk:guo-zhengmian:p0401]].",
+   "src": [
+    "bk:zh-atlas:78",
+    "bk:hsu-chang:197",
+    "bk:guo-zhengmian:p0401"
+   ]
+  },
+  {
+   "id": "c-ra26",
+   "name": "26th Route Army",
+   "zh": "第二十六路軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-08-11",
+     "to": "1937-09-18",
+     "place": "Liulihe, Fangshan and Heilongguan, south-west of Beiping",
+     "ll": [
+      115.9,
+      39.65
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d20",
+      "a1"
+     ],
+     "ev": "chahar",
+     "note": "Sun Lianzhong's force (the '1st Army' of Hsu and Chang, the 26th Route Army renamed) was sent to Baoding and Shijiazhuang in July [[bk:hsu-chang:179]], attacked at Liangxiang and Chaili in mid-August [[bk:hsu-chang:183]], and held the line Liulihe-Fangshan-Heilongguan against the Japanese 20th Division until 14 September, falling back on 18 September [[bk:hsu-chang:187]] [[bk:hsu-chang:188]].",
+     "src": [
+      "bk:hsu-chang:179",
+      "bk:hsu-chang:183",
+      "bk:hsu-chang:187",
+      "bk:hsu-chang:188"
+     ]
+    },
+    {
+     "from": "1937-10-12",
+     "to": "1937-10-25",
+     "place": "Yangquan, Weizeguan and Jiuguan, Niangziguan front",
+     "ll": [
+      113.8,
+      37.9
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d20"
+     ],
+     "ev": "taiyuan",
+     "note": "Recalled to the Niangziguan front on 12 October; Sun Lianzhong came back with his 42nd Division (as printed) and the 44th Independent Brigade and reached Yangquan at 20:00, and Huang Shaohong then placed the 27th Division (Feng Anbang) at Niangziguan with a regiment sent to Jiuguan on 13 October and the 31st Division in reserve at Yangquan [[bk:guo-zhengmian:p0420]]. With the 3rd Army it surrounded the Japanese 77th Regiment at Jiuguan, supplied by air until 22 October [[bk:hsu-chang:199]] [[bk:he-8years:p0037]].",
+     "src": [
+      "bk:guo-zhengmian:p0420",
+      "bk:hsu-chang:199",
+      "bk:he-8years:p0037"
+     ]
+    },
+    {
+     "from": "1937-10-26",
+     "to": "1937-10-30",
+     "place": "Pingding and Yangquan, Shanxi-Hebei border",
+     "ll": [
+      113.5,
+      37.85
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d20"
+     ],
+     "ev": "taiyuan",
+     "note": "Labelled with the 3rd Army and 27th Route Army on the atlas Taiyuan map at Pingding-Yangquan before the Japanese entry on 30 Oct 1937 [[bk:zh-atlas:78]]; window inferred from the 3rd Army's fall-back after 26 Oct.",
+     "src": [
+      "bk:zh-atlas:78"
+     ]
+    }
+   ],
+   "note": "Route army (路軍) named at Pingding with the 27th Route Army and the 3rd Army in late October 1937; en Xinkou has a '26th Army under Sun Lianzhong' sent to Niangziguan, which may be this unit (not confirmed). Hsu and Chang call it the 26th Route Army 'later reorganised into the 1st Army' [[bk:hsu-chang:179]]; in autumn 1937 it became the 2nd Army Group under Sun Lianzhong after Liu Zhi was relieved on 30 September [[bk:hsu-chang:186]], so it is the same command as c-ag2. Guo and Huang give the same equivalence: 26th Route Army, 1st Army (Army Group) [[bk:guo-zhengmian:p0420]].",
+   "src": [
+    "bk:zh-atlas:78",
+    "en:Battle of Xinkou",
+    "bk:hsu-chang:179",
+    "bk:hsu-chang:183",
+    "bk:hsu-chang:186",
+    "bk:hsu-chang:187",
+    "bk:hsu-chang:188",
+    "bk:hsu-chang:199",
+    "bk:guo-zhengmian:p0420",
+    "bk:he-8years:p0037"
+   ]
+  },
+  {
+   "id": "c-ra27",
+   "name": "27th Route Army",
+   "zh": "第二十七路軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-10-06",
+     "to": "1937-10-25",
+     "place": "Longquanguan to Niangziguan and Jiulongguan, Shanxi-Hebei border",
+     "ll": [
+      113.9,
+      38.1
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d20"
+     ],
+     "ev": "taiyuan",
+     "note": "Feng Qinzai's three divisions and Zeng Wanzhong's two divisions of the 3rd Army were ordered to hold a 150 km front from Niangziguan north to Longquanguan and south to Jiulongguan and Maling pass; Sun Lianzhong's force came in as reserve on 12 October [[bk:guo-zhengmian:p0398]] [[bk:guo-zhengmian:p0420]].",
+     "src": [
+      "bk:guo-zhengmian:p0398",
+      "bk:guo-zhengmian:p0420"
+     ]
+    },
+    {
+     "from": "1937-10-26",
+     "to": "1937-10-30",
+     "place": "Pingding and Yangquan, Shanxi-Hebei border",
+     "ll": [
+      113.5,
+      37.85
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d20"
+     ],
+     "ev": "taiyuan",
+     "note": "Labelled next to the 26th Route Army and 3rd Army on the atlas Taiyuan map at Pingding-Yangquan before the Japanese entry on 30 Oct 1937 [[bk:zh-atlas:78]]; window inferred.",
+     "src": [
+      "bk:zh-atlas:78"
+     ]
+    }
+   ],
+   "note": "Route army (路軍) named at Pingding with the 26th Route Army and the 3rd Army in late October 1937; only the atlas names it.",
+   "src": [
+    "bk:zh-atlas:78",
+    "bk:guo-zhengmian:p0398",
+    "bk:guo-zhengmian:p0420"
+   ]
+  },
+  {
+   "id": "c-a74",
+   "name": "74th Army",
+   "zh": "第七十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-11",
+     "to": "1938-05-14",
+     "place": "Dangshan and Handaokou, west of Xuzhou",
+     "ll": [
+      116.35,
+      34.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d9"
+     ],
+     "ev": "xuzhou",
+     "note": "The 74th Corps (Yu Jishi) finished massing at Dangshan on 11 May and sent a force to Handaokou, south of Dangshan, and Fengxian for security; with the 8th and 64th Corps it formed Xue Yue's Eastern Henan army [[bk:hsu-chang:233]].",
+     "src": [
+      "bk:hsu-chang:233"
+     ]
+    },
+    {
+     "from": "1938-05-15",
+     "to": "1938-05-20",
+     "place": "Xiao County and Dangshan, north-west of Xuzhou",
+     "ll": [
+      116.9,
+      34.2
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d13",
+      "d10"
+     ],
+     "ev": "xuzhou",
+     "note": "The atlas Xuzhou map labels the 74th Army at Xiaoxian west of Xuzhou on the withdrawal route south-west through Yongcheng; it shows no unit-level date, so the window follows the break-out (Peattie dates the decision to withdraw 15 May) [[bk:zh-atlas:80]].",
+     "src": [
+      "bk:zh-atlas:80",
+      "bk:peattie-battle:194"
+     ]
+    }
+   ],
+   "note": "Elite Central Army corps; this page only adds its Xuzhou row (its Shanghai, Nanjing and Wuhan rows are in nra-central-3738).",
+   "src": [
+    "bk:zh-atlas:80",
+    "bk:hsu-chang:233"
+   ]
+  },
+  {
+   "id": "c-a68",
+   "name": "68th Army",
+   "zh": "第六十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-a29",
+   "rows": [
+    {
+     "from": "1938-04-20",
+     "to": "1938-04-30",
+     "place": "Heze to Jinxiang, western Shandong",
+     "ll": [
+      116.1,
+      35.15
+     ],
+     "q": "approx",
+     "r": 40,
+     "ev": "xuzhou",
+     "note": "Around 24 April the 68th Corps moved from Heze to mass at Jinxiang for a crossing of the Weishan lake, and was later brought to Xuzhou as the 5th War Area reserve [[bk:hsu-chang:229]].",
+     "src": [
+      "bk:hsu-chang:229"
+     ]
+    }
+   ],
+   "note": "Liu Ruming's army, formed on 6 September 1937 from the Chahar troops of the old 29th Army (119th and 143rd Divisions) [[bk:hsu-chang:193]] [[bk:hsu-chang:216]]. Hsu and Chang have it subordinated to the 1st War Area in mid-October 1937 and also, in a note, moved to the 3rd War Area in late October [[bk:hsu-chang:186]], but their January 1938 list shows it directly under the 1st War Area [[bk:hsu-chang:217]]; the 3rd War Area move is not drawn.",
+   "src": [
+    "bk:hsu-chang:186",
+    "bk:hsu-chang:193",
+    "bk:hsu-chang:216",
+    "bk:hsu-chang:217",
+    "bk:hsu-chang:229"
+   ]
+  },
+  {
+   "id": "c-a85",
+   "name": "85th Army",
+   "zh": "第八十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-a20",
+   "rows": [
+    {
+     "from": "1938-03-18",
+     "to": "1938-03-19",
+     "place": "Yixian, north of Taierzhuang",
+     "ll": [
+      117.55,
+      34.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d10"
+     ],
+     "ev": "taierzhuang",
+     "note": "Ordered to hold Yixian and the high ground north-east and south-west of it; all of the 23rd Regiment of the 4th Division was killed or wounded and the city fell on 19 March [[bk:hsu-chang:226]].",
+     "src": [
+      "bk:hsu-chang:226"
+     ]
+    },
+    {
+     "from": "1938-03-22",
+     "to": "1938-03-29",
+     "place": "Baodugu hills, north-east of Zaozhuang",
+     "ll": [
+      117.7,
+      34.95
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d10"
+     ],
+     "ev": "taierzhuang",
+     "note": "Broke contact at Hanzhuang and Yixian and withdrew into the Baodugu hills; on 24-25 March it sat there while the 52nd Corps attacked Guolijii, sending only a brigade forward [[bk:guo-zhengmian:p0643]] [[bk:guo-zhengmian:p0644]].",
+     "src": [
+      "bk:guo-zhengmian:p0643",
+      "bk:guo-zhengmian:p0644"
+     ]
+    }
+   ],
+   "note": "Wang Zhonglian's corps (4th and 89th Divisions) of Tang Enbo's 20th Army in 1938; in Hsu and Chang the same two divisions stood under the 13th Corps in 1937 [[bk:hsu-chang:186]] [[bk:hsu-chang:223]].",
+   "src": [
+    "bk:hsu-chang:186",
+    "bk:hsu-chang:223",
+    "bk:hsu-chang:226",
+    "bk:guo-zhengmian:p0643",
+    "bk:guo-zhengmian:p0644"
+   ]
+  },
+  {
+   "id": "c-a12",
+   "name": "12th Army",
+   "zh": "第十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag3",
+   "rows": [
+    {
+     "from": "1937-10-03",
+     "to": "1937-10-05",
+     "place": "Dexian, northern Shandong",
+     "ll": [
+      116.3,
+      37.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d10"
+     ],
+     "ev": "railways",
+     "note": "A brigade commander of the 81st Division, Yun Jichang, defended the city with the 485th Regiment until 5 October, when most of the defenders died [[bk:hsu-chang:224]]; the Chinese had expected two divisions of the 3rd Army Group to reinforce it.",
+     "src": [
+      "bk:hsu-chang:224"
+     ]
+    }
+   ],
+   "note": "Sun Tongxuan's army (20th and 81st Divisions) of the 3rd Army Group; Sun became acting group commander in January 1938 [[bk:hsu-chang:222]] [[bk:hsu-chang:224]].",
+   "src": [
+    "bk:hsu-chang:222",
+    "bk:hsu-chang:224",
+    "bk:hsu-chang:219",
+    "bk:guo-zhengmian:p0622"
+   ]
+  },
+  {
+   "id": "c-a8",
+   "name": "8th Army",
+   "zh": "第八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ehn",
+   "rows": [
+    {
+     "from": "1938-05-11",
+     "to": "1938-05-20",
+     "place": "Mamuji and Guide (Shangqiu), eastern Henan",
+     "ll": [
+      115.5,
+      34.4
+     ],
+     "q": "approx",
+     "r": 30,
+     "ev": "xuzhou",
+     "note": "The 8th Corps completed its massing at Mamuji and Guide by 11 May, part of the Eastern Henan army [[bk:hsu-chang:233]].",
+     "src": [
+      "bk:hsu-chang:233"
+     ]
+    }
+   ],
+   "note": "Huang Jie's army (a Central Army corps), moved from Wuhan to eastern Henan in May 1938 [[bk:hsu-chang:233]].",
+   "src": [
+    "bk:hsu-chang:233",
+    "bk:guo-zhengmian:p0674"
+   ]
+  },
+  {
+   "id": "c-a64",
+   "name": "64th Army",
+   "zh": "第六十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ehn",
+   "rows": [
+    {
+     "from": "1938-05-11",
+     "to": "1938-05-20",
+     "place": "Guide (Shangqiu), eastern Henan",
+     "ll": [
+      115.6,
+      34.4
+     ],
+     "q": "approx",
+     "r": 30,
+     "ev": "xuzhou",
+     "note": "Still moving to Guide on 11 May with the 74th and 8th Corps, the three forming the Eastern Henan army [[bk:hsu-chang:233]].",
+     "src": [
+      "bk:hsu-chang:233"
+     ]
+    }
+   ],
+   "note": "Li Hanhun's army, a Guangdong corps moved to eastern Henan in May 1938 [[bk:hsu-chang:233]].",
+   "src": [
+    "bk:hsu-chang:233"
+   ]
+  },
+  {
+   "id": "c-ehn",
+   "name": "Eastern Henan Army",
+   "zh": "豫東兵團",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-11",
+     "to": "1938-05-20",
+     "place": "Dangshan, Guide and Lanfeng, eastern Henan",
+     "ll": [
+      115.4,
+      34.4
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "xuzhou",
+     "note": "Hsu and Chang name the army as Xue Yue's, covering the Longhai line; Guo and Huang call its later attack on the 14th Division the Eastern Henan army's counterattack of 25 May [[bk:hsu-chang:233]] [[bk:guo-zhengmian:p0674]].",
+     "src": [
+      "bk:hsu-chang:233",
+      "bk:guo-zhengmian:p0674"
+     ]
+    }
+   ],
+   "note": "Xue Yue's ad hoc command of the 74th, 8th and 64th Corps (with the 71st and 27th Corps brought up from Wuhan) in May 1938, covering the Longhai railway while the 5th War Area broke out of Xuzhou [[bk:hsu-chang:233]] [[bk:guo-zhengmian:p0674]].",
+   "src": [
+    "bk:hsu-chang:233",
+    "bk:guo-zhengmian:p0674"
+   ]
+  },
+  {
+   "id": "c-ag20",
+   "name": "20th Army Group",
+   "zh": "第二十集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-10-10",
+     "place": "Jinxian, Gaocheng and Luancheng, Hutuo River, Shijiazhuang",
+     "ll": [
+      114.7,
+      38.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a1"
+     ],
+     "ev": "railways",
+     "note": "Posted with the 17th, 47th and 10th Cavalry Divisions on the right bank of the Hutuo River; Shijiazhuang fell on 10 October [[bk:hsu-chang:189]] [[bk:hsu-chang:190]].",
+     "src": [
+      "bk:hsu-chang:189",
+      "bk:hsu-chang:190"
+     ]
+    },
+    {
+     "from": "1937-10-11",
+     "to": "1937-10-21",
+     "place": "Pinghan railway, falling back south to the Zhang River",
+     "ll": [
+      114.4,
+      36.6
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "a1",
+      "d6"
+     ],
+     "ev": "railways",
+     "note": "The 32nd Corps resisted in stages at Chengding, Shijiazhuang and Yakoying and withdrew to the south bank of the Zhang River by 17 October [[bk:hsu-chang:190]].",
+     "src": [
+      "bk:hsu-chang:190"
+     ]
+    },
+    {
+     "from": "1937-10-22",
+     "to": "1937-11-03",
+     "place": "Qixian and Xinxiang, northern Henan",
+     "ll": [
+      114.1,
+      35.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Held the prepared positions at Qixian and Xinxiang [[bk:hsu-chang:190]].",
+     "src": [
+      "bk:hsu-chang:190"
+     ]
+    },
+    {
+     "from": "1937-11-04",
+     "to": "1937-11-21",
+     "place": "Anyang and Baolian Temple, northern Henan",
+     "ll": [
+      114.3,
+      36.05
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d14"
+     ],
+     "ev": "railways",
+     "note": "Attacked toward Fengle on 4 November but was thrown back; the Japanese took Anyang and the group fell back to Baolian Temple [[bk:hsu-chang:191]].",
+     "src": [
+      "bk:hsu-chang:191"
+     ]
+    },
+    {
+     "from": "1938-04-24",
+     "to": "1938-05-19",
+     "place": "Yellow River south bank, western Shandong-eastern Henan",
+     "ll": [
+      115.0,
+      35.1
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "xuzhou",
+     "note": "The 1st War Area gave the 32nd Corps (less the 139th Division) and the 23rd Division the Yellow River bank in western Shandong to stop a crossing [[bk:hsu-chang:229]] [[bk:hsu-chang:233]].",
+     "src": [
+      "bk:hsu-chang:229",
+      "bk:hsu-chang:233"
+     ]
+    }
+   ],
+   "note": "Shang Zhen's army group (32nd Army with the 139th, 141st and 142nd Divisions) on the Pinghan railway in 1937-38 [[bk:hsu-chang:185]] [[bk:hsu-chang:186]]. The 32nd Army of the Wuhan and later years is the same formation.",
+   "src": [
+    "bk:hsu-chang:185",
+    "bk:hsu-chang:186",
+    "bk:hsu-chang:189",
+    "bk:hsu-chang:190",
+    "bk:hsu-chang:191",
+    "bk:hsu-chang:229",
+    "bk:hsu-chang:232"
+   ]
+  },
+  {
+   "id": "c-a34",
+   "name": "34th Army",
+   "zh": "第三十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag6",
+   "rows": [
+    {
+     "from": "1937-10-13",
+     "to": "1937-11-05",
+     "place": "Xinkou, left sector",
+     "ll": [
+      112.8,
+      38.7
+     ],
+     "q": "approx",
+     "r": 25,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "Four regiments of the army held part of the left sector under Li Moan at Xinkou [[bk:guo-zhengmian:p0401]].",
+     "src": [
+      "bk:guo-zhengmian:p0401"
+     ]
+    }
+   ],
+   "note": "Yang Chengyuan's Shanxi army; Guo and Huang give four of its regiments to the Xinkou left sector and the remains of its 203rd Brigade to the reserve [[bk:guo-zhengmian:p0401]]. The earlier Pingxingguan and Yuanping rows are in the north-1937 battle file.",
+   "src": [
+    "bk:guo-zhengmian:p0401",
+    "bk:hsu-chang:196"
+   ]
+  }
+ ],
+ "open": [
+  "Route of the 29th Army after Beiping: Li has it falling back on Baoding by 29 July [[bk:li-north-china:45]] and Peattie shows Chinese commanders abandoning Baoding on 24 September [[bk:peattie-battle:163]], but neither names the 29th Army's own position between August and December 1937 (the 53rd Army is placed for September only). Its later reorganisation as the 1st Army Group rests on the zh page alone, and Li says Song retired [[bk:li-north-china:53]].",
+  "14th Army Group at Chahar: arrival at the Japanese flank is 23 August on one reading and September on another (both in the Chahar page). Peattie and van de Ven do not mention the group, so this stays disputed.",
+  "14th Army Group at Niangziguan: the Xinkou page puts it on the left wing at Niangziguan while also at Xinkou; the zh page has it on the Xinkou centre until 2 November. Only Xinkou is drawn. Peattie's one-line account (Chinese defences near Jiuguan, 19-26 October, then withdrawal) does not name armies [[bk:peattie-battle:167]].",
+  "Pang Bingxun's command is a 3rd Army Group, 3rd Army Corps, 40th Army or later 24th Army Group depending on source; see c-c3 for the inferred sequence.",
+  "3rd Army Group commander in February 1938: Sun Tongxuan (en, and Peattie p. 313) against Yu Xuezhong (zh). Peattie sides with en; the zh reading is kept in the unit note only.",
+  "En Xinkou says the 26th Army under Sun Lianzhong went to Niangziguan; its link to the 2nd Army Group is not clear, so not drawn. Peattie only places Sun Lianzhong at Taierzhuang [[bk:peattie-battle:193]].",
+  "Chinese 20th Corps / Army / Army Group naming differs between sources (Peattie ch. 1 says army group).",
+  "Han Fuju's date of death (24 January en, 26 January Peattie ch. 7) and the dates Jinan and Qingdao fell (25/27 and 28/31 December) differ between sources; the Shandong army groups' moves between Dec 1937 and Feb 1938 are still undated beyond Han leaving southern Shandong on 5 January.",
+  "Taierzhuang dates differ between books by a day or two at each end (22-24 March start; 6-7 April end); this page uses the en/ja dates.",
+  "No ja Japanese division pages (d5, d10, d14, d16, d20, d108, d109, d114, imb11, North China Area Army) name specific Chinese armies; only the Xuzhou and Taierzhuang ja pages were useful.",
+  "Atlas Taiyuan map [[bk:zh-atlas:78]] names a 'left' and a 'right' army group (not the 14th) and puts the 14th, 19th, 35th, 61st, 9th Armies on the left and the 15th, 17th and 33rd on the right; 26th and 27th Route Armies appear at Pingding. These map labels match the en Xinkou order only partly.",
+  "Atlas Xuzhou map [[bk:zh-atlas:80]] lists a 32nd Army Group on the Henan side (Heze-Shangqiu, mid-May 1938) and a 26th Army Group at Hefei; neither is placed here for want of unit-level dates. It puts the 59th Army both at Linyi and at Donghai (north Jiangsu, 20 May) and the 77th Army at Fuliji.",
+  "Hsu and Chang's January 1938 order of battle (1st War Area, 25 divisions; 2nd War Area, 27; 5th War Area, 27) is used for command lines only; unit places in January are not drawn [[bk:hsu-chang:216]].",
+  "Xinkou: Hsu and Chang and the atlas put the 17th and 33rd Armies on the right flank, while Guo and Huang put the 17th Army in the general reserve and spread the 33rd across the centre and left [[bk:hsu-chang:198]] [[bk:guo-zhengmian:p0401]]. The c-a17 row is marked disputed; the 33rd and 15th Army Xinkou rows are kept only in battles-north1937.json.",
+  "Hsu and Chang name the Japanese opponent of the 52nd Corps on the Zhang River as a '19th Division'; no such division fought there and He-8years has the 6th, 14th and 16th Divisions [[bk:hsu-chang:190]] [[bk:he-8years:p0034]]. The rows use d6 and d14.",
+  "Hsu and Chang say the 51st Corps was pulled from Qingdao to Bengbu, Guo and Huang say from Dangshan; the 51st Corps rested at Xisipo (Guo) or kept the Huai bank (Hsu) after 11 February [[bk:hsu-chang:254]] [[bk:guo-zhengmian:p0624]]. Both readings are in the c-a51 notes.",
+  "Existing 1st Army Group and 53rd Army Baoding-area rows in battles-north1937.json (August-November 1937) disagree with Hsu and Chang, who have both on the Tianjin-Pukow and Pinghan lines [[bk:hsu-chang:187]] [[bk:hsu-chang:191]]; not edited because that file belongs to another slice."
+ ]
+}

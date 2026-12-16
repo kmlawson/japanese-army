@@ -1,0 +1,165 @@
+{
+ "id": "x-formosa",
+ "name": "Formosa Mixed Brigade",
+ "ja": "台湾混成旅団（重藤支隊・波田支隊）",
+ "callsign": null,
+ "kind": "brigade",
+ "cohort": "detached",
+ "home": "Taiwan (Formosa Garrison)",
+ "raised": "1937-09-07",
+ "ended": "1940-11-30",
+ "fate": "merged",
+ "fateNote": "Expanded into the 48th Division, late 1940",
+ "tag": "Taiwan's garrison at war: Shanghai, Wuhan, Guangxi",
+ "stays": [
+  {
+   "from": "1937-09-07",
+   "th": "CCH",
+   "army": "sea",
+   "place": "Shanghai",
+   "note": "As the Shigeto Detachment, joined the Shanghai Expeditionary Army."
+  },
+  {
+   "from": "1938-03-01",
+   "th": "CCH",
+   "army": "ccea",
+   "place": "Lower Yangtze",
+   "note": "Renamed the Hata Detachment under a new commander."
+  },
+  {
+   "from": "1938-07",
+   "th": "CCH",
+   "army": "a11",
+   "place": "Yangtze → Ruichang → Wuchang",
+   "note": "South-bank advance on Wuhan; renamed Formosa Mixed Brigade in November."
+  },
+  {
+   "from": "1939-02",
+   "th": "SCH",
+   "army": "a21",
+   "place": "Hainan and Guangdong",
+   "note": "Moved to the south China command; fought in southern Guangxi from late 1939."
+  },
+  {
+   "from": "1939-11-15",
+   "th": "SCH",
+   "army": "a21",
+   "place": "Qinzhou Bay → Nanning",
+   "note": "Landed with the 5th Division; fought in the Nanning campaign [[en:Battle of South Guangxi]]. The Chinese atlas shows the 5th Division and the Taiwan Brigade (台湾旅) landing at Qinzhou Bay in the first phase of the South Guangxi campaign, 15 November to 4 December 1939 [[bk:zh-atlas:131]]. Hayashi dates the opening of the Nanning offensive to November 1939 [[bk:hayashi-kogun:13]]."
+  },
+  {
+   "from": "1940-02-09",
+   "th": "SCH",
+   "army": "a22",
+   "place": "Nanning",
+   "note": "Under the short-lived 22nd Army."
+  },
+  {
+   "from": "1940-10-30",
+   "th": "SCH",
+   "army": "a22",
+   "place": "Hainan",
+   "note": "Left Guangxi with the evacuation; upgraded to the 48th Division on 30 November 1940."
+  }
+ ],
+ "regiments": [
+  "Formosa Infantry Regiment 1",
+  "Formosa Infantry Regiment 2"
+ ],
+ "regimentNote": "The 47th Infantry, from the 6th Division, was added when the brigade became the 48th Division.",
+ "commanders": [
+  {
+   "name": "Shigeto Chiaki",
+   "ja": "重藤千秋",
+   "from": "1937-09-07"
+  },
+  {
+   "name": "Hata Juichi",
+   "ja": "波田重一",
+   "from": "1938-03-01"
+  },
+  {
+   "name": "Iida Shojiro",
+   "ja": "飯田祥二郎",
+   "from": "1938-11-09"
+  },
+  {
+   "name": "Shiota Sadaichi",
+   "ja": "塩田定市",
+   "from": "1939"
+  }
+ ],
+ "strengthNote": "Japanese figures for southern Guangxi up to January 1940: 157 killed and 125 wounded.",
+ "summary": "Built from the Formosa Garrison, this force fought for three years under a succession of names. It served at Shanghai and on the Yangtze, then moved to south China for Hainan and Guangxi. In late 1940 it was motorised and enlarged into the 48th Division.",
+ "story": [
+  {
+   "date": "1937-09-07",
+   "title": "Shigeto Detachment formed",
+   "text": "The Formosa Garrison supplied a detachment to reinforce the Shanghai Expeditionary Army."
+  },
+  {
+   "date": "1937-10",
+   "title": "The fight for Guangfu",
+   "text": "It struggled to break the Chinese line near Guangfu, north-west of Shanghai, until the 13th Division took over its sector late in the month."
+  },
+  {
+   "date": "1938-03-01",
+   "title": "Hata Detachment",
+   "text": "The force took the name of its new commander, Hata Juichi."
+  },
+  {
+   "date": "1938-08-10",
+   "title": "Landing near Ruichang",
+   "text": "It came ashore north-east of Ruichang. The town fell on 24 August after the 9th Division joined the attack."
+  },
+  {
+   "date": "1938-10",
+   "title": "Towards Wuchang",
+   "text": "With the 9th Division it followed the south bank of the Yangtze to the approaches of Wuchang."
+  },
+  {
+   "date": "1938-11-09",
+   "title": "Formosa Mixed Brigade",
+   "text": "Iida Shojiro took command and the detachment received a permanent brigade title."
+  },
+  {
+   "date": "1939-12",
+   "title": "Southern Guangxi",
+   "text": "The brigade fought around Nanning alongside the 5th Division and the Guards Mixed Brigade."
+  },
+  {
+   "date": "1940-11-30",
+   "title": "Becomes the 48th Division",
+   "text": "With the 47th Infantry added, the brigade was turned into a motorised division trained for landings."
+  }
+ ],
+ "detached": [],
+ "splitFrom": null,
+ "mergeTo": {
+  "unit": "d48",
+  "date": "1940-11-30"
+ },
+ "sources": [
+  "ja:第48師団 (日本軍)",
+  "ja:台湾軍 (日本軍)",
+  "ja:上海派遣軍",
+  "ja:第21軍 (日本軍)",
+  "ja:第22軍 (日本軍)",
+  "en:Battle of Shanghai",
+  "en:Battle of Wuhan",
+  "en:Battle of South Guangxi",
+  "bk:zh-atlas:131",
+  "bk:hayashi-kogun:13",
+  "bk:hayashi-kogun:225"
+ ],
+ "uncertain": [
+  "The move to south China is dated 1939-02 (Hainan landing) from general knowledge, not the cache; the cache only shows the brigade under the 21st Army by the end of 1939.",
+  "The 48th Division page gives both 22 October 1940 (upgrade on Hainan) and 30 November 1940 (order to form); the later date is used.",
+  "The given name Chiaki and the start of Shiota's command (shown in post at the end of 1939) are not dated in the cache.",
+  "The assignment to the 11th Army is dated from that army's creation in July 1938.",
+  "EN 'Battle of Wuhan' calls it the 'Namita' detachment, a misreading of Hata (波田).",
+  "The last stay is coded to the 22nd Army up to 30 November 1940. The JA 48th Division page says the 22nd Army was abolished before the formation order [[ja:第48師団 (日本軍)]], and EN gives its end as 9 November [[en:Twenty-Second Army (Japan)]], so the final weeks are probably not under that army.",
+  "The old stay name 'Nanjing campaign' is dropped: no cached page puts the Shigeto Detachment at Nanjing. The Guangxi stays follow [[ja:第21軍 (日本軍)]] and [[en:Battle of South Guangxi]]; the date of the return to Hainan is a guess, and JA says Guangdong while the 48th Division page says Hainan [[ja:第48師団 (日本軍)]].",
+  "Hayashi's biography of Iida Shojiro puts his command of the Formosa Mixed Brigade from October 1938 [[bk:hayashi-kogun:225]]; the commander list above has 9 November 1938. The month of change is therefore uncertain."
+ ]
+}

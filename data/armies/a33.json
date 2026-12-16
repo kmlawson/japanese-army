@@ -1,0 +1,93 @@
+{
+ "id": "a33",
+ "name": "33rd Army",
+ "ja": "第33軍",
+ "callsign": "昆 Kon",
+ "level": "army",
+ "theatre": "BUR",
+ "hq": "Maymyo → Shan States → Thaton",
+ "periods": [
+  {
+   "from": "1944-04-07",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1944-04-11",
+   "army": "burma"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Honda Masaki",
+   "ja": "本多政材",
+   "from": "1944-04-08"
+  }
+ ],
+ "tag": "Fought to keep the road to China shut",
+ "summary": "Formed to hold northern Burma against Chinese and American forces from India and Chinese armies from Yunnan. Its two divisions were far outnumbered, and the garrisons of Myitkyina, Lameng and Tengchong were lost. In March 1945 the headquarters was hurried south to retake Meiktila and failed. It ended the war behind the Sittang at the strength of little more than a regiment.",
+ "story": [
+  {
+   "date": "1944-04-07",
+   "title": "Formed",
+   "text": "Hayashi has IGHQ establishing the army on 11 April 1944 under Honda Masaki, around the 18th and 56th Divisions, assigned to the Burma Area Army to take charge of the Hukawng valley and the Yunnan front so that the 15th Army could concentrate on Imphal [[bk:hayashi-kogun:96]]. The army takes over the 18th Division in the Hukawng valley and the 56th on the Salween."
+  },
+  {
+   "date": "1944-05-11",
+   "title": "Chinese cross the Salween",
+   "text": "A large Chinese force surrounds the 56th Division's strongpoints. The garrisons of Lameng and Tengchong are killed almost to the last man by September, and Myitkyina falls in August."
+  },
+  {
+   "date": "1945-01-27",
+   "title": "Road to China reopened",
+   "text": "Chinese forces from India and Yunnan meet, ending the blockade the army was formed to maintain."
+  },
+  {
+   "date": "1945-03",
+   "title": "Meiktila",
+   "text": "Honda takes charge of the 18th and 49th Divisions but cannot coordinate them. The attempt is abandoned on 28 March."
+  },
+  {
+   "date": "1945-07",
+   "title": "Sittang bend",
+   "text": "The army attacks across the river to help the 28th Army escape."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1944-08",
+   "title": "Northern Burma and Yunnan",
+   "items": [
+    "18th Division",
+    "56th Division",
+    "53rd Division",
+    "Regiments of the 2nd and 49th Divisions"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "18th Division"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第33軍 (日本軍)",
+  "en:Thirty-Third Army (Japan)",
+  "ja:ビルマの戦い",
+  "en:Battle of Meiktila and Mandalay",
+  "ja:第56師団 (日本軍)",
+  "bk:drea-imperial:237",
+  "bk:hayashi-kogun:96",
+  "bk:dunnigan-encyc (entry Honda, Masaki)"
+ ],
+ "uncertain": [
+  "English says raised in Rangoon; Maymyo as headquarters and September 1944 for the fall of both garrisons are general knowledge.",
+  "The August 1944 list adds attached units named only in English.",
+  "Drea has Imperial Headquarters assigning the 33rd Army three divisions in early January 1944, which may be an anticipatory order [[bk:drea-imperial:237]]. The formation date used here is 7 April 1944.",
+  "Hayashi dates the establishment of the 33rd Army to 11 April 1944 [[bk:hayashi-kogun:96]], four days after the 7 April used for the period start and the same as the 11 April parent date. Dunnigan has Honda commanding it from early 1944 to the end of the war, then in charge of all Japanese troops in Burma until repatriation in 1947 [[bk:dunnigan-encyc (entry Honda, Masaki)]]."
+ ]
+}

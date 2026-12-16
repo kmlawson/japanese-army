@@ -1,0 +1,772 @@
+{
+ "agent": "B2",
+ "units": [
+  {
+   "id": "us-10army",
+   "name": "Tenth Army",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1945-03-26",
+     "to": "1945-06-23",
+     "place": "Okinawa",
+     "ll": [
+      127.8,
+      26.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Joint Expeditionary Troops; 182,821 assault troops, 88,500 of them Marines; XXIV Corps and III Amphibious Corps under it",
+     "src": [
+      "bk:rottman-usmc:358"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-24corps",
+   "name": "XXIV Corps",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-23",
+     "place": "Okinawa",
+     "ll": [
+      127.78,
+      26.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Southern Landing Force: 7th, 27th (floating reserve), 77th (western islands) and 96th Infantry Divisions",
+     "src": [
+      "bk:rottman-usmc:358"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3amphcorps",
+   "name": "III Amphibious Corps",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-23",
+     "place": "Okinawa",
+     "ll": [
+      127.75,
+      26.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Landed north of XXIV Corps with the 1st and 6th Marine Divisions",
+     "src": [
+      "bk:rottman-usmc:358"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-77infdiv",
+   "name": "77th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-03-26",
+     "to": "1945-04-21",
+     "place": "Kerama Retto and Ie Shima",
+     "ll": [
+      127.3,
+      26.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Seized Kerama Retto 26-29 March; Ie Shima landing 16 April, secured 21 April",
+     "src": [
+      "bk:rottman-usmc:358"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-6mardiv",
+   "name": "6th Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-30",
+     "place": "Okinawa",
+     "ll": [
+      127.75,
+      26.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Northern Okinawa; shore-to-shore landing on the Oroku Peninsula 4 June, secured 14 June; Kume Shima 26-30 June",
+     "src": [
+      "bk:rottman-usmc:358"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2mardiv",
+   "name": "2nd Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-04-01",
+     "to": "1945-04-02",
+     "place": "off southeast Okinawa",
+     "ll": [
+      127.9,
+      26.15
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Demonstrations off the southeast coast on L-Day and L+1, then Tenth Army reserve",
+     "src": [
+      "bk:rottman-usmc:358"
+     ]
+    },
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-28",
+     "place": "Tarawa Atoll (Betio)",
+     "ll": [
+      172.93,
+      1.36
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Landed 08:45, 20 November 1943; Betio secured 13:21, 23 November; landing force 18,313 Marine and Navy personnel; Combat Teams 2, 6 and 8",
+     "src": [
+      "bk:rottman-usmc:301",
+      "bk:rottman-usmc:302"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-4marines",
+   "name": "4th Marines (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1941-12-26",
+     "to": "1942-05-06",
+     "place": "Corregidor",
+     "ll": [
+      120.57,
+      14.38
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d16",
+      "d4"
+     ],
+     "note": "Beach defense of Corregidor from 29 Dec; 3,891 men, 1,440 of them Marines; surrendered 6 May 1942",
+     "src": [
+      "bk:rottman-usmc:269"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-navrifbn",
+   "name": "Naval Rifle Battalion (Provisional)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-01-09",
+     "to": "1942-04-09",
+     "place": "Mariveles, Bataan",
+     "ll": [
+      120.5,
+      14.43
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d16"
+     ],
+     "note": "Included 120 Marines; wiped out a 300-man landing force of 2/20th Infantry, 16th Division, at Longoskawayan Point 23-30 January",
+     "src": [
+      "bk:rottman-usmc:268"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-usaffe-icorps",
+   "name": "I Corps (Philippine Army and US), Bataan",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-01-06",
+     "to": "1942-04-09",
+     "place": "Bataan, western sector",
+     "ll": [
+      120.4,
+      14.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "ib65"
+     ],
+     "note": "Maj. Gen. Wainwright; three Philippine Army divisions, the 26th Cavalry (Philippine Scouts) and other troops, 22,500 men",
+     "src": [
+      "bk:morton-strategy:182"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-usaffe-iicorps",
+   "name": "II Corps (Philippine Army and US), Bataan",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-01-06",
+     "to": "1942-04-09",
+     "place": "Bataan, Manila Bay side",
+     "ll": [
+      120.55,
+      14.55
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "ib65"
+     ],
+     "note": "Maj. Gen. Parker; four Philippine Army divisions and a Philippine Scout regiment, 25,000 men; the Philippine Division was in reserve",
+     "src": [
+      "bk:morton-strategy:182"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-6army",
+   "name": "Sixth Army",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1944-10-20",
+     "to": "1944-12-26",
+     "place": "Leyte",
+     "ll": [
+      125.0,
+      11.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d16",
+      "d1",
+      "d26"
+     ],
+     "note": "Landed on Leyte on 20 October; XXIV Corps (7th, 96th Infantry Divisions) at Dulag and San Jose, X Corps (1st Cavalry, 24th Infantry Divisions) to the north; VAC Artillery attached",
+     "src": [
+      "bk:rottman-usmc:347"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-7div",
+   "name": "7th Australian Division",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-11-16",
+     "to": "1943-01-22",
+     "place": "Buna-Gona-Sanananda",
+     "ll": [
+      148.7,
+      -8.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-southseas"
+     ],
+     "note": "With the US 32nd Division, ordered to clear the Japanese coastal enclaves; at about half strength; Gona fell 9 December 1942",
+     "src": [
+      "bk:dunnigan-encyc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-32infdiv",
+   "name": "32nd Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-10-01",
+     "to": "1943-01-22",
+     "place": "Buna",
+     "ll": [
+      148.9,
+      -8.65
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-southseas"
+     ],
+     "note": "Two regiments brought to the north coast of New Guinea by air and boat from Milne Bay in October 1942; Michigan and Wisconsin National Guardsmen; at about half strength",
+     "src": [
+      "bk:dunnigan-encyc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-43infdiv",
+   "name": "43rd Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-06-30",
+     "to": "1943-08-05",
+     "place": "New Georgia (Munda)",
+     "ll": [
+      157.25,
+      -8.33
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-229inf",
+      "d6"
+     ],
+     "note": "New Georgia Occupation Force; landed at Rendova 30 June, Zanana 2 July; 103rd, 169th and 172nd Infantry",
+     "src": [
+      "bk:rottman-usmc:283",
+      "bk:rottman-usmc:285"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-37infdiv",
+   "name": "37th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-07-01",
+     "to": "1943-08-05",
+     "place": "New Georgia",
+     "ll": [
+      157.2,
+      -8.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-229inf",
+      "d6"
+     ],
+     "note": "145th and 148th Infantry attached to the 43rd; 129th stayed on Espiritu Santo; later landed at Bougainville 7 to 19 November 1943",
+     "src": [
+      "bk:rottman-usmc:283",
+      "bk:rottman-usmc:299"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-25infdiv",
+   "name": "25th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-07-15",
+     "to": "1943-08-31",
+     "place": "New Georgia and Vella Lavella",
+     "ll": [
+      157.2,
+      -8.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6"
+     ],
+     "note": "27th and 161st Infantry on New Georgia; 35th Infantry committed to Vella Lavella in August",
+     "src": [
+      "bk:rottman-usmc:283"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1raiderreg",
+   "name": "1st Marine Raider Regiment",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-07-05",
+     "to": "1943-08-28",
+     "place": "Dragons Peninsula, New Georgia",
+     "ll": [
+      157.0,
+      -8.15
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6",
+      "x-229inf"
+     ],
+     "note": "2nd and 3rd Raider Battalions landed at Rice Anchorage 02:00, 5 July; Enogai and Bairoko",
+     "src": [
+      "bk:rottman-usmc:286"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-4raiderbn",
+   "name": "4th Raider Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1943-06-21",
+     "to": "1943-07-03",
+     "place": "Segi Point, Viru and Wickham Anchorage",
+     "ll": [
+      157.8,
+      -8.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-229inf"
+     ],
+     "note": "Segi Point 21 June; Viru Harbor 1 July; Wickham Anchorage (Vangunu) 30 June to 3 July",
+     "src": [
+      "bk:rottman-usmc:284",
+      "bk:rottman-usmc:285"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nz-3div",
+   "name": "3rd New Zealand Division",
+   "nation": "NZ",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-08-15",
+     "to": "1944-03-31",
+     "place": "Vella Lavella, Treasury and Green Islands",
+     "ll": [
+      156.65,
+      -7.75
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "14th Brigade Group landed on Vella Lavella 25 September 1943; 8th Brigade Group took Mono and Stirling 27 October; Green Islands February to March 1944",
+     "src": [
+      "bk:rottman-usmc:292",
+      "bk:rottman-usmc:303"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3mardiv",
+   "name": "3rd Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-11-01",
+     "to": "1943-12-15",
+     "place": "Cape Torokina, Bougainville",
+     "ll": [
+      155.03,
+      -6.23
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6",
+      "d17"
+     ],
+     "note": "Landed 07:30, 1 November; relieved by the Army 37th Division and Americal Division",
+     "src": [
+      "bk:rottman-usmc:299"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-newarmy1",
+   "name": "Chinese New 1st Army (Chinese Army in India)",
+   "nation": "CN",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1943-10-30",
+     "to": "1944-08-07",
+     "place": "Hukawng valley, Mogaung valley, Myitkyina",
+     "ll": [
+      97.4,
+      25.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18",
+      "x-114inf"
+     ],
+     "note": "Chinese Army in India under Stilwell: New 38th and New 22nd Divisions; five divisions in north Burma by April 1944; took Mogaung city in June and Myitkyina in August",
+     "src": [
+      "bk:zh-atlas:231",
+      "bk:zh-atlas:232",
+      "bk:hayashi-kogun:95"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-yforce",
+   "name": "Chinese Expeditionary Force (Y-Force)",
+   "nation": "CN",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1944-05-11",
+     "to": "1945-01-27",
+     "place": "Salween, Songshan, Tengchong, Longling, Wanding",
+     "ll": [
+      98.9,
+      24.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "note": "20th Group Army attacked Gaoligong and Tengchong; 11th Group Army held the east bank; about 16 divisions crossed 11 May 1944; met the Army in India at Mangyou 27 January 1945",
+     "src": [
+      "bk:zh-atlas:233",
+      "bk:hayashi-kogun:98"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-5307",
+   "name": "5307th Composite Unit (Provisional) (Galahad)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-10-01",
+     "to": "1945-03-31",
+     "place": "Sumprabum, north Burma",
+     "ll": [
+      97.5,
+      26.8
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "x-114inf"
+     ],
+     "note": "The atlas map of north Burma shows a Sino-American mixed assault detachment (the label reads 'Zhong-Mei hunhe tuji zhidui') in the Sumprabum area at the northern edge of the Chinese advance",
+     "src": [
+      "bk:zh-atlas:230"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-chindits",
+   "name": "Chindits (Special Force, five brigades)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-03-05",
+     "to": "1944-08-31",
+     "place": "Mogaung, Katha, Indaw",
+     "ll": [
+      96.9,
+      24.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "note": "Glider and air landing 5-11 March 1944; Wingate killed in a crash; Lentaigne succeeded; brigades attacked toward Mogaung on 4 June",
+     "src": [
+      "bk:pacific-companion:110",
+      "bk:pacific-companion:111-112",
+      "bk:hayashi-kogun:95"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-165inf",
+   "name": "165th Infantry Regiment (Reinforced), 27th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-23",
+     "place": "Makin (Butaritari)",
+     "ll": [
+      172.99,
+      3.07
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Northern Landing Force; Butaritari secured 10:30, 23 November; VAC Reconnaissance Company 4th Platoon also on Kotabu",
+     "src": [
+      "bk:rottman-usmc:300",
+      "bk:rottman-usmc:305"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1mardiv",
+   "name": "1st Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-09-15",
+     "to": "1944-10-20",
+     "place": "Peleliu",
+     "ll": [
+      134.25,
+      7.01
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d14"
+     ],
+     "note": "Landed 08:32, 15 September 1944 (24,234 men); the 1st Marines were at 45 percent strength by 22 September; not fully relieved until 20 October; 5th Marines stayed to 26 October",
+     "src": [
+      "bk:rottman-usmc:343",
+      "bk:rottman-usmc:346"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-81infdiv",
+   "name": "81st Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-09-15",
+     "to": "1944-11-27",
+     "place": "Angaur and Peleliu",
+     "ll": [
+      134.14,
+      6.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d14"
+     ],
+     "note": "Demonstration off Babeldaob 15 September; Angaur landing 08:30, 17 September, secured 20 September; 321st RCT landed on Peleliu 22 September; 323rd RCT took Ulithi islets 21-25 September; Peleliu secured 27 November",
+     "src": [
+      "bk:rottman-usmc:342",
+      "bk:rottman-usmc:343",
+      "bk:rottman-usmc:346"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-23",
+     "place": "New Caledonia",
+     "ll": [
+      165.9,
+      -21.6
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Held at New Caledonia as CINCPAC area reserve for Okinawa",
+     "src": [
+      "bk:rottman-usmc:358"
+     ]
+    }
+   ]
+  }
+ ]
+}

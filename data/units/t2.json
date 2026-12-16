@@ -1,0 +1,138 @@
+{
+ "id": "t2",
+ "name": "2nd Tank Division",
+ "ja": "戦車第2師団",
+ "callsign": "撃 Geki (Strike)",
+ "kind": "tank",
+ "cohort": "late",
+ "home": "Osaka",
+ "raised": "1942-06-24",
+ "ended": "1945-08",
+ "fate": "destroyed",
+ "fateNote": "Destroyed as an armoured force on Luzon, January-March 1945",
+ "tag": "Japan's armour lost on Luzon",
+ "stays": [
+  {
+   "from": "1942-06-24",
+   "th": "MAN",
+   "army": "kwantung",
+   "place": "Boli → Mudanjiang, eastern Manchuria",
+   "note": "Formed from the 2nd Tank Group under the Mechanised Army, for which there is no army code; watched the Soviet border."
+  },
+  {
+   "from": "1943-11",
+   "th": "MAN",
+   "army": "a5",
+   "place": "Boli → Mudanjiang, eastern Manchuria",
+   "note": "The Mechanised Army was disbanded and the division reassigned to 5th Army [[bk:ness-1:297]]."
+  },
+  {
+   "from": "1944-10",
+   "th": "PHI",
+   "army": "aa14",
+   "place": "Luzon",
+   "note": "Ordered to 14th Area Army on 24 July [[bk:ness-1:52]]; Ness says it sailed from Pusan in mid-September [[bk:ness-1:300]], while the Japanese and English pages give July or early August. Dunnigan and Nofi say it was moved to the Philippines in mid-1944 and was virtually destroyed on Luzon in early 1945 [[bk:dunnigan-encyc:332]].",
+   "dep": "1944-09"
+  },
+  {
+   "from": "1945-01-10",
+   "th": "PHI",
+   "army": "aa14",
+   "place": "central Luzon",
+   "note": "The main body was dug in around San Jose and Lupao on the central plain; the Gekihei Group's Shigemi Detachment was sent to the Lingayen sector and destroyed at San Manuel on 27 January. The 2nd Mobile Infantry Regiment was attached to the Kembu Group at Clark Field [[ja:ルソン島の戦い; en:2nd Tank Division (Imperial Japanese Army)]]."
+  },
+  {
+   "from": "1945-02-20",
+   "th": "PHI",
+   "army": "aa14",
+   "place": "Balete",
+   "note": "Fell back north and fought as infantry at Salacsac Pass against the US 32nd Division from March to June; it lost nearly all its tanks in early 1945 [[ja:ルソン島の戦い]]."
+  }
+ ],
+ "regiments": [
+  "6th Tank Regiment",
+  "7th Tank Regiment",
+  "10th Tank Regiment",
+  "11th Tank Regiment (to the Kurils, 1944)",
+  "2nd Mobile Infantry Regiment"
+ ],
+ "regimentNote": "The 2nd Mobile Infantry Regiment fought at Clark with the Kembu Group, not with the division [[ja:ルソン島の戦い]].",
+ "commanders": [
+  {
+   "name": "Okada Tasuku",
+   "ja": "岡田資",
+   "from": "1942-09-20"
+  },
+  {
+   "name": "Iwanaka Yoshiharu",
+   "ja": "岩仲義治",
+   "from": "1943-12-27"
+  }
+ ],
+ "strengthNote": "About 220 tanks on Luzon in January 1945; 222 recorded destroyed by 5 March [[en:2nd Tank Division (Imperial Japanese Army)]].",
+ "summary": "Formed in Manchuria to fight the Red Army, the 2nd was sent to Luzon in 1944 and was split up on arrival, so it fought mostly as separate regiments and groups. It was used largely from dug-in positions and lost almost every tank within two months. Units it had left behind fought on Shumshu and Okinawa.",
+ "story": [
+  {
+   "date": "1942-06-24",
+   "title": "Formed at Boli",
+   "text": "The 2nd Tank Group became a division with four tank regiments and supporting motorised units."
+  },
+  {
+   "date": "1944-02",
+   "title": "The 11th Regiment leaves",
+   "text": "It was sent to the northern Kurils, where it fought the Soviet landing on Shumshu in August 1945 alongside the 91st Division."
+  },
+  {
+   "date": "1944-03",
+   "title": "A regiment for Okinawa",
+   "text": "The reconnaissance unit became the 27th Tank Regiment, which later fought on Okinawa beside the 24th Division."
+  },
+  {
+   "date": "1944-07",
+   "title": "To the Philippines",
+   "text": "The order of 24 July sent the division to Luzon under 14th Area Army [[bk:ness-1:52]]. Ness says it left Pusan in mid-September and was broken up on Luzon [[bk:ness-1:300]]."
+  },
+  {
+   "date": "1945-01",
+   "title": "Tank battle on the central plain",
+   "text": "Yamashita chose not to risk the division in one large counter-attack. Its roughly 220 tanks were mostly dug in around San Jose, and EN says 108 were lost in just over a week [[en:2nd Tank Division (Imperial Japanese Army)]]."
+  },
+  {
+   "date": "1945-03-05",
+   "title": "The tanks are gone",
+   "text": "By this date 203 medium and 19 light tanks had been destroyed. Survivors fought on foot, including the engineers at the Salacsac Pass, and the chief of staff was killed in April."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:2nd Tank Division (Imperial Japanese Army)",
+  "ja:戦車第2師団 (日本軍)",
+  "en:Battle of Luzon",
+  "ja:第14方面軍 (日本軍)",
+  "ja:第91師団 (日本軍)",
+  "bk:ness-1:297",
+  "bk:ness-1:52",
+  "bk:ness-1:300",
+  "bk:ness-1:61",
+  "ja:ルソン島の戦い",
+  "bk:dunnigan-encyc:332",
+  "bk:hayashi-kogun:233"
+ ],
+ "uncertain": [
+  "The move to the Philippines is dated July 1944 by JA [[ja:戦車第2師団 (日本軍)]] and by Ness's order of 24 July [[bk:ness-1:52]], and early August by EN [[en:2nd Tank Division (Imperial Japanese Army)]]. July is used for the stay; Ness has the sailing in mid-September [[bk:ness-1:300]].",
+  "Whether it fought as a division is disputed: Ness says it was broken up on Luzon and 'destroyed without ever having effected the battle' [[bk:ness-1:300]], yet also that it was caught on the central plains and destroyed as a formation [[bk:ness-1:61]]. The summary follows the first.",
+  "EN says the division was later rebuilt in Japan as a training unit and fought on Leyte and Mindanao; JA has neither, and both claims are left out.",
+  "JA forms the division at Boli; EN has it stationed at Mudanjiang.",
+  "There is no code for the Mechanised Army (Kikōgun), the division's first parent, so Kwantung Army is used for the first stay. Ness says the division went to 5th Army in November 1943 [[bk:ness-1:297]].",
+  "The 10 January start of the central Luzon stay (originally drawn at Lingayen, where only the Shigemi Detachment went) and the Balete date (20 February) are approximate; Salacsac Pass is shown at the Balete point.",
+  "Dunnigan and Nofi date the formation to August 1942, from the 2nd Tank Group and the 2nd Cavalry Brigade Group [[bk:dunnigan-encyc:332]]; this page uses 24 June 1942 and the 2nd Tank Group alone.",
+  "Hayashi's biographical digest gives Okada Tasuku's command of the 2nd Tank Division as beginning in September 1942, and has him later commanding the Thirteenth Area Army and Tokai District Army from February 1945 [[bk:hayashi-kogun:233]]. This agrees with the commander entry above."
+ ],
+ "weak": [
+  [
+   "1945-01-27",
+   "1945-08",
+   "Shigemi Detachment destroyed on 27 January, 108 of about 220 tanks lost in just over a week, nearly all gone by mid-February (222 lost by 5 March); fought on as infantry [[ja:ルソン島の戦い; en:2nd Tank Division (Imperial Japanese Army)]]"
+  ]
+ ]
+}

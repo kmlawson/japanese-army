@@ -1,0 +1,182 @@
+{
+ "id": "d51",
+ "name": "51st Division",
+ "ja": "第51師団",
+ "callsign": "基 Moto (Base)",
+ "kind": "division",
+ "cohort": "new39",
+ "home": "Utsunomiya",
+ "raised": "1940-07-10",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Remnants surrendered in New Guinea, August-September 1945",
+ "tag": "Sunk in the Bismarck Sea, starved in New Guinea",
+ "stays": [
+  {
+   "from": "1940-07-10",
+   "th": "JPN",
+   "army": "district",
+   "place": "Utsunomiya",
+   "note": "Raised as the home replacement for the 14th Division, which had moved permanently to Manchuria."
+  },
+  {
+   "from": "1941-08",
+   "th": "MAN",
+   "army": "kwantung",
+   "place": "Manchuria",
+   "note": "Sent for the build-up against the Soviet Union, cancelled within weeks. Ness has IGHQ's order of 1 August 1941 providing the 51st and 57th Divisions for the Manchurian build-up [[bk:ness-1:40]]."
+  },
+  {
+   "from": "1941-09",
+   "th": "SCH",
+   "army": "a23",
+   "place": "Guangdong",
+   "note": "Garrison duty. The 66th Infantry covered the rear during the attack on Hong Kong. Dunnigan has the 51st in Manchuria at the start of the war and moving to South China only early in 1942 [[bk:dunnigan-encyc:330]], against September 1941 here. In Imperial General Headquarters' plan for the Sichuan offensive (Operation Go, later cancelled) the division was to move from 23rd Army to Wuhan under a new 9th Army [[bk:senshi-055:44-45]]. On 11 October 1942 the China Expeditionary Army received the first word that it would be taken for the South Pacific [[bk:senshi-050:212-213]], and on 20 October the order moved it from 23rd Army to 17th Army [[bk:senshi-050:212-213]]. It sailed from Guangzhou in mid-November 1942 [[bk:senshi-055:298-299]]."
+  },
+  {
+   "from": "1942-12",
+   "th": "NGS",
+   "army": "a18",
+   "place": "Rabaul, New Britain",
+   "note": "Assigned to 17th Army on 20 October and to 18th Army on 16 November 1942. Hayashi says IGHQ ordered the division under 18th Army on 23 December 1942, and on 5 January 1943 part of it went from Rabaul to Lae, followed by 18th Army headquarters and the bulk of the division [[bk:hayashi-kogun:61; bk:hayashi-kogun:67]]. Morton says the Okabe Detachment, a reinforced regiment of the 51st at Rabaul, reinforced Lae and Salamaua in early January [[bk:morton-strategy:368]]. The official history of the China front has it leaving Guangdong in mid-November 1942 [[bk:senshi-055:298-299]], which fits a December arrival."
+  },
+  {
+   "from": "1943-03",
+   "th": "NGS",
+   "army": "a18",
+   "place": "Lae and Salamaua",
+   "note": "The main convoy was destroyed on 2-3 March; the rest came in by barge and destroyer through May. Hayashi dates the destruction of the troopships in the Dampier Strait to 3 March, by about 130 aircraft [[bk:hayashi-kogun:67]]; Morton says the convoy was almost destroyed in the Bismarck Sea and a large part of the division destroyed [[bk:morton-strategy:368; bk:morton-strategy:411]]; Dunnigan has the 115th Infantry and most of the artillery sunk on 3-5 March [[bk:dunnigan-encyc:330]]."
+  },
+  {
+   "from": "1943-09",
+   "th": "NGS",
+   "army": "a18",
+   "place": "Saruwaged Range → north coast",
+   "note": "Escaped from Lae over the mountains, a month-long march that cost many lives."
+  },
+  {
+   "from": "1944-04",
+   "th": "NGS",
+   "army": "a18",
+   "place": "Wewak area",
+   "note": "Too weak for major fighting; most of the remaining loss was to hunger. Hayashi has 18th Army headquarters and the 20th and 51st Divisions on the Huon Peninsula in January 1944, about 14,000 men crossing the Saruwaged Range to Madang with many starving [[bk:hayashi-kogun:74]]. Rottman lists two companies of the 115th Infantry, the 51st Reconnaissance Regiment and the division's rear echelon with Matsuda Force in western New Britain at the Cape Gloucester landings of December 1943 [[bk:rottman-usmc:308]]."
+  }
+ ],
+ "regiments": [
+  "66th Infantry (Utsunomiya)",
+  "102nd Infantry (Mito)",
+  "115th Infantry (Takasaki)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Ueno Kan'ichiro",
+   "ja": "上野勘一郎",
+   "from": "1940-09-01"
+  },
+  {
+   "name": "Yi Un (Crown Prince of Korea)",
+   "ja": "李王垠",
+   "from": "1941-07-01"
+  },
+  {
+   "name": "Nakano Hidemitsu",
+   "ja": "中野英光",
+   "from": "1941-11-16"
+  }
+ ],
+ "strengthNote": "JA gives about 16,000 men at the time of the Lae convoy and 2,754 survivors.",
+ "summary": "The 51st moved from Utsunomiya to Manchuria, Guangdong and Rabaul in little more than two years without a major battle. Then Allied aircraft destroyed its convoy to Lae in March 1943. The troops who did get through lost Salamaua and Lae, crossed the Saruwaged mountains on foot and spent the rest of the war starving.",
+ "story": [
+  {
+   "date": "1940-07-10",
+   "title": "Raised at Utsunomiya",
+   "text": "Formed in the July 1940 round of home divisions that replaced units posted permanently to Manchuria. JA counts six divisions formed that day [[ja:第51師団 (日本軍)]]; Ness has five and puts the 51st on 1 September [[bk:ness-1:38]]."
+  },
+  {
+   "date": "1941-08",
+   "title": "Manchurian interlude",
+   "text": "Under the Korean prince Yi Un the division joined the Kwantung Army build-up, then left for South China in September."
+  },
+  {
+   "date": "1941-12",
+   "title": "Hong Kong",
+   "text": "The Araki Detachment, built on the 66th Infantry, guarded the rear of the attacking force."
+  },
+  {
+   "date": "1943-01-07",
+   "title": "Okabe Detachment lands at Lae",
+   "text": "The 102nd Infantry came ashore despite air attack, marched inland and was defeated at Wau."
+  },
+  {
+   "date": "1943-03-02",
+   "title": "Battle of the Bismarck Sea",
+   "text": "All eight transports and four destroyers of the Lae convoy were sunk. Of 6,900 troops, about 1,200 reached Lae."
+  },
+  {
+   "date": "1943-06-20",
+   "title": "Lababia Ridge",
+   "text": "About 1,500 men of the 66th Infantry attacked an Australian position inland from Salamaua and failed to break it."
+  },
+  {
+   "date": "1943-09-11",
+   "title": "Retreat from Salamaua",
+   "text": "Allied landings near Lae and at Nadzab threatened to surround the division, and Nakano pulled it back to Lae."
+  },
+  {
+   "date": "1943-09-16",
+   "title": "Over the Saruwaged Range",
+   "text": "As Lae fell, the survivors climbed into the mountains. A march planned for ten days took about a month, and heavy weapons and most rifles were abandoned."
+  },
+  {
+   "date": "1945-08-15",
+   "title": "2,754 left",
+   "text": "By the surrender, combat, disease and above all hunger had reduced the division to a small remnant."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:51st Division (Imperial Japanese Army)",
+  "ja:第51師団 (日本軍)",
+  "en:Battle of the Bismarck Sea",
+  "en:Salamaua–Lae campaign",
+  "en:Huon Peninsula campaign",
+  "ja:第18軍 (日本軍)",
+  "bk:ness-1:40",
+  "bk:ness-1:88",
+  "bk:ness-1:135",
+  "bk:ness-1:55",
+  "bk:hayashi-kogun:61",
+  "bk:hayashi-kogun:67",
+  "bk:hayashi-kogun:74",
+  "bk:morton-strategy:368",
+  "bk:morton-strategy:411",
+  "bk:rottman-usmc:308",
+  "bk:dunnigan-encyc:330",
+  "bk:senshi-050:212-213",
+  "bk:senshi-055:44-45",
+  "bk:senshi-055:298-299"
+ ],
+ "uncertain": [
+  "Arrival at Rabaul is not dated. December 1942 is an estimate: the division joined 18th Army on 16 November, and its 102nd Infantry got orders at Rabaul on 29 December.",
+  "JA dates the move to Manchuria to July 1941, EN to August.",
+  "The 1944 stay near Wewak is inferred from the 18th Army withdrawal; April 1944 is an estimate.",
+  "JA ties the figure of 2,754 to the end of the Aitape fighting, which it puts in 1945; EN gives it as the number alive at the surrender.",
+  "EN also gives Kanazawa as the place of formation, contradicting its own introduction and JA.",
+  "Ness says the 51st was activated in September 1940 and 'left in September' 1941 at full war strength, without naming a destination [[bk:ness-1:88]]; his other page has it ordered to Manchuria on 1 August [[bk:ness-1:40]]. JA/EN put the Manchuria posting in July/August and the arrival in Guangdong in September; the stays follow them.",
+  "Ness dates the division's move to Rabaul to January 1943 [[bk:ness-1:135]], against the December 1942 estimate here (JA has the 102nd Infantry under orders at Rabaul on 29 December).",
+  "Ness's 1944 allocation of the 18th Army places the 51st Division at Hollandia, the 41st at Wewak and the 20th at Aitape before the April 1944 landings [[bk:ness-1:55]]; the Wewak stay follows JA/EN.",
+  "Date of the convoy: this page has 2-3 March 1943 (EN), Hayashi says 3 March [[bk:hayashi-kogun:67]], Dunnigan 3-5 March [[bk:dunnigan-encyc:330]].",
+  "Arrival in South China: Dunnigan says early 1942 [[bk:dunnigan-encyc:330]]; EN, JA and Ness give September 1941. Not adopted.",
+  "Part of the division was on New Britain in December 1943 (51st Reconnaissance Regiment, two companies of the 115th Infantry and the rear echelon, with Matsuda Force) [[bk:rottman-usmc:308]], so some of the division was never at Lae; Dunnigan's statement that the 115th Infantry was sunk at sea applies to the main body only.",
+  "Hayashi has the 18th Army with the 20th and 51st Divisions on the Huon Peninsula in January 1944 [[bk:hayashi-kogun:74]]; Ness places the 51st at Hollandia before April 1944 [[bk:ness-1:55]]; the Wewak stay follows JA/EN.",
+  "Departure from China: the official history of the China front lists the 51st Division as leaving Guangdong in mid-November 1942, with the 6th Division leaving Shanghai on 21 December [[bk:senshi-055:298-299]]. This sits with the December 1942 arrival used here and not with Ness's January 1943 date [[bk:ness-1:135]]."
+ ],
+ "weak": [
+  [
+   "1944-04",
+   "1945-08",
+   "Cut off around Wewak; about 16,000 men at the Lae convoy, 2,754 after the Aitape fighting, and a struggle against hunger to the end [[ja:第51師団 (日本軍)]]"
+  ]
+ ]
+}

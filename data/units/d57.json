@@ -1,0 +1,124 @@
+{
+ "id": "d57",
+ "name": "57th Division",
+ "ja": "第57師団",
+ "callsign": "奥 Oku (Inner, from Oshu)",
+ "kind": "division",
+ "cohort": "new39",
+ "home": "Hirosaki, Honshu",
+ "raised": "1940-07-10",
+ "ended": "1945-08",
+ "fate": "demobilised",
+ "fateNote": "Demobilised in Kyushu on 5 October 1945; never in combat",
+ "tag": "Watched the Amur for four years; never fought",
+ "stays": [
+  {
+   "from": "1940-07-10",
+   "th": "JPN",
+   "army": "ihq",
+   "place": "Hirosaki",
+   "note": "Raised to replace the 8th Division and at first directly under the throne."
+  },
+  {
+   "from": "1940-12-02",
+   "th": "JPN",
+   "army": "district",
+   "place": "Hirosaki",
+   "note": "Placed under the new Northern District Army."
+  },
+  {
+   "from": "1941-08-01",
+   "th": "MAN",
+   "army": "a3",
+   "place": "Eastern Manchuria",
+   "note": "Sent for the build-up against the Soviet Union and kept there."
+  },
+  {
+   "from": "1942-01",
+   "th": "MAN",
+   "army": "a4",
+   "place": "Shenwutun, Heihe, on the Amur",
+   "note": "Garrisoned the northern border and trained for war with the Soviet Union."
+  },
+  {
+   "from": "1945-04-18",
+   "th": "JPN",
+   "army": "a36",
+   "place": "Fukuoka, Kyushu",
+   "note": "Left Manchuria in March and reached Fukuoka on 18 April, formally bound for 36th Army."
+  },
+  {
+   "from": "1945-05-10",
+   "th": "JPN",
+   "army": "aa16",
+   "place": "Fukuoka, Kyushu",
+   "note": "Placed under 16th Area Army. The planned move to the Tokyo area was cancelled the same day. Hayashi lists the 57th (Fukuoka) among the divisions directly under 16th Area Army just before the surrender [[bk:hayashi-kogun:167]]."
+  }
+ ],
+ "regiments": [
+  "52nd Infantry (Hirosaki)",
+  "117th Infantry (Akita)",
+  "132nd Infantry (Akita)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Ito Tomotake",
+   "ja": "伊藤知剛",
+   "from": "1940-08-01"
+  },
+  {
+   "name": "Kusumoto Sanetaka",
+   "ja": "楠本実隆",
+   "from": "1941-10-15"
+  },
+  {
+   "name": "Uemura Mikio",
+   "ja": "上村幹男",
+   "from": "1943-03-11"
+  },
+  {
+   "name": "Yano Masao",
+   "ja": "矢野政雄",
+   "from": "1945-03-23"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The 57th was sent to Manchuria in the summer of 1941 for a war with the Soviet Union that was called off. It stayed on the Amur until March 1945, then came home to defend Kyushu, and was disbanded without having fought.",
+ "story": [
+  {
+   "date": "1941-08",
+   "title": "Manchurian build-up",
+   "text": "The division moved to Manchuria with several hundred thousand other reinforcements. The plan was dropped, but it stayed."
+  },
+  {
+   "date": "1945-03",
+   "title": "Called home",
+   "text": "The new 125th Division took over on the Amur so that the 57th could join the defence of Japan."
+  },
+  {
+   "date": "1945-05-10",
+   "title": "Held in Kyushu",
+   "text": "The fighting on Okinawa made a landing in Kyushu look likely, and the division was kept at Fukuoka."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:57th Division (Imperial Japanese Army)",
+  "ja:第57師団 (日本軍)",
+  "ja:関東軍",
+  "ja:第16方面軍 (日本軍)",
+  "ja:第56軍 (日本軍)",
+  "ja:第3方面軍 (日本軍)",
+  "bk:hayashi-kogun:167",
+  "bk:dunnigan-encyc:331"
+ ],
+ "uncertain": [
+  "The transfer from 3rd to 4th Army is undated. EN implies soon after August 1941, but the JA Kwantung Army page still lists the division in 3rd Army in December 1941; January 1942 is an estimate.",
+  "The final command is the 16th Area Army in both division pages and the JA area army page, but the JA 56th Army page lists the division under that army.",
+  "JA infobox dates raising to 16 July 1940; EN and other JA pages say 10 July.",
+  "Between arrival on 18 April and 10 May 1945 the division was formally bound for 36th Army [[en:57th Division (Imperial Japanese Army)]]; the stays show 36th Army until 16th Area Army took over on 10 May.",
+  "The scale of the 1941 reinforcement is from general knowledge.",
+  "Dunnigan says the 57th served in Manchuria throughout the war [[bk:dunnigan-encyc:331]]; Hayashi has it at Fukuoka under 16th Area Army at the end [[bk:hayashi-kogun:167]], as this page does. Dunnigan's entry is a simplification."
+ ]
+}

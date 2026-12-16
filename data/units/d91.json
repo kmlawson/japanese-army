@@ -1,0 +1,88 @@
+{
+ "id": "d91",
+ "name": "91st Division",
+ "ja": "第91師団",
+ "callsign": "先 Saki (Ahead)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Asahikawa district, Hokkaido",
+ "raised": "1944-04-12",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered on the northern Kurils, 21-23 August 1945",
+ "tag": "Fought the Soviet landing on Shumshu, 18-21 August 1945",
+ "stays": [
+  {
+   "from": "1944-04-12",
+   "th": "NOR",
+   "army": "a27",
+   "place": "Shumshu and Paramushir, northern Kurils",
+   "note": "Formed from the 1st Kuril Garrison Unit; covered the islands down to Shiashkotan. Hayashi says the 27th Army's core was the 42nd and 91st Divisions [[bk:hayashi-kogun:113]]; Dunnigan says the Kuriles garrison had grown to 41,000 men and 500 aircraft by the summer of 1944 [[bk:dunnigan-encyc:41]]."
+  },
+  {
+   "from": "1945-02-01",
+   "th": "NOR",
+   "army": "aa5",
+   "place": "Shumshu and Paramushir, northern Kurils",
+   "note": "Directly under 5th Area Army once 27th Army was abolished. Hayashi's end-of-war list places the 91st at Paramushiro in the Fifth Area Army and says 27th Army headquarters was deactivated when the Eleventh Area Army was organised [[bk:hayashi-kogun:163]]."
+  }
+ ],
+ "regiments": [
+  "73rd Infantry Brigade (Asahikawa): independent infantry battalions 282-287",
+  "74th Infantry Brigade (Asahikawa): independent infantry battalions 288-293"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Tsutsumi Fusaki",
+   "ja": "堤不夾貴",
+   "from": "1944-04-17"
+  }
+ ],
+ "strengthNote": "About 23,500 by mid-August 1945 (EN: 8,500 on Shumshu and 15,000 on Paramushiro) [[en:91st Division (Imperial Japanese Army)]]; Ness's table totals 19,772 [[bk:ness-1:153]]. Casualties on Shumshu per EN: Japanese 1,018, Soviet 1,567.",
+ "summary": "The 91st garrisoned the northernmost Kurils, within sight of Kamchatka, from April 1944. It saw no land fighting until 18 August 1945, three days after the surrender broadcast, when Soviet troops landed on Shumshu. The division was holding its own when it was ordered to stop.",
+ "story": [
+  {
+   "date": "1944-02",
+   "title": "Tanks from Manchuria",
+   "text": "The 11th Tank Regiment was taken from the 2nd Tank Division and sent to the islands, where it came under the 91st."
+  },
+  {
+   "date": "1944-04-12",
+   "title": "Formed in the northern Kurils",
+   "text": "The 1st Kuril Garrison Unit became an unusually large garrison division, with two six-battalion brigades and two artillery units."
+  },
+  {
+   "date": "1945-08-18",
+   "title": "Landing on Shumshu",
+   "text": "Some 8,800 Soviet troops came ashore before dawn. The garrison counter-attacked with tanks and pinned them near the beach at heavy cost to both sides."
+  },
+  {
+   "date": "1945-08-23",
+   "title": "Disarmed",
+   "text": "The local ceasefire took hold on 21 August and the garrison was disarmed two days later. Most of the men were sent to Soviet labour camps."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:91st Division (Imperial Japanese Army)",
+  "ja:第91師団 (日本軍)",
+  "en:Soviet invasion of the Kuril Islands",
+  "ja:第27軍 (日本軍)",
+  "ja:戦車第2師団 (日本軍)",
+  "bk:hayashi-kogun:113",
+  "bk:hayashi-kogun:163",
+  "bk:hayashi-kogun:188",
+  "bk:dunnigan-encyc:41",
+  "bk:dunnigan-encyc:331",
+  "bk:dunnigan-encyc:359"
+ ],
+ "uncertain": [
+  "The JA infobox dates the division's creation to 12 April 1945; its text and EN give 1944, which is followed.",
+  "EN dates the surrender agreement to 19 August with scattered fighting to the 23rd; JA dates the final truce to the 21st.",
+  "27th Army's order of battle was dissolved by an order of 22 January 1945 and the army abolished on 1 February.",
+  "The tag no longer calls Shumshu the last battle of the war: the 88th Division was still fighting on Sakhalin until 22 August [[en:88th Division (Imperial Japanese Army)]].",
+  "Date of the Fifth Area Army: Hayashi's narrative says the Northern Army became the Fifth Area Army on 16 March 1945 and that the 27th Army was in its order of battle [[bk:hayashi-kogun:113]], but his own chronology has IGHQ ordering the Fifth Area Army and 27th Army headquarters activated on 25 February 1944 and their orders of battle issued in March 1944 [[bk:hayashi-kogun:188]]. The 1944 date fits the 91st's April 1944 formation under the 27th Army; the 1945 date is probably a slip for 1944.",
+  "Dunnigan says the division was formed on Shimushu in April 1944 from miscellaneous small garrison units, where this page has it formed from the 1st Kuril Garrison Unit; Dunnigan credits it with a tough fight against the Soviets [[bk:dunnigan-encyc:331; bk:dunnigan-encyc:359]]. Hayashi names Paramushiro as its station, this page Shumshu and Paramushir together [[bk:hayashi-kogun:163]]."
+ ]
+}

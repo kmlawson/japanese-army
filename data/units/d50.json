@@ -1,0 +1,89 @@
+{
+ "id": "d50",
+ "name": "50th Division",
+ "ja": "第50師団",
+ "callsign": "蓬 Ho (Artemisia)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Taipei, Taiwan",
+ "raised": "1944-05-03",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered at Chaozhou, southern Taiwan, August 1945",
+ "tag": "Garrison of southern Taiwan; never attacked",
+ "stays": [
+  {
+   "from": "1944-05-03",
+   "th": "FOR",
+   "army": "taiwan",
+   "place": "Taiwan",
+   "note": "Raised from the depot of the 48th Division."
+  },
+  {
+   "from": "1944-09-22",
+   "th": "FOR",
+   "army": "aa10",
+   "place": "Southern Taiwan",
+   "note": "Taiwan Army became the Tenth Area Army."
+  },
+  {
+   "from": "1945-01-16",
+   "th": "FOR",
+   "army": "a40",
+   "place": "South of Kaohsiung",
+   "note": "Under 40th Army while that headquarters was in Taiwan."
+  },
+  {
+   "from": "1945-05-14",
+   "th": "FOR",
+   "army": "aa10",
+   "place": "Kaohsiung and Pingtung",
+   "note": "40th Army left for Kyushu; the division went on building defences."
+  }
+ ],
+ "regiments": [
+  "301st Infantry (Taipei)",
+  "302nd Infantry (Tainan)",
+  "303rd Infantry (Fengshan)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Ishimoto Sadanao",
+   "ja": "石本貞直",
+   "from": "1944-05-10"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The 50th was one of two divisions raised on Taiwan in 1944, the other being the 66th [[bk:ness-1:57]]. It spent its whole existence fortifying the south of the island against a landing that went to Luzon and Okinawa instead.",
+ "story": [
+  {
+   "date": "1944-05-03",
+   "title": "Raised in Taiwan",
+   "text": "The depot of the 48th Division supplied the core. The artillery used men stranded on the island when their ships were lost."
+  },
+  {
+   "date": "1945-01",
+   "title": "Waiting for invasion",
+   "text": "The division dug in south of Kaohsiung as American forces landed on Luzon."
+  },
+  {
+   "date": "1945-08-15",
+   "title": "Surrender without battle",
+   "text": "The war ended before the division fought. Dunnigan agrees: raised on Formosa in May 1944, it stayed there and saw no combat [[bk:dunnigan-encyc:330]]."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:50th Division (Imperial Japanese Army)",
+  "ja:第50師団 (日本軍)",
+  "ja:台湾軍 (日本軍)",
+  "ja:第40軍 (日本軍)",
+  "bk:ness-1:57",
+  "bk:dunnigan-encyc:330"
+ ],
+ "uncertain": [
+  "Subordination to 40th Army is from EN only and undated; the dates used are those of the army's arrival in the Tenth Area Army and its move to Kyushu.",
+  "EN says casualties of the 48th Division formed the core; JA says its depot."
+ ]
+}

@@ -1,0 +1,873 @@
+{
+ "group": "Garrison 2, shanxi",
+ "units": [
+  {
+   "id": "c-ag6",
+   "name": "6th Army Group",
+   "zh": "第六集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa2",
+   "rows": [
+    {
+     "from": "1938-12-01",
+     "to": "1939-09-30",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "Yang Aiyuan's army group (61st, 19th and 1st Cavalry Armies) in the Nov 1938 order of battle. Yan's main force had withdrawn west of the Tongpu railway and the war area HQ moved to Qiulin, Shaanxi, in Dec 1938; no sector is given. [[bk:hsu-chang:289]][[bk:guo-zhengmian:p962]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:guo-zhengmian:p962",
+      "zh:抗日战争第二战区"
+     ]
+    },
+    {
+     "from": "1939-10-01",
+     "to": "1939-11-18",
+     "place": "Xiangning and Jixian, south-western Shanxi",
+     "ll": [
+      110.8,
+      36.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Directed the 34th Army in the attack on Xiangning and Jixian during the Japanese 108th Division's October 1939 drive into the Lüliang area; Xiangning, Daning, Pu County, Xi County and other towns were recovered from 12 Nov. [[bk:hsu-chang:479]]",
+     "src": [
+      "bk:hsu-chang:479"
+     ]
+    },
+    {
+     "from": "1940-05-10",
+     "to": "1940-05-17",
+     "place": "Xiangning, south-western Shanxi",
+     "ll": [
+      110.85,
+      35.97
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "With the 34th Army and the central 90th Army counterattacked Xiangning, which the Japanese had taken on 15 May; they retreated two days later. [[bk:hsu-chang:481]]",
+     "src": [
+      "bk:hsu-chang:481"
+     ]
+    },
+    {
+     "from": "1944-11-01",
+     "to": "1945-02-28",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Listed in the Second War Area order of battle for winter 1944; the chart gives no sector, so it is placed in western Shanxi. Army group of Yang Aiyuan with the 19th and 23rd Armies. [[bk:hsu-chang:440]]",
+     "src": [
+      "bk:hsu-chang:440",
+      "zh:抗日战争第二战区"
+     ]
+    }
+   ],
+   "note": "Shanxi Army group under Yang Aiyuan, one of the four to five army groups Yan Xishan kept in the Second War Area. Sources disagree on its commander in 1939: the Chinese Wikipedia page for the 61st Army says Chen Changjie became its commander on 1 Jul 1939, while Hsu and Chang name Yang Aiyuan in 1938 and 1944.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:440",
+    "zh:国民革命军第六十一军"
+   ]
+  },
+  {
+   "id": "c-ag7y",
+   "name": "7th Army Group (Shanxi, 1944)",
+   "zh": "第七集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa2",
+   "rows": [
+    {
+     "from": "1944-11-01",
+     "to": "1945-02-28",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Listed in the Second War Area order of battle for winter 1944; the chart gives no sector, so it is placed in western Shanxi. Zhao Chengshou's army group (33rd and 34th Armies). Fu Zuoyi's earlier 7th Army Group left the Second War Area in Dec 1938, so this is treated as a separate formation. [[bk:hsu-chang:440]]",
+     "src": [
+      "bk:hsu-chang:440",
+      "zh:抗日战争第二战区"
+     ]
+    }
+   ],
+   "note": "Yan Xishan's 7th Army Group in 1944 under Zhao Chengshou; a different command from Fu Zuoyi's 1937-38 7th Army Group.",
+   "src": [
+    "bk:hsu-chang:440",
+    "zh:抗日战争第二战区"
+   ]
+  },
+  {
+   "id": "c-ag8s",
+   "name": "8th Army Group (Shanxi)",
+   "zh": "第八集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa2",
+   "rows": [
+    {
+     "from": "1944-11-01",
+     "to": "1945-02-28",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Listed in the Second War Area order of battle for winter 1944; the chart gives no sector, so it is placed in western Shanxi. Sun Chu's army group (43rd and 61st Armies). The number is not the 1937 8th Army Group at Jinshanwei. [[bk:hsu-chang:440]]",
+     "src": [
+      "bk:hsu-chang:440",
+      "zh:抗日战争第二战区"
+     ]
+    }
+   ],
+   "note": "Yan Xishan's 8th Army Group under Sun Chu in 1944; not the same as the 1937 Shanghai-front 8th Army Group.",
+   "src": [
+    "bk:hsu-chang:440",
+    "zh:抗日战争第二战区"
+   ]
+  },
+  {
+   "id": "c-ag13",
+   "name": "13th Army Group (Shanxi)",
+   "zh": "第十三集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa2",
+   "rows": [
+    {
+     "from": "1944-11-01",
+     "to": "1945-02-28",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Listed in the Second War Area order of battle for winter 1944; the chart gives no sector, so it is placed in western Shanxi. Wang Jingguo's army group (83rd Army and the 1st Cavalry Army). [[bk:hsu-chang:440]]",
+     "src": [
+      "bk:hsu-chang:440",
+      "zh:抗日战争第二战区"
+     ]
+    }
+   ],
+   "note": "Yan Xishan's 13th Army Group under Wang Jingguo in 1944.",
+   "src": [
+    "bk:hsu-chang:440",
+    "zh:抗日战争第二战区"
+   ]
+  },
+  {
+   "id": "c-a19",
+   "name": "19th Army",
+   "zh": "第十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag6",
+   "rows": [
+    {
+     "from": "1938-12-01",
+     "to": "1939-09-30",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "Wang Jingguo's 19th Army under the 6th Army Group in the Nov 1938 order of battle; no sector given. [[bk:hsu-chang:289]][[bk:guo-zhengmian:p962]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:guo-zhengmian:p962"
+     ]
+    },
+    {
+     "from": "1944-11-01",
+     "to": "1945-02-28",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Listed in the Second War Area order of battle for winter 1944; the chart gives no sector, so it is placed in western Shanxi. Under Shi Zebo with the 68th Division and Provisional 37th and 42nd Divisions. [[bk:hsu-chang:440]]",
+     "src": [
+      "bk:hsu-chang:440",
+      "zh:抗日战争第二战区"
+     ]
+    }
+   ],
+   "note": "Shanxi Army corps that fought at Xinkou in 1937 and stayed in western Shanxi under the 6th Army Group.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:440"
+   ]
+  },
+  {
+   "id": "c-a23j",
+   "name": "23rd Army (Shanxi)",
+   "zh": "第二十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag6",
+   "rows": [
+    {
+     "from": "1944-11-01",
+     "to": "1945-02-28",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Listed in the Second War Area order of battle for winter 1944; the chart gives no sector, so it is placed in western Shanxi. Under Xu Honglin with Provisional 40th, 46th and 47th Divisions. Not the central-government 23rd Army of the Third War Area. [[bk:hsu-chang:440]]",
+     "src": [
+      "bk:hsu-chang:440",
+      "zh:抗日战争第二战区"
+     ]
+    }
+   ],
+   "note": "Shanxi Army corps of the 6th Army Group; listed from 1944 only in the sources used.",
+   "src": [
+    "bk:hsu-chang:440"
+   ]
+  },
+  {
+   "id": "c-ca1",
+   "name": "1st Cavalry Army",
+   "zh": "騎兵第一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag6",
+   "rows": [
+    {
+     "from": "1938-12-01",
+     "to": "1939-09-30",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "Chao Chengshou's 1st Cavalry Army under the 6th Army Group in the Nov 1938 order of battle. [[bk:hsu-chang:289]]",
+     "src": [
+      "bk:hsu-chang:289"
+     ]
+    },
+    {
+     "from": "1944-11-01",
+     "to": "1945-02-28",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Listed in the Second War Area order of battle for winter 1944; the chart gives no sector, so it is placed in western Shanxi. Now under Shen Rui with the 1st, 2nd and 4th Cavalry Divisions, in the 13th Army Group. [[bk:hsu-chang:440]]",
+     "src": [
+      "bk:hsu-chang:440",
+      "zh:抗日战争第二战区"
+     ]
+    }
+   ],
+   "note": "Shanxi cavalry army that moved from the 6th to the 13th Army Group.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:440"
+   ]
+  },
+  {
+   "id": "c-a33",
+   "name": "33rd Army",
+   "zh": "第三十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag7y",
+   "rows": [
+    {
+     "from": "1944-11-01",
+     "to": "1945-02-28",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Listed in the Second War Area order of battle for winter 1944; the chart gives no sector, so it is placed in western Shanxi. Under Yu Zhenhe with the 71st Division and Provisional 38th and 41st Divisions. [[bk:hsu-chang:440]]",
+     "src": [
+      "bk:hsu-chang:440"
+     ]
+    }
+   ],
+   "note": "Shanxi Army corps first led by Sun Chu in 1937; in 1944 part of the 7th Army Group.",
+   "src": [
+    "bk:hsu-chang:440"
+   ]
+  },
+  {
+   "id": "c-a34",
+   "name": "34th Army",
+   "zh": "第三十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag6",
+   "rows": [
+    {
+     "from": "1939-10-01",
+     "to": "1939-11-18",
+     "place": "Xiangning and Jixian, south-western Shanxi",
+     "ll": [
+      110.8,
+      36.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Counterattacked the Japanese at Xiangning and Jixian in the Lüliang fighting of Oct-Nov 1939 under the 6th Army Group; the 70th and 73rd Divisions came south to help. [[bk:hsu-chang:479]]",
+     "src": [
+      "bk:hsu-chang:479"
+     ]
+    },
+    {
+     "from": "1940-05-10",
+     "to": "1940-05-17",
+     "place": "Xiangning, south-western Shanxi",
+     "ll": [
+      110.85,
+      35.97
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Counterattacked Xiangning with the 6th Army Group and the central 90th Army after the Japanese took it on 15 May. [[bk:hsu-chang:481]]",
+     "src": [
+      "bk:hsu-chang:481"
+     ]
+    },
+    {
+     "from": "1944-11-01",
+     "to": "1945-02-28",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Listed in the Second War Area order of battle for winter 1944; the chart gives no sector, so it is placed in western Shanxi. Under Gao Zhuozhi with the 73rd Division and Provisional 44th and 45th Divisions, in the 7th Army Group. [[bk:hsu-chang:440]]",
+     "src": [
+      "bk:hsu-chang:440",
+      "zh:国民革命军第三十四军"
+     ]
+    }
+   ],
+   "note": "Shanxi Army corps that fought at Pingxingguan and Xinkou in 1937. Hsu and Chang put it under the 6th Army Group in 1939-40 and the 7th in 1944.",
+   "src": [
+    "bk:hsu-chang:479",
+    "bk:hsu-chang:440",
+    "zh:国民革命军第三十四军"
+   ]
+  },
+  {
+   "id": "c-d70j",
+   "name": "70th Division (Shanxi)",
+   "zh": "第七十師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a43",
+   "rows": [
+    {
+     "from": "1939-10-25",
+     "to": "1939-11-11",
+     "place": "Zhongyang, Lishi and Linxian, moving south to Xiangning",
+     "ll": [
+      111.1,
+      37.5
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Pulled out of the Zhongyang, Lishi and Linxian area to race south and strike the Japanese flank in the Lüliang fighting; the book gives no date for the move, so the window runs up to the 12 Nov counteroffensive. [[bk:hsu-chang:479]]",
+     "src": [
+      "bk:hsu-chang:479"
+     ]
+    }
+   ],
+   "note": "Shanxi Army division, later part of the 43rd Army.",
+   "src": [
+    "bk:hsu-chang:479",
+    "bk:hsu-chang:440"
+   ]
+  },
+  {
+   "id": "c-d73j",
+   "name": "73rd Division (Shanxi)",
+   "zh": "第七十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a34",
+   "rows": [
+    {
+     "from": "1939-10-25",
+     "to": "1939-11-11",
+     "place": "Zhongyang, Lishi and Linxian, moving south to Xiangning",
+     "ll": [
+      111.1,
+      37.5
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Pulled out of the Zhongyang, Lishi and Linxian area with the 70th Division to race south for flank attacks; window inferred from the 12 Nov counteroffensive. [[bk:hsu-chang:479]]",
+     "src": [
+      "bk:hsu-chang:479"
+     ]
+    }
+   ],
+   "note": "Shanxi Army division, later part of the 34th Army.",
+   "src": [
+    "bk:hsu-chang:479",
+    "bk:hsu-chang:440"
+   ]
+  },
+  {
+   "id": "c-a61",
+   "name": "61st Army",
+   "zh": "第六十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag6",
+   "rows": [
+    {
+     "from": "1938-12-01",
+     "to": "1939-09-30",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "Chen Changjie's 61st Army under the 6th Army Group in the Nov 1938 order of battle; no sector given. [[bk:hsu-chang:289]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "zh:国民革命军第六十一军"
+     ]
+    },
+    {
+     "from": "1941-08-12",
+     "to": "1941-08-12",
+     "place": "Fushan, south-western Shanxi",
+     "ll": [
+      111.83,
+      35.97
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Lü Ruiying's corps was attacked at Fushan by Communist forces, who took a regimental commander. [[bk:hsu-chang:544]]",
+     "src": [
+      "bk:hsu-chang:544",
+      "zh:国民革命军第六十一军"
+     ]
+    },
+    {
+     "from": "1944-11-01",
+     "to": "1945-02-28",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Listed in the Second War Area order of battle for winter 1944; the chart gives no sector, so it is placed in western Shanxi. Under Liang Peihuang with the 69th and 72nd Divisions and Provisional 48th Division, in the 8th Army Group. [[bk:hsu-chang:440]]",
+     "src": [
+      "bk:hsu-chang:440",
+      "zh:国民革命军第六十一军"
+     ]
+    }
+   ],
+   "note": "Shanxi Army corps, expanded in 1937 from the Shanxi 101st Division and the Preparatory 1st Army. The AG assignment varies: 6th in 1938, perhaps the 13th in Aug 1941 (Hsu and Chang name Wang Jingguo), 8th in 1944.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:440",
+    "bk:hsu-chang:544",
+    "zh:国民革命军第六十一军"
+   ]
+  },
+  {
+   "id": "c-a83s",
+   "name": "83rd Army (Shanxi)",
+   "zh": "第八十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag13",
+   "rows": [
+    {
+     "from": "1939-03-01",
+     "to": "1941-02-28",
+     "place": "Xiangning, south-western Shanxi",
+     "ll": [
+      110.85,
+      35.97
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "Formed in Mar 1939 at Xiangning under the 6th Army Group by Yan Xishan with the 204th and 206th Brigades and the Independent 8th Brigade.",
+     "src": [
+      "zh:国民革命军第八十三军"
+     ]
+    },
+    {
+     "from": "1941-03-01",
+     "to": "1945-08-31",
+     "place": "Shicheci village, Xiangning, south-western Shanxi",
+     "ll": [
+      110.85,
+      35.97
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "Headquarters at Shicheci in Xiangning from 1941 (the page does not date the end; the army was destroyed at Shangdang in Sep 1945). Hsu and Chang list it under the 13th Army Group in winter 1944. [[bk:hsu-chang:440]]",
+     "src": [
+      "zh:国民革命军第八十三军",
+      "bk:hsu-chang:440"
+     ]
+    }
+   ],
+   "note": "Third formation numbered 83rd Army, raised by Yan Xishan in 1939; distinct from the Guangdong 83rd Army that fought at Nanjing in 1937.",
+   "src": [
+    "zh:国民革命军第八十三军",
+    "bk:hsu-chang:440"
+   ]
+  },
+  {
+   "id": "c-a43",
+   "name": "43rd Army",
+   "zh": "第四十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag8s",
+   "rows": [
+    {
+     "from": "1944-11-01",
+     "to": "1945-02-28",
+     "place": "Western Shanxi west of the Tongpu railway (2nd War Area)",
+     "ll": [
+      111.0,
+      36.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Listed in the Second War Area order of battle for winter 1944; the chart gives no sector, so it is placed in western Shanxi. Under Liu Xiaozeng with the 70th Division and Provisional 39th and 43rd Divisions, in the 8th Army Group. [[bk:hsu-chang:440]]",
+     "src": [
+      "bk:hsu-chang:440"
+     ]
+    }
+   ],
+   "note": "Shanxi Army corps; earlier rows place it on the Zhongtiao Mountains.",
+   "src": [
+    "bk:hsu-chang:440"
+   ]
+  },
+  {
+   "id": "c-jin4d",
+   "name": "Shanxi Army divisions at Fushan-Yicheng",
+   "zh": "晉綏軍四個師（浮山、翼城）",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-wa2",
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-12-31",
+     "place": "Fushan, Qinshui and Yicheng area, south-western Shanxi",
+     "ll": [
+      111.7,
+      35.85
+     ],
+     "q": "disputed",
+     "r": 40,
+     "note": "Japanese history says Yan Xishan's Shanxi Army moved divisions into the area Japanese troops had cleared. Two passages differ: four divisions moved to the Fushan-Yicheng area in January 1944, or three divisions moved to Fushan, Qinshui and Yicheng, finished by the end of 1944. The divisions are not named, and the page text is partly garbled. [[bk:senshi-050:140-141]][[bk:senshi-050:424-425]]",
+     "src": [
+      "bk:senshi-050:140-141",
+      "bk:senshi-050:424-425"
+     ]
+    }
+   ],
+   "note": "Unnamed Shanxi Army divisions moved to the Fushan-Yicheng area under the Japanese-Yan arrangement of 1943-44, to face the Communists.",
+   "src": [
+    "bk:senshi-050:140-141",
+    "bk:senshi-050:424-425"
+   ]
+  },
+  {
+   "id": "c-a90",
+   "name": "90th Army",
+   "zh": "第九十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-wa1",
+   "rows": [
+    {
+     "from": "1940-04-15",
+     "to": "1940-05-09",
+     "place": "Xiangning, south-western Shanxi",
+     "ll": [
+      110.85,
+      35.97
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Ordered by the National Military Council in April to strike Fenxi, Houma and Wenxi from Shaanxi by way of Xiangning; exact date of arrival is not given. [[bk:hsu-chang:481]]",
+     "src": [
+      "bk:hsu-chang:481"
+     ]
+    },
+    {
+     "from": "1940-05-10",
+     "to": "1940-05-17",
+     "place": "Xiangning, south-western Shanxi",
+     "ll": [
+      110.85,
+      35.97
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Fought four days with the 1st Reserve Division against the Japanese attack on Xiangning (taken on 15 May), then counterattacked with the 6th Army Group and 34th Army. [[bk:hsu-chang:481]]",
+     "src": [
+      "bk:hsu-chang:481"
+     ]
+    }
+   ],
+   "note": "Central-government army that crossed the Yellow River into western Shanxi for the spring 1940 offensive. Chinese Wikipedia says it was formed in Henan in 1938 and moved to Shaanxi in 1942.",
+   "src": [
+    "bk:hsu-chang:481",
+    "zh:国民革命军第九十军"
+   ]
+  },
+  {
+   "id": "c-dr1",
+   "name": "1st Reserve Division",
+   "zh": "預備第一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a90",
+   "rows": [
+    {
+     "from": "1940-05-10",
+     "to": "1940-05-14",
+     "place": "Xiangning, south-western Shanxi",
+     "ll": [
+      110.85,
+      35.97
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Fought with the 90th Army for four days and nights against the Japanese attack on Xiangning. [[bk:hsu-chang:481]]",
+     "src": [
+      "bk:hsu-chang:481"
+     ]
+    }
+   ],
+   "note": "Central-government reserve division that served in Shanxi in May 1940.",
+   "src": [
+    "bk:hsu-chang:481"
+   ]
+  },
+  {
+   "id": "c-a71",
+   "name": "71st Army",
+   "zh": "第七十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-wa1",
+   "rows": [
+    {
+     "from": "1940-04-20",
+     "to": "1940-05-10",
+     "place": "West of Gaoping, south-eastern Shanxi",
+     "ll": [
+      112.9,
+      35.8
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "Fought 5,000-6,000 Japanese west of Gaoping and was counterattacked there on 24 April; fighting continued to 1 May. [[bk:hsu-chang:480]][[bk:hsu-chang:481]]",
+     "src": [
+      "bk:hsu-chang:480",
+      "bk:hsu-chang:481"
+     ]
+    },
+    {
+     "from": "1940-05-11",
+     "to": "1940-05-11",
+     "place": "South-east of Yangcheng, south-eastern Shanxi",
+     "ll": [
+      112.4,
+      35.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Moved to the area south-east of Yangcheng for replenishment. [[bk:hsu-chang:481]]",
+     "src": [
+      "bk:hsu-chang:481"
+     ]
+    }
+   ],
+   "note": "Central-government army that served in south-eastern Shanxi in the spring 1940 battles.",
+   "src": [
+    "bk:hsu-chang:480",
+    "bk:hsu-chang:481"
+   ]
+  },
+  {
+   "id": "c-a27",
+   "name": "27th Army",
+   "zh": "第二十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-wa1",
+   "rows": [
+    {
+     "from": "1940-04-22",
+     "to": "1940-04-27",
+     "place": "Lingchuan, south-eastern Shanxi",
+     "ll": [
+      113.2,
+      35.77
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Counterattacked and recovered Lingchuan on 24 April after the Japanese 36th Division took it on 22 April; the line was restored by the 27th. [[bk:hsu-chang:480]]",
+     "src": [
+      "bk:hsu-chang:480"
+     ]
+    }
+   ],
+   "note": "Central-government army in the Taihang-south fighting.",
+   "src": [
+    "bk:hsu-chang:480"
+   ]
+  },
+  {
+   "id": "c-a9",
+   "name": "9th Army",
+   "zh": "第九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-04-25",
+     "to": "1940-04-28",
+     "place": "Jincheng-Boai highway, south-eastern Shanxi",
+     "ll": [
+      112.95,
+      35.35
+     ],
+     "q": "approx",
+     "r": 35,
+     "note": "Elements of the 9th, 47th and 97th Armies attacked and wore down the Japanese on the Jincheng-Boai highway; the 47th also stopped a column coming south from Gaoping. [[bk:hsu-chang:480]][[bk:hsu-chang:481]]",
+     "src": [
+      "bk:hsu-chang:480",
+      "bk:hsu-chang:481"
+     ]
+    }
+   ],
+   "note": "Central-government army taking part in the Jincheng-Boai fighting, spring 1940.",
+   "src": [
+    "bk:hsu-chang:480",
+    "bk:hsu-chang:481"
+   ]
+  },
+  {
+   "id": "c-a47",
+   "name": "47th Army",
+   "zh": "第四十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-04-25",
+     "to": "1940-04-28",
+     "place": "Jincheng-Boai highway, south-eastern Shanxi",
+     "ll": [
+      112.95,
+      35.35
+     ],
+     "q": "approx",
+     "r": 35,
+     "note": "Elements of the 9th, 47th and 97th Armies attacked and wore down the Japanese on the Jincheng-Boai highway; the 47th also stopped a column coming south from Gaoping. [[bk:hsu-chang:480]][[bk:hsu-chang:481]]",
+     "src": [
+      "bk:hsu-chang:480",
+      "bk:hsu-chang:481"
+     ]
+    }
+   ],
+   "note": "Central-government army taking part in the Jincheng-Boai fighting, spring 1940.",
+   "src": [
+    "bk:hsu-chang:480",
+    "bk:hsu-chang:481"
+   ]
+  },
+  {
+   "id": "c-a97",
+   "name": "97th Army",
+   "zh": "第九十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-04-25",
+     "to": "1940-04-28",
+     "place": "Jincheng-Boai highway, south-eastern Shanxi",
+     "ll": [
+      112.95,
+      35.35
+     ],
+     "q": "approx",
+     "r": 35,
+     "note": "Elements of the 9th, 47th and 97th Armies attacked and wore down the Japanese on the Jincheng-Boai highway; the 47th also stopped a column coming south from Gaoping. [[bk:hsu-chang:480]][[bk:hsu-chang:481]]",
+     "src": [
+      "bk:hsu-chang:480",
+      "bk:hsu-chang:481"
+     ]
+    }
+   ],
+   "note": "Central-government army taking part in the Jincheng-Boai fighting, spring 1940.",
+   "src": [
+    "bk:hsu-chang:480",
+    "bk:hsu-chang:481"
+   ]
+  }
+ ],
+ "open": [
+  "Where did Yan Xishan's armies actually sit between the 1939-40 fighting and winter 1944? The books name no sectors for the Lüliang west slope; all long rows are placed approximately in western Shanxi.",
+  "The Second War Area HQ at Kezhen (Jixian) from 1941 and the Dec 1939 Jin-West incident against Yan's New Army are not in any source read here; the Dec 1939 split is only mentioned in passing [[bk:guo-zhengmian:p0927]].",
+  "6th Army Group commander in 1939: Yang Aiyuan (Hsu and Chang, Chinese Wikipedia war-area page) or Chen Changjie from 1 Jul 1939 (Chinese Wikipedia, 61st Army page).",
+  "Which army group the 61st Army belonged to in Aug 1941 is not stated; Hsu and Chang call the attacked units subordinates of Wang Jingguo, but name him 13th Army Group commander only in 1944.",
+  "Hsu and Chang's 1940 account has a '73rd Corps' near Gaoping; it is left out because the 73rd Army's other known sectors are far away.",
+  "Chinese Wikipedia says the 1942 reorganisation left three army groups and eight armies in the Second War Area, while the 1944 charts show five army groups; not reconciled.",
+  "Senshi-050 on four versus three Shanxi divisions moving to Fushan-Yicheng, and on the date, is garbled and unresolved."
+ ]
+}

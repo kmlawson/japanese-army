@@ -1,0 +1,91 @@
+{
+ "id": "x-cgb",
+ "name": "China Garrison Infantry Brigade",
+ "ja": "支那駐屯歩兵旅団 / 支那駐屯混成旅団",
+ "callsign": null,
+ "kind": "brigade",
+ "cohort": "detached",
+ "home": "Tianjin and Beiping garrison, Hebei",
+ "raised": "1936-04-18",
+ "ended": "1938-06-21",
+ "fate": "merged",
+ "fateNote": "Became the core of the 27th Division, June 1938",
+ "tag": "The garrison at Marco Polo Bridge; seed of the 27th Division",
+ "stays": [
+  {
+   "from": "1937-01",
+   "th": "NCH",
+   "army": "garrison",
+   "place": "Beiping and Tianjin",
+   "note": "Treaty garrison; its 1st Regiment was in Beiping and its 2nd in Tianjin. Hayashi says that in 1936 the General Staff ordered the Tientsin-based garrison to train for war with the Soviet Army [[bk:hayashi-kogun:9]]. The Chinese atlas says the garrison began building barracks at Fengtai in May 1936 and that on 7 July 1937 a part of the garrison stationed at Fengtai was holding exercises near the Marco Polo Bridge [[bk:zh-atlas:49]]."
+  },
+  {
+   "from": "1937-08-31",
+   "th": "NCH",
+   "army": "nca",
+   "place": "Beiping and Tianjin",
+   "note": "Garrison Army abolished; its own troops became the China Garrison Mixed Brigade under the North China Area Army. It stayed in its garrison towns."
+  }
+ ],
+ "regiments": [
+  "China Garrison Infantry Regiment 1 (Beiping)",
+  "China Garrison Infantry Regiment 2 (Tianjin)",
+  "China Garrison Infantry Regiment 3 (added March 1938)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Kawabe Masakazu",
+   "ja": "河辺正三",
+   "from": "1936"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The brigade gave the small treaty garrison in north China real fighting strength a year before the war. Its troops were in the first clash at Marco Polo Bridge in July 1937. It was enlarged twice and then turned into the 27th Division.",
+ "story": [
+  {
+   "date": "1937-07-07",
+   "title": "Marco Polo Bridge",
+   "text": "The 1st Infantry under Colonel Mutaguchi Renya was in Beiping. Its 3rd Battalion under Major Ichiki Kiyonao, about 510 men, was west of the bridge and clashed with the Chinese garrison of Wanping [[en:Marco Polo Bridge incident]]. Ichiki later led the Ichiki Detachment. EN says Kawabe kept shelling the town for three hours after a truce was signed, but that claim has no citation [[en:Marco Polo Bridge incident]]."
+  },
+  {
+   "date": "1937-08-31",
+   "title": "Mixed brigade",
+   "text": "When the China Garrison Army became the 1st Army, the troops it had commanded directly were regrouped as a mixed brigade."
+  },
+  {
+   "date": "1938-03-12",
+   "title": "A third regiment",
+   "text": "A third infantry regiment was added and the formation was renamed the China Garrison Corps (heidan)."
+  },
+  {
+   "date": "1938-06-21",
+   "title": "Becomes the 27th Division",
+   "text": "Orders were issued to build the 27th Division around it. The new division went to the Wuhan campaign within weeks."
+  }
+ ],
+ "detached": [],
+ "splitFrom": null,
+ "mergeTo": {
+  "unit": "d27",
+  "date": "1938-06-21"
+ },
+ "sources": [
+  "ja:支那駐屯軍",
+  "ja:第27師団 (日本軍)",
+  "ja:北支那方面軍",
+  "en:Marco Polo Bridge incident",
+  "bk:hayashi-kogun:9",
+  "bk:hayashi-kogun:10",
+  "bk:hayashi-kogun:196",
+  "bk:zh-atlas:49"
+ ],
+ "uncertain": [
+  "Kawabe's start date is given as 1936 because the brigade was formed that April; the cache only shows him in command in July 1937. He became deputy chief of staff of the North China Area Army on 1937-08-26 and his successor is not named in the cache.",
+  "The claim that Kawabe went on shelling Wanping after the truce is in the EN article only, marked 'citation needed'. No JA source here supports it [[en:Marco Polo Bridge incident]].",
+  "Kawabe left on 26 August 1937. The cache names no brigade commander from then until the 27th Division was ordered in June 1938, so the commanders list stops at Kawabe.",
+  "The brigade is drawn at its garrison towns, Beiping and Tianjin; the 27th Division was formed there [[ja:第27師団 (日本軍)]].",
+  "Which regiment was at Fengtai: Hayashi's notes have the 2nd Battalion (less one company) of the '2d Infantry Regiment' returning from Fengtai to Beiping on 26 July 1937 [[bk:hayashi-kogun:196]], whereas this page has the 2nd Regiment at Tianjin and the 1st at Beiping. The regiment number in Hayashi may be the 2nd Regiment of the garrison, or a slip; not resolved.",
+  "Hayashi names Lt Gen Katsuki Kiyoshi as the China Garrison Army commander who took a hard line after Tashiro died in July 1937, and says the General Staff first limited operations to the Yongding river [[bk:hayashi-kogun:10]]."
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "x-miura",
+ "name": "Miura Detachment",
+ "ja": "三浦支隊",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "Hisai, Mie (33rd Infantry)",
+ "raised": "1941-12",
+ "ended": "1942-06",
+ "fate": "merged",
+ "fateNote": "Returned to the 16th Division in the Philippines",
+ "tag": "First ashore at Davao",
+ "stays": [
+  {
+   "from": "1941-12-20",
+   "th": "PHI",
+   "army": "a14",
+   "place": "Davao, Mindanao",
+   "note": "Landed ahead of the Sakaguchi Detachment and stayed to hold the town. Morton says the Davao landing was made on 20 December by a force from Palau [[bk:morton-strategy:137]]."
+  },
+  {
+   "from": "1942-04",
+   "th": "PHI",
+   "army": "a14",
+   "place": "Mindanao (west of Davao Bay)",
+   "note": "Moved west from Davao Bay during the clearing of Mindanao; the destination is not named [[bk:rottman-conquest:72]]."
+  }
+ ],
+ "regiments": [
+  "33rd Infantry (Hisai), part"
+ ],
+ "regimentNote": "The rest of the 33rd Infantry landed at Legaspi, Luzon, on 12 December.",
+ "commanders": [
+  {
+   "name": "Miura Toshio",
+   "ja": "三浦",
+   "from": "1941-12"
+  }
+ ],
+ "strengthNote": "About 50 killed by mistaken Japanese naval bombing.",
+ "summary": "A small part of the 16th Division was sent to secure Davao and its large Japanese community. It suffered more from its own side's aircraft than from the defenders. In spring 1942 it took part in the clearing of Mindanao.",
+ "story": [
+  {
+   "date": "1941-12-20",
+   "title": "Davao",
+   "text": "The detachment landed first and was bombed in error by naval aircraft. The Sakaguchi Detachment had to be committed early."
+  },
+  {
+   "date": "1942-04",
+   "title": "Moves west from Davao",
+   "text": "Rottman has the detachment move west from Davao Bay during the April-May clearing of Mindanao [[bk:rottman-conquest:72]]. What it did before that is not in the sources."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d16",
+  "date": "1941-12"
+ },
+ "mergeTo": {
+  "unit": "d16",
+  "date": "1942-06"
+ },
+ "sources": [
+  "ja:フィリピンの戦い (1941年-1942年)",
+  "ja:蘭印作戦",
+  "ja:歩兵第33連隊",
+  "bk:morton-strategy:137",
+  "bk:morton-strategy:167"
+ ],
+ "uncertain": [
+  "The return to the 16th Division is dated to the end of organised resistance in June 1942; no source gives the date.",
+  "The commander's given name is not in the sources used.",
+  "No source covers the detachment in March 1942. The earlier claim that it guarded Davao until larger forces arrived was an inference and was replaced by Rottman's April-May entry [[bk:rottman-conquest:72]]; the month is approximate.",
+  "Rottman says only that the detachment moved west from Davao Bay [[bk:rottman-conquest:72]]; the destination is not named (Cotabato was a guess and is no longer used; the Kawaguchi Detachment landed at Cotabato on 29 April, which is a different unit) and April is a guess. Rottman gives the commander as Lt Col Miura Toshio and the force as the 1st Battalion, 33rd Infantry plus the 2nd Kure Special Naval Landing Force [[bk:rottman-conquest:61]].",
+  "Morton says the southern Philippines landings were two: Davao on 20 December from Palau, and Jolo four days later by elements of the same force [[bk:morton-strategy:137]]. Morton names neither the Miura nor the Sakaguchi Detachment, so it cannot settle which landed first. Morton also has the 16th Army organising the Tarakan and Menado task forces at Davao in early January [[bk:morton-strategy:167]], which fits Miura holding the town while they left."
+ ]
+}

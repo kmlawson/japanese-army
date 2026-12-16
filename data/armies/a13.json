@@ -1,0 +1,169 @@
+{
+ "id": "a13",
+ "name": "13th Army",
+ "ja": "第13軍",
+ "callsign": "登 Nobori",
+ "level": "army",
+ "theatre": "CCH",
+ "hq": "Shanghai",
+ "periods": [
+  {
+   "from": "1939-09-23",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1939-09-23",
+   "army": "cea"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Nishio Toshizo",
+   "ja": "西尾寿造",
+   "from": "1939-09-12"
+  },
+  {
+   "name": "Fujita Susumu",
+   "ja": "藤田進",
+   "from": "1939-10-26"
+  },
+  {
+   "name": "Sawada Shigeru",
+   "ja": "沢田茂",
+   "from": "1940-12-02"
+  },
+  {
+   "name": "Shimomura Sadamu",
+   "ja": "下村定",
+   "from": "1942-10-08"
+  },
+  {
+   "name": "Nagatsu Sahiju",
+   "ja": "永津佐比重",
+   "from": "1944-03-22"
+  },
+  {
+   "name": "Matsui Takuro",
+   "ja": "松井太久郎",
+   "from": "1945-02-01"
+  }
+ ],
+ "tag": "Occupied the lower Yangtze and laid waste to Zhejiang in 1942",
+ "summary": "The 13th Army held the richest part of occupied China, the Shanghai-Nanjing-Hangzhou triangle. It protected the collaborationist governments at Nanjing and policed the countryside against guerrillas and the New Fourth Army. Its one great offensive was the Zhejiang-Jiangxi campaign of 1942, launched to wreck the airfields used after the Doolittle Raid. Villages suspected of helping the American airmen were destroyed and their people killed. From 1943 its divisions left for the Pacific and for Ichi-Go, and it ended the war preparing for an American landing near Shanghai.",
+ "story": [
+  {
+   "date": "1939-09-23",
+   "title": "Formed for the lower Yangtze",
+   "text": "The army took over the garrison divisions of the Central China Expeditionary Army. Nishio held this command and the China Expeditionary Army together until 26 October."
+  },
+  {
+   "date": "1939-12",
+   "title": "Chinese winter offensive",
+   "text": "Attacks along the Yangtze tried to cut river traffic. The garrison divisions beat them back."
+  },
+  {
+   "date": "1940-03",
+   "title": "Nanjing government",
+   "text": "Wang Jingwei set up his government in the army's area, and the army provided the force behind it."
+  },
+  {
+   "date": "1941-12-08",
+   "title": "Shanghai settlement occupied",
+   "text": "Troops marched into the International Settlement on the first day of war with Britain and the United States."
+  },
+  {
+   "date": "1942-05-15",
+   "title": "Zhejiang-Jiangxi",
+   "text": "The army advanced along the railway and joined up with the 11th Army from the west. It lost 1,284 dead and 2,767 wounded, with 11,812 sick. Hayashi, under Sawada Shigeru, counts 34 infantry battalions from the 15th, 22nd, 70th and 116th Divisions; the main body attacked on 15 May against the Chinese 9th and 88th Armies, Chinhua fell on 29 May, the pincer met the 11th Army on 1 July, and Wenchow was taken on 12 July [[bk:hayashi-kogun:49; bk:hayashi-kogun:50]]."
+  },
+  {
+   "date": "1942-08",
+   "title": "Reprisals and disease",
+   "text": "During the withdrawal, troops burned towns and killed civilians, and Unit 731 contaminated the country behind them. Japanese soldiers also fell ill. Captured Doolittle airmen were tried by the army, and three were shot in October."
+  },
+  {
+   "date": "1943-08",
+   "title": "Divisions leave",
+   "text": "The 15th Division was sent toward Burma and the 17th to the southwest Pacific; the 22nd and 116th went to the fighting in south China and Hunan. New security divisions replaced them."
+  },
+  {
+   "date": "1944-09-09",
+   "title": "Wenzhou and Fuzhou taken",
+   "text": "Elements of the army captured Wenchow on 9 September and Foochow on 4 October 1944 to deny the coast to American submarines [[bk:hayashi-kogun:91]]."
+  },
+  {
+   "date": "1945-02",
+   "title": "Waiting for a landing",
+   "text": "The army dug in around Shanghai and Hangzhou Bay against an expected American invasion, and surrendered there in August."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1939-12",
+   "title": "Early garrison",
+   "items": [
+    "15th, 17th, 22nd, 116th Divisions",
+    "11th, 12th, 13th, 17th Independent Mixed Brigades"
+   ]
+  },
+  {
+   "date": "1941-12",
+   "title": "At the outbreak of the Pacific War",
+   "items": [
+    "15th, 22nd, 116th Divisions",
+    "11th, 12th, 13th, 17th, 20th Independent Mixed Brigades"
+   ]
+  },
+  {
+   "date": "1942-05",
+   "title": "Zhejiang-Jiangxi campaign",
+   "items": [
+    "15th Division",
+    "22nd Division",
+    "70th Division",
+    "116th Division (34 infantry battalions in all)"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "60th, 61st, 65th, 69th, 161st Divisions",
+    "90th, 92nd Independent Mixed Brigades",
+    "6th Independent Infantry Brigade"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第13軍 (日本軍)",
+  "ja:第22師団 (日本軍)",
+  "ja:支那派遣軍",
+  "en:Thirteenth Army (Japan)",
+  "en:Zhejiang-Jiangxi campaign",
+  "en:1939–1940 Winter Offensive",
+  "bk:hayashi-kogun:49",
+  "bk:hayashi-kogun:50",
+  "bk:hayashi-kogun:91",
+  "bk:hayashi-kogun:185",
+  "bk:zh-atlas:194",
+  "bk:hayashi-kogun:13",
+  "bk:senshi-090:9",
+  "bk:senshi-090:7",
+  "bk:senshi-090:p0002"
+ ],
+ "uncertain": [
+  "The dates on the 1943 and 1945 story entries are approximate.",
+  "The 17th Division is listed here in 1941 by one page and under the 12th Army by others; it is omitted from the 1941 snapshot.",
+  "The 118th Division is listed in August 1945 but was still on the way.",
+  "The execution of three Doolittle airmen in October 1942, the date of Wang Jingwei's government and the destinations of the departing divisions are stated partly from general knowledge.",
+  "Civilian deaths in 1942 are estimated at up to 250,000.",
+  "Hayashi names the 70th Division among the four whose battalions made up the 13th Army's May 1942 force [[bk:hayashi-kogun:49]]; it is not in the 1939 or 1941 lists here. His chronology dates the start of the campaign to 15 May 1942 [[bk:hayashi-kogun:185]], as here.",
+  "The Chinese atlas gives the Zhejiang-Jiangxi campaign as 140,000 Japanese troops from May, the two columns linking at Hengfeng on 1 July, and Wenzhou occupied on 11 July [[bk:zh-atlas:194]]; Hayashi has Wenchow taken on 12 July [[bk:hayashi-kogun:50]].",
+  "Hayashi says the China Expeditionary Army general headquarters was established at Nanjing on 1 October 1939 under Nishio [[bk:hayashi-kogun:13]]; the story here has Nishio holding both commands until 26 October.",
+  "The 106th Division is removed from the 1939 snapshot: the official history's end-1939 list for the army shows the 15th, 17th, 22nd and 116th Divisions and Independent Mixed Brigades numbered 12, 13 and 17 (17th from November) and a first brigade whose number is unclear (here read as the 11th); the 101st and 106th Divisions were ordered home from central China in November [[bk:senshi-090:9; bk:senshi-090:7]]. Fujita Susumu took over on 26 October 1939 [[bk:senshi-090:9]].",
+  "The official history's portrait caption seems to date Sawada Shigeru's command from November 1940 to October 1942; the list here has 2 December 1940 [[bk:senshi-090:p0002]]."
+ ]
+}

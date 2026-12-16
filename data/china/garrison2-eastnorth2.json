@@ -1,0 +1,920 @@
+{
+ "group": "Garrison 2, eastnorth2",
+ "units": [
+  {
+   "id": "c-ag3",
+   "name": "3rd Army Group",
+   "zh": "第三集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1941-10-05",
+     "to": "1941-10-30",
+     "place": "Mi county (Quliang), south-west of Zhengzhou",
+     "ll": [
+      113.45,
+      34.55
+     ],
+     "q": "sure",
+     "r": 25,
+     "vs": [
+      "d35"
+     ],
+     "ev": "changsha2",
+     "note": "After the Japanese 35th Division took Zhengzhou, Sun Tongxuan pulled the army group back to Quliang in Mi county, where Tang Enbo's 13th Army blocked any further retreat. [[zh:国民革命军第十二军]]",
+     "src": [
+      "zh:国民革命军第十二军"
+     ]
+    },
+    {
+     "from": "1941-10-31",
+     "to": "1941-12-31",
+     "place": "Zhengzhou and the new Yellow River line",
+     "ll": [
+      113.65,
+      34.75
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d35"
+     ],
+     "note": "The army group counter-attacked on 31 October-1 November as the Japanese withdrew; its 20th Division recovered Zhengzhou that night. It is assumed to have resumed the river line afterwards, until it left in January 1942. [[zh:国民革命军第十二军]] The Japanese kept a bridgehead on Mangshan hill that the First War Area never attacked. [[bk:guo-zhengmian:p1249]]",
+     "src": [
+      "zh:国民革命军第十二军",
+      "bk:guo-zhengmian:p1249"
+     ]
+    },
+    {
+     "from": "1942-01-01",
+     "to": "1943-01-17",
+     "place": "Shan county (Shaanxian), western Henan",
+     "ll": [
+      111.1,
+      34.7
+     ],
+     "q": "disputed",
+     "r": 60,
+     "vs": [
+      "d35"
+     ],
+     "note": "The Chinese account says the army group moved back to Shan county in January 1942 and Tang Enbo took over the flood-line command. The Japanese record has units under Sun Tongxuan still coming across the new Yellow River in late March 1942 to meet the 35th Division, so some of it stayed on the line. The army group was abolished after Sun was seized at Luoyang on 18 January 1943. [[zh:国民革命军第十二军]] [[bk:senshi-050:50-51]]",
+     "src": [
+      "zh:国民革命军第十二军",
+      "bk:senshi-050:50-51"
+     ]
+    }
+   ],
+   "note": "Sun Tongxuan's army group (12th Army, later also the 29th), which held the new Yellow River line east of Zhengzhou from 1938. It moved to western Henan in January 1942 and was dissolved in January 1943 when Sun was arrested.",
+   "src": [
+    "zh:国民革命军第十二军",
+    "zh:国民革命军第二十九军"
+   ]
+  },
+  {
+   "id": "c-a12",
+   "name": "12th Army",
+   "zh": "第十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag3",
+   "rows": [
+    {
+     "from": "1939-12-21",
+     "to": "1941-09-29",
+     "place": "New Yellow River line, Huayuankou to Zhoukou, east of Zhengzhou",
+     "ll": [
+      114.1,
+      34.25
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "From October 1938 the army was responsible for Zhengzhou and the right bank of the new river: from Huayuankou through Zhongmu, Weishi, Fugou and Xihua to Zhoukou, a bend of some 150 km. Earlier rows (east of Kaifeng) come from the Hsu-Chang account of the 1939 operations; this is the Chinese-language account of its standing sector. [[zh:国民革命军第十二军]]",
+     "src": [
+      "zh:国民革命军第十二军"
+     ]
+    },
+    {
+     "from": "1941-09-30",
+     "to": "1941-10-04",
+     "place": "Zhengzhou, new Yellow River line from Jingshui to Weishi",
+     "ll": [
+      113.75,
+      34.8
+     ],
+     "q": "sure",
+     "r": 20,
+     "vs": [
+      "d35"
+     ],
+     "ev": "changsha2",
+     "note": "The 22nd Division held the first line from Jingshui in the north-east to Putian near Weishi; the 20th Division lay north-east to south-east of Zhengzhou toward Xinzheng; the 81st was in the rear at Xinzheng. The 35th Division crossed on the night of 1 October and the line gave way by 4 October. [[zh:国民革命军第十二军]]",
+     "src": [
+      "zh:国民革命军第十二军"
+     ]
+    },
+    {
+     "from": "1941-10-05",
+     "to": "1941-10-30",
+     "place": "South of Zhengzhou toward Mi county (Shibali River, Huanggangsi)",
+     "ll": [
+      113.55,
+      34.65
+     ],
+     "q": "sure",
+     "r": 25,
+     "vs": [
+      "d35"
+     ],
+     "ev": "changsha2",
+     "note": "The divisions fell back south and south-west of the city: the 20th to the Shibali River, the 22nd to the southern suburbs, the 81st to Huanggangsi. [[zh:国民革命军第十二军]]",
+     "src": [
+      "zh:国民革命军第十二军"
+     ]
+    },
+    {
+     "from": "1941-10-31",
+     "to": "1941-12-31",
+     "place": "Zhengzhou and the new Yellow River line",
+     "ll": [
+      113.65,
+      34.75
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "The 20th Division's 60th Regiment re-entered Zhengzhou on the night of 31 October as the Japanese went back across the river. [[zh:国民革命军第十二军]]",
+     "src": [
+      "zh:国民革命军第十二军"
+     ]
+    },
+    {
+     "from": "1942-01-01",
+     "to": "1943-01-17",
+     "place": "Western Henan (Shan county), with the 3rd Army Group headquarters",
+     "ll": [
+      111.1,
+      34.7
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "The page names only the army group as moving to Shan county in January 1942; the army is assumed to have gone with it. Tang Enbo took over the east Henan flood-line command. Its 20th Division passed to the new Provisional 9th Army in 1943. [[zh:国民革命军第十二军]]",
+     "src": [
+      "zh:国民革命军第十二军"
+     ]
+    }
+   ],
+   "note": "Sun Tongxuan's Northwest Army corps (20th, 22nd and 81st Divisions), the main force on the Zhengzhou flood line in 1939-41.",
+   "src": [
+    "zh:国民革命军第十二军"
+   ]
+  },
+  {
+   "id": "c-a38",
+   "name": "38th Army",
+   "zh": "第三十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-10",
+     "to": "1941-10-01",
+     "place": "Yellow River south bank, Gongxian to Yanshi, Xingyang and Sishui, Henan",
+     "ll": [
+      113.1,
+      34.8
+     ],
+     "q": "sure",
+     "r": 35,
+     "note": "Chiang Kai-shek ordered it out of the Zhongtiao Mountains in October 1940 to the south bank at Gongxian, Yanshi, Xingyang and Sishui, partly to keep it apart from the Eighth Route Army. [[zh:国民革命军第三十八军]]",
+     "src": [
+      "zh:国民革命军第三十八军"
+     ]
+    },
+    {
+     "from": "1941-10-02",
+     "to": "1941-10-04",
+     "place": "Guangwu and Xingyang, west of Zhengzhou",
+     "ll": [
+      113.4,
+      34.85
+     ],
+     "q": "sure",
+     "r": 20,
+     "vs": [
+      "d35"
+     ],
+     "ev": "changsha2",
+     "note": "The army blocked the Japanese 35th Division at Guangwu and Xingyang during the Zhengzhou fighting. [[zh:国民革命军第三十八军]]",
+     "src": [
+      "zh:国民革命军第三十八军"
+     ]
+    },
+    {
+     "from": "1941-10-05",
+     "to": "1943-10-31",
+     "place": "Yellow River south bank, Gongxian to Sishui, Henan",
+     "ll": [
+      113.1,
+      34.8
+     ],
+     "q": "approx",
+     "r": 35,
+     "note": "No fresh posting is given, so the river sector is assumed to continue until Tang Enbo's troops relieved it in November 1943. The page does not say whether the army had left the line before that date. Hsu-Chang puts it under the 4th Army Group in winter 1944 and the early-1944 chart under the 36th. [[zh:国民革命军第三十八军]] [[bk:hsu-chang:418]]",
+     "src": [
+      "zh:国民革命军第三十八军",
+      "bk:hsu-chang:418"
+     ]
+    }
+   ],
+   "note": "Zhao Shoushan's Shaanxi army (17th Division, New 35th Division), moved from the Zhongtiao Mountains to the south bank of the Yellow River west of Zhengzhou in October 1940.",
+   "src": [
+    "zh:国民革命军第三十八军"
+   ]
+  },
+  {
+   "id": "c-ag31",
+   "name": "31st Army Group",
+   "zh": "第三十一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-01-01",
+     "to": "1942-02-28",
+     "place": "Ye county, central Henan (Tang Enbo's deputy headquarters)",
+     "ll": [
+      113.35,
+      33.62
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "In January 1942 Tang Enbo was made deputy to Chiang Dingwen and set up his deputy war-area headquarters at Ye county; the First War Area then had eight army groups, four of them his (15th, 19th, 28th, 31st). Where the 31st Army Group itself stood is not stated. [[zh:抗日战争第一战区]]",
+     "src": [
+      "zh:抗日战争第一战区"
+     ]
+    },
+    {
+     "from": "1942-03-01",
+     "to": "1942-03-18",
+     "place": "Right bank of the new Yellow River near Huaiyang, east Henan",
+     "ll": [
+      114.9,
+      33.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Japanese cavalry brigade reports speak of strong forces of Tang Enbo's and He Zhuguo's army groups coming up to the new river near Huaiyang in March and being driven back. The start day is unreadable in the printed text. [[bk:senshi-050:50-51]]",
+     "src": [
+      "bk:senshi-050:50-51"
+     ]
+    },
+    {
+     "from": "1942-03-19",
+     "to": "1943-10-31",
+     "place": "Central Henan, Ye county to Lushan",
+     "ll": [
+      113.3,
+      33.7
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Assumed from Tang's headquarters at Ye county; the 13th Army was stationed in central Henan from summer 1940 and the 85th Army at Lushan, Fuyang and Mengcheng in 1942. [[zh:国民革命军第十三军]] [[zh:国民革命军第八十五军]]",
+     "src": [
+      "zh:抗日战争第一战区",
+      "zh:国民革命军第十三军",
+      "zh:国民革命军第八十五军"
+     ]
+    },
+    {
+     "from": "1943-11-01",
+     "to": "1943-12-31",
+     "place": "Yellow River south bank, Gongxian to Sishui, Henan",
+     "ll": [
+      113.2,
+      34.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "In November 1943 Tang Enbo's troops took over the river defence west of Zhengzhou from the 38th Army. The page does not say which of his four army groups held it. [[zh:国民革命军第三十八军]]",
+     "src": [
+      "zh:国民革命军第三十八军"
+     ]
+    }
+   ],
+   "note": "Tang Enbo's army group (13th and 85th Armies, the 29th from 1941). Tang became deputy commander of the First War Area in January 1942 and ran the east Henan flood line from a headquarters at Ye county.",
+   "src": [
+    "zh:抗日战争第一战区"
+   ]
+  },
+  {
+   "id": "c-a13",
+   "name": "13th Army",
+   "zh": "第十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag31",
+   "rows": [
+    {
+     "from": "1940-07-01",
+     "to": "1943-12-31",
+     "place": "Central Henan (Xuchang to Ye county)",
+     "ll": [
+      113.6,
+      33.8
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "After the Zaoyang-Yichang fighting ended in summer 1940, Tang's group moved to central Henan. In October 1941 it set up behind the 3rd Army Group during the Zhengzhou fighting, and in spring 1943 it held the 4th and 89th Divisions under Shi Jue (acting commander from July 1942). No town is named. [[zh:国民革命军第十三军]] [[zh:国民革命军第十二军]]",
+     "src": [
+      "zh:国民革命军第十三军",
+      "zh:国民革命军第十二军"
+     ]
+    }
+   ],
+   "note": "Tang Enbo's own army (4th, 89th and 110th Divisions in 1943), the core of his group in central Henan.",
+   "src": [
+    "zh:国民革命军第十三军"
+   ]
+  },
+  {
+   "id": "c-a85",
+   "name": "85th Army",
+   "zh": "第八十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag15h",
+   "rows": [
+    {
+     "from": "1942-01-01",
+     "to": "1943-12-31",
+     "place": "Fuyang, Mengcheng and Lushan, east and central Henan",
+     "ll": [
+      114.8,
+      33.4
+     ],
+     "q": "approx",
+     "r": 130,
+     "note": "The army was spread across Fuyang, Mengcheng and Lushan in 1942 and joined He Zhuguo's 15th Army Group in January 1943, when it also received the 110th Division. The three towns are some 300 km apart, so the position is only regional. [[zh:国民革命军第八十五军]]",
+     "src": [
+      "zh:国民革命军第八十五军"
+     ]
+    }
+   ],
+   "note": "Tang Enbo's former army, which passed to the 15th Army Group in January 1943.",
+   "src": [
+    "zh:国民革命军第八十五军"
+   ]
+  },
+  {
+   "id": "c-ag15h",
+   "name": "15th Army Group (He Zhuguo)",
+   "zh": "第十五集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-03-01",
+     "to": "1942-03-18",
+     "place": "Right bank of the new Yellow River near Huaiyang, east Henan",
+     "ll": [
+      114.9,
+      33.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Japanese reports name He Zhuguo's group with Tang Enbo's as the force that came to the new river near Huaiyang in March 1942. [[bk:senshi-050:50-51]]",
+     "src": [
+      "bk:senshi-050:50-51"
+     ]
+    },
+    {
+     "from": "1943-01-01",
+     "to": "1943-12-31",
+     "place": "Flood zone east of the Beijing-Hankow railway, Zhoukou to Fuyang",
+     "ll": [
+      115.2,
+      33.4
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "The 85th Army came under it in January 1943. The sector is taken from its 1944 position, since no earlier posting is given. [[zh:国民革命军第八十五军]] [[bk:guo-zhengmian:p1249]]",
+     "src": [
+      "zh:国民革命军第八十五军",
+      "bk:guo-zhengmian:p1249"
+     ]
+    }
+   ],
+   "note": "He Zhuguo's army group, set up in 1942 with Northeast Army and cavalry units on the east Henan flood line.",
+   "src": [
+    "zh:国民革命军第八十五军",
+    "zh:抗日战争第一战区"
+   ]
+  },
+  {
+   "id": "c-a29",
+   "name": "29th Army",
+   "zh": "第二十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag31",
+   "rows": [
+    {
+     "from": "1941-01-20",
+     "to": "1941-02-07",
+     "place": "Runan and Linquan, south-east Henan and northern Anhui",
+     "ll": [
+      114.8,
+      33.0
+     ],
+     "q": "sure",
+     "r": 50,
+     "note": "Newly renamed from the New 2nd Army under the 31st Army Group, it met the Japanese advance in the southern Henan fighting around Runan and Linquan. [[zh:国民革命军第二十九军]]",
+     "src": [
+      "zh:国民革命军第二十九军"
+     ]
+    }
+   ],
+   "note": "Chen Daqing's army, re-formed in early 1941 from the New 2nd Army for the Henan-Hubei border.",
+   "src": [
+    "zh:国民革命军第二十九军"
+   ]
+  },
+  {
+   "id": "c-a28",
+   "name": "28th Army",
+   "zh": "第二十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag10",
+   "rows": [
+    {
+     "from": "1942-09-05",
+     "to": "1944-11-30",
+     "place": "Zhejiang-Jiangsu-Anhui border hills, west Zhejiang",
+     "ll": [
+      119.5,
+      30.2
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "In autumn 1942 the 3rd War Area merged the two guerrilla zones into one Zhejiang-Jiangsu-Anhui border command under Tao Guang, with the 28th Army's 62nd and 192nd Divisions and the attached 52nd. The page does not name a town. The army is listed under the 23rd Army Group in winter 1944. [[zh:第三戰區]] [[bk:hsu-chang:441]]",
+     "src": [
+      "zh:第三戰區",
+      "bk:hsu-chang:441"
+     ]
+    }
+   ],
+   "note": "Tao Guang's Sichuan army; its 62nd and New 30th Divisions garrisoned the first guerrilla zone in the Hangzhou-Jiaxing-Huzhou plain.",
+   "src": [
+    "zh:第三戰區"
+   ]
+  },
+  {
+   "id": "c-ag10",
+   "name": "10th Army Group",
+   "zh": "第十集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-06-10",
+     "to": "1942-06-14",
+     "place": "Jiangshan and Xiakou-Guangfeng line, eastern Jiangxi-Zhejiang border",
+     "ll": [
+      118.4,
+      28.5
+     ],
+     "q": "sure",
+     "r": 40,
+     "vs": [
+      "d22",
+      "d15",
+      "d32"
+     ],
+     "ev": "zhegan",
+     "note": "On 10-11 June the 3rd War Area ordered it to hold the Jiangshan area, then to pull its main force south to the Xiakou-Guangfeng-Yangkou line. [[bk:guo-zhengmian:p1103]]",
+     "src": [
+      "bk:guo-zhengmian:p1103"
+     ]
+    },
+    {
+     "from": "1942-08-15",
+     "to": "1942-09-04",
+     "place": "Pucheng, Yongji and Jianyang, northern Fujian",
+     "ll": [
+      118.3,
+      27.6
+     ],
+     "q": "sure",
+     "r": 40,
+     "note": "In mid-August the headquarters, 74th and 86th Armies, Provisional 9th Army and others were moved to northern Fujian to rest; the 74th, 86th and Provisional 9th were soon sent west to Hengyang under the Military Council. [[bk:guo-zhengmian:p1118]]",
+     "src": [
+      "bk:guo-zhengmian:p1118"
+     ]
+    }
+   ],
+   "note": "Liu Jianxu's army group of Hunan troops. It rested in northern Fujian after the Zhejiang-Jiangxi campaign and went west in 1943.",
+   "src": [
+    "bk:guo-zhengmian:p1118"
+   ]
+  },
+  {
+   "id": "c-a86",
+   "name": "86th Army",
+   "zh": "第八十六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag10",
+   "rows": [
+    {
+     "from": "1942-08-15",
+     "to": "1942-09-04",
+     "place": "Pucheng and Jianyang, northern Fujian",
+     "ll": [
+      118.3,
+      27.6
+     ],
+     "q": "sure",
+     "r": 40,
+     "note": "After the Quzhou defence it was part of the force sent to northern Fujian to rest in mid-August, then to Hengyang. The 86th passed to the Upper Yangtze River Defence Army in July 1943. [[bk:guo-zhengmian:p1118]] [[zh:国民革命军第八十六军]]",
+     "src": [
+      "bk:guo-zhengmian:p1118",
+      "zh:国民革命军第八十六军"
+     ]
+    }
+   ],
+   "note": "Held Quzhou in June 1942; rested in Fujian afterwards.",
+   "src": [
+    "bk:guo-zhengmian:p1118"
+   ]
+  },
+  {
+   "id": "c-ag25",
+   "name": "25th Army Group",
+   "zh": "第二十五集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-08-15",
+     "to": "1942-09-04",
+     "place": "South of Songyang, Qingtian and Wenzhou, southern Zhejiang coast",
+     "ll": [
+      119.6,
+      28.2
+     ],
+     "q": "sure",
+     "r": 70,
+     "ev": "zhegan",
+     "note": "With the 88th Army (less the New 30th Division), the Provisional 33rd Division and Zhejiang peace-preservation regiments it harassed the Japanese garrisons at Songyang, Lishui and Wenzhou; its headquarters was at Fangxia, south-east of Longquan. On 24 August it was ordered to take Songyang and Lishui. [[bk:guo-zhengmian:p1118]] [[bk:guo-zhengmian:p1119]]",
+     "src": [
+      "bk:guo-zhengmian:p1118",
+      "bk:guo-zhengmian:p1119"
+     ]
+    }
+   ],
+   "note": "The army group that held the Fujian and southern Zhejiang coast; in August 1942 its headquarters stood south-east of Longquan.",
+   "src": [
+    "bk:guo-zhengmian:p1118"
+   ]
+  },
+  {
+   "id": "c-ag32",
+   "name": "32nd Army Group",
+   "zh": "第三十二集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-06-10",
+     "to": "1942-06-14",
+     "place": "Yushan area, eastern Jiangxi",
+     "ll": [
+      118.25,
+      28.7
+     ],
+     "q": "sure",
+     "r": 30,
+     "vs": [
+      "d32",
+      "d15"
+     ],
+     "ev": "zhegan",
+     "note": "Ordered on 10 June to organise the defence of the Yushan area; on 11 June it was told to hold the Xin River south bank from Yangkou to Shangrao and Jiangcun. [[bk:guo-zhengmian:p1103]]",
+     "src": [
+      "bk:guo-zhengmian:p1103"
+     ]
+    },
+    {
+     "from": "1942-08-15",
+     "to": "1942-09-04",
+     "place": "North of the railway, Xindeng, Jiande and Shouchang, northern Zhejiang",
+     "ll": [
+      119.4,
+      29.8
+     ],
+     "q": "sure",
+     "r": 60,
+     "ev": "zhegan",
+     "note": "Its 28th Army (less the Reserve 5th Division) and the 1st Guerrilla Column operated north of the Zhejiang-Jiangxi railway; headquarters was at Chong'an in Fujian. It was ordered on 24 August to send a force toward Jinxian and Lijiadu. [[bk:guo-zhengmian:p1118]] [[bk:guo-zhengmian:p1119]]",
+     "src": [
+      "bk:guo-zhengmian:p1118",
+      "bk:guo-zhengmian:p1119"
+     ]
+    }
+   ],
+   "note": "Shangguan Yunxiang's army group, later under Li Mo'an; the 28th Army was its main force in northern Zhejiang in 1942.",
+   "src": [
+    "bk:guo-zhengmian:p1118"
+   ]
+  },
+  {
+   "id": "c-ag23",
+   "name": "23rd Army Group",
+   "zh": "第二十三集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-08-15",
+     "to": "1942-09-04",
+     "place": "Shexian to Shitai and north of the railway, southern Anhui and western Zhejiang",
+     "ll": [
+      117.9,
+      30.0
+     ],
+     "q": "sure",
+     "r": 70,
+     "ev": "zhegan",
+     "note": "Its headquarters was at Qiankou west of Shexian; the 21st Army massed north of the railway at Qigong and Sanyaqiao and the 50th Army stood at Shitai and Qiuchuan. On 24 August the 21st Army was ordered to join the 49th in taking Quzhou. [[bk:guo-zhengmian:p1118]] [[bk:guo-zhengmian:p1119]]",
+     "src": [
+      "bk:guo-zhengmian:p1118",
+      "bk:guo-zhengmian:p1119"
+     ]
+    }
+   ],
+   "note": "Tang Shizun's army group in southern Anhui (21st, 28th and 50th Armies in winter 1944).",
+   "src": [
+    "bk:guo-zhengmian:p1118"
+   ]
+  },
+  {
+   "id": "c-a21",
+   "name": "21st Army",
+   "zh": "第二十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag23",
+   "rows": [
+    {
+     "from": "1941-03-01",
+     "to": "1942-05-14",
+     "place": "Tunxi and the Huangshan hills, southern Anhui",
+     "ll": [
+      118.3,
+      29.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "From spring 1941 the army commander Chen Wanren was stationed at Tunxi as deputy of the 23rd Army Group; it had earlier guarded the Yangtze south bank. [[zh:国民革命军第二十一军]]",
+     "src": [
+      "zh:国民革命军第二十一军"
+     ]
+    },
+    {
+     "from": "1944-06-10",
+     "to": "1944-06-27",
+     "place": "Quzhou and Longyou, western Zhejiang",
+     "ll": [
+      119.0,
+      29.0
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d70"
+     ],
+     "ev": "ichigo2",
+     "note": "The 145th and 146th Divisions joined the counter-attack on the Japanese 70th Division's drive to Quzhou, which fell on 26 June; the Japanese withdrew on 27 June. [[bk:guo-zhengmian:p1269]] [[bk:hsu-chang:442]]",
+     "src": [
+      "bk:guo-zhengmian:p1269",
+      "bk:hsu-chang:442"
+     ]
+    }
+   ],
+   "note": "A Sichuan army in the 23rd Army Group; its 145th and 146th Divisions stood north of the Zhejiang-Jiangxi railway.",
+   "src": [
+    "zh:国民革命军第二十一军",
+    "bk:guo-zhengmian:p1269"
+   ]
+  },
+  {
+   "id": "c-a49",
+   "name": "49th Army",
+   "zh": "第四十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag25",
+   "rows": [
+    {
+     "from": "1942-08-15",
+     "to": "1942-09-04",
+     "place": "South of the railway, Xiakou to Hekou, east Jiangxi",
+     "ll": [
+      118.1,
+      28.4
+     ],
+     "q": "sure",
+     "r": 50,
+     "ev": "zhegan",
+     "note": "With the 25th and 26th Armies and the Reserve 5th Division it held the line south of the railway from Xiakou through Wudu and Yangkou to Hekou and Wang'erdu; on 20 August it retook Guangfeng and then Jiangshan. [[bk:guo-zhengmian:p1118]]",
+     "src": [
+      "bk:guo-zhengmian:p1118"
+     ]
+    },
+    {
+     "from": "1942-09-05",
+     "to": "1944-06-09",
+     "place": "Shangrao, eastern Jiangxi",
+     "ll": [
+      117.95,
+      28.45
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "The Chinese page says the army garrisoned Shangrao after the campaign. [[zh:国民革命军第四十九军]]",
+     "src": [
+      "zh:国民革命军第四十九军"
+     ]
+    },
+    {
+     "from": "1944-06-10",
+     "to": "1944-06-27",
+     "place": "Quzhou and Longyou, western Zhejiang",
+     "ll": [
+      119.0,
+      29.0
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d70"
+     ],
+     "ev": "ichigo2",
+     "note": "The 26th and 79th Divisions of the army resisted the Japanese 70th Division's drive on Quzhou; the 105th joined the counter-attack. [[bk:guo-zhengmian:p1269]] [[bk:hsu-chang:442]]",
+     "src": [
+      "bk:guo-zhengmian:p1269",
+      "bk:hsu-chang:442"
+     ]
+    },
+    {
+     "from": "1944-06-28",
+     "to": "1945-08-14",
+     "place": "Shangrao, eastern Jiangxi",
+     "ll": [
+      117.95,
+      28.45
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "No later posting is given; the army under the 25th Army Group took the surrender at Hangzhou in 1945. [[zh:国民革命军第四十九军]] [[bk:hsu-chang:441]]",
+     "src": [
+      "zh:国民革命军第四十九军",
+      "bk:hsu-chang:441"
+     ]
+    }
+   ],
+   "note": "A Northeast Army corps (26th, 79th and 105th Divisions plus the Reserve 5th) brought to the 3rd War Area in 1941; after the 1942 campaign it garrisoned Shangrao.",
+   "src": [
+    "zh:国民革命军第四十九军"
+   ]
+  },
+  {
+   "id": "c-a26",
+   "name": "26th Army",
+   "zh": "第二十六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag32",
+   "rows": [
+    {
+     "from": "1942-08-15",
+     "to": "1942-09-04",
+     "place": "Shangrao and Yushan, east Jiangxi",
+     "ll": [
+      118.0,
+      28.6
+     ],
+     "q": "sure",
+     "r": 50,
+     "ev": "zhegan",
+     "note": "It stood south of the railway with the 49th and 25th Armies and on 20 August retook Shangrao and Yushan. [[bk:guo-zhengmian:p1118]]",
+     "src": [
+      "bk:guo-zhengmian:p1118"
+     ]
+    }
+   ],
+   "note": "Ding Zhipan's Central Army corps (41st and 44th Divisions), moved from the 9th to the 3rd War Area in December 1941 and sent back west in 1943.",
+   "src": [
+    "zh:国民革命军第二十六军",
+    "bk:guo-zhengmian:p1118"
+   ]
+  },
+  {
+   "id": "c-a25",
+   "name": "25th Army",
+   "zh": "第二十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag32",
+   "rows": [
+    {
+     "from": "1942-08-15",
+     "to": "1942-09-04",
+     "place": "South of the railway, Xiakou to Wang'erdu, east Jiangxi",
+     "ll": [
+      118.0,
+      28.5
+     ],
+     "q": "sure",
+     "r": 50,
+     "ev": "zhegan",
+     "note": "It held the line south of the railway with the 49th and 26th Armies and retook Guixi on 20 August. [[bk:guo-zhengmian:p1118]]",
+     "src": [
+      "bk:guo-zhengmian:p1118"
+     ]
+    },
+    {
+     "from": "1944-01-01",
+     "to": "1944-11-30",
+     "place": "Yudu, southern Jiangxi",
+     "ll": [
+      115.4,
+      25.95
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "The Chinese page says the army was stationed at Yudu in 1944, and the New 75th Division joined it from the 100th Army; Huang Baitao was commander from October 1943. [[zh:国民革命军第二十五军]]",
+     "src": [
+      "zh:国民革命军第二十五军"
+     ]
+    }
+   ],
+   "note": "An army of the 3rd War Area since 1939 (40th, 52nd and 108th Divisions); Huang Baitao commanded it from October 1943.",
+   "src": [
+    "zh:国民革命军第二十五军",
+    "bk:guo-zhengmian:p1118"
+   ]
+  },
+  {
+   "id": "c-a100",
+   "name": "100th Army",
+   "zh": "第一百軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag25",
+   "rows": [
+    {
+     "from": "1942-08-15",
+     "to": "1942-09-04",
+     "place": "Zixi, Shangqinggong and Jinxi, eastern Jiangxi",
+     "ll": [
+      117.0,
+      27.8
+     ],
+     "q": "sure",
+     "r": 40,
+     "ev": "zhegan",
+     "note": "With the 63rd Division detached to the northern Fujian group, it held the Fuhe river approaches at Zixi, Shangqinggong and Jinxi to guard the roads into Fujian; its 75th Division retook Yingtan on 20 August. [[bk:guo-zhengmian:p1118]]",
+     "src": [
+      "bk:guo-zhengmian:p1118"
+     ]
+    }
+   ],
+   "note": "A Fujian army that held the coast in 1941 and the western Zhejiang-Jiangxi railway sector in 1942.",
+   "src": [
+    "bk:guo-zhengmian:p1118"
+   ]
+  }
+ ],
+ "open": [
+  "No book read gives month-by-month positions on the Kaifeng flood line for 1940-43. The rows for the 3rd Army Group and the 12th Army rest on the Chinese-language 12th Army page, a secondary source, and say the army group left for Shan county in January 1942 while the Japanese history still has units under Sun Tongxuan on the new river in late March 1942.",
+  "After Sun Tongxuan's arrest (18 January 1943) the 12th Army's postings are not stated; the page says Tang Enbo absorbed it and the 20th Division joined the new Provisional 9th Army in spring 1943. The Provisional 9th Army (Huo Shouyi; 111th, 112th and Provisional 55th Divisions) is given no location in anything read, so no row was written.",
+  "The 3rd Army Group was revived in September 1943 under Li Tiejun (76th Army) and the 29th Army Group under Li Tiejun appears in November 1944; whether these are the same formation is not settled in the sources read.",
+  "The Chinese page lists the 38th Army under no army group in 1940-43; Hsu-Chang puts it under the 4th Army Group in winter 1944, and an early-1944 chart under the 36th. Row parent left empty.",
+  "One Japanese passage (bk:senshi-050:50-51) places the March 1942 clash at the new Yellow River 'right bank near Huaiyang'; the place name is garbled in the scan and Huaiyang is a best reading.",
+  "Third War Area positions after September 1942 are thin: the books read give a full disposition for mid-August 1942, a few postings in 1944 (Quzhou in June, winter-1944 order of battle) and the 1945 order, but nothing for 1943. The rows for 1942-09 to 1944-06 that are marked approximate simply carry the August 1942 or the Chinese page's stated station forward.",
+  "The 74th Army: Guo-Huang has it resting in the Pucheng-Jianyang area of northern Fujian in mid-August 1942 and then ordered west to Hengyang; the Japanese history says Chiang drew it out of the 3rd War Area toward Lichuan and Nanfeng in Jiangxi. No row is written here because the Ninth War Area file already carries the 74th Army from 15 August 1942; the 10th Army Group row records the Guo-Huang reading for the group.",
+  "The existing 32nd Army Group row (Nanchang, to May 1940) conflicts with the Chinese-language 3rd War Area page, which makes the 32nd Army Group (52nd and 63rd Divisions) the force of the Second Guerrilla Zone in southern Jiangsu and southern Anhui from 1939-40. Not resolved here.",
+  "The id c-ag10 is used for Liu Jianxu's 10th Army Group in the 3rd War Area and in the 6th War Area files; c-a25 is the 3rd War Area's 25th Army (40th, 52nd, 108th Divisions); no earlier file uses the id."
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "x-imb44",
+ "name": "44th Independent Mixed Brigade",
+ "ja": "独立混成第44旅団",
+ "callsign": null,
+ "kind": "brigade",
+ "cohort": "detached",
+ "home": "Kyushu",
+ "raised": "1944-06",
+ "ended": "1945-06",
+ "fate": "destroyed",
+ "fateNote": "Destroyed on Okinawa, June 1945",
+ "tag": "Okinawa's mixed brigade",
+ "stays": [
+  {
+   "from": "1944-07",
+   "th": "FOR",
+   "army": "a32",
+   "place": "Okinawa",
+   "note": "One of the main formations of the 32nd Army's defence. Raised in Kyushu in June 1944 and sent straight to Okinawa [[bk:ness-1:203]]. Rottman gives the brigade 4,485 men: the 2nd Infantry Unit (its 1st Battalion on Ie Shima and its 2nd on the Motobu Peninsula), the 15th Independent Mixed Regiment and an engineer unit; the 6th Specially Established Regiment was reattached to it in late May [[bk:rottman-usmc:374; bk:rottman-usmc:375]]. The 2nd Infantry Unit was also called the Udo Force or Kunigami Detachment, and the Ie Shima battalion the Igawa Unit [[bk:rottman-usmc:375]]. The US 77th Division took Ie Shima on 16 to 21 April [[bk:rottman-usmc:359]]."
+  }
+ ],
+ "regiments": [
+  "2nd Infantry Unit",
+  "15th Independent Mixed Regiment"
+ ],
+ "regimentNote": "Reorganised effective 27 Sep 1944: the 1st Infantry Unit was disbanded, survivors went into the 2nd Infantry Unit, and the 15th Independent Mixed Regiment was flown in to replace it [[bk:ness-1:203]].",
+ "commanders": [],
+ "strengthNote": "Raised at 4,657 men, but the transport carrying most of it was torpedoed and only about 600 reached Okinawa. The 2nd Infantry Unit was rebuilt to 2,500 men with local conscripts [[bk:ness-1:203]].",
+ "summary": "This brigade was among the first large units given to the 32nd Army for the defence of Okinawa. Part of it held the north (Motobu, Ie Shima) in April 1945. The rest joined the Shuri line and was destroyed in the south [[ja:沖縄戦]].",
+ "story": [
+  {
+   "date": "1945-04-01",
+   "title": "American landing",
+   "text": "The brigade formed part of the 32nd Army with the 24th and 62nd Divisions. The 9th Division had already been taken away to Taiwan."
+  },
+  {
+   "date": "1945-04-16",
+   "title": "North and Ie Shima",
+   "text": "The north was held by the main body of the 2nd Infantry Unit, about one battalion, which fought around Yaedake until the Motobu peninsula fell on 22 April. A battalion of 650 men formed the core of the 2,000-man garrison of Ie Shima, taken by 21 April [[ja:沖縄戦]]."
+  },
+  {
+   "date": "1945-05-04",
+   "title": "Failed counter-offensive",
+   "text": "The 32nd Army attacked out of its defences and was thrown back with heavy losses."
+  },
+  {
+   "date": "1945-06",
+   "title": "The end in the south",
+   "text": "Organised resistance on Okinawa collapsed and the 32nd Army was destroyed."
+  }
+ ],
+ "detached": [],
+ "splitFrom": null,
+ "mergeTo": null,
+ "sources": [
+  "en:Battle of Okinawa",
+  "en:Thirty-Second Army (Japan)",
+  "ja:第32軍 (日本軍)",
+  "ja:第10方面軍 (日本軍)",
+  "en:Independent Mixed Brigades",
+  "bk:rottman-usmc:374",
+  "bk:rottman-usmc:375",
+  "bk:rottman-usmc:359",
+  "bk:hayashi-kogun:140"
+ ],
+ "uncertain": [
+  "The JA page for the brigade is only a disambiguation page. Brigade detail comes from Ness [[bk:ness-1:203]] and the JA Okinawa article [[ja:沖縄戦]]; the other stories follow the 32nd Army as a whole.",
+  "Ness gives the raising (June 1944, Kyushu) and the name '2nd Infantry Unit'; EN calls it the 2nd Independent Mixed Regiment. Arrival in July 1944 is not in any source here; Ness says only that it was dispatched at once.",
+  "No commander is named in the cache.",
+  "Rottman lists the formation as the 44th Independent Mixed Brigade with a regiment-sized '2nd Infantry Unit' and a '15th Independent Mixed Regiment' [[bk:rottman-usmc:374]]; EN calls the unit the 2nd Independent Mixed Regiment. The two may be the same formation under different names, or the 15th IMR may be a separate regiment; not resolved.",
+  "Hayashi says that after the 9th Division was sent to Formosa the 32nd Army was left with the 24th and 62nd Divisions and the 44th Independent Mixed Brigade [[bk:hayashi-kogun:140]], which supports this page's description of the brigade as a main formation."
+ ],
+ "weak": [
+  [
+   "1945-05-27",
+   "1945-06",
+   "After the Sugar Loaf fighting and the fall back to the south, 32nd Army had only about 11,000 real infantry among 30,000 men on 5 June, and the brigade's main body was destroyed at Yaese on 13 June [[ja:沖縄戦]]."
+  ]
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "id": "d26",
+ "name": "26th Division",
+ "ja": "第26師団",
+ "callsign": "泉 Izumi (Spring)",
+ "kind": "division",
+ "cohort": "new39",
+ "home": "Nagoya district",
+ "raised": "1937-09-30",
+ "ended": "1945-08",
+ "fate": "destroyed",
+ "fateNote": "Annihilated on Leyte, December 1944; a few survivors held out in the hills.",
+ "tag": "Inner Mongolia's garrison, annihilated on Leyte",
+ "stays": [
+  {
+   "from": "1937-09-30",
+   "th": "NCH",
+   "army": "nca",
+   "place": "Datong",
+   "note": "Formed in the field from the 11th Independent Mixed Brigade at Datong. The Kwantung Army's Chahar Expeditionary Force (three mixed brigades under Tojo) and the 5th Division had taken Datong on 13 September [[bk:peattie-battle:164]]. Chinese accounts say the brigade was converted into the 26th Division in the autumn of 1937, as a trial three-regiment division, and that its commander Ushiroku Jun reached Datong on 20 October to take command of the Suiyuan push, with the 1st and 2nd Independent Mixed Brigades and nine Inner Mongolian divisions under him [[bk:guo-zhengmian:p0271;bk:guo-zhengmian:p0455]]."
+  },
+  {
+   "from": "1937-10-14",
+   "th": "NCH",
+   "army": "nca",
+   "place": "Suiyuan",
+   "note": "Joined the advance to Suiyuan (Hohhot) and Baotou. By the end of the autumn campaign Chahar, Suiyuan and northern Shanxi were in Kwantung Army hands and puppet regimes were set up [[bk:peattie-battle:167]]."
+  },
+  {
+   "from": "1938-01-04",
+   "th": "NCH",
+   "army": "mongolia",
+   "place": "Datong and Baotou",
+   "note": "Main formation of the Mongolia Garrison Force, which became an army in July 1938. Fought the Wuyuan battles of early 1940. On 28 January 1940 it advanced west along both banks of the Yellow River with the cavalry group, enveloped Wuyuan and took it on 3 February, then took Linhe, before the Chinese 35th Army slipped away into the Ordos and Ningxia [[bk:guo-zhengmian:p0930]]. In 1942 the 26th Infantry Group commander Oe Kunio led a composite brigade (Oe or 'Kono' Brigade: the 13th Independent Infantry, 226th Infantry, 26th Transport and others, drawn from the 26th and 37th Divisions) to Zhejiang for the Zhejiang–Jiangxi campaign, where it fought under 13th Army [[bk:guo-zhengmian:p1096;bk:guo-zhengmian:p1113;bk:hsu-chang:379;bk:hsu-chang:381]]."
+  },
+  {
+   "from": "1944-08",
+   "th": "PHI",
+   "army": "aa14",
+   "place": "Manila, Luzon",
+   "note": "Lost heavily when convoy Hi-71 was attacked on the way.",
+   "dep": "1944-07"
+  },
+  {
+   "from": "1944-11-09",
+   "th": "PHI",
+   "army": "a35",
+   "place": "Ormoc → Albuera, Leyte",
+   "note": "Landed at Ormoc with little equipment. Its 11th Independent Infantry Regiment stayed on Luzon and fought at Balete Pass. EN dates the landing to 9 November; Ness has the division arriving on 10 November [[bk:ness-1:58]]. Other readings of the landing: Hayashi has the division's main elements arriving on 7 November and says it had lost most of its heavy weapons at sea, leaving it very weak in firepower [[bk:hayashi-kogun:126]]; Rottman has it arriving in mid-November from Luzon [[bk:rottman-usmc:348]]."
+  },
+  {
+   "from": "1944-12-10",
+   "th": "PHI",
+   "army": "a35",
+   "place": "Western Leyte",
+   "note": "After the American landing at Ormoc the division fell back to the western hills near Kangipot and fought on in small groups [[ja:第26師団 (日本軍)]]."
+  }
+ ],
+ "regiments": [
+  "11th Independent Infantry (Tsu)",
+  "12th Independent Infantry (Gifu)",
+  "13th Independent Infantry (Shizuoka)"
+ ],
+ "regimentNote": "The regiments kept the 'independent' numbering of the mixed brigade from which they came.",
+ "commanders": [
+  {
+   "name": "Ushiroku Jun",
+   "ja": "後宮淳",
+   "from": "1937-10-05"
+  },
+  {
+   "name": "Kuroda Shigenori",
+   "ja": "黒田重徳",
+   "from": "1939-08-01"
+  },
+  {
+   "name": "Yano Otosaburō",
+   "ja": "矢野音三郎",
+   "from": "1941-06-30"
+  },
+  {
+   "name": "Shibayama Kaneshirō",
+   "ja": "柴山兼四郎",
+   "from": "1942-04-01"
+  },
+  {
+   "name": "Saeki Bunrō",
+   "ja": "佐伯文郎",
+   "from": "1943-04-08"
+  },
+  {
+   "name": "Yamagata Tsuyuo",
+   "ja": "山県栗花生",
+   "from": "1944-07-18"
+  },
+  {
+   "name": "Kurisu Takeo",
+   "ja": "栗栖猛夫",
+   "from": "1945-02-07"
+  }
+ ],
+ "strengthNote": "EN puts losses at sea on the way to Manila at about 7,000 killed; JA says only 'heavy losses' [[en:26th Division (Imperial Japanese Army); ja:第26師団 (日本軍)]]. JA's Leyte table gives 13,778 taking part on Leyte and 13,158 dead [[ja:レイテ島の戦い]]. Hayashi says the division arrived on Leyte having lost most of its heavy weapons on the voyage [[bk:hayashi-kogun:126]].",
+ "summary": "Built in September 1937 from a mixed brigade, the 26th was Japan's first three-regiment division. It garrisoned the edge of Inner Mongolia for nearly seven years. Sent to the Philippines in 1944, it lost thousands of men at sea, landed on Leyte without most of its supplies and was wiped out there.",
+ "story": [
+  {
+   "date": "1937-09-30",
+   "title": "First triangular division",
+   "text": "The 11th Independent Mixed Brigade was converted into a three-regiment division, a pattern the whole army later followed. It was also the first to have a motorised reconnaissance unit."
+  },
+  {
+   "date": "1937-10",
+   "title": "Suiyuan and Baotou",
+   "text": "The new division took part in the push west along the railway into Suiyuan."
+  },
+  {
+   "date": "1938-01-04",
+   "title": "Mongolia Garrison Force",
+   "text": "It became the main unit of the command created to hold the Inner Mongolian borderlands, with Datong as its base."
+  },
+  {
+   "date": "1940-01-28",
+   "title": "Relief of Baotou and drive to Wuyuan",
+   "text": "After Chinese troops besieged Baotou in the winter offensive, the division broke through, overran Wuyuan and pressed on to Linhe."
+  },
+  {
+   "date": "1940-03-31",
+   "title": "Back to Baotou",
+   "text": "A Chinese counter-attack from 16 March retook Wuyuan, and the division withdrew to Baotou. Japanese forces used poison gas in the Wuyuan fighting."
+  },
+  {
+   "date": "1944-08",
+   "title": "Convoy Hi-71",
+   "text": "Submarines attacked the convoy taking the division to Manila and several thousand men were lost."
+  },
+  {
+   "date": "1944-11-09",
+   "title": "Landing at Ormoc",
+   "text": "The troops got ashore on Leyte, but air attacks drove the transports off before they were unloaded, and the follow-up ships were sunk."
+  },
+  {
+   "date": "1944-11-23",
+   "title": "Shoestring Ridge",
+   "text": "Part of the division (the Saito Detachment) attacked the US 32nd Infantry along the Palanas River near Damulaan and Burauen. The Americans fell back briefly, then recovered with reinforcements [[ja:レイテ島の戦い; en:Battle of Leyte]]."
+  },
+  {
+   "date": "1944-12-05",
+   "title": "Palanas River line",
+   "text": "The Japanese pulled back to a line between the Palanas and Tabgas rivers near Albuera, where they held for a few more days."
+  },
+  {
+   "date": "1944-12-06",
+   "title": "Airfield attack",
+   "text": "One battalion crossed the mountains to join the 16th Division's remnants in the attack on the Burauen airfields. It was beaten by 9 December."
+  },
+  {
+   "date": "1944-12-23",
+   "title": "Division destroyed",
+   "text": "American troops met across the mountain spine of the island, finishing the 26th as a formation. General Yamagata was killed in February 1945 and his acting successor in July."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:26th Division (Imperial Japanese Army)",
+  "ja:第26師団 (日本軍)",
+  "ja:独立混成第11旅団",
+  "ja:駐蒙軍",
+  "ja:第35軍 (日本軍)",
+  "en:Battle of Leyte",
+  "en:Battle of Ormoc Bay",
+  "en:1939–1940 Winter Offensive",
+  "ja:レイテ島の戦い",
+  "bk:peattie-battle:164",
+  "bk:peattie-battle:166",
+  "bk:peattie-battle:167",
+  "bk:hayashi-kogun:126",
+  "bk:rottman-usmc:348",
+  "bk:dunnigan-encyc:329",
+  "bk:guo-zhengmian:p0271",
+  "bk:guo-zhengmian:p0455",
+  "bk:guo-zhengmian:p0930",
+  "bk:guo-zhengmian:p1096",
+  "bk:guo-zhengmian:p1113",
+  "bk:hsu-chang:379",
+  "bk:hsu-chang:381"
+ ],
+ "uncertain": [
+  "Higher command between 30 September 1937 and 4 January 1938 is not stated; North China Area Army is inferred from location.",
+  "EN describes it as a garrison for Manchukuo until July 1938; JA says it was formed for Datong and joined the Mongolia garrison force in January 1938. JA followed.",
+  "EN mentions fighting at 'Xinyang' on 22 December 1939. That does not fit a division based at Datong and is left out.",
+  "JA dates the Philippines transfer July 1944. Arrival at Manila in August is general knowledge about convoy Hi-71, not in the sources used.",
+  "Cohort: raised September 1937, but classed new39 as a permanent triangular division.",
+  "Ormoc landing: EN gives 9 November 1944 [[en:26th Division (Imperial Japanese Army)]]; Ness says the division arrived from Luzon on 10 November [[bk:ness-1:58]].",
+  "Early assignment: JA has the division formed for Datong and with the Mongolia garrison force from January 1938 [[ja:第26師団 (日本軍)]]. EN has it attached to the forming Mongolia Garrison Army on 4 July 1938 [[en:26th Division (Imperial Japanese Army)]]. Ness's mid-1938 table appears to list the 26th among divisions in the Kwantung Army group [[bk:ness-1:33]], which neither page supports. JA is followed, so the 4 January 1938 date is JA's.",
+  "The Leyte force is shown as a remnant from 10 December 1944. The 11th Independent Infantry Regiment fought at Balete Pass on Luzon and is not drawn separately [[ja:第26師団 (日本軍)]].",
+  "The 14 October date for the move to Suiyuan is approximate (the capture of Suiyuan and Baotou in mid-October 1937 is general knowledge; the cached JA page only says the division joined the Suiyuan-Baotou operation after forming [[ja:第26師団 (日本軍)]]).",
+  "Shoestring Ridge: EN's division page dates the attack 28 November; EN's Battle of Leyte and JA's Leyte article give the night of 23 November, which is used [[en:26th Division (Imperial Japanese Army); en:Battle of Leyte; ja:レイテ島の戦い]].",
+  "Peattie names the Chahar Expeditionary Force's mixed brigades as the 1st Independent Mixed Brigade (armoured) and a 15th Brigade at Datong [[bk:peattie-battle:164]]; [[bk:peattie-battle:166]]. It does not mention the 11th Independent Mixed Brigade or the Wuyuan fighting of 1940, so neither is confirmed by the new books.",
+  "Arrival on Leyte: Hayashi gives 7 November for the main elements [[bk:hayashi-kogun:126]]; EN gives 9 November [[en:26th Division (Imperial Japanese Army)]]; Ness gives 10 November [[bk:ness-1:58]]; Rottman says 'mid-Nov', arriving from Luzon [[bk:rottman-usmc:348]]. Four sources, three dates; 9 November stays in the data and none is confirmed.",
+  "Dunnigan has the division in northern China from the start of the war and 'destroyed on Leyte' later in 1944 [[bk:dunnigan-encyc:329]]; the first matches the Datong/Mongolia stays and the second the Leyte stays here.",
+  "Hsu names a 'Konoe' composite brigade 'subordinated to the 26th Division' and a 'Kono' composite brigade subordinated to the 40th at Hangzhou in May 1942 [[bk:hsu-chang:379;bk:hsu-chang:381]]; Guo says the 'Xiaojiang' brigade (Oe Kunio) was formed from the 26th and 37th Divisions' troops, headed by the 26th Infantry Group commander [[bk:guo-zhengmian:p1113]]. They read as one force; Konoe and Kono are probably two romanisations of Oe/Kono (小江). The names are reconciled here as the Oe Brigade; the brigade is a detachment and is not given a separate stay. The Chinese official history dates the arrival of Ushiroku Jun at Datong to 20 October 1937, while our commander list has him from 5 October [[bk:guo-zhengmian:p0455]]."
+ ],
+ "weak": [
+  [
+   "1944-12-10",
+   "1945-08",
+   "Landed with most of its equipment and 80% of its supplies lost; the Burauen attack was abandoned after the 7 December Ormoc landing; destroyed, remnants at Kangipot [[ja:レイテ島の戦い; ja:第26師団 (日本軍); bk:ness-1:59]]"
+  ]
+ ]
+}

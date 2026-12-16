@@ -1,0 +1,136 @@
+{
+ "id": "taiwan",
+ "name": "Taiwan Army",
+ "ja": "台湾軍",
+ "callsign": null,
+ "level": "army",
+ "theatre": "FOR",
+ "hq": "Taipei (Taihoku)",
+ "periods": [
+  {
+   "from": "1937-01",
+   "to": "1945-02-01"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1937-01",
+   "army": "ihq"
+  },
+  {
+   "from": "1944-09-22",
+   "army": "aa10"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Hata Shunroku",
+   "ja": "畑俊六",
+   "from": "1936-08-01"
+  },
+  {
+   "name": "Furusho Motoo",
+   "ja": "古荘幹郎",
+   "from": "1937-08-02"
+  },
+  {
+   "name": "Kodama Tomoo",
+   "ja": "児玉友雄",
+   "from": "1938-09-08"
+  },
+  {
+   "name": "Ushijima Sanetsune",
+   "ja": "牛島実常",
+   "from": "1939-12-01"
+  },
+  {
+   "name": "Honma Masaharu",
+   "ja": "本間雅晴",
+   "from": "1940-12-02"
+  },
+  {
+   "name": "Ando Rikichi",
+   "ja": "安藤利吉",
+   "from": "1941-11-06"
+  }
+ ],
+ "tag": "Colonial garrison that sent its infantry to China and Java",
+ "summary": "The standing garrison of Japan's colony on Formosa, responsible to the emperor rather than to another army. Before the war it held only two infantry regiments, coast artillery and some air units. Those regiments went to Shanghai in September 1937, fought across central and south China and became the core of the 48th Division. In 1944 the island was reinforced against invasion, and the command was absorbed into the 10th Area Army.",
+ "story": [
+  {
+   "date": "1937-09-07",
+   "title": "Formosan troops sent to Shanghai",
+   "text": "The garrison infantry forms the Shigeto Detachment and joins the Shanghai Expeditionary Army. It takes part in the Shanghai and Nanjing campaigns; the English article places Taiwan Army troops among those involved in the Nanjing massacre."
+  },
+  {
+   "date": "1940-11-30",
+   "title": "Basis for the 48th Division",
+   "text": "The garrison infantry, known since November 1938 as the Taiwan Mixed Brigade, is combined with the 47th Infantry from the 6th Division as the 48th Division. Taiwan is its home district."
+  },
+  {
+   "date": "1941-08-12",
+   "title": "48th Division returns",
+   "text": "The division leaves the 23rd Army and comes back to Taiwan to prepare for amphibious operations. In November it goes to the 14th Army for the Philippines."
+  },
+  {
+   "date": "1944-03-22",
+   "title": "Garrison reinforced",
+   "text": "After the American raid on Truk in February 1944, IGHQ turned its attention to Formosa and Okinawa; on 22 March it gave the 32nd Army to Okinawa and reinforced the Formosa Army [[bk:hayashi-kogun:113]]."
+  },
+  {
+   "date": "1944-05-03",
+   "title": "Island garrison rebuilt",
+   "text": "The 50th Division is formed from the 48th Division depot. An air division follows in June and the 66th Division in July."
+  },
+  {
+   "date": "1944-09-22",
+   "title": "Placed under the 10th Area Army",
+   "text": "Ando takes command of the new area army while keeping his Taiwan post. The Taiwan Army becomes the Taiwan Army District on 1 February 1945. Kogun's war diary adds that the army commander became governor-general of Formosa on 30 December 1944 [[bk:hayashi-kogun:189]], and that the Formosa Army District with the 10th Area Army was ordered on 22 January 1945 [[bk:hayashi-kogun:155]]."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1937-01",
+   "title": "Peacetime garrison (1935 establishment)",
+   "items": [
+    "Taiwan Garrison: 1st and 2nd Taiwan Infantry Regiments",
+    "8th Anti-Aircraft Regiment",
+    "Keelung Fortress",
+    "Penghu (Pescadores) Fortress",
+    "8th Air Regiment"
+   ]
+  },
+  {
+   "date": "1944-07",
+   "title": "Reinforced garrison",
+   "items": [
+    "50th Division",
+    "66th Division",
+    "8th Air Division"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:台湾軍 (日本軍)",
+  "en:Taiwan Army of Japan",
+  "ja:第48師団 (日本軍)",
+  "ja:第50師団 (日本軍)",
+  "bk:hayashi-kogun:113",
+  "bk:hayashi-kogun:155",
+  "bk:hayashi-kogun:189",
+  "bk:hayashi-kogun:221",
+  "bk:hayashi-kogun:224",
+  "bk:dunnigan-encyc:59"
+ ],
+ "uncertain": [
+  "The English commander list gives Tsutsumi Mikio from August 1937 and Ushijima Mitsuru from December 1939; the Japanese page gives Furusho Motoo and Ushijima Sanetsune, used here.",
+  "English says the Taiwan Army itself was put under the Shanghai Expeditionary Army in 1937; Japanese says only its garrison infantry was.",
+  "The Japanese page on the 48th Division gives both 22 October and 30 November 1940 for its formation.",
+  "\"ihq\" stands for direct subordination to the emperor before Imperial General Headquarters was set up in November 1937.",
+  "Higher command after 22 September 1944 is inferred from the shared commander and the English article.",
+  "Romanised given names of Kodama and Ushijima are my readings.",
+  "Commanders from Kogun's digests: Honma Masaharu commanded the Formosa Army from December 1940 and went to the 14th Army in November 1941 [[bk:hayashi-kogun:224]], Ando from November 1941 [[bk:hayashi-kogun:221]]; both agree with the list. Dunnigan says Ando led the South China Area Army from early 1940 [[bk:dunnigan-encyc:59]].",
+  "The Taiwan Army District date: 1 February 1945 here, but Kogun says the order creating the Formosa Army District was issued on 22 January 1945 [[bk:hayashi-kogun:155]]. Possibly order against effective date."
+ ]
+}

@@ -1,0 +1,1152 @@
+{
+ "id": "wuhan",
+ "group": "china",
+ "title": "Wuhan",
+ "ja": "武漢作戦",
+ "from": "1938-06-12",
+ "to": "1938-11-11",
+ "place": "Middle Yangtze: Anhui, Jiangxi, Hubei and Henan, China",
+ "events": [
+  "wuhan",
+  "wanjialing",
+  "canton"
+ ],
+ "lead": "After Xuzhou the Japanese high command decided to take Wuhan, the Chinese wartime capital, and Guangzhou together, hoping to force Chiang Kai-shek to settle. The 11th Army went up both banks of the Yangtze and the 2nd Army crossed the Dabie Mountains from the north. It was the largest Japanese operation in China so far, with 300,000 or more men. Wuhan fell on 26 and 27 October, but the Chinese army withdrew intact and the government moved to Chongqing. Japanese casualties were high, including the nearly destroyed 106th Division at Wanjialing, and the war did not end.",
+ "why": [
+  "Imperial General Headquarters had meant to rest the army until 1939. Chiang Kai-shek's refusal to give in after Nanjing and Xuzhou changed that. In mid-June 1938 an imperial conference decided to attack both Wuhan and Guangzhou [[ja:徐州会戦]]. The aim was to strike at the center of Chinese resistance and at the southern ports through which supplies came in, and so find a way to end the war [[ja:武漢作戦]]. The cost was large. Japan passed the National General Mobilization Law on 5 May to pay for it [[ja:武漢作戦,en:Battle of Wuhan]].",
+  "Wuhan was the second-largest city in China, with a population of 1.5 million. It lay at the meeting of the Yangtze and Han rivers and on the main railway from north to south. After Nanjing fell, most of the Nationalist government agencies and army headquarters were there [[en:Battle of Wuhan]]. The Chinese plan was to hold a line in the Dabie Mountains, along the Yangtze and at Poyang Lake with more than a million men, The Japanese expected the resistance to end within a month or two after Wuhan fell [[en:Battle of Wuhan]]."
+ ],
+ "facts": [
+  {
+   "label": "Japanese strength",
+   "value": "More than 300,000 (Japanese article); about 350,000 in the 2nd and 11th Armies, with 120 navy ships and over 500 aircraft (English article)",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "label": "Chinese strength",
+   "value": "More than one million men, about 120 divisions",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "label": "Landing at Madang",
+   "value": "24 June 1938, the first big fight on the south bank",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "label": "Wanjialing",
+   "value": "101st and 106th Divisions: badly cut up; losses are disputed, from over 3,000 dead in the 106th (Chinese atlas) to about 30,000 casualties of 47,000 (English article)",
+   "src": [
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "label": "Fall of Wuhan",
+   "value": "Hankou entered 26 October; Wuchang and Hanyang by 27 October",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "label": "Chinese reported losses",
+   "value": "254,628 killed or wounded in the first report; 400,000 to 500,000 killed, wounded or missing by postwar estimates",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "label": "Chinese gassed",
+   "value": "As many as 13,410, of whom 4,342 died (English article)",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "label": "Guangzhou",
+   "value": "Fell on 21 October, closing the main supply route from Hong Kong",
+   "src": [
+    "en:Battle of Wuhan",
+    "bk:ness-1:34"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "wuhan",
+   "title": "The Yangtze from Anqing to Wuhan",
+   "labels": [
+    {
+     "n": "Wuhan (Hankou, Wuchang, Hanyang)",
+     "at": [
+      114.3,
+      30.58
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Anqing",
+     "at": [
+      117.05,
+      30.5
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Madang",
+     "at": [
+      116.65,
+      29.93
+     ],
+     "k": "point",
+     "side": "b"
+    },
+    {
+     "n": "Hukou",
+     "at": [
+      116.2,
+      29.75
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Jiujiang",
+     "at": [
+      116.0,
+      29.68
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Ruichang",
+     "at": [
+      115.65,
+      29.68
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Tianjiazhen",
+     "at": [
+      115.57,
+      29.9
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Huangmei",
+     "at": [
+      115.94,
+      30.08
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "De'an",
+     "at": [
+      115.76,
+      29.33
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Wanjialing",
+     "at": [
+      115.62,
+      29.28
+     ],
+     "k": "hill",
+     "side": "l"
+    },
+    {
+     "n": "Lushan",
+     "at": [
+      115.98,
+      29.55
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Nanchang",
+     "at": [
+      115.9,
+      28.68
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Poyang Lake",
+     "at": [
+      116.3,
+      29.15
+     ],
+     "k": "sea"
+    },
+    {
+     "n": "Dabie Mountains",
+     "at": [
+      115.6,
+      31.3
+     ],
+     "k": "hill",
+     "side": "b"
+    },
+    {
+     "n": "Liuan",
+     "at": [
+      116.5,
+      31.74
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Shangcheng",
+     "at": [
+      115.4,
+      31.8
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Macheng",
+     "at": [
+      115.03,
+      31.18
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Xinyang (just north of the map)",
+     "at": [
+      114.07,
+      31.98
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Tongcheng",
+     "at": [
+      113.8,
+      29.25
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Yueyang",
+     "at": [
+      113.1,
+      29.37
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Guangzhou (700 km south, off the map)",
+     "at": [
+      112.2,
+      28.62
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Yangtze",
+     "at": [
+      114.9,
+      30.15
+     ],
+     "k": "sea"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       118.2,
+       30.9
+      ],
+      [
+       117.05,
+       30.5
+      ]
+     ],
+     "label": "Anqing landing, 15 June"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       117.05,
+       30.5
+      ],
+      [
+       116.65,
+       29.93
+      ]
+     ],
+     "label": "Madang landing, 24 June"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       116.65,
+       29.93
+      ],
+      [
+       116.2,
+       29.75
+      ],
+      [
+       116.0,
+       29.68
+      ]
+     ],
+     "label": "Hukou and Jiujiang"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       117.05,
+       30.5
+      ],
+      [
+       116.3,
+       30.43
+      ],
+      [
+       116.1,
+       30.15
+      ],
+      [
+       115.94,
+       30.08
+      ],
+      [
+       115.57,
+       29.9
+      ]
+     ],
+     "label": "6th Division along the north bank"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       116.0,
+       29.68
+      ],
+      [
+       115.65,
+       29.68
+      ],
+      [
+       115.2,
+       29.8
+      ],
+      [
+       114.7,
+       30.1
+      ],
+      [
+       114.35,
+       30.5
+      ]
+     ],
+     "label": "9th Division along the south bank"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       116.0,
+       29.68
+      ],
+      [
+       115.9,
+       29.5
+      ],
+      [
+       115.76,
+       29.33
+      ]
+     ],
+     "label": "106th Division, Jiujiang toward De'an"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       116.04,
+       29.45
+      ],
+      [
+       115.76,
+       29.33
+      ]
+     ],
+     "label": "101st Division from Xingzi"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       115.35,
+       29.3
+      ],
+      [
+       115.65,
+       29.28
+      ]
+     ],
+     "label": "Chinese counterattack, 7 October"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       116.33,
+       31.4
+      ],
+      [
+       115.4,
+       31.8
+      ],
+      [
+       115.03,
+       31.18
+      ]
+     ],
+     "label": "13th and 16th Divisions through the mountains"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       116.5,
+       31.74
+      ],
+      [
+       115.65,
+       31.98
+      ],
+      [
+       114.07,
+       31.98
+      ]
+     ],
+     "label": "10th and 3rd Divisions to Xinyang, 12 Oct"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       114.07,
+       31.98
+      ],
+      [
+       114.2,
+       31.2
+      ],
+      [
+       114.3,
+       30.58
+      ]
+     ],
+     "label": "Down the Peking-Hankow railway"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       115.57,
+       29.9
+      ],
+      [
+       114.9,
+       30.2
+      ],
+      [
+       114.3,
+       30.58
+      ]
+     ],
+     "label": "6th Division into Hankou, 26 Oct"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "move",
+     "pts": [
+      [
+       114.3,
+       30.58
+      ],
+      [
+       113.5,
+       30.2
+      ],
+      [
+       112.5,
+       29.8
+      ]
+     ],
+     "label": "Chinese withdrawal"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       114.3,
+       30.5
+      ],
+      [
+       114.1,
+       29.85
+      ],
+      [
+       113.8,
+       29.25
+      ]
+     ],
+     "label": "27th Division to Tongcheng, 9 Nov"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       114.0,
+       29.9
+      ],
+      [
+       113.1,
+       29.37
+      ]
+     ],
+     "label": "9th Division to Yueyang, 11 Nov"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1938-06-12",
+   "to": "1938-06-23",
+   "title": "Orders and the Anqing landing",
+   "at": [
+    117.05,
+    30.5
+   ],
+   "units": [],
+   "text": "After Xuzhou the Japanese planned to take Wuhan with the force that had been used in central China. Imperial General Headquarters ordered preparations on 18 June, and the 11th Army was formed under Okamura Yasuji by an order of 4 July, with the 2nd Army moved from north China. General Hata Shunroku had about 350,000 men in the two armies. The 11th Army was to go up both banks of the Yangtze. The 2nd Army was to go west along the Huai River, but the Yellow River flood closed that route and sent it into the Dabie Mountains. On 15 June Japanese troops landed at Anqing and took its airfield, and from it aircraft struck Jiujiang. The Chinese atlas map dates the fall of Anqing to 12 June and Tongcheng to 13 June, and shows a Hata Detachment landing with the 6th Division on the Anqing front. Hsu and Chang say the Japanese landed 2,000 men below Anqing on the night of 11 June and the Chinese 27th Army Group (20th Corps) withdrew toward Qianshan on the night of 12 June. The Chinese plan of mid-June put the main force around Wuhan, with Chen Cheng commanding the garrison and the 9th War Area set up in early July [[bk:hsu-chang:236]] [[bk:hsu-chang:240]] [[bk:hsu-chang:241]].",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan",
+    "ja:第11軍 (日本軍)",
+    "bk:zh-atlas:81",
+    "bk:hsu-chang:236",
+    "bk:hsu-chang:240",
+    "bk:hsu-chang:241"
+   ]
+  },
+  {
+   "from": "1938-06-24",
+   "to": "1938-07-26",
+   "title": "Madang, Hukou and Jiujiang",
+   "at": [
+    116.4,
+    29.8
+   ],
+   "units": [
+    "d106"
+   ],
+   "text": "On 24 June the Japanese landed by surprise at Madang, the river fort at Madang, while the 11th Army pressed along the south bank. The Chinese repelled four assaults, but ship gunfire and poison gas hurt them, and many officers were away at a ceremony. Clearing the mines and booms from the channel took almost three weeks and cost five minesweepers, two warships and a landing craft. At Hukou the Chinese held for five days, with gas used again. Most of about 1,300 missing auxiliary soldiers of the Chinese 26th Division drowned in Poyang Lake. The 106th Division then took Jiujiang on 26 July after five days of fighting. The English article says as many as 90,000 civilians were killed around Jiujiang. The Chinese history dates the fall of Madang Fortress to 26 June, says the fortress commander Wang Xidao was missing and the 167th Division commander Xue Weiying was executed, and gives 5 July for Hukou. It says the 26th Army Group counterattacked at Taihu from 26 to 29 June [[bk:hsu-chang:241]]. The Chinese 1st Army Corps (8th, 64th and 70th Corps) met the Jiujiang landing on 23 to 26 July and fell back to Nanchang-pu and Shaho [[bk:hsu-chang:242]].",
+   "src": [
+    "en:Battle of Wuhan",
+    "bk:hsu-chang:241",
+    "bk:hsu-chang:242"
+   ]
+  },
+  {
+   "from": "1938-07-24",
+   "to": "1938-09-29",
+   "title": "North of the river: Huangmei, Guangji and Tianjiazhen",
+   "at": [
+    115.57,
+    29.9
+   ],
+   "units": [
+    "d6"
+   ],
+   "text": "The 6th Division broke the line of the Chinese 31st and 68th Armies on 24 July and took Taihu, Susong and Huangmei by 3 August. The Chinese retook Taihu on 27 August and Susong on 28 August, and the Japanese were helped by reinforcements on 30 August. Guangji fell on 6 September, was retaken by the Chinese on 8 September, and Wuxue was lost the same day. The river fortress of Tianjiazhen had been built up since the end of 1937 at a point where the Yangtze is only 600 meters wide. It held for over a month, one of the bloodiest fights of the campaign, and fell on 29 September. The Japanese used large amounts of poison gas there. Supply lines were poor and guerrillas attacked them. Hsu and Chang name the Chinese side: the 4th Army Corps of the 5th War Area, with the 68th and 31st Corps at Huangmei and Taihu, the 21st and 27th Army Groups on the flanks, and the 26th, 48th and 86th Corps near Tianjiazhen. They date the fall of Guangji to 9 September, Wuxue to 16 September and Tianjiazhen to 29 September, and give the Japanese 20 days of fighting at Tianjiazhen with the 57th Division as the main defender [[bk:hsu-chang:243]] [[bk:hsu-chang:244]].",
+   "src": [
+    "en:Battle of Wuhan",
+    "ja:武漢作戦",
+    "bk:hsu-chang:243",
+    "bk:hsu-chang:244"
+   ]
+  },
+  {
+   "from": "1938-08-10",
+   "to": "1938-10-22",
+   "title": "The south bank: Ruichang and Ruoxi",
+   "at": [
+    115.5,
+    29.7
+   ],
+   "units": [
+    "d9",
+    "d27"
+   ],
+   "text": "A Japanese detachment landed northeast of Ruichang on 10 August and attacked the town. A Chinese army group, reinforced by a second, stopped it until the 9th Division joined in. Ruichang fell on 24 August. The 9th Division and the detachment kept going along the river. At the same time the 27th Division attacked Ruoxi, where Chinese army groups held it for more than a month. Ruoxi fell on 5 October. The Japanese then turned northeast, took Xintanpu on 18 October and moved toward Dazhi, which was lost on 22 October, so that the 9th Division was approaching Wuchang. The Chinese 2nd Army Corps under Zhang Fakui held the south bank from 22 August for two months, at Wushijie and Matouzhen [[bk:hsu-chang:243]] [[bk:hsu-chang:244]].",
+   "src": [
+    "en:Battle of Wuhan",
+    "bk:hsu-chang:243",
+    "bk:hsu-chang:244"
+   ]
+  },
+  {
+   "from": "1938-08-20",
+   "to": "1938-10-13",
+   "title": "Wanjialing",
+   "at": [
+    115.62,
+    29.28
+   ],
+   "units": [
+    "d106",
+    "d101",
+    "d27",
+    "d9"
+   ],
+   "text": "Okamura ordered the 106th Division under Matsuura Junrokuro to go around the mountains and reach the rear of De'an. On 20 August the 101st Division crossed Poyang Lake to join, but both were stopped. In September the 9th and 27th Divisions were sent to relieve them and also halted. On 24 September four regiments of the 106th went into the Wanjialing hills. Xue Yue's 4th, 66th and 74th Armies closed around them. The 27th Division's attempt to relieve them was ambushed at Baisui. On 7 October the Chinese made a final assault, and fighting ended on 10 October. Hundreds of officers were flown in as replacements. At Xingzi in August, gas did not break the Chinese line. The Chinese atlas says the Chinese 1st Army Group of the 9th War Zone killed more than 3,000 men of the 106th Division at Wanjialing in October. Hsu and Chang say the Chinese 1st Army Corps of the 9th War Area fought the 101st and 106th Divisions for more than 80 days from 20 August. They say the 4th, 66th and 74th Corps destroyed four Japanese regiments at Wanjialing from 6 to 10 October and inflicted casualties on half of the 101st Division. The English article gives the casualties as those of both divisions [[bk:hsu-chang:243]].",
+   "src": [
+    "en:Battle of Wanjialing",
+    "en:Battle of Wuhan",
+    "bk:zh-atlas:82",
+    "bk:hsu-chang:243"
+   ]
+  },
+  {
+   "from": "1938-08-28",
+   "to": "1938-10-12",
+   "title": "The 2nd Army over the Dabie Mountains",
+   "at": [
+    115.0,
+    31.5
+   ],
+   "units": [
+    "d3",
+    "d10",
+    "d13",
+    "d16"
+   ],
+   "text": "The 2nd Army under Prince Higashikuni began in late August from Hefei with two routes. On the south route the 13th Division took Huoshan and was held until the 16th Division came up. Shangcheng fell on 16 September and Macheng on 24 October. On the north route the 10th Division took Liuan on 28 August, Gushi on 6 September and Luoshan in Henan on 21 September, which the English article spells Lushan. Then it was driven back east of Xinyang and the 3rd Division was brought in to help. Xinyang fell on 12 October. The Japanese article says the 13th and 16th Divisions met strong positions, had little food, and had many malaria cases, and that the 13th Division's losses were especially heavy. The Chinese atlas map dates Gushi to 9 September, Shangcheng to 16 September, Huangchuan to 19 September, Luoshan to 21 September and Xinyang to 12 October, and shows the 10th Division turning south after Xinyang through Yingshan (24 October) to Yingcheng (29 October). On the Chinese side the 71st Corps and 2nd Army Group held Fujinshan, Gushi and Shangcheng from 2 September and gave up Shangcheng on 16 September. Huangchuan fell on 19 September, Luoshan on 21 September and Xinyang on 12 October, after the 1st Corps had held Xinyang with counterattacks [[bk:hsu-chang:244]] [[bk:hsu-chang:245]].",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan",
+    "ja:第2軍 (日本軍)",
+    "bk:zh-atlas:81",
+    "bk:hsu-chang:244",
+    "bk:hsu-chang:245"
+   ]
+  },
+  {
+   "from": "1938-10-12",
+   "to": "1938-10-21",
+   "title": "The Guangzhou landing",
+   "at": [
+    112.2,
+    28.62
+   ],
+   "units": [
+    "d5",
+    "d18",
+    "d104"
+   ],
+   "text": "At the same time the 21st Army, made up of the 5th, 18th and 104th Divisions, landed in the south and took Guangzhou. Many Chinese troops had been moved north for the Wuhan fighting, so the advance was easier than expected. Guangzhou fell on 21 October. The loss closed the main route by which foreign aid came to China from Hong Kong and the Kowloon to Guangzhou and Guangzhou to Wuhan railways. That lowered the value of Wuhan to the Chinese, who then gave it up. The operation had been decided in mid-June together with the Wuhan campaign.",
+   "src": [
+    "en:Battle of Wuhan",
+    "bk:ness-1:34",
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "from": "1938-10-22",
+   "to": "1938-10-27",
+   "title": "Hankou falls",
+   "at": [
+    114.3,
+    30.58
+   ],
+   "units": [
+    "d6",
+    "d9",
+    "d27",
+    "d3",
+    "d10",
+    "d13",
+    "d16"
+   ],
+   "text": "The Japanese took Huangpo on 24 October and came close to Hankou. On 25 October Chiang Kai-shek left the city. By the 26th the Chinese army had left, setting fires as it went, and the 6th Division entered. The Japanese finished the occupation on 27 October. The English article says Wuchang and Hankou were taken on 26 October and Hanyang on 27 October. After Xinyang the 2nd Army moved south of the Peking-Hankow railway toward Wuhan. The Japanese failed to destroy the Chinese army, and they did not get the settlement that they had hoped for, because the Nationalist government had moved to Chongqing. Hsu and Chang say the Chinese forces abandoned Wuhan on 25 October and withdrew toward the Xu River and the Xinjiang River, and that they ended the campaign on 12 November on the line from De'an to Yueyang and Xinyang [[bk:hsu-chang:245]].",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan",
+    "bk:hsu-chang:245"
+   ]
+  },
+  {
+   "from": "1938-10-28",
+   "to": "1938-11-11",
+   "title": "The limit of the advance",
+   "at": [
+    113.6,
+    29.5
+   ],
+   "units": [
+    "d27",
+    "d9"
+   ],
+   "text": "Imperial General Headquarters had set Tongcheng and Yueyang as the limit. The 27th Division took Tongcheng on 9 November and the 9th Division took Yueyang on 11 November, and the operation ended. Wuhan and Hubei gave the Japanese new airbases for raids on Chongqing and Chengdu. The English article says the Chinese lost most of their navy and air force in the campaign but the main land force remained largely intact, and that the Japanese were significantly weakened. After November the war became a series of local battles and a long stalemate. The Chinese atlas map dates Tongshan to 6 November, Tongcheng to 11 November and Yueyang to 12 November, and its text says the Japanese occupied Wuhan on 27 October.",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan",
+    "bk:ness-1:34",
+    "bk:zh-atlas:81",
+    "bk:zh-atlas:82"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": null,
+   "name": "Central China Expeditionary Army",
+   "role": "Theater command over the 11th and 2nd Armies for the operation",
+   "strength": "About 350,000 men in the two armies (English); more than 300,000 (Japanese)",
+   "commander": "Gen. Hata Shunroku",
+   "fate": "Took Wuhan 26 to 27 October",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "11th Army",
+   "role": "Both banks of the Yangtze",
+   "strength": "Five and a half divisions",
+   "commander": "Lt. Gen. Okamura Yasuji",
+   "fate": "Went on to later central China operations, from the Han River in 1940 to Changde in 1943",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan",
+    "ja:第11軍 (日本軍)"
+   ]
+  },
+  {
+   "unit": "d6",
+   "name": "6th Division",
+   "role": "North bank; first into Hankou",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Inaba Shiro",
+   "fate": "Hankou, 26 October",
+   "src": [
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "unit": "d9",
+   "name": "9th Division",
+   "role": "South bank; Ruichang; reinforced Wanjialing; took Yueyang",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Yoshizumi Ryosuke",
+   "fate": "Yueyang, 11 November",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "unit": "d27",
+   "name": "27th Division",
+   "role": "South bank; Ruoxi; tried to relieve the 106th; took Tongcheng",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Homma Masaharu",
+   "fate": "Tongcheng, 9 November",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan",
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "unit": "d101",
+   "name": "101st Division",
+   "role": "Crossed Poyang Lake 20 August; Wanjialing",
+   "strength": "With the 106th, over 47,000 at the start",
+   "commander": "Lt. Gen. Ito (given as 伊東政喜)",
+   "fate": "Heavy losses at Wanjialing",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "unit": "d106",
+   "name": "106th Division",
+   "role": "Jiujiang, then the Wanjialing encirclement",
+   "strength": "With the 101st, over 47,000 at the start",
+   "commander": "Lt. Gen. Matsuura Junrokuro",
+   "fate": "Nearly destroyed, 7 to 10 October",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Infantry brigade of the 17th Division",
+   "role": "Attached to the 11th Army",
+   "strength": "One brigade",
+   "commander": "Maj. Gen. Suzuki Harumatsu",
+   "fate": "Not given in the sources used",
+   "src": [
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "2nd Army",
+   "role": "North of the Dabie Mountains",
+   "strength": "Four and a half divisions",
+   "commander": "Lt. Gen. Prince Higashikuni Naruhiko",
+   "fate": "Took Xinyang 12 October",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan",
+    "ja:第2軍 (日本軍)"
+   ]
+  },
+  {
+   "unit": "d3",
+   "name": "3rd Division",
+   "role": "Sent to help at Xinyang; then south toward Hankou",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Fujita Susumu",
+   "fate": "Took Xinyang with the 10th Division",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "unit": "d10",
+   "name": "10th Division",
+   "role": "North route: Liuan, Gushi, Lushan, Xinyang",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Shinozuka Yoshio",
+   "fate": "Took Xinyang with the 3rd Division",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "unit": "d13",
+   "name": "13th Division",
+   "role": "South route through the mountains: Huoshan, Shangcheng",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Ogisu Ritsuhei",
+   "fate": "Heavy losses from fighting and malaria",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "unit": "d16",
+   "name": "16th Division",
+   "role": "Joined the south route",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Fujie Keisuke",
+   "fate": "Joined the 13th Division in the mountains",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Third Fleet river and sea forces",
+   "role": "Ships and landing parties on the Yangtze; air cover",
+   "strength": "120 ships and over 500 army aircraft (English)",
+   "commander": "Oikawa Koshiro",
+   "fate": "Supported the river advance",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "unit": "d5",
+   "name": "21st Army: 5th, 18th and 104th Divisions",
+   "role": "Landing and capture of Guangzhou",
+   "strength": "Three divisions",
+   "commander": "",
+   "fate": "Took Guangzhou 21 October",
+   "src": [
+    "en:Battle of Wuhan",
+    "bk:ness-1:34"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "5th and 9th War Zones",
+   "role": "Defense of Wuhan: Li Zongren and Bai Chongxi north of the Yangtze, Chen Cheng and Xue Yue south of it; Hsu and Chang list the 9th War Area (27 corps, activated in early July under Chen Cheng) with the 1st Army Corps (Xue Yue) and 2nd Army Corps (Zhang Fakui), and the 5th War Area (23 corps, Li Zongren) with the 3rd Army Corps (Sun Lianzhong) and 4th Army Corps (Li Pinxian); Tang Enbo's army group held the Henan-Hubei border",
+   "strength": "More than one million, 120 divisions",
+   "commander": "Chiang Kai-shek in overall command",
+   "fate": "Left Wuhan by 26 October",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan",
+    "bk:hsu-chang:237",
+    "bk:hsu-chang:238",
+    "bk:hsu-chang:242"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "Poison gas",
+   "text": [
+    "The Japanese army used toxic gas at Wuhan on a larger scale than anywhere else in China so far. The English article says that Prince Kan'in Kotohito passed on the emperor's orders to use it 375 times between August and October, according to the historians Yoshimi Yoshiaki and Matsuno Seiya. It also cites a memorandum in which Prince Higashikuni allowed its use on 16 August [[en:Battle of Wuhan]]. The League of Nations had condemned its use in May [[en:Battle of Wuhan]].",
+    "The article names the places. Gas was used at Madang in June, at Hukou, at Ruichang in August, at Wanjialing, at Guangji in September and at Tianjiazhen, where it was the only way to take the position. At Guangji gas caused more than 2,000 Chinese casualties. At the east gate of Guang prefecture city in southeast Henan, which is not the southern port, a Japanese gas unit fired 835 red-gas grenades on 17 September, according to Example 52 in a 1942 army school collection [[en:Battle of Wuhan,en:Battle of Wanjialing]]. The article gives as many as 13,410 Chinese gassed and 4,342 dead during the battle.",
+    "Ness explains how this worked. Gas had been used in China almost from the beginning of the war. Most of it was green or red gas from candles to help a company or battalion attack. The 90 mm trench mortar battalions fired red and yellow gas shells, and were the army's main gas units. The 90 mm Type 95 red shell was the most common chemical round in China [[bk:ness-2:264]] [[bk:ness-2:271]]. The Chinese had little protective equipment and no gas of their own [[en:Battle of Wanjialing,en:Battle of Wuhan]]."
+   ],
+   "src": [
+    "en:Battle of Wuhan",
+    "en:Battle of Wanjialing",
+    "bk:ness-2:264",
+    "bk:ness-2:271"
+   ]
+  },
+  {
+   "title": "Malaria, hunger and the cost",
+   "text": [
+    "In the Dabie Mountains the 13th and 16th Divisions faced strong positions, had little food and had many malaria cases, and the 13th Division suffered worst [[ja:武漢作戦]]. A Japanese war journal seen by a reporter near Jiujiang said that two thirds of each unit was sick in late July [[en:Battle of Wuhan]]. At Tianjiazhen the supply lines were poor and Chinese guerrillas attacked them [[en:Battle of Wuhan]].",
+    "The English article says the Japanese suffered their heaviest losses of the war to that date but gives no total in its infobox. The Chinese first reported 254,628 killed or wounded, and later estimates are 400,000 to 500,000 killed, wounded or missing [[en:Battle of Wuhan]]."
+   ],
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "title": "Wanjialing and the counting of it",
+   "text": [
+    "Wanjialing is known in China as a great victory. Four Japanese divisions went into the fight, the 9th, 27th, 101st and 106th, and four named brigades or detachments were destroyed in the encirclement, as the English article reads. It says only about 1,500 men of the four divisions came out [[en:Battle of Wuhan]]. The article on Wanjialing says the 101st and 106th began with over 47,000 men and lost about 30,000 [[en:Battle of Wanjialing]].",
+    "It adds that Japanese military historians admitted the heavy losses in 2000 and that the numbers on shrine lists grew, and that the army hid the losses during the war to keep up morale [[en:Battle of Wuhan]]."
+   ],
+   "src": [
+    "en:Battle of Wuhan",
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "title": "Civilians and the result",
+   "text": [
+    "The English article says the Chinese had no time to move out the civilians of Jiujiang before they left, and that Japanese troops killed as many as 90,000 around the city in what it calls a small Nanjing massacre. The article does not say who made this estimate [[en:Battle of Wuhan]]. At Hankou the retreating Chinese set fires, and the Japanese entered a city under smoke [[ja:武漢作戦]].",
+    "The Japanese article says the army saw how hard it would be to attack Chongqing, and that the war then bogged down with no way to end it. The English article calls Wuhan the largest, longest and bloodiest battle of the war. After it the Japanese used Wuhan as a base for air raids on Chongqing, and the war entered a stalemate with fewer set-piece battles [[en:Battle of Wuhan,ja:武漢作戦]]."
+   ],
+   "src": [
+    "en:Battle of Wuhan",
+    "ja:武漢作戦"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Hata Shunroku",
+   "ja": "畑俊六",
+   "who": "General commanding the Central China Expeditionary Army",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "name": "Okamura Yasuji",
+   "ja": "岡村寧次",
+   "who": "Commanded the 11th Army from 23 June 1938",
+   "src": [
+    "ja:武漢作戦",
+    "ja:第11軍 (日本軍)"
+   ]
+  },
+  {
+   "name": "Higashikuni Naruhiko",
+   "ja": "東久邇宮稔彦王",
+   "who": "Imperial prince; commanded the 2nd Army in the Dabie Mountains",
+   "src": [
+    "ja:武漢作戦",
+    "ja:第2軍 (日本軍)"
+   ]
+  },
+  {
+   "name": "Matsuura Junrokuro",
+   "ja": "松浦淳六郎",
+   "who": "Commanded the 106th Division at Wanjialing",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "name": "Homma Masaharu",
+   "ja": "本間雅晴",
+   "who": "Commanded the 27th Division",
+   "src": [
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "name": "Xue Yue",
+   "ja": "薛岳",
+   "who": "Chinese commander south of the Yangtze; led the encirclement of the 106th Division",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "name": "Chen Cheng",
+   "ja": "陳誠",
+   "who": "Chinese 9th War Zone commander",
+   "src": [
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "name": "Li Zongren",
+   "ja": "李宗仁",
+   "who": "Chinese 5th War Zone commander north of the Yangtze",
+   "src": [
+    "ja:武漢作戦",
+    "en:Battle of Wuhan"
+   ]
+  }
+ ],
+ "differ": [
+  "Dates: the Japanese article gives orders on 18 June and 4 July and the capture of Wuhan on 27 October, and the English article says 11 June to 27 October [[ja:武漢作戦]] [[en:Battle of Wuhan]].",
+  "Japanese strength: more than 300,000 in the Japanese article, about 350,000 in the 2nd and 11th Armies in the English article, which also says 200,000 Japanese in 20 divisions in its section on Chinese plans [[ja:武漢作戦]] [[en:Battle of Wuhan]].",
+  "Japanese losses at Wanjialing: the English Wuhan article says only about 1,500 men of four divisions came out of the encirclement, while the Wanjialing article says the 101st and 106th lost about 30,000 of more than 47,000. These cannot both describe the same count [[en:Battle of Wuhan]] [[en:Battle of Wanjialing]].",
+  "The date of the Yellow River breach: 9 June in the English Wuhan article, and 7 and 9 June attempts that failed before the flood on 11 June in the Japanese Xuzhou article [[en:Battle of Wuhan]] [[ja:徐州会戦]].",
+  "Dead in the Yellow River flood: 500,000 to 900,000 in the English Wuhan article, against 400,000 to 500,000 in the English Xuzhou article [[en:Battle of Wuhan]] [[en:Battle of Xuzhou]].",
+  "Gas: the English article gives 375 authorized uses and 13,410 Chinese affected. The sources used give no Japanese-side count, only the 1942 army school example that the English article cites [[en:Battle of Wuhan]].",
+  "Japanese strength: the Chinese atlas says the Chinese committed nearly one million men against 250,000 Japanese over four and a half months [[bk:zh-atlas:76]]. The Japanese article says over 300,000 and the English article about 350,000.",
+  "Wanjialing: the Chinese atlas says more than 3,000 men of the 106th Division were killed [[bk:zh-atlas:82]]. The English Wanjialing article says the 101st and 106th lost about 30,000 of 47,000, and the English Wuhan article says about 1,500 men of four divisions came out. This page gives the range rather than one figure: the 30,000 comes from Chinese claims and is far above what the Japanese divisions could have lost and still fought on, as the 106th did at Nanchang in 1939.",
+  "Dates: the atlas map gives Anqing on 12 June, Gushi on 9 September, Tongcheng on 11 November and Yueyang on 12 November. The page text gives Anqing on 15 June, Gushi on 6 September, Tongcheng on 9 November and Yueyang on 11 November from the Japanese article [[bk:zh-atlas:81]].",
+  "Chinese strength and naval and air claims: the atlas says Chinese ships and aircraft sank or damaged over 50 Japanese vessels and shot down over ten aircraft, and that the Chinese air force with Soviet volunteers shot down 62 aircraft and sank 23 ships [[bk:zh-atlas:76]]. No Japanese source used here confirms these figures.",
+  "Hayashi says the Chinese army appeared to have been reduced to about 900,000 men after the Xuzhou, Canton and Wuhan operations, and that the Army then paused its offensives [[bk:hayashi-kogun:12]].",
+  "Japanese losses: the Chinese official history says over 200,000 Japanese were killed or wounded at Wuhan, with over 100 ships and craft and over 100 aircraft lost [[bk:hsu-chang:245]]. No Japanese source used here gives a total.",
+  "Anqing: the Chinese official history has the Japanese landing on the night of 11 June and the Chinese withdrawing on 12 June [[bk:hsu-chang:241]]. The Japanese article puts the landing on 15 June [[ja:武漢作戦]].",
+  "Wanjialing: the Chinese official history says the Chinese inflicted casualties on half of the 101st Division, while the Chinese atlas speaks only of the 106th Division, with over 3,000 killed [[bk:hsu-chang:243]] [[bk:zh-atlas:82]].",
+  "Guangji: the Chinese official history says it fell on 9 September, and the English article says 6 September [[bk:hsu-chang:244]] [[en:Battle of Wuhan]].",
+  "The end of the battle: the Chinese official history says the Chinese left Wuhan on 25 October, a day before the Japanese date for Hankou [[bk:hsu-chang:245]] [[ja:武漢作戦]]."
+ ],
+ "sources": [
+  "ja:武漢作戦",
+  "en:Battle of Wuhan",
+  "en:Battle of Wanjialing",
+  "ja:第11軍 (日本軍)",
+  "ja:第2軍 (日本軍)",
+  "ja:徐州会戦",
+  "en:Canton Operation",
+  "bk:ness-1",
+  "bk:ness-2",
+  "bk:zh-atlas",
+  "bk:hayashi-kogun",
+  "bk:hsu-chang"
+ ]
+}

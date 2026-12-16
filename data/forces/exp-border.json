@@ -1,0 +1,1101 @@
+{
+ "group": "Expeditionary units, South Seas detachments and Manchurian border garrisons",
+ "forces": [
+  {
+   "id": "f-eu1",
+   "name": "1st Expeditionary Unit",
+   "ja": "第1派遣隊",
+   "sh": "1EU",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1944-02-21",
+     "Manchuria",
+     125.3,
+     44.0,
+     "Ordered formed by the Kwantung Army from the 25th Division (Manchuria; exact camp not given)",
+     true
+    ],
+    [
+     "~1944-03",
+     "Saipan",
+     145.75,
+     15.18,
+     "Diverted from Ponape to Saipan; arrived mid-March to mid-April"
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "converted",
+   "into": "x-imb47",
+   "note": "Brigade-size copy of the 25th Division's infantry group; became the 47th IMB at Saipan.",
+   "src": [
+    "bk:ness-1:233",
+    "bk:rottman-usmc:327",
+    "bk:hayashi-kogun:106"
+   ],
+   "uncertain": [
+    "Ness says Ponape then diverted to Saipan; no arrival date given [[bk:ness-1:233]]. Row placed at Saipan.",
+    "Rottman lists the 47th IMB on Saipan as \"formerly 1st Expeditionary Unit\", with the 316th, 317th and 318th Independent Infantry Battalions and a brigade artillery unit, under the 43rd Division, which served as the Northern Marianas Army Group in the 31st Army [[bk:rottman-usmc:327]]. Hayashi gives the Saipan and Tinian area as the 43rd Division with the 47th IMB as the core [[bk:hayashi-kogun:106]]. Both books support the Saipan destination."
+   ]
+  },
+  {
+   "id": "f-eu2",
+   "name": "2nd Expeditionary Unit",
+   "ja": "第2派遣隊",
+   "sh": "2EU",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1944-02-21",
+     "Manchuria",
+     125.3,
+     44.0,
+     "Ordered formed by the Kwantung Army from the 9th Division (Manchuria; exact camp not given)",
+     true
+    ],
+    [
+     "1944-03",
+     "Nomoi",
+     153.7,
+     5.5,
+     "Arrived at Nomoi mid-March to mid-April"
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "converted",
+   "into": "f-imb51",
+   "note": "Brigade-size copy of the 9th Division's infantry group; folded into the 51st IMB.",
+   "src": [
+    "bk:ness-1:233",
+    "bk:hayashi-kogun:105"
+   ],
+   "uncertain": [
+    "Ness's table says the 2nd EU became the 51st IMB, and the same for the 8th EU at Truk [[bk:ness-1:233]]; the 51st IMB list row names only the 8th EU [[bk:ness-1:204]]. Fate and date approximate.",
+    "Hayashi lists the 51st and 52nd IMBs, with the 52nd Division, as the core of the Truk District Group [[bk:hayashi-kogun:105]], which supports the 51st IMB as the successor of the Truk-area units."
+   ]
+  },
+  {
+   "id": "f-eu3",
+   "name": "3rd Expeditionary Unit",
+   "ja": "第3派遣隊",
+   "sh": "3EU",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1944-02-21",
+     "Manchuria",
+     125.3,
+     44.0,
+     "Ordered formed by the Kwantung Army from the 8th Division (Manchuria; exact camp not given)",
+     true
+    ],
+    [
+     "1944-03",
+     "Puluwat",
+     149.2,
+     7.4,
+     "Bound for Eniwetok, diverted to Puluwat; arrived mid-March to mid-April"
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "converted",
+   "into": "f-imr11",
+   "note": "Brigade-size copy of the 8th Division's infantry group; became the 11th IMR.",
+   "src": [
+    "bk:ness-1:233"
+   ],
+   "uncertain": [
+    "Ness gives Eniwetok then diverted to Puluwat, no date [[bk:ness-1:233]]. Row at Puluwat."
+   ]
+  },
+  {
+   "id": "f-eu4",
+   "name": "4th Expeditionary Unit",
+   "ja": "第4派遣隊",
+   "sh": "4EU",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1944-02-21",
+     "Manchuria",
+     125.3,
+     44.0,
+     "Ordered formed by the Kwantung Army from the 12th Division (Manchuria; exact camp not given)",
+     true
+    ],
+    [
+     "1944-03",
+     "Yap",
+     138.1,
+     9.5,
+     "Arrived at Yap mid-March to mid-April"
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "converted",
+   "into": "f-imb49",
+   "note": "Brigade-size copy of the 12th Division's infantry group; became the 49th IMB.",
+   "src": [
+    "bk:ness-1:233",
+    "bk:hayashi-kogun:106"
+   ],
+   "uncertain": [
+    "Hayashi puts the 49th and 53rd IMBs, with the 14th Division, in the Palau area group [[bk:hayashi-kogun:106]], not under a separate Yap command; Ness and this page put the 49th on Yap. Both can hold if Yap was part of the Palau group."
+   ]
+  },
+  {
+   "id": "f-eu5",
+   "name": "5th Expeditionary Unit",
+   "ja": "第5派遣隊",
+   "sh": "5EU",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1944-02-21",
+     "Manchuria",
+     125.3,
+     44.0,
+     "Ordered formed by the Kwantung Army from the 71st Division (Manchuria; exact camp not given)",
+     true
+    ],
+    [
+     "1944-03",
+     "Pagan",
+     145.8,
+     18.1,
+     "Arrived at Pagan mid-March to mid-April"
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "converted",
+   "into": "f-imr9",
+   "note": "Copy of the 71st Division's infantry group; became the 9th IMR.",
+   "src": [
+    "bk:ness-1:233",
+    "bk:rottman-usmc:327"
+   ],
+   "uncertain": [
+    "Rottman calls the Pagan force \"9th Independent Mixed Brigade (Brigade on Pagan; formerly 5th Expeditionary Unit)\" and lists a 3rd Battalion of it among the Saipan defenders [[bk:rottman-usmc:327]]. Ness and the other sources call it the 9th Independent Mixed Regiment. The unit title differs between books (brigade against regiment); the identity as the 5th Expeditionary Unit agrees. The detail of a battalion on Saipan is not otherwise supported."
+   ]
+  },
+  {
+   "id": "f-eu6",
+   "name": "6th Expeditionary Unit",
+   "ja": "第6派遣隊",
+   "sh": "6EU",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1944-02-21",
+     "Manchuria",
+     125.3,
+     44.0,
+     "Ordered formed by the Kwantung Army from the 1st and 11th Divisions (Manchuria; exact camp not given)",
+     true
+    ],
+    [
+     "1944-03",
+     "Guam",
+     144.78,
+     13.45,
+     "Arrived at Guam mid-March to mid-April"
+    ]
+   ],
+   "end": "1944-03-20",
+   "fate": "converted",
+   "into": "x-imb48",
+   "note": "Two divisions' worth of troops; split into the 48th IMB and the 10th IMR on Guam.",
+   "src": [
+    "bk:ness-1:233",
+    "bk:rottman-usmc:342",
+    "bk:hayashi-kogun:106"
+   ],
+   "uncertain": [
+    "Ness: 'Became 48th IMB and 10th IMR' [[bk:ness-1:233]]. Into id points to the 48th IMB; the 10th IMR (f-imr10) took the 11th Division troops. Dated to the 48th IMB's start on the map.",
+    "Rottman has the 48th IMB on Guam \"formerly 6th Expeditionary Unit\" with the 319th to 322nd Independent Infantry Battalions, and the 10th IMR with its 1st Battalion on Rota, also formerly from the 6th Expeditionary Unit [[bk:rottman-usmc:342]]. Hayashi names the 48th IMB as the core, with the 29th Division, of the Guam area [[bk:hayashi-kogun:106]]. This confirms the split into two units."
+   ]
+  },
+  {
+   "id": "f-eu7",
+   "name": "7th Expeditionary Unit",
+   "ja": "第7派遣隊",
+   "sh": "7EU",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1944-02-21",
+     "Manchuria",
+     125.3,
+     44.0,
+     "Ordered formed by the Kwantung Army from the 24th Division (Manchuria; exact camp not given)",
+     true
+    ],
+    [
+     "1944-03",
+     "Woleai",
+     143.9,
+     7.4,
+     "Arrived at Woleai mid-March to mid-April"
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "converted",
+   "into": "f-imb50",
+   "note": "Brigade-size copy of the 24th Division's infantry group; became the 50th IMB.",
+   "src": [
+    "bk:ness-1:233"
+   ]
+  },
+  {
+   "id": "f-eu8",
+   "name": "8th Expeditionary Unit",
+   "ja": "第8派遣隊",
+   "sh": "8EU",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1944-02-21",
+     "Manchuria",
+     125.3,
+     44.0,
+     "Ordered formed by the Kwantung Army from the 19th Division (Manchuria; exact camp not given)",
+     true
+    ],
+    [
+     "1944-03",
+     "Truk",
+     151.8,
+     7.4,
+     "Arrived at Truk mid-March to mid-April"
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "converted",
+   "into": "f-imb51",
+   "note": "Brigade-size copy of the 19th Division's infantry group; became the 51st IMB.",
+   "src": [
+    "bk:ness-1:233",
+    "bk:hayashi-kogun:105"
+   ],
+   "uncertain": [
+    "See the 2nd EU: Ness gives the 51st IMB as the successor for both [[bk:ness-1:233]]."
+   ]
+  },
+  {
+   "id": "f-eu9",
+   "name": "9th Expeditionary Unit",
+   "ja": "第9派遣隊",
+   "sh": "9EU",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1944-04-01",
+     "Manchuria",
+     125.3,
+     44.0,
+     "Ordered formed from Independent Garrison Infantry Bns 12, 14, 28 (8th Independent Garrison Command)"
+    ],
+    [
+     "~1944-04",
+     "Yap",
+     138.1,
+     9.5,
+     "Sent to Yap"
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "merged",
+   "into": "f-imb49",
+   "note": "Three garrison battalions without artillery; split among the 47th, 49th and 50th IMBs.",
+   "src": [
+    "bk:ness-1:237",
+    "bk:ness-1:241"
+   ],
+   "uncertain": [
+    "Split three ways [[bk:ness-1:237]]; into points to the 49th IMB (Yap). Dates estimated."
+   ]
+  },
+  {
+   "id": "f-eu10",
+   "name": "10th Expeditionary Unit",
+   "ja": "第10派遣隊",
+   "sh": "10EU",
+   "kind": "exp",
+   "army": "a14",
+   "rows": [
+    [
+     "1944-04-04",
+     "Manchuria",
+     125.3,
+     44.0,
+     "Ordered formed from Independent Garrison Infantry Bns 22, 23, 30 (6th Independent Garrison Unit)"
+    ],
+    [
+     "~1944-05",
+     "Philippines (destination; port not stated)",
+     120.98,
+     14.6,
+     "Ordered to the Philippines; no source shows it landing",
+     true
+    ],
+    [
+     "~1944-06",
+     "Halmahera",
+     128.0,
+     0.9,
+     "Ended on Halmahera (convoy diverted there)"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three garrison battalions; the only expeditionary unit to last to the end of the war, on Halmahera.",
+   "src": [
+    "bk:ness-1:237",
+    "bk:ness-1:244"
+   ],
+   "uncertain": [
+    "Ness says only 'Philippines, ended on Halmahera' [[bk:ness-1:237]]. Dates estimated; the cached 32nd Division page says convoys were diverted to Halmahera in late April-May 1944 [[en:32nd Division]]. Army id approximate.",
+    "No source shows the unit landing in the Philippines or serving under the 14th Area Army; Ness says it was ordered for the Philippines and finally ended up on Halmahera. [[bk:ness-1:237]][[bk:ness-1:239]]"
+   ]
+  },
+  {
+   "id": "f-eu11",
+   "name": "11th Expeditionary Unit",
+   "ja": "第11派遣隊",
+   "sh": "11EU",
+   "kind": "exp",
+   "army": "a5",
+   "rows": [
+    [
+     "1944-04-04",
+     "Manchuria",
+     125.3,
+     44.0,
+     "Ordered formed from Independent Garrison Infantry Bns 2, 4, 29 (5th Independent Garrison Unit)"
+    ],
+    [
+     "~1944-05",
+     "Paramushiro",
+     156.0,
+     50.3,
+     "Sent to the Kuril Islands (island not named)"
+    ]
+   ],
+   "end": "1944-04",
+   "fate": "merged",
+   "into": "f-kgu1",
+   "note": "Three garrison battalions sent to the Kurils, absorbed into the 1st Kuriles Garrison Unit.",
+   "src": [
+    "bk:ness-1:237",
+    "bk:ness-1:244"
+   ],
+   "uncertain": [
+    "Kuril station not named; northern Kuril point is a guess. The 1st Kuriles Garrison Unit became the 91st Division on 12 Apr 1944 [[bk:ness-1:244]]; the into id is the garrison-unit force id, which another builder may name differently."
+   ]
+  },
+  {
+   "id": "f-eu12",
+   "name": "12th Expeditionary Unit",
+   "ja": "第12派遣隊",
+   "sh": "12EU",
+   "kind": "exp",
+   "army": "a14",
+   "rows": [
+    [
+     "1944-06-13",
+     "Hirosaki (47th Division home; base not named)",
+     140.47,
+     40.59,
+     "Ordered formed from the 47th Division at its mobilization base",
+     true
+    ],
+    [
+     "~1944-07",
+     "Luzon",
+     120.9,
+     15.6,
+     "Arrived in the Philippines and became the 58th IMB"
+    ]
+   ],
+   "end": "1944-07",
+   "fate": "converted",
+   "into": "f-imb58",
+   "note": "Full units of the 47th Division sent to Luzon; became the 58th IMB on arrival.",
+   "src": [
+    "bk:ness-1:238",
+    "bk:hayashi-kogun:130"
+   ],
+   "uncertain": [
+    "Mobilization base not named; 47th Division home point approximate (Ness gives only 'Japan'). Arrival date estimated.",
+    "JA says the 47th Division was raised at Hirosaki; Ness says only 'Japan'. Ness p.160 puts the 47th's activation in July 1944, JA says May 1943. [[ja:第47師団 (日本軍)]]",
+    "Hayashi names the 58th IMB as the force holding the Lingayen Gulf sector with the 23rd Division in January 1945 [[bk:hayashi-kogun:130]]; its origin as the 12th Expeditionary Unit is not stated there."
+   ]
+  },
+  {
+   "id": "f-ssd1",
+   "name": "1st South Seas Detachment",
+   "ja": "第1南洋支隊",
+   "sh": "1SSD",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1943-11-16",
+     "Rabaul",
+     152.2,
+     -4.2,
+     "Ordered raised by the 8th Area Army from the 122nd Infantry and a tankette company (raised at Rabaul; place not given)",
+     true
+    ],
+    [
+     "~1943-12",
+     "Mille",
+     171.9,
+     6.1,
+     "Sent to the Marshalls (HQ Mille, with troops on Jaluit)"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Two-battalion detachment under the Fourth Fleet; held Mille and Jaluit to the end.",
+   "src": [
+    "bk:ness-1:231",
+    "ja:第31軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Raising place assumed from the 8th Area Army being at Rabaul. Last position Mille per the JA 31st Army page."
+   ]
+  },
+  {
+   "id": "f-ssd2",
+   "name": "2nd South Seas Detachment",
+   "ja": "第2南洋支隊",
+   "sh": "2SSD",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1943-11-16",
+     "Manchuria",
+     125.3,
+     44.0,
+     "Ordered raised by the Kwantung Army around the 4th Independent Garrison Unit"
+    ],
+    [
+     "~1944-01",
+     "Kusaie",
+     163.0,
+     5.3,
+     "Sent to Kusaie"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Three-battalion detachment; held Kusaie to the end.",
+   "src": [
+    "bk:ness-1:231",
+    "ja:第31軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Arrival date estimated; Ness says Navy GHQ assigned it to Kusaie on 23 Nov 1943."
+   ]
+  },
+  {
+   "id": "f-ssd3",
+   "name": "3rd South Seas Detachment",
+   "ja": "第3南洋支隊",
+   "sh": "3SSD",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1943-11-16",
+     "Manchuria",
+     125.3,
+     44.0,
+     "Ordered raised by the Kwantung Army around the 142nd Infantry"
+    ],
+    [
+     "~1944-01",
+     "Ponape",
+     158.2,
+     6.9,
+     "Sent to Ponape"
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "converted",
+   "into": "f-imb52",
+   "note": "Three-battalion detachment on Ponape; reinforced and became the 52nd IMB.",
+   "src": [
+    "bk:ness-1:231",
+    "bk:ness-1:204"
+   ],
+   "uncertain": [
+    "Arrival date estimated; conversion in May 1944 per Ness (list row for the 52nd IMB gives April)."
+   ]
+  },
+  {
+   "id": "f-ssd4",
+   "name": "4th South Seas Detachment",
+   "ja": "第4南洋支隊",
+   "sh": "4SSD",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1943-11-16",
+     "Kokura",
+     130.9,
+     33.9,
+     "Ordered raised by the Western Military District (home station not named)"
+    ],
+    [
+     "~1944-01",
+     "Mortlock",
+     153.5,
+     5.5,
+     "Sent to the Mortlock Islands; later moved to Nomoi"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "note": "Smallest detachment (three rifle companies); sat in the Mortlocks, later Nomoi, to the end.",
+   "src": [
+    "bk:ness-1:231",
+    "ja:第31軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Home raising point is a guess for the Western Military District (Kokura/Fukuoka area); date of move from Mortlock to Nomoi not given; JA 31st Army page lists final position Mortlock."
+   ]
+  },
+  {
+   "id": "f-ssd5",
+   "name": "5th South Seas Detachment",
+   "ja": "第5南洋支隊",
+   "sh": "5SSD",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1943-11-16",
+     "Kokura",
+     130.9,
+     33.9,
+     "Ordered raised by the Western Military District (home station not named)"
+    ],
+    [
+     "~1944-01",
+     "Woleai",
+     143.9,
+     7.4,
+     "Sent to Woleai"
+    ]
+   ],
+   "end": "1944-05",
+   "fate": "converted",
+   "into": "f-imb50",
+   "note": "Two-battalion detachment on Woleai; reinforced and became the 50th IMB.",
+   "src": [
+    "bk:ness-1:231",
+    "bk:ness-1:204"
+   ],
+   "uncertain": [
+    "Home raising point is a guess; arrival date estimated."
+   ]
+  },
+  {
+   "id": "f-ssd6",
+   "name": "6th South Seas Detachment",
+   "ja": "第6南洋支隊",
+   "sh": "6SSD",
+   "kind": "exp",
+   "army": "a31",
+   "rows": [
+    [
+     "1943-11-16",
+     "Kokura",
+     130.9,
+     33.9,
+     "Ordered raised by the Western Military District (home station not named)"
+    ],
+    [
+     "~1944-01",
+     "Palau",
+     134.5,
+     7.4,
+     "Sent to Palau; the only detachment kept under Army control"
+    ],
+    [
+     "~1944-04",
+     "Hollandia",
+     140.7,
+     -2.6,
+     "Moved to New Guinea after giving 230 men to the 53rd IMB; HQ and 1st Bn destroyed at Hollandia"
+    ]
+   ],
+   "end": "1944-04",
+   "fate": "destroyed",
+   "into": null,
+   "note": "Two-battalion detachment; sent from Palau to New Guinea and destroyed at Hollandia.",
+   "src": [
+    "bk:ness-1:231",
+    "bk:ness-1:233",
+    "ja:第31軍 (日本軍)"
+   ],
+   "uncertain": [
+    "Dates of the move to Hollandia not given; Hollandia fell 22 Apr 1944. Home raising point is a guess."
+   ]
+  },
+  {
+   "id": "f-bg1",
+   "name": "1st Border Garrison",
+   "ja": "第1国境守備隊",
+   "sh": "1BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1938-03",
+     "Manchurian-Soviet border",
+     131.1,
+     44.1,
+     "Raised by the Kwantung Army as a border covering force (Large: four sector commands)",
+     true
+    ]
+   ],
+   "end": "1945-07",
+   "fate": "merged",
+   "into": "f-imb132",
+   "note": "Kwantung Army border garrison on the Soviet frontier. Merged into the 132nd IMB with the 2nd and 10th.",
+   "src": [
+    "bk:ness-1:259",
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "Ness gives no sector HQ location, only 'Manchurian-Soviet border' [[bk:ness-1:259]]; map point is a rough placeholder on the border."
+   ]
+  },
+  {
+   "id": "f-bg2",
+   "name": "2nd Border Garrison",
+   "ja": "第2国境守備隊",
+   "sh": "2BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1938-03",
+     "Manchurian-Soviet border",
+     127.5,
+     50.2,
+     "Raised by the Kwantung Army as a border covering force (2,108 men)",
+     true
+    ]
+   ],
+   "end": "1945-07",
+   "fate": "merged",
+   "into": "f-imb132",
+   "note": "Kwantung Army border garrison on the Soviet frontier. Merged into the 132nd IMB.",
+   "src": [
+    "bk:ness-1:259",
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "Ness gives no sector HQ location, only 'Manchurian-Soviet border' [[bk:ness-1:259]]; map point is a rough placeholder on the border."
+   ]
+  },
+  {
+   "id": "f-bg3",
+   "name": "3rd Border Garrison",
+   "ja": "第3国境守備隊",
+   "sh": "3BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1938-03",
+     "Manchurian-Soviet border",
+     119.75,
+     49.2,
+     "Raised by the Kwantung Army as a border covering force (2,108 men)",
+     true
+    ]
+   ],
+   "end": "1945-07",
+   "fate": "merged",
+   "into": "f-bg4",
+   "note": "Kwantung Army border garrison on the Soviet frontier. Merged with the 4th Border Garrison to form the 135th Division (as printed).",
+   "src": [
+    "bk:ness-1:259",
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "Ness gives no sector HQ location, only 'Manchurian-Soviet border' [[bk:ness-1:259]]; map point is a rough placeholder on the border.",
+    "Ness prints the merge as forming the '135th Division' [[bk:ness-1:260]]; the 135th was an IMB."
+   ]
+  },
+  {
+   "id": "f-bg4",
+   "name": "4th Border Garrison",
+   "ja": "第4国境守備隊",
+   "sh": "4BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1938-03",
+     "Manchurian-Soviet border",
+     133.7,
+     45.9,
+     "Raised by the Kwantung Army as a border covering force (Large: three sectors, heavy guns, 2,108 men)"
+    ]
+   ],
+   "end": "1945-07",
+   "fate": "merged",
+   "into": "f-bg3",
+   "note": "Kwantung Army border garrison on the Soviet frontier. Merged with the 3rd; cadre made the 15th Border Garrison.",
+   "src": [
+    "bk:ness-1:259",
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "Hutou (Ussuri) is a guess from the heavy guns (two 300mm, two 240mm howitzers) [[bk:ness-1:259]]; Ness names no location."
+   ]
+  },
+  {
+   "id": "f-bg5",
+   "name": "5th Border Garrison",
+   "ja": "第5国境守備隊",
+   "sh": "5BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1938-03",
+     "Manchurian-Soviet border",
+     130.4,
+     42.9,
+     "Raised by the Kwantung Army as a border covering force (1,194 men)",
+     true
+    ]
+   ],
+   "end": "1945-07",
+   "fate": "merged",
+   "into": "f-imb135",
+   "note": "Kwantung Army border garrison on the Soviet frontier. Split into the 135th and 136th IMBs.",
+   "src": [
+    "bk:ness-1:259",
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "Ness gives no sector HQ location, only 'Manchurian-Soviet border' [[bk:ness-1:259]]; map point is a rough placeholder on the border."
+   ]
+  },
+  {
+   "id": "f-bg6",
+   "name": "6th Border Garrison",
+   "ja": "第6国境守備隊",
+   "sh": "6BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1938-03",
+     "Manchurian-Soviet border",
+     131.15,
+     44.4,
+     "Raised by the Kwantung Army as a border covering force (2,895 men)",
+     true
+    ]
+   ],
+   "end": "1945-07",
+   "fate": "merged",
+   "into": "f-imb135",
+   "note": "Kwantung Army border garrison on the Soviet frontier. Split into the 135th and 136th IMBs.",
+   "src": [
+    "bk:ness-1:259",
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "Ness gives no sector HQ location, only 'Manchurian-Soviet border' [[bk:ness-1:259]]; map point is a rough placeholder on the border."
+   ]
+  },
+  {
+   "id": "f-bg7",
+   "name": "7th Border Garrison",
+   "ja": "第7国境守備隊",
+   "sh": "7BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1938-03",
+     "Manchurian-Soviet border",
+     131.1,
+     44.1,
+     "Raised by the Kwantung Army as a border covering force (2,895 men)",
+     true
+    ]
+   ],
+   "end": "1945-07",
+   "fate": "merged",
+   "into": "f-imb136",
+   "note": "Kwantung Army border garrison on the Soviet frontier. Split into the 135th and 136th IMBs.",
+   "src": [
+    "bk:ness-1:259",
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "Ness gives no sector HQ location, only 'Manchurian-Soviet border' [[bk:ness-1:259]]; map point is a rough placeholder on the border."
+   ]
+  },
+  {
+   "id": "f-bg8",
+   "name": "8th Border Garrison",
+   "ja": "第8国境守備隊",
+   "sh": "8BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1938-03",
+     "Manchurian-Soviet border",
+     131.1,
+     44.1,
+     "Raised by the Kwantung Army as a border covering force (Large: five sector commands, expanded about 1943)",
+     true
+    ]
+   ],
+   "end": "1944-10",
+   "fate": "converted",
+   "into": null,
+   "note": "Kwantung Army border garrison on the Soviet frontier. Deactivated to form the 119th Division.",
+   "src": [
+    "bk:ness-1:259",
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "Ness gives no sector HQ location, only 'Manchurian-Soviet border' [[bk:ness-1:259]]; map point is a rough placeholder on the border.",
+    "Became the 119th Division, which is not yet a unit on the map."
+   ]
+  },
+  {
+   "id": "f-bg9",
+   "name": "9th Border Garrison",
+   "ja": "第9国境守備隊",
+   "sh": "9BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1940-04",
+     "Manchurian-Soviet border",
+     131.1,
+     44.1,
+     "Raised by the Kwantung Army as a border covering force (2,895 men)",
+     true
+    ]
+   ],
+   "end": "1945-07",
+   "fate": "converted",
+   "into": null,
+   "note": "Kwantung Army border garrison on the Soviet frontier. Became the 280th Regiment of the 127th Division.",
+   "src": [
+    "bk:ness-1:259",
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "Ness gives no sector HQ location, only 'Manchurian-Soviet border' [[bk:ness-1:259]]; map point is a rough placeholder on the border.",
+    "Ness: 280th Regiment of the 127th Division [[bk:ness-1:260]]."
+   ]
+  },
+  {
+   "id": "f-bg10",
+   "name": "10th Border Garrison",
+   "ja": "第10国境守備隊",
+   "sh": "10BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1940-04",
+     "Manchurian-Soviet border",
+     131.1,
+     44.1,
+     "Raised by the Kwantung Army as a border covering force (2,895 men)",
+     true
+    ]
+   ],
+   "end": "1945-07",
+   "fate": "merged",
+   "into": "f-imb132",
+   "note": "Kwantung Army border garrison on the Soviet frontier. Merged into the 132nd IMB.",
+   "src": [
+    "bk:ness-1:259",
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "Ness gives no sector HQ location, only 'Manchurian-Soviet border' [[bk:ness-1:259]]; map point is a rough placeholder on the border."
+   ]
+  },
+  {
+   "id": "f-bg11",
+   "name": "11th Border Garrison",
+   "ja": "第11国境守備隊",
+   "sh": "11BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1940-04",
+     "Manchurian-Soviet border",
+     131.1,
+     44.1,
+     "Raised by the Kwantung Army as a border covering force (1,020 men)",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "dissolved",
+   "into": null,
+   "note": "Kwantung Army border garrison on the Soviet frontier. Fate not given.",
+   "src": [
+    "bk:ness-1:259",
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "Ness gives no sector HQ location, only 'Manchurian-Soviet border' [[bk:ness-1:259]]; map point is a rough placeholder on the border.",
+    "Ness gives no end for these [[bk:ness-1:259]]; end set to war end."
+   ]
+  },
+  {
+   "id": "f-bg12",
+   "name": "12th Border Garrison",
+   "ja": "第12国境守備隊",
+   "sh": "12BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1940-04",
+     "Manchurian-Soviet border",
+     131.1,
+     44.1,
+     "Raised by the Kwantung Army as a border covering force (1,020 men)",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "dissolved",
+   "into": null,
+   "note": "Kwantung Army border garrison on the Soviet frontier. Fate not given.",
+   "src": [
+    "bk:ness-1:259",
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "Ness gives no sector HQ location, only 'Manchurian-Soviet border' [[bk:ness-1:259]]; map point is a rough placeholder on the border.",
+    "Ness gives no end for these [[bk:ness-1:259]]; end set to war end."
+   ]
+  },
+  {
+   "id": "f-bg13",
+   "name": "13th Border Garrison",
+   "ja": "第13国境守備隊",
+   "sh": "13BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1940-04",
+     "Manchurian-Soviet border",
+     131.1,
+     44.1,
+     "Raised by the Kwantung Army as a border covering force (1,020 men)",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "dissolved",
+   "into": null,
+   "note": "Kwantung Army border garrison on the Soviet frontier. Fate not given.",
+   "src": [
+    "bk:ness-1:259",
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "Ness gives no sector HQ location, only 'Manchurian-Soviet border' [[bk:ness-1:259]]; map point is a rough placeholder on the border.",
+    "Ness gives no end for these [[bk:ness-1:259]]; end set to war end."
+   ]
+  },
+  {
+   "id": "f-bg14",
+   "name": "14th Border Garrison",
+   "ja": "第14国境守備隊",
+   "sh": "14BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1944-06",
+     "Manchurian border",
+     131.1,
+     44.1,
+     "Raised from two battalions of the 7th Independent Garrison Unit (1,311 men)",
+     true
+    ]
+   ],
+   "end": "1945-07",
+   "fate": "converted",
+   "into": null,
+   "note": "Border garrison on the Soviet frontier; became the 134th Division in July 1945.",
+   "src": [
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "No location given [[bk:ness-1:260]]; placeholder point. 134th Division not yet a unit on the map."
+   ]
+  },
+  {
+   "id": "f-bg15",
+   "name": "15th Border Garrison",
+   "ja": "第15国境守備隊",
+   "sh": "15BG",
+   "kind": "border",
+   "army": "kwantung",
+   "rows": [
+    [
+     "1945-07-26",
+     "Manchurian border",
+     133.7,
+     45.9,
+     "Raised from a battalion and two batteries of the 4th Border Garrison"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "destroyed",
+   "into": null,
+   "note": "Last border garrison; had four infantry companies and one battery at the Soviet invasion.",
+   "src": [
+    "bk:ness-1:260"
+   ],
+   "uncertain": [
+    "Place assumed from the 4th Border Garrison's guessed Hutou station; Ness gives none."
+   ]
+  }
+ ]
+}

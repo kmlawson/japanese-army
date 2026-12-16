@@ -1,0 +1,96 @@
+{
+ "id": "gdc",
+ "name": "General Defence Command",
+ "ja": "防衛総司令部",
+ "callsign": null,
+ "level": "general",
+ "theatre": "JPN",
+ "hq": "Tokyo",
+ "periods": [
+  {
+   "from": "1941-07-05",
+   "to": "1945-04-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1941-07-05",
+   "army": "ihq"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Yamada Otozo",
+   "ja": "山田乙三",
+   "from": "1941-07-07"
+  },
+  {
+   "name": "Higashikuni Naruhiko (Prince)",
+   "ja": "東久邇宮稔彦王",
+   "from": "1941-12-09"
+  }
+ ],
+ "tag": "Home defence command that had almost no troops of its own until 1944",
+ "summary": "The General Defence Command was set up in July 1941 to coordinate the defence of Japan, Korea and Formosa, mainly against air attack. At first it could direct the district armies only in defence matters, and had no field force. The Doolittle Raid of April 1942 showed how thin the air defences were. After the fall of the Marianas in 1944 it was given fuller command and began to prepare for invasion. In April 1945 it was replaced by the 1st and 2nd General Armies, which divided the main islands between them.",
+ "story": [
+  {
+   "date": "1941-07-05",
+   "title": "Created",
+   "text": "The command was placed over the Eastern, Central, Western and Northern Armies and the armies in Korea and Formosa for defence purposes."
+  },
+  {
+   "date": "1944-05",
+   "title": "Fuller command",
+   "text": "In early May IGHQ placed the Eastern, Central and Western Armies, the 10th Air Division and the 18th and 19th Air Groups under Prince Higashikuni and told him to strengthen preparations with the Navy. Until then he could only issue defence orders; now he had direct and complete control of his command [[bk:hayashi-kogun:113]]."
+  },
+  {
+   "date": "1944-07",
+   "title": "Preparing for invasion",
+   "text": "Loss of the Marianas put the home islands within reach. Coastal works were ordered and the 36th Army was formed as a mobile reserve. Kogun adds that on 6 July IGHQ mobilised nine divisions at home (81st, 93rd, 86th, 84th, 44th, 73rd, 77th, 72nd and the 3rd Guards, with the 4th Tank Division) and on 21 July gave the 36th Army (81st, 93rd and 4th Tank Divisions) its order of battle; Prince Higashikuni resigned as commander in July [[bk:hayashi-kogun:113-114; bk:hayashi-kogun:224]]."
+  },
+  {
+   "date": "1945-02",
+   "title": "Area armies at home",
+   "text": "The district armies were replaced by area armies for fighting and army districts for administration. The command was also styled the Homeland Defence Army."
+  },
+  {
+   "date": "1945-04-08",
+   "title": "Split into two General Armies",
+   "text": "Sugiyama took the 1st General Army in Tokyo, covering the east, and Hata the 2nd in Hiroshima, covering the west and Kyushu."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1941-07",
+   "title": "On formation",
+   "items": [
+    "Eastern Army: 2nd, 51st, 52nd Divisions, Guards depot division, 61st Independent Infantry Group",
+    "Central Army: 53rd, 54th Divisions, 3rd and 4th depot divisions",
+    "Western Army: 55th, 56th Divisions, 5th and 6th depot divisions",
+    "Northern Army: 7th Division, 57th depot division, Karafuto Mixed Brigade",
+    "Korea Army: 19th Division, 20th depot division",
+    "Formosa Army: 48th depot division"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:防衛総司令部",
+  "ja:本土決戦",
+  "ja:第1総軍 (日本軍)",
+  "ja:第2総軍 (日本軍)",
+  "en:General Defense Command",
+  "en:Operation Downfall",
+  "bk:hayashi-kogun:113",
+  "bk:hayashi-kogun:113-114",
+  "bk:hayashi-kogun:224",
+  "bk:hayashi-kogun:227",
+  "bk:hayashi-kogun:239"
+ ],
+ "uncertain": [
+  "The renaming as Homeland Defence Army is dated 6 or 11 February 1945 and is reported by the Japanese pages only.",
+  "This id ends in April 1945; the 1st and 2nd General Armies that followed are described under district.",
+  "Timing of fuller command: the summary says it came after the fall of the Marianas; Kogun dates the enlarged authority to early May 1944 [[bk:hayashi-kogun:113]], before the Saipan landing. Contradictory evidence.",
+  "Commanders: Kogun's digests give Yamada as commander of the General Defense Command in July 1941 'temporary' [[bk:hayashi-kogun:239]], Kawabe Torashiro as its chief of staff from July to November 1941 [[bk:hayashi-kogun:227]], and Higashikuni from December 1941 until his resignation in July 1944 [[bk:hayashi-kogun:224]] (the Japanese page used here has no later commander before April 1945, and none is named in the sources read)."
+ ]
+}

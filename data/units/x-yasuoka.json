@@ -1,0 +1,67 @@
+{
+ "id": "x-yasuoka",
+ "name": "Yasuoka Detachment (1st Tank Corps)",
+ "ja": "安岡支隊（第1戦車団）",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "Manchuria (Kwantung Army)",
+ "raised": "1939-06",
+ "ended": "1939-07",
+ "fate": "dissolved",
+ "fateNote": "Dissolved after 9 July 1939",
+ "tag": "Japan's armoured gamble at Nomonhan",
+ "stays": [
+  {
+   "from": "1939-06",
+   "th": "MAN",
+   "army": "kwantung",
+   "place": "Nomonhan / Khalkhin Gol",
+   "note": "Tank force attached to the 23rd Division for the July offensive."
+  }
+ ],
+ "regiments": [
+  "3rd Tank Regiment",
+  "4th Tank Regiment",
+  "64th Infantry (23rd Division), part"
+ ],
+ "regimentNote": "Also had a battalion of the 28th Infantry, the 24th Engineer Regiment and a battalion of the 13th Field Artillery.",
+ "commanders": [
+  {
+   "name": "Yasuoka Masaomi",
+   "ja": "安岡正臣",
+   "from": "1939-06"
+  }
+ ],
+ "strengthNote": "Lost over half its armour in the July attack.",
+ "summary": "The Kwantung Army's two tank regiments were meant to work with infantry, guns and engineers on the east bank of the Khalkhin Gol. The other arms could not keep pace, so the tanks went in largely alone. The attack failed at heavy cost and the detachment was dissolved within days [[bk:ness-1:289]].",
+ "story": [
+  {
+   "date": "1939-07-02",
+   "title": "Night attack",
+   "text": "Tanks advanced in the dark to avoid Soviet guns on the high west bank. They could not reach the Kawatama Bridge and lost more than half their armour [[en:Battles of Khalkhin Gol]]. Ness says the infantry and artillery could not be synchronised with them and the tanks fought alone [[bk:ness-1:289]]."
+  },
+  {
+   "date": "1939-07-09",
+   "title": "Dissolved",
+   "text": "EN says a Soviet counter-attack on 9 July threw back what was left. The detachment was then dissolved and Yasuoka relieved [[en:Battles of Khalkhin Gol]]."
+  }
+ ],
+ "detached": [],
+ "splitFrom": null,
+ "mergeTo": null,
+ "sources": [
+  "en:Battles of Khalkhin Gol",
+  "ja:第23師団 (日本軍)",
+  "bk:hayashi-kogun:14",
+  "bk:hayashi-kogun:15",
+  "bk:hayashi-kogun:25"
+ ],
+ "uncertain": [
+  "The start month is inferred from the preparations for the 2 July attack.",
+  "JA describes the 64th Infantry as combined with the tank units; EN lists only part of it.",
+  "The 9 July date, the dissolution and Yasuoka's relief come from EN alone (it cites Drea). JA only says the detachment suffered heavy losses in the early July attack [[ja:第23師団 (日本軍)]].",
+  "Context from Hayashi: the Komatsubara Force built on the 23rd Division lost 11,124 killed or wounded in the whole campaign, and casualties from 1 July to 16 September reached 73 per cent of the force engaged, most of them in the Soviet August offensive [[bk:hayashi-kogun:15]]. He gives the Soviet side as three infantry divisions and five mechanized brigades with about 430 tanks [[bk:hayashi-kogun:14]]. He does not mention the Yasuoka Detachment by name.",
+  "Hayashi says Japanese tank units were stepped up from about 1937 and that no armoured division existed before the Pacific War, in spite of the lessons of Nomonhan [[bk:hayashi-kogun:25]]; this fits the loss of the improvised tank group as a one-off force."
+ ]
+}

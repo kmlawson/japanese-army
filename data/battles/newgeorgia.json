@@ -1,0 +1,1484 @@
+{
+ "id": "newgeorgia",
+ "title": "New Georgia and Bougainville, 1943-45",
+ "ja": "ニュージョージア島の戦い、ブーゲンビル島の戦い",
+ "from": "1943-06-21",
+ "to": "1945-08-21",
+ "place": "Central and northern Solomon Islands",
+ "events": [
+  "newgeorgia",
+  "bougainville"
+ ],
+ "lead": "After Guadalcanal the navy insisted on holding the central Solomons, and the army sent troops to New Georgia and Kolombangara. The Americans landed there on 30 June 1943, took the Munda airfield on 4 or 5 August, then bypassed Kolombangara and Vella Lavella. The Japanese pulled out about 12,000 men by boat in October. On 1 November 1943 the Marines landed at Torokina on Bougainville, far from the main Japanese camps. The 6th Division's attack on the perimeter in March 1944 cost it thousands of men. After that, about 30,000 to 40,000 Japanese lived on gardens in the jungle until the war ended.",
+ "why": [
+  "At the end of 1942 the army and navy split on where to stand. The army proposed falling back to Rabaul. The navy wanted a line in the central Solomons to keep control of the sea, and its view was adopted on 3 January 1943 [[ja:ニュージョージア島の戦い]]. The Japanese article notes that the services had no common command, so the navy took the central Solomons and the army the northern ones [[en:New Georgia campaign]]. In February 1943 the navy sent the 8th Combined Special Naval Landing Force, and the army sent the Southeast Detachment built on the 38th Division's 229th Infantry. Many of these troops had just come from Guadalcanal.",
+  "The Allies wanted Munda because its airfield gave Japanese planes a stop on the way to Guadalcanal. The US plan was to take it in about 10 days with 15,000 men [[bk:rottman-south:68]]. Bougainville was different. The Allies chose not to attack the large Japanese bases near Buin and to build a new airfield at Torokina instead, using the experience of New Georgia [[ja:ブーゲンビル島の戦い]]. The Japanese army therefore had to march its troops through jungle to attack a perimeter, the same problem it had failed at on Guadalcanal."
+ ],
+ "facts": [
+  {
+   "label": "Japanese on New Georgia and Kolombangara, June 1943",
+   "value": "About 10,500",
+   "src": [
+    "ja:ニュージョージア島の戦い",
+    "en:New Georgia campaign"
+   ]
+  },
+  {
+   "label": "Allied plan against the result",
+   "value": "15,000 men for 10 days; over 50,000 men for 35 days",
+   "src": [
+    "bk:rottman-south:68"
+   ]
+  },
+  {
+   "label": "Japanese dead at Munda",
+   "value": "About 2,500 (Rottman)",
+   "src": [
+    "bk:rottman-south:67"
+   ]
+  },
+  {
+   "label": "Taken off Kolombangara, 28 September to 3 October",
+   "value": "About 12,000 by landing craft and destroyers",
+   "src": [
+    "ja:ニュージョージア島の戦い",
+    "bk:rottman-south:69"
+   ]
+  },
+  {
+   "label": "Torokina defenders on 1 November 1943",
+   "value": "270 men and one gun",
+   "src": [
+    "ja:ブーゲンビル島の戦い",
+    "bk:rottman-south:70"
+   ]
+  },
+  {
+   "label": "Attack on the perimeter, March 1944",
+   "value": "About 11,700 assault troops; 5,400 dead and 7,000 wounded",
+   "src": [
+    "bk:rottman-south:72",
+    "en:Bougainville campaign"
+   ]
+  },
+  {
+   "label": "Japanese deaths on Bougainville, American phase",
+   "value": "8,200 in combat and 16,600 from disease or hunger (Australian estimate)",
+   "src": [
+    "en:Bougainville campaign"
+   ]
+  },
+  {
+   "label": "Surrendered, August to September 1945",
+   "value": "About 23,500 troops and laborers",
+   "src": [
+    "en:Bougainville campaign"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "solomons",
+   "title": "The central and northern Solomons",
+   "labels": [
+    {
+     "n": "Munda",
+     "at": [
+      157.27,
+      -8.33
+     ],
+     "k": "air",
+     "side": "b"
+    },
+    {
+     "n": "Rendova",
+     "at": [
+      157.35,
+      -8.52
+     ],
+     "k": "point",
+     "side": "b"
+    },
+    {
+     "n": "Viru Harbour",
+     "at": [
+      157.72,
+      -8.5
+     ],
+     "k": "beach",
+     "side": "r"
+    },
+    {
+     "n": "Vila (Kolombangara)",
+     "at": [
+      157.0,
+      -7.72
+     ],
+     "k": "air",
+     "side": "l"
+    },
+    {
+     "n": "Vella Lavella",
+     "at": [
+      156.65,
+      -7.7
+     ],
+     "k": "point",
+     "side": "l"
+    },
+    {
+     "n": "Horaniu",
+     "at": [
+      156.78,
+      -7.55
+     ],
+     "k": "beach",
+     "side": "r"
+    },
+    {
+     "n": "Choiseul",
+     "at": [
+      156.65,
+      -6.95
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Rekata Bay",
+     "at": [
+      159.12,
+      -8.15
+     ],
+     "k": "air",
+     "side": "l"
+    },
+    {
+     "n": "Faisi (Shortlands)",
+     "at": [
+      155.88,
+      -7.03
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Buin",
+     "at": [
+      155.7,
+      -6.76
+     ],
+     "k": "air",
+     "side": "l"
+    },
+    {
+     "n": "Torokina",
+     "at": [
+      155.03,
+      -6.2
+     ],
+     "k": "beach",
+     "side": "l"
+    },
+    {
+     "n": "Kieta",
+     "at": [
+      155.63,
+      -6.22
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Buka",
+     "at": [
+      154.58,
+      -5.43
+     ],
+     "k": "air",
+     "side": "r"
+    },
+    {
+     "n": "The Slot",
+     "at": [
+      157.9,
+      -7.2
+     ],
+     "k": "sea"
+    },
+    {
+     "n": "Solomon Sea",
+     "at": [
+      156.9,
+      -5.6
+     ],
+     "k": "sea"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      1
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       159.4,
+       -8.98
+      ],
+      [
+       158.4,
+       -8.8
+      ],
+      [
+       157.4,
+       -8.55
+      ]
+     ],
+     "label": "Landings, 30 June"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       155.9,
+       -5.0
+      ],
+      [
+       156.6,
+       -6.4
+      ],
+      [
+       157.0,
+       -7.65
+      ]
+     ],
+     "label": "Reinforcements to Vila, 4-5 July"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       157.0,
+       -7.78
+      ],
+      [
+       157.3,
+       -8.0
+      ],
+      [
+       157.45,
+       -8.1
+      ]
+     ],
+     "label": "Barges to Bairoko"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       157.0,
+       -7.75
+      ],
+      [
+       156.8,
+       -7.3
+      ],
+      [
+       156.62,
+       -6.95
+      ]
+     ],
+     "label": "Kolombangara evacuated, 28 Sept to 3 Oct"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       156.62,
+       -6.95
+      ],
+      [
+       156.1,
+       -6.85
+      ],
+      [
+       155.75,
+       -6.78
+      ]
+     ],
+     "label": "To Buin by landing craft"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       156.62,
+       -7.65
+      ],
+      [
+       156.6,
+       -7.25
+      ],
+      [
+       156.62,
+       -6.95
+      ]
+     ],
+     "label": "Vella Lavella, 6-7 Oct"
+    }
+   ]
+  },
+  {
+   "key": "newgeorgia",
+   "title": "Munda and the northwest coast of New Georgia",
+   "labels": [
+    {
+     "n": "Munda airfield",
+     "at": [
+      157.265,
+      -8.33
+     ],
+     "k": "air",
+     "side": "b"
+    },
+    {
+     "n": "Munda Point",
+     "at": [
+      157.24,
+      -8.35
+     ],
+     "k": "point",
+     "side": "l"
+    },
+    {
+     "n": "Laiana",
+     "at": [
+      157.2,
+      -8.325
+     ],
+     "k": "beach",
+     "side": "t"
+    },
+    {
+     "n": "Zanana Beach",
+     "at": [
+      157.36,
+      -8.3
+     ],
+     "k": "beach",
+     "side": "r"
+    },
+    {
+     "n": "Rice Anchorage",
+     "at": [
+      157.69,
+      -8.0
+     ],
+     "k": "beach",
+     "side": "r"
+    },
+    {
+     "n": "Enogai",
+     "at": [
+      157.5,
+      -8.03
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Bairoko",
+     "at": [
+      157.43,
+      -8.09
+     ],
+     "k": "point",
+     "side": "b"
+    },
+    {
+     "n": "Baanga",
+     "at": [
+      157.1,
+      -8.28
+     ],
+     "k": "point",
+     "side": "b"
+    },
+    {
+     "n": "Arundel",
+     "at": [
+      157.0,
+      -8.15
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Blanche Channel",
+     "at": [
+      157.33,
+      -8.42
+     ],
+     "k": "sea"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      1
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       157.45,
+       -8.45
+      ],
+      [
+       157.4,
+       -8.37
+      ],
+      [
+       157.36,
+       -8.31
+      ]
+     ],
+     "label": "43rd Division, 2 July"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       157.74,
+       -7.97
+      ],
+      [
+       157.69,
+       -8.0
+      ]
+     ],
+     "label": "Rice Anchorage, 5 July"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       157.5,
+       -8.04
+      ],
+      [
+       157.42,
+       -8.2
+      ],
+      [
+       157.37,
+       -8.3
+      ]
+     ],
+     "label": "13th Infantry to Zanana"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       157.27,
+       -8.3
+      ],
+      [
+       157.31,
+       -8.31
+      ],
+      [
+       157.34,
+       -8.325
+      ]
+     ],
+     "label": "Munda defences"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       157.33,
+       -8.33
+      ],
+      [
+       157.37,
+       -8.31
+      ]
+     ],
+     "label": "Night attacks, mid-July"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       157.38,
+       -8.31
+      ],
+      [
+       157.33,
+       -8.31
+      ],
+      [
+       157.28,
+       -8.325
+      ]
+     ],
+     "label": "US advance from 25 July"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       157.26,
+       -8.32
+      ],
+      [
+       157.3,
+       -8.2
+      ],
+      [
+       157.32,
+       -8.1
+      ],
+      [
+       157.43,
+       -8.08
+      ]
+     ],
+     "label": "North, 3-5 Aug"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       157.43,
+       -8.07
+      ],
+      [
+       157.25,
+       -7.99
+      ],
+      [
+       157.15,
+       -7.96
+      ]
+     ],
+     "label": "To Kolombangara"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       157.2,
+       -8.32
+      ],
+      [
+       157.1,
+       -8.28
+      ],
+      [
+       157.02,
+       -8.16
+      ]
+     ],
+     "label": "Baanga and Arundel"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       157.0,
+       -8.14
+      ],
+      [
+       156.98,
+       -8.05
+      ],
+      [
+       156.98,
+       -7.96
+      ]
+     ],
+     "label": "To Kolombangara, 20-21 Sept"
+    }
+   ]
+  },
+  {
+   "key": "bougainville",
+   "title": "Torokina and the long march from Buin",
+   "labels": [
+    {
+     "n": "Cape Torokina",
+     "at": [
+      155.03,
+      -6.2
+     ],
+     "k": "beach",
+     "side": "l"
+    },
+    {
+     "n": "Piva strips",
+     "at": [
+      155.04,
+      -6.28
+     ],
+     "k": "air",
+     "side": "r"
+    },
+    {
+     "n": "Hill 700",
+     "at": [
+      155.1,
+      -6.25
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Buin",
+     "at": [
+      155.7,
+      -6.76
+     ],
+     "k": "air",
+     "side": "l"
+    },
+    {
+     "n": "Mosigetta",
+     "at": [
+      155.45,
+      -6.5
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Kieta",
+     "at": [
+      155.63,
+      -6.22
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Numa Numa",
+     "at": [
+      155.2,
+      -5.95
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Soraken",
+     "at": [
+      154.7,
+      -5.9
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Buka",
+     "at": [
+      154.62,
+      -5.42
+     ],
+     "k": "air",
+     "side": "r"
+    },
+    {
+     "n": "Shortland Is.",
+     "at": [
+      155.9,
+      -6.98
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Empress Augusta Bay",
+     "at": [
+      154.85,
+      -6.35
+     ],
+     "k": "sea"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      6
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       154.75,
+       -6.95
+      ],
+      [
+       154.85,
+       -6.6
+      ],
+      [
+       155.0,
+       -6.25
+      ]
+     ],
+     "label": "3rd Marine Division, 1 Nov"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       154.9,
+       -5.1
+      ],
+      [
+       154.85,
+       -5.8
+      ],
+      [
+       154.97,
+       -6.15
+      ]
+     ],
+     "label": "Counter-landing, 7 Nov"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       155.7,
+       -6.75
+      ],
+      [
+       155.4,
+       -6.5
+      ],
+      [
+       155.15,
+       -6.3
+      ],
+      [
+       155.06,
+       -6.22
+      ]
+     ],
+     "label": "Iwasa Detachment"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       155.7,
+       -6.75
+      ],
+      [
+       155.5,
+       -6.58
+      ],
+      [
+       155.3,
+       -6.45
+      ],
+      [
+       155.12,
+       -6.32
+      ]
+     ],
+     "label": "Trail from Buin, built for the attack"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "line",
+     "pts": [
+      [
+       154.99,
+       -6.19
+      ],
+      [
+       155.08,
+       -6.2
+      ],
+      [
+       155.1,
+       -6.29
+      ],
+      [
+       155.0,
+       -6.33
+      ]
+     ],
+     "label": "Torokina perimeter"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       155.25,
+       -6.0
+      ],
+      [
+       155.12,
+       -6.17
+      ],
+      [
+       155.07,
+       -6.23
+      ]
+     ],
+     "label": "Iwasa, north"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       155.25,
+       -6.5
+      ],
+      [
+       155.12,
+       -6.33
+      ],
+      [
+       155.05,
+       -6.28
+      ]
+     ],
+     "label": "Muda, west"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       154.85,
+       -6.05
+      ],
+      [
+       154.95,
+       -6.15
+      ],
+      [
+       155.0,
+       -6.2
+      ]
+     ],
+     "label": "Magata, northwest"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       155.04,
+       -6.3
+      ],
+      [
+       155.2,
+       -6.45
+      ],
+      [
+       155.45,
+       -6.55
+      ]
+     ],
+     "label": "Australians toward Buin, 1944-45"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       155.0,
+       -6.2
+      ],
+      [
+       154.85,
+       -5.95
+      ],
+      [
+       154.7,
+       -5.7
+      ]
+     ],
+     "label": "Australians toward Bonis"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1942-11-20",
+   "to": "1943-06-20",
+   "title": "The navy builds, the army follows",
+   "text": "Two army rifle companies and two antiaircraft battalions reached Munda on 20 and 21 November 1942, and navy construction troops landed on the 23rd to build an airfield. It was ready in mid-December. In February 1943 the 8th Combined Special Naval Landing Force under Rear Admiral Ota Minoru arrived, with the Yokosuka 7th SNLF at Kolombangara and the Kure 6th at Munda. The 229th Infantry reinforced Munda in April, and a 6th Division battalion relieved the 51st Division's battalion at Kolombangara. On 31 May all of these were put under Major General Sasaki Noboru as the Southeast Detachment. Rottman gives it 5,000 men and the naval force 5,500. The Japanese article says the total on New Georgia and Kolombangara was about 10,500.",
+   "units": [
+    "x-229inf",
+    "d38",
+    "d6"
+   ],
+   "at": [
+    157.27,
+    -8.33
+   ],
+   "src": [
+    "bk:rottman-south:65-67",
+    "ja:ニュージョージア島の戦い",
+    "bk:ness-1:402"
+   ]
+  },
+  {
+   "from": "1943-06-21",
+   "to": "1943-07-03",
+   "title": "The outposts fall and the Americans land at Zanana",
+   "text": "Marine and Army elements moved first against the outposts. Segi Point was taken on 21 June, Viru Harbour from 21 June to 1 July, Wickham Anchorage on Vangunu from 30 June to 3 July, and Rendova on 30 June. The defenders were small. The Japanese article says about 120 to 140 men held Rendova, and Rottman puts it at 290. About 170 men escaped from Viru. Rendova gave the Americans a place for heavy guns, and the Japanese article says they were firing at Munda 27 hours after landing. On 2 July the 43rd Division landed at Zanana Beach, about six miles east of Munda, after Laiana beach was passed over as too strong. Rottman (the Marine order of battle) says Segi Point was taken unopposed at 05:50 on 21 June by the 4th Raider Battalion with Army troops, that Viru Harbor held a platoon of the 229th Infantry and a naval detachment and lost 61 dead with 170 withdrawing, that Wickham Anchorage cost about 120 Japanese dead, and that Rendova was held by about 140 men, all killed, against a 6,300-man Army landing force.",
+   "units": [
+    "x-229inf"
+   ],
+   "at": [
+    157.34,
+    -8.3
+   ],
+   "src": [
+    "bk:rottman-south:66-68",
+    "ja:ニュージョージア島の戦い",
+    "en:New Georgia campaign",
+    "bk:rottman-usmc:284",
+    "bk:rottman-usmc:285"
+   ]
+  },
+  {
+   "from": "1943-07-04",
+   "to": "1943-07-13",
+   "title": "Kula Gulf and the 13th Infantry",
+   "text": "On the night of 4 July the Japanese ran about 4,000 troops by destroyer to Vila on Kolombangara. The 229th's third battalion was moved from Kolombangara to Munda on 4 July. In the same night the Americans landed at Rice Anchorage on the north coast. A naval battle in Kula Gulf followed on the 5th and 6th. The Japanese sent the 13th Infantry of the 6th Division north, across the jungle to Zanana. Around Triri a Japanese force of about 400 attacked on 8 July and was stopped. Enogai and Bairoko, held by about 1,500 men of II/45 Infantry and the Kure 6th SNLF, were the scene of fighting through July [[bk:rottman-south:67]]. On 12 and 13 July another battle was fought off Kolombangara. Rottman says the 1st Marine Raider Regiment and Army troops landed unopposed at Rice Anchorage at 02:00 on 5 July and seized the Dragons Peninsula, meeting a detachment of the Kure 6th, a platoon of the 229th, then the 2nd Battalion of the 13th Infantry and in mid-July the 2nd Battalion, 45th Infantry. He estimates 150 to 350 Japanese dead there.",
+   "units": [
+    "d6",
+    "x-229inf"
+   ],
+   "at": [
+    157.5,
+    -8.05
+   ],
+   "src": [
+    "en:New Georgia campaign",
+    "ja:ニュージョージア島の戦い",
+    "bk:rottman-south:66-67",
+    "bk:rottman-usmc:286",
+    "bk:rottman-usmc:287"
+   ]
+  },
+  {
+   "from": "1943-07-14",
+   "to": "1943-07-31",
+   "title": "Before Munda",
+   "text": "The Americans pushed west from Zanana over ridges and streams. Seven regiments of three divisions were drawn into the fight, five of them on a 2,000-yard front. The Japanese defended with machine guns, pillboxes and night attacks. The Japanese article says the 13th Infantry cut into the American position at Zanana on 15 July, and the English article says the 43rd Division command post was overrun on 17 July. Major General Griswold took field command in mid-July. On 25 July the Americans attacked with tanks. The Japanese used demolition charges against them and lost many men. The 13th Infantry's colonel was wounded on 28 July. On 31 July the fleet ordered the line shortened. Rottman says the 13th Infantry and support units reached Munda from Kolombangara in mid-July, and the 2nd Battalion of the 230th Infantry at the end of the month. He names seven Army infantry regiments of the 43rd, 37th and 25th Divisions at Munda.",
+   "units": [
+    "x-229inf",
+    "d6"
+   ],
+   "at": [
+    157.33,
+    -8.32
+   ],
+   "src": [
+    "bk:rottman-south:67",
+    "en:New Georgia campaign",
+    "ja:ニュージョージア島の戦い",
+    "bk:rottman-usmc:283",
+    "bk:rottman-usmc:286"
+   ]
+  },
+  {
+   "from": "1943-08-01",
+   "to": "1943-08-24",
+   "title": "Munda is lost and New Georgia is given up",
+   "text": "The defenders left the airfield on 3 and 4 August. Rottman says the Americans took it on 4 August. The English article says they entered unopposed on the 5th. About 2,500 Japanese were dead. On the night of 6 and 7 August the Americans sank three destroyers carrying about 950 reinforcements to Kolombangara in the battle of Vella Gulf. Sasaki asked to move to Kolombangara, which the 8th Area Army at first opposed. He moved his headquarters on 8 and 9 August. Baanga was taken on 20 August, after survivors moved to Arundel. The last Japanese troops left Bairoko by barge for Kolombangara on the night of 23 August. The US plan had called for 10 days and 15,000 men. Over 50,000 were used, and it took 35 days. US losses were 1,100 killed and almost 4,000 wounded [[bk:rottman-south:68]]. Hayashi says the Southeast Detachment gave up the Munda airfield on 4 August. Rottman says the Japanese withdrew north at the end of July, most survivors were evacuated in early August, and 2,483 dead were counted on New Georgia.",
+   "units": [
+    "x-229inf",
+    "d6",
+    "d38"
+   ],
+   "at": [
+    157.27,
+    -8.33
+   ],
+   "src": [
+    "bk:rottman-south:67-68",
+    "en:New Georgia campaign",
+    "ja:ニュージョージア島の戦い",
+    "bk:hayashi-kogun:66",
+    "bk:rottman-usmc:286"
+   ]
+  },
+  {
+   "from": "1943-08-15",
+   "to": "1943-10-07",
+   "title": "Bypassed: Vella Lavella, Arundel and Kolombangara",
+   "text": "On 15 August US troops landed on Vella Lavella, 40 miles northwest of Kolombangara, and cut it off. About 250 survivors and sailors held the island. The Japanese sent two companies of the 13th Infantry and some navy men to a barge base at Horaniu, and the force grew to about 750 men. New Zealand troops landed in September. All were taken off on 6 and 7 October. On Arundel the 13th Infantry fought from 27 August to 21 September. Its colonel was killed on 15 September. About 12,000 men on Kolombangara were taken off to Choiseul and Bougainville on 28 and 29 September and 1 to 3 October, by landing craft and destroyers. Rottman says the army learned how to evacuate: the Allies watched for reinforcements and were surprised by withdrawals [[bk:rottman-south:89]]. Rottman says 250 marooned sailors and stragglers held Vella Lavella, two rifle companies and a naval platoon of about 390 men set up the barge base on 17 August, and the total reached 750, with fewer than 150 killed before the evacuation on 6 and 7 October. He says the 14th Brigade Group of the 3rd New Zealand Division landed on 25 September. On 27 October the New Zealand 8th Brigade Group took Mono and Stirling in the Treasury Islands from 213 Japanese, killing 205 and taking eight prisoners.",
+   "units": [
+    "d6",
+    "x-229inf"
+   ],
+   "at": [
+    156.9,
+    -7.6
+   ],
+   "src": [
+    "bk:rottman-south:68-69",
+    "bk:rottman-south:89",
+    "ja:ニュージョージア島の戦い",
+    "en:New Georgia campaign",
+    "bk:rottman-usmc:290",
+    "bk:rottman-usmc:292",
+    "bk:rottman-usmc:303"
+   ]
+  },
+  {
+   "from": "1943-11-01",
+   "to": "1943-11-11",
+   "title": "Torokina",
+   "text": "On 1 November the 3rd Marine Division, about 7,500 men, landed at Cape Torokina in Empress Augusta Bay. The cape was held by 270 men of the 2nd Company, I/23 Infantry, and one gun. The Japanese article says the Marines lost 78 dead and 104 wounded in three days. Rottman puts the Japanese dead at almost 200. 17th Army had expected a landing near the Shortlands or Buin, and believed Torokina was a diversion. On 7 November about 850 men of the 17th Division came from Rabaul in a counter-landing and were nearly wiped out by the 9th. The 23rd Infantry under Major General Iwasa attacked from the northeast on 8 and 9 November. The Japanese article says about 1,200 men took part and the effort was called off on 11 November. Rottman gives H-Hour as 07:30 and says Japanese dead on the first day were 153 near the cape and 29 on Puruata Island, with 202 dead by 5 November and almost 300 more after the counter-landing. He names the counter-landing force as the 6th Company of the 2nd Battalion, 53rd Infantry and companies of the 2nd Battalion, 54th Infantry, 17th Division, 850 men. Rottman puts Japanese strength on Bougainville at 35,000 to 44,000; Hayashi says about 35,000. A Marine diversion landed on Choiseul from 27 October to 5 November, and on 29 November a Marine raid at Koiari Beach found over 1,200 Japanese and withdrew the same day, with 145 Japanese dead.",
+   "units": [
+    "d6",
+    "d17"
+   ],
+   "at": [
+    155.03,
+    -6.2
+   ],
+   "src": [
+    "bk:rottman-south:70-72",
+    "ja:ブーゲンビル島の戦い",
+    "bk:rottman-usmc:299",
+    "bk:rottman-usmc:300",
+    "bk:rottman-usmc:292",
+    "bk:hayashi-kogun:73"
+   ]
+  },
+  {
+   "from": "1943-11-12",
+   "to": "1944-03-07",
+   "title": "Bringing up the force",
+   "text": "The army sent more units to Bougainville. About 6,000 men of the 17th Division went to the north end, and the 4th South Seas Garrison Unit came from China [[bk:rottman-south:72]]. The Japanese article says they later became the 38th Independent Mixed Brigade, with the south left to the 6th Division. The sea route from Rabaul failed after the St. George Cape battle of 24 and 25 November. In December Hyakutake decided to attack the Americans. The Americans built airfields at Torokina and from 17 December raided Rabaul from them. The army built roads and stockpiled supplies. Rottman says almost everything had to go overland because most barges had been sunk.",
+   "units": [
+    "d6",
+    "d17"
+   ],
+   "at": [
+    155.4,
+    -6.5
+   ],
+   "src": [
+    "bk:rottman-south:72",
+    "ja:ブーゲンビル島の戦い",
+    "en:Bougainville campaign"
+   ]
+  },
+  {
+   "from": "1944-03-08",
+   "to": "1944-03-25",
+   "title": "The TA Operation",
+   "text": "The 17th Army opened its attack on 8 or 9 March. Rottman counts 11,700 assault troops and 3,700 support troops, and the English article about 12,000 of the 6th Division plus 3,000 reserves. They attacked from the northwest, north and northeast in six attacks. The Americans, about 62,000 of them, had twice as many men as the Japanese expected. The attackers took Hill 700 and Cannon Hill, then lost them on 12 March. A penetration near the Piva strip was thrown back. Rottman gives 5,400 Japanese dead and 7,000 wounded and says the retreat began on 25 March. The English article ends the battle on 27 March. The 45th Infantry lost over 80 percent. Most heavy weapons were lost.",
+   "units": [
+    "d6",
+    "d17"
+   ],
+   "at": [
+    155.06,
+    -6.25
+   ],
+   "src": [
+    "bk:rottman-south:72",
+    "en:Bougainville campaign",
+    "ja:ブーゲンビル島の戦い",
+    "ja:第6師団 (日本軍)"
+   ]
+  },
+  {
+   "from": "1944-04-01",
+   "to": "1945-08-21",
+   "title": "Hunger and the Australian advance",
+   "text": "After the March defeat the army fell back to the north and south ends. The rice ration was cut from 750 grams to 250 in April 1944 and stopped from September. Units grew sweet potatoes, and the navy's paymaster officers set up farms. Australians replaced the Americans from October to December 1944 and pushed south and north. In March and April 1945 they fought at Slater's Knoll, and in April and May on the Hongorai River. The Japanese attacks in April cost over 1,600 casualties. In the last phase the English article counts 8,500 Japanese killed in combat and 9,800 dead from disease and hunger. The surrender was signed on 8 September at Torokina. Prisoners were held on Fauro Island, where about 10 percent died.",
+   "units": [
+    "d6",
+    "d17"
+   ],
+   "at": [
+    155.45,
+    -6.5
+   ],
+   "src": [
+    "en:Bougainville campaign",
+    "ja:ブーゲンビル島の戦い",
+    "ja:第6師団 (日本軍)"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": "x-229inf",
+   "name": "229th Infantry (38th Division)",
+   "role": "Core of the Munda garrison from April 1943. Part of the Southeast Detachment",
+   "strength": "Three battalions",
+   "commander": "Rottman names Col. Tomonari Satoshi; the Japanese article gives that name to the 13th Infantry",
+   "fate": "Largely lost at Munda and on Baanga. Survivors went to Kolombangara. Returned to the 38th Division at Rabaul",
+   "src": [
+    "bk:rottman-south:67",
+    "ja:ニュージョージア島の戦い"
+   ]
+  },
+  {
+   "unit": "d6",
+   "name": "13th Infantry (6th Division)",
+   "role": "Sent from Bougainville and Kolombangara to Munda in July 1943; covered the withdrawal. Fought at Arundel",
+   "strength": "Three battalions, Southeast Detachment",
+   "commander": "Col. Hirata Genjiro (Rottman); Col. Tomonari Satoshi (Japanese article, wounded 28 July, killed 15 September)",
+   "fate": "Evacuated to Kolombangara 20 September 1943, then Bougainville",
+   "src": [
+    "bk:rottman-south:67",
+    "ja:ニュージョージア島の戦い"
+   ]
+  },
+  {
+   "unit": "d6",
+   "name": "6th Division on Bougainville",
+   "role": "Main army force in the south, around Buin. Led the March 1944 attack with the 13th, 23rd and 45th Infantry and 6th Field Artillery",
+   "strength": "About 12,000 (English article); infantry reduced to 4,923 after March 1944 and 1,654 at the surrender (Japanese article)",
+   "commander": "Lt. Gen. Kanda Masatane",
+   "fate": "In southern Bougainville until the surrender. Interned on Fauro Island",
+   "src": [
+    "bk:rottman-south:72",
+    "en:Bougainville campaign",
+    "ja:第6師団 (日本軍)"
+   ]
+  },
+  {
+   "unit": "d17",
+   "name": "17th Division (parts)",
+   "role": "53rd, 54th and 81st Infantry. Sent from Rabaul to north and east Bougainville, and a counter-landing in November 1943",
+   "strength": "About 6,000 sent in November 1943 (Rottman)",
+   "commander": "Not given in these sources",
+   "fate": "81st Infantry later in the 38th Independent Mixed Brigade; the division ended at Rabaul",
+   "src": [
+    "bk:rottman-south:72",
+    "ja:ブーゲンビル島の戦い"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "8th Combined Special Naval Landing Force",
+   "role": "Kure 6th SNLF at Munda, Enogai and Bairoko; Yokosuka 7th at Kolombangara; construction and antiaircraft units",
+   "strength": "About 5,500 (Rottman); about 4,000 landing troops and 3,600 builders (Japanese article); Rottman (Marine order of battle): 5,000 men of the 8th Fleet",
+   "commander": "Rear Adm. Ota Minoru",
+   "fate": "Worn down; renamed in December 1943 as the 14th Base Force, 88th and 89th Guard Units",
+   "src": [
+    "bk:rottman-south:65-67",
+    "ja:ニュージョージア島の戦い",
+    "bk:ness-1:402",
+    "bk:rottman-usmc:283"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "17th Army and 8th Fleet on Bougainville",
+   "role": "Army headquarters at Buin; navy 1st Base Force at Faisi and Sasebo 6th SNLF",
+   "strength": "About 40,000 army and 20,000 navy (Japanese article); 38,000 before the landing (Rottman)",
+   "commander": "Lt. Gen. Hyakutake Harukichi; Vice Adm. Samejima Tomoshige",
+   "fate": "Surrendered in September 1945",
+   "src": [
+    "bk:rottman-south:70",
+    "ja:ブーゲンビル島の戦い",
+    "en:Bougainville campaign"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "XIV Corps on New Georgia",
+   "role": "43rd and 37th Divisions, parts of the 25th Division and the 4th Raider Battalion; New Zealand 3rd Division on Vella Lavella",
+   "strength": "32,000 Army and 1,700 Marines planned (EN); over 50,000 committed (Rottman); Rottman: the original plan was 15,000 men against 9,000 Japanese and over 50,000 were committed, with seven Army regiments of the 43rd, 37th and 25th Divisions fighting at Munda, and 1,004 Marines in the assault phase",
+   "commander": "Maj. Gen. Griswold",
+   "fate": "Took Munda; over 5,000 casualties and four divisions used in the campaign (EN)",
+   "src": [
+    "en:New Georgia campaign",
+    "bk:rottman-south:68",
+    "bk:rottman-usmc:283"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "Torokina perimeter",
+   "role": "3rd Marine Division, then Americal and 37th Divisions; Rottman: 3rd Marine Division landed 07:30, 1 November, and the Army 37th Division arrived 7 to 19 November",
+   "strength": "About 62,000 (Rottman)",
+   "commander": "Lt. Gen. Griswold",
+   "fate": "Held; fewer than 300 dead in March 1944 (Rottman)",
+   "src": [
+    "bk:rottman-south:72",
+    "en:Bougainville campaign",
+    "bk:rottman-usmc:299"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "Australian II Corps",
+   "role": "3rd Division, 11th and 23rd Brigades. Took over from November 1944",
+   "strength": "Just over 30,000",
+   "commander": "Lt. Gen. Savige",
+   "fate": "516 dead in the last phase",
+   "src": [
+    "en:Bougainville campaign"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "3rd New Zealand Division, Pacific Section",
+   "role": "Landed on Vella Lavella (14th Brigade Group) on 25 September 1943 and on Mono and Stirling in the Treasury Islands (8th Brigade Group)",
+   "strength": "About 10,000, two brigade groups",
+   "commander": "Not given",
+   "fate": "Seized the Green Islands in February and March 1944, then withdrawn and disbanded in October 1944",
+   "side": "us",
+   "src": [
+    "bk:rottman-usmc:292",
+    "bk:rottman-usmc:303"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "Supply, hunger and \"Grave Island\"",
+   "text": [
+    "Munda had to be fed by a chain of boats. Destroyers could reach Kolombangara. Small landing craft then took stores across the water to New Georgia in what the Japanese called ant transport. Many destroyers were lost, and the Japanese article says the area became known as the destroyers' graveyard. By February 1944 supplies to Bougainville had stopped altogether [[ja:ブーゲンビル島の戦い]].",
+    "On Bougainville the rations fell from 750 grams of rice to 250 in April 1944 and to nothing from September [[en:Bougainville campaign]]. Soldiers ate coconuts, sweet potatoes and taro. Malaria spread among the weakened men. Gardens were attacked by aircraft. The Japanese article says Guadalcanal was called starvation island and Bougainville was called grave island. It says the navy lost fewer men than the army, and credits young paymaster officers who set up farms early. General Kanda later wrote that the attack was set for March because the food would run out then, and that no amount of spirit training meant anything in front of hunger [[ja:ブーゲンビル島の戦い]]."
+   ],
+   "src": [
+    "ja:ニュージョージア島の戦い",
+    "ja:ブーゲンビル島の戦い",
+    "en:Bougainville campaign"
+   ]
+  },
+  {
+   "title": "Command, defenses and evacuations",
+   "text": [
+    "On New Georgia the Japanese had no single commander. The Southeast Detachment was under the 17th Army for administration and under the 8th Fleet for operations [[bk:rottman-south:66]]. The services argued over destroyers and over whether to land troops on Rendova. At a conference on 2 July an army staff officer wrote that he had not realized how far the navy's strength had fallen. Sasaki wanted to recapture Rendova but there were no landing craft left.",
+    "Rottman calls the Japanese defense of Munda audacious and says it, with the terrain, made the American advance slow. The 17th Army had learned at Guadalcanal that small piecemeal attacks on an American perimeter would fail, so it planned one large attack on Torokina. The attack failed. The Japanese army staff history, quoted in the Japanese article, says the army kept repeating the same pattern without fixing its main flaw. The army did get good at evacuation. Rottman says that at Guadalcanal, New Georgia, Kolombangara, Buna and Salamaua the troops left most of their weapons and stores behind, but most of the men got away."
+   ],
+   "src": [
+    "bk:rottman-south:66",
+    "bk:rottman-south:72",
+    "bk:rottman-south:89",
+    "ja:ニュージョージア島の戦い",
+    "ja:ブーゲンビル島の戦い"
+   ]
+  },
+  {
+   "title": "Civilians, prisoners and the surrender",
+   "text": [
+    "The English article cites estimates that the people of Bougainville fell by a quarter, from over 52,000 in 1943 to under 40,000 by 1946. About 23,500 troops and laborers surrendered in September 1945.",
+    "The Japanese article says that after the March 1944 battle the American 37th Division commander ordered that surrendering Japanese be shot, and that many were killed. It gives no figure. It also says the surrendered men were first collected at Torokina, where some were robbed of watches and rank badges, and then held on Fauro Island. Conditions there were poor and about 10 percent died of malaria and other illness. Repatriation began in February 1946."
+   ],
+   "src": [
+    "en:Bougainville campaign",
+    "ja:ブーゲンビル島の戦い"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Sasaki Noboru",
+   "ja": "佐々木登",
+   "who": "Major general. Commanded the 38th Infantry Group and the Southeast Detachment on New Georgia and Kolombangara",
+   "src": [
+    "bk:rottman-south:65-67",
+    "ja:ニュージョージア島の戦い"
+   ]
+  },
+  {
+   "name": "Ota Minoru",
+   "ja": "大田実",
+   "who": "Rear admiral. Commanded the 8th Combined Special Naval Landing Force at Munda",
+   "src": [
+    "bk:rottman-south:65",
+    "ja:ニュージョージア島の戦い"
+   ]
+  },
+  {
+   "name": "Tomonari Satoshi",
+   "ja": "友成敏",
+   "who": "Colonel. Commander of the 13th Infantry in the Japanese article; wounded 28 July and killed on 15 September 1943",
+   "src": [
+    "ja:ニュージョージア島の戦い",
+    "bk:rottman-south:67"
+   ]
+  },
+  {
+   "name": "Hyakutake Harukichi",
+   "ja": "百武晴吉",
+   "who": "Lieutenant general. Commanded the 17th Army on Bougainville and ordered the TA Operation",
+   "src": [
+    "en:Bougainville campaign",
+    "ja:ブーゲンビル島の戦い"
+   ]
+  },
+  {
+   "name": "Kanda Masatane",
+   "ja": "神田正種",
+   "who": "Lieutenant general. Commanded the 6th Division and signed the surrender at Torokina on 8 September 1945",
+   "src": [
+    "en:Bougainville campaign",
+    "ja:ブーゲンビル島の戦い",
+    "ja:第6師団 (日本軍)"
+   ]
+  },
+  {
+   "name": "Samejima Tomoshige",
+   "ja": "鮫島具重",
+   "who": "Vice admiral commanding the 8th Fleet. Signed the surrender with Kanda",
+   "src": [
+    "ja:ニュージョージア島の戦い",
+    "ja:ブーゲンビル島の戦い"
+   ]
+  }
+ ],
+ "differ": [
+  "Japanese strength on New Georgia, June 1943: the Japanese article says about 10,500 on New Georgia and Kolombangara together. The English article says 10,500 on New Georgia and 9,000 on Kolombangara. Rottman lists 5,000 in the Southeast Detachment and 5,500 in the 8th CSNLF.",
+  "Men on Kolombangara taken off: about 12,000 in the Japanese article (8,000 by landing craft, 4,000 by destroyer). Rottman has 10,000 in one place and over 12,400 in another [[bk:rottman-south:68]].",
+  "Fall of Munda airfield: the defenders left on 3 and 4 August (Japanese article); the Americans took it on 4 August (Rottman) or entered on 5 August (English article).",
+  "The Japanese night attack at Zanana: 15 July in the Japanese article, 17 July in the English article.",
+  "Colonel Tomonari Satoshi commands the 13th Infantry in the Japanese article but the 229th in Rottman, who names Col. Hirata Genjiro for the 13th.",
+  "Rottman names the 6th Division's commander as Hyakutake; the Japanese and English articles give Kanda.",
+  "TA Operation: Rottman has Y-Day on 8 March and 11,700 assault troops with 3,700 support; the English article has the attack opening on 9 March with 12,000 plus 3,000 reserves; the Japanese article says nearly 20,000 and 8 March. The end was 25 March in Rottman and the Japanese article, 27 March in the English article. Casualties: 5,400 dead and 7,000 wounded (Rottman), 5,400 and 7,100 (English), about 13,000 casualties of which at least 4,000 from disease (Japanese).",
+  "Japanese strength on Bougainville: 40,000 army and 20,000 navy (Japanese article); 38,000 on the islands in 1943 and 31,000 in 1944 (Rottman); 45,000 to 65,000 including laborers (the English article, quoting Allied estimates).",
+  "6th Division infantry: the Japanese article says 4,923 after the March attack, 1,787 of them wounded; the English article on the division reads 1,787 as the number who were left of 4,923.",
+  "US regiments at Munda: Rottman names the 43rd, 37th and 35th Divisions; the English article names the 25th Division as the later reinforcement and does not mention the 35th.",
+  "Rendova garrison: 120 to 140 men (Japanese article) or 290 (Rottman).",
+  "End of fighting on Bougainville: the English article gives 21 August 1945. The Japanese article says fighting stopped after 15 August, weapons were handed over on 3 September and the papers were signed on 8 September.",
+  "Southeast Detachment: Hayashi says about 10,000 men under Major General Sasaki Minoru (with the name in that order), against the 5,000 of the Rottman (South Pacific) figure. Rottman's Marine order of battle gives the 17th Army contingent as 5,500 men and the 8th Fleet's as 5,000, the reverse of the split quoted in the Rottman volume used above.",
+  "Rendova garrison: the Japanese article gives 120 to 140 men. The Rottman volume on the South Pacific gives 290. Rottman's Marine order of battle gives about 140, all killed.",
+  "Hayashi says U.S. troops landed on Rendova on 30 June in a force of about two divisions. Rottman gives a 6,300-man Army landing force for Rendova itself.",
+  "Japanese on Bougainville before the landing: Hayashi says about 35,000. Rottman's Marine order of battle says 35,000 to 44,000 under the 17th Army, naming the 17th Division, the 4th South Seas Garrison Unit, the 2nd Shipping Group and the 15th Antiaircraft Group.",
+  "Japanese dead on New Georgia: Rottman's Marine order of battle counts 2,483 dead, most at Munda Point, and says the total is unknown. Vella Lavella: Rottman says fewer than 150 Japanese were killed of 750.",
+  "This page: 'On 2 July the 43rd Division landed at Zanana Beach, about six miles east of Munda'. Morton gives the same date but says the main landing was on the southern coast 'west of Munda Point' (probably Morton's slip, since Zanana lies east) [[bk:morton-strategy:507]]",
+  "This page: 'Wickham Anchorage on Vangunu from 30 June to 3 July'. Morton says the anchorage was secure by 4 July, after the first landing went to the wrong beach and re-embarked [[bk:morton-strategy:506]]",
+  "This page: 'Major General Griswold took field command in mid-July' and the forces list 'XIV Corps on New Georgia'. Morton says the New Georgia Occupation Force was formed under Maj. Gen. Hester of the 43d Division (with a Marine Raider regiment, a defense battalion and Fijian commandos), Griswold took it over at 2400 on 15 July under Harmon as Halsey's deputy for ground operations, and Brig. Gen. Hodge replaced Hester at the 43d Division on 29 July [[bk:morton-strategy:504]] [[bk:morton-strategy:509]] [[bk:morton-strategy:511]]",
+  "This page: 'On 27 October the New Zealand 8th Brigade Group took Mono and Stirling in the Treasury Islands'. Morton says the Treasury Islands were seized on 27 October by New Zealand and American troops, the same day Marines landed on Choiseul as a feint [[bk:morton-strategy:575]]",
+  "This page: Torokina strength 'about 62,000' (March 1944). Morton gives 44,000 men inside the perimeter when XIV Corps took over from I Marine Amphibious Corps on 15 December 1943, with the Americal Division replacing the 3d Marine Division from the end of that month; this is a different date, not a clash [[bk:morton-strategy:578]]"
+ ],
+ "sources": [
+  "ja:ニュージョージア島の戦い",
+  "ja:ブーゲンビル島の戦い",
+  "en:New Georgia campaign",
+  "en:Bougainville campaign",
+  "ja:第6師団 (日本軍)",
+  "en:6th Division (Imperial Japanese Army)",
+  "bk:rottman-south",
+  "bk:ness-1",
+  "bk:rottman-usmc",
+  "bk:hayashi-kogun",
+  "bk:morton-strategy:504",
+  "bk:morton-strategy:506",
+  "bk:morton-strategy:507",
+  "bk:morton-strategy:509",
+  "bk:morton-strategy:511",
+  "bk:morton-strategy:575",
+  "bk:morton-strategy:578"
+ ]
+}

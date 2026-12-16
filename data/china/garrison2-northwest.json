@@ -1,0 +1,918 @@
+{
+ "group": "Garrison 2, northwest",
+ "units": [
+  {
+   "id": "c-ag17",
+   "name": "17th Army Group (Ma Hongkui)",
+   "zh": "第十七集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa8",
+   "rows": [
+    {
+     "from": "1938-01",
+     "to": "1939-12",
+     "place": "Ningxia, around Yinchuan",
+     "ll": [
+      106.3,
+      38.5
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "Ma Hongkui's Ningxia army group, with the 81st Army and Ningxia garrison and cavalry brigades, is the first formation listed under the 8th War Area in 1938 and again in the post-Wuhan chart. The sources give the province, not a station; Yinchuan is assumed. The post-Wuhan chart names Ma Hongbin as army-group commander where the 1938 chart has Ma Hongkui; Ma Hongbin was in fact deputy commander from April 1939. [[bk:hsu-chang:219]] [[bk:hsu-chang:292]] [[zh:国民革命军第八十一军]]",
+     "src": [
+      "bk:hsu-chang:219",
+      "bk:hsu-chang:292",
+      "zh:国民革命军第八十一军"
+     ]
+    },
+    {
+     "from": "1944-04",
+     "to": "1945-08",
+     "place": "Ningxia (11th and 81st Armies), around Yinchuan and Zhongwei",
+     "ll": [
+      106.0,
+      38.0
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "The winter-1944 chart lists the 17th Army Group (Ma Hongkui) under the 8th War Area with the 11th Army (16th Division, 6th and 31st Provisional Divisions, two cavalry brigades) and the 81st Army (35th Division and 60th Division). The 81st Army was back at Zhongwei by the end of 1943. [[bk:hsu-chang:444-445]] [[zh:抗日战争第八战区]] [[zh:国民革命军第八十一军]]",
+     "src": [
+      "bk:hsu-chang:444-445",
+      "zh:抗日战争第八战区",
+      "zh:国民革命军第八十一军"
+     ]
+    }
+   ],
+   "note": "Ningxia army group of Ma Hongkui, the Ma clique's main force on the Ningxia side of the 8th War Area.",
+   "src": [
+    "bk:hsu-chang:219",
+    "bk:hsu-chang:444-445",
+    "zh:抗日战争第八战区"
+   ]
+  },
+  {
+   "id": "c-a81",
+   "name": "81st Army (Ma Hongbin)",
+   "zh": "第八十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag17",
+   "rows": [
+    {
+     "from": "1938-05",
+     "to": "1940-01-31",
+     "place": "Western Suiyuan, Urad Middle Banner (Wubulangkou and Sidetang)",
+     "ll": [
+      107.8,
+      41.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "vs": [
+      "mongolia"
+     ],
+     "note": "In May 1938 Ma Hongbin was made commander of the Western Suiyuan defence and took the 35th Division to the Urad Middle Banner villages of Wubulangkou, Sidetang and Wulan Nur, with two Ningxia cavalry brigades at Wuyuan and the Lang Shan under his orders and a garrison brigade at Dengkou as reserve. The exact coordinates of those villages are not in the sources, so the point is the middle of the area. [[zh:国民革命军第八十一军]]",
+     "src": [
+      "zh:国民革命军第八十一军"
+     ]
+    },
+    {
+     "from": "1940-04",
+     "to": "1941-12",
+     "place": "Yellow River south bank, Dalad Banner (north Ordos)",
+     "ll": [
+      109.8,
+      40.4
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "mongolia"
+     ],
+     "note": "In May 1940 the army left western Suiyuan for the north of Ikh Ju League and took over river defence on the south bank of the Yellow River in Dalad Banner, where locals called it the Ningxia West Army. The Japanese Mongolia Garrison Army report of Feb 1940 already puts it with the 35th and 6th Cavalry Armies in Ordos and Ningxia after the fall of Wuyuan. [[zh:国民革命军第八十一军]] [[bk:senshi-090:98-99]]",
+     "src": [
+      "zh:国民革命军第八十一军",
+      "bk:senshi-090:98-99"
+     ]
+    },
+    {
+     "from": "1942-01",
+     "to": "1943-11",
+     "place": "Dashuwan and Taolimin, Yellow River south of Baotou",
+     "ll": [
+      110.2,
+      40.5
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "mongolia"
+     ],
+     "note": "From early 1942 the army was stationed at Dashuwan and Taolimin on the Ordos bank south of Baotou, facing the Japanese-held rail line. [[zh:国民革命军第八十一军]]",
+     "src": [
+      "zh:国民革命军第八十一军"
+     ]
+    },
+    {
+     "from": "1943-12",
+     "to": "1945-08",
+     "place": "Zhongwei, Ningxia",
+     "ll": [
+      105.2,
+      37.5
+     ],
+     "q": "sure",
+     "r": 25,
+     "note": "At the end of 1943 Fu Zuoyi took over all defence of western Suiyuan and the army fell back to Zhongwei in Ningxia, converting its independent 35th Brigade into the Provisional 60th Division. The 1944 chart still lists the 81st Army (35th and 60th Divisions) under Ma Hongkui. This rests on one Chinese Wikipedia account. [[zh:国民革命军第八十一军]] [[bk:hsu-chang:445]]",
+     "src": [
+      "zh:国民革命军第八十一军",
+      "bk:hsu-chang:445"
+     ]
+    }
+   ],
+   "note": "Ma Hongbin's Ningxia cavalry-infantry army; held western Suiyuan 1938 to 1940, then the Ordos bank, then returned home.",
+   "src": [
+    "zh:国民革命军第八十一军",
+    "bk:hsu-chang:292"
+   ]
+  },
+  {
+   "id": "c-a35",
+   "name": "35th Army (Dong Qiwu)",
+   "zh": "第三十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag7",
+   "rows": [
+    {
+     "from": "1940-01-01",
+     "to": "1940-02-03",
+     "place": "Wuyuan and the Hetao in western Suiyuan",
+     "ll": [
+      108.3,
+      41.1
+     ],
+     "q": "sure",
+     "r": 30,
+     "vs": [
+      "mongolia",
+      "d26"
+     ],
+     "ev": "winter",
+     "note": "After the December 1939 raid on Baotou the Japanese report the 35th Army's main body, about 30,000 men under Fu Zuoyi, in prepared positions around Wuyuan, its home base. The Mongolia Garrison Army attacked on 28 January and took Wuyuan on 3 February. [[bk:senshi-090:94-95]] [[bk:senshi-090:96-97]] [[bk:hsu-chang:331]]",
+     "src": [
+      "bk:senshi-090:94-95",
+      "bk:senshi-090:96-97",
+      "bk:hsu-chang:331"
+     ]
+    },
+    {
+     "from": "1940-02-04",
+     "to": "1940-03-15",
+     "place": "Ordos and Ningxia border, south of the Yellow River, or the Wuyuan outskirts",
+     "ll": [
+      107.0,
+      40.4
+     ],
+     "q": "disputed",
+     "r": 120,
+     "vs": [
+      "mongolia",
+      "d26"
+     ],
+     "note": "After Wuyuan fell the main force pulled out. Guo and the Japanese official history say the 35th, 6th Cavalry and 81st Armies, about 30,000 men, fled to Ikh Ju League and Ningxia; Hsu and Chang say only that they withdrew to the outskirts, awaiting a counterattack. The point is the Ningxia border near Dengkou. [[bk:guo-zhengmian:p0929]] [[bk:guo-zhengmian:p0930]] [[bk:senshi-090:96-97]] [[bk:hsu-chang:331]]",
+     "src": [
+      "bk:guo-zhengmian:p0929",
+      "bk:guo-zhengmian:p0930",
+      "bk:senshi-090:96-97",
+      "bk:hsu-chang:331"
+     ]
+    },
+    {
+     "from": "1940-04-01",
+     "to": "1940-04-30",
+     "place": "Wuyuan, western Suiyuan",
+     "ll": [
+      108.3,
+      41.1
+     ],
+     "q": "sure",
+     "r": 30,
+     "vs": [
+      "mongolia",
+      "d26"
+     ],
+     "note": "The 35th Army and the Suiyuan guerrillas retook Wuyuan on 21 March, were pushed back again around 26 March, and He Yingqin's account says Wuyuan was firmly retaken on 1 April and the old positions restored. [[bk:hsu-chang:331-332]] [[bk:he-8years:p0137]] [[bk:senshi-090:98-99]]",
+     "src": [
+      "bk:hsu-chang:331-332",
+      "bk:he-8years:p0137",
+      "bk:senshi-090:98-99"
+     ]
+    },
+    {
+     "from": "1940-05",
+     "to": "1944-06",
+     "place": "Hetao between Wuyuan and Linhe, western Suiyuan",
+     "ll": [
+      107.9,
+      41.0
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "mongolia"
+     ],
+     "note": "The army kept the Hetao as its base after the Wuyuan battle; the 8th War Area attacked toward Baotou from here in 1941 and the Japanese still describe a Chongqing army at Wuyuan in 1942. No source gives a more exact station for these years. [[bk:senshi-050:76-77]] [[bk:hsu-chang:481-482]] [[bk:hsu-chang:485]]",
+     "src": [
+      "bk:senshi-050:76-77",
+      "bk:hsu-chang:481-482",
+      "bk:hsu-chang:485"
+     ]
+    },
+    {
+     "from": "1944-07-19",
+     "to": "1944-07-29",
+     "place": "Yellow River south bank south of Baotou: Xincheng, Dashuwan, Zhaojun Tomb",
+     "ll": [
+      110.2,
+      40.45
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "mongolia",
+      "d26"
+     ],
+     "note": "On 19 July 1944 the 35th Army and the Northeast Advance Force attacked in three columns to clear the south bank of the Yellow River opposite Baotou, recovered Xincheng, Sunkai and Jitan and took all the Japanese strong points south of Baotou by 29 July, engaging elements of the Japanese cavalry and 26th divisions. [[bk:hsu-chang:485]]",
+     "src": [
+      "bk:hsu-chang:485"
+     ]
+    },
+    {
+     "from": "1944-12",
+     "to": "1945-08",
+     "place": "Western Suiyuan, under Fu Zuoyi (101st, New 31st, New 32nd Divisions)",
+     "ll": [
+      108.0,
+      41.0
+     ],
+     "q": "approx",
+     "r": 120,
+     "note": "The winter-1944 chart lists the 35th Army (Dong Qiwu) with the 101st, New 31st and New 32nd Divisions in Fu Zuoyi's command in the 8th War Area; the chart gives no station. [[bk:hsu-chang:444]]",
+     "src": [
+      "bk:hsu-chang:444"
+     ]
+    }
+   ],
+   "note": "Fu Zuoyi's own army, the main Chinese force in the Hetao, and the one that raided Baotou in 1939 and retook Wuyuan in 1940.",
+   "src": [
+    "bk:hsu-chang:444",
+    "bk:hsu-chang:361",
+    "bk:senshi-090:94-95"
+   ]
+  },
+  {
+   "id": "c-cav6",
+   "name": "6th Cavalry Army (Men Bingyue)",
+   "zh": "騎兵第六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag7",
+   "rows": [
+    {
+     "from": "1939-12-18",
+     "to": "1939-12-31",
+     "place": "Between Guisui (Hohhot) and Salaqi, Suiyuan",
+     "ll": [
+      111.0,
+      40.7
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "mongolia"
+     ],
+     "ev": "winter",
+     "note": "In the Winter Offensive the 8th War Area ordered the Advance Force and the 6th Cavalry Army to cut the railway and the area between Guisui and Salaqi so that no reinforcements could reach Baotou. [[bk:hsu-chang:330]]",
+     "src": [
+      "bk:hsu-chang:330"
+     ]
+    },
+    {
+     "from": "1940-02-04",
+     "to": "1940-03-15",
+     "place": "Ordos and Ningxia border, south of the Yellow River",
+     "ll": [
+      107.0,
+      40.4
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "mongolia",
+      "d26"
+     ],
+     "note": "The Japanese record the 35th, 6th Cavalry (Men Bingyue) and 81st Armies, about 30,000 men, retreating to Ningxia and Ikh Ju League after Wuyuan fell. [[bk:senshi-090:96-97]]",
+     "src": [
+      "bk:senshi-090:96-97"
+     ]
+    }
+   ],
+   "note": "Mongol-Han cavalry army under Fu Zuoyi's army group; the Hsu chart of 1937 lists it as the 6th Cavalry Corps.",
+   "src": [
+    "bk:hsu-chang:330",
+    "bk:hsu-chang:321"
+   ]
+  },
+  {
+   "id": "c-neaf",
+   "name": "Northeast Advance Force (Ma Zhanshan)",
+   "zh": "東北挺進軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-wa8",
+   "rows": [
+    {
+     "from": "1939-12-18",
+     "to": "1939-12-31",
+     "place": "Between Guisui and Salaqi, Suiyuan",
+     "ll": [
+      111.0,
+      40.7
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "mongolia"
+     ],
+     "ev": "winter",
+     "note": "Ordered with the 6th Cavalry Army to cut the Beijing-Suiyuan railway between Guisui and Salaqi during the Baotou attack. [[bk:hsu-chang:330]]",
+     "src": [
+      "bk:hsu-chang:330"
+     ]
+    },
+    {
+     "from": "1941-06-30",
+     "to": "1941-07-07",
+     "place": "Railway and roads north-east of Baotou: Salaqi, Anbei, Guyang",
+     "ll": [
+      110.7,
+      40.8
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "mongolia"
+     ],
+     "note": "On 30 June 1941, to relieve the Japanese drive in southern Shanxi, the 8th War Area attacked in three columns between Suiyuan and Baotou, at Yinjiangyaozi south-east of Salaqi, Zhouzhu to Baotou, and Taiyang south-east of Anbei, and cut the Suiyuan-Baotou line on 5 July. The book names the 30th Army with the Northeast Advance Force; that is probably the 35th. [[bk:hsu-chang:481-482]]",
+     "src": [
+      "bk:hsu-chang:481-482"
+     ]
+    },
+    {
+     "from": "1944-07-19",
+     "to": "1944-07-29",
+     "place": "Yellow River south bank south of Baotou",
+     "ll": [
+      110.2,
+      40.45
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "mongolia",
+      "d26"
+     ],
+     "note": "Took part with the 35th Army in the July 1944 clearing of the south bank opposite Baotou. [[bk:hsu-chang:485]]",
+     "src": [
+      "bk:hsu-chang:485"
+     ]
+    },
+    {
+     "from": "1944-12",
+     "to": "1945-08",
+     "place": "Western Suiyuan, under Fu Zuoyi",
+     "ll": [
+      108.5,
+      41.0
+     ],
+     "q": "approx",
+     "r": 130,
+     "note": "Ma Zhanshan's force is listed directly under Fu Zuoyi in the winter-1944 chart; no station is given. [[bk:hsu-chang:444]]",
+     "src": [
+      "bk:hsu-chang:444"
+     ]
+    }
+   ],
+   "note": "Ma Zhanshan's guerrilla-cavalry force, left on the Suiyuan front after the Manchurian army was moved south.",
+   "src": [
+    "bk:hsu-chang:444",
+    "bk:hsu-chang:330"
+   ]
+  },
+  {
+   "id": "c-fzy",
+   "name": "Fu Zuoyi's command, 8th War Area deputy command",
+   "zh": "第八戰區副司令長官部（傅作義）",
+   "side": "nra",
+   "level": "hq",
+   "parent": "c-wa8",
+   "rows": [
+    {
+     "from": "1944-12",
+     "to": "1945-08",
+     "place": "Western Suiyuan and northern Shaanxi, Hetao and Ordos",
+     "ll": [
+      108.8,
+      40.0
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "mongolia"
+     ],
+     "note": "By the winter-1944 chart Fu Zuoyi, deputy commander of the 8th War Area, commanded the 22nd, 35th and 67th Armies, the 3rd Provisional Army, 4th Cavalry Army, Northeast Advance Force, the Shaanxi-Shanxi-Suiyuan border command under Deng Baoshan and a 25th Artillery Regiment, all facing the Mongolia Garrison Army. Where his headquarters stood is not in the sources used. [[bk:hsu-chang:444-445]]",
+     "src": [
+      "bk:hsu-chang:444-445"
+     ]
+    }
+   ],
+   "note": "Fu Zuoyi's field command for the northern half of the war area; Zhu Shaoliang stayed the war area commander.",
+   "src": [
+    "bk:hsu-chang:444-445"
+   ]
+  },
+  {
+   "id": "c-a67nw",
+   "name": "67th Army (Northwest, He Wending)",
+   "zh": "第六十七軍（何文鼎）",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-fzy",
+   "rows": [
+    {
+     "from": "1943-09",
+     "to": "1945-08",
+     "place": "Shaanxi-Shanxi-Suiyuan border area, Ordos and northern Shaanxi",
+     "ll": [
+      109.5,
+      39.0
+     ],
+     "q": "disputed",
+     "r": 150,
+     "note": "Formed in Sept 1943 from the New 26th Division and the 7th Cavalry Division under the Shaanxi-Shanxi-Suiyuan Border Command; the winter-1944 chart lists it with the New 11th Division as well, under Fu Zuoyi. The Chinese Wikipedia page says the 7th Cavalry Division was transferred to Hu Zongnan at Jingning, Gansu, in 1944, while the chart still lists it with the army. This is a different formation from the Hubei 67th Army of the Fifth and Sixth War Areas. [[zh:抗日战争第八战区]] [[zh:国民革命军第六十七军]] [[bk:hsu-chang:444]]",
+     "src": [
+      "zh:抗日战争第八战区",
+      "zh:国民革命军第六十七军",
+      "bk:hsu-chang:444"
+     ]
+    }
+   ],
+   "note": "Northwest 67th Army, raised 1943 from Hu Zongnan's New 26th Division and a cavalry division; broken at Zhuozishan in Oct 1945.",
+   "src": [
+    "zh:国民革命军第六十七军",
+    "bk:hsu-chang:444"
+   ]
+  },
+  {
+   "id": "c-dcav7",
+   "name": "7th Cavalry Division (Zhu Julin)",
+   "zh": "騎兵第七師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a67nw",
+   "rows": [
+    {
+     "from": "1942-01-17",
+     "to": "1942-01-20",
+     "place": "Xinminbao, Ordos, south-east of Baotou",
+     "ll": [
+      110.6,
+      40.1
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "mongolia"
+     ],
+     "note": "The Japanese Cavalry Group and Mongolian Army crossed the frozen Yellow River into Ordos in late December 1941; on 17 January 1942 they reached Xinminbao, about 70 km south-east of Baotou, attacked the 7th Cavalry Division of Fu Zuoyi's command, destroyed its base works and went home on 20 January. [[bk:senshi-050:30-31]]",
+     "src": [
+      "bk:senshi-050:30-31"
+     ]
+    }
+   ],
+   "note": "Cavalry division of Fu Zuoyi's command on the Ordos bank; later the main cavalry element of the 67th Army.",
+   "src": [
+    "bk:senshi-050:30-31",
+    "bk:hsu-chang:444"
+   ]
+  },
+  {
+   "id": "c-a22yl",
+   "name": "22nd Army (Gao Shuangcheng, Yulin)",
+   "zh": "第二十二軍（高雙成）",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-fzy",
+   "rows": [
+    {
+     "from": "1937-12",
+     "to": "1945-08",
+     "place": "Yulin, northern Shaanxi (Shaanxi-Shanxi-Suiyuan border area)",
+     "ll": [
+      109.7,
+      38.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Raised in Dec 1937 from Jing Yuexiu's old 86th Division of the Yulin garrison, with Gao Shuangcheng as army and division commander. The 1944 chart places it under Deng Baoshan's Shaanxi-Shanxi-Suiyuan border command with the 86th Division and a cavalry division (the 6th Cavalry Division was formed in April 1942). It was still at Yulin when the city was handed over in 1949. [[zh:国民革命军第二十二军]] [[bk:hsu-chang:444]]",
+     "src": [
+      "zh:国民革命军第二十二军",
+      "bk:hsu-chang:444"
+     ]
+    }
+   ],
+   "note": "Shaanxi warlord army of the north Shaanxi frontier; unrelated to the 22nd Army that fought at Xuzhou and Shanghai.",
+   "src": [
+    "zh:国民革命军第二十二军",
+    "bk:hsu-chang:444"
+   ]
+  },
+  {
+   "id": "c-a82",
+   "name": "82nd Army (Ma Bufang)",
+   "zh": "第八十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag40",
+   "rows": [
+    {
+     "from": "1937-10",
+     "to": "1945-08",
+     "place": "Xining, Qinghai",
+     "ll": [
+      101.8,
+      36.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Ma Bufang's Qinghai army was formed in Oct 1937 from his New 2nd Army, with the 100th Division and cavalry and garrison brigades, and stood under the 8th War Area; its garrison seat was Xining. Ma Bufang left the army for the army-group post in Sept 1943 and Ma Jiyuan took over. The 1944 chart shows the 82nd Army (100th Division, New 8th Cavalry Division) under the 40th Army Group. [[bk:hsu-chang:219]] [[zh:国民革命军第八十二军]] [[bk:hsu-chang:445]]",
+     "src": [
+      "bk:hsu-chang:219",
+      "zh:国民革命军第八十二军",
+      "bk:hsu-chang:445"
+     ]
+    }
+   ],
+   "note": "Qinghai Hui-Muslim army, never sent to the front.",
+   "src": [
+    "bk:hsu-chang:219",
+    "zh:国民革命军第八十二军"
+   ]
+  },
+  {
+   "id": "c-ag40",
+   "name": "40th Army Group (Ma Bufang)",
+   "zh": "第四十集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa8",
+   "rows": [
+    {
+     "from": "1944-04",
+     "to": "1945-08",
+     "place": "Qinghai, around Xining",
+     "ll": [
+      101.8,
+      36.6
+     ],
+     "q": "disputed",
+     "r": 100,
+     "note": "The 8th War Area order of battle of 1944 lists a 40th Army Group under Ma Bufang with the 5th Cavalry Army and the 82nd Army. The Chinese Wikipedia page on the 82nd Army says Ma Bufang became commander of the 46th Army Group in Sept 1943. Both are secondary or chart readings of the same command; the 40th is used here. [[bk:hsu-chang:445]] [[zh:抗日战争第八战区]] [[zh:国民革命军第八十二军]]",
+     "src": [
+      "bk:hsu-chang:445",
+      "zh:抗日战争第八战区",
+      "zh:国民革命军第八十二军"
+     ]
+    }
+   ],
+   "note": "Ma Bufang's Qinghai army group, formed in the later war.",
+   "src": [
+    "bk:hsu-chang:445",
+    "zh:抗日战争第八战区"
+   ]
+  },
+  {
+   "id": "c-cav5",
+   "name": "5th Cavalry Army (Ma Buqing, later Ma Chengxiang)",
+   "zh": "騎兵第五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-wa8",
+   "rows": [
+    {
+     "from": "1938-01",
+     "to": "1938-12",
+     "place": "Gansu-Qinghai (Hexi and Qinghai), under the war area",
+     "ll": [
+      100.5,
+      37.5
+     ],
+     "q": "approx",
+     "r": 200,
+     "note": "Ma Buqing's 5th Cavalry Army is listed directly under the 8th War Area in the first order of battle; no station is given. [[bk:hsu-chang:219]]",
+     "src": [
+      "bk:hsu-chang:219"
+     ]
+    },
+    {
+     "from": "1944-04",
+     "to": "1945-08",
+     "place": "Qinghai, under the 40th Army Group",
+     "ll": [
+      101.0,
+      36.8
+     ],
+     "q": "approx",
+     "r": 150,
+     "note": "By the winter-1944 chart the 5th Cavalry Army (Ma Chengxiang; 5th Cavalry Division and 1st Provisional Cavalry Division) was in Ma Bufang's 40th Army Group. [[bk:hsu-chang:445]]",
+     "src": [
+      "bk:hsu-chang:445"
+     ]
+    }
+   ],
+   "note": "Qinghai-Gansu Hui cavalry army of the Ma clique.",
+   "src": [
+    "bk:hsu-chang:219",
+    "bk:hsu-chang:445"
+   ]
+  },
+  {
+   "id": "c-a42lz",
+   "name": "42nd Army (Yang Deliang, Lanzhou)",
+   "zh": "第四十二軍（楊德亮）",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-wa8",
+   "rows": [
+    {
+     "from": "1939-08-05",
+     "to": "1944-03",
+     "place": "Lanzhou, Gansu",
+     "ll": [
+      103.8,
+      36.1
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Formed at Lanzhou on 5 Aug 1939 to guard the north-west supply route, from the 48th, 191st and Reserve 7th Divisions, under the 8th War Area. [[zh:国民革命军第四十二军]]",
+     "src": [
+      "zh:国民革命军第四十二军"
+     ]
+    },
+    {
+     "from": "1944-04",
+     "to": "1945-08",
+     "place": "Hexi Corridor, Gansu",
+     "ll": [
+      100.5,
+      38.9
+     ],
+     "q": "approx",
+     "r": 200,
+     "note": "From April 1944 under the 29th Army Group (Li Tiejun), the Hexi garrison; the winter-1944 chart gives it the 191st and Reserve 7th Divisions. In 1945 it was sent on to Hami in Xinjiang; the month is not given. [[zh:国民革命军第四十二军]] [[bk:hsu-chang:445]]",
+     "src": [
+      "zh:国民革命军第四十二军",
+      "bk:hsu-chang:445"
+     ]
+    }
+   ],
+   "note": "Central-army corps in Gansu, unrelated to Feng An-pang's 42nd Army in the Fifth War Area.",
+   "src": [
+    "zh:国民革命军第四十二军",
+    "bk:hsu-chang:445"
+   ]
+  },
+  {
+   "id": "c-ag29nw",
+   "name": "29th Army Group (Li Tiejun, Hexi)",
+   "zh": "第二十九集團軍（李鐵軍）",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa8",
+   "rows": [
+    {
+     "from": "1944-04",
+     "to": "1945-08",
+     "place": "Hexi Corridor, Gansu",
+     "ll": [
+      100.5,
+      38.9
+     ],
+     "q": "approx",
+     "r": 200,
+     "note": "Created in the later war as the Hexi garrison army group; Li Tiejun, later Tao Zhiyue, also commanded the Hexi Garrison Command. The winter-1944 chart lists the 42nd Army and New 2nd Army under it. [[zh:抗日战争第八战区]] [[zh:国民革命军第四十二军]] [[bk:hsu-chang:445]]",
+     "src": [
+      "zh:抗日战争第八战区",
+      "zh:国民革命军第四十二军",
+      "bk:hsu-chang:445"
+     ]
+    }
+   ],
+   "note": "Hu Zongnan-linked central army group holding the Gansu corridor; a different formation from the Hubei 29th Army Group.",
+   "src": [
+    "zh:抗日战争第八战区",
+    "bk:hsu-chang:445"
+   ]
+  },
+  {
+   "id": "c-a91",
+   "name": "91st Army (Hexi)",
+   "zh": "第九十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag3zs",
+   "rows": [
+    {
+     "from": "1942-07",
+     "to": "1945-05",
+     "place": "Hexi Corridor, Gansu",
+     "ll": [
+      100.5,
+      38.9
+     ],
+     "q": "approx",
+     "r": 200,
+     "note": "Formed in July 1942 in the Hexi Corridor so that central-army troops could take the corridor over from the Qinghai Ma cavalry and prepare to enter Xinjiang; commanded first by Han Xihou, then from June 1943 by Zhou Shimian, with the 10th Cavalry Division and Provisional 58th Division. The winter-1944 chart puts it under the 3rd Army Group (Zhao Shoushan). It became part of the New 2nd Army in June 1945. [[zh:国民革命军第九十一军]] [[bk:hsu-chang:445]]",
+     "src": [
+      "zh:国民革命军第九十一军",
+      "bk:hsu-chang:445"
+     ]
+    }
+   ],
+   "note": "Central-army garrison army of the Hexi Corridor.",
+   "src": [
+    "zh:国民革命军第九十一军",
+    "bk:hsu-chang:445"
+   ]
+  },
+  {
+   "id": "c-ag3zs",
+   "name": "3rd Army Group (Zhao Shoushan, Northwest)",
+   "zh": "第三集團軍（趙壽山）",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa8",
+   "rows": [
+    {
+     "from": "1944-11",
+     "to": "1945-08",
+     "place": "Gansu, Hexi Corridor (91st Army)",
+     "ll": [
+      100.5,
+      38.9
+     ],
+     "q": "approx",
+     "r": 250,
+     "note": "Listed under the 8th War Area in the later war with Zhao Shoushan; the winter-1944 chart gives it the 91st Army, 10th Cavalry Division and New 4th Division. Its headquarters site is not in the sources used. [[zh:抗日战争第八战区]] [[bk:hsu-chang:445]]",
+     "src": [
+      "zh:抗日战争第八战区",
+      "bk:hsu-chang:445"
+     ]
+    }
+   ],
+   "note": "Shaanxi-Gansu army group of Zhao Shoushan; not the 3rd Army Group of the Shandong and Henan front.",
+   "src": [
+    "zh:抗日战争第八战区",
+    "bk:hsu-chang:445"
+   ]
+  },
+  {
+   "id": "c-wa8dep",
+   "name": "8th War Area Deputy Command (Hu Zongnan), Xi'an",
+   "zh": "第八戰區副司令長官部（胡宗南）",
+   "side": "nra",
+   "level": "hq",
+   "parent": "c-wa8",
+   "rows": [
+    {
+     "from": "1942-03",
+     "to": "1944-05",
+     "place": "Xi'an, Shaanxi",
+     "ll": [
+      108.9,
+      34.3
+     ],
+     "q": "sure",
+     "r": 15,
+     "note": "Hu Zongnan became deputy commander of the 8th War Area in March 1942 and set up his deputy command in Xi'an, controlling the 34th Army Group (Xi'an and the Yellow River bank in east Shaanxi), the 37th (Sanyuan) and the 38th (Pingliang), the last two blockading the Shaan-Gan-Ning border region. In May 1944 it was renamed the First War Area deputy command. [[zh:抗日战争第八战区]]",
+     "src": [
+      "zh:抗日战争第八战区"
+     ]
+    }
+   ],
+   "note": "Hu Zongnan's army headquarters inside the 8th War Area nominally, aimed at the Communist border region.",
+   "src": [
+    "zh:抗日战争第八战区"
+   ]
+  },
+  {
+   "id": "c-a3pc",
+   "name": "3rd Provisional Army (Sun Lanfeng)",
+   "zh": "暫編第三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-fzy",
+   "rows": [
+    {
+     "from": "1944-12",
+     "to": "1945-08",
+     "place": "Western Suiyuan, under Fu Zuoyi",
+     "ll": [
+      108.0,
+      40.8
+     ],
+     "q": "approx",
+     "r": 150,
+     "note": "Listed in Fu Zuoyi's command in the winter-1944 chart with the 10th, 11th and 17th Provisional Divisions; no station is given. [[bk:hsu-chang:444-445]]",
+     "src": [
+      "bk:hsu-chang:444-445"
+     ]
+    }
+   ],
+   "note": "Provisional army formed from former Northeast Army troops, in Fu Zuoyi's command.",
+   "src": [
+    "bk:hsu-chang:444-445"
+   ]
+  },
+  {
+   "id": "c-cav4",
+   "name": "4th Cavalry Army",
+   "zh": "騎兵第四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-fzy",
+   "rows": [
+    {
+     "from": "1944-12",
+     "to": "1945-08",
+     "place": "Western Suiyuan, under Fu Zuoyi",
+     "ll": [
+      108.0,
+      40.8
+     ],
+     "q": "approx",
+     "r": 150,
+     "note": "Listed in Fu Zuoyi's command in the winter-1944 chart with the New 3rd and New 4th Cavalry Divisions; no station is given. [[bk:hsu-chang:445]]",
+     "src": [
+      "bk:hsu-chang:445"
+     ]
+    }
+   ],
+   "note": "Cavalry army of Fu Zuoyi's command.",
+   "src": [
+    "bk:hsu-chang:445"
+   ]
+  },
+  {
+   "id": "c-ymsh",
+   "name": "Ikh Ju League Defence Army (Chen Changjie)",
+   "zh": "伊盟守備軍",
+   "side": "nra",
+   "level": "hq",
+   "parent": "c-wa8",
+   "rows": [
+    {
+     "from": "1938-01",
+     "to": "1938-12",
+     "place": "Ikh Ju League (Ordos), south of the Yellow River",
+     "ll": [
+      110.0,
+      39.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Chen Changjie's Ikh Ju League Defence Army is listed with the Chahar and Suiyuan guerrilla areas and the Northeast Advance Force as the 8th War Area's forces behind the Japanese line in 1938. [[zh:抗日战争第八战区]]",
+     "src": [
+      "zh:抗日战争第八战区"
+     ]
+    }
+   ],
+   "note": "Local defence force for the Ordos bend.",
+   "src": [
+    "zh:抗日战争第八战区"
+   ]
+  }
+ ],
+ "open": [
+  "Shanba (Linhe, the later Fu Zuoyi headquarters) appears in none of the sources read, so Fu Zuoyi's command post and the 1940-44 stations of the 35th Army are given only as Hetao area rows.",
+  "Hsu and Chang (p. 481-482) credit a '30th Corps' with the 30 June 1941 attacks near Baotou beside the Northeast Advance Force; this is probably the 35th Army (a 30th Army was in the Zhongtiao Mountains), so the row is held only under the Advance Force.",
+  "Chinese Wikipedia says the 8th War Area was abolished in May 1940; Hsu's winter-1944 chart and the 1944 Wikipedia list still show it with Zhu Shaoliang commanding, so the 1944 rows keep it.",
+  "Ma Bufang's army group is the 40th in Hsu and the Wikipedia war-area page but the 46th in the 82nd Army page.",
+  "The 80th Army (Kong Lingxun) appears under the 8th War Area in 1938 charts but the existing garrison rows place it in the Zhongtiao Mountains from Jan 1939; no 1938 northwest station was added.",
+  "The 8th War Area's actual headquarters town is still unsourced (Lanzhou assumed in warareas.json).",
+  "The 34th, 37th and 38th Army Groups under Hu Zongnan's deputy command (Xi'an, Sanyuan, Pingliang, 1942-44) were not given rows here; they belong with the Shaanxi garrison.",
+  "Hsu's winter-1944 chart date is only 'winter 1944'; the 1944-12 to 1945-08 rows assume the dispositions held to the surrender and some, such as the 7th Cavalry Division, may already have moved."
+ ]
+}

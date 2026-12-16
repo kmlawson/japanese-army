@@ -1,0 +1,588 @@
+{
+ "agent": "A2",
+ "units": [
+  {
+   "id": "uk-14army",
+   "name": "Fourteenth Army (Slim)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1944-12-01",
+     "to": "1945-02-11",
+     "place": "Shwebo Plain, Chindwin to Irrawaddy",
+     "ll": [
+      95.2,
+      22.6
+     ],
+     "q": "approx",
+     "vs": [
+      "burma"
+     ],
+     "note": "Operation Capital: the 19th and 20th Indian Divisions crossed the Chindwin in early December; Kimura withdrew behind the Irrawaddy and Slim switched to Operation Extended Capital, aimed at Meiktila.",
+     "src": [
+      "bk:pacific-companion:116"
+     ]
+    },
+    {
+     "from": "1945-02-12",
+     "to": "1945-05-06",
+     "place": "Irrawaddy crossings, Meiktila, road to Rangoon",
+     "ll": [
+      95.86,
+      20.88
+     ],
+     "q": "approx",
+     "vs": [
+      "burma",
+      "a33",
+      "a28"
+     ],
+     "note": "Bridgeheads north and south of Mandalay, Meiktila taken 3 March, then the race to Rangoon; units of the 17th and 26th Indian Divisions met on 6 May.",
+     "src": [
+      "bk:pacific-companion:116",
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-xvcorps",
+   "name": "XV Corps (Christison)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-02-04",
+     "to": "1944-02-25",
+     "place": "Admin Box (Sinzweya), Arakan",
+     "ll": [
+      92.36,
+      20.83
+     ],
+     "q": "sure",
+     "vs": [
+      "d55",
+      "a28"
+     ],
+     "note": "Held the 5th, 7th and 26th Indian Divisions in the Arakan when Ha-Go began; the whole of the 26th Division was placed under it on 5 February. Hanaya called the offensive off on 25 February.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:chTimeline"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-5div",
+   "name": "5th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-04",
+     "to": "1944-02-24",
+     "place": "Arakan, west of the Mayu range",
+     "ll": [
+      92.35,
+      20.85
+     ],
+     "q": "sure",
+     "vs": [
+      "d55"
+     ],
+     "note": "Under XV Corps (Briggs; 9th, 123rd and 161st Brigades). The 9th Brigade under Evans took command of the Admin Box; the division was replaced later in February by the 25th Indian Division.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:chTimeline"
+     ]
+    },
+    {
+     "from": "1945-03-01",
+     "to": "1945-05-06",
+     "place": "Meiktila to Rangoon road",
+     "ll": [
+      96.0,
+      18.8
+     ],
+     "q": "approx",
+     "vs": [
+      "burma"
+     ],
+     "note": "Leapfrogged with the 17th Indian Division along the Meiktila-Rangoon road in the race to Rangoon.",
+     "src": [
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-7div",
+   "name": "7th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-04",
+     "to": "1944-02-24",
+     "place": "Arakan, Taung Bazaar to Admin Box",
+     "ll": [
+      92.35,
+      20.85
+     ],
+     "q": "sure",
+     "vs": [
+      "d55"
+     ],
+     "note": "Under Messervy (33rd, 89th and 114th Brigades); its headquarters was attacked on 6 February and fell back into the Admin Box.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:chTimeline"
+     ]
+    },
+    {
+     "from": "1945-02-14",
+     "to": "1945-03-03",
+     "place": "Nyaungu on the Irrawaddy",
+     "ll": [
+      94.92,
+      21.2
+     ],
+     "q": "sure",
+     "vs": [
+      "burma"
+     ],
+     "note": "IV Corps crossed and landed at Nyaungu against minimal opposition; Japanese intelligence had missed the advance.",
+     "src": [
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-26div",
+   "name": "26th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-05",
+     "to": "1944-02-24",
+     "place": "Arakan, moving south to the Admin Box",
+     "ll": [
+      92.3,
+      20.7
+     ],
+     "q": "approx",
+     "vs": [
+      "d55"
+     ],
+     "note": "Placed entirely under XV Corps on the evening of 5 February and ordered towards Bawli Bazaar; the leading forces moved south from 10 February (4th, 36th and 71st Brigades).",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:chTimeline"
+     ]
+    },
+    {
+     "from": "1945-01-21",
+     "to": "1945-02-28",
+     "place": "Ramree Island",
+     "ll": [
+      93.75,
+      19.1
+     ],
+     "q": "approx",
+     "vs": [
+      "a28"
+     ],
+     "note": "Landed in late January and spent February clearing Japanese positions.",
+     "src": [
+      "bk:pacific-companion:115"
+     ]
+    },
+    {
+     "from": "1945-04-25",
+     "to": "1945-05-06",
+     "place": "Rangoon",
+     "ll": [
+      96.16,
+      16.8
+     ],
+     "q": "sure",
+     "vs": [
+      "burma"
+     ],
+     "note": "Landed south of Rangoon in late April and took the city on 3 May; met the 17th Indian Division on 6 May.",
+     "src": [
+      "bk:pacific-companion:115",
+      "bk:pacific-companion:117",
+      "bk:hayashi-kogun:135"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-36div",
+   "name": "36th British Division",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-01-31",
+     "to": "1944-02-24",
+     "place": "Calcutta, then Chittagong",
+     "ll": [
+      91.83,
+      22.34
+     ],
+     "q": "approx",
+     "vs": [
+      "d55"
+     ],
+     "note": "At Calcutta at the end of January, then brought up to Chittagong as reserve in place of the 26th Indian Division; went into action toward the end of the Admin Box fighting.",
+     "src": [
+      "bk:holland-burma44:chOOB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-25div",
+   "name": "25th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-15",
+     "to": "1944-02-29",
+     "place": "Arakan front",
+     "ll": [
+      92.2,
+      20.9
+     ],
+     "q": "approx",
+     "vs": [
+      "d55"
+     ],
+     "note": "Brought up to replace the 5th Indian Division later in February 1944.",
+     "src": [
+      "bk:holland-burma44:chOOB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-81wadiv",
+   "name": "81st West African Division",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-04",
+     "to": "1944-02-24",
+     "place": "Kaladan Valley",
+     "ll": [
+      92.7,
+      21.2
+     ],
+     "q": "approx",
+     "vs": [
+      "a28"
+     ],
+     "note": "Two brigades in the Kaladan Valley east of the Mayu range, supplied entirely by air and not directly in the Admin Box battle.",
+     "src": [
+      "bk:holland-burma44:chOOB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-17div",
+   "name": "17th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-03-08",
+     "to": "1944-03-20",
+     "place": "Imphal plain",
+     "ll": [
+      93.94,
+      24.7
+     ],
+     "q": "approx",
+     "vs": [
+      "d33",
+      "d15",
+      "a15"
+     ],
+     "note": "Kogun says the British-Indian forces (it names the 17th and a '32d' Division) were forced to flee in disorder around 20 March; the second name is probably a mistake for another Indian division.",
+     "src": [
+      "bk:hayashi-kogun:96"
+     ]
+    },
+    {
+     "from": "1945-02-21",
+     "to": "1945-05-06",
+     "place": "Meiktila, then the road to Rangoon",
+     "ll": [
+      95.86,
+      20.88
+     ],
+     "q": "sure",
+     "vs": [
+      "burma",
+      "a33"
+     ],
+     "note": "With the 255th Brigade attacked Meiktila on 21 February and took it on 3 March, was cut off and supplied by air; link-up on 22-24 March; leapfrogged with the 5th Indian Division toward Rangoon.",
+     "src": [
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-255armdbde",
+   "name": "255th Armoured (Tank) Brigade",
+   "nation": "UK",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1945-02-21",
+     "to": "1945-03-24",
+     "place": "Meiktila",
+     "ll": [
+      95.86,
+      20.88
+     ],
+     "q": "sure",
+     "vs": [
+      "burma",
+      "a33"
+     ],
+     "note": "Went with the 17th Indian Division to Meiktila and was cut off with it until relief on 22-24 March.",
+     "src": [
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-ivcorps",
+   "name": "IV Corps",
+   "nation": "UK",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1945-02-14",
+     "to": "1945-03-24",
+     "place": "Kalewa to Nyaungu and Meiktila",
+     "ll": [
+      94.92,
+      21.2
+     ],
+     "q": "approx",
+     "vs": [
+      "burma"
+     ],
+     "note": "Pushed through Kalewa under radio silence and crossed the Irrawaddy at Nyaungu to strike at Meiktila, the Japanese communications hub.",
+     "src": [
+      "bk:pacific-companion:116",
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-xxxiiicorps",
+   "name": "XXXIII Corps",
+   "nation": "UK",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-12-01",
+     "to": "1945-03-24",
+     "place": "Shwebo Plain to Mandalay",
+     "ll": [
+      96.0,
+      22.0
+     ],
+     "q": "approx",
+     "vs": [
+      "burma",
+      "a15"
+     ],
+     "note": "Advanced to the Irrawaddy and crossed to threaten Mandalay, then helped destroy the Japanese between Mandalay and Meiktila.",
+     "src": [
+      "bk:pacific-companion:116",
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-19div",
+   "name": "19th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-12-01",
+     "to": "1945-03-20",
+     "place": "Chindwin, Shwebo Plain, Mandalay",
+     "ll": [
+      96.0,
+      22.0
+     ],
+     "q": "approx",
+     "vs": [
+      "burma",
+      "a15"
+     ],
+     "note": "Crossed the Chindwin in early December, built bridgeheads on the Irrawaddy and drove on Mandalay; most Japanese forces left the city by mid-March after the fighting at Fort Dufferin.",
+     "src": [
+      "bk:pacific-companion:116",
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-20div",
+   "name": "20th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-12-01",
+     "to": "1945-02-12",
+     "place": "Chindwin to Shwebo Plain",
+     "ll": [
+      95.2,
+      22.6
+     ],
+     "q": "approx",
+     "vs": [
+      "burma"
+     ],
+     "note": "Crossed the Chindwin with the 19th Division in early December.",
+     "src": [
+      "bk:pacific-companion:116"
+     ]
+    },
+    {
+     "from": "1945-02-12",
+     "to": "1945-05-06",
+     "place": "Irrawaddy south of Mandalay",
+     "ll": [
+      95.9,
+      21.7
+     ],
+     "q": "approx",
+     "vs": [
+      "burma"
+     ],
+     "note": "Crossed the Irrawaddy south of Mandalay on 12 February and later advanced down the Irrawaddy basin with the 7th Indian Division.",
+     "src": [
+      "bk:pacific-companion:116",
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-2div",
+   "name": "2nd British Division",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-02-24",
+     "to": "1945-03-20",
+     "place": "Irrawaddy south of Mandalay",
+     "ll": [
+      96.0,
+      21.8
+     ],
+     "q": "approx",
+     "vs": [
+      "burma"
+     ],
+     "note": "Crossed the Irrawaddy to the south of Mandalay on 24 February.",
+     "src": [
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-1army",
+   "name": "Chinese First Army (newly activated)",
+   "nation": "CN",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1944-01-15",
+     "to": "1944-01-15",
+     "place": "Hukawng Valley to Kamaing",
+     "ll": [
+      96.6,
+      25.5
+     ],
+     "q": "approx",
+     "vs": [
+      "d18",
+      "a33"
+     ],
+     "note": "Kogun describes it as a newly activated army of two or three divisions pushing south against the 18th Division from the middle of January 1944.",
+     "src": [
+      "bk:hayashi-kogun:95"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-yunnan-force",
+   "name": "Chinese forces on the Salween (no less than ten divisions)",
+   "nation": "CN",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1944-01-15",
+     "to": "1944-01-15",
+     "place": "Upper Salween, Yunnan",
+     "ll": [
+      98.8,
+      25.3
+     ],
+     "q": "approx",
+     "vs": [
+      "d56",
+      "a33"
+     ],
+     "note": "Kogun says no fewer than ten Chinese divisions crossed the upper Salween and pressed the 56th Division under Matsuyama.",
+     "src": [
+      "bk:hayashi-kogun:95"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "a4",
+ "name": "4th Army",
+ "ja": "第4軍",
+ "callsign": "光 Hikari",
+ "level": "army",
+ "theatre": "MAN",
+ "hq": "Bei'an → Sunwu → Harbin; Qiqihar (1945, per Hayashi)",
+ "periods": [
+  {
+   "from": "1938-07-15",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1938-07-15",
+   "army": "kwantung"
+  },
+  {
+   "from": "1942-07-04",
+   "army": "aa2"
+  },
+  {
+   "from": "1943-10-29",
+   "army": "aa3"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Nakajima Kesago",
+   "ja": "中島今朝吾",
+   "from": "1938-07-15"
+  },
+  {
+   "name": "Ushiroku Jun",
+   "ja": "後宮淳",
+   "from": "1939-08-01"
+  },
+  {
+   "name": "Washizu Namihei",
+   "ja": "鷲津鈆平",
+   "from": "1940-09-28"
+  },
+  {
+   "name": "Yokoyama Isamu",
+   "ja": "横山勇",
+   "from": "1941-10-15"
+  },
+  {
+   "name": "Kusaba Tatsumi",
+   "ja": "草場辰巳",
+   "from": "1942-12-21"
+  },
+  {
+   "name": "Nishihara Kanji",
+   "ja": "西原貫治",
+   "from": "1944-02-07"
+  },
+  {
+   "name": "Uemura Mikio",
+   "ja": "上村幹男",
+   "from": "1945-03-23"
+  }
+ ],
+ "tag": "Watched the Amur river line in northern Manchuria",
+ "summary": "The 4th Army covered northern Manchuria along the Amur, facing Blagoveshchensk. For most of its life it had one regular division and a line of border garrisons in concrete forts. In 1945 it was given the northwest as well, including Hailar and the railway through the Greater Khingan range. Its brigade at Hailar held out in the fortress after the Soviet attack while the 119th Division fell back to the passes. The army was disarmed in mid-August and its men were taken to the USSR.",
+ "story": [
+  {
+   "date": "1938-07-15",
+   "title": "Formed for the north",
+   "text": "The army was set up at Bei'an and later near Sunwu, behind the Amur."
+  },
+  {
+   "date": "1941-07",
+   "title": "Kantokuen",
+   "text": "Planners argued over whether the army should cross the Amur at once or wait until the attack in the east had succeeded. Defence came first in the final version."
+  },
+  {
+   "date": "1945-08-09",
+   "title": "Hailar",
+   "text": "The 119th Division withdrew toward the Khingan passes, leaving the 80th Independent Mixed Brigade in the Hailar forts. The last 3,827 defenders surrendered on 18 August. Hayashi has the army under Uemura Mikio with headquarters at Qiqihar (Tsitsihar), the 119th, 123rd and 149th Divisions, and its main task the defence of the wide northern and western fronts, delaying the Soviets around Heiho, Aigun and Hailar [[bk:hayashi-kogun:172; bk:hayashi-kogun:174; bk:hayashi-kogun:175]]."
+  },
+  {
+   "date": "1945-08-16",
+   "title": "Disarmed",
+   "text": "Most of the army laid down its weapons on 16-17 August."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1941-12",
+   "title": "Amur frontier",
+   "items": [
+    "1st Division",
+    "5th, 6th, 7th, 13th Border Garrison Units"
+   ]
+  },
+  {
+   "date": "1943-12",
+   "title": "Under the 3rd Area Army",
+   "items": [
+    "1st, 57th Divisions",
+    "73rd Independent Mixed Brigade"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the Soviet invasion",
+   "items": [
+    "119th, 123rd, 149th Divisions",
+    "80th, 131st, 135th, 136th Independent Mixed Brigades"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第4軍 (日本軍)",
+  "ja:第3方面軍 (日本軍)",
+  "ja:関東軍",
+  "en:Kantokuen",
+  "en:Soviet invasion of Manchuria",
+  "bk:ness-1:46",
+  "bk:ness-1:43",
+  "bk:jowett-1:15",
+  "ja:第14師団 (日本軍)",
+  "ja:第6軍 (日本軍)",
+  "bk:hayashi-kogun:171",
+  "bk:hayashi-kogun:172",
+  "bk:hayashi-kogun:174",
+  "bk:hayashi-kogun:175"
+ ],
+ "uncertain": [
+  "The romanisation of 鷲津鈆平 is unconfirmed.",
+  "The final headquarters at Harbin was not checked against a second source.",
+  "There is no English page in the cache.",
+  "Ness shows the 2nd Area Army over the 4th and 6th Armies from its activation on 4 July 1942 until the 3rd Area Army replaced it [[bk:ness-1:46]]. The Japanese pages cited here give only the Kwantung Army and, later, the 3rd Area Army, so the aa2 interval rests on Ness alone.",
+  "The Japanese page names the Kwantung Army as the last superior [[ja:第4軍 (日本軍)]], and the Kwantung page lists the army directly under it in August 1945 [[ja:関東軍]]. The date of its return from the 3rd Area Army is not given, so parents ends with the 3rd Area Army.",
+  "Ness and Jowett put the 14th and 57th Divisions in the 4th Army on 7 December 1941 [[bk:ness-1:43; bk:jowett-1:15]]. The site puts the 14th in the 6th Army and the 57th in the 3rd [[ja:第6軍 (日本軍); ja:第14師団 (日本軍)]], and the dates of any later move are not given.",
+  "Hayashi puts the army's headquarters at Qiqihar (Tsitsihar) in 1945, after the Third Area Army pulled back from there to Mukden [[bk:hayashi-kogun:172; bk:hayashi-kogun:174]]; this conflicts with the Harbin end-point from the Japanese page, which had not been checked. Both are kept in the headquarters field.",
+  "Hayashi names the 11th, 25th, 57th and 1st Tank Divisions as the four to be sent to the homeland from Manchuria under the January 1945 plan [[bk:hayashi-kogun:171]]; the 57th appears in this army's 1943 list."
+ ]
+}

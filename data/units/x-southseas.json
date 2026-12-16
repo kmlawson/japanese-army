@@ -1,0 +1,179 @@
+{
+ "id": "x-southseas",
+ "name": "South Seas Detachment",
+ "ja": "南海支隊",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "Kochi, Shikoku (144th Infantry)",
+ "raised": "1941-11-15",
+ "ended": "1943-11",
+ "fate": "merged",
+ "fateNote": "About 200 survivors rejoined the 55th Division, November 1943",
+ "tag": "Guam, Rabaul and the Kokoda Track",
+ "stays": [
+  {
+   "from": "1941-11-15",
+   "th": "JPN",
+   "army": "ihq",
+   "place": "Shikoku",
+   "note": "Formed from the 55th Division under Imperial GHQ."
+  },
+  {
+   "from": "1941-12-10",
+   "th": "CPA",
+   "army": "ihq",
+   "place": "Guam",
+   "note": "Seized Guam on 10 December with about 4,900 men [[bk:morton-strategy:199]]; [[bk:rottman-usmc:266]]."
+  },
+  {
+   "from": "1942-01-23",
+   "th": "NGS",
+   "army": "ihq",
+   "place": "Rabaul, New Britain",
+   "note": "Landed at Rabaul in the early hours of 23 January and met only token resistance [[bk:morton-strategy:200]]; a battalion went ashore at Salamaua on 8 March [[bk:morton-strategy:215]]."
+  },
+  {
+   "from": "1942-05-18",
+   "th": "NGS",
+   "army": "a17",
+   "place": "Rabaul → Kokoda Track → Ioribaiwa",
+   "note": "The 17th Army order of battle of 18 May listed the detachment [[bk:hayashi-kogun:51]]. Advance troops landed at Buna on 21 July and the main body at Basabua on 18 August, then marched on Port Moresby [[bk:pacific-companion:121]]."
+  },
+  {
+   "from": "1942-11",
+   "th": "NGS",
+   "army": "a18",
+   "place": "Kokoda → Buna–Giruwa → Kumusi",
+   "note": "Destroyed as a fighting force; remnants broke out in January 1943."
+  }
+ ],
+ "regiments": [
+  "144th Infantry (Kochi)"
+ ],
+ "regimentNote": "Also had the 1st Battalion, 55th Mountain Artillery. The 41st Infantry and 15th Independent Engineers were attached for New Guinea.",
+ "commanders": [
+  {
+   "name": "Horii Tomitaro",
+   "ja": "堀井富太郎",
+   "from": "1941-11-15"
+  },
+  {
+   "name": "Yokoyama Yosuke",
+   "ja": "横山与助",
+   "from": "1942-11-19"
+  },
+  {
+   "name": "Oda Kensaku",
+   "ja": "小田健作",
+   "from": "1942-12-20"
+  }
+ ],
+ "strengthNote": "Sources differ on the 144th Infantry. EN gives about 2,700 men [[en:Kokoda Track campaign]]. A JA footnote says 3,500 left Japan and over 3,200 died in the operation [[ja:第55師団 (日本軍)]]. Roughly 200 survivors returned to the 55th Division (JA). Other books count the whole force rather than the regiment. About 4,886 men sailed for Guam, built on the 144th Infantry with a mountain gun battalion, cavalry, engineer and medical elements [[bk:rottman-usmc:266]]. Hayashi says the detachment was built around three infantry battalions at the start [[bk:hayashi-kogun:32]]. For the Kokoda Track the Pacific War Companion gives about 13,500 men in five infantry battalions with mountain and antiaircraft artillery, engineers and pioneers, of whom about 5,000 attacked at Isurava [[bk:pacific-companion:146]]. These figures count attached units and are not the same measure as the 144th Infantry alone.",
+ "summary": "This regimental group led Japan's advance into the South Pacific, taking Guam and Rabaul. In 1942 it was sent over the Owen Stanley mountains towards Port Moresby and came within about 50 km. Starved of supplies, it was driven back and destroyed on the Papuan coast.",
+ "story": [
+  {
+   "date": "1941-11-15",
+   "title": "Formed",
+   "text": "The infantry group headquarters, the 144th Infantry and a mountain gun battalion left the 55th Division under Horii."
+  },
+  {
+   "date": "1941-12-10",
+   "title": "Guam",
+   "text": "The detachment landed on Guam at about 0215 on 10 December, together with naval landing troops, and overran the American garrison [[bk:rottman-usmc:266]]; [[bk:morton-strategy:199]]."
+  },
+  {
+   "date": "1942-01-23",
+   "title": "Rabaul",
+   "text": "It overran the small Australian garrison and secured the harbour that became Japan's main South Pacific base; IGHQ had told Horii to prepare on 4 January [[bk:morton-strategy:199]]; [[bk:morton-strategy:200]]."
+  },
+  {
+   "date": "1942-03-08",
+   "title": "Salamaua",
+   "text": "One battalion of the detachment, with a battery, landed at Salamaua on the Huon Gulf as the army half of the Lae-Salamaua operation [[bk:morton-strategy:215]]."
+  },
+  {
+   "date": "1942-05-04",
+   "title": "First try for Port Moresby",
+   "text": "The invasion convoy left Rabaul but turned back during the Battle of the Coral Sea."
+  },
+  {
+   "date": "1942-07-21",
+   "title": "First landing at Buna",
+   "text": "After the sea route was given up, IGHQ ordered the detachment on 18 July to land at Buna and take Port Moresby by the overland road [[bk:morton-strategy:316]]. Advance troops landed at Buna on the night of 21 July against light resistance [[bk:pacific-companion:121]]."
+  },
+  {
+   "date": "1942-08-18",
+   "title": "Into Papua",
+   "text": "The main body landed at Basabua and joined the advance party on the track inland. It attacked at Isurava from 26 August."
+  },
+  {
+   "date": "1942-09-16",
+   "title": "Ioribaiwa",
+   "text": "The troops took the ridge about 50 km from Port Moresby, with their rations gone. Withdrawal began on 24 September because Guadalcanal had priority."
+  },
+  {
+   "date": "1942-11",
+   "title": "Oivi–Gorari",
+   "text": "Australian troops outflanked the position. Horii drowned while escaping down the Kumusi River."
+  },
+  {
+   "date": "1943-01-19",
+   "title": "End at Giruwa",
+   "text": "The coastal pocket was abandoned and those still able to move slipped west. The boats left without Oda, and JA says he killed himself on 19 January with a staff officer [[ja:ポートモレスビー作戦]]."
+  },
+  {
+   "date": "1943-11",
+   "title": "Back to the 55th Division",
+   "text": "About 200 survivors rejoined the parent division, which was in Burma."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d55",
+  "date": "1941-11-15"
+ },
+ "mergeTo": {
+  "unit": "d55",
+  "date": "1943-11"
+ },
+ "sources": [
+  "en:South Seas Detachment",
+  "ja:第55師団 (日本軍)",
+  "ja:ポートモレスビー作戦",
+  "en:Kokoda Track campaign",
+  "en:Battle of Buna–Gona",
+  "en:New Britain campaign",
+  "bk:morton-strategy:199",
+  "bk:morton-strategy:200",
+  "bk:morton-strategy:215",
+  "bk:morton-strategy:316",
+  "bk:rottman-usmc:266",
+  "bk:hayashi-kogun:39",
+  "bk:hayashi-kogun:51",
+  "bk:hayashi-kogun:55",
+  "bk:pacific-companion:121",
+  "bk:pacific-companion:146"
+ ],
+ "uncertain": [
+  "EN says the detachment was diverted from Guam to Wake and lost men there; JA says it captured Guam. JA is followed.",
+  "EN also says it rejoined the 55th Division for the New Guinea campaign, which contradicts JA's return in November 1943.",
+  "The cache gives no day for Guam or Rabaul, so only months are shown. Its whereabouts between January and November 1943 are not documented; the last stay is simply extended.",
+  "The 18th Army assignment is dated from that army's creation in November 1942.",
+  "Colonel Yokoyama (15th Independent Engineers) led the detachment after Horii's death on 19 November until Oda took over on 20 December [[ja:ポートモレスビー作戦]] [[en:Battle of Buna–Gona]]; EN calls this a temporary command. JA gives Oda's death as a suicide on 19 January 1943, not 20 January.",
+  "Guam date: Morton and Rottman have the landing on 10 December [[bk:morton-strategy:199]]; [[bk:rottman-usmc:266]]; Hayashi gives 11 December [[bk:hayashi-kogun:39]]. The earlier file had only \"December\". The 10th is used.",
+  "Rabaul date: Morton and Hayashi agree on 23 January 1942 [[bk:morton-strategy:200]]; [[bk:hayashi-kogun:39]]. The earlier file had only \"January\".",
+  "Salamaua: Morton has the troops ashore early on 8 March after the convoy reached the Huon Gulf on the 7th [[bk:morton-strategy:215]]. The earlier file said 7 March, which was the arrival of the convoy, not the landing.",
+  "Retreat date: Hayashi has the pull-back from the Owen Stanleys beginning on 25 September, the troops reaching Kokoda only at the end of October and Buna at the end of November [[bk:hayashi-kogun:55]]. The story entry gives 24 September from the cached pages; the two differ by a day.",
+  "Horii's death: Dunnigan says he drowned crossing a river in late 1942 (entry Horii, Tomitaro, in [[bk:dunnigan-encyc]]), as the story already has. Hayashi's biographical digest says only killed in action, confirmed on 23 November 1942, with posthumous promotion to lieutenant general [[bk:hayashi-kogun:224]]. Hayashi's text calls him Lieutenant General in December 1941 [[bk:hayashi-kogun:32]], while his digest shows major general from 1940 and a posthumous lieutenant general's rank, so his rank is not consistent within the book; Morton calls him major general [[bk:morton-strategy:199]].",
+  "Hayashi says the new 18th Army was built around the South Seas and Yamagata detachments [[bk:hayashi-kogun:55]], which supports the November 1942 change of army.",
+  "EN has the detachment diverted from Guam to Wake. Morton, Rottman and Hayashi all say it took Guam and that Wake fell to naval forces on 23 December [[bk:hayashi-kogun:39]]; they support the JA reading already followed."
+ ],
+ "weak": [
+  [
+   "1943-01",
+   "1943-11",
+   "Destroyed as a fighting force in Papua; roughly 200 survivors returned to the 55th Division [[ja:第55師団 (日本軍)]]"
+  ]
+ ]
+}

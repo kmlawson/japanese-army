@@ -1,0 +1,423 @@
+{
+ "agent": "U8",
+ "units": [
+  {
+   "id": "us-1mardiv",
+   "name": "1st Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-12-26",
+     "to": "1944-03-01",
+     "place": "Cape Gloucester, New Britain",
+     "ll": [
+      148.43,
+      -5.45
+     ],
+     "q": "sure",
+     "vs": [
+      "ib65"
+     ],
+     "note": "Operation BACKHANDER; D-Day landings at Beach Green and the Yellow Beaches on the west end of New Britain; Combat Team A landed on 28 December. Opposed by the Matsuda Force built on the 65th Brigade.",
+     "src": [
+      "bk:rottman-usmc:306",
+      "bk:rottman-usmc:308"
+     ]
+    },
+    {
+     "from": "1942-08-21",
+     "to": "1942-09-14",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "approx",
+     "vs": [
+      "x-ichiki",
+      "x-kawaguchi",
+      "x-aoba"
+     ],
+     "note": "Destroyed the Ichiki Force at the Tenaru/Ilu mouth on 21 August, and fought the Kawaguchi Force on 12-14 September (Edson's Ridge).",
+     "src": [
+      "bk:rottman-usmc:280"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-22ndmarines",
+   "name": "22nd Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-02-17",
+     "to": "1944-02-25",
+     "place": "Eniwetok Atoll",
+     "ll": [
+      162.35,
+      11.5
+     ],
+     "q": "sure",
+     "vs": [
+      "x-amph1"
+     ],
+     "note": "Seized Engebi and Parry; the 106th Infantry took Eniwetok Island. Opposed by most of the 1st Amphibious Brigade.",
+     "src": [
+      "bk:rottman-usmc:316",
+      "bk:rottman-usmc:317"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-106thinf",
+   "name": "106th Infantry Regiment (27th Infantry Division)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-02-19",
+     "to": "1944-02-25",
+     "place": "Eniwetok Island, Eniwetok Atoll",
+     "ll": [
+      162.33,
+      11.35
+     ],
+     "q": "sure",
+     "vs": [
+      "x-amph1"
+     ],
+     "note": "Landed 19 February on Eniwetok Island reinforced by the 3rd Battalion, 22nd Marines; its 3rd Battalion was the floating reserve for Parry.",
+     "src": [
+      "bk:rottman-usmc:316",
+      "bk:rottman-usmc:317"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-27infdiv",
+   "name": "27th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-06-16",
+     "to": "1944-07-09",
+     "place": "Saipan",
+     "ll": [
+      145.72,
+      15.18
+     ],
+     "q": "sure",
+     "vs": [
+      "d43",
+      "x-imb47"
+     ],
+     "note": "165th RCT landed 16 June, 105th RCT 17 June, 106th RCT (reserve) 20 June, on the beaches used by the 4th Marine Division; Saipan secured 9 July.",
+     "src": [
+      "bk:rottman-usmc:327",
+      "bk:rottman-usmc:319"
+     ]
+    },
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-30",
+     "place": "Okinawa",
+     "ll": [
+      127.9,
+      26.4
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Landed 9 April 1945 as part of XXIV Corps; end date is the end of the Iceberg operation.",
+     "src": [
+      "bk:rottman-usmc:372",
+      "bk:rottman-usmc:358"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3mardiv",
+   "name": "3rd Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-07-21",
+     "to": "1944-08-09",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.45
+     ],
+     "q": "sure",
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "note": "Part of the IIIAC landing force (54,691 troops, 36,933 of them Marines) that landed on W-Day, 21 July; Guam secured 9 August 1944. The figures are for IIIAC as a whole.",
+     "src": [
+      "bk:rottman-usmc:334"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-77infdiv",
+   "name": "77th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-07-22",
+     "to": "1944-08-09",
+     "place": "Guam",
+     "ll": [
+      144.75,
+      13.45
+     ],
+     "q": "approx",
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "note": "Assigned as IIIAC reserve on 6 July and landed on the second day of the Guam operation.",
+     "src": [
+      "bk:rottman-usmc:334"
+     ]
+    },
+    {
+     "from": "1945-04-16",
+     "to": "1945-04-21",
+     "place": "Ie Shima",
+     "ll": [
+      127.78,
+      26.72
+     ],
+     "q": "sure",
+     "vs": [
+      "x-imb44"
+     ],
+     "note": "Seized Ie Shima between 16 and 21 April; Ie Shima held about 3,000 Japanese (1st Battalion, 2nd Infantry Unit of the 44th IMB and the 50th Specially Established Battalion); 4,706 known dead on the island.",
+     "src": [
+      "bk:rottman-usmc:359",
+      "bk:rottman-usmc:375",
+      "bk:rottman-usmc:376"
+     ]
+    },
+    {
+     "from": "1945-04-27",
+     "to": "1945-06-30",
+     "place": "Okinawa",
+     "ll": [
+      127.9,
+      26.4
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Landed on Okinawa proper on 27 April.",
+     "src": [
+      "bk:rottman-usmc:372"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-7infdiv",
+   "name": "7th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-30",
+     "place": "Okinawa",
+     "ll": [
+      127.9,
+      26.4
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Landed 1 April 1945 (assault strength 21,929); infantry regiments 17th, 32nd, 184th.",
+     "src": [
+      "bk:rottman-usmc:372"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-96infdiv",
+   "name": "96th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-04-01",
+     "to": "1945-06-30",
+     "place": "Okinawa",
+     "ll": [
+      127.9,
+      26.4
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Landed 1 April 1945 (assault strength 22,330); infantry regiments 381st, 382nd, 383rd.",
+     "src": [
+      "bk:rottman-usmc:372"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-43infdiv",
+   "name": "43rd Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-07-02",
+     "to": "1943-08-04",
+     "place": "Munda Point, New Georgia",
+     "ll": [
+      157.26,
+      -8.33
+     ],
+     "q": "sure",
+     "vs": [
+      "x-229inf"
+     ],
+     "note": "Landed unopposed at Zanana Beach on 2 July, ashore by 6 July; attacked west towards Munda on 9 July; Munda Point secured at 1410 on 4 August. Elements of the 37th Division reinforced from 7 July and the 25th Division from 22 July.",
+     "src": [
+      "bk:rottman-usmc:286"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-ph-2corps",
+   "name": "II Corps (Parker), Bataan",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-01",
+     "to": "1942-01-26",
+     "place": "Bataan",
+     "ll": [
+      120.4,
+      14.6
+     ],
+     "q": "approx",
+     "vs": [
+      "ib65",
+      "d16"
+     ],
+     "note": "Held the right (Manila Bay) side of the Bataan line with four Philippine Army divisions and a Philippine Scout regiment (25,000 men); withdrew to the reserve line by 24-26 January.",
+     "src": [
+      "bk:morton-strategy:182",
+      "bk:morton-strategy:184"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-ph-1corps",
+   "name": "I Corps (Wainwright), Bataan",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-01",
+     "to": "1942-01-26",
+     "place": "Bataan",
+     "ll": [
+      120.4,
+      14.6
+     ],
+     "q": "approx",
+     "vs": [
+      "ib65",
+      "d16"
+     ],
+     "note": "Held the left (west) side of the Bataan line with three Philippine Army divisions and the 26th Cavalry (PS), 22,500 men; withdrew to the reserve line by 24-26 January.",
+     "src": [
+      "bk:morton-strategy:182",
+      "bk:morton-strategy:184"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-22div",
+   "name": "Chinese 22nd Division",
+   "nation": "CN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-03",
+     "to": "1944-08-03",
+     "place": "Myitkyina, northern Burma",
+     "ll": [
+      97.4,
+      25.38
+     ],
+     "q": "approx",
+     "vs": [
+      "d18",
+      "x-114inf"
+     ],
+     "note": "Supported by Merrill's Marauders from March 1944 through the capture of Myitkyina in August; the 18th Division and the Myitkyina garrison were the opponents.",
+     "src": [
+      "bk:dunnigan-encyc",
+      "bk:hayashi-kogun:98"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-chindit77",
+   "name": "77th Indian Infantry Brigade (Chindits)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-03",
+     "to": "1944-08",
+     "place": "Northern Burma (Myitkyina-Mogaung)",
+     "ll": [
+      96.9,
+      25.3
+     ],
+     "q": "approx",
+     "vs": [
+      "d18"
+     ],
+     "note": "Special Force brigade whose task in the second Chindit operation was to support Stilwell's advance on Myitkyina by hitting the 18th Division's communications; lost nearly 1,600 men in the Myitkyina operation (Dunnigan).",
+     "src": [
+      "bk:pacific-companion:111",
+      "bk:pacific-companion:112",
+      "bk:dunnigan-encyc"
+     ]
+    }
+   ]
+  }
+ ]
+}

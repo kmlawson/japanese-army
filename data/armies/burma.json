@@ -1,0 +1,168 @@
+{
+ "id": "burma",
+ "name": "Burma Area Army",
+ "ja": "緬甸方面軍",
+ "callsign": "森 Mori (Forest)",
+ "level": "area",
+ "theatre": "BUR",
+ "hq": "Rangoon → Moulmein (Apr 1945)",
+ "periods": [
+  {
+   "from": "1943-03-27",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1943-03-27",
+   "army": "southern"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Kawabe Masakazu",
+   "ja": "河辺正三",
+   "from": "1943-03-18"
+  },
+  {
+   "name": "Kimura Heitaro",
+   "ja": "木村兵太郎",
+   "from": "1944-08-30"
+  }
+ ],
+ "tag": "Grew to ten divisions, then lost Burma",
+ "summary": "Set up in March 1943 because a single army of four divisions could no longer hold Burma. It controlled first the 15th Army, then also the 28th in the south-west and the 33rd in the north-east. Its staff doubted the Imphal plan but did not stop it, and the failure broke the area army's strength. Defeats at Meiktila and Mandalay followed in March 1945, Rangoon was abandoned in April, and the remnants surrendered around Moulmein.",
+ "story": [
+  {
+   "date": "1943-03-27",
+   "title": "Area army created",
+   "text": "Kawabe takes over the defence of Burma with the 15th Army, now under Mutaguchi, as his main field command."
+  },
+  {
+   "date": "1943-06-24",
+   "title": "Rangoon planning conference",
+   "text": "Area army and army group staff officers criticise the supply plan for an advance on Imphal. Kawabe does not forbid Mutaguchi to go on with it. Holland adds that Kawabe rapped Mutaguchi for presenting the plan as a fait accompli, yet judged an offensive better than waiting and put an Imphal attack to Southern Army in Singapore [[bk:holland-burma44:ch10]]. Kogun says Southern Army and the area army both approved the plan, but with misgivings [[bk:hayashi-kogun:95]]."
+  },
+  {
+   "date": "1944-01-07",
+   "title": "Imphal authorised",
+   "text": "Southern Army answered IGHQ's doubts about supply, air weakness and the larger front to be held, and Tokyo, satisfied, instructed Southern Army on 7 January to capture and secure the Imphal area and north-east India for the defence of Burma [[bk:hayashi-kogun:95]]."
+  },
+  {
+   "date": "1944-01-15",
+   "title": "28th Army joins",
+   "text": "A new army under Sakurai Shozo takes over the Arakan coast and southern Burma. Kogun gives the order of battle date as 15 January 1944 and the army's nucleus as the 2nd, 54th and 55th Divisions [[bk:hayashi-kogun:93]]. It defended the Arakan, and Holland names Sakurai Shozo as its commander in the Ha-Go fighting [[bk:holland-burma44:ch10]]."
+  },
+  {
+   "date": "1944-02",
+   "title": "Ha-Go in the Arakan",
+   "text": "The area army's first blow was an attack by the 55th Division of the 28th Army against the British XV Corps, meant to draw reserves away from Imphal. The strike group, about 7,000 men, overran the 7th Indian Division headquarters on 6-7 February but was held at the Admin Box. Hanaya declared the offensive over on 25 February, with some 5,000 Japanese dead around the Box [[bk:holland-burma44:ch10; bk:holland-burma44:ch15; bk:holland-burma44:chTimeline]]."
+  },
+  {
+   "date": "1944-03-08",
+   "title": "Imphal offensive begins",
+   "text": "The 33rd Division crosses its start line, followed a week later by the 15th and 31st. The offensive is meant to spoil an Allied return to Burma. Kogun gives the same dates: the 33rd Division starts on 8 March, the 15th and 31st on 15 March, and Kohima is occupied on 6 April [[bk:hayashi-kogun:96]]."
+  },
+  {
+   "date": "1944-04-11",
+   "title": "33rd Army joins",
+   "text": "A third army takes charge of the Hukawng valley and the Salween front so that the 15th can concentrate on Imphal. Kogun adds the 24th Independent Mixed Brigade to the army's core [[bk:hayashi-kogun:93; bk:hayashi-kogun:96]]."
+  },
+  {
+   "date": "1944-07-03",
+   "title": "Imphal called off",
+   "text": "The offensive is formally cancelled. The survivors withdraw to the Chindwin in the monsoon, starving and without transport."
+  },
+  {
+   "date": "1944-08-30",
+   "title": "Command replaced",
+   "text": "Kimura replaces Kawabe. Tanaka Shinichi becomes chief of staff and plans a battle on the Irrawaddy."
+  },
+  {
+   "date": "1945-03-28",
+   "title": "Meiktila counter-attack abandoned",
+   "text": "The 33rd Army fails to retake the supply centre of Meiktila and the Irrawaddy plan is cancelled. The Burma National Army had turned on the Japanese the day before."
+  },
+  {
+   "date": "1945-04-23",
+   "title": "Rangoon abandoned",
+   "text": "Kimura leaves for Moulmein without settling what is to happen to the Burmese government or Japanese civilians. The British enter the city on 2 May. Kogun and the Pacific War Companion both give 3 May for the British entry into Rangoon, which a 26th Indian Division landing south of the city took [[bk:hayashi-kogun:135; bk:pacific-companion:115]]. Kogun says Southern Army had just ordered a new line from Loikaw through Toungoo to Rangoon."
+  },
+  {
+   "date": "1945-07",
+   "title": "Sittang breakout",
+   "text": "The 28th Army, cut off in the Pegu hills, breaks east across the flooded Sittang while the 33rd Army attacks to draw off British troops. Less than half get through."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1944-04",
+   "title": "Three armies in Burma",
+   "items": [
+    "15th Army: 15th, 31st, 33rd Divisions",
+    "28th Army: 54th and 55th Divisions",
+    "33rd Army: 18th and 56th Divisions"
+   ]
+  },
+  {
+   "date": "1945-01",
+   "title": "Before the Irrawaddy battles",
+   "items": [
+    "15th Army",
+    "28th Army",
+    "33rd Army",
+    "2nd Division",
+    "49th Division",
+    "53rd Division",
+    "24th and 72nd Independent Mixed Brigades",
+    "105th Independent Mixed Brigade"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "28th Army: 54th Division",
+    "33rd Army: 18th Division",
+    "31st Division",
+    "33rd Division",
+    "49th Division",
+    "53rd Division",
+    "24th, 72nd and 105th Independent Mixed Brigades"
+   ]
+  }
+ ],
+ "strengthNote": "The Japanese campaign article gives a peak of ten divisions, three brigades and an air division. Kogun puts the whole Japanese force in Burma at about 330,000 when the Imphal offensive opened, of whom about 200,000 were killed or died of disease [[bk:hayashi-kogun:135]]. The Pacific War Companion gives ten infantry divisions and two mixed brigades under Kimura in late 1944, four of them badly mauled [[bk:pacific-companion:115]].",
+ "sources": [
+  "ja:緬甸方面軍",
+  "en:Burma Area Army",
+  "ja:ビルマの戦い",
+  "en:Operation U-Go",
+  "en:Battle of Meiktila and Mandalay",
+  "ja:第28軍 (日本軍)",
+  "ja:第33軍 (日本軍)",
+  "bk:hayashi-kogun:93",
+  "bk:hayashi-kogun:95",
+  "bk:hayashi-kogun:96",
+  "bk:hayashi-kogun:135",
+  "bk:hayashi-kogun:186",
+  "bk:hayashi-kogun:227",
+  "bk:holland-burma44:ch10",
+  "bk:holland-burma44:ch15",
+  "bk:holland-burma44:chTimeline",
+  "bk:pacific-companion:114-115",
+  "bk:dunnigan-encyc:327",
+  "bk:dunnigan-encyc:343"
+ ],
+ "uncertain": [
+  "Kawabe was appointed on 18 March 1943, nine days before the formal activation.",
+  "The English Operation U-Go article dates the opening to 6 March 1944; the Japanese campaign article gives 8 March for the 33rd Division.",
+  "The April 1944 snapshot is assembled from the pages of the three armies; the 2nd, 49th and 53rd Divisions were arriving in this period.",
+  "The English article names the 105th as an infantry brigade; the Japanese page calls it an independent mixed brigade.",
+  "Activation date: Kogun says IGHQ organised the Burma Area Army headquarters on 17 March 1943 [[bk:hayashi-kogun:93]] and its war diary lists the order under March 1943 [[bk:hayashi-kogun:186]]. The Japanese page's 27 March is kept as the activation date and 18 March as Kawabe's appointment; contradictory evidence, day not settled.",
+  "28th Army core: Kogun lists the 2nd, 54th and 55th Divisions [[bk:hayashi-kogun:93]]; the April 1944 snapshot has only the 54th and 55th because the 2nd was still arriving. Kogun also gives the 24th Independent Mixed Brigade to the 33rd Army [[bk:hayashi-kogun:93]]; the snapshot lists it only from January 1945.",
+  "The British entry into Rangoon is dated 2 May in the story's source and 3 May by Kogun and the Pacific War Companion [[bk:hayashi-kogun:135; bk:pacific-companion:115]]; contradictory evidence.",
+  "Kawabe's tenure: Dunnigan says he held the Burma Area Army from early 1943 until September 1944 [[bk:dunnigan-encyc:343]]; the date used here is 30 August 1944, and Kogun's biographical digest says only 'August 1944' for Kimura [[bk:hayashi-kogun:227]]. Kimura's given name is Heitaro in Kogun and the Japanese page but Hyotaro in the Pacific War Companion [[bk:pacific-companion:114-115]].",
+  "Dunnigan notes that the Burma Area Army was treated as an army group and that Southern Army controlled all army forces in Southeast Asia 'except, at times, the Burma Area Army' [[bk:dunnigan-encyc:327]]. The parent shown here stays Southern Army, as Kogun's account of the Imphal approvals has the area army answering to it [[bk:hayashi-kogun:95]]."
+ ]
+}

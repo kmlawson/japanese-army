@@ -1,0 +1,4168 @@
+{
+ "group": "Navy ground forces: China, Korea, Formosa, Southeast Asia and the Philippines",
+ "forces": [
+  {
+   "id": "n-chinkai",
+   "name": "Chinkai Guard District",
+   "ja": "鎮海警備府",
+   "sh": "CHNKAI",
+   "nk": "district",
+   "army": "",
+   "rows": [
+    [
+     "1904-01",
+     "Koje Island",
+     128.7,
+     34.9,
+     "Temporary base defence unit set up on Koje Island, the origin of the later Chinkai post",
+     false
+    ],
+    [
+     "1916-04",
+     "Chinkai (Chinhae)",
+     128.66,
+     35.14,
+     "Raised to a Chinkai Defense Station (yoko-bu)",
+     false
+    ],
+    [
+     "1941-11-20",
+     "Chinkai (Chinhae)",
+     128.66,
+     35.14,
+     "Raised to a guard district, with a Rashin base force already under it",
+     false
+    ],
+    [
+     "1942-01-15",
+     "Chinkai (Chinhae)",
+     128.66,
+     35.14,
+     "A special base force is added to the district",
+     false
+    ],
+    [
+     "1945-07-20",
+     "Chinkai (Chinhae)",
+     128.66,
+     35.14,
+     "Combined Special Naval Landing Force set up for the defence of Korea",
+     false
+    ],
+    [
+     "1945-07-25",
+     "Rajin",
+     130.3,
+     42.25,
+     "Harbour guard units set up at Rajin and Seishin",
+     false
+    ]
+   ],
+   "end": "1945-11",
+   "fate": "dissolved",
+   "summary": "The Chinkai Guard District covered the naval base on the south coast of Korea, near Pusan. It began as a base defence unit on Koje Island in 1904, became a defense station in 1916 and was raised to a guard district on 20 November 1941. [[ja:鎮海警備府]] A special base force came under it on 15 January 1942, a combined SNLF was set up on 20 July 1945 and harbour guard units were added at Rajin and Seishin five days later. It was abolished on 30 November 1945. [[ja:鎮海警備府]] Ness describes the Chinkai sector as small, with a guard unit and a defense unit of that name and the Rashin Defense Unit, each of about 300 men. [[bk:ness-1:410]]",
+   "strength": "Guard unit and defense unit of about 300 men each, plus the Rashin Defense Unit, in the later war years [[bk:ness-1:410]]",
+   "commanders": [
+    [
+     "1941-11-20",
+     "Vice Admiral Sakamoto Ikuta (坂本伊久太)",
+     ""
+    ],
+    [
+     "1942-09-15",
+     "Vice Admiral Goto Eiji (後藤英次)",
+     ""
+    ],
+    [
+     "1944-09-09",
+     "Vice Admiral Oka Takasumi (岡敬純)",
+     ""
+    ],
+    [
+     "1945-04-20",
+     "Vice Admiral Yamaguchi Gisaburo (山口儀三郎)",
+     ""
+    ]
+   ],
+   "note": "Korean guard district; static from 1941.",
+   "src": [
+    "ja:鎮海警備府",
+    "ja:警備府",
+    "bk:ness-1:410"
+   ],
+   "uncertain": [
+    "The Japanese page lists a special base force from 15 Jan 1942 but gives no number or station for it; the Rashin base force that was set up on 1 Oct 1941 is described separately. [[ja:鎮海警備府]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-mako-gd",
+   "name": "Mako Guard District",
+   "ja": "馬公警備府",
+   "sh": "MAKO",
+   "nk": "district",
+   "army": "",
+   "rows": [
+    [
+     "1901-07",
+     "Mako (Makung), Pescadores",
+     119.57,
+     23.57,
+     "Mako Defense Station opened between Formosa and the China coast",
+     false
+    ],
+    [
+     "1941-11-20",
+     "Mako (Makung), Pescadores",
+     119.57,
+     23.57,
+     "Raised to a guard district",
+     false
+    ],
+    [
+     "1943-04-01",
+     "Mako (Makung), Pescadores",
+     119.57,
+     23.57,
+     "The guard district moves to Takao; the old district becomes the Mako Special Base Force",
+     false
+    ]
+   ],
+   "end": "1943-04",
+   "fate": "merged",
+   "into": "n-sbf-mako",
+   "summary": "The Mako Defense Station was opened in the Pescadores in July 1901 and was raised to the Mako Guard District on 20 November 1941. [[ja:高雄警備府]] On 1 April 1943 a new Takao Guard District was set up on Formosa and the old Mako district was reorganised as the Mako Special Base Force. [[ja:高雄警備府]]",
+   "commanders": [
+    [
+     "1941-11-20",
+     "Vice Admiral Yamamoto Koki (山本弘毅)",
+     ""
+    ],
+    [
+     "1942-11-20",
+     "Vice Admiral Takagi Takeo (高木武雄)",
+     "to 1 April 1943"
+    ]
+   ],
+   "note": "Formosa-region guard district, first stage.",
+   "src": [
+    "ja:高雄警備府",
+    "ja:警備府"
+   ],
+   "uncertain": [],
+   "kind": "navy"
+  },
+  {
+   "id": "n-takao-gd",
+   "name": "Takao Guard District",
+   "ja": "高雄警備府",
+   "sh": "TAKAO",
+   "nk": "district",
+   "army": "",
+   "rows": [
+    [
+     "1943-04-01",
+     "Takao (Kaohsiung)",
+     120.27,
+     22.62,
+     "Set up at Takao; the old Mako district becomes a special base force",
+     false
+    ],
+    [
+     "1944-02-01",
+     "Takao (Kaohsiung)",
+     120.27,
+     22.62,
+     "Personnel department and naval training corps added",
+     false
+    ],
+    [
+     "1945-05-01",
+     "Takao (Kaohsiung)",
+     120.27,
+     22.62,
+     "Special base force set up under the district",
+     false
+    ],
+    [
+     "1945-06-15",
+     "Takao (Kaohsiung)",
+     120.27,
+     22.62,
+     "29th Air Flotilla placed under the district",
+     false
+    ]
+   ],
+   "end": "1946-04",
+   "fate": "dissolved",
+   "summary": "The Takao Guard District was set up on Formosa on 1 April 1943 and took over from the Mako district. [[ja:高雄警備府]] A base force was set up in May 1945. It outlasted the other guard districts and was abolished on 30 April 1946; the other districts were closed on 30 November 1945. [[ja:高雄警備府]][[ja:警備府]] Ness notes a Takao sector guard unit of about 300 men. [[bk:ness-1:410]]",
+   "commanders": [
+    [
+     "1943-04-01",
+     "Vice Admiral Takagi Takeo (高木武雄)",
+     ""
+    ],
+    [
+     "1943-06-10",
+     "Vice Admiral Yamagata (山縣正郷)",
+     ""
+    ],
+    [
+     "1943-11-30",
+     "Vice Admiral Fukuda Ryozo (福田良三)",
+     ""
+    ],
+    [
+     "1945-05-10",
+     "Vice Admiral Shima Kiyohide (志摩清英)",
+     ""
+    ]
+   ],
+   "note": "Formosa guard district; static.",
+   "src": [
+    "ja:高雄警備府",
+    "ja:警備府",
+    "bk:ness-1:410"
+   ],
+   "uncertain": [],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf-mako",
+   "name": "Mako Area Special Base Force",
+   "ja": "馬公方面特別根拠地隊",
+   "sh": "MAKO",
+   "nk": "base",
+   "army": "Takao Guard District",
+   "rows": [
+    [
+     "1943-04-01",
+     "Mako (Makung), Pescadores",
+     119.57,
+     23.57,
+     "Formed from the old Mako Guard District",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The Mako Area Special Base Force was formed on 1 April 1943 when the Mako Guard District was reorganised after the Takao district was set up. [[ja:高雄警備府]] It stayed in the Pescadores to the end of the war. [[ja:海軍根拠地隊]]",
+   "commanders": [
+    [
+     "1943-04-01",
+     "Captain (reserve) Katahara Tsunejiro (片原常次郎)",
+     ""
+    ],
+    [
+     "1945-07-15",
+     "Rear Admiral Soma Shinshiro (相馬信四郎)",
+     ""
+    ]
+   ],
+   "note": "Pescadores base force.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:高雄警備府"
+   ],
+   "uncertain": [],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-bf-takao",
+   "name": "Takao Area Base Force",
+   "ja": "高雄方面根拠地隊",
+   "sh": "TAKAOB",
+   "nk": "base",
+   "army": "Takao Guard District",
+   "rows": [
+    [
+     "1945-05-01",
+     "Takao (Kaohsiung)",
+     120.27,
+     22.62,
+     "Set up under the Takao Guard District",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The Takao Area Base Force was set up on 1 May 1945 under Rear Admiral Kuroze Hiroshi. [[ja:海軍根拠地隊]] The Takao Guard District's own page records a special base force set up on the same date. [[ja:高雄警備府]]",
+   "commanders": [
+    [
+     "1945-05-01",
+     "Rear Admiral Kuroze Hiroshi (黒瀬浩)",
+     ""
+    ]
+   ],
+   "note": "Formosa late-war base force.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:高雄警備府"
+   ],
+   "uncertain": [
+    "The base-force list calls it the Takao Area Base Force; the guard district page calls the 1 May 1945 unit a special base force. [[ja:海軍根拠地隊]][[ja:高雄警備府]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-hainan-bf",
+   "name": "Hainan Island Base Force",
+   "ja": "海南島根拠地隊",
+   "sh": "HAINBF",
+   "nk": "base",
+   "army": "2nd China Expeditionary Fleet",
+   "rows": [
+    [
+     "1939-01-20",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "4th Base Force formed for Hainan under Rear Admiral Ota; station on the island not given",
+     true
+    ],
+    [
+     "1939-02",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "Island taken between 10 and 14 February: navy land units land at Haikou with the army on the 10th, and a navy-only force takes Sanya and Yulin; the Yokosuka 4th and Sasebo 8th SNLFs become its garrison",
+     true
+    ],
+    [
+     "1939-11-15",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "4th Base Force renamed the Hainan Island Base Force",
+     true
+    ],
+    [
+     "1941-04-10",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "Raised to the Hainan Guard District",
+     true
+    ]
+   ],
+   "end": "1941-04",
+   "fate": "merged",
+   "into": "n-hainan-gd",
+   "summary": "Hainan was taken in February 1939 by the 5th Fleet, and the navy then held it as its own responsibility. [[ja:支那方面艦隊]][[bk:ness-1:397]] The 4th Base Force was formed for the island on 20 January 1939 and was reorganised as the Hainan Island Base Force in November. [[ja:海軍根拠地隊]][[ja:支那方面艦隊]] The China Area Fleet's order of battle of 15 November 1939 lists it with the Yokosuka 4th and Sasebo 8th SNLFs, the 15th and 16th Defense Units and a torpedo boat; the Maizuru 1st SNLF was raised in June 1940 and replaced a Kure unit on the island. [[ja:支那方面艦隊]][[bk:ness-1:391]][[bk:ness-1:426]] It was raised to the Hainan Guard District on 10 April 1941. [[ja:支那方面艦隊]] The landing, called operation Y, was led by the 5th Fleet under Vice Admiral Kondo Nobutake: navy land units landed at Haikou on 10 February with the army, and a navy-only force took Sanya and Yulin on 11-14 February. [[en:Hainan Island Operation]][[ja:第五艦隊 (日本海軍)]] The Kure 6th SNLF under Ota Minoru took Sanya. [[ja:大田実]]",
+   "commanders": [
+    [
+     "1939-01-20",
+     "Rear Admiral Ota (太田泰治)",
+     "as 4th Base Force"
+    ],
+    [
+     "1939-11-15",
+     "Rear Admiral Fukuda Ryozo (福田良三)",
+     ""
+    ],
+    [
+     "1940-11-15",
+     "Rear Admiral Inoue Yasuo (井上保雄)",
+     "to 10 April 1941"
+    ]
+   ],
+   "note": "Precursor of the Hainan Guard District.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:支那方面艦隊",
+    "ja:遣支艦隊",
+    "bk:ness-1:397",
+    "bk:ness-1:426",
+    "en:Hainan Island Operation",
+    "ja:第五艦隊 (日本海軍)",
+    "ja:大田実"
+   ],
+   "uncertain": [
+    "No source names the town where the base force had its headquarters, so every row is placed at the middle of the island. [[ja:海軍根拠地隊]]",
+    "Pages date the Sanya and Yulin landing 11 February (English page) and the operation 12 February with the occupation on 14 February (Japanese page). [[en:Hainan Island Operation]];[[ja:第五艦隊 (日本海軍)]]",
+    "Haikou, Sanya and Yulin are named as places the navy landed, but no page says which one was the base force headquarters. [[en:Hainan Island Operation]];[[ja:第五艦隊 (日本海軍)]]"
+   ],
+   "kind": "navy"
+  },
+  {
+   "id": "n-hainan-gd",
+   "name": "Hainan Guard District",
+   "ja": "海南警備府",
+   "sh": "HAINAN",
+   "nk": "district",
+   "army": "China Area Fleet",
+   "rows": [
+    [
+     "1941-04-10",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "Hainan Island Base Force raised to a guard district under the China Area Fleet; 3 SNLFs, a torpedo boat unit and 2 defense units",
+     true
+    ],
+    [
+     "1941-11-26",
+     "Sanya",
+     109.5,
+     18.25,
+     "The Malaya Force (Ozawa) and the Army's first 25th Army convoy assemble at Sanya before the Malaya landings; the base force's Hainan force had sailed from Sanya for southern Indochina in July 1941",
+     true
+    ],
+    [
+     "1941-12-10",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "At the outbreak of the Pacific War: Yokosuka 4th, Maizuru 1st and Sasebo 8th SNLFs, 15th and 16th Guard Units",
+     true
+    ],
+    [
+     "1944-04-01",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "Same three SNLFs and two guard units; 254th Air Group attached",
+     true
+    ],
+    [
+     "1945-06-01",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "Last order of battle: same SNLFs and guard units plus the Hainan naval works department",
+     true
+    ]
+   ],
+   "end": "1945-11",
+   "fate": "dissolved",
+   "summary": "The Hainan Guard District was made from the Hainan Island Base Force on 10 April 1941. Unlike the other guard districts it was responsible for defence, resource development and military government on the island. [[ja:警備府]][[ja:支那方面艦隊]] Its ground troops were the Yokosuka 4th, Maizuru 1st and Sasebo 8th SNLFs and the 15th and 16th Guard Units, and it was still listed with them in June 1945. [[ja:支那方面艦隊]] It was one of the guard districts closed on 30 November 1945. [[ja:警備府]] Sanya was the island port from which the July 1941 southern Indochina convoy and the November 1941 Malaya Force sailed, and Sanya and Yulin were the places the navy took alone in February 1939. [[ja:遣支艦隊]][[ja:南遣艦隊]][[ja:第五艦隊 (日本海軍)]]",
+   "commanders": [
+    [
+     "1941-04",
+     "Vice Admiral Tanimoto Umataro (谷本馬太郎)",
+     "named at the time of raising"
+    ],
+    [
+     "1941-12",
+     "Vice Admiral Sunakawa Kaneo (砂川兼雄)",
+     "as listed on 10 Dec 1941"
+    ],
+    [
+     "1944-04",
+     "Vice Admiral Matsuki Masukichi (松木益吉)",
+     "as listed on 1 Apr 1944"
+    ],
+    [
+     "1945-06",
+     "Vice Admiral Goga Keijiro (伍賀啓次郎)",
+     "as listed on 1 Jun 1945"
+    ]
+   ],
+   "note": "Hainan island garrison district; navy-run.",
+   "src": [
+    "ja:支那方面艦隊",
+    "ja:警備府",
+    "ja:遣支艦隊",
+    "bk:ness-1:397",
+    "ja:南遣艦隊",
+    "ja:第五艦隊 (日本海軍)",
+    "en:Hainan Island Operation"
+   ],
+   "uncertain": [
+    "No source names the headquarters town, so the island is marked at its middle. [[ja:支那方面艦隊]]",
+    "Dates for the later commanders are the dates of the order of battle in which they are listed, not their appointment dates. [[ja:支那方面艦隊]]",
+    "No page names the town where the guard district had its headquarters; the pages name Sanya as the staging port and Haikou, Sanya and Yulin as places the navy landed. The island is marked at its middle. [[ja:遣支艦隊]];[[ja:南遣艦隊]];[[en:Hainan Island Operation]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-kure6-hainan",
+   "name": "Kure 6th SNLF (Hainan, 1939)",
+   "ja": "呉鎮守府第6特別陸戦隊",
+   "sh": "K6H",
+   "kind": "navy",
+   "nk": "snlf",
+   "army": "5th Fleet",
+   "rows": [
+    [
+     "1939-02-11",
+     "Sanya",
+     109.5,
+     18.25,
+     "Under Ota Minoru, takes Sanya in the navy-only part of the Hainan landing, with Yulin",
+     false
+    ],
+    [
+     "1939-04",
+     "Sanya",
+     109.5,
+     18.25,
+     "Reorganised as the 6th Defense Unit under Ota, who returns to Japan the same month",
+     false
+    ]
+   ],
+   "end": "1939-04",
+   "fate": "merged",
+   "into": "",
+   "summary": "The Kure 6th SNLF of 1939 was one of the three SNLFs in the capture of Hainan in February 1939 and took Sanya at the south end of the island under Ota Minoru. [[ja:大田実]][[bk:ness-1:426]][[en:Hainan Island Operation]] The Japanese biography says it became the 6th Defense Unit in April 1939; Ness says the unit was deactivated and replaced by the Maizuru 1st SNLF. [[ja:大田実]][[bk:ness-1:426]] This is a different unit from the Kure 6th SNLF raised in 1942, which served in the central Solomons under the 8th Combined SNLF. [[bk:ness-1:401]]",
+   "strength": "",
+   "commanders": [
+    [
+     "1939-02",
+     "Ota Minoru (大田実)",
+     "later Rear Admiral; commanded at Okinawa in 1945"
+    ]
+   ],
+   "with": [],
+   "events": [],
+   "note": "Hainan landing unit, 1939.",
+   "src": [
+    "ja:大田実",
+    "ja:第五艦隊 (日本海軍)",
+    "en:Hainan Island Operation",
+    "bk:ness-1:426"
+   ],
+   "uncertain": [
+    "Date of the Sanya landing: 11 February in the English page, operation begun 12 February and the occupation on 14 February in the Japanese page. [[en:Hainan Island Operation]];[[ja:第五艦隊 (日本海軍)]]",
+    "What became of the unit: reorganised as the 6th Defense Unit in April 1939 (Japanese biography), or deactivated and replaced by the Maizuru 1st (Ness, undated). [[ja:大田実]];[[bk:ness-1:426]]",
+    "The Ota biography says that he came home in April; whether his men did as well is not stated. [[ja:大田実]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-yoko4",
+   "name": "Yokosuka 4th SNLF",
+   "ja": "横須賀鎮守府第4特別陸戦隊",
+   "sh": "Y4",
+   "nk": "snlf",
+   "army": "Hainan Guard District",
+   "rows": [
+    [
+     "1939-02",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "Takes part in the capture of Hainan, 742 men; stays as garrison",
+     true
+    ],
+    [
+     "1942-11-03",
+     "Mili",
+     171.92,
+     6.13,
+     "One company, with two companies of the Shanghai SNLF, forms the 62nd Guard Unit's Mili detachment of about 600 men and relieves the Yokosuka 3rd SNLF; the rest stays on Hainan",
+     false
+    ],
+    [
+     "1944-04-01",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "Listed under the Hainan Guard District",
+     true
+    ],
+    [
+     "1945-06-01",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "Still listed under the Hainan Guard District",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The Yokosuka 4th SNLF, 742 men, took part in the capture of Hainan in February 1939. [[bk:ness-1:426]] Ness says it was one of three units that stayed on the island for garrison and pacification duty until the surrender in 1945. [[bk:ness-1:391]][[bk:ness-1:397]] Ness says one company was sent to Kwajalein in October 1942, leaving three rifle companies and signal, transport, engineer and police units on Hainan. [[bk:ness-1:426]] The landing on Hainan took place between 10 and 14 February 1939, with the navy landing at Haikou with the army and a navy-only force taking Sanya and Yulin. [[en:Hainan Island Operation]][[ja:第五艦隊 (日本海軍)]] It was listed under the Hainan Guard District in 1944 and June 1945. [[ja:支那方面艦隊]] The Mili atoll page puts the company sent out in 1942 on Mili, in the Marshalls, not Kwajalein, arriving on 3 November 1942 as part of a 62nd Guard Unit detachment of about 600 men. [[ja:ミリ環礁]]",
+   "strength": "742 men at the 1939 landing [[bk:ness-1:426]]",
+   "note": "Hainan garrison SNLF, 1939-45.",
+   "src": [
+    "bk:ness-1:391",
+    "bk:ness-1:397",
+    "bk:ness-1:426",
+    "ja:支那方面艦隊",
+    "ja:ミリ環礁",
+    "en:Hainan Island Operation",
+    "ja:第五艦隊 (日本海軍)"
+   ],
+   "uncertain": [
+    "Ness gives the unit as Yokosuka 4th, but one footnote lists a Kure 6th SNLF alongside it at the 1939 landing, replaced later by the Maizuru 1st. [[bk:ness-1:426]]",
+    "Station on Hainan not named in the sources. [[ja:支那方面艦隊]]",
+    "Where the company went in 1942: Ness says Kwajalein in October 1942; the Mili page says Mili, arriving 3 November 1942, with the Marshalls detachment drawn from the Shanghai SNLF and this unit. [[bk:ness-1:426]];[[ja:ミリ環礁]]",
+    "Which of the Hainan SNLFs landed at Haikou and which at Sanya or Yulin is not given. [[en:Hainan Island Operation]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-maiz1",
+   "name": "Maizuru 1st SNLF",
+   "ja": "舞鶴鎮守府第1特別陸戦隊",
+   "sh": "MZ1",
+   "nk": "snlf",
+   "army": "Hainan Guard District",
+   "rows": [
+    [
+     "1940-06",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "Activated at Maizuru; ends up on Hainan, replacing the Kure SNLF there",
+     true
+    ],
+    [
+     "1941-12-10",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "Listed under the Hainan Guard District",
+     true
+    ],
+    [
+     "1945-06-01",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "Still listed under the Hainan Guard District",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The Maizuru 1st SNLF was raised in June 1940 with six rifle companies of five platoons, an authorised strength of 21 officers, 23 warrant officers, 170 petty officers and 1,102 other ranks. [[bk:ness-1:391]] It replaced the Kure unit on Hainan and stayed there for pacification until 1945. [[bk:ness-1:426]][[bk:ness-1:397]]",
+   "strength": "Authorised 1,316 men on activation in June 1940 [[bk:ness-1:391]]",
+   "note": "Hainan garrison SNLF.",
+   "src": [
+    "bk:ness-1:391",
+    "bk:ness-1:397",
+    "bk:ness-1:426",
+    "ja:支那方面艦隊"
+   ],
+   "uncertain": [
+    "The date it reached Hainan is not given. [[bk:ness-1:426]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sase8",
+   "name": "Sasebo 8th SNLF",
+   "ja": "佐世保鎮守府第8特別陸戦隊",
+   "sh": "SS8",
+   "nk": "snlf",
+   "army": "Hainan Guard District",
+   "rows": [
+    [
+     "1939-02",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "Takes part in the capture of Hainan, 746 men; stays as garrison",
+     true
+    ],
+    [
+     "1941-12-10",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "Listed under the Hainan Guard District",
+     true
+    ],
+    [
+     "1945-06-01",
+     "Hainan Island",
+     109.7,
+     19.2,
+     "Still listed under the Hainan Guard District",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The Sasebo 8th SNLF, 746 men, took part in the capture of Hainan in February 1939. [[bk:ness-1:426]] It had five rifle companies and a four-platoon gun company and stayed on the island until the surrender. [[bk:ness-1:391]][[bk:ness-1:397]]",
+   "strength": "746 men in February 1939 [[bk:ness-1:426]]",
+   "note": "Hainan garrison SNLF.",
+   "src": [
+    "bk:ness-1:391",
+    "bk:ness-1:397",
+    "bk:ness-1:426",
+    "ja:支那方面艦隊"
+   ],
+   "uncertain": [],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-snlf-shanghai",
+   "name": "Shanghai SNLF",
+   "ja": "上海海軍特別陸戦隊",
+   "sh": "SHSNLF",
+   "nk": "snlf",
+   "army": "China Area Fleet",
+   "rows": [
+    [
+     "1927-03",
+     "Shanghai",
+     121.47,
+     31.23,
+     "Naval landing parties are sent to Shanghai during the Northern Expedition",
+     false
+    ],
+    [
+     "1928-06",
+     "Shanghai (Hongkew)",
+     121.49,
+     31.27,
+     "Part left behind as the Shanghai Landing Force, 600 men, under the 1st Overseas Fleet",
+     false
+    ],
+    [
+     "1932-01-28",
+     "Shanghai (Hongkew)",
+     121.49,
+     31.27,
+     "Fights the Chinese 19th Route Army, 1,800 men; later 7 battalions",
+     false
+    ],
+    [
+     "1932-10-01",
+     "Shanghai (Hongkew)",
+     121.49,
+     31.27,
+     "Made a permanent unit, the Shanghai SNLF, of about 2,000 men",
+     false
+    ],
+    [
+     "1937-08-13",
+     "Shanghai (Hongkew)",
+     121.49,
+     31.27,
+     "Holds the Japanese quarter against two Chinese divisions until the army lands",
+     false
+    ],
+    [
+     "~1938-06",
+     "Yangtze River",
+     119,
+     32,
+     "Works with the army up the Yangtze",
+     true
+    ],
+    [
+     "1941-12-08",
+     "Shanghai (Nanking Road)",
+     121.48,
+     31.24,
+     "Moves into the International Settlement",
+     false
+    ],
+    [
+     "1945-04-01",
+     "Shanghai",
+     121.47,
+     31.23,
+     "4,141 men including trainees",
+     false
+    ],
+    [
+     "1945-08-20",
+     "Shanghai",
+     121.47,
+     31.23,
+     "Disarmed by Nationalist troops and abolished",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The Shanghai SNLF grew out of the landing parties sent to Shanghai in 1927 and became the navy's only standing ground unit on 1 October 1932. [[ja:上海海軍特別陸戦隊]] It fought the 19th Route Army in January 1932 and again in the Second Shanghai Incident in August 1937, when it held its district until the army arrived. [[ja:上海海軍特別陸戦隊]][[ja:第二次上海事変]] It then worked with the army along the Yangtze and stayed in China to the end, also training men for other SNLFs. [[ja:上海海軍特別陸戦隊]] The 65th Guard Unit sent to Wake was formed from one of its battalions. [[ja:上海海軍特別陸戦隊]] It was disarmed by Nationalist forces in August 1945. [[ja:上海海軍特別陸戦隊]] Two of its companies went to Mili in the Marshalls in November 1942 as part of the 62nd Guard Unit's detachment. [[ja:ミリ環礁]][[ja:日本海軍空挺部隊]]",
+   "strength": "About 2,400 men in Shanghai plus about 300 at Hankou in August 1937; 4,141 men on 1 April 1945, with about 15,000 planned for a land battle once base and defence staff were added [[ja:上海海軍特別陸戦隊]]",
+   "commanders": [
+    [
+     "1927-08-20",
+     "Captain Matsumoto (松本忠左)",
+     ""
+    ],
+    [
+     "1929-12-07",
+     "Captain Shibayama Masaki (柴山昌生)",
+     ""
+    ],
+    [
+     "1931-12-01",
+     "Captain Samejima Tomoshige (鮫島具重)",
+     ""
+    ],
+    [
+     "1932-02-04",
+     "Rear Admiral Uematsu (植松練磨)",
+     ""
+    ],
+    [
+     "1932-06-06",
+     "Captain Sugisaka Teijiro (杉坂悌二郎)",
+     "commander of the permanent force from 1 Oct 1932"
+    ],
+    [
+     "1933-11-15",
+     "Rear Admiral Uno (宇野積蔵)",
+     ""
+    ],
+    [
+     "1934-11-15",
+     "Rear Admiral Araki (荒木貞亮)",
+     ""
+    ],
+    [
+     "1935-12-02",
+     "Rear Admiral Kondo Eijiro (近藤英次郎)",
+     ""
+    ],
+    [
+     "1936-11-16",
+     "Rear Admiral Okochi Denshichi (大川内傳七)",
+     ""
+    ],
+    [
+     "1938-04-25",
+     "Rear Admiral Shishido (宍戸好信)",
+     ""
+    ],
+    [
+     "1939-11-15",
+     "Rear Admiral Takeda (武田盛治)",
+     ""
+    ],
+    [
+     "1941-09-15",
+     "Rear Admiral Makita Kakusaburo (牧田覚三郎)",
+     "also commanded the Shanghai Area Base Force"
+    ],
+    [
+     "1942-02-14",
+     "Rear Admiral Ono Ichiro (大野一郎)",
+     ""
+    ],
+    [
+     "1943-06-01",
+     "Rear Admiral Hatakeyama Koichiro (畠山耕一郎)",
+     ""
+    ],
+    [
+     "1944-03-20",
+     "Rear Admiral Suzuki Chozo (鈴木長蔵)",
+     ""
+    ],
+    [
+     "1945-06",
+     "Rear Admiral Katsuno Minoru (勝野実)",
+     "as listed on 1 June 1945"
+    ]
+   ],
+   "with": [
+    "d3",
+    "d11"
+   ],
+   "events": [
+    "shanghai"
+   ],
+   "note": "The only permanent navy ground unit, 1932-45.",
+   "src": [
+    "ja:上海海軍特別陸戦隊",
+    "ja:第二次上海事変",
+    "ja:第一次上海事変",
+    "en:Battle of Shanghai",
+    "bk:ness-1:390",
+    "ja:支那方面艦隊",
+    "ja:ミリ環礁"
+   ],
+   "uncertain": [
+    "Strength before the 1937 battle is given as about 2,400 in Shanghai on one page and as 2,200 (plus 300 from Hankou and 1,200 sent from Kure and Sasebo) on another. [[ja:上海海軍特別陸戦隊]][[ja:第二次上海事変]]",
+    "Ness says a unit of this kind was used at Shanghai in 1932 and deactivated shortly afterwards, while the Japanese page says the Shanghai force became permanent in October 1932. [[bk:ness-1:390]][[ja:上海海軍特別陸戦隊]]",
+    "The coordinates for the Yangtze row are a guess for a river campaign. [[ja:上海海軍特別陸戦隊]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-snlf-hankou",
+   "name": "Hankou SNLF",
+   "ja": "漢口特別陸戦隊",
+   "sh": "HKSNLF",
+   "nk": "snlf",
+   "army": "China Area Fleet",
+   "rows": [
+    [
+     "1932-02",
+     "Hankou",
+     114.28,
+     30.6,
+     "One company sent to Hankou as part of the Shanghai SNLF's increased strength",
+     false
+    ],
+    [
+     "1937-01-08",
+     "Hankou",
+     114.28,
+     30.6,
+     "Navy plan fixes the Hankou detachment at 200 men",
+     false
+    ],
+    [
+     "1937-08-08",
+     "Hankou",
+     114.28,
+     30.6,
+     "The destroyer Toga, sent up the Yangtze from Nanking on 6 August, takes on about 300 men, 100 of them recent reinforcements, for Shanghai",
+     false
+    ],
+    [
+     "1937-08-10",
+     "Shanghai",
+     121.47,
+     31.23,
+     "Arrives at Shanghai and joins the Shanghai SNLF",
+     false
+    ],
+    [
+     "1939-11-15",
+     "Hankou",
+     114.28,
+     30.6,
+     "The Hankou garrison becomes the Hankou Area Special Base Force",
+     false
+    ]
+   ],
+   "end": "1939-11",
+   "fate": "merged",
+   "into": "n-sbf-hankou",
+   "summary": "The Hankou SNLF was a detachment of the Shanghai SNLF. A company went to Hankou in 1932, and a 1937 navy plan set the Hankou detachment at 200 men. [[ja:上海海軍特別陸戦隊]] About 300 men were taken off by the destroyer Toga in August 1937 and reached Shanghai on 10 August. [[ja:第二次上海事変]] The 4th Defense Unit at Hankou was reformed as the Hankou Area Special Base Force on 15 November 1939. [[ja:支那方面艦隊]]",
+   "strength": "About 200 men planned in January 1937; about 300 in August 1937 including 100 reinforcements [[ja:上海海軍特別陸戦隊]][[ja:第二次上海事変]]",
+   "events": [
+    "shanghai"
+   ],
+   "note": "Detachment of the Shanghai SNLF.",
+   "src": [
+    "ja:上海海軍特別陸戦隊",
+    "ja:第二次上海事変",
+    "bk:ness-1:410",
+    "ja:支那方面艦隊"
+   ],
+   "uncertain": [
+    "The Hankou garrison between August 1937 and November 1939 is not described in the cached pages; the 1939 row rests on the base force becoming the Hankou Area Special Base Force. [[ja:支那方面艦隊]]",
+    "The Japanese page counts the Hankou men who joined the Shanghai fight as 300 in total; the English SNLF page calls Hankou an unofficial SNLF. [[ja:第二次上海事変]][[en:Special Naval Landing Forces]]",
+    "The page on the Hankou SNLF itself was not available; the 1937-39 history of the unit rests on the Shanghai SNLF, Second Shanghai Incident and China Area Fleet pages only. [[ja:上海海軍特別陸戦隊]];[[ja:第二次上海事変]]"
+   ],
+   "kind": "navy"
+  },
+  {
+   "id": "n-sbf-hankou",
+   "name": "Hankou Area Special Base Force",
+   "ja": "漢口方面特別根拠地隊",
+   "sh": "HKSBF",
+   "nk": "base",
+   "army": "1st China Expeditionary Fleet",
+   "rows": [
+    [
+     "1939-11-15",
+     "Hankou",
+     114.28,
+     30.6,
+     "Formed from the 4th Defense Unit; ground force of the 1st China Expeditionary Fleet",
+     false
+    ],
+    [
+     "1942-01-15",
+     "Hankou",
+     114.28,
+     30.6,
+     "Reduced to the Hankou Guard Unit to free men for the southern operations",
+     false
+    ]
+   ],
+   "end": "1942-01",
+   "fate": "merged",
+   "into": "n-sbf-yangtze",
+   "summary": "The Hankou Area Special Base Force was formed on 15 November 1939 from the 4th Defense Unit. [[ja:支那方面艦隊]] It was the main ground force of the 1st China Expeditionary Fleet, which operated on the Yangtze, with smaller units at Jiujiang and Nanking. [[ja:遣支艦隊]] It was reduced to the Hankou Guard Unit on 15 January 1942. [[ja:遣支艦隊]]",
+   "commanders": [
+    [
+     "1939-11-15",
+     "Rear Admiral Kobayashi Hitoshi (小林仁)",
+     ""
+    ],
+    [
+     "1940-11-15",
+     "Rear Admiral Matsunaga Jiro (松永次郎)",
+     ""
+    ],
+    [
+     "1941-08-11",
+     "Rear Admiral Ichinose Shinichi (一瀬信一)",
+     "to 15 Jan 1942"
+    ]
+   ],
+   "note": "Yangtze river base force at Hankou.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:遣支艦隊",
+    "ja:支那方面艦隊",
+    "bk:ness-1:410"
+   ],
+   "uncertain": [
+    "One page gives the demotion date as January 1942 but prints the year as Showa 12 (1937). The date follows the base-force list. [[ja:遣支艦隊]][[ja:海軍根拠地隊]]"
+   ],
+   "kind": "navy"
+  },
+  {
+   "id": "n-sbf-yangtze",
+   "name": "Yangtze Area Special Base Force",
+   "ja": "揚子江方面特別根拠地隊",
+   "sh": "YGSBF",
+   "nk": "base",
+   "army": "China Area Fleet",
+   "rows": [
+    [
+     "1943-08-20",
+     "Hankou",
+     114.28,
+     30.6,
+     "Formed when the 1st China Expeditionary Fleet is disbanded; land units at Wuhan, Nanking and Jiujiang",
+     false
+    ],
+    [
+     "1944-04-01",
+     "Hankou",
+     114.28,
+     30.6,
+     "Gunboat flotilla and a Jiujiang guard unit under its command",
+     false
+    ],
+    [
+     "1945-06-01",
+     "Hankou",
+     114.28,
+     30.6,
+     "Last order of battle: two gunboat flotillas",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The Yangtze Area Special Base Force replaced the 1st China Expeditionary Fleet on 20 August 1943. Its role was unchanged: land garrisons at Wuhan, Nanking and Jiujiang and gunboats to keep the river open. [[ja:遣支艦隊]] It continued ground fighting to the end of the war and late on received suicide boat units. [[ja:遣支艦隊]]",
+   "commanders": [
+    [
+     "1943-08-20",
+     "Vice Admiral Ono Ichiro (大野一郎)",
+     ""
+    ],
+    [
+     "1944-03-20",
+     "Vice Admiral Hatakeyama Koichiro (畠山耕一郎)",
+     ""
+    ],
+    [
+     "1944-11-21",
+     "Vice Admiral Sawada Torao (澤田虎夫)",
+     "to the surrender"
+    ]
+   ],
+   "note": "Final form of the Yangtze command.",
+   "src": [
+    "ja:遣支艦隊",
+    "ja:海軍根拠地隊",
+    "ja:支那方面艦隊"
+   ],
+   "uncertain": [],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf-shanghai",
+   "name": "Shanghai Area Base Force",
+   "ja": "上海方面根拠地隊",
+   "sh": "SHBF",
+   "nk": "base",
+   "army": "China Area Fleet",
+   "rows": [
+    [
+     "1937-12-01",
+     "Shanghai",
+     121.47,
+     31.23,
+     "1st Base Force formed at Shanghai",
+     false
+    ],
+    [
+     "1939-11-15",
+     "Shanghai",
+     121.47,
+     31.23,
+     "1st Base Force dissolved; the Shanghai Area Base Force takes over",
+     false
+    ],
+    [
+     "1941-12-10",
+     "Shanghai",
+     121.47,
+     31.23,
+     "Zhoushan and Nanking guard units, gunboats and the Shanghai SNLF under the China Area Fleet's Shanghai force",
+     false
+    ],
+    [
+     "1944-08-18",
+     "Shanghai",
+     121.47,
+     31.23,
+     "Commander no longer also commands the Shanghai SNLF",
+     false
+    ],
+    [
+     "1945-06-01",
+     "Shanghai",
+     121.47,
+     31.23,
+     "Last order of battle, with the Zhoushan and Nanking guard units",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 1st Base Force was set up at Shanghai on 1 December 1937 and was dissolved in November 1939; the Shanghai Area Base Force followed it. [[ja:海軍根拠地隊]] From 1941 to August 1944 its commander also commanded the Shanghai SNLF. [[ja:海軍根拠地隊]] In December 1941 it controlled the Zhoushan and Nanking guard units and the Shanghai gunboats. [[ja:支那方面艦隊]] It stayed in Shanghai to the surrender. [[ja:支那方面艦隊]]",
+   "commanders": [
+    [
+     "1937-12-01",
+     "Rear Admiral Sonoda Shigeru (園田滋)",
+     "1st Base Force"
+    ],
+    [
+     "1938-12-15",
+     "Rear Admiral Goga Keijiro (伍賀啓次郎)",
+     ""
+    ],
+    [
+     "1939-11-15",
+     "Rear Admiral Higuchi Shuichiro (樋口修一郎)",
+     ""
+    ],
+    [
+     "1940-11-15",
+     "Rear Admiral Kobayashi Hitoshi (小林仁)",
+     ""
+    ],
+    [
+     "1941-05-01",
+     "Rear Admiral Hiraoka Kumeichi (平岡粂一)",
+     ""
+    ],
+    [
+     "1941-09-15",
+     "Rear Admiral Makita Kakusaburo (牧田覚三郎)",
+     ""
+    ],
+    [
+     "1942-02-14",
+     "Rear Admiral Ono Ichiro (大野一郎)",
+     ""
+    ],
+    [
+     "1943-06-01",
+     "Rear Admiral Hatakeyama Koichiro (畠山耕一郎)",
+     ""
+    ],
+    [
+     "1944-03-20",
+     "Rear Admiral Suzuki Chozo (鈴木長蔵)",
+     ""
+    ],
+    [
+     "1944-08-18",
+     "Rear Admiral Mori Tokuji (森徳治)",
+     "to the surrender"
+    ]
+   ],
+   "with": [
+    "f-igdu1"
+   ],
+   "note": "Includes the 1937-39 1st Base Force.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:支那方面艦隊",
+    "ja:上海海軍特別陸戦隊"
+   ],
+   "uncertain": [
+    "The Shanghai SNLF page says the double command ran 1941 to August 1944; the base-force list shows the base force commanders changing in the same period. [[ja:上海海軍特別陸戦隊]][[ja:海軍根拠地隊]]",
+    "The China Area Fleet page calls the 1945 unit the Shanghai Area Special Base Force; the base-force list calls it the Shanghai Area Base Force. [[ja:支那方面艦隊]][[ja:海軍根拠地隊]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf-qingdao",
+   "name": "Qingdao Area Special Base Force",
+   "ja": "青島方面特別根拠地隊",
+   "sh": "QDSBF",
+   "nk": "base",
+   "army": "3rd China Expeditionary Fleet",
+   "rows": [
+    [
+     "1939-11-15",
+     "Qingdao",
+     120.38,
+     36.07,
+     "Formed from the 1st Combined SNLF, the Yokosuka 1st and the Sasebo 5th SNLFs; patrols the Shandong coast",
+     false
+    ],
+    [
+     "1942-01-15",
+     "Qingdao",
+     120.38,
+     36.07,
+     "Reduced to the Qingdao Guard Unit to free troops for the south",
+     false
+    ],
+    [
+     "1942-04-10",
+     "Qingdao",
+     120.38,
+     36.07,
+     "Re-formed as the second Qingdao Special Base Force when the 3rd China Expeditionary Fleet is disbanded",
+     false
+    ],
+    [
+     "1945-01-29",
+     "Qingdao",
+     120.38,
+     36.07,
+     "Command passes to Kaneko Shigeji",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The Qingdao Area Special Base Force was formed on 15 November 1939 and was the 3rd China Expeditionary Fleet's land force, patrolling the Shandong coast. [[ja:支那方面艦隊]][[ja:遣支艦隊]] It was cut to a guard unit in January 1942 and rebuilt on 10 April 1942 from the disbanded fleet, and then fought in Shandong until the surrender. [[ja:遣支艦隊]][[ja:海軍根拠地隊]] The Qingdao fleet land force had been taken from the 1st Combined SNLF, the Yokosuka 1st and the Sasebo 5th SNLFs, and the 4th Fleet had occupied the city on 10 January 1938. [[ja:支那方面艦隊]][[ja:第四艦隊 (日本海軍)]]",
+   "commanders": [
+    [
+     "1939-11-15",
+     "Rear Admiral Oshima Shiro (大島四郎)",
+     ""
+    ],
+    [
+     "1941-04-10",
+     "Captain Kaneko Shigeji (金子繁治)",
+     ""
+    ],
+    [
+     "1941-05-24",
+     "Captain Ogata (緒方真記)",
+     ""
+    ],
+    [
+     "1941-08-20",
+     "Captain Osugi Moriichi (大杉守一)",
+     "to 10 April 1942"
+    ],
+    [
+     "1942-04-10",
+     "Rear Admiral Kuwabara Torao (桑原虎雄)",
+     ""
+    ],
+    [
+     "1943-11-10",
+     "Captain Fujita Ruitaro (藤田類太郎)",
+     ""
+    ],
+    [
+     "1945-01-29",
+     "Rear Admiral Kaneko Shigeji (金子繁治)",
+     "to the surrender"
+    ]
+   ],
+   "with": [
+    "f-igdu9"
+   ],
+   "note": "Includes the first and second Qingdao base forces.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:遣支艦隊",
+    "ja:支那方面艦隊",
+    "bk:ness-1:410",
+    "ja:第四艦隊 (日本海軍)"
+   ],
+   "uncertain": [
+    "The base-force list itself carries an editor's note that it is unclear whether the Qingdao force should be numbered I and II. [[ja:海軍根拠地隊]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sase56-1937",
+   "name": "Sasebo 5th and 6th SNLFs (Qingdao, 1937-39)",
+   "ja": "佐世保鎮守府第5・第6特別陸戦隊（初代）",
+   "sh": "S5-6",
+   "kind": "navy",
+   "nk": "snlf",
+   "army": "4th Fleet",
+   "rows": [
+    [
+     "1937-12",
+     "Qingdao",
+     120.38,
+     36.07,
+     "Raised for the Qingdao (Tsingtao) operation; where they were raised is not given",
+     true
+    ],
+    [
+     "1938-01-10",
+     "Qingdao",
+     120.38,
+     36.07,
+     "The 4th Fleet's B force occupies Qingdao, which had no government; the Army's 5th Division arrives later and the two services quarrel",
+     false
+    ],
+    [
+     "1939-11-15",
+     "Qingdao",
+     120.38,
+     36.07,
+     "The Sasebo 5th is merged with the 1st Combined SNLF and the Yokosuka 1st into the Qingdao Area Special Base Force",
+     false
+    ]
+   ],
+   "end": "1939-11",
+   "fate": "merged",
+   "into": "n-sbf-qingdao",
+   "summary": "Ness lists the Sasebo 5th and 6th SNLFs as the two units raised in December 1937 for Qingdao, after the first seven of that year for Shanghai. [[bk:ness-1:391]] The 4th Fleet occupied Qingdao on 10 January 1938, and in the November 1939 reorganisation of the China fleets the Sasebo 5th was one of the units combined into the Qingdao Area Special Base Force. [[ja:第四艦隊 (日本海軍)]][[ja:支那方面艦隊]] The pages give no strength, commander or later history of either unit.",
+   "strength": "",
+   "commanders": [],
+   "with": [],
+   "events": [],
+   "note": "First-generation SNLFs for Qingdao.",
+   "src": [
+    "bk:ness-1:391",
+    "ja:第四艦隊 (日本海軍)",
+    "ja:支那方面艦隊"
+   ],
+   "uncertain": [
+    "Ness says the first-generation SNLFs were disbanded after two to six months, but the Japanese page has the Sasebo 5th joining the Qingdao base force in November 1939. [[bk:ness-1:391]];[[ja:支那方面艦隊]]",
+    "The pages do not say that these two units were the ones that went ashore at Qingdao in January 1938; the link is read from Ness's phrase 'for Tsingtao'. [[bk:ness-1:391]];[[ja:第四艦隊 (日本海軍)]]",
+    "The 6th is not mentioned after December 1937. The Sasebo 5th of 1942, which fought at Milne Bay, was raised later and is a different unit. [[bk:ness-1:391]]",
+    "The raising place is not given, so the first row is a placeholder at Qingdao. [[bk:ness-1:391]]"
+   ],
+   "approx": false
+  },
+  {
+   "id": "n-sbf-amoy",
+   "name": "Amoy Area Special Base Force",
+   "ja": "廈門方面特別根拠地隊",
+   "sh": "AMSBF",
+   "nk": "base",
+   "army": "2nd China Expeditionary Fleet",
+   "rows": [
+    [
+     "1938-11-15",
+     "Amoy",
+     118.08,
+     24.45,
+     "3rd Base Force formed at Amoy",
+     false
+    ],
+    [
+     "1939-11-15",
+     "Amoy",
+     118.08,
+     24.45,
+     "Renamed the Amoy Area Special Base Force",
+     false
+    ],
+    [
+     "1942-01-15",
+     "Amoy",
+     118.08,
+     24.45,
+     "Reduced to the Amoy Guard Unit",
+     false
+    ],
+    [
+     "1942-11-01",
+     "Amoy",
+     118.08,
+     24.45,
+     "Re-formed as a base force under Harada Seiichi",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 3rd Base Force was formed at Amoy on 15 November 1938 and was renamed the Amoy Area Special Base Force a year later, with the Yokosuka 2nd SNLF and the 1st Defense Unit merged into it. [[ja:支那方面艦隊]][[ja:海軍根拠地隊]] It was cut to a guard unit on 15 January 1942, rebuilt in November 1942, and held Amoy until the surrender. [[ja:遣支艦隊]][[ja:海軍根拠地隊]] Ness lists Amoy among the four China coast special base forces that survived to the end of the war. [[bk:ness-1:410]]",
+   "commanders": [
+    [
+     "1938-11-15",
+     "Rear Admiral Miyata Giichi (宮田義一)",
+     "3rd Base Force"
+    ],
+    [
+     "1939-11-15",
+     "Rear Admiral Makita Kakusaburo (牧田覚三郎)",
+     ""
+    ],
+    [
+     "1940-10-15",
+     "Rear Admiral Ono Ichiro (大野一郎)",
+     ""
+    ],
+    [
+     "1941-09-01",
+     "Rear Admiral Hatakeyama Koichiro (畠山耕一郎)",
+     "to 15 Jan 1942"
+    ],
+    [
+     "1942-11-01",
+     "Rear Admiral Harada Seiichi (原田清一)",
+     "to the surrender"
+    ]
+   ],
+   "note": "Includes the first Amoy base force.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:遣支艦隊",
+    "ja:支那方面艦隊",
+    "bk:ness-1:410"
+   ],
+   "uncertain": [
+    "The China Area Fleet page names the Yokosuka 2nd SNLF and the 1st Defense Unit as the units merged in 1939; the Yokosuka 2nd SNLF later took part in the Borneo landings. [[ja:支那方面艦隊]][[bk:ness-1:398]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf-hongkong",
+   "name": "Canton Area Special Base Force (Hong Kong Area from December 1941)",
+   "ja": "広東方面特別根拠地隊／香港方面特別根拠地隊",
+   "sh": "HKSBF",
+   "nk": "base",
+   "army": "2nd China Expeditionary Fleet",
+   "rows": [
+    [
+     "1938-09-15",
+     "Canton",
+     113.26,
+     23.13,
+     "2nd Base Force formed at Canton",
+     false
+    ],
+    [
+     "1939-11-15",
+     "Canton",
+     113.26,
+     23.13,
+     "2nd Base Force and the 3rd Defense Unit reformed as the Canton Area Special Base Force",
+     false
+    ],
+    [
+     "1941-12-26",
+     "Hong Kong",
+     114.17,
+     22.28,
+     "After the capture of Hong Kong (ceasefire ordered by the army and navy commanders on 25 December) the force is renamed the Hong Kong Area Special Base Force and moves there; a Canton Guard Unit stays",
+     false
+    ],
+    [
+     "1943-10-19",
+     "Hong Kong",
+     114.17,
+     22.28,
+     "Captain Okuma Yuzuru takes command",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 2nd Base Force was formed at Canton in September 1938 and became the Canton Area Special Base Force in November 1939. [[ja:海軍根拠地隊]][[ja:支那方面艦隊]] It was part of the 2nd China Expeditionary Fleet's force for the attack on Hong Kong, and on 26 December 1941 it was renamed the Hong Kong Area Special Base Force and moved its headquarters to Hong Kong, leaving a Canton Guard Unit. [[ja:遣支艦隊]] It stayed in Hong Kong until the surrender, with the fleet's land units there and at Amoy fighting on locally. [[ja:遣支艦隊]] The 2nd China Expeditionary Fleet, under Vice Admiral Niimi Masaichi, took part in the attack with the cruiser Isuzu, three destroyers, gunboats and a landing detachment of 300 men. [[ja:香港の戦い]]",
+   "commanders": [
+    [
+     "1938-09-15",
+     "Rear Admiral Sukigara Tamazo (鋤柄玉造)",
+     "2nd Base Force"
+    ],
+    [
+     "1939-11-15",
+     "Rear Admiral Soejima Daisuke (副島大助)",
+     ""
+    ],
+    [
+     "1941-09-01",
+     "Rear Admiral Inoue Yasuo (井上保雄)",
+     ""
+    ],
+    [
+     "1941-12-26",
+     "Vice Admiral Inoue Yasuo (井上保雄)",
+     "Hong Kong Area"
+    ],
+    [
+     "1942-03-10",
+     "Rear Admiral Yasuba Yasuo (安場保雄)",
+     ""
+    ],
+    [
+     "1942-09-01",
+     "Captain Obata Chozaemon (小畑長左衛門)",
+     ""
+    ],
+    [
+     "1943-10-19",
+     "Captain Okuma Yuzuru (大熊譲)",
+     "to the surrender; rear admiral by June 1945"
+    ]
+   ],
+   "events": [
+    "hongkong"
+   ],
+   "with": [
+    "f-hkdf"
+   ],
+   "note": "Includes the 1938-39 2nd Base Force at Canton.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:遣支艦隊",
+    "ja:支那方面艦隊",
+    "ja:香港の戦い"
+   ],
+   "uncertain": [
+    "Ness does not list Canton or Hong Kong among the China coast special base forces. [[bk:ness-1:410]]"
+   ],
+   "kind": "navy",
+   "into": "",
+   "strength": "A 300-man landing detachment in the fleet force that took part in the attack on Hong Kong [[ja:香港の戦い]]"
+  },
+  {
+   "id": "n-sbf-ryojun",
+   "name": "Port Arthur Area Special Base Force",
+   "ja": "旅順方面特別根拠地隊",
+   "sh": "RYSBF",
+   "nk": "base",
+   "army": "",
+   "rows": [
+    [
+     "1942-01-15",
+     "Port Arthur",
+     121.25,
+     38.8,
+     "Formed for the defence of the Port Arthur area; anti-submarine patrols with the Manchukuo marine police",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The Port Arthur Area Special Base Force was formed on 15 January 1942 and was commanded in turn by Nakamura Shigekazu, Hara Kenzaburo, Yamaguchi Gisaburo and Kobayashi Kengo. [[ja:海軍根拠地隊]] It ran anti-submarine patrols with the Manchukuo marine police. [[ja:海軍根拠地隊]]",
+   "commanders": [
+    [
+     "1942-01-15",
+     "Rear Admiral (reserve) Nakamura (中村重一)",
+     ""
+    ],
+    [
+     "1942-11-15",
+     "Vice Admiral Hara Kenzaburo (原顕三郎)",
+     ""
+    ],
+    [
+     "1944-01-15",
+     "Vice Admiral Yamaguchi Gisaburo (山口儀三郎)",
+     ""
+    ],
+    [
+     "1945-04-20",
+     "Vice Admiral Kobayashi Kengo (小林謙五)",
+     "to the surrender"
+    ]
+   ],
+   "note": "Kwantung leased territory base force.",
+   "src": [
+    "ja:海軍根拠地隊"
+   ],
+   "uncertain": [
+    "How the force ended in August 1945 is not given in the cached pages; the end date is the war's end. [[ja:海軍根拠地隊]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf-rajin",
+   "name": "Rashin (Rajin) Area Special Base Force",
+   "ja": "羅津方面特別根拠地隊",
+   "sh": "RJSBF",
+   "nk": "base",
+   "army": "Chinkai Guard District",
+   "rows": [
+    [
+     "1941-10-01",
+     "Rajin",
+     130.3,
+     42.25,
+     "Rashin Base Force formed under the Chinkai defense station",
+     false
+    ],
+    [
+     "1942-05-20",
+     "Rajin",
+     130.3,
+     42.25,
+     "Becomes the Rashin Area Special Base Force",
+     false
+    ],
+    [
+     "1945-03-20",
+     "Rajin",
+     130.3,
+     42.25,
+     "Rear Admiral Hori Yugoro takes command",
+     false
+    ],
+    [
+     "1945-07-25",
+     "Rajin",
+     130.3,
+     42.25,
+     "Dissolved; the Wonsan Area Special Base Force is formed the same day under the same commander",
+     false
+    ]
+   ],
+   "end": "1945-07",
+   "fate": "merged",
+   "into": "n-sbf-wonsan",
+   "summary": "The Rashin Base Force was formed on 1 October 1941 under the Chinkai defense station and became the Rashin Area Special Base Force on 20 May 1942. [[ja:海軍根拠地隊]][[ja:鎮海警備府]] It covered the north-east Korean port of Rajin until it was dissolved on 25 July 1945. [[ja:海軍根拠地隊]] Ness mentions a Rashin Defense Unit of about 300 men in the Chinkai sector. [[bk:ness-1:410]]",
+   "commanders": [
+    [
+     "1941-10-01",
+     "Rear Admiral Sukigara Tamazo (鋤柄玉造)",
+     ""
+    ],
+    [
+     "1942-09-01",
+     "Rear Admiral Kajioka Sadamichi (梶岡定道)",
+     ""
+    ],
+    [
+     "1943-10-10",
+     "Captain Takahashi Ichimatsu (高橋一松)",
+     ""
+    ],
+    [
+     "1944-06-25",
+     "Rear Admiral Doi Naoji (土井直治)",
+     ""
+    ],
+    [
+     "1944-09-20",
+     "(vacant)",
+     ""
+    ],
+    [
+     "1945-03-20",
+     "Rear Admiral Hori Yugoro (堀勇五郎)",
+     "to 25 July 1945"
+    ]
+   ],
+   "note": "Korean east coast base force.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:鎮海警備府",
+    "bk:ness-1:410"
+   ],
+   "uncertain": [],
+   "kind": "navy"
+  },
+  {
+   "id": "n-sbf-wonsan",
+   "name": "Wonsan Area Special Base Force",
+   "ja": "元山方面特別根拠地隊",
+   "sh": "WSSBF",
+   "nk": "base",
+   "army": "Chinkai Guard District",
+   "rows": [
+    [
+     "1945-07-25",
+     "Wonsan",
+     127.45,
+     39.15,
+     "Formed under Rear Admiral Hori Yugoro, who had just commanded the Rashin force",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The Wonsan Area Special Base Force was formed on 25 July 1945, the day the Rashin force was dissolved, under the same commander, Hori Yugoro. [[ja:海軍根拠地隊]]",
+   "commanders": [
+    [
+     "1945-07-25",
+     "Rear Admiral Hori Yugoro (堀勇五郎)",
+     "to the surrender"
+    ]
+   ],
+   "note": "Existed for about three weeks.",
+   "src": [
+    "ja:海軍根拠地隊"
+   ],
+   "uncertain": [
+    "The Rashin and Wonsan forces share a commander and a date, and the pages do not say whether Wonsan was a move or a new unit. [[ja:海軍根拠地隊]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-bf1-saigon",
+   "name": "1st Base Force (Saigon)",
+   "ja": "第1根拠地隊（II）",
+   "sh": "1BF",
+   "nk": "base",
+   "army": "3rd Fleet",
+   "rows": [
+    [
+     "1940-11-15",
+     "Saigon",
+     106.7,
+     10.78,
+     "Formed with its station at Saigon under Rear Admiral Kubo Kyuji",
+     false
+    ],
+    [
+     "1941-12-08",
+     "Palau",
+     134.5,
+     7.35,
+     "Listed in the 3rd Fleet's Philippines force, which waited at Palau for the war to begin",
+     true
+    ],
+    [
+     "1942-02-11",
+     "Saigon",
+     106.7,
+     10.78,
+     "Dissolved",
+     true
+    ]
+   ],
+   "end": "1942-02",
+   "fate": "dissolved",
+   "summary": "This 1st Base Force was formed on 15 November 1940 with Saigon as its station and was dissolved on 11 February 1942. [[ja:海軍根拠地隊]] On 8 December 1941 the 3rd Fleet's order of battle shows it with minelayers, minesweeper and subchaser divisions, a gunboat flotilla, a signal unit and a defense unit under Rear Admiral Kubo Kyuji. [[ja:第三艦隊 (日本海軍)]]",
+   "commanders": [
+    [
+     "1940-11-15",
+     "Rear Admiral Kubo Kyuji (久保九次)",
+     "to 11 Feb 1942"
+    ]
+   ],
+   "note": "Short-lived base force; a different 1st Base Force was formed at Buin in 1942.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:第三艦隊 (日本海軍)"
+   ],
+   "uncertain": [
+    "The base-force list gives Saigon as the station, but in December 1941 the fleet page puts the unit in the Philippines force. The Palau row is the fleet's waiting point, not a stated station of this unit. [[ja:海軍根拠地隊]][[ja:第三艦隊 (日本海軍)]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-bf2-borneo",
+   "name": "2nd Base Force (Indochina and Borneo)",
+   "ja": "第2根拠地隊（II）",
+   "sh": "2BF",
+   "nk": "base",
+   "army": "3rd Fleet",
+   "rows": [
+    [
+     "1941-01-15",
+     "Saigon",
+     106.7,
+     10.78,
+     "Formed under Captain Hirose Sueto; station not given in the list",
+     true
+    ],
+    [
+     "1941-07-28",
+     "Cam Ranh Bay",
+     109.2,
+     11.9,
+     "Escorts the second convoy to Nha Trang and builds up Cam Ranh Bay in the move into southern Indochina",
+     false
+    ],
+    [
+     "1941-12-08",
+     "Palau",
+     134.5,
+     7.35,
+     "Listed in the 3rd Fleet's Philippines force",
+     true
+    ],
+    [
+     "1942-03-10",
+     "Balikpapan",
+     116.83,
+     -1.27,
+     "Dissolved and reformed as the 22nd Special Base Force",
+     true
+    ]
+   ],
+   "end": "1942-03",
+   "fate": "merged",
+   "into": "n-sbf22",
+   "summary": "The second 2nd Base Force was formed on 15 January 1941 and was dissolved on 10 March 1942 into the 22nd Special Base Force. The list gives Borneo as its station. [[ja:海軍根拠地隊]] In July 1941 it escorted the second convoy to Nha Trang and prepared the base at Cam Ranh Bay during the move into southern Indochina. [[ja:遣支艦隊]] On 8 December 1941 it was part of the 3rd Fleet's Philippines force under Rear Admiral Hirose Sueto. [[ja:第三艦隊 (日本海軍)]]",
+   "commanders": [
+    [
+     "1941-01-15",
+     "Captain Hirose Sueto (広瀬末人)",
+     "rear admiral by Dec 1941"
+    ]
+   ],
+   "note": "Became the 22nd Special Base Force.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:遣支艦隊",
+    "ja:第三艦隊 (日本海軍)"
+   ],
+   "uncertain": [
+    "The first station is not given; Saigon is a placeholder for the Indochina operation. [[ja:海軍根拠地隊]]",
+    "Where in Borneo it was based before 10 March 1942 is not given; Balikpapan is the 22nd Special Base Force's station. [[ja:海軍根拠地隊]]"
+   ],
+   "kind": "navy"
+  },
+  {
+   "id": "n-sbf9",
+   "name": "9th Special Base Force",
+   "ja": "第9特別根拠地隊",
+   "sh": "9SBF",
+   "nk": "base",
+   "army": "1st Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1941-10-31",
+     "Penang",
+     100.33,
+     5.41,
+     "9th Base Force formed under Rear Admiral Hiraoka Kumeichi; the list gives Penang as its station",
+     true
+    ],
+    [
+     "1941-12",
+     "Cam Ranh Bay",
+     109.2,
+     11.9,
+     "Ness shows it at Cam Ranh with the 91st Guard Unit (December 1941 to February 1942)",
+     true
+    ],
+    [
+     "1942-02-25",
+     "Penang",
+     100.33,
+     5.41,
+     "Renamed the 9th Special Base Force; responsible for western Sumatra",
+     true
+    ],
+    [
+     "1944-06-20",
+     "Sabang",
+     95.32,
+     5.89,
+     "Headquarters at Sabang; the troops left at Penang become the 15th Base Force",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 9th Base Force was formed on 31 October 1941 and became the 9th Special Base Force on 25 February 1942, with the defence of western Sumatra. [[ja:海軍根拠地隊]] The 1st Southern Expeditionary Fleet's list of 10 April 1942 puts it on the Malay peninsula with Penang as its headquarters. [[ja:南遣艦隊]] By June 1944 its headquarters was at Sabang and the force left at Penang was made a separate base force. [[ja:海軍根拠地隊]]",
+   "commanders": [
+    [
+     "1941-10-31",
+     "Rear Admiral Hiraoka Kumeichi (平岡粂一)",
+     ""
+    ],
+    [
+     "1944-02-22",
+     "Rear Admiral Hirose Sueto (広瀬末人)",
+     "to the surrender"
+    ]
+   ],
+   "note": "Penang first, then Sabang; Penang split off as the 15th Base Force.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:南遣艦隊",
+    "bk:ness-1:414",
+    "bk:ness-1:416"
+   ],
+   "uncertain": [
+    "The base-force list shows the headquarters at Sabang from February 1942, but the fleet page of April 1942 shows Penang and the 15th Base Force note implies the move to Sabang came in 1944. [[ja:海軍根拠地隊]][[ja:南遣艦隊]]",
+    "Ness places the 9th Base Force at Cam Ranh in December 1941; the Japanese list places it at Penang. [[bk:ness-1:416]][[ja:海軍根拠地隊]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-bf15",
+   "name": "15th Base Force",
+   "ja": "第15根拠地隊",
+   "sh": "15BF",
+   "nk": "base",
+   "army": "1st Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1944-06-20",
+     "Penang",
+     100.33,
+     5.41,
+     "Formed from the troops left at Penang after the 9th Special Base Force headquarters moved to Sabang; submarine base",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 15th Base Force was formed at Penang on 20 June 1944 from the units left behind when the 9th Special Base Force moved to Sabang. [[ja:海軍根拠地隊]] Penang was an important submarine base, and the 8th Submarine Squadron headquarters also served as the base force headquarters. The base force supported Japanese submarines and helped German U-boats. [[ja:海軍根拠地隊]] In June 1945 it had a destroyer escort division, the 9th Guard Unit and the 11th Submarine Base Unit. [[ja:南遣艦隊]]",
+   "commanders": [
+    [
+     "1944-06-20",
+     "Rear Admiral Ichioka Hisashi (市岡寿)",
+     "concurrent with 8th Submarine Squadron"
+    ],
+    [
+     "1944-08-04",
+     "Rear Admiral Uozumi Jisaku (魚住治策)",
+     "concurrent; full-time from 20 Feb 1945"
+    ]
+   ],
+   "note": "Penang submarine base.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:南遣艦隊",
+    "bk:ness-1:416"
+   ],
+   "uncertain": [],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf10",
+   "name": "10th Special Base Force",
+   "ja": "第10特別根拠地隊",
+   "sh": "10SBF",
+   "nk": "base",
+   "army": "1st Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1942-01-15",
+     "Singapore",
+     103.85,
+     1.29,
+     "Formed for the defence of Singapore",
+     false
+    ],
+    [
+     "1942-12-02",
+     "Singapore",
+     103.85,
+     1.29,
+     "Rear Admiral Yamaguchi Gisaburo takes command",
+     false
+    ],
+    [
+     "1943-11-25",
+     "Singapore",
+     103.85,
+     1.29,
+     "Rear Admiral Imamura Osamu takes command; he holds it to the surrender",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 10th Special Base Force was formed on 15 January 1942 with its headquarters at Singapore. [[ja:海軍根拠地隊]] Ness says the 10th covered the Malay peninsula along with the 9th and that its first guard unit, 347 men at Singapore, was formed on 10 March 1942 from a landing force. [[bk:ness-1:414]][[bk:ness-1:417]] It stayed at Singapore under Imamura Osamu from November 1943 to the surrender. [[ja:海軍根拠地隊]]",
+   "commanders": [
+    [
+     "1942-01-15",
+     "Rear Admiral Oku Shinichi (奥信一)",
+     ""
+    ],
+    [
+     "1942-12-02",
+     "Rear Admiral Yamaguchi Gisaburo (山口儀三郎)",
+     ""
+    ],
+    [
+     "1943-11-25",
+     "Rear Admiral Imamura Osamu (今村脩)",
+     "to the surrender"
+    ]
+   ],
+   "events": [
+    "malaya"
+   ],
+   "note": "Singapore naval base force.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "bk:ness-1:414",
+    "bk:ness-1:416",
+    "bk:ness-1:417",
+    "ja:南遣艦隊"
+   ],
+   "uncertain": [
+    "The 1st Southern Expeditionary Fleet page of 1942 puts the 10th at Saigon and the 11th at Singapore, the reverse of the base-force list and Ness. [[ja:南遣艦隊]][[ja:海軍根拠地隊]][[bk:ness-1:414]]",
+    "Ness says the 1st Guard Unit came from the Kure 2nd SNLF, the same unit he gives for the 2nd Guard Unit at Tarakan; the Kure 2nd was at Tarakan, so the Singapore unit's parent is doubtful. [[bk:ness-1:417]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf11",
+   "name": "11th Special Base Force (11th Base Force from May 1945)",
+   "ja": "第11特別根拠地隊",
+   "sh": "11SBF",
+   "nk": "base",
+   "army": "1st Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1941-11-20",
+     "Saigon",
+     106.7,
+     10.78,
+     "Formed under the Sasebo district for the defence of French Indochina",
+     false
+    ],
+    [
+     "1942-12-04",
+     "Saigon",
+     106.7,
+     10.78,
+     "Vice Admiral Horiuchi Shigenore takes command",
+     false
+    ],
+    [
+     "1945-01-02",
+     "Saigon",
+     106.7,
+     10.78,
+     "Vice Admiral Kondo Taiichiro takes command",
+     false
+    ],
+    [
+     "1945-05-01",
+     "Saigon",
+     106.7,
+     10.78,
+     "Reorganised as the 11th Base Force",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 11th Special Base Force was formed on 20 November 1941 under the Sasebo district for the defence of French Indochina and had its headquarters at Saigon. On 1 May 1945 it was reorganised as the 11th Base Force. [[ja:海軍根拠地隊]] Ness lists it at Saigon with the 10th, 11th and 110th Guard Units late in the war. [[bk:ness-1:416]] The fleet's first force there in 1941 was the 81st Guard Unit of 150 men. [[ja:南遣艦隊]]",
+   "commanders": [
+    [
+     "1941-11-20",
+     "Vice Admiral (reserve) Togari Takashi (戸苅隆始)",
+     ""
+    ],
+    [
+     "1942-12-04",
+     "Vice Admiral Horiuchi Shigenore (堀内茂礼)",
+     ""
+    ],
+    [
+     "1943-09-10",
+     "Vice Admiral Fujita Risaburo (藤田利三郎)",
+     ""
+    ],
+    [
+     "1945-01-02",
+     "Vice Admiral Kondo Taiichiro (近藤泰一郎)",
+     "to the surrender"
+    ]
+   ],
+   "note": "Indochina naval base force.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:南遣艦隊",
+    "bk:ness-1:414",
+    "bk:ness-1:416"
+   ],
+   "uncertain": [
+    "The 1942 fleet page puts the 11th at Singapore and the 10th at Saigon; the base-force list and Ness have it the other way round. [[ja:南遣艦隊]][[ja:海軍根拠地隊]][[bk:ness-1:414]]",
+    "Naval action during the Japanese takeover of Indochina in March 1945 is not described in the cached pages. [[ja:海軍根拠地隊]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf12",
+   "name": "12th Special Base Force",
+   "ja": "第12特別根拠地隊",
+   "sh": "12SBF",
+   "nk": "base",
+   "army": "1st Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1942-02-15",
+     "Port Blair",
+     92.73,
+     11.67,
+     "Formed for the Andaman and Nicobar Islands",
+     false
+    ],
+    [
+     "1942-03-23",
+     "Port Blair",
+     92.73,
+     11.67,
+     "Lands unopposed at Port Blair with the 9th Base Force landing party; stays as the garrison",
+     false
+    ],
+    [
+     "1943-12-29",
+     "Port Blair",
+     92.73,
+     11.67,
+     "Political control handed to the Provisional Government of Free India; the Japanese keep control of the police",
+     false
+    ],
+    [
+     "1944-06-26",
+     "Port Blair",
+     92.73,
+     11.67,
+     "Rear Admiral Hara Teizo takes command",
+     false
+    ],
+    [
+     "1945-08",
+     "Port Blair",
+     92.73,
+     11.67,
+     "Surrender of the islands",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 12th Special Base Force was formed on 15 February 1942, and after the Andaman landing with a landing party from the 9th Base Force it stayed as the garrison. [[ja:海軍根拠地隊]] Port Blair was occupied on 23 March 1942 without resistance. [[en:Japanese occupation of the Andaman and Nicobar Islands]] In April 1942 the fleet's list gives its area as the Nicobar and Andaman Islands with headquarters at Port Blair, and by 1944 it had the 14th and 25th Guard Units and two guard detachments under it. [[ja:南遣艦隊]] Vice Admiral Hara Teizo surrendered the islands on board HMS Rocksand. [[en:Japanese occupation of the Andaman and Nicobar Islands]]",
+   "commanders": [
+    [
+     "1942-02-15",
+     "Rear Admiral Ishikawa Shigeru (石川茂)",
+     ""
+    ],
+    [
+     "1944-06-26",
+     "Rear Admiral Hara Teizo (原鼎三)",
+     "to the surrender"
+    ]
+   ],
+   "with": [
+    "f-swgu1",
+    "f-swgu2",
+    "f-imb35"
+   ],
+   "note": "Andaman and Nicobar garrison.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:南遣艦隊",
+    "en:Japanese occupation of the Andaman and Nicobar Islands",
+    "bk:ness-1:416"
+   ],
+   "uncertain": [
+    "The English page gives the surrender on board HMS Rocksand as 15 August 1945, the date of the Japanese announcement, with the formal ceremonies later; the end date here is only approximate. [[en:Japanese occupation of the Andaman and Nicobar Islands]]",
+    "The English page says the Japanese had no garrison in the Nicobars, while the base-force order of battle gives the 12th responsibility for both groups. [[en:Japanese occupation of the Andaman and Nicobar Islands]][[ja:南遣艦隊]]",
+    "Hara is called a rear admiral in the base-force list and a vice admiral on the English page. [[ja:海軍根拠地隊]][[en:Japanese occupation of the Andaman and Nicobar Islands]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-bf13",
+   "name": "13th Base Force",
+   "ja": "第13根拠地隊",
+   "sh": "13BF",
+   "nk": "base",
+   "army": "1st Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1943-10-01",
+     "Rangoon",
+     96.16,
+     16.8,
+     "Formed for Burma, taking over part of the 12th Special Base Force's area; Rear Admiral Tanaka Raizo",
+     false
+    ],
+    [
+     "1944-04-01",
+     "Rangoon",
+     96.16,
+     16.8,
+     "12th, 13th and 17th Guard Units under it",
+     false
+    ],
+    [
+     "~1945-05",
+     "Bangkok",
+     100.5,
+     13.75,
+     "Moves to Bangkok after the fall of Burma",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 13th Base Force was formed for Burma in October 1943 with its headquarters at Rangoon and moved to Bangkok after Burma was lost. [[ja:海軍根拠地隊]] It had the 12th, 13th and 17th Guard Units. The 12th and 13th were wiped out during the retreat in the Sittang operation. [[ja:海軍根拠地隊]][[ja:南遣艦隊]]",
+   "commanders": [
+    [
+     "1943-10-01",
+     "Rear Admiral Tanaka Raizo (田中頼三)",
+     "to the surrender"
+    ]
+   ],
+   "events": [
+    "sittang"
+   ],
+   "with": [
+    "f-imb24"
+   ],
+   "note": "Burma coast and then Siam.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:南遣艦隊",
+    "bk:ness-1:416"
+   ],
+   "uncertain": [
+    "The date of the move to Bangkok is not given. [[ja:海軍根拠地隊]]",
+    "The fleet page calls the 1945 unit the 13th Special Base Force; the base-force list calls it the 13th Base Force. [[ja:南遣艦隊]][[ja:海軍根拠地隊]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf21",
+   "name": "21st Special Base Force",
+   "ja": "第21特別根拠地隊",
+   "sh": "21SBF",
+   "nk": "base",
+   "army": "2nd Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1942-03-10",
+     "Surabaya",
+     112.75,
+     -7.25,
+     "Formed for the defence of Java",
+     false
+    ],
+    [
+     "1944-04-01",
+     "Surabaya",
+     112.75,
+     -7.25,
+     "3rd Guard Unit, 932nd Air Group and minesweepers under it",
+     false
+    ],
+    [
+     "1945-06-01",
+     "Surabaya",
+     112.75,
+     -7.25,
+     "3rd to 6th Guard Units under it",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 21st Special Base Force was formed on 10 March 1942 at Surabaya for the defence of Java. [[ja:海軍根拠地隊]][[ja:南遣艦隊]] By 1945 it had four guard units, the 3rd to 6th, a submarine base unit and a signal unit. [[ja:南遣艦隊]] It saw no major ground fighting. [[ja:南遣艦隊]]",
+   "commanders": [
+    [
+     "1942-03-10",
+     "Rear Admiral Kubo Kyuji (久保九次)",
+     ""
+    ],
+    [
+     "1942-09-25",
+     "Rear Admiral Goga Keijiro (伍賀啓次郎)",
+     ""
+    ],
+    [
+     "1943-09-13",
+     "Rear Admiral (星野応韶)",
+     ""
+    ],
+    [
+     "1944-11-17",
+     "Rear Admiral Tanaka Kikumatsu (田中菊松)",
+     "to the surrender"
+    ]
+   ],
+   "events": [
+    "java"
+   ],
+   "note": "Java naval garrison.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:南遣艦隊",
+    "bk:ness-1:416"
+   ],
+   "uncertain": [],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf22",
+   "name": "22nd Special Base Force",
+   "ja": "第22特別根拠地隊",
+   "sh": "22SBF",
+   "nk": "base",
+   "army": "2nd Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1942-03-10",
+     "Balikpapan",
+     116.83,
+     -1.27,
+     "Formed from the 2nd Base Force for the defence of Borneo",
+     false
+    ],
+    [
+     "1944-04-01",
+     "Balikpapan",
+     116.83,
+     -1.27,
+     "2nd Guard Unit and the Balikpapan harbour department under it",
+     false
+    ],
+    [
+     "1945-07-01",
+     "Balikpapan",
+     116.83,
+     -1.27,
+     "Australian 7th Division lands; the force holds the oil area with about 11,000 men",
+     false
+    ],
+    [
+     "1945-09-08",
+     "Balikpapan",
+     116.83,
+     -1.27,
+     "Vice Admiral Kamata signs the surrender on board HMAS Burdekin",
+     false
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "surrendered",
+   "summary": "The 22nd Special Base Force was formed from the 2nd Base Force on 10 March 1942 and was the navy's main garrison in Dutch Borneo. [[ja:海軍根拠地隊]][[ja:南遣艦隊]][[ja:ボルネオの戦い]] At Balikpapan on 1 July 1945 it was the core of an 11,000-man force that included anti-aircraft guns taken from the oilfield defences. Few of its men were trained ground fighters, and by 9 July the Australians held the airfields. [[ja:ボルネオの戦い]] An element of the 25th Special Base Force at Ambon also fought under it there. [[ja:海軍根拠地隊]]",
+   "strength": "About 11,000 men at Balikpapan in July 1945 (navy base force and attached units) [[ja:ボルネオの戦い]]",
+   "weak": [
+    [
+     "1945-07-09",
+     "1945-09-08",
+     "Lost its main airfields and defences at Balikpapan within nine days of the Australian landing [[ja:ボルネオの戦い]]"
+    ]
+   ],
+   "commanders": [
+    [
+     "1942-03-10",
+     "Rear Admiral Hirose Sueto (広瀬末人)",
+     ""
+    ],
+    [
+     "1942-10-10",
+     "Vice Admiral Fukuda Ryozo (福田良三)",
+     ""
+    ],
+    [
+     "1943-11-08",
+     "Vice Admiral Daigo Tadashige (醍醐忠重)",
+     ""
+    ],
+    [
+     "1944-08-23",
+     "Rear Admiral Kamata Michiaki (鎌田道章)",
+     "surrendered 8 Sep 1945"
+    ]
+   ],
+   "with": [
+    "f-igib40",
+    "f-igib41"
+   ],
+   "note": "Dutch Borneo naval garrison; 1945 Balikpapan battle.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:南遣艦隊",
+    "ja:ボルネオの戦い",
+    "bk:ness-1:416",
+    "bk:dunnigan-encyc:111"
+   ],
+   "uncertain": [
+    "The base-force list shows Kamata as a rear admiral and the Borneo battle page as a vice admiral. [[ja:海軍根拠地隊]][[ja:ボルネオの戦い]]",
+    "Dunnigan dates the Australian invasion of Balikpapan to early July 1945, matching the 1 July row. [[bk:dunnigan-encyc:111]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-guard2",
+   "name": "2nd Guard Unit (Tarakan)",
+   "ja": "第2警備隊",
+   "sh": "2GU",
+   "nk": "guard",
+   "army": "2nd Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1942-03-10",
+     "Tarakan",
+     117.6,
+     3.3,
+     "Formed at Tarakan from the SNLF that took the island; 665 men",
+     false
+    ],
+    [
+     "1945-05-01",
+     "Tarakan",
+     117.6,
+     3.3,
+     "Australian 26th Brigade lands; the guard unit and the 455th Independent Infantry Battalion hold with about 2,200 men",
+     false
+    ],
+    [
+     "1945-06-15",
+     "Tarakan",
+     117.6,
+     3.3,
+     "Organised resistance ends about mid-June",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 2nd Guard Unit was formed at Tarakan on 10 March 1942, 665 men, from the SNLF that had taken the island, and served under the 22nd Special Base Force. [[bk:ness-1:417]][[ja:ボルネオの戦い]] On 1 May 1945 Australian troops landed; the guard unit and the army's 455th Independent Infantry Battalion, 2,200 men in all, fought until mid-June. [[ja:ボルネオの戦い]]",
+   "strength": "665 men in 1942 [[bk:ness-1:417]]; about 2,200 with the army battalion in 1945 [[ja:ボルネオの戦い]]",
+   "weak": [
+    [
+     "1945-06-15",
+     "1945-08",
+     "Heavy losses in the May-June 1945 battle [[ja:ボルネオの戦い]]"
+    ]
+   ],
+   "commanders": [],
+   "with": [
+    "f-igib40"
+   ],
+   "note": "Tarakan garrison.",
+   "src": [
+    "ja:ボルネオの戦い",
+    "bk:ness-1:417",
+    "ja:南遣艦隊",
+    "bk:morton-strategy:167",
+    "bk:dunnigan-encyc:111"
+   ],
+   "uncertain": [
+    "Whether the unit survived to the surrender is not stated; it is still on the June 1945 order of battle. [[ja:南遣艦隊]]",
+    "Morton dates the Tarakan landing 11 January 1942, taking the town the same day, and Dunnigan has Australian troops landing on Tarakan in early May 1945. [[bk:morton-strategy:167]];[[bk:dunnigan-encyc:111]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf23",
+   "name": "23rd Special Base Force",
+   "ja": "第23特別根拠地隊",
+   "sh": "23SBF",
+   "nk": "base",
+   "army": "2nd Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1942-03-10",
+     "Makassar",
+     119.41,
+     -5.14,
+     "Formed from the Sasebo Combined SNLF headquarters and the Sasebo 2nd SNLF for the garrison of Celebes",
+     false
+    ],
+    [
+     "1944-04-01",
+     "Makassar",
+     119.41,
+     -5.14,
+     "Under the 2nd Southern Expeditionary Fleet",
+     false
+    ],
+    [
+     "1945-06-01",
+     "Makassar",
+     119.41,
+     -5.14,
+     "8th Guard Unit under it",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 23rd Special Base Force was formed at Makassar on 10 March 1942 by turning the Sasebo Combined SNLF headquarters and the Sasebo 2nd SNLF into a garrison for Celebes. [[ja:海軍根拠地隊]] Its guard units were the 3rd and 6th in 1942 and the 8th by 1945. [[ja:南遣艦隊]][[bk:ness-1:416]]",
+   "commanders": [
+    [
+     "1942-03-10",
+     "Captain Mori Kunizo (森国造)",
+     ""
+    ],
+    [
+     "1942-11-25",
+     "Rear Admiral Shimomura Katsumi (下村勝美)",
+     ""
+    ],
+    [
+     "1944-01-26",
+     "Rear Admiral Osugi Moriichi (大杉守一)",
+     "to the surrender"
+    ]
+   ],
+   "note": "Celebes garrison.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:南遣艦隊",
+    "bk:ness-1:416",
+    "bk:ness-1:417"
+   ],
+   "uncertain": [],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf24",
+   "name": "24th Special Base Force (24th Base Force from November 1943)",
+   "ja": "第24特別根拠地隊",
+   "sh": "24SBF",
+   "nk": "base",
+   "army": "2nd Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1942-01-30",
+     "Ambon",
+     128.19,
+     -3.7,
+     "The Kure 1st SNLF lands with the 228th Infantry; the base force's chief of staff designate is killed in the fighting",
+     false
+    ],
+    [
+     "1942-03-10",
+     "Ambon",
+     128.19,
+     -3.7,
+     "Listed at Ambon, with the 4th Guard Unit, for the Lesser Sundas and New Guinea",
+     false
+    ],
+    [
+     "1942-12-29",
+     "Ambon",
+     128.19,
+     -3.7,
+     "Date the base-force list gives for its formation, under Rear Admiral Hatakeyama",
+     false
+    ],
+    [
+     "1943-11-30",
+     "Flores",
+     121.7,
+     -8.6,
+     "Renamed the 24th Base Force with headquarters on Flores; 4th Guard Unit on Timor, 6th on Sumba and Flores",
+     true
+    ],
+    [
+     "1944-09-10",
+     "Flores",
+     121.7,
+     -8.6,
+     "Dissolved",
+     true
+    ]
+   ],
+   "end": "1944-09",
+   "fate": "dissolved",
+   "summary": "The 24th Special Base Force was meant to garrison Ambon once the island was taken. The Kure 1st SNLF landed on 30 January 1942 and its chief of staff designate was killed. [[ja:蘭印作戦]][[en:Battle of Ambon]] The 2nd Southern Expeditionary Fleet's list shows it covering the Lesser Sundas and New Guinea with its headquarters at Ambon. [[ja:南遣艦隊]] On 30 November 1943 it became the 24th Base Force, with the headquarters on Flores and the 4th Guard Unit on Timor and the 6th on Sumba and Flores. It was dissolved on 10 September 1944. [[ja:海軍根拠地隊]][[ja:南遣艦隊]]",
+   "commanders": [
+    [
+     "1942-12-29",
+     "Rear Admiral Hatakeyama Koichiro (畠山耕一郎)",
+     ""
+    ],
+    [
+     "1943-03-10",
+     "Rear Admiral Shibata Yaichiro (柴田弥一郎)",
+     "to 30 Nov 1943, then of the 24th Base Force"
+    ],
+    [
+     "1944-02-01",
+     "Rear Admiral (福田貞三郎)",
+     "to 10 Sep 1944"
+    ]
+   ],
+   "events": [
+    "ambon"
+   ],
+   "with": [
+    "d38",
+    "x-ito"
+   ],
+   "note": "Includes the 24th Base Force on Flores.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:蘭印作戦",
+    "ja:南遣艦隊",
+    "en:Battle of Ambon",
+    "bk:ness-1:416"
+   ],
+   "uncertain": [
+    "The base-force list dates the 24th Special Base Force from 29 December 1942, but the fleet order of battle lists it on 10 March 1942 and Ness gives January 1942 as the activation date. [[ja:海軍根拠地隊]][[ja:南遣艦隊]][[bk:ness-1:416]]",
+    "The position of the headquarters on Flores is not given. [[ja:海軍根拠地隊]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf25",
+   "name": "25th Special Base Force (25th Base Force from January 1945)",
+   "ja": "第25特別根拠地隊",
+   "sh": "25SBF",
+   "nk": "base",
+   "army": "4th Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1942-12-29",
+     "Manokwari",
+     134.08,
+     -0.86,
+     "Formed at the Kure naval district; the list sends it to Manokwari",
+     false
+    ],
+    [
+     "1944-07",
+     "Ambon",
+     128.19,
+     -3.7,
+     "Moves to Ambon",
+     true
+    ],
+    [
+     "1945-01-10",
+     "Ambon",
+     128.19,
+     -3.7,
+     "Renamed the 25th Base Force",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 25th Special Base Force was formed at Kure at the end of 1942 and sent to Manokwari in Dutch New Guinea. It moved to Ambon in July 1944 and became the 25th Base Force on 10 January 1945. [[ja:海軍根拠地隊]] In 1945 part of it fought under the 22nd Special Base Force at Balikpapan. [[ja:海軍根拠地隊]] Ness lists its guard units as the 7th, 18th, 20th, 21st, 26th, 27th and 29th. [[bk:ness-1:416]]",
+   "commanders": [
+    [
+     "1942-12-29",
+     "Rear Admiral Suzuki Chozo (鈴木長蔵)",
+     ""
+    ],
+    [
+     "1944-01-24",
+     "Rear Admiral Hasegawa Shinzaburo (長谷真三郎)",
+     ""
+    ],
+    [
+     "1945-01-10",
+     "Vice Admiral Yamagata (山縣正郷)",
+     "concurrent"
+    ],
+    [
+     "1945-03-10",
+     "Rear Admiral Okada Tameji (岡田為次)",
+     ""
+    ],
+    [
+     "1945-06-09",
+     "Vice Admiral Ichinose Shinichi (一瀬信一)",
+     "to the surrender"
+    ]
+   ],
+   "note": "West New Guinea, then Ambon.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:南遣艦隊",
+    "bk:ness-1:416"
+   ],
+   "uncertain": [
+    "The date of the move to Ambon is given only as July 1944. [[ja:海軍根拠地隊]]",
+    "The fleet page of November 1943 puts the 25th at Ambon, responsible for Ceram, while the base-force list puts it at Manokwari until July 1944. [[ja:南遣艦隊]][[ja:海軍根拠地隊]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf26",
+   "name": "26th Special Base Force",
+   "ja": "第26特別根拠地隊",
+   "sh": "26SBF",
+   "nk": "base",
+   "army": "4th Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1943-11-01",
+     "Kau, Halmahera",
+     127.88,
+     1,
+     "Formed at Kau for the defence of Halmahera and western New Guinea; sends detachments to Wakde Island and elsewhere",
+     true
+    ],
+    [
+     "1944-05-25",
+     "Kau, Halmahera",
+     127.88,
+     1,
+     "Vice Admiral Ichinose Shinichi takes command",
+     true
+    ],
+    [
+     "1945-05-29",
+     "Kau, Halmahera",
+     127.88,
+     1,
+     "Dissolved",
+     true
+    ]
+   ],
+   "end": "1945-05",
+   "fate": "dissolved",
+   "summary": "The 26th Special Base Force was formed on 1 November 1943 with its headquarters at Kau on Halmahera. It was set up for the defence of western New Guinea, sent detachments to Wakde Island and other places and kept the 18th Guard Unit at Manokwari. [[ja:海軍根拠地隊]] It was dissolved on 29 May 1945. [[ja:海軍根拠地隊]]",
+   "commanders": [
+    [
+     "1943-11-01",
+     "Rear Admiral Yokogawa Ichihei (横川市平)",
+     ""
+    ],
+    [
+     "1944-05-25",
+     "Vice Admiral Ichinose Shinichi (一瀬信一)",
+     "to 29 May 1945"
+    ]
+   ],
+   "note": "Halmahera.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:南遣艦隊",
+    "bk:ness-1:416"
+   ],
+   "uncertain": [
+    "Kau is placed by name only; the exact point on the Halmahera coast is approximate. [[ja:海軍根拠地隊]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf28",
+   "name": "28th Special Base Force",
+   "ja": "第28特別根拠地隊",
+   "sh": "28SBF",
+   "nk": "base",
+   "army": "4th Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1944-05-01",
+     "Biak",
+     136.05,
+     -1.18,
+     "Formed on paper from the 18th Guard Unit (Manokwari), 19th Guard Unit (Biak) and 91st Guard Unit (Sarmi) under the 4th Southern Expeditionary Fleet",
+     false
+    ],
+    [
+     "1944-05-15",
+     "Biak",
+     136.05,
+     -1.18,
+     "Rear Admiral Senda Sadatoshi arrives; his headquarters is two men",
+     false
+    ],
+    [
+     "1944-05-27",
+     "Biak",
+     136.05,
+     -1.18,
+     "American landing; about 1,950 navy men on the island, mostly rear-service troops, beside the Army's 222nd Infantry",
+     false
+    ],
+    [
+     "1944-06-27",
+     "Biak",
+     136.05,
+     -1.18,
+     "The 19th Guard Unit leaves the East Caves for the rear after the West Caves fall",
+     false
+    ],
+    [
+     "1944-07-02",
+     "Biak",
+     136.05,
+     -1.18,
+     "The Army detachment commander kills himself; Senda and the rest scatter in the jungle to live off the land, about 1,600 left by mid-July",
+     false
+    ],
+    [
+     "1944-08-25",
+     "Biak",
+     136.05,
+     -1.18,
+     "Commander killed",
+     false
+    ]
+   ],
+   "end": "1944-12",
+   "fate": "destroyed",
+   "summary": "The 28th Special Base Force was formed on 1 May 1944 under the 4th Southern Expeditionary Fleet from the guard units at Manokwari (18th), Biak (19th) and Sarmi (91st). [[ja:ビアク島の戦い]] Rear Admiral Senda arrived on Biak on 15 May with a two-man headquarters, so the base force was a name for the 19th Guard Unit and other units already there. [[ja:ビアク島の戦い]] It never came under the 9th Fleet. The American landing on 27 May was followed by a siege; the navy's 19th Guard Unit held the East Caves until 27 June, and after July the survivors scattered into the jungle. [[ja:ビアク島の戦い]][[ja:第九艦隊 (日本海軍)]][[ja:南遣艦隊]][[en:Battle of Biak]] Its commander, Senda Sadatoshi, was killed on 25 August 1944. [[ja:海軍根拠地隊]]",
+   "commanders": [
+    [
+     "1944-05-01",
+     "Rear Admiral Senda Sadatoshi (千田貞敏)",
+     "killed 25 Aug 1944"
+    ]
+   ],
+   "weak": [
+    [
+     "1944-06-27",
+     "1944-12",
+     "Driven out of the East Caves and scattered in the jungle with no supply after the last air drop in early July, and no contact with the outside after 19 July [[ja:ビアク島の戦い]]"
+    ]
+   ],
+   "events": [
+    "biak"
+   ],
+   "note": "Biak garrison; destroyed.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:南遣艦隊",
+    "ja:第九艦隊 (日本海軍)",
+    "en:Battle of Biak",
+    "bk:ness-1:416",
+    "ja:ビアク島の戦い"
+   ],
+   "uncertain": [
+    "The base-force list says the force was destroyed with its commander on 25 August 1944; the 9th Fleet page says it was destroyed in December 1944 after a long siege. [[ja:海軍根拠地隊]][[ja:第九艦隊 (日本海軍)]]",
+    "The 9th Fleet page says the 28th Special Base Force was destroyed on Biak 'in December 1944'; the base-force list gives the commander's death on 25 August 1944. [[ja:第九艦隊 (日本海軍)]];[[ja:海軍根拠地隊]]",
+    "Personal names are romanised from the kanji in the Japanese list and the readings may be wrong where no reading is printed. [[ja:海軍根拠地隊]]",
+    "The Biak page names no date for Senda's death; it has him among those who scattered in July. The 25 August date is from the base-force list. [[ja:ビアク島の戦い]];[[ja:海軍根拠地隊]]"
+   ],
+   "kind": "navy",
+   "into": "",
+   "with": [
+    "d36"
+   ],
+   "strength": "1,947 navy men on Biak, of whom the 19th Guard Unit and the 33rd and 105th air-defence units were the fighting part, in an island force of about 12,350 [[ja:ビアク島の戦い]]"
+  },
+  {
+   "id": "n-sbf31",
+   "name": "31st Special Base Force",
+   "ja": "第31特別根拠地隊",
+   "sh": "31SBF",
+   "nk": "base",
+   "army": "3rd Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1942-01-03",
+     "Manila",
+     120.98,
+     14.6,
+     "First 31st Special Base Force, HQ Manila, formed under Rear Admiral Kobayashi Tetsuri for Luzon; part of the new 3rd Southern Expeditionary Fleet",
+     false
+    ],
+    [
+     "1943-02-20",
+     "Manila",
+     120.98,
+     14.6,
+     "First force dissolved",
+     false
+    ]
+   ],
+   "end": "1943-02",
+   "fate": "dissolved",
+   "summary": "The first 31st Special Base Force was formed on 3 January 1942 at Manila as part of the 3rd Southern Expeditionary Fleet and was dissolved on 20 February 1943. [[ja:海軍根拠地隊]][[ja:南遣艦隊]]",
+   "commanders": [
+    [
+     "1942-01-03",
+     "Rear Admiral Kobayashi Tetsuri (小林徹理)",
+     "to 20 Feb 1943"
+    ]
+   ],
+   "events": [],
+   "note": "Manila; the first force, 1942-43. A second force of the same number was raised in 1944 (n-sbf31b).",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:南遣艦隊"
+   ],
+   "uncertain": [],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf31b",
+   "name": "31st Special Base Force (second)",
+   "ja": "第31特別根拠地隊",
+   "sh": "31SBF",
+   "nk": "base",
+   "army": "3rd Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1944-09-10",
+     "Manila",
+     120.98,
+     14.6,
+     "Raised again under the 3rd Southern Expeditionary Fleet; Rear Admiral Arima Kaoru takes command",
+     false
+    ],
+    [
+     "1944-11-17",
+     "Manila",
+     120.98,
+     14.6,
+     "Rear Admiral Iwabuchi Sanji takes command",
+     false
+    ],
+    [
+     "1945-02-26",
+     "Manila",
+     120.98,
+     14.6,
+     "Iwabuchi dies in the fighting for Manila; the force is destroyed",
+     false
+    ]
+   ],
+   "end": "1945-03",
+   "fate": "destroyed",
+   "summary": "The second 31st Special Base Force was raised on 10 September 1944 at Manila under the 3rd Southern Expeditionary Fleet, after the first force was dissolved in February 1943. [[ja:海軍根拠地隊]][[ja:南遣艦隊]] After Rear Admiral Iwabuchi Sanji took over in November, it was the core of the Manila Naval Defence Force. [[ja:海軍根拠地隊]][[ja:南遣艦隊]] Only one company of its land defence section had real ground-combat training. [[ja:マニラの戦い (1945年)]]",
+   "commanders": [
+    [
+     "1944-09-10",
+     "Rear Admiral Arima Kaoru (有馬馨)",
+     ""
+    ],
+    [
+     "1944-11-17",
+     "Rear Admiral Iwabuchi Sanji (岩淵三次)",
+     "died by his own hand at his headquarters, 26 Feb 1945"
+    ]
+   ],
+   "events": [
+    "luzon45"
+   ],
+   "note": "Manila; the second force, 1944-45 (first force is n-sbf31).",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:南遣艦隊",
+    "ja:マニラの戦い (1945年)",
+    "ja:南西方面艦隊"
+   ],
+   "uncertain": [
+    "The fleet order of battle for 1 June 1945 still lists the 31st Special Base Force with the 35th Guard Unit, after the Manila fighting that the base-force list and the Manila page say destroyed it. [[ja:南遣艦隊]][[ja:マニラの戦い (1945年)]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-mndf",
+   "name": "Manila Naval Defence Force",
+   "ja": "マニラ海軍防衛隊",
+   "sh": "MNDF",
+   "nk": "defence",
+   "army": "3rd Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "~1945-01",
+     "Manila",
+     120.98,
+     14.6,
+     "Formed around the 31st Special Base Force from survivors of ships sunk at Leyte Gulf and in the Manila Bay raids; about 26,000 navy men and civilian staff at first",
+     true
+    ],
+    [
+     "1945-02-03",
+     "Manila",
+     120.98,
+     14.6,
+     "About 10,000 left to fight, after 6,000 unarmed men were sent east and about 10,000 earlier to north Luzon",
+     false
+    ],
+    [
+     "1945-02-09",
+     "Fort McKinley",
+     121.05,
+     14.53,
+     "Iwabuchi moves his headquarters to Fort McKinley on orders",
+     false
+    ],
+    [
+     "1945-02-11",
+     "Manila",
+     120.98,
+     14.6,
+     "Returns to the city, seeing the units could not get out",
+     false
+    ],
+    [
+     "1945-02-19",
+     "Manila",
+     120.98,
+     14.6,
+     "Fort McKinley falls; the force is cut off in the city",
+     false
+    ],
+    [
+     "1945-02-26",
+     "Manila",
+     120.98,
+     14.6,
+     "Iwabuchi kills himself at his headquarters after the army units broke out the day before",
+     false
+    ],
+    [
+     "1945-03-03",
+     "Manila",
+     120.98,
+     14.6,
+     "The Americans declare the battle over",
+     false
+    ]
+   ],
+   "end": "1945-03",
+   "fate": "destroyed",
+   "summary": "The Manila Naval Defence Force was a navy land force that refused the army's plan to give up Manila. [[ja:マニラの戦い (1945年)]] Built on the 31st Special Base Force, it took in survivors of the cruisers Mogami, Kumano, Kiso and Suzuya, the battleship Musashi and several destroyers. It had about 10,000 men by 3 February, grouped into seven landing battalions of which only one company had been trained for ground fighting, plus about 4,300 army troops in three battalions, among them the Noguchi unit of Colonel Noguchi Katsuzo, most of them civilians called up locally. [[ja:マニラの戦い (1945年)]] It was destroyed in the street fighting, in which many Filipino civilians also died, including those killed by Japanese troops. [[ja:マニラの戦い (1945年)]] Survivors who got south were reformed as the Furuse unit under the Shimbu Group. [[ja:マニラの戦い (1945年)]]",
+   "strength": "About 10,000 men on 3 February 1945, with about 4,300 army troops attached [[ja:マニラの戦い (1945年)]]",
+   "commanders": [
+    [
+     "1944-11-17",
+     "Rear Admiral Iwabuchi Sanji (岩淵三次)",
+     "died by his own hand at his headquarters, 26 Feb 1945"
+    ]
+   ],
+   "weak": [
+    [
+     "1945-02-19",
+     "1945-03-03",
+     "Cut off inside Manila with no way out [[ja:マニラの戦い (1945年)]]"
+    ]
+   ],
+   "events": [
+    "luzon45"
+   ],
+   "note": "The navy's last stand in Manila.",
+   "src": [
+    "ja:マニラの戦い (1945年)",
+    "ja:南西方面艦隊",
+    "ja:海軍根拠地隊",
+    "ja:海軍陸戦隊"
+   ],
+   "uncertain": [
+    "The strength figure of 26,000 includes civilian naval employees and is far above the 10,000 who fought. [[ja:マニラの戦い (1945年)]]",
+    "The Japanese dead are given as about 12,000, and as about 16,000 in one account, more than the 10,000 navy men at the start of the fighting, because locally called-up Japanese civilians fought with them and may be missing from the strength figure. [[ja:マニラの戦い (1945年)]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-sbf32",
+   "name": "32nd Special Base Force",
+   "ja": "第32特別根拠地隊",
+   "sh": "32SBF",
+   "nk": "base",
+   "army": "3rd Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1941-11-20",
+     "Davao",
+     125.46,
+     7.07,
+     "Formed under the Kure district for the south; place to be fixed by the 5th Fleet",
+     true
+    ],
+    [
+     "1941-12-10",
+     "Davao",
+     125.46,
+     7.07,
+     "Under the 3rd Fleet at the start of the Pacific War",
+     true
+    ],
+    [
+     "1942-01-03",
+     "Davao",
+     125.46,
+     7.07,
+     "Station fixed as Davao; joins the new 3rd Southern Expeditionary Fleet",
+     false
+    ],
+    [
+     "1942-03-02",
+     "Cagayan, north Mindanao",
+     124.65,
+     8.5,
+     "Lands on the north coast of Mindanao with the army in the capture of the island",
+     true
+    ],
+    [
+     "~1942-06",
+     "Davao",
+     125.46,
+     7.07,
+     "Back at its Davao station (month approximate)",
+     true
+    ],
+    [
+     "1944-09-10",
+     "Davao",
+     125.46,
+     7.07,
+     "The Davao false-report incident: after an air raid and a lookout report of landing craft, the headquarters orders land-fighting stations around midday and Rear Admiral Shiroya withdraws to Mintal; no landing had taken place",
+     false
+    ],
+    [
+     "1945-03-10",
+     "Zamboanga",
+     122.08,
+     6.91,
+     "American landing at Zamboanga; its 33rd Guard Unit holds the hills with the army",
+     false
+    ],
+    [
+     "1945-04-09",
+     "Jolo",
+     121,
+     6.05,
+     "Americans land on Jolo, which the 55th Independent Mixed Brigade holds with about 350 navy men from the 32nd and 33rd units",
+     false
+    ],
+    [
+     "1945-04-27",
+     "Davao",
+     125.46,
+     7.07,
+     "Americans reach Davao Gulf; navy battalion at Digos withdraws into the hills",
+     false
+    ],
+    [
+     "1945-06-19",
+     "Davao",
+     125.46,
+     7.07,
+     "Japanese forces around Davao begin a general retreat",
+     false
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 32nd Special Base Force was formed on 20 November 1941 and held Davao from the start of 1942 as part of the 3rd Southern Expeditionary Fleet. [[ja:第32特別根拠地隊]] It had harbour guard units at Davao, Zamboanga and Jolo. [[ja:第32特別根拠地隊]] In 1945 about 5,400 navy men were at Davao, where improvised landing battalions were made from construction units. [[ja:ミンダナオ島の戦い]] The Americans took Davao city in early May, and the navy lost about 3,400 dead in the Davao area. [[ja:ミンダナオ島の戦い]] On 10 September 1944 its headquarters believed a false lookout report of an American landing and withdrew from Davao, which cost Rear Admiral Shiroya his post. [[ja:ダバオ誤報事件]] By the American landing of April 1945 it was under the Army 100th Division and fought from tunnels in the Davao area. [[ja:ダバオ誤報事件]] About 350 of its men and of the 33rd Guard Unit were on Jolo when it was invaded on 9 April 1945. [[ja:スールー諸島の戦い]]",
+   "strength": "About 5,400 navy men at Davao in 1945 [[ja:ミンダナオ島の戦い]]; about 350 navy men on Jolo with part of the 33rd Guard Unit [[ja:スールー諸島の戦い]]",
+   "commanders": [
+    [
+     "1941-11-20",
+     "Rear Admiral Irifune Naozaburo (入船直三郎)",
+     ""
+    ],
+    [
+     "1943-03-15",
+     "Rear Admiral Shiroya Kiyoshi (代谷清志)",
+     "relieved after the Davao false report of 10 Sept 1944"
+    ],
+    [
+     "1944-10-06",
+     "Rear Admiral Doi Naoji (土井直治)",
+     "to the surrender"
+    ]
+   ],
+   "weak": [
+    [
+     "1945-05-03",
+     "1945-08",
+     "Driven out of Davao and into the hills, living off the land from July [[ja:ミンダナオ島の戦い]]"
+    ]
+   ],
+   "events": [
+    "davao",
+    "visayas42",
+    "mindanao45"
+   ],
+   "with": [
+    "x-sakaguchi",
+    "x-miura",
+    "d100"
+   ],
+   "note": "Davao and southern Mindanao.",
+   "src": [
+    "ja:第32特別根拠地隊",
+    "ja:ミンダナオ島の戦い",
+    "ja:海軍根拠地隊",
+    "ja:南遣艦隊",
+    "bk:rottman-conquest:72",
+    "ja:ダバオ誤報事件",
+    "ja:スールー諸島の戦い"
+   ],
+   "uncertain": [
+    "Rottman says the 32d Naval Base Force landed on the north coast of Mindanao on 2 March 1942 and gives no place; Cagayan is a guess. [[bk:rottman-conquest:72]]",
+    "The Japanese pages describe the Davao false-report incident only by name. [[ja:第32特別根拠地隊]]",
+    "Rottman gives a landing on the north coast of Mindanao on 2 March 1942 and the Kawamura Detachment the next day; the Japanese page on the 1941-42 campaign gives both a Zamboanga landing on 2 March 1942 and a Kawamura landing at Cagayan on 3 May. Place and month are not settled. [[bk:rottman-conquest:72]][[ja:フィリピンの戦い (1941年-1942年)]]",
+    "The Davao false-report page gives the incident as 9 September in its opening line but describes the reports and the withdrawal on 10 September; 10 September is used. [[ja:ダバオ誤報事件]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-guard33",
+   "name": "33rd Guard Unit (Zamboanga)",
+   "ja": "第33警備隊",
+   "sh": "33GU",
+   "nk": "guard",
+   "army": "3rd Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1944-01",
+     "Zamboanga",
+     122.08,
+     6.91,
+     "Zamboanga Guard Unit appears under the 32nd Special Base Force; whether this is the 33rd, which the Sulu page puts at Tawi-Tawi until the fleet was lost, is not certain",
+     true
+    ],
+    [
+     "1945-03-10",
+     "Zamboanga",
+     122.08,
+     6.91,
+     "American landing; the unit and the army's 54th Independent Mixed Brigade fall back to the hills",
+     false
+    ],
+    [
+     "1945-04-01",
+     "Zamboanga",
+     122.08,
+     6.91,
+     "Retreats north into the hills after about two weeks; a Bongao rear party under Lieutenant Ogawa Kiyomatsu, about 200 navy men with construction and air units, is overrun on 2 April, with about 40 survivors by 26 April",
+     true
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "summary": "The 33rd Guard Unit held Zamboanga for the 32nd Special Base Force. [[ja:第32特別根拠地隊]][[ja:ミンダナオ島の戦い]] When the Americans landed on 10 March 1945 it and the army's 54th Independent Mixed Brigade fought from the hills behind the town for nearly two weeks, until the American line broke through on 23 March. The Japanese retreated north on 1 April. [[ja:ミンダナオ島の戦い]] The unit had been at Tawi-Tawi, where the navy used the anchorage until the fleet was lost, and then moved to Zamboanga, leaving a Bongao detachment under Lieutenant Ogawa Kiyomatsu with some 200 navy men in all. [[ja:スールー諸島の戦い]] That detachment was overrun when the Americans landed on Sanga Sanga and Bongao on 2 April 1945. [[ja:スールー諸島の戦い]]",
+   "weak": [
+    [
+     "1945-04-01",
+     "1945-08",
+     "Driven from Zamboanga and short of shells [[ja:ミンダナオ島の戦い]]"
+    ]
+   ],
+   "events": [
+    "mindanao45"
+   ],
+   "with": [
+    "f-imb54"
+   ],
+   "note": "Zamboanga garrison.",
+   "src": [
+    "ja:ミンダナオ島の戦い",
+    "ja:第32特別根拠地隊",
+    "ja:南遣艦隊",
+    "ja:スールー諸島の戦い"
+   ],
+   "uncertain": [
+    "The unit is still on the fleet's June 1945 order of battle; what became of it after April 1945 is not given. [[ja:南遣艦隊]]",
+    "The Sulu page does not date the unit's move from Tawi-Tawi to Zamboanga. [[ja:スールー諸島の戦い]]",
+    "The January 1944 list names a Zamboanga Guard Unit under the 32nd Special Base Force and a separate 12th Guard Post at Tawi-Tawi; equating the first with the 33rd is an inference, since the Sulu page puts the 33rd at Tawi-Tawi until the fleet was lost. [[ja:第32特別根拠地隊]][[ja:スールー諸島の戦い]]"
+   ],
+   "kind": "navy",
+   "into": "",
+   "strength": "About 3,600 navy men and 1,000 navy civilian staff at Zamboanga, with about 4,700 army troops of the 54th Independent Mixed Brigade and others [[ja:ミンダナオ島の戦い]]"
+  },
+  {
+   "id": "n-sbf33",
+   "name": "33rd Special Base Force",
+   "ja": "第33特別根拠地隊",
+   "sh": "33SBF",
+   "nk": "base",
+   "army": "3rd Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1944-08-05",
+     "Cebu",
+     123.9,
+     10.32,
+     "Formed at Cebu under Rear Admiral Harada Kaku; had a large airfield and midget submarines",
+     false
+    ],
+    [
+     "1945-03-26",
+     "Cebu",
+     123.9,
+     10.32,
+     "The American Americal Division lands at Talisay; the remaining midget submarines are scuttled and the improvised landing troops fight on",
+     false
+    ],
+    [
+     "1945-09-25",
+     "Cebu",
+     123.9,
+     10.32,
+     "Harada dies of illness",
+     false
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "surrendered",
+   "summary": "The 33rd Special Base Force was formed on 5 August 1944 at Cebu, the centre of Japanese defence in the Visayas. It had a large airfield, a few midget submarines and improvised landing troops. [[ja:ビサヤ諸島の戦い]] The midget submarines attacked Allied shipping in the Mindanao Sea before the American landing at Talisay on 26 March 1945. After it, the Japanese on Cebu were ordered to fight a guerrilla campaign and held out until the surrender. [[ja:ビサヤ諸島の戦い]]",
+   "commanders": [
+    [
+     "1944-08-05",
+     "Rear Admiral Harada Kaku (原田覚)",
+     "died 25 Sep 1945"
+    ]
+   ],
+   "events": [],
+   "with": [
+    "d102"
+   ],
+   "note": "Cebu naval garrison.",
+   "src": [
+    "ja:海軍根拠地隊",
+    "ja:ビサヤ諸島の戦い",
+    "ja:南遣艦隊"
+   ],
+   "uncertain": [],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-corregidor",
+   "name": "Manila Bay Entrance Defence Force",
+   "ja": "マニラ湾口防衛隊",
+   "sh": "MBEDF",
+   "nk": "defence",
+   "army": "3rd Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "~1945-01",
+     "Corregidor",
+     120.58,
+     14.38,
+     "Garrisons the Corregidor fortress under Captain Itagaki Akira, under the Shimbu Group; start date not given, shelling and bombing begin on 22 January",
+     true
+    ],
+    [
+     "1945-02-16",
+     "Corregidor",
+     120.58,
+     14.38,
+     "American landing by part of the 24th Infantry Division and the 503rd Parachute Regiment, after 36 Shinyo suicide boats sortied on 15 February with little result",
+     false
+    ],
+    [
+     "1945-02-17",
+     "Corregidor",
+     120.58,
+     14.38,
+     "Captain Itagaki is killed and the chain of command breaks down; no large counter-attacks after 20 February",
+     false
+    ],
+    [
+     "1945-03",
+     "Bataan",
+     120.4,
+     14.5,
+     "About 300 survivors leave the island and join the Nagayoshi Detachment on Bataan",
+     true
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "destroyed",
+   "summary": "The Manila Bay Entrance Defence Force held the Corregidor fortress with about 3,000 navy men and 1,500 army men, including a provisional infantry battalion, under Captain Itagaki Akira of the navy. [[ja:ルソン島の戦い]] It came under the Shimbu Group. [[ja:ルソン島の戦い]] After heavy shelling and bombing from 22 January 1945 the Americans landed on 16 February, and Itagaki was killed the next day. [[ja:ルソン島の戦い]] About 300 survivors left the island in March to join the Nagayoshi Detachment, and about 18 Japanese soldiers who had hidden on the island came out in January 1946. [[ja:ルソン島の戦い]]",
+   "strength": "About 3,000 navy and 1,500 army men [[ja:ルソン島の戦い]]",
+   "commanders": [
+    [
+     "1945-01",
+     "Captain Itagaki Akira (板垣昂)",
+     "killed 17 Feb 1945"
+    ]
+   ],
+   "weak": [
+    [
+     "1945-02-20",
+     "1945-09",
+     "No large counter-attacks possible after 20 February; about 300 survivors, then a remnant with the Nagayoshi Detachment [[ja:ルソン島の戦い]]"
+    ]
+   ],
+   "events": [
+    "luzon45"
+   ],
+   "with": [],
+   "note": "Corregidor fortress, 1945.",
+   "src": [
+    "ja:ルソン島の戦い",
+    "bk:dunnigan-encyc:182"
+   ],
+   "uncertain": [
+    "The Japanese Luzon page gives no date for the force's formation or arrival, so the first row is approximate; it also gives the Corregidor garrison as 1,500 army and 3,000 navy, while Edgerton gives a 5,000-man garrison. [[ja:ルソン島の戦い]][[bk:edgerton-warriors:293]]",
+    "The island point and the Bataan landing point are map placements from general knowledge. The 'end' date is the Kembu and Nagayoshi groups' surrender in early September. [[ja:ルソン島の戦い]]",
+    "Dunnigan says the Japanese had built the garrison up to some 6,000 men by 1945 and that nearly all were killed; the Japanese Luzon page gives 4,500 and Edgerton 5,000. [[bk:dunnigan-encyc:182]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-26af",
+   "name": "26th Air Flotilla ground troops (Kembu Group)",
+   "ja": "第26航空戦隊",
+   "sh": "26AF",
+   "nk": "defence",
+   "army": "3rd Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "~1945-01",
+     "Clark airfields",
+     120.56,
+     15.18,
+     "Navy ground troops of the 26th Air Flotilla under Rear Admiral Sugimoto Ushie make up much of the Kembu Group defending the Clark airfield area; start date not given",
+     true
+    ],
+    [
+     "1945-04-05",
+     "Clark mountains",
+     120.4,
+     15.2,
+     "Lieutenant General Tsukada dissolves the Kembu Group and decides on guerrilla war; the navy troops still under control number about 2,400",
+     false
+    ],
+    [
+     "1945-06",
+     "Clark mountains",
+     120.4,
+     15.2,
+     "Rear Admiral Sugimoto is killed",
+     true
+    ]
+   ],
+   "end": "1945-09",
+   "fate": "destroyed",
+   "summary": "The 26th Air Flotilla was a navy air formation whose ground personnel, about 13,500 navy men and 2,500 civilian staff under Rear Admiral Sugimoto Ushie, made up much of the 30,000-man Kembu Group, which held the Clark airfield area under Lieutenant General Tsukada Rikichi. [[ja:ルソン島の戦い]] The group was mostly assembled air units and had few trained ground fighters. [[ja:ルソン島の戦い]] After weeks of fighting in the mountain positions west of the airfields, the group was dissolved on 5 April 1945, with about 1,200 army and 2,400 navy men still under its control, and the troops broke into small bands. [[ja:ルソン島の戦い]] Sugimoto was killed in June. [[ja:ルソン島の戦い]]",
+   "strength": "About 13,500 navy men and 2,500 navy civilian staff [[ja:ルソン島の戦い]]",
+   "commanders": [
+    [
+     "1945-01",
+     "Rear Admiral Sugimoto Ushie (杉本丑衛)",
+     "killed June 1945"
+    ]
+   ],
+   "weak": [
+    [
+     "1945-04-17",
+     "1945-09",
+     "Broken into small bands with little organised fighting power [[ja:ルソン島の戦い]]"
+    ]
+   ],
+   "events": [
+    "luzon45"
+   ],
+   "with": [],
+   "note": "Navy ground troops at Clark; the Kembu Group itself is not a unit on this page.",
+   "src": [
+    "ja:ルソン島の戦い"
+   ],
+   "uncertain": [
+    "The Japanese Luzon page gives no date for the flotilla's ground force joining the Kembu Group or for its place, so the first row is approximate; the Clark point and the mountain point are map placements from general knowledge. The 'end' date is the Kembu Group's surrender in early September. [[ja:ルソン島の戦い]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-kure1",
+   "name": "Kure 1st SNLF",
+   "ja": "呉鎮守府第1特別陸戦隊",
+   "sh": "K1",
+   "nk": "snlf",
+   "army": "3rd Fleet",
+   "rows": [
+    [
+     "1941-12-12",
+     "Legaspi",
+     123.74,
+     13.14,
+     "575 men land at Legaspi with the Kimura Detachment",
+     false
+    ],
+    [
+     "1941-12-24",
+     "Jolo",
+     121,
+     6.05,
+     "Elements land at Jolo with the Matsumoto Detachment",
+     false
+    ],
+    [
+     "1942-01-24",
+     "Kendari",
+     122.6,
+     -3.97,
+     "Elements land on the south-east peninsula of Celebes",
+     false
+    ],
+    [
+     "1942-01-30",
+     "Ambon",
+     128.19,
+     -3.7,
+     "About 750 men land with the 38th Division's Eastern Detachment; Laha airfield falls on 3 February",
+     false
+    ],
+    [
+     "1942-03-10",
+     "Ambon",
+     128.19,
+     -3.7,
+     "Becomes the 4th Guard Unit, about 1,036 men",
+     false
+    ]
+   ],
+   "end": "1942-03",
+   "fate": "merged",
+   "into": "n-sbf24",
+   "summary": "Ness gives the Kure 1st SNLF a strength table in November 1941. [[bk:ness-1:397]] In December 1941 it landed at Legaspi, Luzon, with the Kimura Detachment, and elements went to Jolo. [[bk:rottman-conquest:61]][[bk:rottman-conquest:62]] It landed on Celebes at Kendari on 24 January and on 30 January 1942 took part in the attack on Ambon, where it lost 40 killed and 50 seriously wounded. [[bk:rottman-conquest:77]][[ja:蘭印作戦]] On 10 March 1942 it became the 4th Guard Unit at Ambon, under the 24th Special Base Force. [[bk:ness-1:417]]",
+   "strength": "Authorised 1,404 men in November 1941 [[bk:ness-1:397]]; about 750 men at Ambon [[ja:蘭印作戦]]",
+   "commanders": [
+    [
+     "1942-01",
+     "Captain Hatakeyama (畠山)",
+     "named as commander in the English Ambon page"
+    ]
+   ],
+   "events": [
+    "luzon41",
+    "davao",
+    "ambon"
+   ],
+   "with": [
+    "d38",
+    "x-ito"
+   ],
+   "note": "Legaspi, Jolo, Kendari, Ambon, 1941-42.",
+   "src": [
+    "bk:rottman-conquest:61",
+    "bk:rottman-conquest:62",
+    "bk:rottman-conquest:77",
+    "ja:蘭印作戦",
+    "en:Battle of Ambon",
+    "bk:ness-1:391",
+    "bk:ness-1:397",
+    "bk:ness-1:398",
+    "bk:ness-1:417"
+   ],
+   "uncertain": [
+    "The English Ambon page names its commander as Kunito Hatakeyama; the base-force list has a Hatakeyama Koichiro commanding the 24th Special Base Force. [[en:Battle of Ambon]][[ja:海軍根拠地隊]]",
+    "Ness says an earlier Kure 1st SNLF was raised for Shanghai in 1937 and deactivated after a few months, so the 1941 unit carries a re-used name. [[bk:ness-1:391]]"
+   ],
+   "kind": "navy"
+  },
+  {
+   "id": "n-kure2",
+   "name": "Kure 2nd SNLF",
+   "ja": "呉鎮守府第2特別陸戦隊",
+   "sh": "K2",
+   "nk": "snlf",
+   "army": "3rd Fleet",
+   "rows": [
+    [
+     "1937-08-11",
+     "Shanghai",
+     121.47,
+     31.23,
+     "Lands at Shanghai by sea from Kure and joins the Shanghai SNLF",
+     false
+    ],
+    [
+     "1941-12-20",
+     "Davao",
+     125.46,
+     7.07,
+     "With the Miura Detachment in the landing at Davao",
+     false
+    ],
+    [
+     "1941-12-24",
+     "Jolo",
+     121,
+     6.05,
+     "Elements land at Jolo",
+     false
+    ],
+    [
+     "1942-01-11",
+     "Tarakan",
+     117.6,
+     3.3,
+     "One battalion lands at Tarakan with the Sakaguchi Detachment",
+     false
+    ],
+    [
+     "1942-01-24",
+     "Balikpapan",
+     116.83,
+     -1.27,
+     "A company takes part in the landing at Balikpapan",
+     false
+    ],
+    [
+     "1942-03-10",
+     "Tarakan",
+     117.6,
+     3.3,
+     "Becomes the 2nd Guard Unit at Tarakan",
+     false
+    ]
+   ],
+   "end": "1942-03",
+   "fate": "merged",
+   "into": "n-guard2",
+   "summary": "The Kure 2nd SNLF landed at Shanghai on 11 August 1937. [[ja:第二次上海事変]] In December 1941 it was with the Miura Detachment at Davao and sent elements to Jolo. [[bk:rottman-conquest:61]][[bk:rottman-conquest:62]] It then took Tarakan on 11 January 1942 and sent a company to Balikpapan. [[ja:蘭印作戦]][[bk:rottman-conquest:76]][[bk:rottman-conquest:77]] On 10 March 1942 it became the 2nd Guard Unit at Tarakan. [[bk:ness-1:417]]",
+   "strength": "Authorised 1,394 men in November 1941 [[bk:ness-1:397]]",
+   "events": [
+    "davao",
+    "eborneo"
+   ],
+   "with": [
+    "x-sakaguchi",
+    "x-miura"
+   ],
+   "note": "Davao, Jolo, Tarakan, Balikpapan.",
+   "src": [
+    "ja:第二次上海事変",
+    "bk:rottman-conquest:61",
+    "bk:rottman-conquest:62",
+    "bk:rottman-conquest:76",
+    "bk:rottman-conquest:77",
+    "ja:蘭印作戦",
+    "en:Battle of Tarakan (1942)",
+    "en:Battle of Balikpapan (1942)",
+    "bk:ness-1:397",
+    "bk:ness-1:417",
+    "bk:morton-strategy:167"
+   ],
+   "uncertain": [
+    "Ness says the first-generation SNLFs of 1937 were deactivated after a few months, so the 1941 unit with this name may be a new raising. [[bk:ness-1:391]]",
+    "Ness gives the Kure 2nd as the parent of both the 1st Guard Unit at Singapore and the 2nd Guard Unit at Tarakan; only the Tarakan one fits the landings. [[bk:ness-1:417]]",
+    "Morton says the force that took Tarakan on 11 January 1942 left Davao on 9 January and had slight resistance from the Dutch, helped by American B-17s from near Surabaya. [[bk:morton-strategy:167]]"
+   ],
+   "kind": "navy"
+  },
+  {
+   "id": "n-sase1",
+   "name": "Sasebo 1st SNLF",
+   "ja": "佐世保鎮守府第1特別陸戦隊",
+   "sh": "SS1",
+   "nk": "snlf",
+   "army": "3rd Fleet",
+   "rows": [
+    [
+     "1937-08-11",
+     "Shanghai",
+     121.47,
+     31.23,
+     "Lands at Shanghai by sea from Sasebo and joins the Shanghai SNLF",
+     false
+    ],
+    [
+     "1942-01-11",
+     "Menado",
+     124.84,
+     1.49,
+     "Under Captain Mori Kunizo, about 1,800 men land on the north and south of Menado at 04:00, take Tomohon by evening, and link up with the paratroopers at Langoan on 12 January",
+     false
+    ],
+    [
+     "1942-01-24",
+     "Kendari",
+     122.6,
+     -3.97,
+     "Landing on the south-east peninsula of Celebes",
+     true
+    ],
+    [
+     "1942-02-09",
+     "Makassar",
+     119.41,
+     -5.14,
+     "Landing at Makassar",
+     true
+    ]
+   ],
+   "end": "1942-03",
+   "fate": "merged",
+   "into": "n-sbf23",
+   "summary": "The Sasebo 1st SNLF arrived at Shanghai on 11 August 1937. [[ja:第二次上海事変]] In January 1942 it landed with the Sasebo Combined SNLF at Menado on 11 January, then at Kendari and Makassar. [[ja:蘭印作戦]][[bk:rottman-conquest:77]][[bk:ness-1:398]] It had an authorised strength of 1,612 men, the largest of the early landing forces. [[bk:ness-1:397]] The English battle page gives the Menado landing of 11 January in detail: Mori's force of about 1,800 landed at 04:00 and reached the Langoan airfield on 12 January. [[en:Battle of Manado]]",
+   "strength": "Authorised 1,612 men [[bk:ness-1:397]]; with the combined headquarters about 1,800 men at Menado [[ja:蘭印作戦]]",
+   "events": [
+    "eborneo"
+   ],
+   "note": "Celebes landings, 1942.",
+   "src": [
+    "ja:第二次上海事変",
+    "ja:蘭印作戦",
+    "bk:rottman-conquest:77",
+    "bk:ness-1:397",
+    "bk:ness-1:398",
+    "en:Battle of Manado"
+   ],
+   "uncertain": [
+    "Ness says the first-generation SNLFs of 1937 were deactivated after a few months, so the 1941 unit with this name may be a new raising. [[bk:ness-1:391]]",
+    "Rottman and Ness name the Sasebo 1st and 2nd together as the Combined SNLF at Kendari and Makassar; which of the two landed at each place is not given. [[bk:rottman-conquest:77]][[bk:ness-1:398]]",
+    "What became of the Sasebo 1st after Makassar is not in the cached pages; the 23rd Special Base Force was formed from the Combined headquarters and the Sasebo 2nd. [[ja:海軍根拠地隊]]",
+    "The English Menado page calls the 1,800-man landing group the 1st Sasebo Force under Captain Mori; the cached pages do not say this was the Sasebo 1st SNLF by name. [[en:Battle of Manado]]"
+   ],
+   "kind": "navy",
+   "commanders": [
+    [
+     "1942-01-11",
+     "Captain Mori Kunizo (森国造)",
+     "commanded the 1st landing force at Menado"
+    ]
+   ]
+  },
+  {
+   "id": "n-sase2",
+   "name": "Sasebo 2nd SNLF",
+   "ja": "佐世保鎮守府第2特別陸戦隊",
+   "sh": "SS2",
+   "nk": "snlf",
+   "army": "3rd Fleet",
+   "rows": [
+    [
+     "1941-12-08",
+     "Batan Island",
+     121.97,
+     20.45,
+     "490 men secure Batan Island between Formosa and Luzon",
+     false
+    ],
+    [
+     "1942-01-11",
+     "Kema",
+     125.08,
+     1.38,
+     "About 1,400 men under Commander Hashimoto Uroku land at Kema on the east coast at 04:20, reach Tondano that night, and link up with the paratroopers on 12 January",
+     false
+    ],
+    [
+     "1942-01-24",
+     "Kendari",
+     122.6,
+     -3.97,
+     "Landing on the south-east peninsula of Celebes",
+     true
+    ],
+    [
+     "1942-02-09",
+     "Makassar",
+     119.41,
+     -5.14,
+     "Landing at Makassar",
+     true
+    ],
+    [
+     "1942-03-10",
+     "Makassar",
+     119.41,
+     -5.14,
+     "Becomes the 3rd Guard Unit, 546 men, and with the combined headquarters forms the 23rd Special Base Force",
+     false
+    ]
+   ],
+   "end": "1942-03",
+   "fate": "merged",
+   "into": "n-sbf23",
+   "summary": "The Sasebo 2nd SNLF secured Batan Island with 490 men on 8 December 1941. [[bk:rottman-conquest:60]] It landed on the east coast at Menado with about 1,400 men on 11 January 1942 and then went to Kendari and Makassar. [[ja:蘭印作戦]][[bk:rottman-conquest:77]] On 10 March 1942 it became the 3rd Guard Unit at Makassar, and with the Combined headquarters formed the 23rd Special Base Force. [[bk:ness-1:417]][[ja:海軍根拠地隊]] The English Menado page puts its 1,400-man landing at Kema on the east coast, 20 minutes after the main landing, and then at Tondano. [[en:Battle of Manado]]",
+   "strength": "490 men at Batan [[bk:rottman-conquest:60]]; about 1,400 at Menado [[ja:蘭印作戦]]; authorised 1,441 [[bk:ness-1:397]]",
+   "events": [
+    "luzon41"
+   ],
+   "note": "Batan, then Celebes.",
+   "src": [
+    "bk:rottman-conquest:60",
+    "ja:蘭印作戦",
+    "bk:rottman-conquest:77",
+    "bk:ness-1:397",
+    "bk:ness-1:417",
+    "ja:海軍根拠地隊",
+    "en:Battle of Manado"
+   ],
+   "uncertain": [
+    "The Kendari and Makassar dates are those of the Celebes landings generally; Ness and Rottman give the units there only as the Sasebo Combined SNLF. [[bk:ness-1:398]][[bk:rottman-conquest:77]]",
+    "The English Menado page names the 1,400-man group as the 2nd Sasebo Force under Commander Hashimoto; the cached pages do not say it was the Sasebo 2nd SNLF by name. [[en:Battle of Manado]]"
+   ],
+   "kind": "navy",
+   "commanders": [
+    [
+     "1942-01-11",
+     "Commander Hashimoto Uroku",
+     "commanded the 2nd landing force at Menado, landing at Kema"
+    ]
+   ]
+  },
+  {
+   "id": "n-sase-comb",
+   "name": "Sasebo Combined SNLF",
+   "ja": "佐世保鎮守府連合特別陸戦隊",
+   "sh": "SSCOMB",
+   "nk": "snlf",
+   "army": "3rd Fleet",
+   "rows": [
+    [
+     "1942-01-11",
+     "Menado",
+     124.84,
+     1.49,
+     "Headquarters under Captain Mori directs the Sasebo SNLFs: 1,800 men land at Menado and 1,400 at Kema, with the Yokosuka 1st parachuting onto Langoan airfield",
+     false
+    ],
+    [
+     "1942-01-24",
+     "Kendari",
+     122.6,
+     -3.97,
+     "Landing at Kendari",
+     true
+    ],
+    [
+     "1942-02-09",
+     "Makassar",
+     119.41,
+     -5.14,
+     "Landing at Makassar",
+     true
+    ],
+    [
+     "1942-03-10",
+     "Makassar",
+     119.41,
+     -5.14,
+     "Headquarters reorganised as part of the 23rd Special Base Force",
+     false
+    ]
+   ],
+   "end": "1942-03",
+   "fate": "merged",
+   "into": "n-sbf23",
+   "summary": "The Sasebo Combined SNLF was the headquarters, under Captain Mori Kunizo, that commanded the Sasebo 1st and 2nd SNLFs, 3,500 men in all, in the capture of Menado, Kendari and Makassar on Celebes. [[ja:蘭印作戦]][[bk:rottman-conquest:77]][[bk:ness-1:397]] Its headquarters and the Sasebo 2nd became the 23rd Special Base Force on 10 March 1942. [[ja:海軍根拠地隊]]",
+   "strength": "Headquarters authorised at 109 men [[bk:ness-1:397]]; about 3,500 with its two battalions [[bk:rottman-conquest:77]]",
+   "events": [
+    "eborneo"
+   ],
+   "note": "Command for the Celebes landings.",
+   "src": [
+    "ja:蘭印作戦",
+    "bk:rottman-conquest:77",
+    "bk:ness-1:397",
+    "bk:ness-1:398",
+    "ja:海軍根拠地隊",
+    "en:Battle of Manado"
+   ],
+   "uncertain": [
+    "Rottman gives the Combined force as 3,500 men; the Japanese page gives 1,800 and 1,400 for the two landing parties. [[bk:rottman-conquest:77]][[ja:蘭印作戦]]"
+   ],
+   "kind": "navy",
+   "commanders": [
+    [
+     "1942-01-11",
+     "Captain Mori Kunizo (森国造)",
+     "commanded the combined force at Menado"
+    ]
+   ]
+  },
+  {
+   "id": "n-yoko1",
+   "name": "Yokosuka 1st SNLF (parachute)",
+   "ja": "横須賀鎮守府第1特別陸戦隊",
+   "sh": "Y1",
+   "nk": "snlf",
+   "army": "3rd Fleet",
+   "rows": [
+    [
+     "1941-09-20",
+     "Tateyama",
+     139.83,
+     34.99,
+     "Raised at the Tateyama gunnery school as the navy's first parachute unit, under Commander Horiuchi Toyoaki; 849 men authorised, 750 of them parachutists",
+     false
+    ],
+    [
+     "1941-12-03",
+     "Formosa",
+     120.9,
+     23.7,
+     "Moves to Formosa with the Yokosuka 3rd; the station there is not given",
+     true
+    ],
+    [
+     "1942-01-10",
+     "Davao",
+     125.46,
+     7.07,
+     "Stages from Davao",
+     false
+    ],
+    [
+     "1942-01-11",
+     "Menado",
+     124.84,
+     1.49,
+     "Drops on Langoan airfield from transports flying from Davao, the first Japanese airborne landing; 32 killed, 12 of them in a transport shot down by Japanese seaplanes",
+     false
+    ],
+    [
+     "1943-03",
+     "Japan (station not given)",
+     139.75,
+     35.68,
+     "Absorbs the Yokosuka 3rd SNLF, reaching about 1,500 men in five companies; Commander Karashima Tatsuo takes over",
+     true
+    ],
+    [
+     "1943-05",
+     "Japan (station not given)",
+     139.75,
+     35.68,
+     "300 picked men (the Shirogiku unit) readied to relieve Attu; the operation is cancelled",
+     true
+    ],
+    [
+     "1943-08",
+     "Saipan",
+     145.75,
+     15.2,
+     "Sent to Saipan to train and wait",
+     false
+    ],
+    [
+     "1944-01",
+     "Saipan",
+     145.75,
+     15.2,
+     "First company detached to become the Sasebo 101st SNLF, a submarine commando unit that went to Truk and Rabaul and did not make a landing",
+     false
+    ],
+    [
+     "1944-06-15",
+     "Saipan",
+     145.75,
+     15.2,
+     "About 800 men on Saipan when the Americans land",
+     false
+    ],
+    [
+     "1944-06-16",
+     "Saipan",
+     145.75,
+     15.2,
+     "Joins the Army's first-night counterattack and is almost destroyed by morning; Karashima is killed",
+     false
+    ]
+   ],
+   "end": "1944-06",
+   "fate": "destroyed",
+   "summary": "The Yokosuka 1st SNLF was raised at Tateyama on 20 September 1941 as the navy's first parachute unit, under Commander Horiuchi Toyoaki, after the 1001 experiment of 1940-41. [[ja:日本海軍空挺部隊]] On 11 January 1942 it dropped on Langoan airfield at Menado, the first Japanese airborne landing, and with the Sasebo Combined SNLF took the town. [[ja:日本海軍空挺部隊]][[en:Battle of Manado]][[bk:ness-1:397]] It absorbed the Yokosuka 3rd in March 1943 and was planned for an Attu relief drop that was cancelled. [[ja:日本海軍空挺部隊]] It went to Saipan in August 1943, gave up a company in January 1944 for the Sasebo 101st SNLF, and fought as ordinary infantry on Saipan, where it was almost destroyed in the first night's counterattack. [[ja:日本海軍空挺部隊]][[ja:サイパンの戦い]]",
+   "strength": "849 men authorised in 1941, 750 of them parachutists [[ja:日本海軍空挺部隊]] (Ness gives 844 [[bk:ness-1:397]]); about 1,500 after absorbing the 3rd SNLF [[ja:日本海軍空挺部隊]] (Ness gives 1,326 [[bk:ness-1:398]]); about 800 on Saipan [[ja:サイパンの戦い]]",
+   "commanders": [
+    [
+     "1941-09-20",
+     "Commander Horiuchi Toyoaki (堀内豊秋)",
+     "commanded at Menado"
+    ],
+    [
+     "1943-03",
+     "Commander Karashima Tatsuo (唐島辰男)",
+     "killed on Saipan, June 1944"
+    ]
+   ],
+   "events": [],
+   "note": "Navy paratroops: Menado, then Saipan.",
+   "src": [
+    "ja:日本海軍空挺部隊",
+    "en:Battle of Manado",
+    "bk:ness-1:397",
+    "bk:ness-1:398",
+    "ja:蘭印作戦",
+    "ja:サイパンの戦い",
+    "ja:海軍陸戦隊",
+    "bk:morton-strategy:167"
+   ],
+   "uncertain": [
+    "Size of the Menado drop: 334 in the first drop group and 173 in the second, 507 in all, in the English page; 408 men in two waves in the Japanese paratroop page; 334 in Ness. [[en:Battle of Manado]];[[ja:日本海軍空挺部隊]];[[bk:ness-1:397]]",
+    "When the 3rd SNLF was absorbed: March 1943 in the paratroop page, April 1943 in Ness. [[ja:日本海軍空挺部隊]];[[bk:ness-1:398]]",
+    "Arrival on Saipan: August 1943 in the paratroop page, September 1943 in Ness. [[ja:日本海軍空挺部隊]];[[bk:ness-1:398]]",
+    "January 1944 detachment: the paratroop page says one company became the Sasebo 101st SNLF, which went to Truk and Rabaul; Ness says two companies went to Rabaul. [[ja:日本海軍空挺部隊]];[[bk:ness-1:398]]",
+    "The paratroop page has the unit almost wiped out by the morning after the Americans' first night on Saipan, so the end is set to June 1944; the Saipan battle itself ran to July. [[ja:日本海軍空挺部隊]];[[ja:サイパンの戦い]]",
+    "The Formosa row is a placeholder: the station is not given. The 1943 rows in Japan are placeholders too. [[ja:日本海軍空挺部隊]]",
+    "Menado: about 330 naval paratroopers in Morton, with the second force that took Menado on 11 January 1942; 334 in Ness, 408 and 507 in the other sources above. [[bk:morton-strategy:167]]"
+   ],
+   "kind": "navy",
+   "into": "",
+   "approx": false
+  },
+  {
+   "id": "n-yoko2",
+   "name": "Yokosuka 2nd SNLF",
+   "ja": "横須賀鎮守府第2特別陸戦隊",
+   "sh": "Y2",
+   "nk": "snlf",
+   "army": "1st Southern Expeditionary Fleet",
+   "rows": [
+    [
+     "1939-11-15",
+     "Amoy",
+     118.08,
+     24.45,
+     "Merged with the 1st Defense Unit into the Amoy Area Special Base Force",
+     false
+    ],
+    [
+     "1941-12-16",
+     "Miri",
+     113.98,
+     4.4,
+     "An element of 746 men lands at Miri with the Kawaguchi Detachment, which left Cam Ranh Bay on 12 December",
+     false
+    ],
+    [
+     "1941-12-25",
+     "Kuching",
+     110.34,
+     1.55,
+     "Kuching airfield is taken",
+     false
+    ]
+   ],
+   "end": "1941-12",
+   "fate": "withdrawn",
+   "summary": "The Yokosuka 2nd SNLF was a conventional landing force with an authorised 927 men. [[bk:ness-1:397]] It was merged into the Amoy base force in 1939. [[ja:支那方面艦隊]] In the Malay Force's attack it sent an element of 746 men with the Kawaguchi Detachment to Miri on 16 December 1941, and Ness says it took Miri and Kuching. [[bk:rottman-conquest:76]][[bk:rottman-conquest:73]][[bk:ness-1:398]][[en:Battle of Borneo (1941–1942)]]",
+   "strength": "Authorised 927 men [[bk:ness-1:397]]; an element of 746 in Borneo [[bk:rottman-conquest:76]]",
+   "events": [
+    "nborneo"
+   ],
+   "with": [
+    "x-kawaguchi"
+   ],
+   "note": "Miri and Kuching landings, December 1941.",
+   "src": [
+    "bk:rottman-conquest:73",
+    "bk:rottman-conquest:76",
+    "bk:ness-1:397",
+    "bk:ness-1:398",
+    "ja:支那方面艦隊",
+    "ja:蘭印作戦",
+    "en:Battle of Borneo (1941–1942)",
+    "bk:morton-strategy:138"
+   ],
+   "uncertain": [
+    "Later history is not in the cached pages, so the end date is the last landing. [[bk:ness-1:398]]",
+    "The Japanese page puts the Yokosuka 2nd in the Malay Force; the English page's photograph shows paratroopers of the same name on a transport bound for Borneo. [[ja:蘭印作戦]][[en:Battle of Borneo (1941–1942)]]",
+    "Morton says the force that made the first landings in British Borneo, three battalions of infantry and special naval troops from Indochina, embarked on 13 December and landed three days later, which fits the 16 December Miri row. [[bk:morton-strategy:138]]"
+   ],
+   "kind": "navy",
+   "into": ""
+  },
+  {
+   "id": "n-yoko3",
+   "name": "Yokosuka 3rd SNLF (parachute)",
+   "ja": "横須賀鎮守府第3特別陸戦隊",
+   "sh": "Y3",
+   "nk": "snlf",
+   "army": "3rd Fleet",
+   "rows": [
+    [
+     "1941-11-20",
+     "Tateyama",
+     139.83,
+     34.99,
+     "Formed by splitting the Yokosuka 1st in half; Lieutenant Commander Fukumi Koichi commands; 849 men authorised, 750 of them parachutists",
+     false
+    ],
+    [
+     "1941-12-03",
+     "Formosa",
+     120.9,
+     23.7,
+     "Moves to Formosa with the Yokosuka 1st; the station there is not given",
+     true
+    ],
+    [
+     "1942-02-20",
+     "Koepang, Timor",
+     123.6,
+     -10.17,
+     "Paratroopers drop on a ranch near Koepang, about 700 men in two waves on 20 and 21 February, and meet Australian troops with armoured vehicles; 35 killed",
+     false
+    ],
+    [
+     "~1942-03",
+     "Ambon",
+     128.18,
+     -3.7,
+     "Mops up around Ambon after Timor, then waits there for the next operation",
+     true
+    ],
+    [
+     "1942-08-31",
+     "Mili",
+     171.92,
+     6.13,
+     "About 500 men arrive on the transport Daini Toa Maru, diverted from the Rabaul move by the Makin raid, and take over the garrison on 2 September; the third company stays at Truk",
+     false
+    ],
+    [
+     "1942-11-07",
+     "Yokosuka",
+     139.67,
+     35.28,
+     "Relieved by the 62nd Guard Unit's Mili detachment, which arrived on 3 November; returns to Yokosuka",
+     false
+    ]
+   ],
+   "end": "1943-03",
+   "fate": "merged",
+   "into": "n-yoko1",
+   "summary": "The Yokosuka 3rd SNLF was the navy's second parachute unit, formed on 20 November 1941 by halving the Yokosuka 1st. [[ja:日本海軍空挺部隊]] On 20-21 February 1942 it dropped near Koepang on Timor, met Australian troops with armoured vehicles on the way to the airfield and found the army already there. [[ja:日本海軍空挺部隊]][[ja:蘭印作戦]][[en:Battle of Timor]][[bk:ness-1:398]] After mopping up around Ambon it was ordered to Rabaul in August 1942, but the Makin raid sent it to Truk and then to Mili, where it held the atoll from 2 September until relieved in November. [[ja:日本海軍空挺部隊]][[ja:ミリ環礁]] It was merged into the Yokosuka 1st in March 1943. [[ja:日本海軍空挺部隊]]",
+   "strength": "849 men authorised, 750 of them parachutists [[ja:日本海軍空挺部隊]] (Ness gives 844 [[bk:ness-1:397]]); about 700 dropped at Koepang [[ja:日本海軍空挺部隊]]; about 500 at Mili [[ja:ミリ環礁]]",
+   "events": [
+    "ambon"
+   ],
+   "with": [
+    "d38",
+    "x-ito"
+   ],
+   "note": "Timor drop, 1942.",
+   "src": [
+    "ja:日本海軍空挺部隊",
+    "ja:ミリ環礁",
+    "ja:蘭印作戦",
+    "en:Battle of Timor",
+    "bk:ness-1:397",
+    "bk:ness-1:398"
+   ],
+   "uncertain": [
+    "Size of the Koepang drop: about 700 men in two waves in the paratroop page, about 300 in the first drop in the Timor account and Ness. [[ja:日本海軍空挺部隊]];[[ja:蘭印作戦]];[[en:Battle of Timor]];[[bk:ness-1:398]]",
+    "Merger date: March 1943 in the paratroop page, April 1943 in Ness. [[ja:日本海軍空挺部隊]];[[bk:ness-1:398]]",
+    "Fukumi's rank: lieutenant commander in the paratroop page, commander in the Mili page. [[ja:日本海軍空挺部隊]];[[ja:ミリ環礁]]",
+    "The Formosa row and the Ambon row are placeholders: the paratroop page gives no station on Formosa and no date for the Ambon mopping-up. [[ja:日本海軍空挺部隊]]"
+   ],
+   "kind": "navy",
+   "commanders": [
+    [
+     "1941-11-20",
+     "Lieutenant Commander Fukumi Koichi (福見幸一)",
+     "commanded at Koepang and Mili"
+    ]
+   ],
+   "approx": false
+  }
+ ]
+}

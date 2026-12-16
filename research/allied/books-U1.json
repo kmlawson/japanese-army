@@ -1,0 +1,28 @@
+{
+ "agent": "U1",
+ "units": [
+  {"id":"us-4thmarines","name":"4th Marines (Reinforced)","nation":"US","branch":"usmc","level":"regiment",
+   "rows":[{"from":"1941-12-26","to":"1942-05-06","place":"Corregidor","ll":[120.58,14.38],"q":"sure","r":0,"vs":["d4"],
+    "note":"Moved to Corregidor on 26-28 December 1941; the only infantry unit on the island and solely responsible for beach defence from 29 December. Faced the landing of the 4th Division's 61st Infantry on 5-6 May 1942.","src":["bk:rottman-usmc:269","bk:rottman-usmc:270"]}]},
+  {"id":"us-164inf","name":"164th Infantry Regiment (Americal Division)","nation":"US","branch":"army","level":"regiment",
+   "rows":[{"from":"1942-10-13","to":"1942-10-23","place":"Guadalcanal","ll":[160.0,-9.43],"q":"sure","r":0,"vs":[],
+    "note":"First Army unit to reach Guadalcanal, arriving on 13 October 1942 ahead of its parent division.","src":["bk:rottman-usmc:279"]},
+   {"from":"1942-10-24","to":"1942-10-26","place":"Henderson Field, Guadalcanal","ll":[160.05,-9.43],"q":"sure","r":0,"vs":["d2"],
+    "note":"With the Marines held the Henderson Field perimeter against the 2nd Division's night assaults; Maruyama called off the attack on 26 October.","src":["bk:morton-strategy:345"]}]},
+  {"id":"us-americal","name":"Americal Division","nation":"US","branch":"army","level":"division",
+   "rows":[{"from":"1942-11","to":"","place":"Guadalcanal","ll":[160.0,-9.43],"q":"approx","r":0,"vs":[],
+    "note":"Arrived the month after the 164th Infantry; division headquarters landed on 8 December 1942 and its commander became Commanding General, Guadalcanal, on 9 December. The command was redesignated XIV Corps on 2 January 1943.","src":["bk:rottman-usmc:279"]}]},
+  {"id":"us-xivcorps","name":"XIV Corps","nation":"US","branch":"army","level":"corps",
+   "rows":[{"from":"1943-01-02","to":"","place":"Guadalcanal","ll":[160.0,-9.43],"q":"sure","r":0,"vs":[],
+    "note":"Redesignated from Commanding General, Guadalcanal (built on the Americal Division staff); about 32,000 Army troops were on the island at that time.","src":["bk:rottman-usmc:279"]}]},
+  {"id":"us-1marraiderregt","name":"1st Marine Raider Regiment (2d and 3d Raider Battalions; Northern Landing Group)","nation":"US","branch":"usmc","level":"regiment",
+   "rows":[{"from":"1943-07-05","to":"1943-08-28","place":"Dragons Peninsula, New Georgia","ll":[157.45,-8.15],"q":"approx","r":0,"vs":["d6"],
+    "note":"Joint Marine and Army landing group put ashore unopposed at Rice Anchorage at 0200 on 5 July 1943, moved to Enogai Inlet and seized the Dragons Peninsula. Japanese defenders were reinforced in July by 2nd Battalion, 13th Infantry and 2nd Battalion, 45th Infantry of the 6th Division; 150-350 Japanese dead. Latitude and longitude are approximate.","src":["bk:rottman-usmc:286","bk:rottman-usmc:287"]}]},
+  {"id":"us-3mardiv","name":"3rd Marine Division","nation":"US","branch":"usmc","level":"division",
+   "rows":[{"from":"1943-11-01","to":"","place":"Cape Torokina, Bougainville","ll":[155.03,-6.22],"q":"sure","r":0,"vs":["d6"],
+    "note":"Landed at Cape Torokina on L-Day, 1 November 1943, against about 270 men of the 6th Division's 23rd Infantry; the 23rd Infantry (less its 2nd Battalion) counter-attacked on 8-9 November. End of the division's stay not read from the garbled table.","src":["bk:rottman-usmc:298","bk:rottman-usmc:299"]}]},
+  {"id":"us-37infdiv","name":"37th Infantry Division (148th and 145th Infantry elements)","nation":"US","branch":"army","level":"division",
+   "rows":[{"from":"1943-11-08","to":"1944-12","place":"Bougainville","ll":[155.1,-6.25],"q":"approx","r":0,"vs":["d6"],
+    "note":"Units of the division arrived on 8 November 1943: the 148th Infantry attached first to the 3rd Marine Division and the 1st Battalion, 145th Infantry as reserve for the 3rd Marines; they remained on Bougainville until December 1944. Only these units are stated, not the whole division.","src":["bk:rottman-usmc:299"]}]}
+ ]
+}

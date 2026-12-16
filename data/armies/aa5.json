@@ -1,0 +1,101 @@
+{
+ "id": "aa5",
+ "name": "5th Area Army",
+ "ja": "第5方面軍",
+ "callsign": "達 Tatsu",
+ "level": "area",
+ "theatre": "NOR",
+ "hq": "Sapporo",
+ "periods": [
+  {
+   "from": "1944-03-16",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1944-03-16",
+   "army": "ihq"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Higuchi Kiichiro",
+   "ja": "樋口季一郎",
+   "from": "1944-03-10"
+  }
+ ],
+ "tag": "Held Hokkaido, Karafuto and the Kurils; fought on after 15 August",
+ "summary": "The 5th Area Army was formed in March 1944 from the Northern Army at Sapporo. Its predecessor had lost the whole garrison of Attu in May 1943 and brought the men on Kiska away unseen in July. It fortified the Kurils against an American attack from the Aleutians, and from early 1945 moved part of that force back to Hokkaido. In August 1945 the attack came from the USSR. Its troops fought in southern Karafuto and on Shumshu for a week after the emperor's broadcast.",
+ "story": [
+  {
+   "date": "1943-02",
+   "title": "Northern Army given a field role",
+   "text": "IGHQ reorganised the Northern Army at Sapporo into an army with an operational mission after the Guadalcanal withdrawal. Higuchi, who had led the Northern District Army from August 1942, took it over in February 1943 [[bk:hayashi-kogun:186; bk:hayashi-kogun:224]]."
+  },
+  {
+   "date": "1944-03-16",
+   "title": "Northern Army converted",
+   "text": "Higuchi stayed in command. The 27th Army was formed under him for the Kurils. Kogun gives the 27th Army, under Terakura Shozo, a core of the 42nd and 91st Divisions [[bk:hayashi-kogun:113]]."
+  },
+  {
+   "date": "1945-02",
+   "title": "Kurils thinned out",
+   "text": "The 27th Army was abolished and its units came directly under the area army. Troops were drawn back to defend Hokkaido. Kogun confirms that the 27th Army headquarters was deactivated when the 11th Area Army was organised, and that Higuchi also became commander of the Northern Army District [[bk:hayashi-kogun:163; bk:hayashi-kogun:224]]."
+  },
+  {
+   "date": "1945-08-09",
+   "title": "Told to prepare against the USSR",
+   "text": "As the Soviet attack began, IGHQ directed Higuchi to prepare operations against the Russians. In Kogun's homeland order of battle the area army stays under IGHQ itself and not under the First General Army [[bk:hayashi-kogun:156; bk:hayashi-kogun:174]]."
+  },
+  {
+   "date": "1945-08-11",
+   "title": "Karafuto",
+   "text": "Soviet troops crossed the 50th parallel and fought the 125th Regiment of the 88th Division. They landed at Maoka on 20 August, and many civilians were killed there and on refugee ships; a ceasefire was reached on the 22nd."
+  },
+  {
+   "date": "1945-08-18",
+   "title": "Shumshu",
+   "text": "Soviet forces from Kamchatka landed on the northernmost island and were attacked on the beaches by the 91st Division with tanks. Fighting ended on 21 August and the garrison was disarmed on the 23rd."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1945-08",
+   "title": "At the Soviet attack",
+   "items": [
+    "7th Division (Obihiro)",
+    "42nd Division (Wakkanai)",
+    "88th Division (Toyohara)",
+    "89th Division (Etorofu)",
+    "91st Division (Paramushiro)",
+    "101st and 129th Independent Mixed Brigades",
+    "1st Air Division",
+    "Soya and Tsugaru fortresses"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第5方面軍 (日本軍)",
+  "ja:第27軍 (日本軍)",
+  "ja:第88師団 (日本軍)",
+  "en:Soviet invasion of South Sakhalin",
+  "en:Soviet invasion of the Kuril Islands",
+  "en:Battle of Attu",
+  "bk:hayashi-kogun:113",
+  "bk:hayashi-kogun:156",
+  "bk:hayashi-kogun:163",
+  "bk:hayashi-kogun:174",
+  "bk:hayashi-kogun:186",
+  "bk:hayashi-kogun:188",
+  "bk:hayashi-kogun:224"
+ ],
+ "uncertain": [
+  "The 47th Division page dates the renaming from Northern Army 18 February 1944; the battle order is dated 16 March.",
+  "What orders Sapporo sent to the 88th Division between 16 and 22 August is disputed.",
+  "The loss of civilians on refugee ships is stated from general knowledge.",
+  "Formation date: Kogun's text prints 16 March 1945 for the conversion of the Northern Army [[bk:hayashi-kogun:113]], which is clearly a slip for 1944, while its war diary lists the order among the entries for February 1944 [[bk:hayashi-kogun:188]] and Higuchi's digest says March 1944 [[bk:hayashi-kogun:224]]. 16 March 1944 kept.",
+  "Kogun places the 42nd Division on Shinshiru (Shimushu region, Kurils) and lists the 88th, 91st, 89th and 7th Divisions as here, with the 1st Air Division [[bk:hayashi-kogun:163]]; the August snapshot has the 42nd at Wakkanai. Kogun does not name the 101st and 129th Independent Mixed Brigades. Contradictory evidence on the 42nd."
+ ]
+}

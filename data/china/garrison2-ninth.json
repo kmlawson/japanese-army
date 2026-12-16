@@ -1,0 +1,899 @@
+{
+ "group": "Garrison 2, ninth",
+ "units": [
+  {
+   "id": "c-ag27",
+   "name": "27th Army Group",
+   "zh": "第二十七集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-01-16",
+     "to": "1944-05-26",
+     "place": "Pingjiang and the Xinqiang River line, north-east Hunan",
+     "ll": [
+      113.55,
+      28.85
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Back on the line it held before the third Changsha battle (Yang Sen at Pingjiang directing the 20th and 58th Armies in December 1941); in May 1944 its 20th Army still held the Huangyashi-Yanglin-Xinqiang-Lujiao line. The middle years are inferred from the two ends.",
+     "src": [
+      "bk:hsu-chang:366",
+      "bk:hsu-chang:424",
+      "bk:guo-zhengmian:p1263"
+     ]
+    }
+   ],
+   "note": "Yang Sen's army group, which held the Xinqiang River front north-east of Changsha with the 20th and 58th Armies; in 1944 it is still listed under the 9th War Area.",
+   "src": [
+    "bk:hsu-chang:366",
+    "bk:hsu-chang:424",
+    "bk:hsu-chang:423",
+    "bk:guo-zhengmian:p1263"
+   ]
+  },
+  {
+   "id": "c-a20a",
+   "name": "20th Army",
+   "zh": "第二十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag27",
+   "rows": [
+    {
+     "from": "1942-01-16",
+     "to": "1944-05-19",
+     "place": "Xinqiang River line, Yanglin to Lujiao, north-east Hunan",
+     "ll": [
+      113.3,
+      28.9
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Reached the Xinqiang River again in the pursuit of 15 January 1942 and then resumed the forward line it had held in December 1941; Hsu has it north of the Miluo River when the 1944 attack began.",
+     "src": [
+      "bk:hsu-chang:365",
+      "bk:hsu-chang:374",
+      "bk:hsu-chang:424",
+      "bk:guo-zhengmian:p1263"
+     ]
+    },
+    {
+     "from": "1944-05-20",
+     "to": "1944-05-26",
+     "place": "Huangyashi, Yanglin, Xinqiang, Baxiandu and Lujiao line, north-east Hunan",
+     "ll": [
+      113.3,
+      28.9
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Held the 27th Army Group's front line with the 4th Guerrilla Column, part of the 13th Division and the New 20th Division; the 133rd Division was held back near Changlejie. Guo gives the deployment on the eve of the May 1944 Changsha-Hengyang battle without a day; the window is the last week before the Japanese attack of 26 May.",
+     "src": [
+      "bk:guo-zhengmian:p1263"
+     ]
+    }
+   ],
+   "note": "Yang Hanyu's army, the front-line force of the 27th Army Group on the Xinqiang River.",
+   "src": [
+    "bk:hsu-chang:365",
+    "bk:hsu-chang:424",
+    "bk:guo-zhengmian:p1263"
+   ]
+  },
+  {
+   "id": "c-dn20",
+   "name": "New 20th Division",
+   "zh": "新編第二十師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a20a",
+   "rows": [
+    {
+     "from": "1944-05-20",
+     "to": "1944-05-26",
+     "place": "Xinqiang River line, north-east Hunan",
+     "ll": [
+      113.3,
+      28.9
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Listed with the 20th Army's forward line on the eve of the May 1944 battle. Guo gives the deployment on the eve of the May 1944 Changsha-Hengyang battle without a day; the window is the last week before the Japanese attack of 26 May.",
+     "src": [
+      "bk:guo-zhengmian:p1263"
+     ]
+    }
+   ],
+   "note": "A division of the 20th Army.",
+   "src": [
+    "bk:guo-zhengmian:p1263"
+   ]
+  },
+  {
+   "id": "c-d133",
+   "name": "133rd Division",
+   "zh": "第一三三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a20a",
+   "rows": [
+    {
+     "from": "1944-05-20",
+     "to": "1944-05-26",
+     "place": "Changlejie area, north-east Hunan",
+     "ll": [
+      113.4,
+      28.75
+     ],
+     "q": "approx",
+     "r": 20,
+     "note": "Held in reserve near Changlejie behind the 20th Army's line. Guo gives the deployment on the eve of the May 1944 Changsha-Hengyang battle without a day; the window is the last week before the Japanese attack of 26 May.",
+     "src": [
+      "bk:guo-zhengmian:p1263"
+     ]
+    }
+   ],
+   "note": "A division of the 20th Army.",
+   "src": [
+    "bk:guo-zhengmian:p1263"
+   ]
+  },
+  {
+   "id": "c-a58",
+   "name": "58th Army",
+   "zh": "第五十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag27",
+   "rows": [
+    {
+     "from": "1942-01-16",
+     "to": "1942-05-15",
+     "place": "Huang'anshi and Liling-Zhuzhou area, Hunan",
+     "ll": [
+      113.6,
+      28.4
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "After the pursuit to the Xinqiang River it went back to rest and refit; Hsu has it held back at Huang'anshi before the third Changsha battle, while the Chinese Wikipedia page puts its refit at Liling, Xiangtan and Zhuzhou. Neither source dates the stay closely.",
+     "src": [
+      "bk:hsu-chang:366",
+      "bk:hsu-chang:374",
+      "zh:国民革命军第五十八军"
+     ]
+    },
+    {
+     "from": "1942-06-07",
+     "to": "1942-07-13",
+     "place": "Chongren and Xiucaifu, east of the Gan River, Jiangxi",
+     "ll": [
+      116.0,
+      27.75
+     ],
+     "q": "approx",
+     "r": 35,
+     "note": "Ordered to the Fu River front to flank the Japanese push on Linchuan; its main force massed at Panqiao and Xiucaifu, was pushed back across the Fu, and ended at Sanjiangkou and Dagangkou.",
+     "src": [
+      "bk:hsu-chang:385",
+      "bk:hsu-chang:387",
+      "bk:hsu-chang:388"
+     ]
+    },
+    {
+     "from": "1943-12-14",
+     "to": "1944-05-19",
+     "place": "Fenyi-Yichun area, western Jiangxi, or the Jinggang Mountains",
+     "ll": [
+      114.4,
+      27.7
+     ],
+     "q": "disputed",
+     "r": 80,
+     "note": "Chinese Wikipedia says it moved to the Jinggang Mountains (Ninggang) in November 1943, fought at Changde, and left Fenyi and Yichun for Hunan in May 1944; Guo puts the New 10th Division at Zhangshu and Qingjiang and the New 11th at Fenyi before the May 1944 attack.",
+     "src": [
+      "zh:国民革命军第五十八军",
+      "bk:guo-zhengmian:p1262"
+     ]
+    },
+    {
+     "from": "1944-05-20",
+     "to": "1944-05-26",
+     "place": "Zhangshu, Qingjiang and Fenyi, Jiangxi",
+     "ll": [
+      115.0,
+      27.95
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "New 10th Division at Zhangshu and Qingjiang and the New 11th at Fenyi, detached from Sun Du's group and about to move to Hunan. Guo gives the deployment on the eve of the May 1944 Changsha-Hengyang battle without a day; the window is the last week before the Japanese attack of 26 May.",
+     "src": [
+      "bk:guo-zhengmian:p1262",
+      "bk:guo-zhengmian:p1263"
+     ]
+    }
+   ],
+   "note": "Yunnan army (New 10th and New 11th Divisions) under Sun Du, later Lu Daoyuan; moved between Hunan and Jiangxi.",
+   "src": [
+    "bk:hsu-chang:366",
+    "bk:hsu-chang:387",
+    "bk:hsu-chang:388",
+    "zh:国民革命军第五十八军",
+    "bk:guo-zhengmian:p1262"
+   ]
+  },
+  {
+   "id": "c-a37",
+   "name": "37th Army",
+   "zh": "第三十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-01-16",
+     "to": "1944-05-19",
+     "place": "Miluo River south bank, Changlejie and Wengjiang, north-east Hunan",
+     "ll": [
+      113.4,
+      28.75
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Resumed the strong points at Changlejie, Wugongshi and Xinshi that it held before January 1942; Hsu puts it on the south bank of the Miluo in May 1944. Middle years inferred.",
+     "src": [
+      "bk:hsu-chang:366",
+      "bk:hsu-chang:374",
+      "bk:hsu-chang:424"
+     ]
+    },
+    {
+     "from": "1944-05-20",
+     "to": "1944-05-26",
+     "place": "Miluo River and Wengjiangpu, north-east Hunan",
+     "ll": [
+      113.4,
+      28.7
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "A detachment on the Miluo River with the main force massed at Wengjiangpu and Wukou. Guo gives the deployment on the eve of the May 1944 Changsha-Hengyang battle without a day; the window is the last week before the Japanese attack of 26 May.",
+     "src": [
+      "bk:guo-zhengmian:p1263"
+     ]
+    }
+   ],
+   "note": "Hunan-Jiangxi army directly under the 9th War Area, holding the Miluo River line.",
+   "src": [
+    "bk:hsu-chang:366",
+    "bk:hsu-chang:424",
+    "bk:guo-zhengmian:p1263"
+   ]
+  },
+  {
+   "id": "c-a99",
+   "name": "99th Army",
+   "zh": "第九十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-01-16",
+     "to": "1943-05-04",
+     "place": "Xiangyin to Yuanjiang lake shore, Yiyang, Hunan",
+     "ll": [
+      112.7,
+      28.7
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Back on the river and lake garrison it held before the third Changsha battle; Chinese Wikipedia has it stationed at Yiyang from May 1942.",
+     "src": [
+      "bk:hsu-chang:366",
+      "zh:国民革命军第九十九军"
+     ]
+    },
+    {
+     "from": "1943-06-12",
+     "to": "1943-10-31",
+     "place": "Xiangyin to Yuanjiang lake shore, Yiyang, Hunan",
+     "ll": [
+      112.7,
+      28.7
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Back from the west Hubei fighting to the 9th War Area's lake defence; the 92nd Division was the force that gave way on the north shore on 3 November.",
+     "src": [
+      "bk:guo-zhengmian:p1162",
+      "zh:国民革命军第九十九军"
+     ]
+    },
+    {
+     "from": "1943-12-14",
+     "to": "1944-05-19",
+     "place": "Xiangyin to Yuanjiang lake shore, Yiyang, Hunan",
+     "ll": [
+      112.7,
+      28.7
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Return to the lake line after Changde is inferred from the 1944 deployment.",
+     "src": [
+      "bk:guo-zhengmian:p1263"
+     ]
+    },
+    {
+     "from": "1944-05-20",
+     "to": "1944-05-26",
+     "place": "Yingtian, Xiangyin, Lulintan, Yuanjiang and Hanshou line, Hunan",
+     "ll": [
+      112.7,
+      28.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "The 99th and 92nd Divisions held the lake and river line. Guo gives the deployment on the eve of the May 1944 Changsha-Hengyang battle without a day; the window is the last week before the Japanese attack of 26 May.",
+     "src": [
+      "bk:guo-zhengmian:p1263",
+      "bk:hsu-chang:424"
+     ]
+    }
+   ],
+   "note": "Guizhou army (99th and 92nd Divisions) that guarded the Dongting Lake shore and the Xiang River mouth for the 9th War Area.",
+   "src": [
+    "bk:hsu-chang:366",
+    "bk:hsu-chang:424",
+    "bk:guo-zhengmian:p1263",
+    "bk:guo-zhengmian:p1162",
+    "zh:国民革命军第九十九军"
+   ]
+  },
+  {
+   "id": "c-d99",
+   "name": "99th Division",
+   "zh": "第九十九師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a99",
+   "rows": [
+    {
+     "from": "1944-05-20",
+     "to": "1944-05-26",
+     "place": "Yingtian to Xiangyin, Dongting Lake shore, Hunan",
+     "ll": [
+      112.8,
+      28.75
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "One of the two divisions on the 99th Army's lake and river line. Guo gives the deployment on the eve of the May 1944 Changsha-Hengyang battle without a day; the window is the last week before the Japanese attack of 26 May.",
+     "src": [
+      "bk:guo-zhengmian:p1263"
+     ]
+    }
+   ],
+   "note": "A division of the 99th Army.",
+   "src": [
+    "bk:guo-zhengmian:p1263"
+   ]
+  },
+  {
+   "id": "c-d92",
+   "name": "92nd Division",
+   "zh": "第九十二師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a99",
+   "rows": [
+    {
+     "from": "1944-05-20",
+     "to": "1944-05-26",
+     "place": "Lulintan to Yuanjiang and Hanshou, Dongting Lake, Hunan",
+     "ll": [
+      112.5,
+      28.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "One of the two divisions on the 99th Army's lake and river line. Guo gives the deployment on the eve of the May 1944 Changsha-Hengyang battle without a day; the window is the last week before the Japanese attack of 26 May.",
+     "src": [
+      "bk:guo-zhengmian:p1263"
+     ]
+    }
+   ],
+   "note": "A division of the 99th Army.",
+   "src": [
+    "bk:guo-zhengmian:p1263"
+   ]
+  },
+  {
+   "id": "c-ag30",
+   "name": "30th Army Group",
+   "zh": "第三十集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-01-16",
+     "to": "1944-05-26",
+     "place": "Wuning, Jiugong Mountains and Tongcheng line, Jiangxi-Hubei-Hunan border",
+     "ll": [
+      114.6,
+      29.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "A counterattack by the 19th and 30th Army Groups on 3-6 January 1942 restored the Wuning line; in May 1944 the line ran Dagang, Wuning, Jiugongshan, Tongcheng to Baodingguan. The middle years are inferred.",
+     "src": [
+      "bk:hsu-chang:366",
+      "bk:hsu-chang:374",
+      "bk:guo-zhengmian:p1262"
+     ]
+    }
+   ],
+   "note": "Wang Lingji's army group holding the Hunan-Hubei-Jiangxi border mountains with the 72nd Army (and the 78th until 1943).",
+   "src": [
+    "bk:hsu-chang:366",
+    "bk:hsu-chang:374",
+    "bk:hsu-chang:424",
+    "bk:guo-zhengmian:p1262"
+   ]
+  },
+  {
+   "id": "c-a72",
+   "name": "72nd Army",
+   "zh": "第七十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag30",
+   "rows": [
+    {
+     "from": "1942-01-16",
+     "to": "1944-05-26",
+     "place": "Wuning to Tongcheng, border mountains of Jiangxi, Hubei and Hunan",
+     "ll": [
+      114.6,
+      29.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Its New 13th and 34th Divisions held Wuning and Jiugongshan before January 1942 and again in May 1944, when Hsu has the army in the mountains south-east of Tongcheng.",
+     "src": [
+      "bk:hsu-chang:366",
+      "bk:hsu-chang:424",
+      "bk:guo-zhengmian:p1262"
+     ]
+    }
+   ],
+   "note": "Han Chuanpu's, later Fu Yi's, army in the border mountains of the 30th Army Group.",
+   "src": [
+    "bk:hsu-chang:366",
+    "bk:hsu-chang:424",
+    "bk:guo-zhengmian:p1262"
+   ]
+  },
+  {
+   "id": "c-d34a",
+   "name": "34th Division (72nd Army)",
+   "zh": "第三十四師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a72",
+   "rows": [
+    {
+     "from": "1942-01-16",
+     "to": "1944-05-26",
+     "place": "Wuning and Jiugongshan, north-west Jiangxi",
+     "ll": [
+      115.0,
+      29.3
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Garrisoned Jiugongshan in December 1941 and is listed on the Dagang-Wuning-Tongcheng line in May 1944; the years between are inferred.",
+     "src": [
+      "bk:hsu-chang:366",
+      "bk:guo-zhengmian:p1262"
+     ]
+    }
+   ],
+   "note": "A division of the 72nd Army, not the Shanxi 34th Division.",
+   "src": [
+    "bk:hsu-chang:366",
+    "bk:guo-zhengmian:p1262"
+   ]
+  },
+  {
+   "id": "c-dn13",
+   "name": "New 13th Division",
+   "zh": "新編第十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a72",
+   "rows": [
+    {
+     "from": "1942-01-16",
+     "to": "1944-05-26",
+     "place": "Wuning, north-west Jiangxi",
+     "ll": [
+      115.1,
+      29.25
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Garrisoned Wuning in December 1941 and sits on the Wuning-Jiugongshan line in May 1944; the years between are inferred.",
+     "src": [
+      "bk:hsu-chang:366",
+      "bk:guo-zhengmian:p1262"
+     ]
+    }
+   ],
+   "note": "A division of the 72nd Army.",
+   "src": [
+    "bk:hsu-chang:366",
+    "bk:guo-zhengmian:p1262"
+   ]
+  },
+  {
+   "id": "c-ag19",
+   "name": "19th Army Group",
+   "zh": "第十九集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-01-16",
+     "to": "1942-05-15",
+     "place": "Liangjiadu to Fengxin and Jing'an line, northern Jiangxi",
+     "ll": [
+      115.45,
+      28.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Its forces and the 30th Army Group's counterattacked on 3-6 January 1942 and restored the original positions; no later movement of the group is given in the sources read here.",
+     "src": [
+      "bk:hsu-chang:366",
+      "bk:hsu-chang:374"
+     ]
+    }
+   ],
+   "note": "Luo Zhuoying's army group on the northern Jiangxi front along the Gan and Xiu rivers.",
+   "src": [
+    "bk:hsu-chang:366",
+    "bk:hsu-chang:374"
+   ]
+  },
+  {
+   "id": "c-n3a",
+   "name": "New 3rd Army",
+   "zh": "新編第三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag19",
+   "rows": [
+    {
+     "from": "1942-01-16",
+     "to": "1942-05-15",
+     "place": "Liangjiadu to Fengxin and Jing'an line, northern Jiangxi",
+     "ll": [
+      115.45,
+      28.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Listed with the 19th Army Group's Gan River line in December 1941, restored after the January 1942 counterattack.",
+     "src": [
+      "bk:hsu-chang:366",
+      "bk:hsu-chang:374"
+     ]
+    },
+    {
+     "from": "1944-05-20",
+     "to": "1944-05-26",
+     "place": "Liangjiadu, Gao'an, Fengxin line, Gan River, northern Jiangxi",
+     "ll": [
+      115.4,
+      28.65
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "The New 12th Division and the 183rd Division held the line under Sun Du's 1st Army Group. Guo gives the deployment on the eve of the May 1944 Changsha-Hengyang battle without a day; the window is the last week before the Japanese attack of 26 May.",
+     "src": [
+      "bk:guo-zhengmian:p1262"
+     ]
+    }
+   ],
+   "note": "Yunnan army on the Gan River line in northern Jiangxi.",
+   "src": [
+    "bk:hsu-chang:366",
+    "bk:guo-zhengmian:p1262"
+   ]
+  },
+  {
+   "id": "c-ag1",
+   "name": "1st Army Group",
+   "zh": "第一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-05-20",
+     "to": "1944-05-26",
+     "place": "Liangjiadu to Gao'an, Fengxin and Dongbao line, northern Jiangxi",
+     "ll": [
+      115.4,
+      28.65
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Held the Gan River and Songhu line with the New 12th Division, the 183rd Division and the 1st Guerrilla Column; the 58th Army's New 10th and 11th Divisions were held at Zhangshu, Qingjiang and Fenyi. Guo gives the deployment on the eve of the May 1944 Changsha-Hengyang battle without a day; the window is the last week before the Japanese attack of 26 May.",
+     "src": [
+      "bk:guo-zhengmian:p1262"
+     ]
+    }
+   ],
+   "note": "Yunnan army group; by 1944 under Sun Du with the 58th and New 3rd Armies.",
+   "src": [
+    "bk:guo-zhengmian:p1262",
+    "zh:国民革命军第五十八军"
+   ]
+  },
+  {
+   "id": "c-a79",
+   "name": "79th Army",
+   "zh": "第七十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-06-04",
+     "to": "1942-07-13",
+     "place": "Linchuan, Chongren and Yihuang, eastern Jiangxi",
+     "ll": [
+      116.1,
+      27.8
+     ],
+     "q": "approx",
+     "r": 45,
+     "note": "Ordered to push to Linchuan by 4 June; retook Yihuang with the 90th Division on 4 July and reached Dongjialing and Shangtundu south of Linchuan by 13 July.",
+     "src": [
+      "bk:hsu-chang:385",
+      "bk:hsu-chang:387",
+      "bk:hsu-chang:388"
+     ]
+    }
+   ],
+   "note": "Hunan army that served the 9th War Area, and in 1942 reinforced the Jiangxi front.",
+   "src": [
+    "bk:hsu-chang:385",
+    "bk:hsu-chang:387",
+    "bk:hsu-chang:388"
+   ]
+  },
+  {
+   "id": "c-a4",
+   "name": "4th Army",
+   "zh": "第四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-05-21",
+     "to": "1942-07-13",
+     "place": "Yihuang and Linchuan, eastern Jiangxi",
+     "ll": [
+      116.2,
+      27.7
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Moved from Hunan for operations in eastern Jiangxi; fought near Linchuan on 23-28 June, then massed in the hills south of Yihuang. The Japanese estimate puts its 59th, 90th and 102nd Divisions east of the Yihuang River in mid-June.",
+     "src": [
+      "bk:hsu-chang:385",
+      "bk:hsu-chang:387",
+      "bk:hsu-chang:388",
+      "bk:senshi-055:280-281"
+     ]
+    },
+    {
+     "from": "1944-05-20",
+     "to": "1944-05-26",
+     "place": "Changsha, Hunan",
+     "ll": [
+      113.0,
+      28.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Concentrated at Changsha and charged with its garrison. Guo gives the deployment on the eve of the May 1944 Changsha-Hengyang battle without a day; the window is the last week before the Japanese attack of 26 May.",
+     "src": [
+      "bk:guo-zhengmian:p1263"
+     ]
+    }
+   ],
+   "note": "Army of the 9th War Area; sent to eastern Jiangxi in 1942, and the Changsha garrison in 1944.",
+   "src": [
+    "bk:hsu-chang:385",
+    "bk:hsu-chang:387",
+    "bk:hsu-chang:388",
+    "bk:guo-zhengmian:p1263",
+    "bk:senshi-055:280-281"
+   ]
+  },
+  {
+   "id": "c-a74",
+   "name": "74th Army",
+   "zh": "第七十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-08-15",
+     "to": "1943-05-04",
+     "place": "9th War Area, central Hunan",
+     "ll": [
+      113.0,
+      27.9
+     ],
+     "q": "approx",
+     "r": 120,
+     "note": "Moved back to the 9th War Area direction in mid-August 1942 after the Zhejiang-Jiangxi battle, cited by the Japanese staff as the reason Chinese activity dropped off; its station is not given.",
+     "src": [
+      "bk:senshi-055:198-199"
+     ]
+    }
+   ],
+   "note": "Wang Yaowu's elite army.",
+   "src": [
+    "bk:senshi-055:198-199",
+    "bk:hsu-chang:382"
+   ]
+  },
+  {
+   "id": "c-a100",
+   "name": "100th Army",
+   "zh": "第一百軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-11-02",
+     "to": "1943-11-15",
+     "place": "Liuyang, Hunan",
+     "ll": [
+      113.65,
+      28.15
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Stationed at Liuyang under Shi Zhongzheng and ordered to be ready to move to Yiyang when the Changde battle began.",
+     "src": [
+      "bk:guo-zhengmian:p1161"
+     ]
+    }
+   ],
+   "note": "Army (19th and 63rd Divisions) brought from the Third War Area into the 9th.",
+   "src": [
+    "bk:guo-zhengmian:p1161"
+   ]
+  },
+  {
+   "id": "c-a10",
+   "name": "10th Army",
+   "zh": "第十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-05-20",
+     "to": "1944-05-31",
+     "place": "Hengshan to Hengyang, Hunan",
+     "ll": [
+      112.7,
+      27.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Concentrated between Hengshan and Hengyang; on 29 May ordered to hold Hengyang with one division at Yisuhe. Guo gives the deployment on the eve of the May 1944 Changsha-Hengyang battle without a day; the window is the last week before the Japanese attack of 26 May.",
+     "src": [
+      "bk:guo-zhengmian:p1262",
+      "bk:guo-zhengmian:p1263"
+     ]
+    }
+   ],
+   "note": "Fang Xianjue's army, the Hengyang force.",
+   "src": [
+    "bk:guo-zhengmian:p1262",
+    "bk:guo-zhengmian:p1263"
+   ]
+  },
+  {
+   "id": "c-a2pc",
+   "name": "2nd Provisional Army",
+   "zh": "暫編第二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-05-20",
+     "to": "1944-05-31",
+     "place": "Zhuzhou and Lukou, Hunan",
+     "ll": [
+      113.15,
+      27.85
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Massed at Zhuzhou and Lukou, with a regiment at Liling; ordered not to join the Changsha decisive battle without orders. Guo gives the deployment on the eve of the May 1944 Changsha-Hengyang battle without a day; the window is the last week before the Japanese attack of 26 May.",
+     "src": [
+      "bk:guo-zhengmian:p1262",
+      "bk:guo-zhengmian:p1263"
+     ]
+    }
+   ],
+   "note": "Provisional army under Shen Fazao.",
+   "src": [
+    "bk:guo-zhengmian:p1262",
+    "bk:guo-zhengmian:p1263"
+   ]
+  },
+  {
+   "id": "c-a73",
+   "name": "73rd Army",
+   "zh": "第七十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag24",
+   "rows": [
+    {
+     "from": "1944-02-01",
+     "to": "1944-05-26",
+     "place": "Yuanjiang and Yiyang, west of Dongting Lake, Hunan",
+     "ll": [
+      112.2,
+      28.7
+     ],
+     "q": "disputed",
+     "r": 70,
+     "note": "Hsu puts it at Yuanjiang and Yiyang when the attack began and Chinese Wikipedia has it under Wang Yaowu's 24th Army Group from February 1944; Guo counts it among the armies called in from the 6th War Area on 31 May.",
+     "src": [
+      "bk:hsu-chang:424",
+      "zh:国民革命军第七十三军",
+      "bk:guo-zhengmian:p1262"
+     ]
+    }
+   ],
+   "note": "Hunan army (15th and 77th Divisions).",
+   "src": [
+    "bk:hsu-chang:424",
+    "zh:国民革命军第七十三军",
+    "bk:guo-zhengmian:p1262"
+   ]
+  }
+ ],
+ "open": [
+  "Where the 19th Army Group, the 78th Army and the 26th Army stood between January 1942 and the Changde battle is not stated in the sources read; the 78th Army was dissolved in June 1943 according to Chinese Wikipedia, but that page's account of it fighting in west Hubei does not match the war-area charts.",
+  "Nothing read gives the exact positions of the 9th War Area's armies during 1942-43 between the Zhejiang-Jiangxi operation and the Changde battle; long rows for the Xinqiang, Miluo and Wuning lines are inferred from the December 1941 and May 1944 deployments, which match.",
+  "The Japanese 1942-43 intelligence pages (senshi-055) are too badly scanned to give a clean list of Chinese armies by place, and only the Zhejiang-Jiangxi pages were usable.",
+  "The 73rd Army's war area and army group in 1943-44 differs between Chinese Wikipedia (29th Army Group, then the 24th) and the war-area charts.",
+  "The 58th Army's station in winter 1943-44 differs between Chinese Wikipedia (Jinggang Mountains) and Guo (Fenyi, Zhangshu).",
+  "Where the 74th Army stood between August 1942 and May 1943 is unknown; its row is a wide approximation."
+ ]
+}

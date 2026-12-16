@@ -1,0 +1,1872 @@
+{
+ "group": "Garrison, north",
+ "units": [
+  {
+   "id": "c-a32",
+   "name": "32nd Army",
+   "zh": "第三十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag20",
+   "rows": [
+    {
+     "from": "1938-06-01",
+     "to": "1938-06-07",
+     "place": "Kaifeng to Zhongmou, Yellow River bank east of Zhengzhou, Henan",
+     "ll": [
+      114.2,
+      34.8
+     ],
+     "q": "sure",
+     "r": 25,
+     "note": "On 31 May 1938 war-area headquarters ordered Shang Zhen's 32nd Army, with the 39th Army, to delay the Japanese at Kaifeng and Zhongmou while the main force withdrew west of the Beijing-Hankou railway. A separate river-defence plan of the same day gives the 32nd (less its 139th Division) the Kaifeng-Zhengzhou stretch. The Japanese reached the Zhongmou-Weishi line on 8 June, just before the river was breached. [[bk:hsu-chang:235]] [[bk:guo-zhengmian:p0676]]",
+     "src": [
+      "bk:hsu-chang:235",
+      "bk:guo-zhengmian:p0676"
+     ]
+    }
+   ],
+   "note": "Shang Zhen's own army, left to hold Kaifeng and the river bank east of Zhengzhou while the First War Area pulled west in late May 1938.",
+   "src": [
+    "bk:hsu-chang:235",
+    "bk:guo-zhengmian:p0676"
+   ]
+  },
+  {
+   "id": "c-a39",
+   "name": "39th Army",
+   "zh": "第三十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag20",
+   "rows": [
+    {
+     "from": "1938-06-01",
+     "to": "1938-06-07",
+     "place": "Kaifeng to Zhongmou, Henan",
+     "ll": [
+      114.2,
+      34.8
+     ],
+     "q": "disputed",
+     "r": 30,
+     "note": "The Hsu-Chang history names the 39th and 32nd Armies as the force left at Kaifeng and Zhongmou on 31 May 1938; the Guo-Huang river-defence plan of the same date gives the 37th Army, not the 39th, as the 32nd's partner on the Kaifeng-Zhengzhou bank. Best reading: both were in the sector, but only one is certain. [[bk:hsu-chang:235]] [[bk:guo-zhengmian:p0676]]",
+     "src": [
+      "bk:hsu-chang:235",
+      "bk:guo-zhengmian:p0676"
+     ]
+    }
+   ],
+   "note": "Army of the First War Area (Liu Heding) that appears in the Kaifeng-Zhongmou holding force in May-June 1938.",
+   "src": [
+    "bk:hsu-chang:235",
+    "bk:hsu-chang:233"
+   ]
+  },
+  {
+   "id": "c-a37",
+   "name": "37th Army",
+   "zh": "第三十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag20",
+   "rows": [
+    {
+     "from": "1938-06-01",
+     "to": "1938-06-07",
+     "place": "Yellow River bank, Kaifeng to the Zhengzhou railway bridge, Henan",
+     "ll": [
+      114.0,
+      34.85
+     ],
+     "q": "disputed",
+     "r": 30,
+     "note": "Placed under Shang Zhen on the Kaifeng-Zhengzhou stretch by the Guo-Huang account of the 31 May 1938 plan; the Hsu-Chang history names the 39th Army in that role instead and does not mention the 37th. [[bk:guo-zhengmian:p0676]] [[bk:hsu-chang:235]]",
+     "src": [
+      "bk:guo-zhengmian:p0676",
+      "bk:hsu-chang:235"
+     ]
+    }
+   ],
+   "note": "Army named in the 31 May 1938 plan for the Kaifeng-Zhengzhou river bank, with the 34th, 36th and New 35th Divisions.",
+   "src": [
+    "bk:guo-zhengmian:p0676"
+   ]
+  },
+  {
+   "id": "c-a53",
+   "name": "53rd Army",
+   "zh": "第五十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-06-01",
+     "to": "1938-06-30",
+     "place": "Yellow River bank, Sishui to Gongxian (railway bridge to Jinggou), Henan",
+     "ll": [
+      113.0,
+      34.85
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "Assigned the Sishui-Gongxian river-defence sector (Yellow River railway bridge to Jinggou), with the New 8th Division kept at Sishui, in the 31 May 1938 plan. [[bk:guo-zhengmian:p0676]]",
+     "src": [
+      "bk:guo-zhengmian:p0676"
+     ]
+    }
+   ],
+   "note": "Army that, after the northern Henan fighting, took the Sishui-Gongxian stretch of the Yellow River in June 1938 under Wan Fulin.",
+   "src": [
+    "bk:guo-zhengmian:p0676"
+   ]
+  },
+  {
+   "id": "c-dn8",
+   "name": "New 8th Division",
+   "zh": "新編第八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a53",
+   "rows": [
+    {
+     "from": "1938-06-01",
+     "to": "1938-06-30",
+     "place": "Sishui, Henan",
+     "ll": [
+      113.2,
+      34.8
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "Held in hand near Sishui behind the 53rd Army's river sector in the 31 May 1938 plan. [[bk:guo-zhengmian:p0676]]",
+     "src": [
+      "bk:guo-zhengmian:p0676"
+     ]
+    }
+   ],
+   "note": "Division kept in reserve at Sishui in the June 1938 river-defence plan.",
+   "src": [
+    "bk:guo-zhengmian:p0676"
+   ]
+  },
+  {
+   "id": "c-a70",
+   "name": "70th Army",
+   "zh": "第七十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-06-01",
+     "to": "1938-06-30",
+     "place": "Yellow River bank, Luoyang to Mianchi (Jinggou to Zhangmaozhen), Henan",
+     "ll": [
+      112.2,
+      34.85
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Held the Luoyang-Mianchi river sector under Peng Jinzhi, with the 45th Division, in the 31 May 1938 plan. [[bk:guo-zhengmian:p0676]]",
+     "src": [
+      "bk:guo-zhengmian:p0676"
+     ]
+    }
+   ],
+   "note": "Army (less its 195th Division) that held the Luoyang-Mianchi stretch of the Yellow River in the June 1938 plan.",
+   "src": [
+    "bk:guo-zhengmian:p0676"
+   ]
+  },
+  {
+   "id": "c-d45",
+   "name": "45th Division",
+   "zh": "第四十五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a70",
+   "rows": [
+    {
+     "from": "1938-06-01",
+     "to": "1938-06-30",
+     "place": "Yellow River bank, Luoyang to Mianchi, Henan",
+     "ll": [
+      112.2,
+      34.85
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Named with the 70th Army (less 195th Division) for the Luoyang-Mianchi river sector. [[bk:guo-zhengmian:p0676]]",
+     "src": [
+      "bk:guo-zhengmian:p0676"
+     ]
+    }
+   ],
+   "note": "Division named with the 70th Army on the Luoyang-Mianchi river sector in June 1938.",
+   "src": [
+    "bk:guo-zhengmian:p0676"
+   ]
+  },
+  {
+   "id": "c-ag3",
+   "name": "3rd Army Group",
+   "zh": "第三集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-11-15",
+     "to": "1939-11-30",
+     "place": "East of Kaifeng along the flood zone, Henan-Anhui border",
+     "ll": [
+      114.7,
+      34.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "The post-Wuhan order of battle puts the 3rd Army Group (12th Army, plus the 76th Army under the war area) in the First War Area, whose area was Henan and part of northern Anhui. One brigade of its 12th Army entered Kaifeng on 11-12 April 1939. Exact sector inferred. [[bk:hsu-chang:289]] [[bk:hsu-chang:478]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:hsu-chang:478"
+     ]
+    },
+    {
+     "from": "1939-12-01",
+     "to": "1939-12-31",
+     "place": "Lanfeng to Kaifeng railway, east Henan",
+     "ll": [
+      114.6,
+      34.8
+     ],
+     "q": "sure",
+     "r": 30,
+     "vs": [
+      "d35"
+     ],
+     "ev": "winter",
+     "note": "In the winter offensive the army group directed the 81st Division and some 40,000 guerrillas on the Henan-Anhui border to cut the Lanfeng-Kaifeng stretch of the Longhai railway; the 81st Division broke into Kaifeng on 16-17 December. [[bk:hsu-chang:321]] [[bk:guo-zhengmian:p0927]]",
+     "src": [
+      "bk:hsu-chang:321",
+      "bk:guo-zhengmian:p0927"
+     ]
+    },
+    {
+     "from": "1940-01-01",
+     "to": "1941-10-01",
+     "place": "East of Kaifeng along the flood zone, Henan-Anhui border",
+     "ll": [
+      114.7,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "No source gives its position month by month; placed here because it was still on this front in December 1939 and again at Zhengzhou in October 1941. [[bk:hsu-chang:289]] [[bk:guo-zhengmian:p0991]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:guo-zhengmian:p0991"
+     ]
+    },
+    {
+     "from": "1941-10-02",
+     "to": "1941-10-04",
+     "place": "Zhengzhou, on the south bank of the Yellow River",
+     "ll": [
+      113.65,
+      34.75
+     ],
+     "q": "sure",
+     "r": 20,
+     "vs": [
+      "d35"
+     ],
+     "ev": "changsha2",
+     "note": "Units of the 3rd Army Group were pushed back from the river line when the Japanese 35th Division crossed the Yellow River on 2 October and took Zhengzhou on 4 October, in support of the Second Changsha operation. About 120,000 men of the First War Area were nominally on the south bank. [[bk:guo-zhengmian:p0991]] [[bk:guo-zhengmian:p1249]] [[bk:senshi-090:414]]",
+     "src": [
+      "bk:guo-zhengmian:p0991",
+      "bk:guo-zhengmian:p1249",
+      "bk:senshi-090:414"
+     ]
+    }
+   ],
+   "note": "Sun Tonghsuan's army group (12th Army, with the 76th Army under direct war-area command in 1939); the one Nationalist army group the sources place on the Kaifeng-Zhengzhou flood-line front over several years.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:478",
+    "bk:hsu-chang:321",
+    "bk:guo-zhengmian:p0927",
+    "bk:guo-zhengmian:p0991"
+   ]
+  },
+  {
+   "id": "c-a12",
+   "name": "12th Army",
+   "zh": "第十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag3",
+   "rows": [
+    {
+     "from": "1938-11-15",
+     "to": "1939-04-10",
+     "place": "East of Kaifeng, Henan",
+     "ll": [
+      114.6,
+      34.5
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Listed with the 3rd Army Group in the First War Area after Wuhan; sector inferred from its April 1939 action at Kaifeng. [[bk:hsu-chang:289]]",
+     "src": [
+      "bk:hsu-chang:289"
+     ]
+    },
+    {
+     "from": "1939-04-11",
+     "to": "1939-04-12",
+     "place": "Kaifeng, Henan",
+     "ll": [
+      114.3,
+      34.8
+     ],
+     "q": "sure",
+     "r": 10,
+     "note": "One brigade took Kaifeng station and part of the city on 11 April and again on 12 April 1939, then pulled out south to Dadi when Japanese reinforcements came up from the east. [[bk:hsu-chang:478]]",
+     "src": [
+      "bk:hsu-chang:478"
+     ]
+    },
+    {
+     "from": "1939-04-13",
+     "to": "1939-11-30",
+     "place": "East of Kaifeng, Henan",
+     "ll": [
+      114.6,
+      34.5
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Remained with the 3rd Army Group in the sector east of Kaifeng; no position is given between actions. [[bk:hsu-chang:289]] [[bk:hsu-chang:478]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:hsu-chang:478"
+     ]
+    },
+    {
+     "from": "1944-03-31",
+     "to": "1944-04-16",
+     "place": "Yuxian, Xiangcheng, Baofeng and Dengfeng belt, central Henan",
+     "ll": [
+      113.2,
+      34.15
+     ],
+     "q": "sure",
+     "r": 45,
+     "note": "Held in secret as part of the mobile offensive group in the hills south and west of Zhengzhou, ready to strike Japanese forces that crossed the river. [[bk:hsu-chang:417]] [[bk:guo-zhengmian:p1251]]",
+     "src": [
+      "bk:hsu-chang:417",
+      "bk:guo-zhengmian:p1251"
+     ]
+    }
+   ],
+   "note": "Sun Tonghsuan's own army, under the 3rd Army Group; held the south bank east of Zhengzhou in 1939.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:478"
+   ]
+  },
+  {
+   "id": "c-d81",
+   "name": "81st Division",
+   "zh": "第八十一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag3",
+   "rows": [
+    {
+     "from": "1939-12-01",
+     "to": "1939-12-20",
+     "place": "Lanfeng and Kaifeng, east Henan",
+     "ll": [
+      114.5,
+      34.8
+     ],
+     "q": "sure",
+     "r": 20,
+     "vs": [
+      "d35"
+     ],
+     "ev": "winter",
+     "note": "Struck Lanfeng and the Lanfeng-Kaifeng railway from the south, took Luowang station on 15 December and entered Kaifeng on 16-17 December, burning a Japanese headquarters and stores. [[bk:hsu-chang:321]] [[bk:guo-zhengmian:p0927]]",
+     "src": [
+      "bk:hsu-chang:321",
+      "bk:guo-zhengmian:p0927"
+     ]
+    }
+   ],
+   "note": "Division of the 3rd Army Group that raided Lanfeng and Kaifeng in December 1939.",
+   "src": [
+    "bk:hsu-chang:321",
+    "bk:guo-zhengmian:p0927"
+   ]
+  },
+  {
+   "id": "c-cav2",
+   "name": "2nd Cavalry Corps",
+   "zh": "騎兵第二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-12-01",
+     "to": "1939-12-31",
+     "place": "Luyi to Shangqiu, east Henan",
+     "ll": [
+      115.5,
+      34.1
+     ],
+     "q": "sure",
+     "r": 40,
+     "ev": "winter",
+     "note": "Massed at Luyi, south-west of Guide (Shangqiu), then raided east of Bo County and Shangqiu; its attack on Shangqiu airfield on 21 December burned fuel stores. [[bk:hsu-chang:321]] [[bk:guo-zhengmian:p0927]]",
+     "src": [
+      "bk:hsu-chang:321",
+      "bk:guo-zhengmian:p0927"
+     ]
+    }
+   ],
+   "note": "Cavalry corps of the First War Area that raided the Longhai line east of Kaifeng in the December 1939 offensive.",
+   "src": [
+    "bk:hsu-chang:321",
+    "bk:guo-zhengmian:p0927"
+   ]
+  },
+  {
+   "id": "c-ag36",
+   "name": "36th Army Group",
+   "zh": "第三十六集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-12-01",
+     "to": "1939-12-31",
+     "place": "Boai to Xinxiang, northern Henan",
+     "ll": [
+      113.5,
+      35.2
+     ],
+     "q": "sure",
+     "r": 35,
+     "ev": "winter",
+     "note": "Launched the attack on Boai and Xinxiang on the Daokou-Qinghua line on 1 December 1939 as part of the First War Area's feint offensive. [[bk:hsu-chang:321]]",
+     "src": [
+      "bk:hsu-chang:321"
+     ]
+    },
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-17",
+     "place": "Yellow River south bank, Niukouyu to Mindizhen, Henan",
+     "ll": [
+      112.0,
+      34.8
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "One of four army groups (4th, 14th, 36th and 39th) held under direct war-area command on the river line; its own sector is not named. In May it was ordered to leave a part on the river and use the rest against the Japanese crossing at Mianchi. [[bk:guo-zhengmian:p1250]] [[bk:guo-zhengmian:p1256]]",
+     "src": [
+      "bk:guo-zhengmian:p1250",
+      "bk:guo-zhengmian:p1256"
+     ]
+    }
+   ],
+   "note": "First War Area army group in northern Henan; in December 1939 attacked toward Boai and Xinxiang.",
+   "src": [
+    "bk:hsu-chang:321"
+   ]
+  },
+  {
+   "id": "c-n5a",
+   "name": "New 5th Army",
+   "zh": "新編第五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-12-01",
+     "to": "1939-12-31",
+     "place": "Anyang, northern Henan",
+     "ll": [
+      114.35,
+      36.1
+     ],
+     "q": "sure",
+     "r": 25,
+     "ev": "winter",
+     "note": "Reached the area north and south of Anyang on 6 December and broke the bridges and the Daokou-Qinghua line for several days. [[bk:hsu-chang:321]] [[bk:hsu-chang:322]] [[bk:guo-zhengmian:p0927]]",
+     "src": [
+      "bk:hsu-chang:321",
+      "bk:hsu-chang:322",
+      "bk:guo-zhengmian:p0927"
+     ]
+    }
+   ],
+   "note": "Army that raided the Beijing-Hankou line around Anyang in December 1939.",
+   "src": [
+    "bk:hsu-chang:321",
+    "bk:hsu-chang:322",
+    "bk:guo-zhengmian:p0927"
+   ]
+  },
+  {
+   "id": "c-a47",
+   "name": "47th Army",
+   "zh": "第四十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-12-13",
+     "to": "1939-12-31",
+     "place": "Southern edge of the Taihang above the Daokou-Qinghua railway, Henan",
+     "ll": [
+      113.3,
+      35.3
+     ],
+     "q": "sure",
+     "r": 40,
+     "ev": "winter",
+     "note": "From 13 December mopped up the southern entrance to the Taihang north of the railway and took the stations at Changkou and Poshan. [[bk:hsu-chang:322]]",
+     "src": [
+      "bk:hsu-chang:322"
+     ]
+    }
+   ],
+   "note": "Army that took the south edge of the Taihang above the Daokou-Qinghua railway in December 1939.",
+   "src": [
+    "bk:hsu-chang:322"
+   ]
+  },
+  {
+   "id": "c-a40",
+   "name": "40th Army",
+   "zh": "第四十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-12-01",
+     "to": "1939-12-18",
+     "place": "Changzhi and Changzi, south-east Shanxi",
+     "ll": [
+      113.1,
+      36.1
+     ],
+     "q": "sure",
+     "r": 30,
+     "ev": "winter",
+     "note": "In attack disposition the 40th and 27th Armies kept watch on the Japanese at Changzhi and Changzi before the offensive. [[bk:hsu-chang:322]]",
+     "src": [
+      "bk:hsu-chang:322"
+     ]
+    },
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-17",
+     "place": "Yellow River south bank, Henan",
+     "ll": [
+      112.4,
+      34.85
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "The 40th Army (Ma Fawu) is named with four army groups under direct war-area command on the river line; its own sector is not given. [[bk:guo-zhengmian:p1250]] [[bk:hsu-chang:439]]",
+     "src": [
+      "bk:guo-zhengmian:p1250",
+      "bk:hsu-chang:439"
+     ]
+    }
+   ],
+   "note": "Army of Pang Bingxun, under direct war-area command in 1939.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:322"
+   ]
+  },
+  {
+   "id": "c-a27",
+   "name": "27th Army",
+   "zh": "第二十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-12-01",
+     "to": "1939-12-18",
+     "place": "Changzhi and Changzi, south-east Shanxi",
+     "ll": [
+      113.1,
+      36.2
+     ],
+     "q": "sure",
+     "r": 30,
+     "ev": "winter",
+     "note": "In attack disposition the 40th and 27th Armies kept watch on the Japanese at Changzhi and Changzi before the offensive. [[bk:hsu-chang:322]]",
+     "src": [
+      "bk:hsu-chang:322"
+     ]
+    }
+   ],
+   "note": "Army of the First War Area holding the Taihang foothills in south-east Shanxi.",
+   "src": [
+    "bk:hsu-chang:322"
+   ]
+  },
+  {
+   "id": "c-a9",
+   "name": "9th Army",
+   "zh": "第九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-12-01",
+     "to": "1939-12-31",
+     "place": "Boai, Xiuwu and Wushe, north of the Daokou-Qinghua railway, Henan",
+     "ll": [
+      113.3,
+      35.2
+     ],
+     "q": "sure",
+     "r": 40,
+     "ev": "winter",
+     "note": "The 9th Army cut the line between Xinxiang and Boai and attacked the Japanese at Boai, Xiuwu and Wushe; on 1 January 1940 part of its 47th Division broke into a town in the area. [[bk:hsu-chang:322]] [[bk:guo-zhengmian:p0927]]",
+     "src": [
+      "bk:hsu-chang:322",
+      "bk:guo-zhengmian:p0927"
+     ]
+    },
+    {
+     "from": "1941-03-01",
+     "to": "1941-05-06",
+     "place": "Eastern Zhongtiao Mountains, south-east Shanxi",
+     "ll": [
+      112.1,
+      35.2
+     ],
+     "q": "sure",
+     "r": 35,
+     "note": "In spring 1941 the 9th Army (47th, 45th and New 24th Divisions) held the eastern side of the Zhongtiao line. [[bk:guo-zhengmian:p0962]]",
+     "src": [
+      "bk:guo-zhengmian:p0962"
+     ]
+    }
+   ],
+   "note": "Army that spent 1939-41 on the northern Henan and eastern Zhongtiao side of the First War Area.",
+   "src": [
+    "bk:hsu-chang:322",
+    "bk:guo-zhengmian:p0962"
+   ]
+  },
+  {
+   "id": "c-ag5",
+   "name": "5th Army Group",
+   "zh": "第五集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-01-01",
+     "to": "1939-03-31",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.5,
+      35.2
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "The 1939 order of battle puts the 5th Army Group (3rd, 15th and 17th Armies, 9th Army under the war area) in Shanxi; the First War Area held the Zhongtiao line from spring 1938. [[bk:hsu-chang:289]] [[bk:guo-zhengmian:p0962]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:guo-zhengmian:p0962"
+     ]
+    },
+    {
+     "from": "1939-04-01",
+     "to": "1939-04-16",
+     "place": "Wenxi, Hengling Guan and Jiang County, southern Shanxi",
+     "ll": [
+      111.4,
+      35.4
+     ],
+     "q": "sure",
+     "r": 30,
+     "note": "Spring offensive of April 1939: attacked Wenxi, Hengling Guan and Jiang County, then fell back to its Zhongtiao positions. [[bk:hsu-chang:478]]",
+     "src": [
+      "bk:hsu-chang:478"
+     ]
+    },
+    {
+     "from": "1939-04-17",
+     "to": "1941-02-28",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.5,
+      35.2
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Returned to its Zhongtiao positions after the April 1939 offensive; no month-by-month sector is given. [[bk:hsu-chang:478]] [[bk:hsu-chang:354]]",
+     "src": [
+      "bk:hsu-chang:478",
+      "bk:hsu-chang:354"
+     ]
+    },
+    {
+     "from": "1941-03-01",
+     "to": "1941-05-06",
+     "place": "West Zhongtiao Mountains, west of Yuanqu",
+     "ll": [
+      111.4,
+      35.2
+     ],
+     "q": "sure",
+     "r": 30,
+     "note": "Held the western end of the Zhongtiao line with the 3rd Army (7th, 12th and 34th Divisions) and the 17th Army (84th and New 2nd Divisions). [[bk:guo-zhengmian:p0962]] [[bk:hsu-chang:354]]",
+     "src": [
+      "bk:guo-zhengmian:p0962",
+      "bk:hsu-chang:354"
+     ]
+    }
+   ],
+   "note": "Zeng Wanzhong's army group (3rd and 17th Armies, with the 9th Army in 1939) on the west side of the Zhongtiao Mountains.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:354",
+    "bk:guo-zhengmian:p0962"
+   ]
+  },
+  {
+   "id": "c-a3",
+   "name": "3rd Army",
+   "zh": "第三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag5",
+   "rows": [
+    {
+     "from": "1939-01-01",
+     "to": "1939-12-02",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.4,
+      35.2
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "The 1939 order of battle lists it in the Shanxi theatre; the First War Area's main force held the Zhongtiao line from spring 1938 until May 1941, so the army is placed in the range without a month-by-month position. [[bk:hsu-chang:289]] [[bk:hsu-chang:354]] [[bk:guo-zhengmian:p0962]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:hsu-chang:354",
+      "bk:guo-zhengmian:p0962"
+     ]
+    },
+    {
+     "from": "1939-12-18",
+     "to": "1941-02-28",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.4,
+      35.2
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "The 1939 order of battle lists it in the Shanxi theatre; the First War Area's main force held the Zhongtiao line from spring 1938 until May 1941, so the army is placed in the range without a month-by-month position. [[bk:hsu-chang:289]] [[bk:hsu-chang:354]] [[bk:guo-zhengmian:p0962]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:hsu-chang:354",
+      "bk:guo-zhengmian:p0962"
+     ]
+    },
+    {
+     "from": "1941-03-01",
+     "to": "1941-05-06",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.4,
+      35.2
+     ],
+     "q": "sure",
+     "r": 25,
+     "note": "Held the line west of Yuanqu-Sangchi with the 7th, 12th and 34th Divisions. [[bk:guo-zhengmian:p0962]] [[bk:hsu-chang:354]]",
+     "src": [
+      "bk:guo-zhengmian:p0962",
+      "bk:hsu-chang:354"
+     ]
+    }
+   ],
+   "note": "Army of the 5th Army Group, west side of the Zhongtiao Mountains.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:354",
+    "bk:guo-zhengmian:p0962"
+   ]
+  },
+  {
+   "id": "c-a17",
+   "name": "17th Army",
+   "zh": "第十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag5",
+   "rows": [
+    {
+     "from": "1939-01-01",
+     "to": "1941-02-28",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.5,
+      35.2
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "The 1939 order of battle lists it in the Shanxi theatre; the First War Area's main force held the Zhongtiao line from spring 1938 until May 1941, so the army is placed in the range without a month-by-month position. [[bk:hsu-chang:289]] [[bk:hsu-chang:354]] [[bk:guo-zhengmian:p0962]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:hsu-chang:354",
+      "bk:guo-zhengmian:p0962"
+     ]
+    },
+    {
+     "from": "1941-03-01",
+     "to": "1941-05-06",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.5,
+      35.2
+     ],
+     "q": "sure",
+     "r": 25,
+     "note": "Held the line west of Yuanqu-Sangchi with the 84th and New 2nd Divisions, beside the 3rd Army. [[bk:guo-zhengmian:p0962]] [[bk:hsu-chang:354]]",
+     "src": [
+      "bk:guo-zhengmian:p0962",
+      "bk:hsu-chang:354"
+     ]
+    }
+   ],
+   "note": "Army of the 5th Army Group, west side of the Zhongtiao Mountains (Gao Guizi).",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:354",
+    "bk:guo-zhengmian:p0962"
+   ]
+  },
+  {
+   "id": "c-a80",
+   "name": "80th Army",
+   "zh": "第八十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-01-01",
+     "to": "1941-02-28",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.1,
+      35.0
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "The 1939 order of battle lists it in the Shanxi theatre; the First War Area's main force held the Zhongtiao line from spring 1938 until May 1941, so the army is placed in the range without a month-by-month position. [[bk:hsu-chang:289]] [[bk:hsu-chang:354]] [[bk:guo-zhengmian:p0962]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:hsu-chang:354",
+      "bk:guo-zhengmian:p0962"
+     ]
+    },
+    {
+     "from": "1941-03-01",
+     "to": "1941-05-06",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.1,
+      35.0
+     ],
+     "q": "sure",
+     "r": 25,
+     "note": "Guarded the western side of the Zhongtiao Mountains with the 165th and New 27th Divisions. The Guo-Huang account writes \"8th Army\" for the same two divisions; the Hsu-Chang order of battle gives the 80th, which fits. [[bk:guo-zhengmian:p0962]] [[bk:hsu-chang:354]]",
+     "src": [
+      "bk:guo-zhengmian:p0962",
+      "bk:hsu-chang:354"
+     ]
+    }
+   ],
+   "note": "Army (165th and New 27th Divisions) on the western edge of the Zhongtiao line.",
+   "src": [
+    "bk:hsu-chang:354",
+    "bk:guo-zhengmian:p0962"
+   ]
+  },
+  {
+   "id": "c-ag14",
+   "name": "14th Army Group",
+   "zh": "第十四集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-01-01",
+     "to": "1939-03-31",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.7,
+      35.5
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "The 1939 order of battle puts the 14th Army Group (14th, 93rd and 98th Armies) in the Shanxi theatre under Wei Lihuang himself; the Zhongtiao line was held from spring 1938. [[bk:hsu-chang:289]] [[bk:guo-zhengmian:p0962]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:guo-zhengmian:p0962"
+     ]
+    },
+    {
+     "from": "1939-04-01",
+     "to": "1939-04-16",
+     "place": "Yicheng and Fushan, southern Shanxi",
+     "ll": [
+      111.6,
+      35.7
+     ],
+     "q": "sure",
+     "r": 30,
+     "note": "In the April 1939 offensive it besieged Yicheng and Fushan while a part fought a Japanese column coming south from Taigu. [[bk:hsu-chang:478]]",
+     "src": [
+      "bk:hsu-chang:478"
+     ]
+    },
+    {
+     "from": "1939-04-17",
+     "to": "1941-02-28",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.7,
+      35.5
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Back in its Zhongtiao positions after the April 1939 offensive; no month-by-month sector is given. [[bk:hsu-chang:478]] [[bk:hsu-chang:354]]",
+     "src": [
+      "bk:hsu-chang:478",
+      "bk:hsu-chang:354"
+     ]
+    },
+    {
+     "from": "1941-03-01",
+     "to": "1941-05-06",
+     "place": "North slope, Zhongtiao Mountains",
+     "ll": [
+      111.8,
+      35.45
+     ],
+     "q": "sure",
+     "r": 30,
+     "note": "Held the northern side with the 43rd, 15th and 98th Armies side by side. [[bk:guo-zhengmian:p0962]] [[bk:hsu-chang:354]]",
+     "src": [
+      "bk:guo-zhengmian:p0962",
+      "bk:hsu-chang:354"
+     ]
+    },
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-17",
+     "place": "Yellow River south bank, Niukouyu to Mindizhen, Henan",
+     "ll": [
+      112.4,
+      34.85
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "One of four army groups (4th, 14th, 36th and 39th) held under direct war-area command on the river line; its own sector is not named. [[bk:guo-zhengmian:p1250]]",
+     "src": [
+      "bk:guo-zhengmian:p1250"
+     ]
+    }
+   ],
+   "note": "Liu Maoen's army group (15th, 43rd and 98th Armies) holding the northern slope of the Zhongtiao Mountains.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:354",
+    "bk:guo-zhengmian:p0962"
+   ]
+  },
+  {
+   "id": "c-a43",
+   "name": "43rd Army",
+   "zh": "第四十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag14",
+   "rows": [
+    {
+     "from": "1939-01-01",
+     "to": "1941-02-28",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.9,
+      35.4
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "The 1939 order of battle lists it in the Shanxi theatre; the First War Area's main force held the Zhongtiao line from spring 1938 until May 1941, so the army is placed in the range without a month-by-month position. [[bk:hsu-chang:289]] [[bk:hsu-chang:354]] [[bk:guo-zhengmian:p0962]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:hsu-chang:354",
+      "bk:guo-zhengmian:p0962"
+     ]
+    },
+    {
+     "from": "1941-03-01",
+     "to": "1941-05-06",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.9,
+      35.4
+     ],
+     "q": "sure",
+     "r": 25,
+     "note": "Held the northern line with the 70th Division and Provisional 47th Division; its centre was penetrated on 7-8 May. [[bk:guo-zhengmian:p0962]] [[bk:hsu-chang:354]]",
+     "src": [
+      "bk:guo-zhengmian:p0962",
+      "bk:hsu-chang:354"
+     ]
+    }
+   ],
+   "note": "Army of the 14th Army Group, north side of the Zhongtiao Mountains.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:354",
+    "bk:guo-zhengmian:p0962"
+   ]
+  },
+  {
+   "id": "c-a15",
+   "name": "15th Army",
+   "zh": "第十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag14",
+   "rows": [
+    {
+     "from": "1939-01-01",
+     "to": "1941-02-28",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.7,
+      35.5
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "The 1939 order of battle lists it in the Shanxi theatre; the First War Area's main force held the Zhongtiao line from spring 1938 until May 1941, so the army is placed in the range without a month-by-month position. [[bk:hsu-chang:289]] [[bk:hsu-chang:354]] [[bk:guo-zhengmian:p0962]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:hsu-chang:354",
+      "bk:guo-zhengmian:p0962"
+     ]
+    },
+    {
+     "from": "1941-03-01",
+     "to": "1941-05-06",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.7,
+      35.5
+     ],
+     "q": "sure",
+     "r": 25,
+     "note": "Held the northern line with the 64th and 65th Divisions. [[bk:guo-zhengmian:p0962]] [[bk:hsu-chang:354]]",
+     "src": [
+      "bk:guo-zhengmian:p0962",
+      "bk:hsu-chang:354"
+     ]
+    }
+   ],
+   "note": "Army (Liu Maoen's own, later Wu Tinglin) on the north slope of the Zhongtiao Mountains.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:354",
+    "bk:guo-zhengmian:p0962"
+   ]
+  },
+  {
+   "id": "c-a98",
+   "name": "98th Army",
+   "zh": "第九十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag14",
+   "rows": [
+    {
+     "from": "1939-01-01",
+     "to": "1941-02-28",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.6,
+      35.45
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "The 1939 order of battle lists it in the Shanxi theatre; the First War Area's main force held the Zhongtiao line from spring 1938 until May 1941, so the army is placed in the range without a month-by-month position. [[bk:hsu-chang:289]] [[bk:hsu-chang:354]] [[bk:guo-zhengmian:p0962]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:hsu-chang:354",
+      "bk:guo-zhengmian:p0962"
+     ]
+    },
+    {
+     "from": "1941-03-01",
+     "to": "1941-05-06",
+     "place": "Zhongtiao Mountains, southern Shanxi",
+     "ll": [
+      111.6,
+      35.45
+     ],
+     "q": "sure",
+     "r": 25,
+     "note": "Held the northern line with the 42nd and 169th Divisions. [[bk:guo-zhengmian:p0962]] [[bk:hsu-chang:354]]",
+     "src": [
+      "bk:guo-zhengmian:p0962",
+      "bk:hsu-chang:354"
+     ]
+    }
+   ],
+   "note": "Army (42nd and 169th Divisions) on the north slope of the Zhongtiao Mountains.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:354",
+    "bk:guo-zhengmian:p0962"
+   ]
+  },
+  {
+   "id": "c-a93",
+   "name": "93rd Army",
+   "zh": "第九十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag14",
+   "rows": [
+    {
+     "from": "1939-01-01",
+     "to": "1940-09-10",
+     "place": "Zhongtiao Mountains or the Taiyue-Taihang side, southern Shanxi",
+     "ll": [
+      111.9,
+      35.6
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "Listed with the 14th Army Group in 1939 and 1941; the Guo-Huang spring 1941 deployment does not name it among the Zhongtiao corps, so it may have been on the Taihang or Taiyue side. [[bk:hsu-chang:289]] [[bk:hsu-chang:354]] [[bk:guo-zhengmian:p0962]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:hsu-chang:354",
+      "bk:guo-zhengmian:p0962"
+     ]
+    },
+    {
+     "from": "1940-09-19",
+     "to": "1941-05-06",
+     "place": "Zhongtiao Mountains or the Taiyue-Taihang side, southern Shanxi",
+     "ll": [
+      111.9,
+      35.6
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "Listed with the 14th Army Group in 1939 and 1941; the Guo-Huang spring 1941 deployment does not name it among the Zhongtiao corps, so it may have been on the Taihang or Taiyue side. [[bk:hsu-chang:289]] [[bk:hsu-chang:354]] [[bk:guo-zhengmian:p0962]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:hsu-chang:354",
+      "bk:guo-zhengmian:p0962"
+     ]
+    }
+   ],
+   "note": "Army (Liu Kan) listed under the 14th Army Group in the 1939 and 1941 orders of battle.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:354"
+   ]
+  },
+  {
+   "id": "c-a14",
+   "name": "14th Army",
+   "zh": "第十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag14",
+   "rows": [
+    {
+     "from": "1939-01-01",
+     "to": "1941-05-06",
+     "place": "Zhongtiao Mountains or the Taiyue-Taihang side, southern Shanxi",
+     "ll": [
+      111.9,
+      35.6
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "Listed with the 14th Army Group in 1939 and 1941; the Guo-Huang spring 1941 deployment does not name it among the Zhongtiao corps. [[bk:hsu-chang:289]] [[bk:hsu-chang:354]] [[bk:guo-zhengmian:p0962]]",
+     "src": [
+      "bk:hsu-chang:289",
+      "bk:hsu-chang:354",
+      "bk:guo-zhengmian:p0962"
+     ]
+    }
+   ],
+   "note": "Army (Chen Tie) listed under the 14th Army Group in the 1939 and 1941 orders of battle.",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:354"
+   ]
+  },
+  {
+   "id": "c-ag4",
+   "name": "4th Army Group",
+   "zh": "第四集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-04-01",
+     "to": "1939-04-16",
+     "place": "Xia County and Xie County, southern Shanxi",
+     "ll": [
+      111.0,
+      35.1
+     ],
+     "q": "sure",
+     "r": 30,
+     "note": "Took the Japanese strong points at Xia County and Xie County in the April 1939 spring offensive. [[bk:hsu-chang:478]]",
+     "src": [
+      "bk:hsu-chang:478"
+     ]
+    },
+    {
+     "from": "1944-01-01",
+     "to": "1944-02-29",
+     "place": "Yellow River south bank, Niukouyu to Mindizhen, Henan",
+     "ll": [
+      113.0,
+      34.8
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "One of four army groups (4th, 14th, 36th and 39th) held under direct war-area command on the river line from Niukouyu west to Mindizhen at the start of 1944. [[bk:guo-zhengmian:p1250]]",
+     "src": [
+      "bk:guo-zhengmian:p1250"
+     ]
+    },
+    {
+     "from": "1944-03-01",
+     "to": "1944-04-17",
+     "place": "Hulao Pass to Gongxian, Laofangou to Jingou, Henan",
+     "ll": [
+      113.1,
+      34.8
+     ],
+     "q": "sure",
+     "r": 20,
+     "note": "Held its river-defence positions at the Hulao Pass and kept one army on the Laofangou-Jingou main line to cover the Gongxian-Dengfeng approaches. [[bk:guo-zhengmian:p1251]] [[bk:guo-zhengmian:p1255]] [[bk:hsu-chang:419]]",
+     "src": [
+      "bk:guo-zhengmian:p1251",
+      "bk:guo-zhengmian:p1255",
+      "bk:hsu-chang:419"
+     ]
+    }
+   ],
+   "note": "Sun Weiru's army group, later holding the Hulao Pass-Gongxian stretch of the Yellow River in the First War Area. (The id also carries an unrelated 1938 Wuhan-front row for Xue Yue's \"4th Army Group\", which is a different formation.)",
+   "src": [
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:478",
+    "bk:guo-zhengmian:p1250"
+   ]
+  },
+  {
+   "id": "c-ag28",
+   "name": "28th Army Group",
+   "zh": "第二十八集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-16",
+     "place": "Flood line and Yellow River bank, Bikou (Zhoukou) to Niukouyu, Henan",
+     "ll": [
+      113.9,
+      34.5
+     ],
+     "q": "sure",
+     "r": 40,
+     "note": "Held about 100 km of front from Bikou, north of Zhoukou, along the west bank of the new (flood) Yellow River to the south bank at Niukouyu, facing Zhongmou and the Yellow River railway bridge. [[bk:guo-zhengmian:p1252]] [[bk:guo-zhengmian:p1249]]",
+     "src": [
+      "bk:guo-zhengmian:p1252",
+      "bk:guo-zhengmian:p1249"
+     ]
+    }
+   ],
+   "note": "Li Xianzhou's army group (89th Army, 15th Provisional Army and others), the main Nationalist force on the flood line and river line around Zhengzhou under Tang Enbo in 1944.",
+   "src": [
+    "bk:guo-zhengmian:p1249",
+    "bk:guo-zhengmian:p1252",
+    "bk:hsu-chang:417"
+   ]
+  },
+  {
+   "id": "c-fdtj",
+   "name": "Flood-East Advance Army",
+   "zh": "泛東挺進軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag28",
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-16",
+     "place": "West bank of the new Yellow River, Bikou to Chaiqiao, Henan",
+     "ll": [
+      114.4,
+      34.2
+     ],
+     "q": "sure",
+     "r": 50,
+     "note": "Guarded the west bank of the flood channel from Bikou to Chaiqiao, with a strong detachment near Yanling ready to support Zhongmou, Zhengzhou and Xuchang. [[bk:guo-zhengmian:p1252]]",
+     "src": [
+      "bk:guo-zhengmian:p1252"
+     ]
+    }
+   ],
+   "note": "Force of the 28th Army Group guarding the west bank of the flood channel in 1944.",
+   "src": [
+    "bk:guo-zhengmian:p1252"
+   ]
+  },
+  {
+   "id": "c-a15p",
+   "name": "15th Provisional Army",
+   "zh": "暫編第十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag28",
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-16",
+     "place": "West bank of the new Yellow River, Chaiqiao to Houchen, Henan",
+     "ll": [
+      113.9,
+      34.6
+     ],
+     "q": "sure",
+     "r": 25,
+     "note": "Its Provisional 27th Division held the bank from Chaiqiao to Houchen opposite Zhongmou; the New 29th Division held Xuchang and its 86th Regiment waited near Xinzheng. [[bk:guo-zhengmian:p1252]]",
+     "src": [
+      "bk:guo-zhengmian:p1252"
+     ]
+    }
+   ],
+   "note": "Army of the 28th Army Group on the flood-channel bank near Zhongmou in 1944.",
+   "src": [
+    "bk:guo-zhengmian:p1252",
+    "bk:hsu-chang:419"
+   ]
+  },
+  {
+   "id": "c-dp27",
+   "name": "Provisional 27th Division",
+   "zh": "暫編第二十七師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a15p",
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-16",
+     "place": "West bank of the new Yellow River, Chaiqiao to Houchen, opposite Zhongmou",
+     "ll": [
+      113.9,
+      34.6
+     ],
+     "q": "sure",
+     "r": 20,
+     "note": "Held the bank opposite Zhongmou; its front was broken on the night of 17-18 April. [[bk:guo-zhengmian:p1252]]",
+     "src": [
+      "bk:guo-zhengmian:p1252"
+     ]
+    }
+   ],
+   "note": "Division of the 15th Provisional Army that held the flood-channel bank opposite Zhongmou.",
+   "src": [
+    "bk:guo-zhengmian:p1252"
+   ]
+  },
+  {
+   "id": "c-dn29",
+   "name": "New 29th Division",
+   "zh": "新編第二十九師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a15p",
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-16",
+     "place": "Xuchang, Henan",
+     "ll": [
+      113.85,
+      34.0
+     ],
+     "q": "sure",
+     "r": 10,
+     "note": "Garrisoned Xuchang as the south-east anchor of the Zhongmou line. [[bk:guo-zhengmian:p1252]]",
+     "src": [
+      "bk:guo-zhengmian:p1252"
+     ]
+    }
+   ],
+   "note": "Division of the 15th Provisional Army that held Xuchang in 1944; its commander Lu Gongliang died there on 30 April.",
+   "src": [
+    "bk:guo-zhengmian:p1252",
+    "bk:guo-zhengmian:p1253"
+   ]
+  },
+  {
+   "id": "c-a85",
+   "name": "85th Army",
+   "zh": "第八十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-16",
+     "place": "Yellow River bank and Mangshan hill, Houchen to Niukouyu, north of Zhengzhou",
+     "ll": [
+      113.5,
+      34.9
+     ],
+     "q": "sure",
+     "r": 20,
+     "note": "Held the river defence from Houchen to Niukouyu with the Provisional 1st Brigade and the Reserve 11th Division, and watched the Japanese bridgehead on Mangshan hill; the 110th Division covered Zhengzhou and the bridge stretch to the Baohe bridge and the 23rd Division was held in reserve near Mixian. [[bk:guo-zhengmian:p1252]]",
+     "src": [
+      "bk:guo-zhengmian:p1252"
+     ]
+    }
+   ],
+   "note": "Wu Shaozhou's army, holding the Yellow River bank around the railway bridge and Mangshan in 1944.",
+   "src": [
+    "bk:guo-zhengmian:p1252",
+    "bk:hsu-chang:438"
+   ]
+  },
+  {
+   "id": "c-d110",
+   "name": "110th Division",
+   "zh": "第一一〇師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a85",
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-16",
+     "place": "Zhengzhou and the river bank to the Baohe bridge, Henan",
+     "ll": [
+      113.65,
+      34.8
+     ],
+     "q": "sure",
+     "r": 20,
+     "note": "Defended Zhengzhou and the river bank from Houchen to the Baohe bridge, less two regiments; its 328th Regiment was the army reserve at Xingyang. [[bk:guo-zhengmian:p1252]]",
+     "src": [
+      "bk:guo-zhengmian:p1252"
+     ]
+    }
+   ],
+   "note": "Chinese 110th Division of the 85th Army.",
+   "src": [
+    "bk:guo-zhengmian:p1252"
+   ]
+  },
+  {
+   "id": "c-dr11",
+   "name": "Reserve 11th Division",
+   "zh": "預備第十一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a85",
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-16",
+     "place": "Mangshan hill (Mangshantou), south bank of the Yellow River",
+     "ll": [
+      113.45,
+      34.95
+     ],
+     "q": "sure",
+     "r": 15,
+     "note": "One battalion lost the Hanwang Cheng position to the Japanese on 19 April 1944; the division held the bank beside the railway bridge. [[bk:guo-zhengmian:p1252]]",
+     "src": [
+      "bk:guo-zhengmian:p1252"
+     ]
+    }
+   ],
+   "note": "Division of the 85th Army that guarded the river line and Mangshan hill in 1944.",
+   "src": [
+    "bk:guo-zhengmian:p1252"
+   ]
+  },
+  {
+   "id": "c-ag31",
+   "name": "31st Army Group",
+   "zh": "第三十一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-16",
+     "place": "South of the flood line, Xuchang to Yuxian, Henan",
+     "ll": [
+      113.6,
+      34.1
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "One of four army groups (15th, 19th, 28th and 31st) Tang Enbo commanded along the river and flood line; this one is not given a sector of its own before the battle. [[bk:guo-zhengmian:p1249]]",
+     "src": [
+      "bk:guo-zhengmian:p1249"
+     ]
+    }
+   ],
+   "note": "Wang Zhonglian's army group, one of Tang Enbo's four on the Zhongmou-Xuchang front in 1944.",
+   "src": [
+    "bk:guo-zhengmian:p1249",
+    "bk:hsu-chang:418"
+   ]
+  },
+  {
+   "id": "c-ag15h",
+   "name": "15th Army Group",
+   "zh": "第十五集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-24",
+     "place": "Flood line east of the railway, Zhoukou to Fuyang, Henan-Anhui",
+     "ll": [
+      115.2,
+      33.4
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "One of Tang Enbo's four army groups along the flood line; no exact sector is given. [[bk:guo-zhengmian:p1249]]",
+     "src": [
+      "bk:guo-zhengmian:p1249"
+     ]
+    },
+    {
+     "from": "1944-04-25",
+     "to": "1944-05-08",
+     "place": "Flood zone east of the railway, Fuyang to Linquan, Anhui",
+     "ll": [
+      115.6,
+      33.1
+     ],
+     "q": "sure",
+     "r": 40,
+     "vs": [
+      "d65"
+     ],
+     "note": "The Japanese 13th Army sent a diversionary thrust toward Yingshang and Fuyang to pin the 15th and 19th Army Groups east of the railway. [[bk:guo-zhengmian:p1254]]",
+     "src": [
+      "bk:guo-zhengmian:p1254"
+     ]
+    }
+   ],
+   "note": "Army group (Ho Zhuguo) of Tang Enbo's command in 1944, on the flood-line front east of the Beijing-Hankou railway. May not be the same formation as the 15th Army Group in Jiangxi in 1939-40.",
+   "src": [
+    "bk:guo-zhengmian:p1249",
+    "bk:guo-zhengmian:p1254",
+    "bk:hsu-chang:418"
+   ]
+  },
+  {
+   "id": "c-ag19h",
+   "name": "19th Army Group",
+   "zh": "第十九集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-24",
+     "place": "Flood line east of the railway, Zhoukou to Fuyang, Henan-Anhui",
+     "ll": [
+      115.0,
+      33.6
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "One of Tang Enbo's four army groups along the flood line; no exact sector is given. [[bk:guo-zhengmian:p1249]]",
+     "src": [
+      "bk:guo-zhengmian:p1249"
+     ]
+    },
+    {
+     "from": "1944-04-25",
+     "to": "1944-05-08",
+     "place": "Flood zone east of the railway, Fuyang to Linquan, Anhui",
+     "ll": [
+      115.4,
+      33.0
+     ],
+     "q": "sure",
+     "r": 40,
+     "vs": [
+      "d65"
+     ],
+     "note": "The Japanese 13th Army sent a diversionary thrust toward Yingshang and Fuyang to pin the 15th and 19th Army Groups east of the railway. [[bk:guo-zhengmian:p1254]]",
+     "src": [
+      "bk:guo-zhengmian:p1254"
+     ]
+    }
+   ],
+   "note": "Army group (Chen Daqing) of Tang Enbo's command in 1944, on the flood-line front east of the Beijing-Hankou railway. May not be the same formation as the 19th Army Group in Jiangxi in 1939-42.",
+   "src": [
+    "bk:guo-zhengmian:p1249",
+    "bk:guo-zhengmian:p1254",
+    "bk:hsu-chang:418"
+   ]
+  },
+  {
+   "id": "c-a89",
+   "name": "89th Army",
+   "zh": "第八十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag28",
+   "rows": [
+    {
+     "from": "1944-03-16",
+     "to": "1944-04-16",
+     "place": "Luohe, Suiping and Wuyang strong points, Beijing-Hankou railway, Henan",
+     "ll": [
+      113.9,
+      33.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Ordered to hold the strong points on the railway south of Xuchang; both histories give the same four points under different spellings (Luohe in the Guo-Huang list, neighbouring Yancheng in the Hsu-Chang list). [[bk:guo-zhengmian:p1251]] [[bk:hsu-chang:417]]",
+     "src": [
+      "bk:guo-zhengmian:p1251",
+      "bk:hsu-chang:417"
+     ]
+    }
+   ],
+   "note": "Gu Xijiu's army (20th and New 1st Divisions), a strong-point garrison on the Beijing-Hankou line in 1944.",
+   "src": [
+    "bk:guo-zhengmian:p1251",
+    "bk:hsu-chang:417"
+   ]
+  },
+  {
+   "id": "c-a78",
+   "name": "78th Army",
+   "zh": "第七十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-03-16",
+     "to": "1944-04-16",
+     "place": "Xuchang, Suiping and Wuyang strong points, Henan",
+     "ll": [
+      113.8,
+      33.9
+     ],
+     "q": "disputed",
+     "r": 70,
+     "note": "The Hsu-Chang history says the 78th and 89th Armies were to hold Suiping, Xuchang, Yancheng and Wuyang; the Guo-Huang text says the \"79th\" and 89th Armies, and the Guo-Huang text also puts the 78th in Tang Enbo's hidden mobile group. Taken here as the 78th, since there is no 79th Army in this war area. [[bk:hsu-chang:417]] [[bk:guo-zhengmian:p1251]]",
+     "src": [
+      "bk:hsu-chang:417",
+      "bk:guo-zhengmian:p1251"
+     ]
+    }
+   ],
+   "note": "Army (Lai Ruxiong) in the First War Area in 1944; paired with the 89th Army in the March 1944 strong-point orders.",
+   "src": [
+    "bk:guo-zhengmian:p1251",
+    "bk:hsu-chang:417"
+   ]
+  },
+  {
+   "id": "c-a13",
+   "name": "13th Army",
+   "zh": "第十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-03-31",
+     "to": "1944-04-16",
+     "place": "Yuxian, Xiangcheng, Baofeng and Dengfeng belt, central Henan",
+     "ll": [
+      113.1,
+      34.2
+     ],
+     "q": "sure",
+     "r": 45,
+     "note": "Held in secret as part of the mobile offensive group in the hills south and west of Zhengzhou, ready to strike Japanese forces that crossed the river. [[bk:hsu-chang:417]] [[bk:guo-zhengmian:p1251]]",
+     "src": [
+      "bk:hsu-chang:417",
+      "bk:guo-zhengmian:p1251"
+     ]
+    }
+   ],
+   "note": "Army of Tang Enbo's mobile force in the First War Area.",
+   "src": [
+    "bk:hsu-chang:417",
+    "bk:guo-zhengmian:p1251"
+   ]
+  },
+  {
+   "id": "c-a29",
+   "name": "29th Army",
+   "zh": "第二十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-03-31",
+     "to": "1944-04-16",
+     "place": "Yuxian, Xiangcheng, Baofeng and Dengfeng belt, central Henan",
+     "ll": [
+      113.0,
+      34.0
+     ],
+     "q": "sure",
+     "r": 45,
+     "note": "Held in secret as part of the mobile offensive group in the hills south and west of Zhengzhou, ready to strike Japanese forces that crossed the river. [[bk:hsu-chang:417]] [[bk:guo-zhengmian:p1251]]",
+     "src": [
+      "bk:hsu-chang:417",
+      "bk:guo-zhengmian:p1251"
+     ]
+    }
+   ],
+   "note": "Army of Tang Enbo's mobile force in the First War Area.",
+   "src": [
+    "bk:hsu-chang:417",
+    "bk:guo-zhengmian:p1251"
+   ]
+  },
+  {
+   "id": "c-n8a",
+   "name": "New 8th Army",
+   "zh": "新編第八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag39",
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-05-08",
+     "place": "Yellow River bank, Yuanqu crossing to Mianchi, Henan",
+     "ll": [
+      111.9,
+      34.85
+     ],
+     "q": "approx",
+     "r": 35,
+     "note": "Its Provisional 29th Division and some Hebei militia held the river defence and fell back almost without fighting when the Japanese 69th Division crossed on the night of 9 May 1944. [[bk:guo-zhengmian:p1256]] [[bk:guo-zhengmian:p1258]]",
+     "src": [
+      "bk:guo-zhengmian:p1256",
+      "bk:guo-zhengmian:p1258"
+     ]
+    }
+   ],
+   "note": "Army of the 39th Army Group on the Yellow River at the west end of the First War Area in 1944; its Provisional 29th Division held the crossings near Mianchi.",
+   "src": [
+    "bk:guo-zhengmian:p1256",
+    "bk:hsu-chang:418"
+   ]
+  },
+  {
+   "id": "c-ag39",
+   "name": "39th Army Group",
+   "zh": "第三十九集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-04-17",
+     "place": "Yellow River south bank, Niukouyu to Mindizhen, Henan",
+     "ll": [
+      112.2,
+      34.85
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "One of four army groups (4th, 14th, 36th and 39th) held under direct war-area command on the river line; its own sector is not named. [[bk:guo-zhengmian:p1250]]",
+     "src": [
+      "bk:guo-zhengmian:p1250"
+     ]
+    }
+   ],
+   "note": "Gao Shuxun's army group (New 8th Army, 14th Army), on the western Yellow River defence.",
+   "src": [
+    "bk:guo-zhengmian:p1250",
+    "bk:hsu-chang:418"
+   ]
+  }
+ ],
+ "open": [
+  "The Hsu-Chang order of battle for the First War Area in 1939 (p289) lists the 2nd Army Group (30th, 42nd and 58th Armies, 40th Army under the war area) and 76th Army, but the same book (pp301, 345) and the existing battle rows place the 2nd Army Group, 30th and 68th Armies in the Fifth War Area (Dabie, Xinyang, Nanyang). They are left off the flood line for that reason.",
+  "No book read gives month-by-month garrison positions on the Kaifeng flood line in 1940-43. The 3rd Army Group (Sun Tonghsuan) is the only named formation; its 1940-41 rows are approximate and inferred from December 1939 and October 1941. Whether the 12th Army stayed with it is unknown.",
+  "Hsu-Chang names the 39th Army as the second force left at Kaifeng and Zhongmou on 31 May 1938; the Guo-Huang plan of the same day names the 37th Army instead. Both are marked disputed.",
+  "The Guo-Huang spring 1941 deployment writes '8th Army' for the 165th and New 27th Divisions; Hsu-Chang gives the 80th Army. Entered as the 80th.",
+  "The 78th Army against '79th' in the March 1944 strong-point orders (Hsu-Chang p417 against Guo-Huang p1251).",
+  "The id c-ag4 already carries a 1938 row for Xue Yue's 4th Army Group (Wuhan front, first-battles file) and a 1945 row for Sun Weiru's 4th Army Group. These are different formations sharing one id; the 1938 row should be moved to its own id.",
+  "The id c-ag15 and c-ag19 in earlier files are the Jiangxi-front army groups; the 1944 Henan 15th (Ho Zhuguo) and 19th (Chen Daqing) Army Groups are entered under c-ag15h and c-ag19h until someone confirms they are the same formations.",
+  "The existing 28th Army Group row (1944-04-17 to 05-25) says no sector is given; the Guo-Huang book gives its pre-battle sector, entered here as 1 January to 16 April 1944.",
+  "The Hsu-Chang winter 1944 order of battle (pp438-439) lists the First War Area's armies but no sectors; no rows were written for the second half of 1944.",
+  "Position of Bikou, Chaiqiao, Houchen and Niukouyu is estimated from modern maps; all rows that use them are marked with a radius."
+ ]
+}

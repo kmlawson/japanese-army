@@ -1,0 +1,96 @@
+{
+ "id": "x-shoji",
+ "name": "Shoji Detachment",
+ "ja": "東海林支隊",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "Shizuoka (230th Infantry)",
+ "raised": "1942-01-19",
+ "ended": "1942-11",
+ "fate": "merged",
+ "fateNote": "Reunited with the 38th Division on Guadalcanal, November 1942",
+ "tag": "Seized Kalijati airfield and entered Bandung",
+ "stays": [
+  {
+   "from": "1942-01-19",
+   "th": "IDC",
+   "army": "a16",
+   "place": "Cam Ranh Bay",
+   "note": "Sailed from Hong Kong to the staging area in Indochina."
+  },
+  {
+   "from": "1942-03-01",
+   "th": "DEI",
+   "army": "a16",
+   "place": "Eretan → Kalijati → Bandung, Java",
+   "note": "Captured the key airfield on the first day."
+  },
+  {
+   "from": "1942-10",
+   "th": "NGS",
+   "army": "a17",
+   "place": "Rabaul → Guadalcanal",
+   "note": "Landed on 15 October under the 2nd Division. Rottman has the 230th Infantry arriving from Rabaul on 10 and 14 October with the 2nd Division, ahead of the rest of the 38th Division [[bk:rottman-usmc:281]]."
+  }
+ ],
+ "regiments": [
+  "230th Infantry (Shizuoka)"
+ ],
+ "regimentNote": "The regiment's 3rd Battalion went to Palembang with the 38th Division's main body.",
+ "commanders": [
+  {
+   "name": "Shoji Toshinari",
+   "ja": "東海林俊成",
+   "from": "1942-01-19"
+  }
+ ],
+ "strengthNote": "5,910 men for Java. EN says only about 700 of some 3,000 men returned from Koli Point.",
+ "summary": "The 230th Infantry landed on its own in Java and captured the airfield at Kalijati, helping to force the Dutch surrender. In October 1942 it reached Guadalcanal ahead of its division and was worn away in the failed offensive.",
+ "story": [
+  {
+   "date": "1942-03-01",
+   "title": "Kalijati",
+   "text": "The detachment landed at Eretan and took the air base the same day."
+  },
+  {
+   "date": "1942-03",
+   "title": "Bandung",
+   "text": "It entered the city after the Dutch accepted surrender terms."
+  },
+  {
+   "date": "1942-10-24",
+   "title": "Henderson Field",
+   "text": "Shoji replaced Kawaguchi in command of the right wing. Most of his men failed to make contact with the American line."
+  },
+  {
+   "date": "1942-11-04",
+   "title": "Koli Point",
+   "text": "Sent east of the perimeter, the regiment was driven out and lost heavily on the march back."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d38",
+  "date": "1942-01-19"
+ },
+ "mergeTo": {
+  "unit": "d38",
+  "date": "1942-11"
+ },
+ "sources": [
+  "ja:歩兵第230連隊",
+  "ja:蘭印作戦",
+  "en:Battle of Java (1942)",
+  "en:Battle for Henderson Field",
+  "en:Guadalcanal campaign",
+  "bk:rottman-usmc:281",
+  "bk:hayashi-kogun:59"
+ ],
+ "uncertain": [
+  "The expected arc ended the detachment in Java. The regiment page shows it landing on Guadalcanal under the 2nd Division before the 38th Division arrived, so the merge is placed in November 1942. This is an inference.",
+  "Its return from Java before October 1942 is not dated in the cache.",
+  "Rottman confirms that the 230th Infantry was detached from the 38th Division and came in with the 2nd (Sendai) Division on 10 and 14 October, while the 228th and 229th Infantry arrived 26 October to 2 November [[bk:rottman-usmc:281]]. Rottman also records a November patrol by the 2nd Raider Battalion that killed 488 men of the 230th and a battalion of the 228th [[bk:rottman-usmc:281]].",
+  "Hayashi says Kawaguchi's offensive on Guadalcanal began in September and treats the October offensive as the second major effort; he does not mention Shoji [[bk:hayashi-kogun:59]]."
+ ]
+}

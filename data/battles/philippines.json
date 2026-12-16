@@ -1,0 +1,2304 @@
+{
+ "id": "philippines",
+ "title": "The Philippines, 1941-42 and 1944-45",
+ "ja": "フィリピンの戦い",
+ "from": "1941-12-08",
+ "to": "1945-09-08",
+ "place": "Philippine Islands",
+ "events": [
+  "luzon41",
+  "davao",
+  "bataan1",
+  "bataan2",
+  "visayas42",
+  "leyte",
+  "luzon45",
+  "mindanao45"
+ ],
+ "lead": "The Army took the Philippines in five months in 1941-42, with a Formosa division, a Kyoto division and a weak garrison brigade, and it lost about 10,000 men doing so (Rottman; the Japanese article counts about 4,400 dead and 6,800 wounded) [[bk:rottman-conquest:73; ja:フィリピンの戦い (1941年-1942年)]]. It came back to the islands in 1944 as a defeated army. Divisions from Manchuria, China and Korea were shipped to Leyte and Luzon, most of them under American air and submarine attack, and were used up piecemeal. After the spring of 1945 most of the Japanese dead were men who starved, fell sick or were killed by guerrillas. More than 100,000 civilians died in Manila alone.",
+ "why": [
+  "The islands sat across the sea lanes to Borneo and Java, and the Army's plan for 1941 was to seize them in about 45 days. It took 150. The 14th Army was weakened by orders from above. Southern Army and Imperial Headquarters took the 48th Division, the army's motorized main force, for Java in early January, and Bataan was left mainly to a second-line brigade with part of the 16th Division. They were thrown against fixed positions held by well above what the staff had guessed.",
+  "In 1944 the argument was over where to fight. Yamashita Tomoyuki, who took over the new 14th Area Army in late September, planned the main battle on Luzon. Southern Army and Imperial Headquarters, believing the navy's false claims of carriers sunk off Taiwan, ordered it on Leyte on 22 October. Parts of six divisions and two or more brigades went to Leyte and were lost there. Luzon was then defended from the mountains, with no supply line to them, and the Japanese article says the Philippines cost the Army more dead than any other front of the Pacific War."
+ ],
+ "facts": [
+  {
+   "label": "Japanese army dead, 1944-45",
+   "value": "336,352 killed or dead of disease: Leyte 80,557, Luzon 205,535, central and southern islands 50,260 (the same article's box says 430,000)",
+   "src": [
+    "ja:フィリピンの戦い (1944年-1945年)"
+   ]
+  },
+  {
+   "label": "US Army casualties, 1944-45",
+   "value": "13,973 killed or dead of disease in the whole campaign (Leyte 3,593, Luzon 8,310, central and southern islands 2,070); 48,541 wounded; Luzon alone also 93,422 sick",
+   "src": [
+    "ja:フィリピンの戦い (1944年-1945年)"
+   ]
+  },
+  {
+   "label": "Leyte",
+   "value": "84,006 Japanese took part and 79,261 died. US Army: 3,504 killed, 11,991 wounded",
+   "src": [
+    "ja:レイテ島の戦い",
+    "en:Battle of Leyte"
+   ]
+  },
+  {
+   "label": "Manila, 3 Feb to 3 Mar 1945",
+   "value": "About 12,000 Japanese dead; US 1,010 to 1,020 killed, about 5,600 wounded; 100,000 or more civilians dead",
+   "src": [
+    "ja:マニラの戦い (1945年)",
+    "en:Battle of Manila (1945)"
+   ]
+  },
+  {
+   "label": "Luzon groups, Jan 1945",
+   "value": "Shobu about 152,000, Shimbu about 105,000, Kembu about 30,000",
+   "src": [
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "label": "Conquest of 1941-42",
+   "value": "About 10,000 Japanese dead out of 142,000 men (Rottman); the Japanese article's box gives 4,130 killed, 287 missing and 6,808 wounded, navy not counted; more than 70,000 prisoners at Bataan",
+   "src": [
+    "bk:rottman-conquest:72-73",
+    "ja:フィリピンの戦い (1941年-1942年)"
+   ]
+  },
+  {
+   "label": "Mindanao, 30th Division",
+   "value": "2,500 killed, 2,100 dead of sickness, 5,600 missing; about 3,000 survivors",
+   "src": [
+    "ja:ミンダナオ島の戦い"
+   ]
+  },
+  {
+   "label": "Surrender",
+   "value": "Yamashita signed on 3 Sep 1945; Yokoyama of the Shimbu Group on 8 Sep",
+   "src": [
+    "ja:フィリピンの戦い (1944年-1945年)",
+    "ja:ルソン島の戦い"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "philippines",
+   "title": "The islands: landings and the main groups",
+   "labels": [
+    {
+     "n": "Manila",
+     "at": [
+      120.98,
+      14.6
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Lingayen Gulf",
+     "at": [
+      120.2,
+      16.1
+     ],
+     "k": "beach",
+     "side": "l"
+    },
+    {
+     "n": "Lamon Bay",
+     "at": [
+      121.8,
+      14.1
+     ],
+     "k": "beach",
+     "side": "r"
+    },
+    {
+     "n": "Legaspi",
+     "at": [
+      123.75,
+      13.14
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Davao",
+     "at": [
+      125.61,
+      7.07
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Jolo",
+     "at": [
+      121.0,
+      6.05
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Zamboanga",
+     "at": [
+      122.07,
+      6.91
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Cebu",
+     "at": [
+      123.9,
+      10.3
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Panay",
+     "at": [
+      122.5,
+      11.0
+     ],
+     "k": "point",
+     "side": "l"
+    },
+    {
+     "n": "Leyte",
+     "at": [
+      124.8,
+      11.0
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Mindoro",
+     "at": [
+      121.1,
+      12.4
+     ],
+     "k": "point",
+     "side": "l"
+    },
+    {
+     "n": "Palawan",
+     "at": [
+      118.74,
+      9.74
+     ],
+     "k": "point",
+     "side": "l"
+    },
+    {
+     "n": "Baguio",
+     "at": [
+      120.59,
+      16.41
+     ],
+     "k": "hill",
+     "side": "t"
+    },
+    {
+     "n": "Aparri",
+     "at": [
+      121.65,
+      18.36
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Illana Bay",
+     "at": [
+      124.1,
+      7.2
+     ],
+     "k": "beach",
+     "side": "b"
+    },
+    {
+     "n": "Corregidor",
+     "at": [
+      120.58,
+      14.38
+     ],
+     "k": "point",
+     "side": "b"
+    },
+    {
+     "n": "Philippine Sea",
+     "at": [
+      126.0,
+      12.5
+     ],
+     "k": "sea"
+    },
+    {
+     "n": "South China Sea",
+     "at": [
+      118.0,
+      14.5
+     ],
+     "k": "sea"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       121.0,
+       19.4
+      ],
+      [
+       121.6,
+       18.4
+      ]
+     ],
+     "label": "Aparri, 10 Dec"
+    },
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       119.0,
+       18.9
+      ],
+      [
+       120.35,
+       17.6
+      ]
+     ],
+     "label": "Vigan, 10 Dec"
+    },
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       118.4,
+       17.2
+      ],
+      [
+       120.3,
+       16.3
+      ]
+     ],
+     "label": "48th Div, 22 Dec"
+    },
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       123.3,
+       15.0
+      ],
+      [
+       121.8,
+       14.15
+      ]
+     ],
+     "label": "16th Div, 24 Dec"
+    },
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       127.5,
+       6.3
+      ],
+      [
+       125.7,
+       7.0
+      ]
+     ],
+     "label": "Davao, 20 Dec"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       124.2,
+       11.6
+      ],
+      [
+       124.1,
+       10.8
+      ],
+      [
+       123.95,
+       10.32
+      ]
+     ],
+     "label": "Cebu, 10 Apr"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       121.5,
+       19.2
+      ],
+      [
+       120.9,
+       14.7
+      ]
+     ],
+     "label": "Divisions from China, Manchuria, Korea"
+    },
+    {
+     "p": [
+      4,
+      5
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       126.2,
+       11.5
+      ],
+      [
+       125.05,
+       11.0
+      ]
+     ],
+     "label": "Sixth Army, 20 Oct"
+    },
+    {
+     "p": [
+      4,
+      5
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       120.9,
+       14.5
+      ],
+      [
+       121.5,
+       12.6
+      ],
+      [
+       124.1,
+       11.0
+      ]
+     ],
+     "label": "Ormoc convoys"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       118.8,
+       16.6
+      ],
+      [
+       120.2,
+       16.1
+      ]
+     ],
+     "label": "Lingayen, 9 Jan"
+    },
+    {
+     "p": [
+      12
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       122.0,
+       8.5
+      ],
+      [
+       122.07,
+       6.95
+      ]
+     ],
+     "label": "Zamboanga, 10 Mar"
+    },
+    {
+     "p": [
+      12
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       123.5,
+       6.0
+      ],
+      [
+       124.1,
+       7.15
+      ]
+     ],
+     "label": "Illana Bay, 17 Apr"
+    },
+    {
+     "p": [
+      12
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       124.15,
+       10.1
+      ],
+      [
+       123.87,
+       10.27
+      ]
+     ],
+     "label": "Cebu, 26 Mar"
+    }
+   ]
+  },
+  {
+   "key": "leyte",
+   "title": "Leyte, October to December 1944",
+   "labels": [
+    {
+     "n": "Tacloban",
+     "at": [
+      125.0,
+      11.24
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Dulag",
+     "at": [
+      125.03,
+      10.95
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Carigara",
+     "at": [
+      124.69,
+      11.3
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Breakneck Ridge",
+     "at": [
+      124.68,
+      11.2
+     ],
+     "k": "hill",
+     "side": "l"
+    },
+    {
+     "n": "Ormoc",
+     "at": [
+      124.6,
+      11.0
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Palompon",
+     "at": [
+      124.38,
+      11.05
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Burauen airfields",
+     "at": [
+      124.9,
+      10.9
+     ],
+     "k": "air",
+     "side": "r"
+    },
+    {
+     "n": "Albuera",
+     "at": [
+      124.78,
+      10.82
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Baybay",
+     "at": [
+      124.8,
+      10.68
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Ipil landing",
+     "at": [
+      124.62,
+      10.95
+     ],
+     "k": "beach",
+     "side": "b"
+    },
+    {
+     "n": "Ormoc Bay",
+     "at": [
+      124.5,
+      10.9
+     ],
+     "k": "sea"
+    },
+    {
+     "n": "Leyte Gulf",
+     "at": [
+      125.2,
+      10.7
+     ],
+     "k": "sea"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      4
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       125.35,
+       11.3
+      ],
+      [
+       125.03,
+       11.2
+      ]
+     ],
+     "label": "X Corps, 20 Oct"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       125.35,
+       10.9
+      ],
+      [
+       125.04,
+       10.95
+      ]
+     ],
+     "label": "XXIV Corps"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       124.1,
+       10.8
+      ],
+      [
+       124.58,
+       10.99
+      ]
+     ],
+     "label": "1st Division, 1 Nov"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       124.6,
+       11.0
+      ],
+      [
+       124.68,
+       11.2
+      ]
+     ],
+     "label": "to Breakneck Ridge"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       124.69,
+       11.3
+      ],
+      [
+       124.68,
+       11.2
+      ],
+      [
+       124.62,
+       11.05
+      ]
+     ],
+     "label": "Ormoc Valley"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       124.95,
+       10.7
+      ],
+      [
+       124.62,
+       10.93
+      ]
+     ],
+     "label": "77th Div, 7 Dec"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       124.7,
+       10.9
+      ],
+      [
+       124.88,
+       10.9
+      ]
+     ],
+     "label": "Burauen raid"
+    },
+    {
+     "p": [
+      5,
+      6
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       124.6,
+       11.0
+      ],
+      [
+       124.4,
+       11.05
+      ]
+     ],
+     "label": "Withdrawal to Palompon"
+    },
+    {
+     "p": [
+      5,
+      6
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       124.5,
+       10.95
+      ],
+      [
+       124.3,
+       11.0
+      ],
+      [
+       124.37,
+       11.05
+      ]
+     ],
+     "label": "Palompon, 25 Dec"
+    }
+   ]
+  },
+  {
+   "key": "luzon",
+   "title": "Luzon, January to June 1945",
+   "labels": [
+    {
+     "n": "Manila",
+     "at": [
+      120.98,
+      14.6
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Lingayen Gulf",
+     "at": [
+      120.2,
+      16.1
+     ],
+     "k": "beach",
+     "side": "l"
+    },
+    {
+     "n": "Clark Field",
+     "at": [
+      120.55,
+      15.19
+     ],
+     "k": "air",
+     "side": "l"
+    },
+    {
+     "n": "Baguio",
+     "at": [
+      120.59,
+      16.41
+     ],
+     "k": "hill",
+     "side": "l"
+    },
+    {
+     "n": "Balete Pass",
+     "at": [
+      120.95,
+      16.1
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Salacsac Pass",
+     "at": [
+      120.85,
+      16.1
+     ],
+     "k": "hill",
+     "side": "l"
+    },
+    {
+     "n": "San Jose",
+     "at": [
+      120.99,
+      15.8
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Aparri",
+     "at": [
+      121.65,
+      18.36
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Kiangan",
+     "at": [
+      121.1,
+      16.78
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Bataan",
+     "at": [
+      120.45,
+      14.55
+     ],
+     "k": "point",
+     "side": "l"
+    },
+    {
+     "n": "Nasugbu",
+     "at": [
+      120.63,
+      14.07
+     ],
+     "k": "beach",
+     "side": "l"
+    },
+    {
+     "n": "Ipo",
+     "at": [
+      121.15,
+      14.78
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Cagayan Valley",
+     "at": [
+      121.6,
+      17.3
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Batangas",
+     "at": [
+      121.05,
+      13.76
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Lamon Bay",
+     "at": [
+      121.8,
+      14.1
+     ],
+     "k": "beach",
+     "side": "r"
+    },
+    {
+     "n": "Lupao",
+     "at": [
+      120.9,
+      15.9
+     ],
+     "k": "town",
+     "side": "t"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       119.2,
+       16.4
+      ],
+      [
+       120.2,
+       16.1
+      ]
+     ],
+     "label": "Sixth Army, 9 Jan"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       120.3,
+       16.0
+      ],
+      [
+       120.5,
+       15.5
+      ],
+      [
+       120.7,
+       15.2
+      ]
+     ],
+     "label": "to Clark"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       120.55,
+       16.15
+      ],
+      [
+       120.6,
+       15.9
+      ]
+     ],
+     "label": "Shigemi tanks, 16 Jan"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       120.55,
+       15.35
+      ],
+      [
+       120.45,
+       15.15
+      ]
+     ],
+     "label": "XIV Corps, 25 Jan"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       120.7,
+       15.2
+      ],
+      [
+       120.95,
+       14.8
+      ],
+      [
+       120.98,
+       14.6
+      ]
+     ],
+     "label": "To Manila, 3 Feb"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       120.2,
+       14.2
+      ],
+      [
+       120.62,
+       14.08
+      ]
+     ],
+     "label": "Nasugbu, 31 Jan"
+    },
+    {
+     "p": [
+      10
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       121.0,
+       14.55
+      ],
+      [
+       121.15,
+       14.75
+      ]
+     ],
+     "label": "Shimbu line"
+    },
+    {
+     "p": [
+      11
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       120.5,
+       16.0
+      ],
+      [
+       120.58,
+       16.4
+      ]
+     ],
+     "label": "Baguio, 26 Apr"
+    },
+    {
+     "p": [
+      11
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       120.99,
+       15.8
+      ],
+      [
+       120.95,
+       16.1
+      ],
+      [
+       121.05,
+       16.3
+      ],
+      [
+       121.15,
+       16.5
+      ]
+     ],
+     "label": "Route 5, Balete"
+    },
+    {
+     "p": [
+      11
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       120.59,
+       16.41
+      ],
+      [
+       121.1,
+       16.7
+      ],
+      [
+       121.5,
+       17.3
+      ]
+     ],
+     "label": "Yamashita to the Cagayan"
+    }
+   ]
+  },
+  {
+   "key": "manilabay",
+   "title": "Manila Bay, 1942 and 1945",
+   "labels": [
+    {
+     "n": "Manila",
+     "at": [
+      120.98,
+      14.6
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Intramuros",
+     "at": [
+      120.97,
+      14.59
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Corregidor",
+     "at": [
+      120.58,
+      14.38
+     ],
+     "k": "point",
+     "side": "b"
+    },
+    {
+     "n": "Mariveles",
+     "at": [
+      120.5,
+      14.43
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Cavite",
+     "at": [
+      120.9,
+      14.48
+     ],
+     "k": "point",
+     "side": "b"
+    },
+    {
+     "n": "Nasugbu",
+     "at": [
+      120.63,
+      14.07
+     ],
+     "k": "beach",
+     "side": "b"
+    },
+    {
+     "n": "Fort McKinley",
+     "at": [
+      121.04,
+      14.54
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Ipo Dam",
+     "at": [
+      121.15,
+      14.78
+     ],
+     "k": "hill",
+     "side": "t"
+    },
+    {
+     "n": "Manila Bay",
+     "at": [
+      120.75,
+      14.5
+     ],
+     "k": "sea"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       120.52,
+       14.45
+      ],
+      [
+       120.6,
+       14.4
+      ]
+     ],
+     "label": "Landing, 5 May 1942"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       120.4,
+       14.2
+      ],
+      [
+       120.58,
+       14.37
+      ]
+     ],
+     "label": "Corregidor, 16 Feb 1945"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       120.97,
+       14.8
+      ],
+      [
+       120.98,
+       14.65
+      ]
+     ],
+     "label": "Into Manila"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       120.63,
+       14.1
+      ],
+      [
+       120.9,
+       14.4
+      ],
+      [
+       120.97,
+       14.58
+      ]
+     ],
+     "label": "11th Airborne"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1941-12-08",
+   "to": "1942-01-07",
+   "title": "Landings and the road to Manila",
+   "at": [
+    120.3,
+    16.1
+   ],
+   "units": [
+    "d48",
+    "d16",
+    "ib65",
+    "x-miura",
+    "x-sakaguchi"
+   ],
+   "text": "The 14th Army under Homma Masaharu began with about 37,000 men in three formations: the 16th Division (14,674), the 48th (15,663) and the 65th Brigade (6,659). Small landings came first. Batan on 8 December, Aparri and Vigan on the 10th, Legaspi on the 12th, Davao on the 20th and Jolo on the 24th. The 48th Division, from Formosa, landed in Lingayen Gulf on 22 December in a rainstorm with light resistance. The 16th, from Japan, came ashore at Lamon Bay on the 24th. MacArthur fell back on Bataan, and Manila was declared open. The army entered it on 2 January. Japanese losses to 6 January were 627 dead and 1,282 wounded. Homma told his officers not to burn, rape or plunder.",
+   "src": [
+    "bk:rottman-conquest:59-60",
+    "bk:rottman-conquest:60-65",
+    "bk:drea-imperial:223",
+    "ja:フィリピンの戦い (1941年-1942年)",
+    "en:Philippines campaign (1941–1942)"
+   ]
+  },
+  {
+   "from": "1942-01-09",
+   "to": "1942-04-11",
+   "title": "Bataan and the death march",
+   "at": [
+    120.45,
+    14.55
+   ],
+   "units": [
+    "ib65",
+    "d16",
+    "d4",
+    "x-nagano"
+   ],
+   "text": "The 48th Division and most of the 5th Air Group were sent to Java, Burma and Thailand, and Bataan was left to the 65th Brigade. It was a garrison brigade with a month of company training. It attacked on 9 January and stalled. Japanese battalions landed behind the lines on the west coast and were wiped out. The Japanese article says the brigade lost about two thirds of its strength [[ja:フィリピンの戦い (1941年-1942年)]]; Rottman gives the army's Bataan losses as 7,000 dead and wounded plus 10,000 sick [[bk:rottman-conquest:68]]. Homma halted the offensive on 8 February. The 4th Division came from Shanghai with about 11,000 men, joined by the Nagano Detachment from northern Indochina [[ja:第21師団 (日本軍)]] and heavy guns from Hong Kong and Malaya. The final attack began on 3 April and the garrison surrendered on 9 April. The staff had guessed at far fewer defenders. The prisoners numbered more than 70,000, and the march to Camp O'Donnell began. Morton says the 65th Brigade reached Luzon on New Year's Day, three weeks earlier than planned, to replace the 48th Division, and that its own commander called it \"absolutely unfit for combat duty.\" Homma's army lost almost 7,000 men from 6 January to 1 March, 2,700 of them killed, and between 10,000 and 12,000 more were sick with malaria, beriberi and dysentery. Rottman adds that between 23 and 30 January the Navy's Rifle Battalion, with 120 Marines, wiped out a landing force of 300 men of the 2nd Battalion, 20th Infantry, 16th Division, at Longoskawayan Point near Mariveles.",
+   "src": [
+    "ja:フィリピンの戦い (1941年-1942年)",
+    "bk:rottman-conquest:67-68",
+    "bk:rottman-conquest:68-69",
+    "bk:rottman-conquest:19",
+    "bk:ness-1:23",
+    "bk:drea-imperial:224",
+    "ja:第21師団 (日本軍)",
+    "bk:morton-strategy:182",
+    "bk:morton-strategy:184",
+    "bk:rottman-usmc:268"
+   ]
+  },
+  {
+   "from": "1942-04-10",
+   "to": "1942-06-09",
+   "title": "Corregidor and the south",
+   "at": [
+    120.58,
+    14.38
+   ],
+   "units": [
+    "d4",
+    "d16",
+    "x-nagano",
+    "x-kawaguchi",
+    "x-41inf",
+    "x-miura"
+   ],
+   "text": "Corregidor was bombed from late December and shelled from February, and heavy guns on the tip of Bataan joined in from 14 April. On the night of 5 May two battalions of the 61st Infantry and part of the 7th Tank Regiment landed on the northeast end. Wainwright asked for terms at noon on 6 May. Homma would accept only a surrender of all Philippine forces, and Wainwright agreed. In the south the Kawaguchi Detachment landed on Cebu on 10 April and the Kawamura Detachment, built on the 41st Infantry, on Panay on 16 April (Ness says it came from Malaya, Rottman from Thailand). Formal surrenders ran from 10 to 26 May and the last on 9 June. The Nagano Detachment took Negros, Bohol, Leyte and Samar between 20 and 25 May [[bk:rottman-conquest:72]]. Rottman gives the landing battalions as the 790-man 1st and 785-man 2nd Battalions of the 61st Infantry, with a platoon of the 7th Tank Regiment, and the 880-man 3rd Battalion landing at dawn on 6 May. The 33rd Infantry of the 16th Division took Caballo, Carabao and El Fraile Islands on 7 May. Morton says 600 to 800 of the American garrison were dead and about 1,000 wounded, and that Homma was relieved after the loss of face.",
+   "src": [
+    "bk:rottman-conquest:71",
+    "bk:rottman-conquest:72",
+    "bk:rottman-conquest:72-73",
+    "ja:フィリピンの戦い (1941年-1942年)",
+    "bk:rottman-usmc:270",
+    "bk:rottman-usmc:271",
+    "bk:morton-strategy:268"
+   ]
+  },
+  {
+   "from": "1944-07-28",
+   "to": "1944-10-19",
+   "title": "A new army from China and Manchuria",
+   "at": [
+    120.9,
+    14.6
+   ],
+   "units": [
+    "d16",
+    "d30",
+    "d1",
+    "d26",
+    "d8",
+    "t2",
+    "d102",
+    "d103",
+    "d105",
+    "d100"
+   ],
+   "text": "After 1942 only the 16th Division stayed in the islands, and it moved to Leyte in March 1944 [[bk:ness-1:57]], though the Japanese division page says August [[ja:第16師団 (日本軍)]]. The independent brigades were rebuilt as the 100th, 102nd, 103rd and 105th Divisions. The 30th came from Korea in May and the 26th from north China. The 8th and the 2nd Armored Division came from Manchuria, and the 1st was brought from Manchuria through Shanghai. The 14th Area Army was activated that summer, and Yamashita replaced Kuroda in late September. American submarines sank many transports on the way. About 5,000 men of the 26th Division were lost on four ships on 31 July. Yamashita could not command the air army or the shipping, which answered to Southern Army. Hayashi says Southern Army headquarters moved from Singapore to Manila in mid-May 1944 and left for Saigon on 17 November, in the middle of the Leyte fighting. He confirms that the Fourteenth Army was replaced by the area army on 4 August 1944.",
+   "src": [
+    "bk:ness-1:57-58",
+    "bk:drea-service:39",
+    "bk:drea-service:40",
+    "bk:drea-service:130",
+    "ja:レイテ島の戦い",
+    "ja:フィリピンの戦い (1944年-1945年)",
+    "bk:hayashi-kogun:126",
+    "bk:hayashi-kogun:128",
+    "bk:hayashi-kogun:129"
+   ]
+  },
+  {
+   "from": "1944-10-20",
+   "to": "1944-11-10",
+   "title": "Leyte: the landing and the first convoys",
+   "at": [
+    124.95,
+    11.1
+   ],
+   "units": [
+    "d16",
+    "d1",
+    "d30",
+    "d26",
+    "x-102leyte"
+   ],
+   "text": "Sixth Army put four divisions ashore at Tacloban and Dulag on 20 October, and the 16th Division fell back inland. On the 22nd Southern Army overruled Yamashita and made Leyte the decisive battle. Reinforcement ran through Ormoc on the west coast. The 41st Infantry of the 30th Division came on a cruiser on 24 October. The 1st Division, 13,000 strong, left Shanghai for Luzon on 18 October, called at San Fernando and Manila, sailed for Ormoc on 31 October and landed on 1 November, losing one transport. Its orders had been carried by hand since Manchuria to avoid radio. The 26th Division followed on 9 November with little equipment. The Japanese article counts nine convoys that landed about 45,000 men and 10,000 tons of supplies. Hayashi says Yamashita rushed the 1st Division to Leyte about 27 October, that the 16th Division had fallen to about 3,500 men, and that the Americans held all five Leyte airfields by 26 October.",
+   "src": [
+    "bk:drea-service:127",
+    "bk:drea-service:139-141",
+    "ja:レイテ島の戦い",
+    "ja:フィリピンの戦い (1944年-1945年)",
+    "en:Battle of Leyte",
+    "bk:drea-service:140",
+    "bk:hayashi-kogun:125"
+   ]
+  },
+  {
+   "from": "1944-11-11",
+   "to": "1944-12-25",
+   "title": "Leyte: Breakneck Ridge and Ormoc",
+   "at": [
+    124.6,
+    11.0
+   ],
+   "units": [
+    "d1",
+    "d26",
+    "d16",
+    "x-102leyte",
+    "imb68"
+   ],
+   "text": "The third convoy was destroyed on 11 November and the 68th Brigade was mauled off San Isidro on 7 December. The 1st Division held Breakneck Ridge and the Limon Pass road for more than a month. The 26th Division and 16th Division remnants attacked the Burauen airfields from 5 December, with men of the 3rd and 4th Parachute Regiments dropping on 6 December. The 77th US Division landed south of Ormoc on 7 December and took the town on 10 and 11 December. The 1st Division withdrew toward Palompon on 21 December. The Americans took Palompon on 25 December and announced the end of organized resistance. The 16th Division was down to about 3,800 men by 20 November. Hayashi puts the paratroop drop on the evening of 5 December and the glider landing of the 1st Raiding Group on the evening of the 6th, and says the 68th Brigade never reached the battlefield. He gives 26th Division arrival as 7 November, mostly stripped of heavy weapons on the way.",
+   "src": [
+    "bk:drea-service:68",
+    "ja:レイテ島の戦い",
+    "en:Battle of Leyte",
+    "bk:ness-1:383",
+    "ja:フィリピンの戦い (1944年-1945年)",
+    "bk:hayashi-kogun:125",
+    "bk:hayashi-kogun:126"
+   ]
+  },
+  {
+   "from": "1944-12-15",
+   "to": "1945-04-19",
+   "title": "Leyte: the end, and Mindoro",
+   "at": [
+    124.4,
+    11.05
+   ],
+   "units": [
+    "d1",
+    "d26",
+    "d16",
+    "x-102leyte"
+   ],
+   "text": "Eighth Army took over on 26 December. About 20,000 Japanese were left on Leyte, half of them gathered near Kangiporo on the west coast. Landing craft took about 800 men to Cebu in mid-January, mostly from the 1st Division, before the last boats were lost. Others escaped on rafts and canoes. The 35th Army headquarters reached Cebu on 24 March. Its commander, Suzuki Sosaku, was killed on 19 April while crossing to Mindanao by canoe under air attack. Mindoro, held by two companies, fell from 15 December, and Imperial Headquarters stopped sending men. Many of those left behind starved in the hills. Some units have never been traced. Japan lost 79,261 of 84,006 men sent. Hayashi puts Japanese strength on Leyte at about 11,000 about 22 December, when Yamashita ordered Suzuki to fight on by himself, and says the Americans landed about two regiments on Mindoro on 15 December against two companies.",
+   "src": [
+    "bk:ness-1:57-58",
+    "ja:レイテ島の戦い",
+    "ja:ミンダナオ島の戦い",
+    "ja:フィリピンの戦い (1944年-1945年)",
+    "bk:ness-1:59",
+    "bk:hayashi-kogun:126",
+    "bk:hayashi-kogun:127"
+   ]
+  },
+  {
+   "from": "1945-01-06",
+   "to": "1945-02-15",
+   "title": "Lingayen and the tank fight",
+   "at": [
+    120.45,
+    16.05
+   ],
+   "units": [
+    "t2",
+    "d23"
+   ],
+   "text": "After three days of naval bombardment four US divisions landed on 9 January between Dagupan and Alacan. The Japanese did not contest the beach. A boat unit sank one landing ship and damaged several. On the night of 16 January battalions of the 23rd Division and the 58th Brigade attacked with the Shigemi Detachment, which had about 60 tanks. That detachment was destroyed at San Manuel on 27 January. In tank fights at Lupao and San Jose the 2nd Armored Division lost nearly all its tanks by mid-February. Its infantry fought on as foot soldiers. The northern forces used the time to carry supplies into the mountains.  Hayashi says about 70,000 Americans were ashore by sunset on 9 January and that the assault boats damaged at least twenty vessels in the night.",
+   "src": [
+    "bk:ness-1:60-61",
+    "bk:ness-1:300",
+    "ja:ルソン島の戦い",
+    "en:Battle of Luzon",
+    "bk:hayashi-kogun:130"
+   ]
+  },
+  {
+   "from": "1945-01-20",
+   "to": "1945-04-05",
+   "title": "Clark Field and the Kembu Group",
+   "at": [
+    120.55,
+    15.2
+   ],
+   "units": [
+    "t2",
+    "x-nagayoshi"
+   ],
+   "text": "The Kembu Group under Tsukada Rikichi had about 30,000 men, but most were air and navy ground staff from 13 airfields. Only about 3,000 were infantry, mainly a glider regiment and a mobile infantry regiment from the 2nd Armored Division. The Americans of XIV Corps began their attack on 25 January and claimed Clark on the 30th. The Japanese fell back to second positions in the foothills. Bulldozers cut roads for American tanks where the Japanese had thought none could go. On 5 April, after hearing of the Okinawa landing, Tsukada dissolved the group into small guerrilla parties. About 1,200 army and 2,400 navy men were still under control then.",
+   "src": [
+    "bk:ness-1:383",
+    "ja:ルソン島の戦い",
+    "en:Battle of Luzon"
+   ]
+  },
+  {
+   "from": "1945-02-03",
+   "to": "1945-03-03",
+   "title": "Manila",
+   "at": [
+    120.98,
+    14.6
+   ],
+   "units": [],
+   "text": "Yamashita meant to leave Manila open and moved his headquarters to Baguio. Imperial Headquarters, the 4th Air Army and the navy would not agree. Rear Admiral Iwabuchi Sanji built a Manila Naval Defense Force of about 10,000 sailors from the 31st Base Force and from sunk ships, with about 4,300 army troops under Colonel Noguchi, many of them Japanese civilians called up in October. Few had ground training. US troops entered on 3 February and the fighting went street by street. Iwabuchi was ordered out, came back into the city, and held it. The last breakout on 25 February failed, and he killed himself on the 26th. About 12,000 Japanese died. On Corregidor, 36 attack boats sortied on 15 February and sank at most three landing craft. The Americans landed on the 16th. Hayashi says the Fourth Air Army commander, Tominaga, stayed in Manila until 7 January, and that U.S. troops landed near Subic Bay on 29 January and paratroopers dropped at Nasugbu on 31 January, reaching Nichols Field on 6 February. He says the Americans landed on the tip of Bataan on 15 February and paratroopers came down on Corregidor the next day.",
+   "src": [
+    "bk:edgerton-warriors:292-293",
+    "ja:マニラの戦い (1945年)",
+    "ja:ルソン島の戦い",
+    "en:Battle of Manila (1945)",
+    "bk:hayashi-kogun:130",
+    "bk:hayashi-kogun:131"
+   ]
+  },
+  {
+   "from": "1945-02-23",
+   "to": "1945-09-08",
+   "title": "Shimbu: south of Manila",
+   "at": [
+    121.3,
+    14.5
+   ],
+   "units": [
+    "d8",
+    "d105",
+    "x-ib81",
+    "x-ib82"
+   ],
+   "text": "The Shimbu Group under Yokoyama Shizuo held the hills east and south of Manila. It started with about 105,000 men, many of them sailors and shipping troops. After the 105th Division's headquarters and main body moved north, the group's strength was about one division, the 8th, plus the 105th's 81st and 82nd Brigades [[ja:第105師団 (日本軍)]]. The 6th and 43rd US Divisions began the encirclement on 23 February. A second Japanese counterattack in mid-March badly wounded the US 6th Division commander and killed a regiment commander [[ja:ルソン島の戦い]]. By April three US divisions were closing in, and the group was cut into three: the main body, the Fuji Force at Batangas and the Bicol Detachment. Its losses were 60,000 killed, 15,000 dead of disease and hunger, 13,000 missing and 1,600 captured.",
+   "src": [
+    "bk:ness-1:60-61",
+    "ja:ルソン島の戦い",
+    "en:Battle of Luzon"
+   ]
+  },
+  {
+   "from": "1945-02-24",
+   "to": "1945-06-30",
+   "title": "Shobu: Baguio, Balete Pass and the Cagayan Valley",
+   "at": [
+    121.1,
+    16.35
+   ],
+   "units": [
+    "d23",
+    "d10",
+    "d19",
+    "t2",
+    "d103",
+    "d105"
+   ],
+   "text": "Shobu, under Yamashita, held the northern mountains with the 10th, 19th, 23rd, 103rd and 105th Divisions, the broken 2nd Armored Division and two brigades. Two roads mattered: Route 11 to Baguio, held by the 23rd Division and the 58th Brigade, and Route 5 over Balete Pass into the rice-growing Cagayan Valley, held by the 10th Division. Baguio fell on 26 April. Yamashita's headquarters moved into the Cagayan Valley. The Americans took Salacsac Pass in April and May and Balete Pass in mid-May. The 25th and 32nd US Divisions lost about 1,500 killed. The Japanese lost at least 5,750 dead on the Salacsac route and most of their heavy weapons. The 105th Division's headquarters and main body fell back to Kiangan. Hayashi says U.S. troops entered Baguio on 23 April, took Balete Pass on 13 May and Banban on 5 June, and that Yamashita decided on 15 June to withdraw into the mountains of the upper Ashin River.",
+   "src": [
+    "bk:ness-1:60-61",
+    "ja:ルソン島の戦い",
+    "en:105th Division (Imperial Japanese Army)",
+    "bk:hayashi-kogun:131",
+    "bk:hayashi-kogun:132"
+   ]
+  },
+  {
+   "from": "1945-02-28",
+   "to": "1945-08-15",
+   "title": "Mindanao, the Visayas and Sulu",
+   "at": [
+    124.0,
+    8.0
+   ],
+   "units": [
+    "d30",
+    "d100",
+    "d102",
+    "d1"
+   ],
+   "text": "The 35th Army had been stripped for Leyte. On Mindanao the 100th Division held Davao and the 30th, with two of three regiments sent to Leyte, held the north. The Americans took Palawan on 28 February and landed at Zamboanga on 10 March. On 17 April the 24th US Division landed at Illana Bay, cut the island in two, and took Davao on 3 May. The 100th Division headquarters withdrew up the Davao River in late May. The 30th Division marched east to Agusan and lost men to hunger on the way. On Cebu, 14,500 mostly rear-area men fought the Americal Division from 26 March, with 8,500 guerrillas helping the Americans. Panay and Bohol fell with little resistance. On Jolo the 55th Brigade was nearly destroyed.",
+   "src": [
+    "ja:ミンダナオ島の戦い",
+    "ja:ビサヤ諸島の戦い",
+    "ja:フィリピンの戦い (1944年-1945年)",
+    "bk:ness-1:60-61"
+   ]
+  },
+  {
+   "from": "1945-08-15",
+   "to": "1945-09-08",
+   "title": "Surrender",
+   "at": [
+    120.6,
+    16.4
+   ],
+   "units": [
+    "d105",
+    "d8"
+   ],
+   "text": "The 14th Area Army headquarters learned of the surrender on 15 August. It saw its last duty as getting as many men home as it could. Yamashita accepted the ceasefire on 19 August, but it took half a year to reach every scattered party. The headquarters came down from the mountains on 31 August, and Yamashita came down to Kiangan on 2 September and signed at Baguio the next day [[ja:山下奉文]]. Yokoyama signed for the Shimbu Group on 8 September, and Morozumi of the 30th Division signed on Mindanao the same day. The Bicol Detachment came in on 20 November. Of perhaps 250,000 men in the Luzon mountains, about 50,000 were alive at the end. The Army records 336,352 dead in the islands after October 1944.",
+   "src": [
+    "ja:フィリピンの戦い (1944年-1945年)",
+    "ja:ルソン島の戦い",
+    "ja:ミンダナオ島の戦い",
+    "ja:山下奉文"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": null,
+   "name": "14th Army (1941-42)",
+   "role": "Conquest force: 16th and 48th Divisions, 65th Brigade, tank, artillery and shipping units",
+   "strength": "About 37,000 in the three main formations. The Japanese article gives 34,856 for the army proper, 4,633 shipping troops and 3,621 in the air group",
+   "commander": "Lt. Gen. Homma Masaharu",
+   "fate": "Passed to Imperial Headquarters 29 June 1942; became an area army in 1944",
+   "src": [
+    "bk:rottman-conquest:59-60",
+    "bk:rottman-conquest:73",
+    "ja:フィリピンの戦い (1941年-1942年)"
+   ]
+  },
+  {
+   "unit": "d48",
+   "name": "48th Division",
+   "role": "Landed at Lingayen on 22 Dec; Formosa unit, motorized",
+   "strength": "15,663",
+   "commander": "Lt. Gen. Tsuchihashi Yuitsu",
+   "fate": "Withdrawn for Java in January 1942; ended the war at Kupang, Timor",
+   "src": [
+    "bk:rottman-conquest:59-60",
+    "bk:rottman-conquest:67",
+    "ja:フィリピンの戦い (1941年-1942年)"
+   ]
+  },
+  {
+   "unit": "d16",
+   "name": "16th Division",
+   "role": "Landed at Lamon Bay on 24 Dec; garrisoned Luzon after Manila fell. Back on Leyte in 1944",
+   "strength": "14,674 in 1941; about 20,000 on Leyte (Japanese article); Hayashi says it had fallen to about 3,500 on Leyte",
+   "commander": "Lt. Gen. Morioka Susumu (1941); Lt. Gen. Makino Shiro (1944)",
+   "fate": "Destroyed on Leyte. 18,608 took part including Samar, 18,028 died",
+   "src": [
+    "bk:rottman-conquest:59-60",
+    "ja:レイテ島の戦い",
+    "bk:ness-1:57",
+    "bk:hayashi-kogun:125"
+   ]
+  },
+  {
+   "unit": "ib65",
+   "name": "65th Brigade",
+   "role": "Garrison brigade; first Bataan offensive, then the final assault (Morton: reached Luzon on 1 January 1942, three weeks early, and its commander called it unfit for combat)",
+   "strength": "6,659",
+   "commander": "Lt. Gen. Nara Akira",
+   "fate": "Lost about two thirds of its strength in January 1942; surrendered at Rabaul in 1945",
+   "src": [
+    "bk:rottman-conquest:59-60",
+    "bk:rottman-conquest:67",
+    "ja:フィリピンの戦い (1941年-1942年)",
+    "bk:morton-strategy:182"
+   ]
+  },
+  {
+   "unit": "d4",
+   "name": "4th Division",
+   "role": "From Shanghai in February 1942; the Corregidor assault",
+   "strength": "10,957",
+   "commander": "Lt. Gen. Kitano Kenzo",
+   "fate": "Took Corregidor; ended the war in Thailand",
+   "src": [
+    "bk:rottman-conquest:68",
+    "bk:rottman-conquest:71",
+    "ja:フィリピンの戦い (1941年-1942年)"
+   ]
+  },
+  {
+   "unit": "x-nagano",
+   "name": "Nagano Detachment",
+   "role": "62nd Infantry, 21st Division, from northern Indochina; east Bataan breakthrough",
+   "strength": "3,939",
+   "commander": "Maj. Gen. Nagano Kameichiro (commander of the 21st Infantry Group)",
+   "fate": "Rejoined the 21st Division in Indochina",
+   "src": [
+    "bk:rottman-conquest:69",
+    "ja:第21師団 (日本軍)"
+   ]
+  },
+  {
+   "unit": "x-kawaguchi",
+   "name": "Kawaguchi Detachment",
+   "role": "124th Infantry, 18th Division; Cebu, then Mindanao",
+   "strength": "3,622 (Rottman: 35th Brigade headquarters and the 124th Infantry)",
+   "commander": "Maj. Gen. Kawaguchi Kiyotake",
+   "fate": "Went on to Guadalcanal in September 1942; became part of the 31st Division in 1943",
+   "src": [
+    "bk:rottman-conquest:72",
+    "ja:フィリピンの戦い (1941年-1942年)",
+    "bk:rottman-conquest:69",
+    "bk:rottman-conquest:17"
+   ]
+  },
+  {
+   "unit": "x-41inf",
+   "name": "Kawamura Detachment (41st Infantry)",
+   "role": "5th Division, from Thailand or Malaya (sources differ); Panay, then Mindanao",
+   "strength": "2,667 (Rottman, Kawamura Detachment)",
+   "commander": "Kawamura Saburo (9th Infantry Brigade, detachment commander); Col. Yazawa Kiyomi (41st Infantry)",
+   "fate": "Left the Philippines in mid-1942 for New Guinea, where it was largely destroyed by January 1943; rebuilt in the 30th Division and died with it on Leyte",
+   "src": [
+    "bk:rottman-conquest:69",
+    "bk:rottman-conquest:72",
+    "bk:ness-1:45",
+    "ja:フィリピンの戦い (1941年-1942年)",
+    "ja:レイテ島の戦い",
+    "bk:rottman-conquest:17"
+   ]
+  },
+  {
+   "unit": "x-miura",
+   "name": "Miura Detachment",
+   "role": "1st Battalion, 33rd Infantry (16th Division) plus the 2nd Kure Special Naval Landing Force; landed at Davao on 20 Dec (the Kimura Detachment, 2,500 men, landed at Legaspi on 12 Dec)",
+   "strength": "Not given",
+   "commander": "Lt. Col. Miura Toshio",
+   "fate": "Returned to the 16th Division",
+   "src": [
+    "bk:rottman-conquest:61",
+    "ja:フィリピンの戦い (1941年-1942年)"
+   ]
+  },
+  {
+   "unit": "x-sakaguchi",
+   "name": "Sakaguchi Detachment",
+   "role": "146th Infantry, 56th Division; took Davao 20 Dec",
+   "strength": "About 5,000",
+   "commander": "Sakaguchi Shizuo",
+   "fate": "Went on to the Dutch East Indies; rejoined the 56th Division",
+   "src": [
+    "bk:rottman-conquest:61",
+    "ja:フィリピンの戦い (1941年-1942年)"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "14th Area Army (Shobu Group)",
+   "role": "Whole Philippines; headquarters Manila, then Baguio, then the Cagayan Valley",
+   "strength": "Shobu about 152,000, Shimbu about 105,000, Kembu about 30,000 in January 1945; Hayashi gives about 90,000 for the area army at the end of December 1944",
+   "commander": "Gen. Yamashita Tomoyuki (from 26 Sep 1944)",
+   "fate": "Surrendered 3 September 1945",
+   "src": [
+    "ja:ルソン島の戦い",
+    "bk:drea-service:39",
+    "bk:hayashi-kogun:129",
+    "bk:hayashi-kogun:130"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "35th Army",
+   "role": "Mindanao and the Visayas; ran the Leyte battle",
+   "strength": "Not given",
+   "commander": "Lt. Gen. Suzuki Sosaku",
+   "fate": "Headquarters left Leyte for Cebu 24 March; commander killed 19 April 1945",
+   "src": [
+    "ja:ミンダナオ島の戦い",
+    "ja:ビサヤ諸島の戦い",
+    "ja:レイテ島の戦い"
+   ]
+  },
+  {
+   "unit": "d1",
+   "name": "1st Division",
+   "role": "From Manchuria via Shanghai; Ormoc 1 Nov; Breakneck Ridge",
+   "strength": "13,000",
+   "commander": "Lt. Gen. Kataoka Tadasu",
+   "fate": "Wrecked on Leyte; about 800 reached Cebu by January and ceased fighting in September",
+   "src": [
+    "bk:drea-service:138",
+    "ja:レイテ島の戦い",
+    "ja:ビサヤ諸島の戦い"
+   ]
+  },
+  {
+   "unit": "d26",
+   "name": "26th Division",
+   "role": "From north China; reached Ormoc 9 Nov with little equipment",
+   "strength": "13,778 took part",
+   "commander": "Lt. Gen. Yamagata Tsuyuo (killed); then Maj. Gen. Kurisu Takeo (killed)",
+   "fate": "13,158 died",
+   "src": [
+    "ja:レイテ島の戦い",
+    "bk:drea-service:130"
+   ]
+  },
+  {
+   "unit": "imb68",
+   "name": "68th Brigade",
+   "role": "Convoy mauled near San Isidro on 7 Dec",
+   "strength": "6,392 took part",
+   "commander": "Maj. Gen. Kurisu Takeo; then Maj. Gen. Oki Shizuo (killed)",
+   "fate": "6,302 died",
+   "src": [
+    "ja:レイテ島の戦い"
+   ]
+  },
+  {
+   "unit": "d30",
+   "name": "30th Division",
+   "role": "From Korea to Mindanao in 1944; 41st Infantry sent to Leyte 24 Oct; Mindanao defence",
+   "strength": "Three regiments of 2,857",
+   "commander": "Lt. Gen. Morozumi Gyosaku",
+   "fate": "On Mindanao: 2,500 killed, 2,100 died of sickness, 5,600 missing; about 3,000 survivors signed 8 Sep",
+   "src": [
+    "bk:ness-1:153",
+    "ja:ミンダナオ島の戦い",
+    "ja:フィリピンの戦い (1944年-1945年)"
+   ]
+  },
+  {
+   "unit": "d102",
+   "name": "102nd Division",
+   "role": "Visayas; parts on Leyte (drawn as x-102leyte), Cebu, Panay, Negros and Palawan",
+   "strength": "15,518 authorized",
+   "commander": "Lt. Gen. Fukuei Shinpei",
+   "fate": "3,142 of the part sent to Leyte took part and 2,822 died; the commander left Leyte without permission and was executed as a war criminal after the war",
+   "src": [
+    "bk:ness-1:160",
+    "ja:レイテ島の戦い",
+    "ja:ビサヤ諸島の戦い"
+   ]
+  },
+  {
+   "unit": "d8",
+   "name": "8th Division (Shimbu Group)",
+   "role": "From Manchuria; Luzon south and east of Manila",
+   "strength": "One division plus sailors and shipping troops",
+   "commander": "Lt. Gen. Yokoyama Shizuo (also Shimbu commander)",
+   "fate": "Shimbu lost 60,000 killed; surrendered 8 Sep",
+   "src": [
+    "bk:ness-1:60",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "unit": "t2",
+   "name": "2nd Armored Division",
+   "role": "From Manchuria via Pusan; Lingayen and the central plain",
+   "strength": "Not given",
+   "commander": "Lt. Gen. Iwanaka Yoshiharu",
+   "fate": "Lost almost all its tanks by mid-February 1945; fought on as infantry",
+   "src": [
+    "bk:ness-1:300",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "unit": "d23",
+   "name": "23rd Division",
+   "role": "Lingayen, then Baguio",
+   "strength": "Infantry regiments of 2,910 authorized",
+   "commander": "Lt. Gen. Nishiyama Fukutaro",
+   "fate": "Shattered; remnants around Bokod when the war ended",
+   "src": [
+    "bk:ness-1:172-175",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "unit": "d10",
+   "name": "10th Division",
+   "role": "Held Balete Pass and the Cagayan Valley",
+   "strength": "Not given",
+   "commander": "Lt. Gen. Okamoto Yasuyuki",
+   "fate": "Shattered in the north; remnants surrendered there",
+   "src": [
+    "bk:ness-1:60-61",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "unit": "d19",
+   "name": "19th Division",
+   "role": "Raised in Korea; guerrilla sweeps in the north",
+   "strength": "Not given",
+   "commander": "Lt. Gen. Ozaki Yoshiharu",
+   "fate": "In the northern mountains at the surrender",
+   "src": [
+    "bk:ness-1:60-61",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "unit": "d103",
+   "name": "103rd Division",
+   "role": "Northern Luzon: Aparri and Tuguegarao",
+   "strength": "15,491 authorized",
+   "commander": "Lt. Gen. Muraoka Yutaka",
+   "fate": "Beaten by paratroops at Aparri on 23 June; survivors surrendered in the mountains",
+   "src": [
+    "bk:ness-1:160",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "unit": "d105",
+   "name": "105th Division",
+   "role": "Southern Luzon; the headquarters and main body moved north to Balete and Kiangan. The 81st and 82nd Brigades stayed with the Shimbu Group at Ipo",
+   "strength": "16,101 authorized",
+   "commander": "Lt. Gen. Tsuda Yoshitake",
+   "fate": "Surrendered in three separate groups",
+   "src": [
+    "bk:ness-1:160",
+    "ja:ルソン島の戦い",
+    "en:105th Division (Imperial Japanese Army)"
+   ]
+  },
+  {
+   "unit": "d100",
+   "name": "100th Division",
+   "role": "Davao, Mindanao",
+   "strength": "13,066 authorized",
+   "commander": "Lt. Gen. Harada Jiro",
+   "fate": "Signed its surrender on Mindanao on 7 September",
+   "src": [
+    "bk:ness-1:129",
+    "ja:ミンダナオ島の戦い"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Kembu Group",
+   "role": "Clark Field area; mostly air and navy ground troops, plus a glider and a mobile infantry regiment",
+   "strength": "About 30,000; 3,600 left under control on 5 April",
+   "commander": "Lt. Gen. Tsukada Rikichi",
+   "fate": "Dissolved 5 April 1945; 28,000 dead",
+   "src": [
+    "ja:ルソン島の戦い",
+    "bk:ness-1:383"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Manila Naval Defense Force",
+   "role": "Manila; navy ground troops with army battalions under Colonel Noguchi",
+   "strength": "About 10,000 navy, about 4,300 army",
+   "commander": "Rear Adm. Iwabuchi Sanji",
+   "fate": "Destroyed by 3 March; commander killed himself 26 Feb",
+   "src": [
+    "ja:マニラの戦い (1945年)"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "US Sixth Army and Eighth Army",
+   "role": "Leyte; Lingayen and Luzon; the southern islands",
+   "strength": "Sixth Army 202,500 on Leyte; Luzon 1945: 6th, 25th, 32nd, 33rd, 37th, 40th and 43rd Divisions and others",
+   "commander": "Lt. Gen. Krueger (Sixth Army); Lt. Gen. Eichelberger (Eighth Army)",
+   "fate": "Killed in action or dead of disease, 1944-45: Leyte 3,504 (en) or 3,593 (ja table); Luzon 8,310 (ja)",
+   "src": [
+    "ja:フィリピンの戦い (1944年-1945年)",
+    "ja:ルソン島の戦い",
+    "en:Battle of Leyte"
+   ],
+   "side": "us"
+  },
+  {
+   "unit": null,
+   "name": "Philippine guerrillas and Philippine forces",
+   "role": "USAFFE and Hukbalahap groups; helped the Americans on every island",
+   "strength": "About 22,000 USAFFE on Luzon; on Mindanao 24,000 (Japanese article) or 32,000 (English article); 8,500 on Cebu",
+   "commander": "Various",
+   "fate": "Not given",
+   "src": [
+    "ja:フィリピンの戦い (1944年-1945年)",
+    "ja:ミンダナオ島の戦い",
+    "ja:ビサヤ諸島の戦い",
+    "en:Battle of Mindanao"
+   ],
+   "side": "us"
+  },
+  {
+   "unit": null,
+   "name": "US Army Forces Far East (1941-42)",
+   "role": "Philippine Army, Philippine Scouts and American units; Bataan and Corregidor",
+   "strength": "About 150,000 on paper; 31,095 American troops; Morton: I Corps 22,500 and II Corps 25,000 on Bataan; Rottman: over 12,000 Americans and 63,000 Filipinos surrendered on 9 April",
+   "commander": "MacArthur; Lt. Gen. Wainwright; Maj. Gen. King",
+   "fate": "About 70,000 surrendered on Bataan; Corregidor on 6 May",
+   "src": [
+    "ja:フィリピンの戦い (1941年-1942年)",
+    "bk:morton-strategy:182",
+    "bk:rottman-usmc:269"
+   ],
+   "side": "us"
+  },
+  {
+   "unit": "x-102leyte",
+   "name": "102nd Division detachment on Leyte",
+   "role": "Two battalions, then the commander with more troops; Mt Pina and Limon",
+   "strength": "3,142 took part (casualty table)",
+   "commander": "Not given",
+   "fate": "2,822 dead; the headquarters returned to Cebu in January 1945",
+   "src": [
+    "ja:レイテ島の戦い",
+    "ja:第102師団 (日本軍)"
+   ]
+  },
+  {
+   "unit": "x-nagayoshi",
+   "name": "Nagayoshi Detachment (39th Infantry)",
+   "role": "10th Division regiment on Bataan with the Kembu Group",
+   "strength": "About 3,500 in two battalions",
+   "commander": "Col. Nagayoshi",
+   "fate": "About 280 left at the surrender",
+   "src": [
+    "ja:ルソン島の戦い",
+    "ja:第10師団 (日本軍)"
+   ]
+  },
+  {
+   "unit": "x-ib81",
+   "name": "81st Brigade (Noguchi Heidan)",
+   "role": "105th Division brigade held up on the way north; joined the Shimbu Group east of Manila",
+   "strength": "Not given",
+   "commander": "Maj. Gen. Noguchi Susumu",
+   "fate": "Delaying action until the end of the war",
+   "src": [
+    "ja:第105師団 (日本軍)"
+   ]
+  },
+  {
+   "unit": "x-ib82",
+   "name": "82nd Brigade (Kawashima Heidan)",
+   "role": "105th Division brigade kept with Shimbu; defended Ipo",
+   "strength": "Not given",
+   "commander": "Maj. Gen. Kawashima Osamu",
+   "fate": "Delaying action until the end of the war",
+   "src": [
+    "ja:第105師団 (日本軍)"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "4th Marines (Reinforced), Corregidor",
+   "role": "Marine infantry regiment holding the beach defense of Corregidor under the Harbor Defenses of Manila and Subic Bay",
+   "strength": "3,891 men, 1,440 of them Marines, on Corregidor; 1,719 Marines in the 16th Naval District (Rottman)",
+   "commander": "Not given",
+   "fate": "Surrendered with Corregidor on 6 May 1942",
+   "side": "us",
+   "src": [
+    "bk:rottman-usmc:268",
+    "bk:rottman-usmc:269"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "Starving in the hills",
+   "text": [
+    "The supply line broke when the fleet was lost at Leyte Gulf. The Japanese article says about 100,000 men were left on Leyte and 250,000 on Luzon with no resupply. On Luzon, after the passes fell, food stopped completely. Men died of malaria, dysentery and hunger, or killed themselves. Surrender was forbidden. The weak were attacked by guerrillas and villagers. The article also records that starving soldiers raided villages, killed one another over food, and ate the dead.",
+    "The Shimbu Group lost 60,000 killed, 15,000 to disease and hunger, and 13,000 missing out of 105,000. The Bicol Detachment came in with 700 of 2,400 men. On Mindanao the 30th Division lost 2,500 killed and 2,100 to sickness, and 5,600 are missing. The Japanese Luzon article adds that some survivors, once taken in by the Americans, were too weak to climb the ladders onto the transport decks and died [[ja:ルソン島の戦い]]. Of the Japanese dead after Balete Pass, the article says most died of disease, hunger or attacks by guerrillas. The English article says up to 80 percent of the Japanese dead in the whole campaign died of starvation and disease."
+   ],
+   "src": [
+    "ja:ルソン島の戦い",
+    "ja:フィリピンの戦い (1944年-1945年)",
+    "ja:ミンダナオ島の戦い",
+    "en:Battle of Leyte"
+   ]
+  },
+  {
+   "title": "Where the troops came from",
+   "text": [
+    "In 1941 the Army sent what it could spare in peacetime. The 48th Division came from Formosa and the 16th from Kyoto. The 65th Brigade was a garrison brigade raised in the Chugoku and Shikoku region. The 4th Tank Regiment came from the Kwantung Army in Manchuria and the 7th from China. In 1942 the 4th Division came from Shanghai and the 62nd Infantry from northern Indochina [[ja:第21師団 (日本軍)]], and the 41st Infantry from the 5th Division (Ness says Malaya, Rottman Thailand).",
+    "In 1944 the Philippines took forces that had been waiting in the north. The 1st Division was moved from northern Manchuria to Shanghai and then to Leyte. The 8th and the 2nd Armored Division came from Manchuria. The 26th came from north China, and the 30th and the 19th from Korea. The 23rd Division was stripped of men and vehicles to fill the transports. Many ships never arrived. The 2nd Armored Division fought on Luzon without most of its vehicles."
+   ],
+   "src": [
+    "bk:rottman-conquest:61-65",
+    "bk:ness-1:293",
+    "bk:ness-1:23",
+    "bk:ness-1:57-58",
+    "bk:ness-1:153",
+    "bk:ness-1:172-175",
+    "bk:ness-1:300",
+    "bk:drea-service:139",
+    "ja:第21師団 (日本軍)"
+   ]
+  },
+  {
+   "title": "Prisoners and the Bataan death march",
+   "text": [
+    "Edgerton says Homma expected about 25,000 prisoners. More than 70,000 surrendered on Bataan. Drea gives about 12,000 Americans and 58,000 Filipinos, marched about 60 miles. Edgerton says about 10,000 never reached Camp O'Donnell. Guards bayoneted men who fell behind. Filipinos were made to bury weak men alive. The march ran under 14th Army orders, and the army had provided too few trucks and too little food.",
+    "The postwar tribunal held the 14th Army commander, Homma Masaharu, responsible. He was shot at Los Banos on 3 April 1946. Edgerton says Tsuji Masanobu phoned orders to kill prisoners. Colonel Imai Takeo refused to act without a written order and released about 1,000. The Palawan massacre was a later case. In December 1944 Japanese guards at Puerto Princesa killed about 130 to 150 American prisoners, burning them in trenches, after a false report of an invasion."
+   ],
+   "src": [
+    "bk:drea-imperial:224",
+    "bk:edgerton-warriors:270",
+    "bk:rottman-conquest:54",
+    "bk:edgerton-warriors:292",
+    "ja:ビサヤ諸島の戦い",
+    "ja:フィリピンの戦い (1941年-1942年)"
+   ]
+  },
+  {
+   "title": "Manila: the massacre",
+   "text": [
+    "Yamashita did not want a battle in Manila. The Japanese article says the 14th Area Army's plan was to leave it open. Imperial Headquarters refused, and the navy and the 4th Air Army wanted to hold. The commander of the Manila Naval Defense Force, Rear Admiral Iwabuchi, chose to fight with about 10,000 sailors and 4,300 army troops. About 700,000 Filipinos were still in the city.",
+    "Japanese troops killed civilians they suspected of working with guerrillas. They also shot, bayoneted and burned others, raped women, and held many women in the Bayview Hotel, where they were raped. The Yamashita trial record counts more than 8,000 civilians killed by Japanese troops. American artillery, which MacArthur had at first forbidden, killed many more. Over 100,000 civilians died in total, most of the city was ruined, and the Japanese lost about 12,000.",
+    "Yamashita was tried at Manila for his responsibility and hanged. The Japanese article says that Hong Sa-ik, a Korean lieutenant general of the 14th Area Army, was among those who decided to release prisoners. He was executed after the war. About 5,800 Allied prisoners and 3,800 Filipino prisoners were freed in Manila."
+   ],
+   "src": [
+    "ja:マニラの戦い (1945年)",
+    "bk:edgerton-warriors:292-293",
+    "en:Battle of Manila (1945)"
+   ]
+  },
+  {
+   "title": "Guerrillas, collaborators and the Filipino dead",
+   "text": [
+    "By 1944 the Japanese held the towns but not the country. The Japanese article reports two main groups: American-supplied USAFFE bands, about 22,000 in ten districts, and the Hukbalahap. A 1943 Imperial Headquarters paper counted over 100 organizations and 270,000 guerrillas, and the article puts the armed guerrillas at more than 300,000 before Leyte. It says the Japanese controlled only about 30 percent of the islands. Reprisals fell on civilians. The Philippine Republic under Laurel, set up in October 1943, had a force of about 5,600 to 6,000 Makapili who worked for the Japanese.",
+    "Guerrillas guided the American landings. They held the Dipolog airstrip on Mindanao, helped take Cebu with 8,500 men and joined the Manila fighting with about 3,000. The Japanese article says over a million Filipinos died in the war, about 7 percent of 16 million people. It marks the claim as needing a source. Manila alone cost more than 100,000 civilian lives."
+   ],
+   "src": [
+    "ja:フィリピンの戦い (1944年-1945年)",
+    "ja:ミンダナオ島の戦い",
+    "ja:ビサヤ諸島の戦い",
+    "ja:マニラの戦い (1945年)"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Homma Masaharu",
+   "ja": "本間雅晴",
+   "who": "Commanded the 14th Army in 1941-42; blamed for the Death March and shot at Los Banos on 3 April 1946",
+   "src": [
+    "bk:rottman-conquest:54",
+    "bk:rottman-conquest:73"
+   ]
+  },
+  {
+   "name": "Yamashita Tomoyuki",
+   "ja": "山下奉文",
+   "who": "Commanded the 14th Area Army from 26 September 1944; wanted to fight on Luzon, was ordered to Leyte, then fought from the mountains; hanged after the Manila trial",
+   "src": [
+    "bk:drea-service:39",
+    "bk:drea-service:136",
+    "ja:マニラの戦い (1945年)"
+   ]
+  },
+  {
+   "name": "Terauchi Hisaichi",
+   "ja": "寺内寿一",
+   "who": "Commanded Southern Army; on 22 October 1944 ordered Yamashita to fight on Leyte",
+   "src": [
+    "ja:レイテ島の戦い"
+   ]
+  },
+  {
+   "name": "Suzuki Sosaku",
+   "ja": "鈴木宗作",
+   "who": "Commanded the 35th Army on Leyte and the southern islands; killed on 19 April 1945 crossing to Mindanao",
+   "src": [
+    "ja:ミンダナオ島の戦い",
+    "ja:ビサヤ諸島の戦い"
+   ]
+  },
+  {
+   "name": "Iwabuchi Sanji",
+   "ja": "岩淵三次",
+   "who": "Rear admiral who commanded the Manila Naval Defense Force; died by suicide on 26 February 1945",
+   "src": [
+    "ja:マニラの戦い (1945年)",
+    "bk:edgerton-warriors:292-293"
+   ]
+  },
+  {
+   "name": "Yokoyama Shizuo",
+   "ja": "横山静雄",
+   "who": "Commanded the Shimbu Group east and south of Manila; signed the surrender on 8 September",
+   "src": [
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "name": "Tsukada Rikichi",
+   "ja": "塚田理喜智",
+   "who": "Commanded the Kembu Group at Clark Field from 8 January 1945 and dissolved it on 5 April",
+   "src": [
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "name": "Tominaga Kyoji",
+   "ja": "冨永恭次",
+   "who": "Commanded the 4th Air Army; wanted to hold Manila, ordered his own army out of the city on 6 January, then left for Taiwan without Yamashita's consent",
+   "src": [
+    "ja:マニラの戦い (1945年)",
+    "ja:レイテ島の戦い"
+   ]
+  }
+ ],
+ "differ": [
+  "Japanese dead on Leyte: the Japanese Leyte article gives 79,261 of 84,006, its Philippines article's table gives 80,557, and Drea and Edgerton say about 75,000. The English article says 65,000.",
+  "Japanese strength on Leyte on 20 October: Edgerton says 20,000 and the Japanese article says about 20,000 for the 16th Division. The English article used on the division's own page gives about 13,000. The 16th's own table shows 18,608 men taking part, including Samar.",
+  "Bataan prisoners: the Japanese article says more than 70,000. Drea gives about 12,000 Americans and 58,000 Filipinos, and Edgerton says 78,000.",
+  "Death march deaths: Drea says perhaps 600 Americans and 5,000 to 10,000 Filipinos. Edgerton says about 10,000 failed to arrive and probably 7,000 died, over 2,300 of them Americans.",
+  "Date the 1st Division reached Ormoc: Drea and the Japanese article give 1 November, and Ness gives 2 November. For the 26th Division the Japanese article gives 9 November and Ness gives 10 November.",
+  "Luzon Japanese strength: the Japanese Luzon article gives about 152,000 for Shobu alone and 287,000 across the three groups. Edgerton gives 152,000 for Yamashita's whole force.",
+  "Corregidor assault: Rottman repeats a Japanese report of 900 dead and 3,000 wounded and thinks it is too high, because fewer men took part.",
+  "Palawan: the Japanese Visayas article says about 130 prisoners were executed, Edgerton says about 150, with three escaping.",
+  "Manila dead: the Japanese article gives about 12,000 Japanese and 1,000 US killed; the English article gives 16,000 Japanese and 1,010 US killed. Both give over 100,000 civilians.",
+  "Mindoro landing: Ness says 18 December and the Japanese articles say 15 December.",
+  "Philippine dead in the war: the Japanese article's box says 1 million civilians; its text says over a million, with no source.",
+  "Activation of the 14th Area Army: the army's own page gives 28 July 1944 and Drea gives August; the Japanese Philippines article gives 4 August 1944 [[ja:フィリピンの戦い (1944年-1945年)]]. The Leyte article says Kuroda was removed in late August, and Drea says Yamashita was appointed in late September.",
+  "Kawamura Detachment route: Rottman says the 5th Division sent it from Thailand [[bk:rottman-conquest:72]]; Ness says the 41st Infantry came from the 5th Division in Malaya [[bk:ness-1:45]].",
+  "US 6th Division commander in March 1945: the Japanese Luzon article says he was badly wounded; the English article says Maj. Gen. Patrick died of his wounds the next day.",
+  "65th Brigade strength: the Japanese article gives 7,300 at the start of the war [[ja:フィリピンの戦い (1941年-1942年)]] and Rottman gives 6,659 [[bk:rottman-conquest:60]].",
+  "US dead on Leyte: the English article gives 3,504 killed [[en:Battle of Leyte]], and the Japanese article's table gives 3,593 killed or dead of disease [[ja:フィリピンの戦い (1944年-1945年)]].",
+  "Japanese dead in the 1941-42 conquest: Rottman says about 10,000 [[bk:rottman-conquest:73]]; the Japanese article's box gives 4,130 killed, 287 missing and 6,808 wounded [[ja:フィリピンの戦い (1941年-1942年)]]. Rottman's figure to 6 January is 627 dead and 1,282 wounded [[bk:rottman-conquest:65]].",
+  "Date Jolo fell: Rottman says 24 December [[bk:rottman-conquest:61]]; the Japanese Dutch East Indies article says 25 December [[ja:蘭印作戦]].",
+  "When the 16th Division moved to Leyte: Ness says March 1944 [[bk:ness-1:57]]; the Japanese and English division pages say August, with the 9th Infantry in July [[ja:第16師団 (日本軍); en:16th Division (Imperial Japanese Army)]].",
+  "Where the 103rd Division was in 1945: Ness puts it at Baguio [[bk:ness-1:160]]; the Japanese and English pages have it fighting on the Cagayan front and retreating to the Magat River [[ja:第103師団 (日本軍); en:103rd Division (Imperial Japanese Army)]].",
+  "Nagano Detachment origin: the 21st Division was in northern Indochina from November 1941 [[ja:第21師団 (日本軍)]]; Rottman does not give the origin [[bk:rottman-conquest:69]].",
+  "Staff estimate of the Bataan garrison: the Japanese article gives 40,000 to 45,000 in one place and 25,000 (a third of the real figure) in another, and says the 70,000 prisoners were twice the estimate. Rottman says about 80,000 were there [[ja:フィリピンの戦い (1941年-1942年); bk:rottman-conquest:67]].",
+  "Kawamura Detachment strength: Rottman gives 2,667 [[bk:rottman-conquest:69]]; the Japanese article on the 5th Division gives 4,160 [[ja:第5師団 (日本軍)]].",
+  "Kawamura landing on Mindanao: Rottman's text says 3 March, but his map (p.59) shows 3 May, and the Japanese 5th Division article says 3 May [[bk:rottman-conquest:72; ja:第5師団 (日本軍)]]. The Zamboanga landing by the 32nd Naval Base Force is dated 2 March in both Rottman and the Japanese article, so the 3 March is probably a slip.",
+  "Change of 14th Army to Imperial Headquarters: Rottman says 29 June 1942 [[bk:rottman-conquest:73]]; the Japanese army page says July 1942 [[ja:第14方面軍 (日本軍)]].",
+  "Manila and Corregidor garrisons: the Japanese articles give about 10,000 navy and 4,300 army in Manila and about 4,500 on Corregidor; Edgerton gives 17,000 naval and 4,000 army troops in Manila and 5,000 on Corregidor [[bk:edgerton-warriors:292-293]].",
+  "Japanese dead on Luzon: the Philippines article's table gives 205,535 [[ja:フィリピンの戦い (1944年-1945年)]]; the Luzon article's list adds up to 217,000 (Shobu 97,000, Shimbu 92,000, Kembu 28,000) and its text says 200,000 [[ja:ルソン島の戦い]].",
+  "Guerrillas on Mindanao: the Japanese article's box says 24,000 [[ja:ミンダナオ島の戦い]]; the English article says 32,000 [[en:Battle of Mindanao]].",
+  "Bataan prisoners: Rottman says over 12,000 Americans and 63,000 Filipinos surrendered on 9 April 1942, about 75,000 in all. Drea gives 12,000 and 58,000, and Edgerton 78,000.",
+  "Corregidor landing: this page says two battalions of the 61st Infantry landed on the night of 5 May. Rottman says the 1st (790 men) and 2nd (785) Battalions landed east of the tail on the night of 5 May and the 3rd Battalion (880) at dawn on 6 May, and that the 4th Infantry Group's other units could not be lifted for lack of landing craft. Morton says the American defenders had 600 to 800 dead and about 1,000 wounded.",
+  "Japanese strength on Luzon: Hayashi gives about 90,000 for the whole Fourteenth Area Army at the end of December 1944, with Shobu holding six sectors. The Japanese Luzon article gives about 152,000 for Shobu alone and 287,000 for all three groups.",
+  "Leyte: Hayashi says about 11,000 Japanese were left around 22 December, where this page says about 20,000. Hayashi says the 16th Division had fallen to about 3,500 men and the 26th Division's main body arrived on 7 November, against 9 November in the Japanese article and 10 November in Ness.",
+  "Burauen: Hayashi dates the parachute drop to the evening of 5 December and the glider landing to the evening of 6 December. The Japanese article gives the parachute drop as 6 December.",
+  "Baguio: Hayashi says U.S. troops entered it on 23 April. This page gives 26 April from the Japanese article.",
+  "Arrival of the divisions on Luzon: Hayashi says the 23rd Division landed at the end of November, the 19th Division on 19 December (with a third of it left on Formosa) and the 10th Division on 23 December after losing a third of its strength at sea.",
+  "This page: 'heavy guns on the tip of Bataan joined in from 14 April'. Morton says the Bataan-based bombardment of Corregidor ran 27 days, 9 April to 6 May [[bk:morton-strategy:266]]",
+  "This page: 'Kawaguchi Detachment landed on Cebu on 10 April and the Kawamura Detachment ... on Panay on 16 April'. Morton gives 19 April (a detachment from Borneo took Cebu) and 20 April (one from Malaya took Panay) [[bk:morton-strategy:266]]",
+  "This page: the forces list gives Corregidor's strength as 3,891. Morton says about 10,000 soldiers, marines and sailors were on Corregidor, with 600 casualties since 9 April; the two counts may use different cut-offs [[bk:morton-strategy:266]]"
+ ],
+ "sources": [
+  "ja:フィリピンの戦い (1941年-1942年)",
+  "ja:フィリピンの戦い (1944年-1945年)",
+  "ja:レイテ島の戦い",
+  "ja:ルソン島の戦い",
+  "ja:マニラの戦い (1945年)",
+  "ja:ミンダナオ島の戦い",
+  "ja:ビサヤ諸島の戦い",
+  "en:Philippines campaign (1941–1942)",
+  "en:Philippines campaign (1944–1945)",
+  "en:Battle of Leyte",
+  "en:Battle of Luzon",
+  "en:Battle of Manila (1945)",
+  "en:105th Division (Imperial Japanese Army)",
+  "bk:rottman-conquest",
+  "bk:ness-1",
+  "bk:drea-service",
+  "bk:drea-imperial",
+  "bk:edgerton-warriors",
+  "ja:第21師団 (日本軍)",
+  "ja:第16師団 (日本軍)",
+  "ja:第105師団 (日本軍)",
+  "ja:第102師団 (日本軍)",
+  "ja:第10師団 (日本軍)",
+  "ja:第103師団 (日本軍)",
+  "ja:蘭印作戦",
+  "en:16th Division (Imperial Japanese Army)",
+  "en:103rd Division (Imperial Japanese Army)",
+  "bk:morton-strategy",
+  "bk:hayashi-kogun",
+  "bk:rottman-usmc",
+  "bk:morton-strategy:266"
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "d68",
+ "name": "68th Division",
+ "ja": "第68師団",
+ "callsign": "檜 Hinoki (Cypress)",
+ "kind": "division",
+ "cohort": "security",
+ "home": "Osaka and Wakayama",
+ "raised": "1942-02-02",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered at Changning, Hunan",
+ "tag": "Garrison division broken against the walls of Hengyang",
+ "stays": [
+  {
+   "from": "1942-02-02",
+   "th": "CCH",
+   "army": "a11",
+   "place": "Jiujiang, Jiangxi",
+   "note": "Took over the zone of the 14th Independent Mixed Brigade; joined the Dabie, west Hubei and Changde operations. Its commander Nakayama met the army commander at Jiujiang on 31 May 1942 as the Nanchang force opened the Zhejiang-Jiangxi campaign [[bk:senshi-055:266-267]]; two single-battalion columns drawn from the division (the Ide and Hirano columns) took part in that attack [[bk:hsu-chang:381; bk:senshi-055:268-269]]."
+  },
+  {
+   "from": "1943-10-31",
+   "th": "CCH",
+   "army": "a11",
+   "place": "Yueyang → Changde",
+   "note": "For the Changde operation the division went by steamer from Jiujiang to Hankou, by rail to Yueyang and then on foot, gathering at Jianli and to its west by the end of October with the Toda detachment attached [[bk:senshi-055:472-473]]. It took Nan County on 3 November and An Xiang on 10 November, crossed the Dongting Lake in mid-November to take Hanshou and reach the south of Changde, and with the 3rd Division destroyed the Chinese 10th Army's main body around 30 November to 1 December [[bk:hsu-chang:414; bk:guo-zhengmian:p1169; bk:senshi-055:520-521; bk:senshi-055:522-523]]. The 58th Brigade was Ōta's [[bk:senshi-055:478-479]]."
+  },
+  {
+   "from": "1944-05-27",
+   "th": "CCH",
+   "army": "a11",
+   "place": "Yueyang → Changsha",
+   "note": "Joined the Hunan-Guangxi operation. Peattie's chronology has the Japanese entering Hunan on 26 May [[bk:peattie-battle:22]]; van de Ven dates the Hunan battle from 27 May [[bk:vandeven-war:185]]. On 25 May it stood at Linxiang and Xitang, east of Yueyang [[bk:guo-zhengmian:p1263]].",
+   "at": [
+    "1944-05-27",
+    "1944-06-18"
+   ]
+  },
+  {
+   "from": "1944-06-26",
+   "th": "CCH",
+   "army": "a11",
+   "place": "Hengyang",
+   "note": "Besieged the city from 26 June to 8 August, then garrisoned it. Van de Ven names the 68th and 116th Divisions as the attackers from the south and west after the air base was taken on 25 June, and dates the battle 22 June to 8 August (47 days) [[bk:vandeven-war:186]]. Peattie has the Japanese near the city on 23 June, with two divisions against it and three in eastern Hunan [[bk:peattie-battle:410]]. The division commander Sakuma and his chief of staff were badly wounded by shellfire on 28 June, and Tsutsumi Mikio had taken over by the second assault on 11 July [[bk:guo-zhengmian:p1271; bk:guo-zhengmian:p1272]]. Tsutsumi received the surrender of the Chinese garrison of Hengyang, 13,306 men by the Japanese count [[bk:guo-zhengmian:p1275]]. In December 1944 and January 1945 the division's 57th Brigade and then the division advanced south from Leiyang towards Yongxing and Chenxian along the Canton-Hankow railway in the 20th Army's operation [[bk:guo-zhengmian:p1291; bk:hsu-chang:433; bk:hsu-chang:435]]."
+  },
+  {
+   "from": "1945-04",
+   "th": "CCH",
+   "army": "a20",
+   "place": "Changning",
+   "note": "Moved to Changning in April 1945 for the west Hunan offensive. In April its 58th Brigade was at Dong'an and Lingling for the west Hunan offensive [[bk:hsu-chang:458; bk:he-8years:178]]. It surrendered at Hengyang [[bk:hsu-chang:566]]."
+  }
+ ],
+ "regiments": [
+  "57th Infantry Brigade (Osaka): independent infantry battalions 61-64",
+  "58th Infantry Brigade (Wakayama): independent infantry battalions 65, 115-117"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Nakayama Makoto",
+   "ja": "中山惇",
+   "from": "1942-04-01"
+  },
+  {
+   "name": "Sakuma Tamehito",
+   "ja": "佐久間為人",
+   "from": "1943-03-25"
+  },
+  {
+   "name": "Tsutsumi Mikio",
+   "ja": "堤三樹男",
+   "from": "1944-07-01"
+  }
+ ],
+ "strengthNote": "The whole Japanese force lost 19,380 killed and wounded in the 40-day siege of Hengyang, according to a history cited by the Japanese Wikipedia; the division's own share is not given.",
+ "summary": "Converted from the 14th Independent Mixed Brigade in February 1942, the division guarded Jiujiang and was repeatedly borrowed for 11th Army's offensives. In the summer of 1944 it and the 116th Division were sent alone against Hengyang, where its commander was wounded and one of its brigadiers killed. It ended the war in southern Hunan.",
+ "story": [
+  {
+   "date": "1942-02-02",
+   "title": "Formed at Jiujiang",
+   "text": "The 14th Independent Mixed Brigade became a division of eight independent battalions with no artillery regiment. Formation was complete in April."
+  },
+  {
+   "date": "1942-12",
+   "title": "Operations in the Dabie Mountains",
+   "text": "The first of several operations beyond its garrison zone, followed in spring 1943 by the campaign south of the Yangtze in west Hubei."
+  },
+  {
+   "date": "1943-11",
+   "title": "Changde campaign",
+   "text": "One of six divisions sent against Changde. It operated around Hanshou, which it captured."
+  },
+  {
+   "date": "1944-06-26",
+   "title": "The assault on Hengyang",
+   "text": "With the 116th Division it seized the airfield quickly but could not break into the city. A mortar shell hit divisional headquarters, wounding both the commander, Sakuma Tamehito, and the chief of staff. Tsutsumi Mikio took command on 1 July. The air base fell on 25 June before the attack on the city [[bk:vandeven-war:186]]."
+  },
+  {
+   "date": "1944-08-08",
+   "title": "Hengyang surrenders",
+   "text": "Two assaults failed before reinforcements and heavy guns arrived. The siege cost the Japanese 19,380 casualties by one account, among them Major General Shima Genkichi of the 57th Infantry Brigade, who was killed. Peattie also gives 8 August as the date the city was occupied [[bk:peattie-battle:400]]."
+  },
+  {
+   "date": "1945-04",
+   "title": "West Hunan",
+   "text": "Under 20th Army the division took part in the unsuccessful advance towards Zhijiang. The Twentieth Army had only two divisions and a brigade for the push, ran into 67 Chinese divisions and lost more than 4,000 men [[bk:peattie-battle:438]]."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:68th Division (Imperial Japanese Army)",
+  "ja:第68師団 (日本軍)",
+  "ja:大陸打通作戦",
+  "en:Battle of Changde",
+  "en:Battle of West Hunan",
+  "ja:第20軍 (日本軍)",
+  "bk:vandeven-war",
+  "bk:peattie-battle",
+  "bk:senshi-055:266-267",
+  "bk:senshi-055:268-269",
+  "bk:senshi-055:472-473",
+  "bk:senshi-055:520-521",
+  "bk:senshi-055:522-523",
+  "bk:hsu-chang:381",
+  "bk:hsu-chang:414",
+  "bk:hsu-chang:422",
+  "bk:hsu-chang:433",
+  "bk:hsu-chang:435",
+  "bk:hsu-chang:458",
+  "bk:hsu-chang:566",
+  "bk:guo-zhengmian:p1169",
+  "bk:guo-zhengmian:p1263",
+  "bk:guo-zhengmian:p1271",
+  "bk:guo-zhengmian:p1272",
+  "bk:guo-zhengmian:p1275",
+  "bk:guo-zhengmian:p1291",
+  "bk:he-8years:178"
+ ],
+ "uncertain": [
+  "The date of transfer to 20th Army is inferred from that army's arrival in central China (October 1944).",
+  "JA says the division moved to Changning for defence in April 1945; EN has it in the west Hunan offensive the same month. Both are recorded.",
+  "Hengyang casualty figures cover all Japanese forces, not only this division.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Sakuma Tamehito.",
+  "Sakuma Tamehito is the commander the JA page lists until 1 July 1944 [[ja:第68師団 (日本軍)]]; naming him as the wounded commander is an inference from that date.",
+  "The staging at Yueyang and Changsha in May-June 1944 is inferred; the stay start follows the opening of the Changsha operation (27 May). The 20th Army assignment is kept from the earlier stay (inferred October 1944), and the Hengyang garrison stay is merged into the siege stay.",
+  "Start of the Hengyang siege: the stay keeps 26 June from the earlier pages, while van de Ven's battle dates begin 22 June and Peattie has the Japanese arriving on 23 June [[bk:vandeven-war:186; bk:peattie-battle:410]]. The attack on the city itself probably began after the airfield fell on 25 June.",
+  "Peattie names Twentieth Army and its strength at Zhijiang but not the divisions [[bk:peattie-battle:438]]; the 68th's role there follows the Japanese pages.",
+  "The November 1943 stay start (31 October) is inferred from Senshi's statement that the division had gathered at Jianli by the end of October [[bk:senshi-055:472-473]]; Hsu has the offensive opening on the night of 2 November [[bk:hsu-chang:414]]. The earlier stay list ran the Changde operation into the Jiujiang stay; where the division was between December 1943 and May 1944 is not shown, so it is drawn at Changde until the Hunan operation.",
+  "Hsu has Sakuma replaced by Tsutsumi on 1 July 1944 [[bk:hsu-chang:422]]; Guo has Sakuma wounded on 28 June and Tsutsumi in command by 11 July [[bk:guo-zhengmian:p1271; bk:guo-zhengmian:p1272]]. The date of 1 July is kept.",
+  "The 20th Army's assignment of the 68th: Hsu's January 1945 chart lists the division under 20th Army [[bk:hsu-chang:433]], earlier than the April 1945 stay; the stay dates are not changed."
+ ]
+}

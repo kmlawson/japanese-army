@@ -1,0 +1,1287 @@
+{
+ "id": "guadalcanal",
+ "title": "Guadalcanal",
+ "ja": "ガダルカナル島の戦い",
+ "from": "1942-08-07",
+ "to": "1943-02-07",
+ "place": "Solomon Islands",
+ "events": [
+  "guadal1",
+  "guadal2"
+ ],
+ "lead": "American Marines took an unfinished Japanese airfield on 7 August 1942. Over six months the Japanese army sent about 31,000 men to take it back, in pieces and by night, with most of their guns and food lost on the way. Roughly two out of three died. The Japanese article puts hunger and disease far ahead of combat [[ja:ガダルカナル島の戦い]], but Rottman counts only 9,000 disease deaths among 25,600 dead [[bk:rottman-south:65]].",
+ "why": [
+  "The army had no troops on Guadalcanal when the Americans landed and little interest in the island. The airfield was the navy's. After Midway the navy had given up its plan to seize Fiji, New Caledonia and Samoa, and wanted bases in the Solomons to keep pressure on the sea route between America and Australia. A written notice about the airfield had gone to the army's operations section, but it was not passed on.",
+  "The army's attention was on China, on Manchuria and on Port Moresby in New Guinea. Headquarters in Tokyo expected no serious Allied offensive before 1943 and took the landing for a raid. That mistake shaped everything that followed: each force sent was sized to beat the garrison imagined at the time, and each time the real garrison was several times larger."
+ ],
+ "facts": [
+  {
+   "label": "Army troops sent",
+   "value": "31,400, plus 4,800 navy",
+   "src": [
+    "bk:rottman-south:65",
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "label": "Taken off in February 1943",
+   "value": "10,652 in three nights",
+   "src": [
+    "bk:rottman-south:64-65",
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "label": "Japanese dead",
+   "value": "About 20,000 to 25,600",
+   "src": [
+    "ja:ガダルカナル島の戦い",
+    "bk:rottman-south:65"
+   ]
+  },
+  {
+   "label": "Of these, hunger and disease",
+   "value": "About 15,000 (Japanese estimate)",
+   "src": [
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "label": "Allied dead on land",
+   "value": "About 1,800, and 4,900 at sea",
+   "src": [
+    "bk:rottman-south:65"
+   ]
+  },
+  {
+   "label": "Transports lost around the island",
+   "value": "30 in six months",
+   "src": [
+    "ja:ガダルカナル島の戦い"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "guadalcanal",
+   "title": "The north coast",
+   "labels": [
+    {
+     "n": "Henderson Field",
+     "at": [
+      160.054,
+      -9.428
+     ],
+     "k": "air",
+     "side": "b"
+    },
+    {
+     "n": "Tulagi",
+     "at": [
+      160.15,
+      -9.1
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Taivu Point",
+     "at": [
+      160.33,
+      -9.405
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Koli Point",
+     "at": [
+      160.18,
+      -9.415
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Kokumbona",
+     "at": [
+      159.88,
+      -9.39
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Tassafaronga",
+     "at": [
+      159.83,
+      -9.36
+     ],
+     "k": "point",
+     "side": "b"
+    },
+    {
+     "n": "Cape Esperance",
+     "at": [
+      159.7,
+      -9.25
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Kamimbo",
+     "at": [
+      159.66,
+      -9.27
+     ],
+     "k": "beach",
+     "side": "l"
+    },
+    {
+     "n": "Savo",
+     "at": [
+      159.82,
+      -9.13
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Mt. Austen",
+     "at": [
+      160.0,
+      -9.48
+     ],
+     "k": "hill",
+     "side": "b"
+    },
+    {
+     "n": "Ironbottom Sound",
+     "at": [
+      160.0,
+      -9.25
+     ],
+     "k": "sea"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      0
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       159.75,
+       -9.04
+      ],
+      [
+       159.98,
+       -9.2
+      ],
+      [
+       160.12,
+       -9.4
+      ]
+     ],
+     "label": "1st Marine Division"
+    },
+    {
+     "p": [
+      0
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       159.95,
+       -9.16
+      ],
+      [
+       160.14,
+       -9.11
+      ]
+     ]
+    },
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       160.04,
+       -9.415
+      ],
+      [
+       159.96,
+       -9.43
+      ]
+     ],
+     "label": ""
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       160.33,
+       -9.415
+      ],
+      [
+       160.2,
+       -9.43
+      ],
+      [
+       160.1,
+       -9.427
+      ]
+     ],
+     "label": "Ichiki, 917 men"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       160.42,
+       -9.12
+      ],
+      [
+       160.35,
+       -9.39
+      ]
+     ]
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       160.45,
+       -9.1
+      ],
+      [
+       160.36,
+       -9.39
+      ]
+     ],
+     "label": "Destroyers, by night"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       159.55,
+       -9.12
+      ],
+      [
+       159.68,
+       -9.24
+      ],
+      [
+       159.84,
+       -9.355
+      ]
+     ],
+     "label": "Oka, by barge"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       160.31,
+       -9.42
+      ],
+      [
+       160.19,
+       -9.45
+      ],
+      [
+       160.08,
+       -9.475
+      ],
+      [
+       160.05,
+       -9.45
+      ]
+     ],
+     "label": "Kawaguchi"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       159.88,
+       -9.4
+      ],
+      [
+       160.0,
+       -9.435
+      ]
+     ],
+     "label": "Oka"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       159.53,
+       -9.1
+      ],
+      [
+       159.72,
+       -9.22
+      ],
+      [
+       159.83,
+       -9.35
+      ]
+     ],
+     "label": "2nd Division"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       159.87,
+       -9.4
+      ],
+      [
+       159.93,
+       -9.47
+      ],
+      [
+       160.02,
+       -9.515
+      ],
+      [
+       160.08,
+       -9.49
+      ],
+      [
+       160.06,
+       -9.45
+      ]
+     ],
+     "label": "Maruyama"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       159.89,
+       -9.395
+      ],
+      [
+       159.985,
+       -9.43
+      ]
+     ],
+     "label": "Sumiyoshi"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       159.53,
+       -9.08
+      ],
+      [
+       159.7,
+       -9.19
+      ],
+      [
+       159.83,
+       -9.345
+      ]
+     ],
+     "label": "38th Division convoy"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       160.03,
+       -9.45
+      ],
+      [
+       159.98,
+       -9.475
+      ]
+     ]
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       159.99,
+       -9.435
+      ],
+      [
+       159.9,
+       -9.4
+      ]
+     ]
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       159.88,
+       -9.4
+      ],
+      [
+       159.79,
+       -9.35
+      ],
+      [
+       159.71,
+       -9.27
+      ]
+     ],
+     "label": "17th Army withdraws"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       159.69,
+       -9.24
+      ],
+      [
+       159.6,
+       -9.14
+      ],
+      [
+       159.52,
+       -9.05
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lunga",
+   "title": "Around Henderson Field",
+   "labels": [
+    {
+     "n": "Henderson Field",
+     "at": [
+      160.054,
+      -9.428
+     ],
+     "k": "air",
+     "side": "t"
+    },
+    {
+     "n": "Lunga Point",
+     "at": [
+      160.04,
+      -9.398
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Ilu River mouth",
+     "at": [
+      160.09,
+      -9.425
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Edson's Ridge",
+     "at": [
+      160.046,
+      -9.448
+     ],
+     "k": "hill",
+     "side": "l"
+    },
+    {
+     "n": "Matanikau mouth",
+     "at": [
+      159.968,
+      -9.429
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Point Cruz",
+     "at": [
+      159.945,
+      -9.423
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Kokumbona",
+     "at": [
+      159.88,
+      -9.392
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Mt. Austen",
+     "at": [
+      160.0,
+      -9.48
+     ],
+     "k": "hill",
+     "side": "b"
+    },
+    {
+     "n": "Gifu",
+     "at": [
+      159.98,
+      -9.472
+     ],
+     "k": "hill",
+     "side": "l"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       159.968,
+       -9.43
+      ],
+      [
+       159.972,
+       -9.45
+      ]
+     ],
+     "label": "First navy line"
+    },
+    {
+     "p": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "side": "us",
+     "kind": "line",
+     "pts": [
+      [
+       160.09,
+       -9.426
+      ],
+      [
+       160.085,
+       -9.445
+      ],
+      [
+       160.048,
+       -9.452
+      ],
+      [
+       160.02,
+       -9.445
+      ],
+      [
+       160.015,
+       -9.42
+      ]
+     ],
+     "label": "Marine perimeter"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       160.135,
+       -9.43
+      ],
+      [
+       160.094,
+       -9.427
+      ]
+     ],
+     "label": "Ichiki"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       160.07,
+       -9.495
+      ],
+      [
+       160.055,
+       -9.472
+      ],
+      [
+       160.048,
+       -9.453
+      ]
+     ],
+     "label": "I/124, II/4, III/124"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       160.12,
+       -9.47
+      ],
+      [
+       160.09,
+       -9.447
+      ]
+     ],
+     "label": "Kuma Battalion"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       159.96,
+       -9.44
+      ],
+      [
+       160.01,
+       -9.437
+      ]
+     ],
+     "label": "Oka"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       160.05,
+       -9.51
+      ],
+      [
+       160.056,
+       -9.48
+      ],
+      [
+       160.054,
+       -9.456
+      ]
+     ],
+     "label": "Nasu"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       160.075,
+       -9.505
+      ],
+      [
+       160.075,
+       -9.475
+      ],
+      [
+       160.071,
+       -9.452
+      ]
+     ],
+     "label": "Shoji (from Kawaguchi)"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       159.93,
+       -9.428
+      ],
+      [
+       159.972,
+       -9.431
+      ]
+     ],
+     "label": "Tanks and 4th Infantry"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       159.975,
+       -9.465
+      ],
+      [
+       160.005,
+       -9.445
+      ]
+     ],
+     "label": "Oka"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       159.95,
+       -9.425
+      ],
+      [
+       159.955,
+       -9.455
+      ],
+      [
+       159.985,
+       -9.478
+      ],
+      [
+       160.0,
+       -9.483
+      ]
+     ],
+     "label": "Line from the coast to Mt. Austen"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       160.01,
+       -9.465
+      ],
+      [
+       159.985,
+       -9.473
+      ]
+     ],
+     "label": "Gifu"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       159.96,
+       -9.435
+      ],
+      [
+       159.89,
+       -9.398
+      ]
+     ],
+     "label": "To Kokumbona"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1942-08-07",
+   "to": "1942-08-13",
+   "title": "The Marines take the airfield",
+   "at": [
+    160.1,
+    -9.42
+   ],
+   "units": [],
+   "text": "About 10,900 men of the 1st Marine Division came ashore east of the Lunga River and met almost no resistance. On Guadalcanal and Tulagi together there were 3,704 Japanese, all navy: mostly two construction units, with about 650 landing troops. The builders fled west and left the runway, food stores and trucks behind. On Tulagi and two islets next to it the garrison fought almost to the last man. West of the airfield Captain Monzen and Lieutenant Commander Okamura gathered the survivors on the Matanikau River with seven days' food. On the night of 8 August a cruiser force from Rabaul sank four Allied cruisers off Savo Island but left the transports alone. On the 13th Tokyo told 17th Army to help retake the island.",
+   "src": [
+    "bk:rottman-south:50-52",
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "from": "1942-08-18",
+   "to": "1942-08-21",
+   "title": "Ichiki attacks with 917 men",
+   "at": [
+    160.09,
+    -9.425
+   ],
+   "units": [
+    "x-ichiki"
+   ],
+   "text": "The Ichiki Detachment had been meant to land on Midway and was on its way home from Guam when it was turned around. Its first echelon, 917 men with 250 rounds and seven days' food each, landed from six destroyers at Taivu Point on the night of 18 August. Colonel Ichiki had been told that about 2,000 demoralized Americans were left. He did not wait for his second echelon. After his scouts were killed on the 20th he attacked across the mouth of the Ilu River that night, then again an hour later, into machine guns and 37 mm guns. At dawn the Marines crossed upstream and sent light tanks along the beach. About 790 men died or were captured; fewer than 130 got back to Taivu Point. Ichiki was among the dead.",
+   "src": [
+    "bk:rottman-south:54-56",
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "from": "1942-08-24",
+   "to": "1942-09-07",
+   "title": "Rats and ants: Kawaguchi's brigade arrives",
+   "at": [
+    160.33,
+    -9.4
+   ],
+   "units": [
+    "x-kawaguchi",
+    "x-ichiki",
+    "x-aoba"
+   ],
+   "text": "The next force was the 35th Brigade under Major General Kawaguchi, fresh from Borneo and the Philippines. The carrier battle of 24 August turned its slow transports back, and American planes were now flying from the captured field. From then on troops came by destroyer at night, which the soldiers called rat transport, or by barge from island to island, called ant transport. The navy wanted the first and the army the second, so both were used. About 5,200 men reached Taivu Point by 4 September. A thousand more in 61 barges were caught from the air and landed scattered, some on Savo Island. The survivors of Ichiki's force, now starving, met them on the beach and begged for rice.",
+   "src": [
+    "bk:rottman-south:56",
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "from": "1942-09-12",
+   "to": "1942-09-14",
+   "title": "Edson's Ridge",
+   "at": [
+    160.046,
+    -9.448
+   ],
+   "units": [
+    "x-kawaguchi",
+    "x-aoba",
+    "x-ichiki"
+   ],
+   "text": "Kawaguchi chose to come out of the jungle south of the airfield, where the line was weakest. His engineers cut a path by hand for ten days. Three columns were to strike together on the night of the 12th, but most got lost. On the 13th two battalions, the 1st of the 124th Infantry and Major Tamura's 2nd of the 4th, broke through on the ridge, and one company reached the southern end of the airfield before it was driven out. The left and right columns hardly took part. Between 700 and 1,000 men died, among them Major Kokusho, who led the 1st Battalion. The rest walked west to Kokumbona for a week without food and left the heavy weapons and half the rifles behind. 17th Army still thought 7,500 Marines were ashore. There were 19,000.",
+   "src": [
+    "bk:rottman-south:57-60",
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "from": "1942-09-17",
+   "to": "1942-10-16",
+   "title": "A whole division is sent",
+   "at": [
+    159.83,
+    -9.36
+   ],
+   "units": [
+    "d2",
+    "x-shoji",
+    "x-aoba"
+   ],
+   "text": "The army chief of staff told the emperor that the attack had relied too much on surprise. Tokyo committed the 2nd Division, parts of the 38th, tanks and heavy guns. On 7 October the 4th Infantry tried to win gun positions across the Matanikau and lost most of two battalions. Lieutenant General Hyakutake brought 17th Army headquarters to the island on the 9th. On the night of the 13th two battleships shelled the airfield and burned half its planes and most of its fuel, and six fast transports then ran in at Tassafaronga. The men got ashore, but a second, smaller airstrip was still working. Only half of the food and a fifth of the heavy weapons were unloaded before the ships had to leave. By mid-October there were about 20,000 troops ashore.",
+   "src": [
+    "bk:rottman-south:60-61",
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "from": "1942-10-16",
+   "to": "1942-10-26",
+   "title": "The attack on Henderson Field",
+   "at": [
+    160.056,
+    -9.455
+   ],
+   "units": [
+    "d2",
+    "x-shoji",
+    "x-kawaguchi"
+   ],
+   "text": "Without enough guns for a frontal attack, Lieutenant General Maruyama again took the jungle route, in two wings under Major Generals Nasu and Kawaguchi, while Major General Sumiyoshi was to distract the Americans on the coast. The date slipped from the 22nd to the 24th. Kawaguchi kept asking for a different route and was dismissed on the 23rd; Colonel Shoji took over his wing. His nine tanks went in alone on the evening of the 23rd and all were destroyed at the river. On the 24th a report that the airfield had fallen went to Tokyo. It was false. Two nights of attacks broke against wire, artillery and machine guns. The commanders of the 16th and 29th Infantry both died. About 3,000 men were killed, and the 2nd Division never attacked again.",
+   "src": [
+    "bk:rottman-south:62-63",
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "from": "1942-10-28",
+   "to": "1942-11-18",
+   "title": "The 38th Division's convoy",
+   "at": [
+    159.83,
+    -9.36
+   ],
+   "units": [
+    "d38",
+    "x-ito",
+    "x-shoji"
+   ],
+   "text": "Tokyo tried once more. Parts of the 38th Division, which had taken Hong Kong, came in by destroyer from 28 October, and its commander, Lieutenant General Sano, landed on 10 November. The rest, about 10,000 men, sailed in eleven transports on 14 November. The navy lost two battleships trying to clear the way. Planes sank or turned back seven of the transports at sea. The last four ran themselves aground at Tassafaronga at dawn and burned. Between 2,000 and 4,000 men got ashore, with almost no heavy weapons and four days' food. Perhaps 8,000 of the men on the island could still fight. They dug in on a line from the coast to Mount Austen.",
+   "src": [
+    "bk:rottman-south:64",
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "from": "1942-12-17",
+   "to": "1943-01-25",
+   "title": "Mount Austen and the ridges",
+   "at": [
+    159.98,
+    -9.472
+   ],
+   "units": [
+    "x-kawaguchi",
+    "x-ito",
+    "d38"
+   ],
+   "text": "Army divisions had replaced the Marines, and by January some 50,000 men were ashore. They attacked the strongpoint called the Gifu on Mount Austen from late December. The Japanese article says its garrison shrank from 1,300 to 50 [[ja:ガダルカナル島の戦い]]. A survival rule, probably from the diary of Second Lieutenant Obi of the 124th Infantry, was later widely quoted: a man who can stand has 30 days, one who can sit up three weeks, one who cannot get up a week, one who has stopped speaking two days, one who has stopped blinking until tomorrow. Obi's last ration, on New Year's Day, was two crackers and a piece of sugar candy. The ridges west of the river fell in the second week of January, the Gifu on the 23rd (the 15th in the Japanese article), and Kokumbona on the 25th.",
+   "src": [
+    "ja:ガダルカナル島の戦い",
+    "bk:rottman-south:64"
+   ]
+  },
+  {
+   "from": "1942-12-31",
+   "to": "1943-02-07",
+   "title": "Evacuation",
+   "at": [
+    159.7,
+    -9.26
+   ],
+   "units": [
+    "d2",
+    "d38",
+    "x-ichiki",
+    "x-kawaguchi"
+   ],
+   "text": "On 5 December the chief of operations, Tanaka Shin'ichi, demanded more shipping for the island and came to blows with a general from the War Ministry. The ships did not exist. The emperor asked on the 28th whether the island should be given up, and an imperial conference agreed on the 31st. A fresh battalion of 750 reservists under Major Yano landed in mid-January. Planners expected to save a third of the army and lose half of the 21 destroyers. Instead the Americans mistook the traffic for reinforcement. Destroyers took off 4,935 men on the night of 1 February, 3,921 on the 4th and 1,796 on the 7th, and one was lost. Men too sick to move were left with orders to kill themselves, or were killed. The public was told the army had advanced in another direction.",
+   "src": [
+    "bk:rottman-south:64-65",
+    "bk:drea-imperial:230",
+    "bk:drea-service:189",
+    "ja:ガダルカナル島の戦い"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": "x-ichiki",
+   "name": "Ichiki Detachment",
+   "role": "28th Infantry, 7th Division. First echelon 18 August; the second joined Kawaguchi as the Kuma Battalion.",
+   "strength": "About 2,000; 917 in the first echelon",
+   "commander": "Col. Ichiki Kiyonao (killed)",
+   "fate": "First echelon destroyed on 21 August; a few hundred evacuated",
+   "src": [
+    "bk:rottman-south:54-57"
+   ]
+  },
+  {
+   "unit": "x-kawaguchi",
+   "name": "Kawaguchi Detachment (35th Brigade)",
+   "role": "124th Infantry with the Kuma Battalion, a battalion of the 4th Infantry, artillery and anti-tank units",
+   "strength": "9,700 on paper; about 6,200 gathered by 8 September",
+   "commander": "Maj. Gen. Kawaguchi Kiyotake (relieved 23 October)",
+   "fate": "Dissolved into the 2nd Division. The 124th Infantry later joined the 31st Division in Burma",
+   "src": [
+    "bk:rottman-south:57",
+    "bk:rottman-south:62",
+    "bk:ness-1:230"
+   ]
+  },
+  {
+   "unit": "x-aoba",
+   "name": "Aoba Detachment (4th Infantry)",
+   "role": "Advance part of the 2nd Division. One battalion broke through on Edson's Ridge",
+   "strength": "2,300 in the 4th Infantry",
+   "commander": "Col. Nakaguma; detachment under Maj. Gen. Nasu Yumio",
+   "fate": "Reincorporated into the 2nd Division on 29 August (Rottman's footnote); the unit page dates its rejoining to October",
+   "src": [
+    "bk:rottman-south:52",
+    "bk:rottman-south:53",
+    "bk:rottman-south:61"
+   ]
+  },
+  {
+   "unit": "d2",
+   "name": "2nd Division",
+   "role": "16th and 29th Infantry led the attack of 24 to 26 October",
+   "strength": "9,847 listed on the island",
+   "commander": "Lt. Gen. Maruyama Masao",
+   "fate": "3,700 left by 20 January. Rebuilt in the Philippines, then Burma",
+   "src": [
+    "bk:rottman-south:61",
+    "bk:rottman-south:64",
+    "bk:ness-1:27"
+   ]
+  },
+  {
+   "unit": "d38",
+   "name": "38th Division",
+   "role": "228th and 230th Infantry and part of the 229th",
+   "strength": "6,696 on the first list; more in the November convoy",
+   "commander": "Lt. Gen. Sano Tadayoshi",
+   "fate": "Rebuilt at Rabaul. The 229th Infantry was destroyed on New Georgia in 1943",
+   "src": [
+    "bk:rottman-south:61",
+    "bk:rottman-south:10"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "17th Army artillery",
+   "role": "Two medium and one mountain artillery regiment, with smaller units",
+   "strength": "About 50 guns, some without shells: 12 of the modern 15 cm howitzers had 709 rounds between them",
+   "commander": "Maj. Gen. Sumiyoshi Tadashi",
+   "fate": "Guns lost; no tractors reached the island",
+   "src": [
+    "bk:rottman-south:21-22"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "1st Independent Tank Company",
+   "role": "From the 2nd Tank Regiment. Led the attack at the Matanikau",
+   "strength": "About 100 men; seven medium and two light tanks in action",
+   "commander": "",
+   "fate": "All tanks lost on 23 October; 17 of 44 crewmen lived",
+   "src": [
+    "bk:rottman-south:61-63",
+    "bk:ness-1:312"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Navy landing troops and builders",
+   "role": "11th and 13th Construction Units and parts of the Kure 3rd, Yokosuka 5th and Maizuru 4th landing forces",
+   "strength": "3,704 on 7 August, Tulagi included",
+   "commander": "Capt. Monzen Kanae",
+   "fate": "Tulagi garrison nearly all killed",
+   "src": [
+    "bk:rottman-south:51",
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "1st Marine Division, then the Americal, 2nd Marine and 25th Infantry Divisions",
+   "role": "Held the airfield, then attacked west",
+   "strength": "10,800 in August, 23,000 in late October, about 50,000 in January",
+   "commander": "Maj. Gen. Alexander Vandegrift, then Maj. Gen. Alexander Patch",
+   "fate": "",
+   "src": [
+    "bk:rottman-south:51",
+    "bk:rottman-south:60",
+    "ja:ガダルカナル島の戦い"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "Starvation Island",
+   "text": [
+    "Soldiers made a pun of the name. Ga-to, short for Guadalcanal Island, sounds the same as the words for starvation island. The 17th Army's staff reckoned that of every ten units of supplies planned, six were shipped, two reached the beach and two reached the troops. A man carrying ten days' food forward ate much of it on the way.",
+    "Destroyers could bring men but little else. By late November an officer reported soldiers lying dead with empty mess tins in their hands. Some men died with the rice for their comrades still on their backs, others robbed the carriers, and there were accounts of cannibalism near the end. American planes controlled the sky by day, and the fighters sent from Rabaul flew about eight hours for some 15 minutes over the island."
+   ],
+   "src": [
+    "bk:rottman-south:88",
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "title": "What it cost elsewhere",
+   "text": [
+    "Guadalcanal took priority over New Guinea, where the South Seas Detachment had come within sight of Port Moresby. It was ordered back over the mountains in September and died at Buna. A five-month offensive against Chongqing, for which sixteen divisions were being gathered, was dropped. So was an early plan to invade Assam.",
+    "The losses in ships mattered most. Thirty transports went down around the island and 140 vessels were lost in the wider area by February 1943. Merchant ships that were to go back to carrying coal and ore were kept by the army and navy, and steel output suffered for it."
+   ],
+   "src": [
+    "bk:drea-imperial:228-229",
+    "bk:drea-imperial:235",
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "title": "Where the survivors went",
+   "text": [
+    "The evacuated men were not sent home. Most were kept in the south and sent to other fronts. The 2nd Division was rebuilt in the Philippines and fought in western Yunnan and Burma in 1944. The 124th Infantry went to the new 31st Division and marched to Kohima. The 38th Division stayed at Rabaul to the end of the war. The last Japanese soldier on Guadalcanal gave himself up in October 1947."
+   ],
+   "src": [
+    "ja:ガダルカナル島の戦い",
+    "bk:ness-1:27",
+    "bk:ness-1:230"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Hyakutake Harukichi",
+   "ja": "百武晴吉",
+   "who": "Commanded 17th Army, from the island itself from 9 October 1942",
+   "src": [
+    "bk:rottman-south:52",
+    "bk:rottman-south:61"
+   ]
+  },
+  {
+   "name": "Ichiki Kiyonao",
+   "ja": "一木清直",
+   "who": "Regimental commander who attacked before his second echelon arrived",
+   "src": [
+    "bk:rottman-south:54"
+   ]
+  },
+  {
+   "name": "Kawaguchi Kiyotake",
+   "ja": "川口清健",
+   "who": "Commanded the September attack. Argued against repeating it in October and was dismissed",
+   "src": [
+    "bk:rottman-south:62",
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "name": "Maruyama Masao",
+   "ja": "丸山政男",
+   "who": "Commanded the 2nd Division in the October attack",
+   "src": [
+    "bk:rottman-south:61"
+   ]
+  },
+  {
+   "name": "Tsuji Masanobu",
+   "ja": "辻政信",
+   "who": "Staff officer sent from Tokyo. Pressed for the October attack and clashed with Kawaguchi",
+   "src": [
+    "ja:ガダルカナル島の戦い"
+   ]
+  },
+  {
+   "name": "Sano Tadayoshi",
+   "ja": "佐野忠義",
+   "who": "Commanded the 38th Division",
+   "src": [
+    "bk:rottman-south:61"
+   ]
+  }
+ ],
+ "differ": [
+  "Share of deaths from disease: the Japanese article's estimate of about 15,000 deaths from hunger and disease out of about 20,000 is far above Rottman's 9,000 of 25,600. Japanese dead: the Japanese article estimates a little over 20,000 dead and missing, about 5,000 of them in combat. Rottman's table gives 25,600 dead ashore, and says in the text that 9,000 died of disease. Edgerton gives 25,000.",
+  "Evacuated: 10,652 is the count of the army's own lifts. A report to Tokyo on 15 February gave 12,682, Edgerton rounds to 13,000, and Rottman's table says about 11,400 [[bk:rottman-south:65]].",
+  "Allied dead: the Japanese article gives 7,100 for all services. Rottman splits the losses into 1,800 ashore, 4,900 at sea and 420 airmen.",
+  "Edson's Ridge: the Japanese article counts about 700 dead and missing; Rottman says almost 1,000.",
+  "Men landed from the beached transports on 15 November: 2,000 in the Japanese article, about 4,000 in Rottman.",
+  "The Gifu fell on 15 January in the Japanese article, on 23 January in Rottman's text and on 24 January in his caption.",
+  "The second construction unit on the island is the 12th in Rottman and the 13th in the Japanese article.",
+  "Ichiki's death: Edgerton says he killed himself. The Japanese article says he probably died on 21 August and that how is not known.",
+  "Japanese strength and dead, other American count: Rottman's Marine order of battle says about 33,600 army and 3,100 naval landing troops fought ashore, and 19,200 died, 8,500 of them killed in action, with about 1,000 prisoners, mostly laborers [[bk:rottman-usmc:281]]. That is a quarter below U.S. wartime estimates, he says, and well below his own table in Rottman's Japanese volume (25,600 dead).",
+  "Evacuated: Hayashi gives 11,083 army and navy men taken off in the three destroyer runs of 1 to 8 February [[bk:hayashi-kogun:65]]. Rottman's Marine volume says about 13,000 [[bk:rottman-usmc:281]]. Hayashi adds that the Eighth Area Army thought 20,000 men were left at the end of January, but that front units had overstated their numbers because of the food shortage, and that staff tabletop games predicted only about 5,000 could be saved [[bk:hayashi-kogun:64-65]].",
+  "Japanese on the island at the landing: Rottman's Marine volume counts only 430 naval air service men, parts of the Kure 3rd and 81st Guard Force, and 2,570 laborers of the 11th and 13th Construction Units, with 350 naval troops on Tulagi and about 550 on Gavutu and Tanambogo [[bk:rottman-usmc:280]]. Hayashi says about 2,000 construction men were at the airfield [[bk:hayashi-kogun:58]]. The page's 3,704 figure includes Tulagi.",
+  "Loss in the October attack: Morton says Maruyama's three-day assault of 23 to 26 October cost at least 2,000 men [[bk:morton-strategy:345]]. Hayashi says about 2,200 were lost [[bk:hayashi-kogun:60]].",
+  "Size of the 2nd Division: Rottman's Marine volume calls it a reinforced 25,000-man division with the 4th, 16th, 29th and 230th Infantry and the 1st Independent Tank Company, landing 10 and 14 October [[bk:rottman-usmc:281]]. The 9,847 on this page is the figure listed on the island. Rottman also says the 230th Infantry was detached from the 38th Division and came with the 2nd, while the 38th's other regiments (228th, 229th) arrived 26 October to 2 November [[bk:rottman-usmc:281]].",
+  "Ichiki's second echelon: Hayashi says the rest of the Ichiki Detachment and part of the Kawaguchi Detachment were attacked by American aircraft on 28 August and 'never heard from again' [[bk:hayashi-kogun:59]]. Rottman's Marine volume says the Ichiki Force was built on the 2nd Battalion, 28th Infantry (7th Division), about 2,000 men, was originally meant for Midway, and left about 800 dead on 21 August; its remnants were absorbed into the Kawaguchi Force [[bk:rottman-usmc:280]]. He also puts the Kawaguchi Force at over 6,000 men, built on the 124th Infantry of the 18th Division with a battalion of the 4th Infantry, arriving 27 August to 4 September [[bk:rottman-usmc:280-281]]. Hayashi says the Aoba Detachment had three battalions of the 2nd Division [[bk:hayashi-kogun:59]]; this page counts one battalion breaking through.",
+  "This page: 'About 10,900 men of the 1st Marine Division came ashore east of the Lunga River'. Morton says 17,000 men of the 1st Marine Division (reinforced) took Tulagi, the small islands and the Lunga airstrip; the two counts may cover different areas [[bk:morton-strategy:325]]",
+  "This page: the October account says 'Two nights of attacks' and 'About 3,000 men were killed'. Morton says the Japanese assault ran three days, 23-26 October, was held by the Marines and the Army's 164th Infantry, and cost Maruyama at least 2,000 men [[bk:morton-strategy:345]]",
+  "This page: the October account never names an American Army unit before 'Army divisions had replaced the Marines'. Morton says the 164th Infantry of the Americal Division (formed in May 1942) left New Caledonia 8 October, landed at Lunga Point about 13 October and held part of the perimeter, the 184th Infantry landed 12 November, and Patch took control ashore on 9 December [[bk:morton-strategy:342]] [[bk:morton-strategy:350]] [[bk:morton-strategy:367]]"
+ ],
+ "sources": [
+  "ja:ガダルカナル島の戦い",
+  "en:Guadalcanal campaign",
+  "bk:rottman-south",
+  "bk:drea-imperial",
+  "bk:drea-service",
+  "bk:ness-1",
+  "bk:edgerton-warriors",
+  "bk:rottman-usmc",
+  "bk:hayashi-kogun",
+  "bk:morton-strategy",
+  "bk:morton-strategy:325",
+  "bk:morton-strategy:342",
+  "bk:morton-strategy:345",
+  "bk:morton-strategy:350",
+  "bk:morton-strategy:367"
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "x-229inf",
+ "name": "229th Infantry Regiment",
+ "ja": "歩兵第229連隊",
+ "callsign": null,
+ "kind": "regiment",
+ "cohort": "detached",
+ "home": "Gifu",
+ "raised": "1939",
+ "ended": "1943-09",
+ "fate": "merged",
+ "fateNote": "Returned to the 38th Division at Rabaul",
+ "tag": "Hong Kong, Buna and New Georgia",
+ "stays": [
+  {
+   "from": "1941-06-28",
+   "th": "SCH",
+   "army": "a23",
+   "place": "Guangdong → Hong Kong",
+   "note": "With the 38th Division, as its assault force on Hong Kong in December 1941."
+  },
+  {
+   "from": "1942-02-14",
+   "th": "MAL",
+   "army": "a16",
+   "place": "Palembang, southern Sumatra",
+   "note": "The regiment took Palembang while other regiments of the division went elsewhere."
+  },
+  {
+   "from": "1942-11-18",
+   "th": "NGS",
+   "army": "a17",
+   "place": "Rabaul and Buna",
+   "note": "The 3rd Battalion landed at Basabua. The rest of the regiment's whereabouts are not given. Rottman puts the 229th Infantry, with the 228th and the 38th Mountain Artillery, among the 38th Division units arriving on Guadalcanal between 26 October and 2 November 1942, and adds that references conflict on unit designations [[bk:rottman-usmc:281]]."
+  },
+  {
+   "from": "1943-07",
+   "th": "NGS",
+   "army": "a17",
+   "place": "New Georgia, Solomons",
+   "note": "Fought in the New Georgia campaign while the division was at Rabaul. Rottman places the regiment in the Southeastern Detachment on New Georgia with the 13th Infantry of the 6th Division [[bk:rottman-usmc:283]]. A platoon of its 4th Company, 2nd Battalion, was at Kaeruka and the 7th Company, 3rd Battalion, about 140 men with a naval signal detachment, was wiped out on Rendova on 30 June [[bk:rottman-usmc:285]]. Its 1st and 3rd Battalions held Munda, the 3rd having come back from Kolombangara on 4 July [[bk:rottman-usmc:286]]; detachments were on Arundel [[bk:rottman-usmc:287]]. The US 43rd Division landed at Zanana Beach on 2 July [[bk:rottman-usmc:286]]."
+  }
+ ],
+ "regiments": [
+  "229th Infantry (Gifu)"
+ ],
+ "regimentNote": "Its 3rd Battalion was sent to Buna in November 1942 and destroyed by January 1943. Its 1st Battalion was lost in the Admiralties in 1944.",
+ "commanders": [],
+ "strengthNote": null,
+ "summary": "The regiment fought with the 38th Division at Hong Kong and took Palembang in Sumatra. In 1942 its 3rd Battalion was lost at Buna. In mid-1943 it took part in the New Georgia campaign.",
+ "story": [
+  {
+   "date": "1941-12-19",
+   "title": "Hong Kong",
+   "text": "EN ties men of the regiment to the murder of prisoners, wounded and medical staff at Sai Wan on 18-19 December and the Salesian Mission on 19 December. The 1st Battalion is blamed for St. Stephen's College on 24 December [[en:Battle of Hong Kong]]."
+  },
+  {
+   "date": "1942-11-18",
+   "title": "A battalion for Buna",
+   "text": "The 3rd Battalion landed at Basabua to reinforce the South Seas Detachment. It was wiped out."
+  },
+  {
+   "date": "1943-07",
+   "title": "New Georgia",
+   "text": "The regiment served in the campaign through July and August."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d38",
+  "date": "1943-07"
+ },
+ "mergeTo": {
+  "unit": "d38",
+  "date": "1943-09"
+ },
+ "sources": [
+  "en:38th Division (Imperial Japanese Army)",
+  "ja:第38師団 (日本軍)",
+  "ja:ポートモレスビー作戦",
+  "en:Battle of Hong Kong",
+  "en:Admiralty Islands campaign",
+  "bk:rottman-usmc:281",
+  "bk:rottman-usmc:283",
+  "bk:rottman-usmc:285",
+  "bk:rottman-usmc:286",
+  "bk:rottman-usmc:287"
+ ],
+ "uncertain": [
+  "Until mid-1943 the regiment was the main body of its division (for example at Palembang), so no earlier split is shown.",
+  "EN says only that the regiment 'participated' in New Georgia 'throughout July and August' [[en:38th Division (Imperial Japanese Army)]]. Whether it went there alone is not stated, so the tag and summary do not claim it. The return date is inferred.",
+  "The army assignment for New Georgia is inferred. The Hong Kong and Palembang stays follow the 38th Division's own itinerary, and the Rabaul stay is placed from the 3rd Battalion's landing at Basabua.",
+  "The cache does not put the 229th on Guadalcanal (EN has only its 3rd Battalion at Buna and the regiment at New Georgia), so the earlier Guadalcanal claim was dropped. The regimentNote's 1944 Admiralties loss falls after this entry's end date (1943-09).",
+  "JA's list of the 38th Division's final units names Colonel Hirata Genjiro (平田源次郎) as the 229th's commander [[ja:第38師団 (日本軍)]]. The date he took command is not given, so he is not entered under commanders.",
+  "Guadalcanal: Rottman lists the 229th Infantry among 38th Division units arriving on Guadalcanal on 26 October to 2 November 1942 [[bk:rottman-usmc:281]], and then has the regiment on New Georgia by 1943 [[bk:rottman-usmc:283]]. EN and JA place only the 3rd Battalion at Buna in November 1942 and the regiment at New Georgia in July 1943. The earlier note dropping the Guadalcanal claim is kept as this page's reading; Rottman is recorded as contradictory evidence.",
+  "The 3rd Battalion: EN has it landing at Basabua in November 1942 and destroyed by January 1943, while Rottman has the 229th's 3rd Battalion on Kolombangara and Munda in June and July 1943, reinforcing the regiment on 4 July [[bk:rottman-usmc:286]]. Either the Buna battalion was rebuilt in six months or one of the accounts has the wrong battalion; not resolved.",
+  "The start of the regiment's New Georgia stay is probably earlier than July 1943: Rottman describes the 229th as part of the standing Southeastern Detachment garrison of the New Georgia group [[bk:rottman-usmc:283]], but gives no arrival date."
+ ]
+}

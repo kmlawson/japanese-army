@@ -1,0 +1,1618 @@
+{
+ "group": "Garrison 2, behind the lines",
+ "units": [
+  {
+   "id": "c-a51",
+   "name": "51st Army",
+   "zh": "第五十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-wasj",
+   "rows": [
+    {
+     "from": "1939-03-15",
+     "to": "1939-05-31",
+     "place": "Yimeng mountains, southern Shandong (Yishui, Mengyin, Anqiu area)",
+     "ll": [
+      118.4,
+      35.8
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Arrived in southern Shandong in March 1939 under Yu Xuezhong as the war zone was set up. Hsu has it come from southern Henan, the Chinese Wikipedia page from Lixian in Anhui. [[bk:hsu-chang:503]] [[zh:国民革命军第五十一军]]",
+     "src": [
+      "bk:hsu-chang:503",
+      "zh:国民革命军第五十一军"
+     ]
+    },
+    {
+     "from": "1939-06-03",
+     "to": "1939-06-10",
+     "place": "Mengyin, Yishui and the hills to the north, southern Shandong",
+     "ll": [
+      118.1,
+      35.8
+     ],
+     "q": "sure",
+     "r": 25,
+     "vs": [
+      "d5",
+      "d21",
+      "d114"
+     ],
+     "note": "The 113th and 114th Divisions met a Japanese sweep from three railways: the 114th Division stopped the Japanese 114th Division at Mengyin, which fell on 8 June, and the war-zone headquarters at Tanfu fell on 10 June. [[bk:hsu-chang:504]]",
+     "src": [
+      "bk:hsu-chang:504"
+     ]
+    },
+    {
+     "from": "1939-06-11",
+     "to": "1943-02-28",
+     "place": "Yimeng mountains, southern Shandong (Yishui-Mengyin-Anqiu area)",
+     "ll": [
+      118.4,
+      35.8
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Held the hill country around the war-zone base through four years of Japanese and Communist pressure. Its commander Mou Zhongheng also became provincial governor: Hsu dates that to August 1940, the Chinese Wikipedia page to January 1942. [[bk:hsu-chang:504]] [[bk:hsu-chang:505]] [[bk:guo-zhengmian:p1381]] [[zh:国民革命军第五十一军]]",
+     "src": [
+      "bk:hsu-chang:504",
+      "bk:hsu-chang:505",
+      "bk:guo-zhengmian:p1381",
+      "zh:国民革命军第五十一军"
+     ]
+    },
+    {
+     "from": "1943-03-01",
+     "to": "1943-06-05",
+     "place": "Yimeng mountains, Mengyin and Yishui, southern Shandong",
+     "ll": [
+      118.2,
+      35.8
+     ],
+     "q": "sure",
+     "r": 30,
+     "vs": [
+      "d32"
+     ],
+     "note": "Japanese and Wu Huawen's collaborator forces attacked the Yimeng base from March to May 1943; Hsu has the 51st Army fight back from different directions and then break out to the south. It left southern Shandong in early June. [[bk:hsu-chang:505]] [[bk:senshi-050:368-369]] [[bk:senshi-050:370-371]] [[zh:国民革命军第五十一军]]",
+     "src": [
+      "bk:hsu-chang:505",
+      "bk:senshi-050:368-369",
+      "bk:senshi-050:370-371",
+      "zh:国民革命军第五十一军"
+     ]
+    },
+    {
+     "from": "1943-06-06",
+     "to": "1944-02-29",
+     "place": "Western Shandong, retreating towards northern Anhui",
+     "ll": [
+      116.5,
+      34.8
+     ],
+     "q": "approx",
+     "r": 120,
+     "note": "The army withdrew from southern Shandong to western Shandong; the Military Council then ordered the war zone's units to give up the Shandong bases and move to northern Anhui. The exact route is not given. [[bk:guo-zhengmian:p1381]] [[zh:国民革命军第五十一军]]",
+     "src": [
+      "bk:guo-zhengmian:p1381",
+      "zh:国民革命军第五十一军"
+     ]
+    },
+    {
+     "from": "1944-03-01",
+     "to": "1944-12-31",
+     "place": "Shangcheng, Dabie Mountains (Henan-Anhui-Hubei border)",
+     "ll": [
+      115.4,
+      31.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "After the war zone was abolished in March 1944 the army came under the Fifth War Area's Henan-Hubei-Anhui border guerrilla command (Li Pinxian) and trained at Shangcheng. [[zh:国民革命军第五十一军]]",
+     "src": [
+      "zh:国民革命军第五十一军"
+     ]
+    },
+    {
+     "from": "1945-01-01",
+     "to": "1945-08-15",
+     "place": "Anhui-Henan border (Tenth War Area, 15th Army Group)",
+     "ll": [
+      115.8,
+      31.8
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Early in 1945 the army was transferred to the 15th Army Group of the new Tenth War Area. [[zh:国民革命军第五十一军]]",
+     "src": [
+      "zh:国民革命军第五十一军"
+     ]
+    }
+   ],
+   "note": "Yu Xuezhong's Northeastern Army corps. In 1939 it went into the Yimeng mountains of southern Shandong as the main regular force of the Shandong-Jiangsu War Zone, and held them until the spring 1943 offensives forced it out.",
+   "src": [
+    "bk:hsu-chang:503",
+    "bk:guo-zhengmian:p1381",
+    "zh:国民革命军第五十一军"
+   ]
+  },
+  {
+   "id": "c-a57",
+   "name": "57th Army",
+   "zh": "第五十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-wasj",
+   "rows": [
+    {
+     "from": "1939-03-01",
+     "to": "1939-06-02",
+     "place": "Mountains north-west of Rizhao, southern Shandong",
+     "ll": [
+      119.0,
+      35.6
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Moved from northern Jiangsu into the hills of southern Shandong in March 1939 and came under Yu Xuezhong directly. [[bk:hsu-chang:503]]",
+     "src": [
+      "bk:hsu-chang:503"
+     ]
+    },
+    {
+     "from": "1939-06-03",
+     "to": "1939-06-08",
+     "place": "Tangtou, Gekou and north of Feixian, near Linyi, Shandong",
+     "ll": [
+      118.4,
+      35.2
+     ],
+     "q": "sure",
+     "r": 30,
+     "vs": [
+      "d21"
+     ],
+     "note": "The 111th Division stopped the Japanese at Tangtou and the 112th Division at Gekou and north of Feixian; on 7-8 June both pulled back into hills east of Juxian and south-west of Feixian. [[bk:hsu-chang:504]]",
+     "src": [
+      "bk:hsu-chang:504"
+     ]
+    },
+    {
+     "from": "1939-06-09",
+     "to": "1941-02-28",
+     "place": "Hills around Feixian, Juxian and Rizhao, southern Shandong",
+     "ll": [
+      118.5,
+      35.4
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Held the south Shandong hill country with its 111th and 112th Divisions. Guo says commander Miao Chengliu tried to go over to the Japanese and was foiled; the Chinese Wikipedia page lists him in command to October 1940. [[bk:guo-zhengmian:p1381]] [[bk:guo-zhengmian:p1384]] [[zh:国民革命军第五十七军]]",
+     "src": [
+      "bk:guo-zhengmian:p1381",
+      "bk:guo-zhengmian:p1384",
+      "zh:国民革命军第五十七军"
+     ]
+    }
+   ],
+   "note": "Northeastern Army corps (Miao Chengliu) with the 111th and 112th Divisions. It served in the Shandong-Jiangsu War Zone from 1939 until its number was cancelled in February 1941.",
+   "src": [
+    "bk:hsu-chang:503",
+    "bk:hsu-chang:504",
+    "bk:guo-zhengmian:p1381",
+    "zh:国民革命军第五十七军"
+   ]
+  },
+  {
+   "id": "c-d111",
+   "name": "111th Division",
+   "zh": "第一一一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a57",
+   "rows": [
+    {
+     "from": "1941-03-01",
+     "to": "1943-05-31",
+     "place": "Hills of southern Shandong near the war-zone headquarters",
+     "ll": [
+      118.5,
+      35.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "A brigade commander, Wan Yi, mutinied on 4 August 1942 at Communist instigation and surrounded the war-zone headquarters; the mutiny was put down at heavy cost. The war zone itself was wound up in 1943. [[bk:hsu-chang:505]] [[zh:国民革命军第五十七军]]",
+     "src": [
+      "bk:hsu-chang:505",
+      "zh:国民革命军第五十七军"
+     ]
+    }
+   ],
+   "note": "Northeastern Army division of the 57th Army. After the army number was cancelled in February 1941 it was held directly by the war zone; one of its brigade commanders mutinied in August 1942.",
+   "src": [
+    "bk:hsu-chang:505",
+    "zh:国民革命军第五十七军"
+   ]
+  },
+  {
+   "id": "c-a89",
+   "name": "89th Army",
+   "zh": "第八十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag24h",
+   "rows": [
+    {
+     "from": "1939-02-01",
+     "to": "1940-09-30",
+     "place": "North Jiangsu interior around Xinghua, between the Grand Canal and the sea",
+     "ll": [
+      119.8,
+      33.1
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Carried on guerrilla warfare in the north Jiangsu interior; in April 1939 a deputy war-zone headquarters under Han Deqin was set up there for the 89th Army and the peace-preservation units. The Japanese 5th and 21st Divisions took Haizhou and Huaiyin in February 1939. [[bk:hsu-chang:503]] [[bk:hsu-chang:505]]",
+     "src": [
+      "bk:hsu-chang:503",
+      "bk:hsu-chang:505"
+     ]
+    },
+    {
+     "from": "1940-10-01",
+     "to": "1940-10-06",
+     "place": "Between Haian and Qutang, north of Huangqiao, Jiangsu",
+     "ll": [
+      120.4,
+      32.6
+     ],
+     "q": "sure",
+     "r": 25,
+     "note": "The Huangqiao incident: the New Fourth Army attacked Han Deqin's forces and, in fighting from 1 to 5 October, killed army commander Li Shouwei and about 5,000 men by Hsu's count. The Japanese official history says the New Fourth Army captured the 33rd Division's commander and several thousand men near Dongtai on 4-5 October. [[bk:hsu-chang:507]] [[bk:hsu-chang:542]] [[bk:senshi-090:376-377]]",
+     "src": [
+      "bk:hsu-chang:507",
+      "bk:hsu-chang:542",
+      "bk:senshi-090:376-377"
+     ]
+    },
+    {
+     "from": "1940-10-07",
+     "to": "1941-02-15",
+     "place": "Xinghua area, north Jiangsu",
+     "ll": [
+      119.8,
+      32.9
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Under Gu Xijiu the army stayed around Xinghua, the seat of the Jiangsu provincial government, and beat off a Communist siege; Hsu's dates for this fight are garbled. Communists and Japanese then surrounded the area. [[bk:hsu-chang:507]] [[bk:hsu-chang:542]]",
+     "src": [
+      "bk:hsu-chang:507",
+      "bk:hsu-chang:542"
+     ]
+    },
+    {
+     "from": "1941-02-16",
+     "to": "1941-03-13",
+     "place": "Xinghua, north Jiangsu",
+     "ll": [
+      119.8,
+      32.9
+     ],
+     "q": "sure",
+     "r": 20,
+     "vs": [
+      "a13"
+     ],
+     "note": "The Japanese Subei operation (16 February to 13 March 1941) took Xinghua, where the provincial government and the deputy war-zone headquarters sat; the Jiangsu administration collapsed within about six months. Hsu has the Chinese train withdrawing via Shakou and Dazong Lake and being intercepted by Su Yu's Communists. [[bk:hsu-chang:507]] [[bk:senshi-090:378-379]]",
+     "src": [
+      "bk:hsu-chang:507",
+      "bk:senshi-090:378-379"
+     ]
+    },
+    {
+     "from": "1941-03-14",
+     "to": "1943-02-13",
+     "place": "North Jiangsu between Huaian, Baoying and the coast",
+     "ll": [
+      119.5,
+      33.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Remnants of the Jiangsu forces held on east of Huaian and Baoying, while the New Fourth Army expanded across north Jiangsu. Positions in this window are inferred from the sources' fighting at either end of it. [[bk:hsu-chang:507]] [[bk:senshi-090:378-379]]",
+     "src": [
+      "bk:hsu-chang:507",
+      "bk:senshi-090:378-379"
+     ]
+    },
+    {
+     "from": "1943-02-14",
+     "to": "1943-03-15",
+     "place": "East of Huaian and Baoying (Fengkucun and Chejiao), Jiangsu",
+     "ll": [
+      119.3,
+      33.4
+     ],
+     "q": "sure",
+     "r": 25,
+     "vs": [
+      "d17"
+     ],
+     "note": "The Japanese 17th Division and 12th Independent Mixed Brigade attacked on 14 February; over ten Communist regiments under Peng Xuefeng and Huang Kecheng then struck the headquarters, killing the commander of the 6th Separate Brigade. By mid-March the forces had pulled back to Fuyang and north Jiangsu was in Communist hands. [[bk:hsu-chang:507]]",
+     "src": [
+      "bk:hsu-chang:507"
+     ]
+    },
+    {
+     "from": "1943-03-16",
+     "to": "1944-03-15",
+     "place": "Fuyang area, northern Anhui",
+     "ll": [
+      115.8,
+      32.9
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Hsu says the survivors moved to Fuyang; the Chinese Wikipedia page on the 97th Army likewise says the 33rd Division was a regular unit of Han Deqin's that was driven out of north Jiangsu. By March 1944 the 89th Army was a garrison on the Beijing-Hankou railway in Henan. [[bk:hsu-chang:507]] [[zh:国民革命军第九十七军]]",
+     "src": [
+      "bk:hsu-chang:507",
+      "zh:国民革命军第九十七军"
+     ]
+    }
+   ],
+   "note": "Han Deqin's Jiangsu army (Li Shouwei, then Gu Xijiu). It held the north Jiangsu canal country until the Communist and Japanese attacks of 1940-43 drove it out; by 1944 it was a strong-point garrison on the Beijing-Hankou railway in Henan.",
+   "src": [
+    "bk:hsu-chang:503",
+    "bk:hsu-chang:505",
+    "bk:hsu-chang:506",
+    "bk:hsu-chang:507",
+    "bk:hsu-chang:542",
+    "bk:senshi-090:376-377"
+   ]
+  },
+  {
+   "id": "c-ag24h",
+   "name": "24th Army Group (Han Deqin)",
+   "zh": "第二十四集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wasj",
+   "rows": [
+    {
+     "from": "1939-02-01",
+     "to": "1940-09-30",
+     "place": "North Jiangsu interior around Xinghua",
+     "ll": [
+      119.8,
+      33.0
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Han's group controlled the north Jiangsu interior behind the canal and the coast road, with Xinghua as its centre. [[bk:hsu-chang:505]]",
+     "src": [
+      "bk:hsu-chang:505"
+     ]
+    },
+    {
+     "from": "1940-10-07",
+     "to": "1941-02-15",
+     "place": "Xinghua area, north Jiangsu",
+     "ll": [
+      119.8,
+      32.9
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "After the Huangqiao fighting Han's forces were hemmed in by the New Fourth Army and the Japanese around Xinghua. [[bk:hsu-chang:542]]",
+     "src": [
+      "bk:hsu-chang:542"
+     ]
+    },
+    {
+     "from": "1941-02-16",
+     "to": "1941-03-13",
+     "place": "Xinghua, north Jiangsu",
+     "ll": [
+      119.8,
+      32.9
+     ],
+     "q": "sure",
+     "r": 20,
+     "vs": [
+      "a13"
+     ],
+     "note": "Headquarters of the deputy commander-in-chief was at Xinghua when the Japanese took it in March 1941. [[bk:hsu-chang:507]] [[bk:senshi-090:378-379]]",
+     "src": [
+      "bk:hsu-chang:507",
+      "bk:senshi-090:378-379"
+     ]
+    },
+    {
+     "from": "1941-03-14",
+     "to": "1943-02-13",
+     "place": "North Jiangsu around Huaian and Baoying",
+     "ll": [
+      119.5,
+      33.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Han's headquarters stayed in the Huaian-Baoying country after losing Xinghua. A Japanese history adds that Li Mingyang, Jiangsu guerrilla commander in the war zone, went over to the Nanjing government in August 1941 (as its First Army Group). [[bk:hsu-chang:507]] [[bk:senshi-090:378-379]]",
+     "src": [
+      "bk:hsu-chang:507",
+      "bk:senshi-090:378-379"
+     ]
+    },
+    {
+     "from": "1943-02-14",
+     "to": "1943-03-15",
+     "place": "East of Huaian and Baoying (Fengkucun, Chejiao)",
+     "ll": [
+      119.3,
+      33.4
+     ],
+     "q": "sure",
+     "r": 25,
+     "vs": [
+      "d17"
+     ],
+     "note": "Last stand in north Jiangsu against the Japanese 17th Division and a mass Communist attack; the headquarters was hit and heavy casualties followed. [[bk:hsu-chang:507]]",
+     "src": [
+      "bk:hsu-chang:507"
+     ]
+    },
+    {
+     "from": "1943-03-16",
+     "to": "1943-12-31",
+     "place": "Fuyang area, northern Anhui",
+     "ll": [
+      115.8,
+      32.9
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "The group withdrew from Jiangsu to Fuyang. [[bk:hsu-chang:507]]",
+     "src": [
+      "bk:hsu-chang:507"
+     ]
+    }
+   ],
+   "note": "Han Deqin's army group in north Jiangsu (the 89th Army and peace-preservation brigades). Han was Jiangsu governor and, from April 1939, deputy commander of the Shandong-Jiangsu War Zone. A different 24th Army Group (Pang Bingxun) served in the Taihang mountains, and a third in Hunan in 1944.",
+   "src": [
+    "bk:hsu-chang:503",
+    "bk:hsu-chang:505",
+    "bk:guo-zhengmian:p1381"
+   ]
+  },
+  {
+   "id": "c-sgc",
+   "name": "Salt Gabelle Corps (Chen Taiyun)",
+   "zh": "稅警總隊",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag24h",
+   "rows": [
+    {
+     "from": "1939-01-01",
+     "to": "1940-12-31",
+     "place": "Baoying, Yancheng and Lianyungang area, north Jiangsu",
+     "ll": [
+      119.8,
+      33.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Guo puts the corps around Baoying, Lianyungang and Yancheng; Hsu has its 5th and 6th Salt Gabelle Regiments stopping the Japanese north of Yancheng in 1939 and Chen Taiyun's forces attacked at Huangqiao in 1940. [[bk:guo-zhengmian:p1381]] [[bk:hsu-chang:506]] [[bk:hsu-chang:542]]",
+     "src": [
+      "bk:guo-zhengmian:p1381",
+      "bk:hsu-chang:506",
+      "bk:hsu-chang:542"
+     ]
+    }
+   ],
+   "note": "Chen Taiyun's Salt Gabelle troops, one of the main regular forces under Han Deqin in north Jiangsu alongside the 89th Army.",
+   "src": [
+    "bk:guo-zhengmian:p1381",
+    "bk:hsu-chang:506"
+   ]
+  },
+  {
+   "id": "c-dn4",
+   "name": "New 4th Division (Wu Huawen)",
+   "zh": "新編第四師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-wasj",
+   "rows": [
+    {
+     "from": "1939-06-09",
+     "to": "1943-01-17",
+     "place": "Hills between Linqu and Yishui, central Shandong",
+     "ll": [
+      118.5,
+      36.1
+     ],
+     "q": "disputed",
+     "r": 60,
+     "note": "Hsu says the Peace Preservation Division (New 4th Division) was forced to surrender to the Japanese after attacks by Japanese and Communists in 1939-40, while the Japanese official history and Guo have Wu Huawen still in the war zone until his defection in January-spring 1943. Guo places the division near the Yimeng hills and Tancheng. [[bk:hsu-chang:504]] [[bk:senshi-050:368-369]] [[bk:senshi-050:370-371]] [[bk:guo-zhengmian:p1381]]",
+     "src": [
+      "bk:hsu-chang:504",
+      "bk:senshi-050:368-369",
+      "bk:senshi-050:370-371",
+      "bk:guo-zhengmian:p1381"
+     ]
+    },
+    {
+     "from": "1943-01-18",
+     "to": "1943-06-30",
+     "place": "Central Shandong (Nanjing government's Third Front Army, area approximate)",
+     "ll": [
+      118.0,
+      36.0
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Called the Nanjing government's Third Front Army in a Japanese staff report of 1944. On 18 January 1943 Wu Huawen went over with about 40,000 men, gathering the New 4th Division and others, and became commander of the Nanjing government's Shandong front army. In April and May his troops helped the Japanese against the 51st Army, and a Japanese force and Wu's troops caught Yu Xuezhong's headquarters and the 114th Division on 14 May. Guo dates the Shandong-Jiangsu collapse to Wu's defection in spring 1943. [[bk:senshi-050:368-369]] [[bk:senshi-050:370-371]] [[bk:senshi-050:496-497]] [[bk:guo-zhengmian:p1381]]",
+     "src": [
+      "bk:senshi-050:368-369",
+      "bk:senshi-050:370-371",
+      "bk:senshi-050:496-497",
+      "bk:guo-zhengmian:p1381"
+     ]
+    }
+   ],
+   "note": "Shandong peace-preservation division under Wu Huawen. It went over to the Japanese in January 1943, and the collapse of the Shandong-Jiangsu War Zone followed.",
+   "src": [
+    "bk:senshi-050:368-369",
+    "bk:senshi-050:370-371",
+    "bk:guo-zhengmian:p1381",
+    "bk:guo-zhengmian:p1385",
+    "bk:hsu-chang:504"
+   ]
+  },
+  {
+   "id": "c-dp12",
+   "name": "Provisional 12th Division (Zhao Baoyuan)",
+   "zh": "暫編第十二師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-wasj",
+   "rows": [
+    {
+     "from": "1940-03-01",
+     "to": "1942-12-31",
+     "place": "Laiyang and the Jiaodong peninsula, Shandong",
+     "ll": [
+      120.7,
+      37.0
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Zhao Baoyuan became Jiaodong guerrilla commander in March 1940 and his force the Provisional 12th Division; Hsu records it as surrounded and destroyed at Laiyang by Communists and Japanese in 1942, though the Chinese Wikipedia page continues his story. [[zh:国民革命军第五十一军]] [[bk:hsu-chang:505]]",
+     "src": [
+      "zh:国民革命军第五十一军",
+      "bk:hsu-chang:505"
+     ]
+    }
+   ],
+   "note": "Zhao Baoyuan's Jiaodong force, rallied from the Manchukuo-sponsored Shandong Autonomous Army in 1938 and made a regular division in 1940.",
+   "src": [
+    "bk:hsu-chang:505",
+    "zh:国民革命军第五十一军"
+   ]
+  },
+  {
+   "id": "c-hbm",
+   "name": "Hebei Militia (Zhang Yinwu)",
+   "zh": "河北民軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-wahc",
+   "rows": [
+    {
+     "from": "1939-01-01",
+     "to": "1940-05-31",
+     "place": "Central Hebei plain (area approximate)",
+     "ll": [
+      115.7,
+      38.0
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Guo says the real guerrilla activity in central Hebei was by the militia of Zhang Yinwu and Qiao Mingli; by May 1940 Zhang's force had been largely wiped out by the Eighth Route Army after friction, and the Japanese destroyed the rest. [[bk:guo-zhengmian:p1380]] [[bk:hsu-chang:501]]",
+     "src": [
+      "bk:guo-zhengmian:p1380",
+      "bk:hsu-chang:501"
+     ]
+    }
+   ],
+   "note": "Zhang Yinwu's Hebei militia, the main Nationalist force left in central Hebei, with Qiao Mingli's and others' guerrilla columns.",
+   "src": [
+    "bk:guo-zhengmian:p1380",
+    "bk:hsu-chang:501"
+   ]
+  },
+  {
+   "id": "c-a97z",
+   "name": "97th Army (Zhu Huaibing)",
+   "zh": "第九十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-wahc",
+   "rows": [
+    {
+     "from": "1939-01-15",
+     "to": "1940-01-31",
+     "place": "Linxian, Xinxiang and Mengxian area, northern Henan",
+     "ll": [
+      113.7,
+      35.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Guo puts the war zone's main force (Zhu Huaibing's army, Pang Bingxun's 40th Army and Sun Dianying's New 5th Army) in the Lin county, Xinxiang and Meng county districts of northern Henan. The army's number is 97th in Guo and Chinese Wikipedia but 99th in Hsu. [[bk:guo-zhengmian:p1380]] [[bk:hsu-chang:501]] [[zh:国民革命军第九十七军]]",
+     "src": [
+      "bk:guo-zhengmian:p1380",
+      "bk:hsu-chang:501",
+      "zh:国民革命军第九十七军"
+     ]
+    },
+    {
+     "from": "1940-02-01",
+     "to": "1940-02-29",
+     "place": "Luluozhen, west of Xingtai, Hebei",
+     "ll": [
+      114.0,
+      37.0
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Ordered into western Hebei in January 1940 to reinforce the war-zone headquarters, it reached Luluozhen but too late: the Communists already controlled the area to the south and had cut supplies. [[bk:hsu-chang:501]]",
+     "src": [
+      "bk:hsu-chang:501"
+     ]
+    },
+    {
+     "from": "1940-03-01",
+     "to": "1940-03-31",
+     "place": "Cixian, Wu'an, Shexian and Linxian border area, Hebei-Henan-Shanxi",
+     "ll": [
+      113.9,
+      36.4
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "In the Ci-Wu-She-Lin campaign the Eighth Route Army's 129th Division destroyed the army headquarters and Zhu Huaibing was briefly captured; Hsu has the war-zone headquarters and the army forced out of Hebei in mid-March. [[zh:国民革命军第九十七军]] [[bk:hsu-chang:501]]",
+     "src": [
+      "zh:国民革命军第九十七军",
+      "bk:hsu-chang:501"
+     ]
+    },
+    {
+     "from": "1940-04-01",
+     "to": "1940-05-06",
+     "place": "Xiuwu, northern Henan",
+     "ll": [
+      113.4,
+      35.2
+     ],
+     "q": "approx",
+     "r": 20,
+     "note": "About 2,000 survivors retired to Xiuwu to reorganise; the army number was cancelled on 6 May 1940 and the remnants became the 94th Division of the 14th Army. [[zh:国民革命军第九十七军]]",
+     "src": [
+      "zh:国民革命军第九十七军"
+     ]
+    }
+   ],
+   "note": "Zhu Huaibing's army of the Hebei-Chahar War Zone, broken up by the Eighth Route Army in March 1940. Guo calls it the 97th and Hsu the 99th; it is not the same as the later 97th Army of the Chongqing garrison.",
+   "src": [
+    "bk:guo-zhengmian:p1380",
+    "bk:hsu-chang:501",
+    "zh:国民革命军第九十七军"
+   ]
+  },
+  {
+   "id": "c-dn6",
+   "name": "New 6th Division (Gao Shuxun)",
+   "zh": "新編第六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a69",
+   "rows": [
+    {
+     "from": "1939-01-01",
+     "to": "1939-12-31",
+     "place": "Yanshan, Hebei and Leling, Shandong",
+     "ll": [
+      117.2,
+      37.9
+     ],
+     "q": "approx",
+     "r": 35,
+     "note": "Guo has the division at Yanshan in Hebei and around Leling in Shandong. [[bk:guo-zhengmian:p1380]]",
+     "src": [
+      "bk:guo-zhengmian:p1380"
+     ]
+    }
+   ],
+   "note": "Gao Shuxun's division, formed from the Hebei militia in January 1938 and expanded into the New 8th Army in 1941.",
+   "src": [
+    "bk:guo-zhengmian:p1380",
+    "zh:国民革命军新编第八军"
+   ]
+  },
+  {
+   "id": "c-a69",
+   "name": "69th Army",
+   "zh": "第六十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-wahc",
+   "rows": [
+    {
+     "from": "1940-01-01",
+     "to": "1940-02-10",
+     "place": "Southern Hebei: Nangong, Qinghe and Weixian",
+     "ll": [
+      115.4,
+      37.1
+     ],
+     "q": "approx",
+     "r": 45,
+     "note": "Guo puts the army near Weixian in southern Hebei. Worn out by long marches, Shi's and Gao's forces were beaten in January 1940 by Communist forces at Nangong, Qinghe, Weixian and Puyang and pushed into the Hebei-Shandong-Henan border. [[bk:guo-zhengmian:p1380]] [[bk:hsu-chang:501]]",
+     "src": [
+      "bk:guo-zhengmian:p1380",
+      "bk:hsu-chang:501"
+     ]
+    },
+    {
+     "from": "1940-02-11",
+     "to": "1940-03-11",
+     "place": "Puyang and the Hebei-Shandong-Henan border",
+     "ll": [
+      115.1,
+      35.8
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Chinese Wikipedia dates the Communist counter-offensive to March 1940, ending with Shi's and Gao's main forces retreating to the Longhai railway east of Minquan by 11 March. [[zh:国民革命军第六十九军]] [[bk:hsu-chang:501]]",
+     "src": [
+      "zh:国民革命军第六十九军",
+      "bk:hsu-chang:501"
+     ]
+    },
+    {
+     "from": "1940-03-12",
+     "to": "1940-12-02",
+     "place": "Western and south-western Shandong, around Puxian",
+     "ll": [
+      115.3,
+      35.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "After the retreat the army moved to south-west Shandong for guerrilla duty; Puxian in western Shandong became the base. Chinese Wikipedia adds that Shi Yousan signed a non-aggression understanding with the Japanese at Kaifeng in April 1940. [[zh:国民革命军第六十九军]] [[bk:hsu-chang:501]]",
+     "src": [
+      "zh:国民革命军第六十九军",
+      "bk:hsu-chang:501"
+     ]
+    },
+    {
+     "from": "1940-12-03",
+     "to": "1940-12-03",
+     "place": "Liuxiatun near Puyang, Henan-Shandong border",
+     "ll": [
+      115.0,
+      35.7
+     ],
+     "q": "approx",
+     "r": 15,
+     "note": "Shi Yousan was arrested and buried alive on 3 December 1940 by Gao Shuxun, commander of the New 8th Army, after the Lu-xi guerrilla chief Sun Liangcheng invited him to a meeting at Puyang. Hsu says only that he was executed for being pressed into treason. [[zh:国民革命军第六十九军]] [[bk:hsu-chang:501]]",
+     "src": [
+      "zh:国民革命军第六十九军",
+      "bk:hsu-chang:501"
+     ]
+    },
+    {
+     "from": "1941-01-01",
+     "to": "1941-11-03",
+     "place": "Western Shandong around Juancheng",
+     "ll": [
+      115.5,
+      35.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Under Bi Zeyu, who was also governor of Chahar, the army had the 181st Division and the Provisional 28th Division. On 3 November 1941 Bi surrendered to the Japanese at Juancheng with his training division; one regiment broke out and rejoined the 181st. Guo lists Bi Zeyu among the generals who defected. The same Chinese Wikipedia page also dates his surrender to spring 1942. [[zh:国民革命军第六十九军]] [[bk:guo-zhengmian:p1385]]",
+     "src": [
+      "zh:国民革命军第六十九军",
+      "bk:guo-zhengmian:p1385"
+     ]
+    }
+   ],
+   "note": "Shi Yousan's army (181st Division, later the Provisional 28th), at first the war zone's southern Hebei force. Hounded by the Eighth Route Army in 1940, it moved to western Shandong. Its commander Bi Zeyu went over to the Japanese in 1941-42. Hsu calls the commander Shi Yousan and has him killed on his own officers' orders after Communist pressure.",
+   "src": [
+    "bk:guo-zhengmian:p1380",
+    "bk:hsu-chang:501",
+    "zh:国民革命军第六十九军"
+   ]
+  },
+  {
+   "id": "c-ag39",
+   "name": "39th Army Group",
+   "zh": "第三十九集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wahc",
+   "rows": [
+    {
+     "from": "1940-03-12",
+     "to": "1940-12-02",
+     "place": "Western Shandong around Puxian",
+     "ll": [
+      115.3,
+      35.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "The army group's remnants (69th Army, New 8th Army) used Puxian in western Shandong as their base. [[bk:hsu-chang:501]]",
+     "src": [
+      "bk:hsu-chang:501"
+     ]
+    },
+    {
+     "from": "1940-12-03",
+     "to": "1943-12-31",
+     "place": "Puyang and western Shandong, Henan-Shandong border",
+     "ll": [
+      115.1,
+      35.7
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "After Shi Yousan's death Sun Liangcheng took command; Hsu says Sun was later captured and Lu Zhonglin relieved, whereupon Gao Shuxun became commander of the war zone and of this army group. [[bk:hsu-chang:501]]",
+     "src": [
+      "bk:hsu-chang:501"
+     ]
+    }
+   ],
+   "note": "Army group formed at the end of 1938 under Shi Yousan; after he died it passed to Sun Liangcheng and then Gao Shuxun, who also commanded the Hebei-Chahar War Zone on paper.",
+   "src": [
+    "bk:hsu-chang:501",
+    "zh:国民革命军第六十九军",
+    "zh:国民革命军新编第八军"
+   ]
+  },
+  {
+   "id": "c-n8a",
+   "name": "New 8th Army",
+   "zh": "新編第八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag39",
+   "rows": [
+    {
+     "from": "1941-03-01",
+     "to": "1943-12-31",
+     "place": "Puyang area, northern Henan",
+     "ll": [
+      115.0,
+      35.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "After formation the army garrisoned Puyang and nearby counties on garrison duty. Hsu has Gao at Puxian in western Shandong. [[zh:国民革命军新编第八军]] [[bk:hsu-chang:501]]",
+     "src": [
+      "zh:国民革命军新编第八军",
+      "bk:hsu-chang:501"
+     ]
+    },
+    {
+     "from": "1944-05-09",
+     "to": "1945-03-31",
+     "place": "Nanyang area, Henan",
+     "ll": [
+      112.5,
+      33.0
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "After the Henan campaign of April-May 1944 it fell back to the Nanyang area. [[zh:国民革命军新编第八军]]",
+     "src": [
+      "zh:国民革命军新编第八军"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-08-15",
+     "place": "Tongbai Mountains, Henan-Hubei border",
+     "ll": [
+      113.4,
+      32.4
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "After the western Henan-northern Hubei fighting of spring 1945 it retired to the Tongbai hills. [[zh:国民革命军新编第八军]]",
+     "src": [
+      "zh:国民革命军新编第八军"
+     ]
+    }
+   ],
+   "note": "Gao Shuxun's army, expanded from the New 6th Division in March 1941. Garrison of the Puyang area, then of the western Yellow River front in 1944; it rose against the Nationalists at Handan on 30 October 1945.",
+   "src": [
+    "zh:国民革命军新编第八军",
+    "bk:hsu-chang:501"
+   ]
+  },
+  {
+   "id": "c-ag24p",
+   "name": "24th Army Group (Pang Bingxun)",
+   "zh": "第二十四集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wahc",
+   "rows": [
+    {
+     "from": "1940-06-01",
+     "to": "1941-12-08",
+     "place": "Southern Taihang, Henan-Shanxi border (Linxian and Lingchuan area)",
+     "ll": [
+      113.6,
+      35.8
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Guo has the 40th and New 5th Armies falling back to the Shanxi-Henan border and southern Taihang and merging into the 24th Army Group, which was in effect a First War Area force. [[bk:guo-zhengmian:p1380]]",
+     "src": [
+      "bk:guo-zhengmian:p1380"
+     ]
+    },
+    {
+     "from": "1941-12-09",
+     "to": "1941-12-21",
+     "place": "Taihang foothills west of Anyang and Linxian",
+     "ll": [
+      114.0,
+      36.1
+     ],
+     "q": "sure",
+     "r": 30,
+     "vs": [
+      "d35",
+      "d36"
+     ],
+     "note": "During the Japanese attack on Lingchuan from 9 December 1941 the army group (40th and New 5th Armies) beat back advances from Wu'an, Anyang and Miaokou on 12-14 December and sent reinforcements on 17 December. [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1941-12-22",
+     "to": "1942-06-10",
+     "place": "Southern Taihang, Linxian and Lingchuan area",
+     "ll": [
+      113.6,
+      35.8
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Pang Bingxun became commander-in-chief of the army group and deputy commander of the Hebei-Chahar zone in May 1942, according to the 40th Army's Chinese Wikipedia page. [[zh:国民革命军第四十军]]",
+     "src": [
+      "zh:国民革命军第四十军"
+     ]
+    },
+    {
+     "from": "1942-06-11",
+     "to": "1942-07-15",
+     "place": "Linxian, Linqi and Lingchuan, southern Taihang",
+     "ll": [
+      113.7,
+      35.9
+     ],
+     "q": "approx",
+     "r": 35,
+     "note": "Japanese forces from the railways attacked from 11 June; the 40th Army at Linxian and Tongyaoji, the New 5th at Linqi and the 27th at Lingchuan fought back and by 15 July the Japanese had pulled out. [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1942-07-16",
+     "to": "1943-03-31",
+     "place": "Southern Taihang, Linxian and Lingchuan area",
+     "ll": [
+      113.6,
+      35.8
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Base area between the Beijing-Hankou railway and the Changzhi basin. Japanese commanders judged the army group of little danger and saved their strength for the Communist base areas to the north. [[bk:guo-zhengmian:p1380]] [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:guo-zhengmian:p1380",
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1943-04-01",
+     "to": "1943-05-05",
+     "place": "Linxian, Lingchuan and Linqi, southern Taihang",
+     "ll": [
+      113.6,
+      35.8
+     ],
+     "q": "sure",
+     "r": 35,
+     "vs": [
+      "d35",
+      "d36"
+     ],
+     "note": "The Japanese 35th and 36th Divisions and the 4th and 8th Independent Mixed Brigades, about 50,000 men, closed on the base from early April. The army group headquarters was broken on 26 April and Pang, wounded, hid west of Linqi. [[bk:hsu-chang:513]] [[bk:hsu-chang:514]]",
+     "src": [
+      "bk:hsu-chang:513",
+      "bk:hsu-chang:514"
+     ]
+    },
+    {
+     "from": "1943-05-06",
+     "to": "1943-05-31",
+     "place": "Xinxiang, Henan (taken there by the Japanese)",
+     "ll": [
+      113.9,
+      35.3
+     ],
+     "q": "disputed",
+     "r": 30,
+     "note": "Hsu has the Japanese find Pang on 6 May and take him to Xinxiang to coerce the 40th Army into surrendering, which Pang secretly refused. Guo and the Japanese official history say he gave in: Pang declared for the Nanjing government's peace movement on 9 May, and he and Sun Dianying were named members of the Nanjing Military Council on 24 May. [[bk:hsu-chang:514]] [[bk:guo-zhengmian:p1381]] [[bk:senshi-050:364-365]] [[bk:senshi-050:366-367]]",
+     "src": [
+      "bk:hsu-chang:514",
+      "bk:guo-zhengmian:p1381",
+      "bk:senshi-050:364-365",
+      "bk:senshi-050:366-367"
+     ]
+    }
+   ],
+   "note": "Formed after May 1940 from the 40th and New 5th Armies when the Hebei-Chahar War Zone retreated into the southern Taihang mountains; the 27th Army was later added. In April 1943 the Japanese attacked it and both its commander Pang Bingxun and Sun Dianying of the New 5th Army ended up with the Japanese.",
+   "src": [
+    "bk:guo-zhengmian:p1380",
+    "bk:hsu-chang:513",
+    "bk:hsu-chang:514",
+    "bk:senshi-050:364-365",
+    "bk:senshi-050:366-367"
+   ]
+  },
+  {
+   "id": "c-a40",
+   "name": "40th Army",
+   "zh": "第四十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag24p",
+   "rows": [
+    {
+     "from": "1939-01-01",
+     "to": "1939-11-30",
+     "place": "Linxian, Xinxiang and Mengxian area, northern Henan",
+     "ll": [
+      113.7,
+      35.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Guo lists the army among the war zone's main force in northern Henan. [[bk:guo-zhengmian:p1380]]",
+     "src": [
+      "bk:guo-zhengmian:p1380"
+     ]
+    },
+    {
+     "from": "1940-01-25",
+     "to": "1941-12-08",
+     "place": "Southern Taihang, Linxian and Lingchuan area",
+     "ll": [
+      113.6,
+      35.8
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Retired to the Shanxi-Henan border and southern Taihang after the 1940 collapse; from 1941 it was under the 24th Army Group. [[bk:guo-zhengmian:p1380]] [[zh:国民革命军第四十军]]",
+     "src": [
+      "bk:guo-zhengmian:p1380",
+      "zh:国民革命军第四十军"
+     ]
+    },
+    {
+     "from": "1941-12-09",
+     "to": "1942-06-10",
+     "place": "Linxian, Taihang foothills",
+     "ll": [
+      113.8,
+      36.0
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Under the 24th Army Group at Linxian during the Japanese attacks of December 1941. [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1942-06-11",
+     "to": "1942-07-15",
+     "place": "Linxian and Tongyaoji, southern Taihang",
+     "ll": [
+      113.9,
+      36.0
+     ],
+     "q": "sure",
+     "r": 20,
+     "note": "Held Linxian and Tongyaoji against the Japanese drive of June 1942. [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1942-07-16",
+     "to": "1943-03-31",
+     "place": "Linxian area, southern Taihang",
+     "ll": [
+      113.8,
+      36.0
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Stayed in the Linxian district. [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1943-04-01",
+     "to": "1943-04-30",
+     "place": "Linxian and Tongyaoji, southern Taihang",
+     "ll": [
+      113.9,
+      36.0
+     ],
+     "q": "sure",
+     "r": 25,
+     "vs": [
+      "d35",
+      "d36"
+     ],
+     "note": "Fought around Linxian and held Tongyaoji until 30 April, when the army broke up into small groups. [[bk:hsu-chang:513]] [[bk:hsu-chang:514]]",
+     "src": [
+      "bk:hsu-chang:513",
+      "bk:hsu-chang:514"
+     ]
+    },
+    {
+     "from": "1943-05-01",
+     "to": "1943-06-30",
+     "place": "Taihang foothills to the Yellow River north bank near Jiyuan",
+     "ll": [
+      112.8,
+      35.2
+     ],
+     "q": "disputed",
+     "r": 60,
+     "note": "Chinese Wikipedia says Pang and the 106th Division's commander Li Zhenfen defected in May 1943 while army commander Ma Fawu got most of the army away; the Japanese history says the army first agreed to surrender, then moved south under First War Area pressure and its 106th Division was caught south-west of Jiyuan on 12 June. [[zh:国民革命军第四十军]] [[bk:senshi-050:364-365]] [[bk:senshi-050:366-367]] [[bk:senshi-050:368-369]] [[bk:senshi-050:370-371]]",
+     "src": [
+      "zh:国民革命军第四十军",
+      "bk:senshi-050:364-365",
+      "bk:senshi-050:366-367",
+      "bk:senshi-050:368-369",
+      "bk:senshi-050:370-371"
+     ]
+    },
+    {
+     "from": "1943-07-01",
+     "to": "1943-12-31",
+     "place": "South bank of the Yellow River, Henan",
+     "ll": [
+      112.4,
+      34.9
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "By early July the 40th Army had been moved to Henan for replenishment. [[bk:hsu-chang:514]]",
+     "src": [
+      "bk:hsu-chang:514"
+     ]
+    }
+   ],
+   "note": "Pang Bingxun's Northwestern Army corps (39th and 106th Divisions). It served the Hebei-Chahar War Zone in northern Henan and then the southern Taihang; in 1943 its commander went over to the Japanese while the corps itself largely got away to Henan.",
+   "src": [
+    "bk:guo-zhengmian:p1380",
+    "bk:hsu-chang:513",
+    "bk:hsu-chang:514",
+    "bk:senshi-050:364-365",
+    "bk:senshi-050:366-367",
+    "zh:国民革命军第四十军"
+   ]
+  },
+  {
+   "id": "c-d106",
+   "name": "106th Division",
+   "zh": "第一〇六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a40",
+   "rows": [
+    {
+     "from": "1943-06-10",
+     "to": "1943-06-12",
+     "place": "South-west of Jiyuan, north of the Yellow River, Henan",
+     "ll": [
+      112.4,
+      35.0
+     ],
+     "q": "disputed",
+     "r": 30,
+     "note": "The Japanese official history says Japanese detachments caught and beat the 106th Division south-west of Jiyuan on 12 June 1943; Chinese Wikipedia says its commander Li Zhenfen led it over to the Japanese in May. [[bk:senshi-050:368-369]] [[bk:senshi-050:370-371]] [[zh:国民革命军第四十军]]",
+     "src": [
+      "bk:senshi-050:368-369",
+      "bk:senshi-050:370-371",
+      "zh:国民革命军第四十军"
+     ]
+    }
+   ],
+   "note": "Division of the 40th Army (formerly of the 43rd Army). Its commander Li Zhenfen is said to have defected in May 1943.",
+   "src": [
+    "zh:国民革命军第四十军",
+    "bk:senshi-050:368-369",
+    "bk:senshi-050:370-371"
+   ]
+  },
+  {
+   "id": "c-n5a",
+   "name": "New 5th Army",
+   "zh": "新編第五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag24p",
+   "rows": [
+    {
+     "from": "1939-04-01",
+     "to": "1939-11-30",
+     "place": "Linxian and Xinxiang area, northern Henan",
+     "ll": [
+      113.7,
+      35.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Formed in April 1939 in the First War Area from Sun Dianying's Hebei guerrillas; Guo puts it in the Linxian-Xinxiang-Mengxian district. [[zh:国民革命军新编第五军]] [[bk:guo-zhengmian:p1380]]",
+     "src": [
+      "zh:国民革命军新编第五军",
+      "bk:guo-zhengmian:p1380"
+     ]
+    },
+    {
+     "from": "1940-01-01",
+     "to": "1941-12-08",
+     "place": "Southern Taihang, Linqi area",
+     "ll": [
+      113.9,
+      35.8
+     ],
+     "q": "approx",
+     "r": 45,
+     "note": "Moved into the southern Taihang after the 1940 collapse of the war zone; in 1941 it came under the 34th Army Group and in 1942 the 24th. [[bk:guo-zhengmian:p1380]] [[zh:国民革命军新编第五军]]",
+     "src": [
+      "bk:guo-zhengmian:p1380",
+      "zh:国民革命军新编第五军"
+     ]
+    },
+    {
+     "from": "1941-12-09",
+     "to": "1942-06-10",
+     "place": "Linqi area, southern Taihang",
+     "ll": [
+      113.9,
+      35.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "With the 40th Army under the 24th Army Group during the December 1941 fighting. [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1942-06-11",
+     "to": "1942-07-15",
+     "place": "Linqi, west of Linxian, Taihang",
+     "ll": [
+      113.9,
+      35.8
+     ],
+     "q": "sure",
+     "r": 20,
+     "note": "Held Linqi against the June 1942 Japanese drive. [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1942-07-16",
+     "to": "1943-03-31",
+     "place": "Linqi area, southern Taihang",
+     "ll": [
+      113.9,
+      35.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Stayed in the Linqi district. [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1943-04-01",
+     "to": "1943-04-22",
+     "place": "South-east of Linqi, southern Taihang",
+     "ll": [
+      113.9,
+      35.7
+     ],
+     "q": "sure",
+     "r": 25,
+     "vs": [
+      "d35",
+      "d36"
+     ],
+     "note": "Held the area south-east of Linqi when the Japanese attacked in April 1943. [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1943-04-23",
+     "to": "1943-05-31",
+     "place": "West of Linqi, southern Taihang",
+     "ll": [
+      113.8,
+      35.8
+     ],
+     "q": "disputed",
+     "r": 30,
+     "note": "Hsu says Sun Dianying was ambushed and captured west of Linqi on the night of 23 April and the army's ranks broke. Guo says Sun brought his troops over to the Japanese soon after the attack began. Chinese Wikipedia says the army defected at Linxian in May 1943 and the number was cancelled. The Japanese official history says Sun, with Pang, was appointed to the Nanjing Military Council on 24 May and that Chinese records have the New 5th Army merged with the 40th. [[bk:hsu-chang:514]] [[bk:guo-zhengmian:p1380]] [[bk:guo-zhengmian:p1381]] [[zh:国民革命军新编第五军]] [[bk:senshi-050:364-365]] [[bk:senshi-050:366-367]]",
+     "src": [
+      "bk:hsu-chang:514",
+      "bk:guo-zhengmian:p1380",
+      "bk:guo-zhengmian:p1381",
+      "zh:国民革命军新编第五军",
+      "bk:senshi-050:364-365",
+      "bk:senshi-050:366-367"
+     ]
+    }
+   ],
+   "note": "Sun Dianying's army, built from his Hebei-Chahar guerrilla force in April 1939 (Provisional 3rd and 4th Divisions). It fell apart in the Taihang battle of April 1943, when Sun went over to the Japanese.",
+   "src": [
+    "bk:guo-zhengmian:p1380",
+    "bk:hsu-chang:514",
+    "zh:国民革命军新编第五军",
+    "bk:senshi-050:364-365",
+    "bk:senshi-050:366-367"
+   ]
+  },
+  {
+   "id": "c-a27",
+   "name": "27th Army",
+   "zh": "第二十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag24p",
+   "rows": [
+    {
+     "from": "1941-06-16",
+     "to": "1941-12-08",
+     "place": "Lingchuan area, south-east Shanxi",
+     "ll": [
+      113.3,
+      35.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Stayed in the Lingchuan base after the Zhongtiao Mountains fighting. [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1941-12-09",
+     "to": "1941-12-21",
+     "place": "Lingchuan, south-east Shanxi",
+     "ll": [
+      113.25,
+      35.77
+     ],
+     "q": "sure",
+     "r": 20,
+     "vs": [
+      "d35",
+      "d36"
+     ],
+     "note": "The main force held Lingchuan against the Japanese 35th and 36th Divisions from 9 December 1941 and recovered it on 20 December. [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1941-12-22",
+     "to": "1942-06-10",
+     "place": "Lingchuan area, south-east Shanxi",
+     "ll": [
+      113.3,
+      35.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Back in its Lingchuan base. [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1942-06-11",
+     "to": "1942-07-15",
+     "place": "Lingchuan, south-east Shanxi",
+     "ll": [
+      113.25,
+      35.77
+     ],
+     "q": "sure",
+     "r": 20,
+     "note": "Resisted the June 1942 Japanese drive at Lingchuan. [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1942-07-16",
+     "to": "1943-03-31",
+     "place": "Lingchuan area, south-east Shanxi",
+     "ll": [
+      113.3,
+      35.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Held the Lingchuan base. [[bk:hsu-chang:513]]",
+     "src": [
+      "bk:hsu-chang:513"
+     ]
+    },
+    {
+     "from": "1943-04-01",
+     "to": "1943-06-09",
+     "place": "Lingchuan and east of it, south-east Shanxi",
+     "ll": [
+      113.3,
+      35.8
+     ],
+     "q": "sure",
+     "r": 30,
+     "vs": [
+      "d35",
+      "d36"
+     ],
+     "note": "Attacked on 11 April, Lingchuan fell on 17 April but the main force kept the ground to its east; in late May a 5,000-strong Japanese attack south of Lingchuan was beaten off after ten days. [[bk:hsu-chang:514]]",
+     "src": [
+      "bk:hsu-chang:514"
+     ]
+    },
+    {
+     "from": "1943-06-10",
+     "to": "1943-07-09",
+     "place": "Lingchuan outskirts, south-east Shanxi",
+     "ll": [
+      113.3,
+      35.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "The Japanese official history reports the 27th Army (Liu Jin) refused to be persuaded and in June tried to move south but gave up, rebuilding its base east and south of Lingchuan. [[bk:senshi-050:368-369]] [[bk:senshi-050:370-371]]",
+     "src": [
+      "bk:senshi-050:368-369",
+      "bk:senshi-050:370-371"
+     ]
+    },
+    {
+     "from": "1943-07-10",
+     "to": "1943-07-31",
+     "place": "Lingchuan and the passes around it, south-east Shanxi",
+     "ll": [
+      113.3,
+      35.8
+     ],
+     "q": "sure",
+     "r": 30,
+     "vs": [
+      "d35",
+      "d36",
+      "d37"
+     ],
+     "note": "The Japanese Taihang summer operation (10-31 July 1943) broke the 27th Army: its headquarters broke out on 10 July and the 8th Reserve Division was lost on 13 July. [[bk:hsu-chang:515]] [[bk:senshi-050:368-369]] [[bk:senshi-050:370-371]]",
+     "src": [
+      "bk:hsu-chang:515",
+      "bk:senshi-050:368-369",
+      "bk:senshi-050:370-371"
+     ]
+    },
+    {
+     "from": "1943-08-01",
+     "to": "1943-09-08",
+     "place": "Withdrawal south across the Yellow River at Mengjin and Wenxian",
+     "ll": [
+      112.8,
+      35.1
+     ],
+     "q": "sure",
+     "r": 50,
+     "note": "Ordered back to Henan, the main force left the Lingchuan area from 5 August, was ambushed on 7 August north of Jiyuan, crossed the river at Mengjin on 19 August and at Wenxian on 8 September. The Taihang was then split between the Japanese and the Communists. [[bk:hsu-chang:515]]",
+     "src": [
+      "bk:hsu-chang:515"
+     ]
+    }
+   ],
+   "note": "Liu Jin's army (45th, 46th and 8th Reserve Divisions), a Central Army force in the southern Taihang from 1941 that, unlike the 40th and New 5th, kept fighting after April 1943 until it was forced south of the Yellow River in August 1943.",
+   "src": [
+    "bk:hsu-chang:513",
+    "bk:hsu-chang:514",
+    "bk:hsu-chang:515",
+    "bk:senshi-050:368-369",
+    "bk:senshi-050:370-371"
+   ]
+  },
+  {
+   "id": "c-dr8",
+   "name": "8th Reserve Division",
+   "zh": "預備第八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a27",
+   "rows": [
+    {
+     "from": "1943-07-10",
+     "to": "1943-07-13",
+     "place": "Duanshi to Guxian, west of Gaoping, Shanxi",
+     "ll": [
+      112.6,
+      35.75
+     ],
+     "q": "disputed",
+     "r": 30,
+     "note": "Hsu says the division broke out west on 10 July and was ambushed and half destroyed by Communist forces at Guxian, division commander Chen Xiaoqiang being wounded and captured. The Japanese official history says its own detachments caught the division north of Duanshi on 13 July and took Chen and about 250 men. Guo lists Chen Xiaoqiang among the defectors. [[bk:hsu-chang:515]] [[bk:senshi-050:368-369]] [[bk:senshi-050:370-371]] [[bk:guo-zhengmian:p1385]]",
+     "src": [
+      "bk:hsu-chang:515",
+      "bk:senshi-050:368-369",
+      "bk:senshi-050:370-371",
+      "bk:guo-zhengmian:p1385"
+     ]
+    }
+   ],
+   "note": "Division of the 27th Army, destroyed in the Taihang fighting of July 1943.",
+   "src": [
+    "bk:hsu-chang:515",
+    "bk:senshi-050:368-369",
+    "bk:senshi-050:370-371",
+    "bk:guo-zhengmian:p1385"
+   ]
+  }
+ ],
+ "open": [
+  "c-ag24 in battles-1938.json is Han Deqin's 24th Army Group, but battles-1944-45.json and nra-4345.json use the same id for a 1944 Hunan group; this file uses c-ag24h for Han and c-ag24p for Pang Bingxun, so the three should be separated in those older files.",
+  "The existing c-a69 row at Shanghai in 1937-11 is described as Yuan Chaochang's army under c-ag19, while the 1938 Tancheng, 1945 Hubei rows and the Hebei-Chahar sources point to Shi Yousan's 69th Army (181st Division); worth checking whether the 1937 row is a different army.",
+  "Hsu calls Zhu Huaibing's army the 99th Corps and Guo the 97th Army; the existing c-a97 (1944) and c-a99 (Hunan) are other formations, so Zhu's army has its own id c-a97z.",
+  "Sun Dianying's end in April 1943 is disputed: captured in an ambush (Hsu), surrendered (Guo, Chinese Wikipedia), joined the Nanjing military council on 24 May (Japanese history). Pang Bingxun's likewise: forced by the Japanese (Hsu) or surrendered (Guo, Japanese history).",
+  "Hsu says Wu Huawen's New 4th Division was forced to surrender in 1939-40; the Japanese history and Guo put the defection in January or spring 1943.",
+  "Japanese operations are cited from vertical-text scans of the official history, whose reading of personal names is uncertain (for instance who formed the 'peace anti-communist army' on 23 May 1943), so the account here avoids that point.",
+  "Hsu's dates for the Japanese 1939 siege and the late-1940 Communist siege of Xinghua are garbled and no rows were made for them.",
+  "Li Mingyang's Jiangsu guerrilla column (defected August 1941, Japanese history) and Li Changjiang, Zhao Baoyuan and others in Guo's defector list have no firm positions in the sources read, so they have no rows.",
+  "Zhang Yinwu's headquarters and the later Shandong provincial government positions were not found in the books read."
+ ]
+}

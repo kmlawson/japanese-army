@@ -1,0 +1,199 @@
+{
+ "id": "d104",
+ "name": "104th Division",
+ "ja": "第104師団",
+ "callsign": "鳳 Otori (Phoenix)",
+ "kind": "division",
+ "cohort": "wartime37",
+ "home": "Osaka",
+ "raised": "1938-06-16",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "At Haifeng, Guangdong, at the surrender",
+ "tag": "Guangdong garrison from 1938 to the end",
+ "stays": [
+  {
+   "from": "1938-06-16",
+   "th": "JPN",
+   "army": "district",
+   "place": "Osaka",
+   "note": "Raised by the 4th Division’s depot."
+  },
+  {
+   "from": "1938-07-09",
+   "th": "MAN",
+   "army": "kwantung",
+   "place": "Dalian → Jinzhou → Hunchun area",
+   "note": "Moved toward the Soviet border during Lake Khasan but arrived after the cease-fire."
+  },
+  {
+   "from": "1938-08-15",
+   "th": "MAN",
+   "army": "kwantung",
+   "place": "Dalian",
+   "note": "Back at Dalian after the 11 August ceasefire; it sailed for Guangdong on 4 October [[ja:第104師団 (日本軍); en:104th Division (Imperial Japanese Army)]]. The return day is not given."
+  },
+  {
+   "from": "1938-10-12",
+   "th": "SCH",
+   "army": "a21",
+   "place": "Daya Bay",
+   "note": "Landed at Bias Bay with the 18th Division and took part in the Canton operation. Ness also puts the 18th, 5th and 104th Divisions together in the new 21st Army for the invasion [[bk:ness-1:34]]."
+  },
+  {
+   "from": "1938-10-21",
+   "th": "SCH",
+   "army": "a21",
+   "place": "Guangzhou",
+   "note": "Followed the 18th Division into the city on 21 October [[ja:第21軍 (日本軍)]]."
+  },
+  {
+   "from": "1938-11",
+   "th": "SCH",
+   "army": "a21",
+   "place": "Conghua",
+   "note": "Garrison north of Guangzhou. JA says it was stationed near Conghua after the fall, with no date; November is a placeholder. Chinese accounts say the 137th Brigade of the division, as the Kondo Column, landed east of Shantou on 21 June 1939 to seal the coast, and that elements of the division advanced north from Guangzhou against Chinese forces near Heishan in June 1939 [[bk:hsu-chang:492;bk:hsu-chang:494]]."
+  },
+  {
+   "from": "1940-02-09",
+   "th": "SCH",
+   "army": "scaa",
+   "place": "Conghua",
+   "note": "Garrison and limited offensives up the Conghua road. On 8 December 1939 its main force of about 5,000 men struck north from Yingchaoao to relieve pressure from the Chinese winter offensive, taking Damaoshan and breaking through further by 17 December [[bk:hsu-chang:325]]. In May 1941 it formed, with the 18th and 38th Divisions and a brigade of the Guards, the force that sallied out to Zengcheng and Shilong [[bk:hsu-chang:494]]."
+  },
+  {
+   "from": "1941-07-05",
+   "th": "SCH",
+   "army": "a23",
+   "place": "Guangzhou area",
+   "note": "Three-regiment division; garrison until Ichi-Go."
+  },
+  {
+   "from": "1944-09-16",
+   "th": "SCH",
+   "army": "a23",
+   "place": "Zhaoqing",
+   "note": "Took Zhaoqing on 16 September in the Hunan-Guangxi operation [[ja:第104師団 (日本軍)]]. In the autumn 1944 order of battle 23rd Army had the 22nd and 104th Divisions [[bk:ness-1:53]]; Peattie describes the 23rd Army force joining the Eleventh Army at Guilin, Liuzhou and Nanning as two divisions and two brigades [[bk:peattie-battle:393]]."
+  },
+  {
+   "from": "1944-11-06",
+   "th": "SCH",
+   "army": "a23",
+   "place": "Xiangxian, Guangxi",
+   "note": "Took Wuxuan on 4 November and Xiangxian on 6 November, then turned back east."
+  },
+  {
+   "from": "1945-01-15",
+   "th": "SCH",
+   "army": "a23",
+   "place": "Huizhou → Haifeng",
+   "note": "Captured the coast east of Hong Kong and dug in against an expected American landing. Peattie says one division and one brigade of 23rd Army swept the southern Guangzhou-Wuhan railway from the south in January and early February 1945 [[bk:peattie-battle:393]]. Chinese accounts have the 104th deployed in northern Guangdong with the 27th, 68th and 40th Divisions in early January 1945, part of it joining the 40th Division on the Zhen river east of Shaoguan on 31 January [[bk:hsu-chang:433;bk:hsu-chang:437]]."
+  },
+  {
+   "from": "1945-08",
+   "th": "SCH",
+   "army": "a23",
+   "place": "Shantou",
+   "note": "At the surrender the 104th Division, with a Chaozhou–Shantou column, assembled at Shantou under 23rd Army's commander Tanaka Hisaichi to surrender to the 7th War Area [[bk:hsu-chang:566]]. In April 1945 headquarters had planned to move the 104th with the 27th and 40th Divisions to Nanjing via Ganzhou and Nanchang, but the surrender found it still in the south [[bk:guo-zhengmian:p1336]]."
+  }
+ ],
+ "regiments": [
+  "108th Infantry (Osaka)",
+  "137th Infantry (Osaka)",
+  "161st Infantry (Wakayama)"
+ ],
+ "regimentNote": "The 170th Infantry (Sasayama) left in January 1941 for Indochina, where it became the core of the 21st Independent Mixed Brigade. Ness gives the split as happening when the division converted to a triangular organisation [[bk:ness-1:199]].",
+ "commanders": [
+  {
+   "name": "Miyake Toshio",
+   "ja": "三宅俊雄",
+   "from": "1938-06-25"
+  },
+  {
+   "name": "Hamamoto Kisaburo",
+   "ja": "浜本喜三郎",
+   "from": "1938-11-17"
+  },
+  {
+   "name": "Komoda Koichi",
+   "ja": "菰田康一",
+   "from": "1940-12-02"
+  },
+  {
+   "name": "Suzuki Teiji",
+   "ja": "鈴木貞次",
+   "from": "1942-08-01"
+  },
+  {
+   "name": "Suefuji Tomofumi",
+   "ja": "末藤知文",
+   "from": "1945-03-23"
+  }
+ ],
+ "strengthNote": "1,936 dead from all causes and 97 missing in South China up to April 1946.",
+ "summary": "Raised in Osaka in mid-1938, it was sent to Manchuria, just missed the Lake Khasan fighting and then landed in South China for the capture of Guangzhou. It spent the rest of the war in Guangdong apart from a gap in early 1941. In 1944 it marched into Guangxi, and it ended the war digging coastal defences.",
+ "story": [
+  {
+   "date": "1938-08",
+   "title": "Too late for Lake Khasan",
+   "text": "Troops went up to the eastern border, but the cease-fire came first."
+  },
+  {
+   "date": "1938-10-12",
+   "title": "Daya Bay",
+   "text": "The division landed with the 18th and moved inland to cut the roads north of Guangzhou."
+  },
+  {
+   "date": "1939-12",
+   "title": "Northern Guangdong",
+   "text": "In the Chinese winter offensive and the Japanese counter-move it lost 302 killed and 735 wounded."
+  },
+  {
+   "date": "1941-01",
+   "title": "A regiment leaves for Indochina",
+   "text": "The 170th Infantry was taken away and later fought in New Guinea."
+  },
+  {
+   "date": "1944-09-16",
+   "title": "Zhaoqing",
+   "text": "The division marched up the West River in Ichi-Go and reached Wuxuan and Xiangxian in early November."
+  },
+  {
+   "date": "1945-01-18",
+   "title": "Haifeng",
+   "text": "It captured Huizhou and Haifeng, then spent the rest of the war building beach defences."
+  }
+ ],
+ "detached": [
+  "imb21"
+ ],
+ "sources": [
+  "en:104th Division (Imperial Japanese Army)",
+  "ja:第104師団 (日本軍)",
+  "ja:歩兵第170連隊",
+  "ja:第21軍 (日本軍)",
+  "ja:第23軍 (日本軍)",
+  "en:1939–1940 Winter Offensive",
+  "ja:大陸打通作戦",
+  "bk:ness-1",
+  "bk:peattie-battle",
+  "bk:rottman-south:13",
+  "bk:hsu-chang:325",
+  "bk:hsu-chang:433",
+  "bk:hsu-chang:437",
+  "bk:hsu-chang:492",
+  "bk:hsu-chang:494",
+  "bk:hsu-chang:566",
+  "bk:guo-zhengmian:p1336"
+ ],
+ "uncertain": [
+  "JA says the division left the South China Area Army on 13 January 1941 and 'returned temporarily', with the 170th Infantry taken out, and that it joined 23rd Army on 5 July 1941 [[ja:第104師団 (日本軍)]]. Where it was in between is unclear, and the 170th Infantry page shows sister units still at Guangzhou that month [[ja:歩兵第170連隊]]. It is kept in South China, so the stays show no gap. EN has it in 23rd Army from January 1941, before that army existed [[en:104th Division (Imperial Japanese Army)]].",
+  "EN says it first belonged to the North China Area Army; JA sends it straight to Manchuria, with the Kwantung Army inferred as its command.",
+  "The September 1944 start of the West River advance is taken from the fall of Zhaoqing.",
+  "JA says the 104th linked up with the 40th Division at Shaoguan on 27 January 1945 [[ja:大陸打通作戦]], while its own page puts it at Huizhou and Haifeng in January [[ja:第104師団 (日本軍)]]. The map draws the main body at Huizhou and Haifeng; the Shaoguan contact must have been a detachment.",
+  "Peattie says one division and one brigade of 23rd Army cleared the southern Guangzhou-Wuhan railway from the south in January-early February 1945 [[bk:peattie-battle:393]]. If that division was the 104th, as the Shaoguan link-up on 27 January suggests, more than a detachment went north and the Huizhou-Haifeng stay is too firm; the books do not name the division.",
+  "Ness says the 104th was raised in June 1938 as one of the special divisions and was filled from the 4th District [[bk:ness-1:31; bk:ness-1:32]]; this agrees with the Japanese page.",
+  "Rottman says the 21st Independent Mixed Brigade was organised in January 1941 from the 170th Infantry of the 104th Division 'at Osaka', and that the brigade served in Indochina in early 1942 and then in Malaya and at Rabaul [[bk:rottman-south:13]]. This matches JA's report that the 170th Infantry was taken out of the division in January 1941 [[ja:第104師団 (日本軍)]], but puts the formation in Osaka while the 170th Infantry page shows sister units at Guangzhou; where the regiment actually was is unresolved. The division itself stays in South China in the stays.",
+  "Chinese accounts (Hsu) place the Japanese 104th Division at Shantou on 15 August 1945; the earlier reading ended with its January 1945 position. A mid-April 1945 plan to send it north is in Guo; the surrender location shows it did not go [[bk:hsu-chang:566;bk:guo-zhengmian:p1336]].  Hsu names the Shantou commander as Kyuichi Tanaka of 23rd Army, likely Tanaka Hisaichi, the 23rd Army commander [[bk:hsu-chang:566]]."
+ ]
+}

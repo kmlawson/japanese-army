@@ -1,0 +1,688 @@
+{
+ "agent": "M1",
+ "confirm": [
+  {
+   "id": "al-us-usaffe",
+   "from": "1941-07-26",
+   "src": [
+    "bk:morton-strategy:97"
+   ],
+   "note": "Morton: on 26 July 1941, the day the oil embargo was imposed, MacArthur was recalled to active duty and given command of all US Army Forces in the Far East; the Philippine Army was called into US service by executive order."
+  },
+  {
+   "id": "al-us-faf",
+   "from": "1941-09-12",
+   "src": [
+    "bk:morton-strategy:98",
+    "bk:morton-strategy:101"
+   ],
+   "note": "Morton: nine B-17s flew from Hawaii by way of Midway, Wake, Port Moresby and Darwin and reached Clark Field on 12 September 1941. By December there were 35 B-17s at Clark and over 100 P-40s on Luzon."
+  },
+  {
+   "id": "al-us-4mar",
+   "from": "1941-11-27",
+   "src": [
+    "bk:morton-strategy:101"
+   ],
+   "note": "Morton: the 4th Marine Regiment was withdrawn from China at the end of November 1941 and placed under Admiral Hart."
+  },
+  {
+   "id": "al-us-4mar",
+   "from": "1941-12-01",
+   "src": [
+    "bk:morton-strategy:266",
+    "bk:morton-strategy:268"
+   ],
+   "note": "Morton: about 10,000 soldiers, marines and sailors held Corregidor, which was bombarded from 9 April to 6 May and fell to the landing of 5-6 May; the surrender was broadcast about noon on 6 May."
+  },
+  {
+   "id": "al-us-phildiv",
+   "from": "1942-01-01",
+   "src": [
+    "bk:morton-strategy:182",
+    "bk:morton-strategy:183",
+    "bk:morton-strategy:196"
+   ],
+   "note": "Morton: the regular Philippine Division, largely Scouts, stood in the rear of the two Bataan corps. Troops from it made the failed counterattack of 16 January. MacArthur planned to bring it to Corregidor for a last stand if Bataan fell."
+  },
+  {
+   "id": "al-us-harbordef",
+   "from": "1941-12-08",
+   "src": [
+    "bk:morton-strategy:196",
+    "bk:morton-strategy:266",
+    "bk:morton-strategy:267",
+    "bk:morton-strategy:268"
+   ],
+   "note": "Morton: Maj. Gen. George F. Moore commanded the Harbor Defense of Manila Bay. MacArthur told him to keep food for 20,000 men on half rations to 30 June 1942. The island was shelled from 9 April, landed on the night of 5 May and surrendered on 6 May."
+  },
+  {
+   "id": "al-us-navrifbn",
+   "from": "1942-01-09",
+   "src": [
+    "bk:morton-strategy:182"
+   ],
+   "note": "Morton: the southern tip of Bataan (the Service Command Area) was held by a mixed force of constabulary, Philippine Army troops, grounded airmen, bluejackets and marines. He does not name the naval battalion."
+  },
+  {
+   "id": "al-us-usfip",
+   "from": "1942-03-20",
+   "src": [
+    "bk:morton-strategy:197",
+    "bk:morton-strategy:264",
+    "bk:morton-strategy:268"
+   ],
+   "note": "Morton: Wainwright commanded all forces in the Philippines from Corregidor and surrendered the fortified islands on 6 May 1942."
+  },
+  {
+   "id": "al-us-asiaticfleet",
+   "from": "1942-01-20",
+   "src": [
+    "bk:morton-strategy:175"
+   ],
+   "note": "Morton: the Japanese landed at Balikpapan on 24 January only after a battle with US naval forces, the first of the war, in which the American destroyers won a tactical victory but failed to stop the enemy."
+  },
+  {
+   "id": "al-us-asiaticfleet",
+   "from": "1942-01-26",
+   "src": [
+    "bk:morton-strategy:172",
+    "bk:morton-strategy:173",
+    "bk:morton-strategy:178"
+   ],
+   "note": "Morton: the Asiatic Fleet, based on Surabaya, was the only Allied naval force in ABDA free for operations. Hart was relieved on 5 February and Helfrich took over. The cruiser Houston was lost in the Java Sea fighting of 27 February to 1 March."
+  },
+  {
+   "id": "al-us-1phcorps",
+   "from": "1942-01-01",
+   "src": [
+    "bk:morton-strategy:182",
+    "bk:morton-strategy:183",
+    "bk:morton-strategy:184",
+    "bk:morton-strategy:196"
+   ],
+   "note": "Morton: Wainwright's corps held the west side of Bataan with three Philippine Army divisions, the 26th Cavalry (Philippine Scouts) and others, 22,500 men. Wainwright left it in March to command Luzon Force, and Brig. Gen. Albert M. Jones took over."
+  },
+  {
+   "id": "al-us-2phcorps",
+   "from": "1942-01-01",
+   "src": [
+    "bk:morton-strategy:182",
+    "bk:morton-strategy:183",
+    "bk:morton-strategy:184"
+   ],
+   "note": "Morton: Parker's corps held the Manila Bay side with four Philippine Army divisions and a Scout regiment, 25,000 men. Mt Natib separated it from Wainwright's corps."
+  },
+  {
+   "id": "al-us-visminforce",
+   "from": "1941-12-08",
+   "src": [
+    "bk:morton-strategy:181",
+    "bk:morton-strategy:196"
+   ],
+   "note": "Morton: American and Philippine forces on Mindanao were undefeated and held Del Monte airfield, and scattered garrisons stood on Panay, Cebu, Bohol and Leyte."
+  }
+ ],
+ "correct": [
+  {
+   "id": "al-us-usaffe",
+   "from": "1941-07-26",
+   "set": {
+    "to": "1941-12-26",
+    "place": "Manila",
+    "ll": [
+     120.98,
+     14.6
+    ],
+    "approx": false
+   },
+   "note": "Why: Morton says MacArthur declared Manila an open city and moved his headquarters to Corregidor just after Christmas Day 1941 (his text reads 'next day' after 25 December). The old row kept USAFFE at Manila and Corregidor as one row. A Corregidor row follows.",
+   "src": [
+    "bk:morton-strategy:160"
+   ]
+  },
+  {
+   "id": "al-us-usfip",
+   "from": "1942-03-20",
+   "set": {
+    "from": "1942-03-21"
+   },
+   "note": "Why: Morton says the President's and Marshall's messages reached Wainwright on 20 March and that he formally assumed command of US Forces in the Philippines next morning, 21 March (also given as 21 March on his move to Corregidor). The old row gave 20 March.",
+   "src": [
+    "bk:morton-strategy:197",
+    "bk:morton-strategy:264"
+   ]
+  },
+  {
+   "id": "al-us-luzonforce",
+   "from": "1942-01-07",
+   "set": {
+    "from": "1942-03-12"
+   },
+   "note": "Why: Morton says Luzon Force was created by MacArthur just before he left on 11 March, to take effect the day after his departure, with Wainwright in command. Before that, USAFFE itself directed the two Bataan corps. The old row started Luzon Force on 7 January. General King commanded it at the surrender (8-9 April).",
+   "src": [
+    "bk:morton-strategy:195",
+    "bk:morton-strategy:196",
+    "bk:morton-strategy:265"
+   ]
+  },
+  {
+   "id": "al-us-1phcorps",
+   "from": "1942-01-01",
+   "set": {
+    "to": "1942-01-25",
+    "place": "Bataan, main battle position west of Mt Natib",
+    "ll": [
+     120.38,
+     14.66
+    ],
+    "approx": true
+   },
+   "note": "Why: Morton says the Japanese attacked the first Bataan line on 9 January. MacArthur ordered the withdrawal to the reserve line on 24 January and it was occupied on 26 January. The old row ran the corps on one site from 1 January to 9 April; the reserve-line row follows.",
+   "src": [
+    "bk:morton-strategy:183",
+    "bk:morton-strategy:184"
+   ]
+  },
+  {
+   "id": "al-us-2phcorps",
+   "from": "1942-01-01",
+   "set": {
+    "to": "1942-01-25",
+    "place": "Bataan, main battle position east of Mt Natib",
+    "ll": [
+     120.55,
+     14.72
+    ],
+    "approx": true
+   },
+   "note": "Why: as for I Corps. Parker's corps held the first line until the withdrawal of 24-26 January; the reserve-line row follows.",
+   "src": [
+    "bk:morton-strategy:183",
+    "bk:morton-strategy:184"
+   ]
+  },
+  {
+   "id": "al-us-asiaticfleet",
+   "from": "1941-12-08",
+   "set": {
+    "to": "1941-12-09",
+    "place": "Visayas, Philippines (surface ships leaving south)",
+    "ll": [
+     123.5,
+     10.5
+    ],
+    "approx": true
+   },
+   "note": "Why: Morton says most of the fleet's surface strength was already south of Manila Bay, in the Visayas, when war began, and that by the evening of 8 December the fleet, except submarines and auxiliaries, was steaming south out of Philippine waters. Patrol Wing 10 followed on 14 December. Hart reported Manila untenable as a naval base on 10 December and left to join his fleet by 26 December. The old row kept the fleet at Manila to 31 December. Morton counts 1 heavy and 2 light cruisers, 13 old destroyers, 6 gunboats, 29 submarines and 6 motor torpedo boats, not 23 submarines.",
+   "src": [
+    "bk:morton-strategy:101",
+    "bk:morton-strategy:159",
+    "bk:morton-strategy:160",
+    "bk:morton-strategy:169"
+   ]
+  },
+  {
+   "id": "al-us-faf",
+   "from": "1941-09-12",
+   "set": {
+    "to": "1941-12-08"
+   },
+   "note": "Why: Morton says Clark Field lost 17 or 18 B-17s and 18 P-40s on the ground on 8 December. Half the B-17s had already moved south to Del Monte, Mindanao, and those left flew to Darwin on 16 December. Brereton left for Australia before 26 December. The old row kept the force at Clark to 31 December.",
+   "src": [
+    "bk:morton-strategy:136",
+    "bk:morton-strategy:137"
+   ]
+  },
+  {
+   "id": "al-us-visminforce",
+   "from": "1941-12-08",
+   "set": {
+    "to": "1942-03-03"
+   },
+   "note": "Why: Morton says that on 4 March 1942 MacArthur split the composite Visayan-Mindanao Force. Brig. Gen. Chynoweth got a separate Visayan Force and Sharp kept Mindanao. Two new rows cover those commands. Morton reports the Japanese taking Cebu on 19 April and Panay on 20 April and overrunning Mindanao in the week after 29 April; Sharp's 9 May message says the north front was in full retreat.",
+   "src": [
+    "bk:morton-strategy:196",
+    "bk:morton-strategy:266"
+   ]
+  },
+  {
+   "id": "al-abda-command",
+   "from": "1942-01-10",
+   "set": {
+    "from": "1942-01-15",
+    "place": "Lembang, near Bandoeng, Java",
+    "ll": [
+     107.62,
+     -6.82
+    ],
+    "approx": false
+   },
+   "note": "Why: Morton says Wavell reached Batavia on 10 January but formally assumed command of ABDA on 15 January, with headquarters at Lembang, inland from Batavia and about ten miles north of Bandoeng. He turned command over to the Dutch on 25 February and left for India. A Batavia row for 10-15 January is added.",
+   "src": [
+    "bk:morton-strategy:168",
+    "bk:morton-strategy:177"
+   ]
+  }
+ ],
+ "drop": [],
+ "flag": [
+  {
+   "id": "al-us-phildiv",
+   "from": "1941-12-08",
+   "note": "Morton does not place the Philippine Division at Fort Stotsenburg or Dalton Pass in December. He says only that it was in the rear (reserve) on Bataan in January. The 31st Infantry move to Dalton Pass on 30 December is not in Morton.",
+   "src": [
+    "bk:morton-strategy:182",
+    "bk:morton-strategy:196"
+   ]
+  },
+  {
+   "id": "al-us-usaffe",
+   "from": "1941-07-26",
+   "note": "The old note says Wainwright assumed command on 11 March 1942. Morton says MacArthur left on the evening of 11 March, Luzon Force took effect on 12 March, and Wainwright took command of all forces (USFIP) on 21 March. Morton also gives the move to Corregidor as the day after Christmas Day; other accounts say 24 December.",
+   "src": [
+    "bk:morton-strategy:160",
+    "bk:morton-strategy:195",
+    "bk:morton-strategy:196",
+    "bk:morton-strategy:197"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "us-usaffe",
+   "name": "U.S. Army Forces in the Far East (USAFFE)",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1941-12-26",
+     "to": "1942-03-21",
+     "place": "Corregidor (Malinta Tunnel)",
+     "ll": [
+      120.575,
+      14.385
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "After Manila was declared an open city, MacArthur moved his headquarters to Corregidor just after Christmas 1941. When he left for Australia on 11 March 1942 he took the headquarters and its main staff with him. A small advance echelon under Col. Lewis Beebe stayed on Corregidor to handle supply until Wainwright took command on 21 March.",
+     "src": [
+      "bk:morton-strategy:160",
+      "bk:morton-strategy:195",
+      "bk:morton-strategy:196",
+      "bk:morton-strategy:197"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-luzonforce",
+   "name": "Luzon Force (Bataan)",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1942-03-12",
+     "to": "1942-04-09",
+     "place": "Bataan",
+     "ll": [
+      120.42,
+      14.45
+     ],
+     "q": "sure",
+     "r": 50,
+     "note": "Created by MacArthur to take effect the day after he left, 12 March 1942, with Wainwright in command. It was in effect an army headquarters directing I and II Corps. Brig. Gen. Albert M. Jones took I Corps. Maj. Gen. Edward King commanded Luzon Force at the end; it disintegrated on 8 April and Bataan was surrendered the next day.",
+     "src": [
+      "bk:morton-strategy:196",
+      "bk:morton-strategy:265"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1phcorps",
+   "name": "Philippine I Corps (Wainwright), Bataan",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-01-26",
+     "to": "1942-04-09",
+     "place": "Bataan, western end of the reserve line",
+     "ll": [
+      120.4,
+      14.6
+     ],
+     "q": "approx",
+     "r": 35,
+     "note": "MacArthur ordered the withdrawal to the reserve line on 24 January 1942 and it was occupied on 26 January. From it, MacArthur wrote, there would be no further retreat. Wainwright commanded the corps until 12 March, then Brig. Gen. Albert M. Jones.",
+     "src": [
+      "bk:morton-strategy:184",
+      "bk:morton-strategy:196"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2phcorps",
+   "name": "Philippine II Corps (Parker), Bataan",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-01-26",
+     "to": "1942-04-09",
+     "place": "Bataan, eastern (Manila Bay) end of the reserve line",
+     "ll": [
+      120.55,
+      14.58
+     ],
+     "q": "approx",
+     "r": 35,
+     "note": "Parker's corps occupied the Manila Bay end of the reserve line on 26 January 1942 after the withdrawal ordered on 24 January. The reserve line ran across the waist of the peninsula.",
+     "src": [
+      "bk:morton-strategy:184"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-visayanforce",
+   "name": "Visayan Force (Chynoweth)",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-03-04",
+     "to": "1942-04-20",
+     "place": "Cebu and the central Visayas",
+     "ll": [
+      123.89,
+      10.32
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "On 4 March 1942 MacArthur split the Visayan-Mindanao Force and put Brig. Gen. Bradford Chynoweth in command of a separate Visayan Force, with garrisons on Panay, Cebu, Bohol and Leyte. The Japanese took Cebu on 19 April and Panay on 20 April. Morton gives Cebu as headquarters of the interisland shipping, not of the force itself, so the place is approximate.",
+     "src": [
+      "bk:morton-strategy:181",
+      "bk:morton-strategy:196",
+      "bk:morton-strategy:214",
+      "bk:morton-strategy:266"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-mindanaoforce",
+   "name": "Mindanao Force (Sharp)",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-03-04",
+     "to": "1942-05-10",
+     "place": "Mindanao (Del Monte)",
+     "ll": [
+      124.82,
+      8.37
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Brig. Gen. William Sharp kept command of Mindanao when the Visayan-Mindanao Force was split on 4 March 1942. It was the only island south of Luzon where a major Japanese force had landed. The Japanese began a concerted drive on 29 April and within a week held most of the island. Sharp reported the north front in full retreat on 9 May.",
+     "src": [
+      "bk:morton-strategy:195",
+      "bk:morton-strategy:196",
+      "bk:morton-strategy:266"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-faf",
+   "name": "Far East Air Force (FEAF)",
+   "nation": "US",
+   "branch": "air",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1941-12-08",
+     "to": "1941-12-16",
+     "place": "Del Monte airfield, Mindanao",
+     "ll": [
+      124.82,
+      8.37
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Half the B-17s had been moved south to Del Monte before the Clark Field raid of 8 December 1941 and escaped it. The remaining heavy bombers flew from Mindanao to Darwin on 16 December.",
+     "src": [
+      "bk:morton-strategy:136"
+     ]
+    },
+    {
+     "from": "1941-12-16",
+     "to": "1941-12-31",
+     "place": "Darwin, northwest Australia",
+     "ll": [
+      130.84,
+      -12.46
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "The B-17s withdrawn from Mindanao reached Darwin on 16 December 1941. General Brereton, the air commander, had left for Australia before 26 December.",
+     "src": [
+      "bk:morton-strategy:136",
+      "bk:morton-strategy:137"
+     ]
+    },
+    {
+     "from": "1942-01-10",
+     "to": "1942-02-25",
+     "place": "Java (ABDA air forces)",
+     "ll": [
+      107.6,
+      -6.9
+     ],
+     "q": "approx",
+     "r": 150,
+     "note": "Remnants of the Far East Air Force were part of the ABDA air force. Brereton was deputy air commander from January, Air Marshal Peirse took over on 28 January, and Brereton went to India by 25 February to organise an American air force. Place is approximate.",
+     "src": [
+      "bk:morton-strategy:168",
+      "bk:morton-strategy:196",
+      "bk:morton-strategy:177"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-asiaticfleet",
+   "name": "U.S. Asiatic Fleet",
+   "nation": "US",
+   "branch": "navy",
+   "level": "fleet",
+   "rows": [
+    {
+     "from": "1941-12-09",
+     "to": "1942-01-19",
+     "place": "Surabaya and the Netherlands East Indies",
+     "ll": [
+      112.75,
+      -7.25
+     ],
+     "q": "approx",
+     "r": 300,
+     "note": "After steaming south out of Philippine waters on 8 December 1941 the surface fleet worked from the Netherlands East Indies. By January 1942 it was based on Surabaya. The Dutch felt Hart kept his ships too far back.",
+     "src": [
+      "bk:morton-strategy:159",
+      "bk:morton-strategy:172",
+      "bk:morton-strategy:195"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-pensacola-convoy",
+   "name": "Pensacola convoy (seven ships, Brig. Gen. Barnes)",
+   "nation": "US",
+   "branch": "army",
+   "level": "task force",
+   "rows": [
+    {
+     "from": "1941-12-08",
+     "to": "1941-12-10",
+     "place": "South Pacific, ordered to Suva, Fiji",
+     "ll": [
+      178.44,
+      -18.14
+     ],
+     "q": "approx",
+     "r": 300,
+     "note": "Seven ships escorted by the cruiser Pensacola, carrying a field artillery brigade, eighteen P-40s, fifty-two A-24s, ammunition and about 5,000 troops for Manila. On 8 December the Navy ordered it to put in at Suva, and on 9 December the Joint Board ordered it back to Hawaii.",
+     "src": [
+      "bk:morton-strategy:148",
+      "bk:morton-strategy:140"
+     ]
+    },
+    {
+     "from": "1941-12-10",
+     "to": "1941-12-22",
+     "place": "At sea, Fiji to Brisbane",
+     "ll": [
+      165.0,
+      -22.0
+     ],
+     "q": "approx",
+     "r": 400,
+     "note": "On 10 December the Joint Board reversed itself at the President's request and sent the convoy to Brisbane. Brig. Gen. Julian Barnes was placed under MacArthur's command on 12 December with orders to get the cargo to the Philippines.",
+     "src": [
+      "bk:morton-strategy:149"
+     ]
+    },
+    {
+     "from": "1941-12-22",
+     "to": "1941-12-28",
+     "place": "Brisbane, Queensland",
+     "ll": [
+      153.03,
+      -27.47
+     ],
+     "q": "sure",
+     "r": 50,
+     "note": "The convoy reached Brisbane on 22 December 1941. The aircraft were unloaded and assembled but lacked parts. The artillery brigade and other cargo left on 28 December in two fast ships for Darwin. Japanese gains in Borneo cut the route, the convoy was halted and none of it reached the Philippines. Morton gives no date for the halt.",
+     "src": [
+      "bk:morton-strategy:152",
+      "bk:morton-strategy:153"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-macarthur-party",
+   "name": "MacArthur's party (escape from Corregidor)",
+   "nation": "US",
+   "branch": "army",
+   "level": "headquarters",
+   "rows": [
+    {
+     "from": "1942-03-11",
+     "to": "1942-03-12",
+     "place": "Manila Bay to Cuyo Island, by PT boat",
+     "ll": [
+      120.99,
+      10.85
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "On the evening of 11 March 1942 MacArthur, his family and staff, 21 people in all, left Corregidor in four PT boats. After the first night the boats reached Cuyo Island.",
+     "src": [
+      "bk:morton-strategy:195"
+     ]
+    },
+    {
+     "from": "1942-03-12",
+     "to": "1942-03-13",
+     "place": "Sulu Sea, by PT boat",
+     "ll": [
+      122.8,
+      9.2
+     ],
+     "q": "approx",
+     "r": 150,
+     "note": "The party went on south on the second night in the three boats still together.",
+     "src": [
+      "bk:morton-strategy:195"
+     ]
+    },
+    {
+     "from": "1942-03-13",
+     "to": "1942-03-16",
+     "place": "Mindanao (Del Monte airfield)",
+     "ll": [
+      124.82,
+      8.37
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "The boats reached Mindanao at daybreak, where Maj. Gen. Sharp met them. Only one B-17 was waiting at Del Monte and MacArthur judged it unfit, so he called for more. Two arrived on the night of 16 March, the third soon after.",
+     "src": [
+      "bk:morton-strategy:195"
+     ]
+    },
+    {
+     "from": "1942-03-17",
+     "to": "1942-03-17",
+     "place": "Darwin, northwest Australia",
+     "ll": [
+      130.84,
+      -12.46
+     ],
+     "q": "sure",
+     "r": 20,
+     "note": "The party took off from Del Monte on the night of 16 March and reached Darwin at 0900 on 17 March 1942. MacArthur went on to Melbourne.",
+     "src": [
+      "bk:morton-strategy:195"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abda-command",
+   "name": "ABDA Command (ABDACOM) - American-British-Dutch-Australian",
+   "nation": "UK",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1942-01-10",
+     "to": "1942-01-15",
+     "place": "Batavia, Java",
+     "ll": [
+      106.85,
+      -6.2
+     ],
+     "q": "sure",
+     "r": 30,
+     "note": "Wavell reached Batavia on 10 January 1942 and formally assumed command of ABDA on the 15th, when headquarters moved to Lembang.",
+     "src": [
+      "bk:morton-strategy:168"
+     ]
+    }
+   ]
+  }
+ ],
+ "open": [
+  "Day MacArthur's headquarters moved to Corregidor: Morton's text reads 'next day' after Christmas Day (26 December); other accounts give 24 December. Left as approximate.",
+  "Morton does not date the arrival of the Pensacola convoy's two ships at Darwin, so the convoy track ends at Brisbane on 28 December.",
+  "Morton gives no location for the Philippine Division in December 1941; the existing Dalton Pass row is flagged, not changed.",
+  "Morton gives the Asiatic Fleet's submarine total as 29; the existing note says 23. The garbled page text also shows 18, so the 29 may include older boats.",
+  "Wainwright left I Corps for Luzon Force; Morton names no commander of Luzon Force between his move to USFIP on 21 March and King's surrender. Edward King as commander is stated only for 8 April.",
+  "Final surrender dates of Visayan and Mindanao forces are not given by Morton beyond Wainwright's 6 May surrender and Sharp's 9 May message, so the 28 May end of the old row is unchecked.",
+  "Printed page numbers for file p0204 (181) and p0287 (264) are inferred: those pages carry chapter headings with no running number."
+ ]
+}

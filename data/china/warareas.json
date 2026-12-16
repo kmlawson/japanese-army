@@ -1,0 +1,1893 @@
+{
+ "group": "warareas",
+ "units": [
+  {
+   "id": "c-wa1",
+   "name": "1st War Area",
+   "zh": "第一戰區",
+   "side": "nra",
+   "level": "warea",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-30",
+     "place": "Baoding, Hebei",
+     "ll": [
+      115.5,
+      38.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Chiang Kai-shek 蔣介石 (nominal); Cheng Qian 程潛 acting from 23 Sep, formal 25 Oct",
+     "provs": [
+      "Hebei",
+      "Shandong"
+     ],
+     "note": "Hebei and northern Shandong; HQ at Baoding. Hebei fell in November and the area withdrew south of the Yellow River. Part of Shandong only (north). Peattie notes (n.3, ch.12) an 8 Aug 1937 Nationalist HQ instruction on the First War Zone combat plan, so the area existed on paper before the zh date of 22 Aug [[bk:peattie-battle:535]]; Chiang addressed senior officers of the First and Fifth War Zones on 11 Jan 1938 [[bk:vandeven-war:100]]. The atlas map of the war-area division of August 1937 labels the 1st War Area on the Hebei plain between the Taihang range and the Shandong boundary (no label on Henan), the 2nd over Shanxi, Chahar and Suiyuan, the 5th over Shandong and northern Jiangsu, the 3rd over Zhejiang and southern Jiangsu and the 4th over Fujian and Guangdong; no 6th-10th areas are drawn [[bk:zh-atlas:57]]. Start moved to 20 Aug from 22 Aug (zh): the national defence council delineated 'Hebei-northern Henan' as the 1st War Area on 20 Aug, and Song Zheyuan was made commander of the 1st Army Group on the Tianjin-Pukou side [[bk:hsu-chang:175]][[bk:hsu-chang:193]]. Chiang held the post of commander himself [[bk:guo-zhengmian:p0338]]. Army groups, Aug 1937: 1st AG Song Zheyuan (Tianjin-Pukou side; his 29th Army was expanded on 6 Sep into the 59th, 68th and 77th Armies plus the 181st Division and 3rd Cavalry Army), 2nd AG Liu Zhi (Peking-Hankow side), and the 14th AG Wei Lihuang as first mobile group [[bk:guo-zhengmian:p0337]][[bk:guo-zhengmian:p0338]][[bk:guo-zhengmian:p0339]]; the 14th AG was sent north to the 2nd War Area in Sept [[bk:guo-zhengmian:p0340]]. In late Sept the Peking-Hankow sector was made the 1st War Area proper with Cheng Qian as acting commander and the Shijiazhuang headquarters was abolished [[bk:hsu-chang:189]].",
+     "src": [
+      "zh:抗日战争第一战区",
+      "bk:peattie-battle:535",
+      "bk:vandeven-war:100",
+      "bk:zh-atlas:57",
+      "bk:hsu-chang:175",
+      "bk:hsu-chang:193",
+      "bk:guo-zhengmian:p0338",
+      "bk:guo-zhengmian:p0337",
+      "bk:guo-zhengmian:p0339",
+      "bk:guo-zhengmian:p0340",
+      "bk:hsu-chang:189"
+     ],
+     "ev": "railways"
+    },
+    {
+     "from": "1937-12",
+     "to": "1938-06-03",
+     "place": "Zhengzhou, Henan (Peking-Hankow railway)",
+     "ll": [
+      113.7,
+      34.8
+     ],
+     "q": "approx",
+     "r": 30,
+     "cmd": "Cheng Qian 程潛",
+     "provs": [
+      "Henan",
+      "Hebei",
+      "Shandong",
+      "Shanxi"
+     ],
+     "note": "Cheng Qian's headquarters was at Zhengzhou in spring 1938: the Japanese 14th and 16th Divisions threatened 'Zhengzhou, the seat of the First War Area HQ' in early June [[bk:guo-zhengmian:p0678]]. Chiang held a conference of 1st and 5th War Area commanders at Kaifeng on 12 Jan 1938 [[bk:guo-zhengmian:p0048]]. Order of battle, Jan 1938: 20th AG Shang Zhen (32nd Army and 14th Cavalry Brigade), 1st AG Song Zheyuan (53rd Wan Fulin, 77th Feng Zhian, 181st Division Shi Yousan, 17th Division Zhao Shoushan), 3rd Cavalry Army, and under the war area directly the 68th Army Liu Ruming, 92nd Army Li Xianzhou, 106th, 118th, New 8th and New 35th Divisions and 4th Cavalry Division; 25 infantry divisions in all [[bk:hsu-chang:216]][[bk:hsu-chang:217]][[bk:he-8years:p0050]][[bk:he-8years:p0051]]. The 59th Army left for the 5th War Area in Jan 1938 [[bk:hsu-chang:186]]. Boundary with the 5th War Area: Luyi, Shangqiu, Yuncheng, Zhangqiuzhen, Linqing, Fucheng [[bk:guo-zhengmian:p0619]]. Earlier reading kept: 'Henan, along the Peking-Hankow railway, HQ city assumed (Zhengzhou)'; the books now name Zhengzhou.",
+     "src": [
+      "zh:抗日战争第一战区",
+      "ja:徐州会戦",
+      "bk:guo-zhengmian:p0678",
+      "bk:guo-zhengmian:p0048",
+      "bk:hsu-chang:216",
+      "bk:hsu-chang:217",
+      "bk:he-8years:p0050",
+      "bk:he-8years:p0051",
+      "bk:hsu-chang:186",
+      "bk:guo-zhengmian:p0619"
+     ],
+     "vs": [
+      "d14",
+      "d16"
+     ]
+    },
+    {
+     "from": "1938-06-04",
+     "to": "1938-11-27",
+     "place": "Luoyang, Henan",
+     "ll": [
+      112.4,
+      34.6
+     ],
+     "q": "approx",
+     "r": 20,
+     "cmd": "Cheng Qian 程潛",
+     "provs": [
+      "Henan",
+      "Hebei",
+      "Shandong",
+      "Shanxi"
+     ],
+     "note": "The war-area HQ was ordered to move from Zhengzhou to Luoyang on 4 Jun 1938, the night the Yellow River dyke at Zhaokou was cut under Shang Zhen's 20th Army Group [[bk:guo-zhengmian:p0679]]. By mid-June Cheng Qian's main body had withdrawn west of Xinyang [[bk:guo-zhengmian:p0724]]. Xue Yue, front commander in eastern Henan, was moved to Wuhan on 6 Jun [[bk:guo-zhengmian:p0724]]. Cheng Qian remained commander until Wei Lihuang took over (next row).",
+     "src": [
+      "zh:抗日战争第一战区",
+      "ja:徐州会戦",
+      "bk:guo-zhengmian:p0679",
+      "bk:guo-zhengmian:p0724"
+     ],
+     "vs": [
+      "d14",
+      "d16"
+     ]
+    },
+    {
+     "from": "1938-11-28",
+     "to": "1941-12-31",
+     "place": "Henan, Luoyang area",
+     "ll": [
+      112.4,
+      34.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "cmd": "Wei Lihuang 衛立煌",
+     "provs": [
+      "Henan",
+      "Anhui"
+     ],
+     "note": "Henan and part of Anhui. The zh page gives Wei Lihuang taking over on 28 Nov 1938 in one place and January 1939 in another; HQ city is not stated in the cache (Luoyang assumed). Wei Lihuang is still named as commander of the First War Zone in May 1941 (Zhongtiao Mountains), which fits the zh dates [[bk:peattie-battle:41]]. Van de Ven, however, has Wei leading the main attack of the Second War Zone in the Zhongtiao Mountains in the winter offensive of Dec 1939-Jan 1940 [[bk:vandeven-war:128]] (probably a front command under the Second War Zone; unresolved). Still no book names the HQ city; Luoyang remains an assumption. The atlas map 'national resistance situation at the start of 1939' labels the 1st War Area over Henan, including Zhengzhou, Kaifeng and Luoyang [[bk:zh-atlas:100]]. Wei Lihuang is named commander in the Nov 1938 reorganisation: area Henan and part of north Anhui, 12 infantry divisions [[bk:hsu-chang:289]][[bk:he-8years:p0084]][[bk:guo-zhengmian:p0842]]. Army groups then: 2nd AG Sun Lianzhong (30th, 42nd and 68th Armies; Hsu prints '58th' for Liu Ruming's army, evidently a slip for the 68th [[bk:he-8years:p0085]]), 3rd AG Sun Tongxuan (12th Army), and directly under the area the 40th Army Pang Bingxun and 76th Army Li Tiejun [[bk:hsu-chang:289]][[bk:he-8years:p0085]]. By Jan 1940 the 2nd AG appears in the 5th War Area, with Sun Lianzhong as its deputy commander [[bk:hsu-chang:345]]. May 1941: Wei Lihuang is labelled commander of the 1st War Area in the Zhongtiao battle, with the 5th AG Zeng Wanzhong (3rd and 80th Armies) and 14th AG Liu Maoen (15th, 98th, 17th Armies), plus the 43rd (formerly of the 2nd War Area), 14th and 93rd Armies; Hsu says the 1st and 2nd War Areas jointly held the Zhongtiao mountains from 1938 [[bk:hsu-chang:354]]. That supports Peattie's First War Zone attribution [[bk:peattie-battle:41]] over the Japanese 37th Division reading of a 2nd War Area force. Van de Ven's Wei Lihuang leading the 2nd War Zone's Dec 1939 Zhongtiao attack probably reflects his 14th AG, which is listed under the 2nd War Area with Wei as concurrent commander [[bk:hsu-chang:289]]; Guo gives the 1st War Area's own winter-offensive task as attacks on Kaifeng and Boai [[bk:guo-zhengmian:p0925]].",
+     "src": [
+      "zh:抗日战争第一战区",
+      "bk:peattie-battle:41",
+      "bk:vandeven-war:128",
+      "bk:zh-atlas:100",
+      "bk:hsu-chang:289",
+      "bk:he-8years:p0084",
+      "bk:guo-zhengmian:p0842",
+      "bk:he-8years:p0085",
+      "bk:hsu-chang:345",
+      "bk:hsu-chang:354",
+      "bk:guo-zhengmian:p0925"
+     ]
+    },
+    {
+     "from": "1942-01",
+     "to": "1944-05-19",
+     "place": "Henan, Luoyang area",
+     "ll": [
+      112.4,
+      34.6
+     ],
+     "q": "approx",
+     "r": 100,
+     "cmd": "Jiang Dingwen 蔣鼎文 (deputy Tang Enbo 湯恩伯 at Ye County)",
+     "provs": [
+      "Henan"
+     ],
+     "note": "Eight army groups, 17 armies. Jiang Dingwen swapped with Wei Lihuang in Jan 1942; Tang Enbo's deputy HQ was at Ye County. Collapsed in the Ichi-Go Henan battle (April-May 1944). Books: in spring 1944 Jiang Dingwen was commander in chief and Tang Enbo vice commander in chief, both in Henan [[bk:peattie-battle:404]][[bk:vandeven-war:182]][[bk:vandeven-war:183]]. Van de Ven puts Tang Enbo's headquarters at Luoyang in April-May 1944 [[bk:vandeven-war:184]], which supports Luoyang as the area's centre then; the zh Ye County deputy HQ may be a different date. Luoyang fell 25 May 1944; Tang then withdrew into western Henan east of Tongguan Pass [[bk:vandeven-war:184]]. Luoyang is attested as the HQ of the 1st War Area in 1944: the Japanese took Luoyang, 'the seat of the First War Area headquarters', in about 30 days from April [[bk:guo-zhengmian:p0691]]. Order of battle, early Apr 1944: commander Jiang Dingwen, deputy Tang Enbo; 15th AG He Zhuguo, 19th AG Chen Daqing, 28th AG Li Xianzhou (89th Army, 15th Provisional Army), 31st AG Wang Zhonglian (13th, 29th, 78th Armies), 4th AG Sun Weiru, 36th AG Li Jiayu (38th and 96th Armies), 39th AG Gao Shuxun (New 8th Army), plus the 2nd Cavalry Army, 9th Provisional Army and others; the chart is only partly legible [[bk:hsu-chang:418]][[bk:hsu-chang:419]]. HQ moved in mid-May to Guanzhuang, southeast of Wenxiang (next row).",
+     "src": [
+      "zh:抗日战争第一战区",
+      "zh:抗日战争第一战区#1942年",
+      "bk:peattie-battle:404",
+      "bk:vandeven-war:182",
+      "bk:vandeven-war:184",
+      "bk:vandeven-war:183",
+      "bk:guo-zhengmian:p0691",
+      "bk:hsu-chang:418",
+      "bk:hsu-chang:419"
+     ],
+     "ev": "ichigo1"
+    },
+    {
+     "from": "1944-05-20",
+     "to": "1944-06-30",
+     "place": "Guanzhuang, southeast of Wenxiang, western Henan",
+     "ll": [
+      110.7,
+      34.5
+     ],
+     "q": "approx",
+     "r": 25,
+     "cmd": "Jiang Dingwen 蔣鼎文 (deputy Tang Enbo 湯恩伯)",
+     "provs": [
+      "Henan"
+     ],
+     "note": "As Tang Enbo's army collapsed on 13-20 May the war-area HQ moved to Guanzhuang southeast of Wenxiang; the 4th and 36th Army Groups and Liu Kan's force fell back on Wenxiang while Tang Enbo's troops were driven into the Funiu mountains [[bk:guo-zhengmian:p1256]]. Luoyang fell on 25 May. The date of Jiang Dingwen's replacement is not given in the books used; the zh reading (Jul 1944, next row) is kept.",
+     "src": [
+      "bk:guo-zhengmian:p1256"
+     ],
+     "ev": "ichigo1"
+    },
+    {
+     "from": "1944-07",
+     "to": "1944-10",
+     "place": "Hanzhong, Shaanxi",
+     "ll": [
+      107.0,
+      33.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Chen Cheng 陳誠 (deputies Hu Zongnan 胡宗南, Guo Jiqiao 郭寄嶠)",
+     "provs": [
+      "Henan",
+      "Shaanxi",
+      "Shanxi"
+     ],
+     "note": "After Jiang Dingwen resigned, Henan, Shaanxi and Shanxi were merged into the 1st War Area with HQ at Hanzhong; 39 infantry divisions. Books: the winter 1944 order of battle names Hu Zongnan as acting commander of the 1st War Area and says nothing of Chen Cheng or Hanzhong [[bk:he-8years:p0164]][[bk:hsu-chang:438]]. The zh reading (Chen Cheng commander, HQ Hanzhong) is kept; no book confirms or contradicts it.",
+     "src": [
+      "zh:抗日战争第一战区",
+      "bk:he-8years:p0164",
+      "bk:hsu-chang:438"
+     ]
+    },
+    {
+     "from": "1944-11",
+     "to": "1945-12",
+     "place": "Xi'an, Shaanxi",
+     "ll": [
+      108.9,
+      34.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Hu Zongnan 胡宗南 (acting from Nov 1944)",
+     "provs": [
+      "Shaanxi",
+      "Henan",
+      "Shanxi"
+     ],
+     "note": "HQ moved to Xi'an at Jianfu Temple in Jan 1945; six army groups, 25 armies. Took the Japanese 12th Army surrender at Zhengzhou on 22 Sep 1945; became the Xi'an Pacification Office in 1947. On 13 Sep 1945 the atlas names Hu Zongnan as 1st War Area commander, centred on Shaanxi, with Zhengzhou, Kaifeng and Yancheng as Japanese assembly points in its zone [[bk:zh-atlas:254]]. Order of battle, winter 1944 (6 army groups): 28th AG Li Xianzhou (89th Army), 31st AG Wang Zhonglian (85th, 18th Armies), 4th AG Sun Weiru (38th, 96th Armies), 34th AG Li Wen (1st, 16th, 90th Armies), 37th AG Ding Delong (36th, 80th, New 7th Armies), 38th AG Dong Jian (3rd Army, 3rd Cavalry Army); Guo Jiqiao's Shangnan command post (27th Army) and Liu Maoen's Henan garrison command (15th Army); directly under the area the 17th, 40th and 5th Provisional Armies [[bk:he-8years:p0164]][[bk:he-8years:p0165]][[bk:he-8years:p0166]][[bk:he-8years:p0167]][[bk:he-8years:p0168]][[bk:he-8years:p0169]][[bk:hsu-chang:438]][[bk:hsu-chang:439]][[bk:hsu-chang:440]]. In Mar 1945 the chart of the West Henan-North Hubei battle shows Hu Zongnan's 1st War Area (27th, 85th, 89th Armies and others) with a Hebei-Chahar War Area under Gao Shuxun beside it [[bk:hsu-chang:453]]. Surrender: Hsu has Hu Zongnan accepting the Japanese 12th Army at Luoyang [[bk:hsu-chang:567]], where the zh reading above has Zhengzhou on 22 Sep; both kept.",
+     "src": [
+      "zh:抗日战争第一战区",
+      "bk:zh-atlas:254",
+      "bk:he-8years:p0164",
+      "bk:he-8years:p0165",
+      "bk:he-8years:p0166",
+      "bk:he-8years:p0167",
+      "bk:he-8years:p0168",
+      "bk:he-8years:p0169",
+      "bk:hsu-chang:438",
+      "bk:hsu-chang:439",
+      "bk:hsu-chang:440",
+      "bk:hsu-chang:453",
+      "bk:hsu-chang:567"
+     ]
+    }
+   ],
+   "note": "Created Aug 1937 for Hebei; shifted to Henan in 1938 and absorbed Shaanxi/Shanxi in 1944. Commanders: Chiang Kai-shek (nominal, Aug 1937), Cheng Qian (acting late Sep 1937 to Nov 1938), Wei Lihuang (Nov 1938-Jan 1942), Jiang Dingwen (Jan 1942-1944), Hu Zongnan (acting, from late 1944) [[bk:hsu-chang:189]][[bk:hsu-chang:289]][[bk:hsu-chang:418]][[bk:hsu-chang:438]]. HQ: Baoding (Aug-Sep 1937), Zhengzhou, Luoyang from 4 Jun 1938 [[bk:guo-zhengmian:p0679]], Guanzhuang (May 1944), Hanzhong/Xi'an.",
+   "src": [
+    "zh:抗日战争第一战区",
+    "zh:戰區",
+    "bk:hsu-chang:189",
+    "bk:hsu-chang:289",
+    "bk:hsu-chang:418",
+    "bk:hsu-chang:438",
+    "bk:guo-zhengmian:p0679"
+   ]
+  },
+  {
+   "id": "c-wa2",
+   "name": "2nd War Area",
+   "zh": "第二戰區",
+   "side": "nra",
+   "level": "warea",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-08",
+     "place": "Taiyuan, Shanxi",
+     "ll": [
+      112.5,
+      37.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "cmd": "Yan Xishan 閻錫山 (deputy Huang Shaohong 黃紹竑 from 13 Oct)",
+     "provs": [
+      "Shanxi",
+      "Hebei"
+     ],
+     "note": "Shanxi, Chahar and Suiyuan (the latter two are not in the project province list; Hebei is a loose proxy for the Chahar side). HQ city not named in the cached page; Taiyuan fell 8 Nov. Fought Pingxingguan, Xinkou, Niangziguan. Peattie confirms Yan Xishan as commander of the Second War Zone by Sept 1937 (Chiang blamed him for the loss of Datong on 11 Sep) [[bk:peattie-battle:150]]. The August 1937 atlas war-area map draws it over Shanxi, Chahar and Suiyuan [[bk:zh-atlas:57]], as here. HQ places named in the books: forward HQ at Lingkou, south of Yanmen Pass, in Aug-Sep 1937 [[bk:guo-zhengmian:p0352]]; the HQ command post moved to Jiaocheng when Taiyuan was being given up in Nov 1937 [[bk:guo-zhengmian:p0439]]. Army groups, Aug 1937: 7th AG Fu Zuoyi (35th and 13th Armies, Tang Enbo front commander) in Chahar, 6th AG Yang Aiyuan in northern Shanxi, Yan Xishan's own general reserve at Taiyuan, the Eighth Route Army (18th AG from 12 Sep) as second mobile group, and the 14th AG Wei Lihuang and the 9th Army Hao Mengling transferred from the 1st War Area [[bk:guo-zhengmian:p0337]][[bk:guo-zhengmian:p0340]].",
+     "src": [
+      "zh:抗日战争第二战区",
+      "bk:peattie-battle:150",
+      "bk:zh-atlas:57",
+      "bk:guo-zhengmian:p0352",
+      "bk:guo-zhengmian:p0439",
+      "bk:guo-zhengmian:p0337",
+      "bk:guo-zhengmian:p0340"
+     ],
+     "ev": "taiyuan"
+    },
+    {
+     "from": "1937-11-09",
+     "to": "1938-11-30",
+     "place": "Shanxi, southwest",
+     "ll": [
+      111.3,
+      36.1
+     ],
+     "q": "approx",
+     "r": 120,
+     "cmd": "Yan Xishan 閻錫山",
+     "provs": [
+      "Shanxi",
+      "Shaanxi"
+     ],
+     "note": "Shanxi and northern Shaanxi after Taiyuan fell; 27 divisions. Front HQs under Wei Lihuang (south) and Fu Zuoyi (north). Order of battle, Jan 1938: South Route C-in-C Wei Lihuang (3rd, 9th, 14th, 93rd, 15th, 17th, 19th, 47th and 61st Armies and the 14th Army of Feng Qincai), North Route C-in-C Fu Zuoyi (35th Army, New 2nd Division, 1st Cavalry Army Zhao Chengshou, 2nd Cavalry Army He Zhuguo), 18th AG Zhu De, and directly the 66th and 71st Divisions, 33rd Army Sun Chu and 34th Army Yang Chengyuan; 27 infantry divisions [[bk:hsu-chang:217]][[bk:he-8years:p0051]][[bk:he-8years:p0052]][[bk:he-8years:p0053]].",
+     "src": [
+      "zh:抗日战争第二战区",
+      "bk:hsu-chang:217",
+      "bk:he-8years:p0051",
+      "bk:he-8years:p0052",
+      "bk:he-8years:p0053"
+     ]
+    },
+    {
+     "from": "1938-12",
+     "to": "1939-12",
+     "place": "Qiulin, Yichuan, Shaanxi",
+     "ll": [
+      110.2,
+      36.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Yan Xishan 閻錫山 (deputies Zhu De 朱德, Yang Aiyuan 楊愛源)",
+     "provs": [
+      "Shanxi",
+      "Shaanxi"
+     ],
+     "note": "HQ withdrew to Qiulin (Yichuan) in Dec 1938; Shanxi and part of Shaanxi, 32 divisions. Fought in the Winter Offensive of Dec 1939 - Jan 1940. Van de Ven: after the Nanyue conference the Second War Zone was assigned the Zhongtiao Mountains in southern Shanxi; its Dec 1939 offensive there fell apart when Yan Xishan and the Communists came to blows [[bk:vandeven-war:127]][[bk:vandeven-war:128]]. Peattie notes the Second War Zone was ordered to support the Nanchang battle (Mar 1939) [[bk:peattie-battle:315]]. The same atlas map labels the 2nd War Area over Shanxi west of the railways [[bk:zh-atlas:100]]. Order of battle, Nov 1938-Jan 1939 (32 infantry divisions): 14th AG Wei Lihuang (concurrent; 14th, 93rd, 98th Armies), 4th AG Sun Weiru (38th, 96th, 47th), 5th AG Zeng Wanzhong (3rd, 15th, 17th; 9th Army Guo Jiqiao directly under the area), 6th AG Yang Aiyuan (61st, 19th, 1st Cavalry Army), 7th AG Fu Zuoyi (New 1st, 22nd, 35th), Ma Zhanshan's Northeast Advance Force, 18th AG Zhu De, and directly the 71st, 66th, Provisional 1st and 2nd Divisions [[bk:hsu-chang:289]][[bk:hsu-chang:290]][[bk:he-8years:p0085]][[bk:he-8years:p0086]][[bk:he-8years:p0087]]. The Hebei-Chahar War Area was to be abolished and its ground given to the 2nd War Area with Zhu De as deputy commander, in the July 1940 settlement with the Communists [[bk:hsu-chang:541]]; the later order of battle still lists the Hebei-Chahar War Area, so that plan was not carried out.",
+     "src": [
+      "zh:抗日战争第二战区",
+      "en:1939–1940 Winter Offensive",
+      "bk:vandeven-war:127",
+      "bk:vandeven-war:128",
+      "bk:peattie-battle:315",
+      "bk:zh-atlas:100",
+      "bk:hsu-chang:289",
+      "bk:hsu-chang:290",
+      "bk:he-8years:p0085",
+      "bk:he-8years:p0086",
+      "bk:he-8years:p0087",
+      "bk:hsu-chang:541"
+     ],
+     "ev": "winter"
+    },
+    {
+     "from": "1940-01",
+     "to": "1945-09",
+     "place": "Shaanxi-Shanxi border, Yellow River bend",
+     "ll": [
+      110.5,
+      36.2
+     ],
+     "q": "approx",
+     "r": 100,
+     "cmd": "Yan Xishan 閻錫山",
+     "provs": [
+      "Shanxi",
+      "Shaanxi"
+     ],
+     "note": "Shanxi west of the railways plus part of Shaanxi. Page gives the 1945 surrender area as 'Shaanxi' (likely Shanxi/Shaanxi); HQ stayed at the Yichuan area per the Dec 1938 move, later locations not in the sources used. The May 1941 Zhongtiao (Zhongyuan) battle: Peattie attributes the Chinese force to Wei Lihuang of the First War Zone [[bk:peattie-battle:41]], while the Japanese 37th Division history (via Peattie) calls the defeated army the South Route Army of the Second War Area [[bk:peattie-battle:544]]. Unresolved which area owned it; the Second War Area is kept here because of the earlier Zhongtiao assignment. On 13 Sep 1945 the atlas names Yan Xishan as commander, with Taiyuan (Yangqu) as the Japanese assembly and surrender point [[bk:zh-atlas:254]]. Order of battle, winter 1944: 6th AG Yang Aiyuan (19th, 23rd Armies), 7th AG Zhao Chengshou (33rd, 34th), 8th AG Sun Chu (43rd, 61st), 13th AG Wang Jingguo (83rd Army, 1st Cavalry Army), 18th AG Zhu De (115th, 120th, 129th Divisions) and directly a brigade and artillery regiments; Fu Zuoyi's former 7th AG had passed to the 8th War Area [[bk:he-8years:p0170]][[bk:he-8years:p0171]][[bk:he-8years:p0172]][[bk:he-8years:p0173]][[bk:hsu-chang:440]][[bk:hsu-chang:441]]. Surrender: Yan Xishan accepted the Japanese 1st Army at Taiyuan [[bk:hsu-chang:567]].",
+     "src": [
+      "zh:抗日战争第二战区",
+      "bk:peattie-battle:41",
+      "bk:peattie-battle:544",
+      "bk:zh-atlas:254",
+      "bk:he-8years:p0170",
+      "bk:he-8years:p0171",
+      "bk:he-8years:p0172",
+      "bk:he-8years:p0173",
+      "bk:hsu-chang:440",
+      "bk:hsu-chang:441",
+      "bk:hsu-chang:567"
+     ]
+    }
+   ],
+   "note": "Yan Xishan's war area; Shanxi. Commander throughout: Yan Xishan; deputies Huang Shaohong (Oct 1937), Wei Lihuang (south route), Fu Zuoyi (north route), Zhu De (from 1940 plan) [[bk:hsu-chang:217]][[bk:hsu-chang:541]].",
+   "src": [
+    "zh:抗日战争第二战区",
+    "bk:hsu-chang:217",
+    "bk:hsu-chang:541"
+   ]
+  },
+  {
+   "id": "c-wa3",
+   "name": "3rd War Area",
+   "zh": "第三戰區",
+   "side": "nra",
+   "level": "warea",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-12-31",
+     "place": "Shanghai front, Jiangsu",
+     "ll": [
+      121.2,
+      31.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "cmd": "Feng Yuxiang 馮玉祥, then Chiang Kai-shek 蔣介石 (deputy Gu Zhutong 顧祝同)",
+     "provs": [
+      "Jiangsu",
+      "Zhejiang"
+     ],
+     "note": "Southern Jiangsu and Zhejiang; Battle of Shanghai. In late Oct 1937 the southern Jiangsu, northern Zhejiang and eastern Anhui part was split off as the 7th War Area (briefly). Peattie (p.147): the Military Affairs Commission designated Zhejiang and southern Jiangsu as the Third War Zone on 20 Aug 1937 with Chiang Kai-shek as commander, Gu Zhutong deputy, Chen Cheng front commander, and Zhang Zhizhong commanding the Ninth Army Group around Shanghai [[bk:peattie-battle:147]][[bk:peattie-battle:148]]. This differs from the zh page (Feng Yuxiang first, then Chiang); both kept. HQ city still not stated. The August 1937 atlas war-area map draws it over Zhejiang and southern Jiangsu [[bk:zh-atlas:57]]. The books agree with the zh page on the first commander: the 3rd War Area was designated on 20 Aug with Feng Yuxiang as first commander, and Chiang took the post concurrently when Feng was moved to the 6th War Area on 12 Sep [[bk:hsu-chang:203]][[bk:guo-zhengmian:p0569]]; Peattie's Chiang-from-20-Aug is the other reading. By the Nanjing fighting (Dec 1937) Gu Zhutong is the commander [[bk:guo-zhengmian:p0583]][[bk:he-8years:p0053]]. HQ moved from Changzhou to Tunxi in southern Anhui in Nov 1937 [[bk:guo-zhengmian:p0571]]. The 7th War Area (Wuhan HQ, front at Guangde-Wuhu) was set up beside it from 19 Nov [[bk:guo-zhengmian:p0571]].",
+     "src": [
+      "zh:抗日战争第三战区",
+      "zh:抗日战争第七战区",
+      "bk:peattie-battle:147",
+      "bk:peattie-battle:148",
+      "bk:zh-atlas:57",
+      "bk:hsu-chang:203",
+      "bk:guo-zhengmian:p0569",
+      "bk:guo-zhengmian:p0583",
+      "bk:he-8years:p0053",
+      "bk:guo-zhengmian:p0571"
+     ],
+     "ev": "shanghai"
+    },
+    {
+     "from": "1938-01",
+     "to": "1938-12",
+     "place": "Zhejiang-Jiangxi-Anhui, southeast China",
+     "ll": [
+      118.5,
+      29.5
+     ],
+     "q": "approx",
+     "r": 150,
+     "cmd": "Gu Zhutong 顧祝同",
+     "provs": [
+      "Jiangsu",
+      "Zhejiang",
+      "Anhui",
+      "Fujian"
+     ],
+     "note": "Jiangsu and Zhejiang; 24 divisions. HQ city not given in the cached sources. Peattie: after the Wuhan battle the Third War Zone was ordered to run guerrilla operations through its 10th, 11th and 22nd Army Groups in the Shanghai-Hangzhou, Nanjing-Hangzhou and Jiangnan regions [[bk:peattie-battle:314]]. Order of battle, Jan 1938 (24 infantry divisions): 10th AG Liu Jianxu (28th Army Tao Guang, 70th Army Li Jue), 19th AG Luo Zhuoying (4th, 18th, 79th, 25th, 73rd Armies), 23rd AG Tang Shizun (21st), 28th AG Pan Wenhua (23rd), New 4th Army Ye Ting, Huang Shaoxiong's guerrilla command, and the Ningbo and Wentai defence commands [[bk:hsu-chang:217]][[bk:hsu-chang:218]][[bk:he-8years:p0053]][[bk:he-8years:p0054]].",
+     "src": [
+      "zh:抗日战争第三战区",
+      "bk:peattie-battle:314",
+      "bk:hsu-chang:217",
+      "bk:hsu-chang:218",
+      "bk:he-8years:p0053",
+      "bk:he-8years:p0054"
+     ]
+    },
+    {
+     "from": "1939-01",
+     "to": "1942-06-13",
+     "place": "Shangrao, Jiangxi (HQ; front in Zhejiang, southern Anhui and Fujian)",
+     "ll": [
+      117.9,
+      28.4
+     ],
+     "q": "approx",
+     "r": 60,
+     "cmd": "Gu Zhutong 顧祝同",
+     "provs": [
+      "Jiangsu",
+      "Anhui",
+      "Zhejiang",
+      "Fujian",
+      "Jiangxi"
+     ],
+     "note": "Southern Jiangsu, southern Anhui, Zhejiang and Fujian in 1939; 1945 surrender area Jiangsu (excl. Shanghai), Zhejiang, Fujian. Jiangxi is added as part (Wuyuan-Shangrao front fighting, Zhejiang-Jiangxi campaign) but is not listed in the zh page. Faced Japanese 22nd Division around Quzhou and Jinhua. Peattie: by 1939 two Third War Zone army groups were deployed along the Jiangxi-Anhui border and in southern Anhui and Jiangsu [[bk:peattie-battle:317]]; in the 1942 Zhejiang-Jiangxi campaign the Japanese met 260,000 troops (34 divisions, 3 brigades) of the Third War Area [[bk:peattie-battle:427]]. Van de Ven calls the Third War Zone's performance in the Dec 1939 winter offensive woeful [[bk:vandeven-war:127]]. The early-1939 atlas map labels the 3rd War Area over Zhejiang, Fujian and eastern Jiangxi [[bk:zh-atlas:100]]. On 13 Sep 1945 the atlas names Gu Zhutong as commander, with Tang Enbo's 3rd Front Army at Shanghai, Nanjing and Hangzhou [[bk:zh-atlas:254]]. Order of battle, Nov 1938-Jan 1939 (22 infantry divisions): 25th AG Chen Yi (100th Army, New 28th Division), 10th AG Liu Jianxu (28th, 91st), 32nd AG Shangguan Yunxiang (25th, 29th Armies, 67th Division), 23rd AG Tang Shizun (21st, 50th), New 4th Army Ye Ting directly [[bk:hsu-chang:290]][[bk:he-8years:p0088]][[bk:he-8years:p0089]]. Shangrao (Guangxin) is named as the war-area HQ when the Japanese took it on 14 Jun 1942 [[bk:guo-zhengmian:p1104]]; when the HQ moved there is not stated, so the place is approximate before 1942. Earlier reading kept: HQ city not given.",
+     "src": [
+      "zh:抗日战争第三战区",
+      "ja:第22師団 (日本軍)",
+      "en:Zhejiang-Jiangxi campaign",
+      "bk:peattie-battle:317",
+      "bk:peattie-battle:427",
+      "bk:vandeven-war:127",
+      "bk:zh-atlas:100",
+      "bk:zh-atlas:254",
+      "bk:hsu-chang:290",
+      "bk:he-8years:p0088",
+      "bk:he-8years:p0089",
+      "bk:guo-zhengmian:p1104"
+     ],
+     "vs": [
+      "d22"
+     ],
+     "ev": "zhegan"
+    },
+    {
+     "from": "1942-06-14",
+     "to": "1945-09",
+     "place": "Zhejiang-Jiangxi-Anhui, southeast China",
+     "ll": [
+      118.5,
+      29.2
+     ],
+     "q": "approx",
+     "r": 150,
+     "cmd": "Gu Zhutong 顧祝同",
+     "provs": [
+      "Jiangsu",
+      "Anhui",
+      "Zhejiang",
+      "Fujian",
+      "Jiangxi"
+     ],
+     "note": "After Shangrao fell on 14 Jun 1942 [[bk:guo-zhengmian:p1104]] the HQ location is not given in the books used. Order of battle, winter 1944: 32nd AG Li Mo'an (88th Army and assault groups), 25th AG Li Jue (49th Army), 23rd AG Tang Shizun (28th, 50th, 21st Armies), and directly the 70th and 25th Armies [[bk:he-8years:p0174]][[bk:he-8years:p0175]][[bk:he-8years:p0176]][[bk:hsu-chang:441]][[bk:hsu-chang:442]]. Early Jan 1945: Gu Zhutong commanding with Liu Jianxu as deputy, and Huang Shaoxiong and Shangguan Yunxiang also in the chart [[bk:hsu-chang:434]]. Gu Zhutong accepted the surrender of the Japanese 133rd Division and others at Hangzhou [[bk:hsu-chang:566]][[bk:hsu-chang:567]]. Sources and evidence for 1939-45 are in the row above.",
+     "src": [
+      "zh:抗日战争第三战区",
+      "ja:第22師団 (日本軍)",
+      "en:Zhejiang-Jiangxi campaign",
+      "bk:peattie-battle:317",
+      "bk:peattie-battle:427",
+      "bk:vandeven-war:127",
+      "bk:zh-atlas:100",
+      "bk:zh-atlas:254",
+      "bk:guo-zhengmian:p1104",
+      "bk:he-8years:p0174",
+      "bk:he-8years:p0175",
+      "bk:he-8years:p0176",
+      "bk:hsu-chang:441",
+      "bk:hsu-chang:442",
+      "bk:hsu-chang:434",
+      "bk:hsu-chang:566",
+      "bk:hsu-chang:567"
+     ]
+    }
+   ],
+   "note": "Gu Zhutong commanded for nearly the whole war. Reorganised into the Xuzhou Pacification Office Dec 1945.",
+   "src": [
+    "zh:抗日战争第三战区"
+   ]
+  },
+  {
+   "id": "c-wa4",
+   "name": "4th War Area",
+   "zh": "第四戰區",
+   "side": "nra",
+   "level": "warea",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-12-31",
+     "place": "Guangzhou, Guangdong",
+     "ll": [
+      113.3,
+      23.1
+     ],
+     "q": "approx",
+     "r": 50,
+     "cmd": "He Yingqin 何應欽 (nominal); Yu Hanmou 余漢謀 (actual)",
+     "provs": [
+      "Guangdong",
+      "Fujian"
+     ],
+     "note": "Guangdong and Fujian. HQ city inferred (Guangzhou), not stated. The August 1937 atlas war-area map draws it over Guangdong and Fujian [[bk:zh-atlas:57]], agreeing with this row; Guangxi is not inside any numbered area on that map. Order of battle, Jan 1938 (9 infantry divisions, 2 brigades): 12th AG Yu Hanmou (62nd, 63rd, 64th, 65th Armies), 8th Army Xia Wei, 9th and 20th Separate Brigades, Humen fortress; He Yingqin commander concurrently as Chief of Staff [[bk:hsu-chang:218]][[bk:he-8years:p0055]].",
+     "src": [
+      "zh:抗日战争第四战区",
+      "bk:zh-atlas:57",
+      "bk:hsu-chang:218",
+      "bk:he-8years:p0055"
+     ]
+    },
+    {
+     "from": "1938-01",
+     "to": "1938-12-14",
+     "place": "Guangzhou, Guangdong",
+     "ll": [
+      113.3,
+      23.1
+     ],
+     "q": "approx",
+     "r": 50,
+     "cmd": "He Yingqin 何應欽 (Chief of Staff, concurrent); Yu Hanmou 余漢謀 in the field",
+     "provs": [
+      "Guangdong",
+      "Guangxi"
+     ],
+     "note": "Reorganised to Guangxi and Guangdong. Fought the Canton operation (Oct-Nov 1938); 4th War Area Army about 110,000 regulars.",
+     "src": [
+      "zh:抗日战争第四战区",
+      "en:Canton Operation"
+     ],
+     "ev": "canton",
+     "vs": [
+      "a21"
+     ]
+    },
+    {
+     "from": "1938-12-15",
+     "to": "1940-02-10",
+     "place": "Shaoguan, Guangdong",
+     "ll": [
+      113.6,
+      24.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Zhang Fakui 張發奎 (acting from Dec 1938, formal Oct 1939)",
+     "provs": [
+      "Guangdong",
+      "Guangxi"
+     ],
+     "note": "HQ at Shaoguan; the Guangxi front (Kunlun Pass) was commanded directly by Bai Chongxi from Guilin. The early-1939 atlas map labels the 4th War Area over both Guangxi and Guangdong (Guangzhou is Japanese-held inside it) [[bk:zh-atlas:100]]. Zhang Fakui is named as commander in the Nov 1938 reorganisation (area Guangdong-Guangxi, 18 infantry divisions, 2 separate brigades) [[bk:hsu-chang:290]][[bk:guo-zhengmian:p0842]][[bk:he-8years:p0089]]. Army groups then: 9th AG Wu Qiwei (65th, 4th Armies), 12th AG Yu Hanmou (62nd, 63rd, 66th, 83rd), 16th AG Xia Wei (46th, 64th) [[bk:hsu-chang:290]][[bk:hsu-chang:291]][[bk:he-8years:p0089]][[bk:he-8years:p0090]]. Shaoguan as HQ is confirmed for Aug-Sep 1939 (Shaoguan is 'the seat of the Fourth War Area and 12th Army Group HQ') and for Jan 1940, when the Japanese Weng-Ying operation threatened it [[bk:guo-zhengmian:p0915]][[bk:guo-zhengmian:p0928]]. The Guilin Field HQ (Bai Chongxi) and the 4th War Area together misjudged the Qinzhou Bay landing [[bk:guo-zhengmian:p0909]].",
+     "src": [
+      "zh:抗日战争第四战区",
+      "bk:zh-atlas:100",
+      "bk:hsu-chang:290",
+      "bk:guo-zhengmian:p0842",
+      "bk:he-8years:p0089",
+      "bk:hsu-chang:291",
+      "bk:he-8years:p0090",
+      "bk:guo-zhengmian:p0915",
+      "bk:guo-zhengmian:p0928",
+      "bk:guo-zhengmian:p0909"
+     ],
+     "ev": "guangxi"
+    },
+    {
+     "from": "1940-02-11",
+     "to": "1940-07-31",
+     "place": "Liuzhou, Guangxi",
+     "ll": [
+      109.4,
+      24.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Zhang Fakui 張發奎",
+     "provs": [
+      "Guangxi",
+      "Guangdong"
+     ],
+     "note": "HQ moved to Liuzhou on 11 Feb 1940; Guangdong rivers area under Yu Hanmou from Jan 1940. Guangdong (except the southwest) split off in Aug 1940 as the 7th War Area.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    },
+    {
+     "from": "1940-08",
+     "to": "1944-11-09",
+     "place": "Liuzhou, Guangxi",
+     "ll": [
+      109.4,
+      24.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "cmd": "Zhang Fakui 張發奎",
+     "provs": [
+      "Guangxi",
+      "Guangdong"
+     ],
+     "note": "Guangxi plus southwest Guangdong (64th Army zone); HQ location 1940-44 inferred from Liuzhou in Feb 1940 and 1944 (not restated). In 1944 Guilin lay in Zhang Fakui's Fourth War Zone (the Japanese plan was to pass through the west of the Ninth and then advance through the Fourth) [[bk:peattie-battle:409]]. Still no book places the HQ. Liuzhou was given up on 10 Nov 1944 on the war area's order and the HQ and 27th, 16th and 35th Army Groups regrouped around Yishan, west of Liuzhou [[bk:guo-zhengmian:p1290]]; row ends the day before. The winter 1944 order of battle in both books omits the 4th War Area and shows a GHQ of the China Army at Kunming over a 2nd Front Army under Zhang Fakui (46th, 64th, 62nd Armies) [[bk:he-8years:p0192]][[bk:he-8years:p0194]][[bk:he-8years:p0195]][[bk:hsu-chang:438]].",
+     "src": [
+      "zh:抗日战争第四战区",
+      "bk:peattie-battle:409",
+      "bk:guo-zhengmian:p1290",
+      "bk:he-8years:p0192",
+      "bk:he-8years:p0194",
+      "bk:he-8years:p0195",
+      "bk:hsu-chang:438"
+     ],
+     "ev": "ichigo3"
+    },
+    {
+     "from": "1944-11-10",
+     "to": "1945-03-02",
+     "place": "Guangxi (west)",
+     "ll": [
+      108.5,
+      24.0
+     ],
+     "q": "approx",
+     "r": 100,
+     "cmd": "Zhang Fakui 張發奎",
+     "provs": [
+      "Guangxi"
+     ],
+     "note": "Area reduced in Dec 1944 when Tang Enbo's Qian-Gui-Xiang border command took part of it; abolished 3 Mar 1945 after the Guilin-Liuzhou defeat. The atlas map of 13 Sep 1945 has no 4th War Area; Guangxi and western Guangdong are marked as Zhang Fakui's 2nd Front Army, consistent with the March 1945 abolition [[bk:zh-atlas:254]]. Start moved to 10 Nov from Dec 1944 (zh) because the HQ left Liuzhou on 10 Nov [[bk:guo-zhengmian:p1290]]. The 2nd Front Army (Zhang Fakui) carried out the Guangxi counter-offensive in Apr-Jun 1945 and took the Japanese 23rd Army surrender at Canton [[bk:hsu-chang:464]][[bk:hsu-chang:566]].",
+     "src": [
+      "zh:抗日战争第四战区",
+      "bk:zh-atlas:254",
+      "bk:guo-zhengmian:p1290",
+      "bk:hsu-chang:464",
+      "bk:hsu-chang:566"
+     ]
+    }
+   ],
+   "note": "Guangdong-Guangxi War Area. Commanders: He Yingqin (nominal, 1937-38), Zhang Fakui (from Dec 1938) [[bk:hsu-chang:218]][[bk:hsu-chang:290]].",
+   "src": [
+    "zh:抗日战争第四战区",
+    "bk:hsu-chang:218",
+    "bk:hsu-chang:290"
+   ]
+  },
+  {
+   "id": "c-wa5",
+   "name": "5th War Area",
+   "zh": "第五戰區",
+   "side": "nra",
+   "level": "warea",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-10-15",
+     "place": "Southern Shandong / northern Jiangsu (area designated, no HQ set up)",
+     "ll": [
+      117.0,
+      34.8
+     ],
+     "q": "approx",
+     "r": 120,
+     "cmd": "Chiang Kai-shek 蔣介石 (nominal); deputy Han Fuqu 韓復榘",
+     "provs": [
+      "Shandong",
+      "Jiangsu"
+     ],
+     "note": "On 20 Aug 1937 GHQ order No. 1 declared a 5th War Area for southern Shandong and northern Jiangsu with Chiang concurrently commander and Han Fuqu deputy; order No. 2 the same day abolished it and returned the area and troops to the 1st War Area [[bk:guo-zhengmian:p0615]][[bk:guo-zhengmian:p0616]]. Hsu lists the 20 Aug designation of 'Shandong-northern Huai' as the 5th War Area [[bk:hsu-chang:175]]. Peattie has Chiang appointing Li Zongren on 28 Aug and HQ at Xuzhou [[bk:peattie-battle:7]][[bk:peattie-battle:32]]; Guo has Li's appointment only on 16 Oct (next row). Earlier reading (zh): centre in southern Shandong/northern Jiangsu, Chiang nominal, Han Fuqu deputy, throughout 1937. Han Fuqu's withdrawal from Shandong endangered the zone [[bk:vandeven-war:100]]. The Aug 1937 atlas map labels the 5th over Shandong and northern Jiangsu [[bk:zh-atlas:57]].",
+     "src": [
+      "zh:抗日战争第五战区",
+      "bk:peattie-battle:7",
+      "bk:peattie-battle:32",
+      "bk:vandeven-war:100",
+      "bk:zh-atlas:57",
+      "bk:guo-zhengmian:p0615",
+      "bk:guo-zhengmian:p0616",
+      "bk:hsu-chang:175"
+     ]
+    },
+    {
+     "from": "1937-10-16",
+     "to": "1937-12-31",
+     "place": "Xuzhou, Jiangsu",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Li Zongren 李宗仁 (deputy Han Fuqu 韓復榘)",
+     "provs": [
+      "Shandong",
+      "Jiangsu"
+     ],
+     "note": "The 5th War Area was re-created on 16 Oct 1937 with Li Zongren commander, Han Fuqu deputy, HQ at Xuzhou, covering both sides of the Tianjin-Pukou line and Shandong; troops: 3rd, 11th and 24th Army Groups, the 51st Army and marines [[bk:guo-zhengmian:p0616]]. On 20 Oct the whole Tianjin-Pukou front was put under it when the 6th War Area was wound up, and the 59th Army joined [[bk:guo-zhengmian:p0459]][[bk:hsu-chang:195]]. By Jan 1938 the 21st, 22nd and 27th AGs also arrived [[bk:guo-zhengmian:p0619]].",
+     "src": [
+      "bk:peattie-battle:186",
+      "bk:guo-zhengmian:p0616",
+      "bk:guo-zhengmian:p0459",
+      "bk:hsu-chang:195",
+      "bk:guo-zhengmian:p0619"
+     ]
+    },
+    {
+     "from": "1938-01",
+     "to": "1938-05-16",
+     "place": "Xuzhou, Jiangsu",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Li Zongren 李宗仁 (deputy Li Pinxian 李品仙)",
+     "provs": [
+      "Shandong",
+      "Jiangsu",
+      "Anhui",
+      "Henan"
+     ],
+     "note": "Tianjin to Pukou along the railway; about 40 divisions concentrated around Xuzhou; Taierzhuang victory. Xuzhou given up on 16 May 1938. Peattie: in early 1938 the zone was redefined as the area north of the Yangtze (Anhui, Hubei, Henan), about 50 divisions or 450,000 men, HQ initially at Xuzhou [[bk:peattie-battle:186]]; the Chinese in the Xuzhou campaign numbered about 600,000 by the Japanese estimate [[bk:peattie-battle:9]]. Order of battle, Jan 1938 (27 infantry divisions): 3rd AG Yu Xuezhong (51st, 12th Sun Tongxuan, 56th, 55th Cao Fulin), 11th AG Li Pinxian (31st), 21st AG Liao Lei (7th, 48th), 22nd AG Deng Xihou (41st, 45th), 24th AG Gu Zhutong concurrently (57th, 3rd Armies), 27th AG Yang Sen, with the 59th Army Zhang Zizhong and marines [[bk:hsu-chang:218]][[bk:hsu-chang:219]][[bk:he-8years:p0056]][[bk:he-8years:p0057]]. At the end of Jan the 3rd AG held southwest Shandong, the 11th AG with the 51st Army the Jianghuai area, the 24th AG northern Jiangsu, the 27th AG the Anqing river line and the 22nd AG was reserve [[bk:guo-zhengmian:p0619]].",
+     "src": [
+      "zh:抗日战争第五战区",
+      "ja:徐州会戦",
+      "ja:台児荘の戦い",
+      "bk:peattie-battle:186",
+      "bk:peattie-battle:9",
+      "bk:hsu-chang:218",
+      "bk:hsu-chang:219",
+      "bk:he-8years:p0056",
+      "bk:he-8years:p0057",
+      "bk:guo-zhengmian:p0619"
+     ],
+     "ev": "xuzhou",
+     "vs": [
+      "d10",
+      "d5"
+     ]
+    },
+    {
+     "from": "1938-05-17",
+     "to": "1938-10-27",
+     "place": "Dabie Mountains / Hubei-Anhui-Henan",
+     "ll": [
+      115.3,
+      31.4
+     ],
+     "q": "approx",
+     "r": 120,
+     "cmd": "Li Zongren 李宗仁 (hospitalised from June; Bai Chongxi 白崇禧 took over the zone's duties per Peattie)",
+     "provs": [
+      "Anhui",
+      "Hubei",
+      "Henan",
+      "Jiangsu"
+     ],
+     "note": "After Xuzhou it covered the north bank of the Yangtze and the Dabie Mountains in the Wuhan campaign (Sun Lianzhong, Li Pinxian field commands). Peattie: after Xuzhou Li's divisions regrouped in the Dabie Mountains; Li fell ill in June and Bai Chongxi took over the Fifth War Zone duties and its roughly 400,000 troops [[bk:peattie-battle:196]]; Fifth War Zone troops under Bai defended north of the Yangtze in the Wuhan campaign [[bk:peattie-battle:197]]. Van de Ven still has the zone under Li Zongren at Wuhan [[bk:vandeven-war:104]]. Both kept. In July 1938 the 5th War Area was extended to northern Henan, southern, central and northern Anhui and northern Jiangsu with 23 armies built round the 3rd and 4th Army Corps, under Li Zongren, while Wuhan's defence passed to the 9th War Area [[bk:hsu-chang:241]][[bk:hsu-chang:242]]. So Hsu, like van de Ven, has Li Zongren still commanding; Peattie's Bai Chongxi reading stays alongside. In late Oct 1938 the HQ was ordered to move to Suixian [[bk:guo-zhengmian:p0799]].",
+     "src": [
+      "ja:武漢作戦",
+      "zh:抗日战争第五战区",
+      "bk:peattie-battle:196",
+      "bk:peattie-battle:197",
+      "bk:vandeven-war:104",
+      "bk:hsu-chang:241",
+      "bk:hsu-chang:242",
+      "bk:guo-zhengmian:p0799"
+     ],
+     "ev": "wuhan"
+    },
+    {
+     "from": "1939-01",
+     "to": "1940-05-07",
+     "place": "Suixian-Zaoyang, Hubei",
+     "ll": [
+      112.8,
+      32.0
+     ],
+     "q": "approx",
+     "r": 60,
+     "cmd": "Li Zongren 李宗仁 (deputy Li Pinxian, from 1944 Sun Zhen 孫震)",
+     "provs": [
+      "Anhui",
+      "Hubei",
+      "Henan"
+     ],
+     "note": "HQ at Suixian in Oct 1938 [[bk:guo-zhengmian:p0799]] and at Zaoyang when the Japanese attacked in May 1940 [[bk:guo-zhengmian:p0879]]; between them not stated. Order of battle, Nov 1938-Jan 1939 (26 infantry divisions): Honan-Hubei-Anhui border guerrilla command Liao Lei (7th, 48th Armies), 33rd AG Zhang Zizhong (55th, 59th, 77th), 11th AG Li Pinxian (84th, 39th), 22nd AG Sun Zhen (41st, 45th), 29th AG Wang Zanxu (44th) [[bk:hsu-chang:291]][[bk:he-8years:p0090]][[bk:he-8years:p0091]]. Jan 1940: Li Zongren with deputies Li Pinxian and Sun Lianzhong; the 2nd AG Sun Lianzhong and 33rd AG Feng Zhian (the 55th, 59th, 68th, 77th and 30th Armies are split between them in a garbled chart), and the 31st AG Tang Enbo (92nd, 85th and 13th Armies among others) [[bk:hsu-chang:345]]. Apr 1940: 33rd AG on the Han River, 22nd AG (45th Army), 11th AG (84th), 2nd AG (30th, 68th), 41st Army reserve, 29th AG and Tang Enbo's mobile 31st AG [[bk:hsu-chang:336]].",
+     "src": [
+      "zh:抗日战争第五战区",
+      "en:Battle of South Henan",
+      "bk:peattie-battle:36",
+      "bk:peattie-battle:41",
+      "bk:vandeven-war:127",
+      "bk:zh-atlas:100",
+      "bk:zh-atlas:127",
+      "bk:guo-zhengmian:p0799",
+      "bk:guo-zhengmian:p0879",
+      "bk:hsu-chang:291",
+      "bk:he-8years:p0090",
+      "bk:he-8years:p0091",
+      "bk:hsu-chang:345",
+      "bk:hsu-chang:336"
+     ],
+     "ev": "suizao"
+    },
+    {
+     "from": "1940-05-08",
+     "to": "1944-12",
+     "place": "Laohekou, Hubei",
+     "ll": [
+      111.7,
+      32.4
+     ],
+     "q": "approx",
+     "r": 40,
+     "cmd": "Li Zongren 李宗仁 (deputy Li Pinxian, from 1944 Sun Zhen 孫震)",
+     "provs": [
+      "Anhui",
+      "Hubei",
+      "Henan"
+     ],
+     "note": "After the Japanese took Zaoyang on 8 May 1940 the war-area HQ moved from Zaoyang to Laohekou [[bk:guo-zhengmian:p0879]]. Later years are not stated in the books used, so Laohekou is the best estimate for 1940-44. Order of battle, winter 1944: 2nd AG Liu Ruming (55th, 68th Armies), 22nd AG Sun Zhen (45th, 47th), and directly the 41st Army and a provisional division [[bk:he-8years:p0176]][[bk:he-8years:p0177]][[bk:he-8years:p0178]][[bk:hsu-chang:442]]. Earlier reading kept: 'Laohekou assumed, HQ city not stated'. Western Anhui, northern Hubei and southern Henan. HQ city not stated in the cached sources (Laohekou in the Xiangyang area assumed). Fought Suixian-Zaoyang and Zaoyang-Yichang. Books: in May 1939 the zone moved into the mountains of north Hubei to threaten the Peking-Hankow railway [[bk:peattie-battle:36]]; Jan-Feb 1941 it withdrew then counterattacked in the south Henan operation [[bk:peattie-battle:41]]. Van de Ven places the zone in north Hubei, west Anhui and south Henan after the Nanyue conference [[bk:vandeven-war:127]]. Still no book names the HQ city. The early-1939 atlas map labels the 5th War Area over northern Hubei, southern Henan and western Anhui [[bk:zh-atlas:100]]. The atlas text counts 86 infantry divisions, one cavalry division and one cavalry brigade in the 9th (south of the Yangtze) and 5th (north) War Areas together after the fall of Wuhan [[bk:zh-atlas:127]].",
+     "src": [
+      "zh:抗日战争第五战区",
+      "en:Battle of South Henan",
+      "bk:peattie-battle:36",
+      "bk:peattie-battle:41",
+      "bk:vandeven-war:127",
+      "bk:zh-atlas:100",
+      "bk:zh-atlas:127",
+      "bk:guo-zhengmian:p0879",
+      "bk:he-8years:p0176",
+      "bk:he-8years:p0177",
+      "bk:he-8years:p0178",
+      "bk:hsu-chang:442"
+     ]
+    },
+    {
+     "from": "1945-01",
+     "to": "1945-12-20",
+     "place": "Northern Hubei / southern Henan",
+     "ll": [
+      112.0,
+      32.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "cmd": "Liu Zhi 劉峙 (deputies Guo Jiqiao 郭寄嶠, Sun Zhen 孫震)",
+     "provs": [
+      "Hubei",
+      "Henan",
+      "Anhui"
+     ],
+     "note": "Li Zongren left in early 1945 to head the Hanzhong office; Liu Zhi took over. Fought the Japanese 34th Army (39th Division) in the Laohekou campaign. Surrender area west Anhui, north Hubei, south Henan; Japanese 12th Army detachment surrendered at Luohe 20 Sep. Reorganised as Zhengzhou Pacification Office 21 Dec 1945. On 13 Sep 1945 the atlas names Liu Zhi as commander (Nanyang-Xinyang area) [[bk:zh-atlas:254]]; atlas map of the West Henan-North Hubei battle (late Mar-late May 1945) labels the 5th War Area over northern Hubei and southern Henan with the 33rd, 22nd and 2nd Army Groups in its zone [[bk:zh-atlas:252]]. Surrender: Liu Zhi accepted the Japanese 115th Division and others at Yancheng [[bk:hsu-chang:567]]. Mar 1945: the West Henan-North Hubei chart shows the 5th War Area's 59th and 77th Armies (33rd AG), 55th and 68th Armies (2nd AG) and others [[bk:hsu-chang:453]].",
+     "src": [
+      "zh:抗日战争第五战区",
+      "ja:第39師団 (日本軍)",
+      "bk:zh-atlas:254",
+      "bk:zh-atlas:252",
+      "bk:hsu-chang:567",
+      "bk:hsu-chang:453"
+     ],
+     "ev": "laohekou",
+     "vs": [
+      "d39",
+      "a34"
+     ]
+    }
+   ],
+   "note": "Li Zongren's war area, at Xuzhou in 1938, then north Hubei. Commanders: Li Zongren (Oct 1937-early 1945; Peattie has Bai Chongxi acting from June 1938), Liu Zhi (1945) [[bk:guo-zhengmian:p0616]][[bk:hsu-chang:242]][[bk:he-8years:p0090]]. HQ: Xuzhou (Oct 1937-May 1938), Suixian (Oct 1938), Zaoyang to Laohekou (May 1940) [[bk:guo-zhengmian:p0799]][[bk:guo-zhengmian:p0879]].",
+   "src": [
+    "zh:抗日战争第五战区",
+    "bk:guo-zhengmian:p0616",
+    "bk:hsu-chang:242",
+    "bk:he-8years:p0090",
+    "bk:guo-zhengmian:p0799",
+    "bk:guo-zhengmian:p0879"
+   ]
+  },
+  {
+   "id": "c-wa6",
+   "name": "6th War Area",
+   "zh": "第六戰區",
+   "side": "nra",
+   "level": "warea",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-09-12",
+     "to": "1937-10-20",
+     "place": "Sangyuan, north of Dezhou (Tianjin-Pukou railway, north section)",
+     "ll": [
+      116.4,
+      37.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Feng Yuxiang 馮玉祥 (deputy Lu Zhonglin 鹿鍾麟)",
+     "provs": [
+      "Shandong",
+      "Hebei"
+     ],
+     "note": "Feng Yuxiang was moved from the 3rd War Area to command the new 6th War Area on 12 Sep 1937 (Chiang took the 3rd) [[bk:guo-zhengmian:p0569]]; the northern Tianjin-Pukou sector was designated the 6th War Area in late Sept [[bk:hsu-chang:189]]. HQ at Sangyuan north of Dezhou; it commanded the 1st and 3rd Army Groups (Song Zheyuan, Han Fuqu) [[bk:guo-zhengmian:p0370]]. Feng did take up the command, but the Northwest Army generals Song and Han largely ignored his orders [[bk:guo-zhengmian:p0374]]; on 29 Sep Lu Zhonglin directed the Nanpi counter-attack [[bk:hsu-chang:194]]. The area was wound up in mid-October: the 1st AG, 67th Army and 3rd Cavalry Division went to the 1st War Area and the Tianjin-Pukou line under Han Fuqu to the 5th [[bk:hsu-chang:186]][[bk:hsu-chang:195]]; Guo dates the final order to 20 Oct [[bk:guo-zhengmian:p0459]] and a note on a chart to the second half of September [[bk:guo-zhengmian:p0376]]. Earlier reading kept (zh): Feng 'appointed, never took up', on paper only, abolished Feb 1938. Hsu's depot account likewise has the 6th War Area merged into the 1st [[bk:hsu-chang:276]].",
+     "src": [
+      "zh:抗日战争第六战区",
+      "bk:guo-zhengmian:p0569",
+      "bk:hsu-chang:189",
+      "bk:guo-zhengmian:p0370",
+      "bk:guo-zhengmian:p0374",
+      "bk:hsu-chang:194",
+      "bk:hsu-chang:186",
+      "bk:hsu-chang:195",
+      "bk:guo-zhengmian:p0459",
+      "bk:guo-zhengmian:p0376",
+      "bk:hsu-chang:276"
+     ]
+    },
+    {
+     "from": "1939-01",
+     "to": "1939-09",
+     "place": "Western Hunan / Guizhou border (label position on the atlas map)",
+     "ll": [
+      109.5,
+      28.0
+     ],
+     "q": "disputed",
+     "r": 200,
+     "note": "Contradictory evidence. The zh page has the 6th War Area abolished in Feb 1938 and re-established only in Oct 1939 (next row), but the atlas map of the situation at the start of 1939 already prints '6' as a Nationalist war area over western Hunan and Guizhou, next to the 5th and 9th [[bk:zh-atlas:100]]. Peattie (cited on the next row) does not date the re-establishment. Not reconciled, so drawn fuzzy. Best call: the 6th War Area did not exist in this window. Neither book's reorganised order of battle of Nov 1938-Jan 1939 lists a 6th (eight war areas, 1-5 and 8-10, plus the two guerrilla zones) [[bk:hsu-chang:288]][[bk:hsu-chang:293]][[bk:he-8years:p0084]][[bk:he-8years:p0096]][[bk:guo-zhengmian:p0842]][[bk:guo-zhengmian:p0843]]; Guo says it was re-created only in Oct 1939 [[bk:guo-zhengmian:p0944]]. The atlas label is probably a late-1939 map element. Kept as disputed.",
+     "src": [
+      "bk:zh-atlas:100",
+      "zh:抗日战争第六战区",
+      "bk:hsu-chang:288",
+      "bk:hsu-chang:293",
+      "bk:he-8years:p0084",
+      "bk:he-8years:p0096",
+      "bk:guo-zhengmian:p0842",
+      "bk:guo-zhengmian:p0843",
+      "bk:guo-zhengmian:p0944"
+     ]
+    },
+    {
+     "from": "1939-10",
+     "to": "1940-04-30",
+     "place": "Western Hunan / western Hubei",
+     "ll": [
+      111.0,
+      30.0
+     ],
+     "q": "approx",
+     "r": 150,
+     "cmd": "Chen Cheng 陳誠; Shang Zhen 商震 acting after the first Changsha battle",
+     "provs": [
+      "Hubei",
+      "Hunan"
+     ],
+     "note": "Re-established Oct 1939 to defend western Hunan; merged into the 9th War Area in April 1940. HQ not given. Books do not date this re-establishment; Peattie records the Sixth War Zone in the Yichang area in June 1940, with Chen Cheng urging a defence of Yichang to the last man [[bk:peattie-battle:203]]. Guo: set up in Oct 1939 after the first Changsha battle and abolished in Apr 1940, Chen Cheng commanding [[bk:guo-zhengmian:p0944]]. Hsu shows the 6th War Area acting in the Dec 1939 winter offensive (116th Division at Linyue) [[bk:hsu-chang:333]].",
+     "src": [
+      "zh:抗日战争第六战区",
+      "bk:peattie-battle:203",
+      "bk:guo-zhengmian:p0944",
+      "bk:hsu-chang:333"
+     ]
+    },
+    {
+     "from": "1940-06",
+     "to": "1943-01",
+     "place": "Enshi, Hubei (west)",
+     "ll": [
+      109.5,
+      30.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "cmd": "Chen Cheng 陳誠",
+     "provs": [
+      "Hubei",
+      "Hunan",
+      "Sichuan",
+      "Guizhou"
+     ],
+     "note": "Third establishment after Yichang fell in June 1940: east/central/south Hubei, north and west Hunan, east Sichuan and east Guizhou. Enshi is only attested as the pre-Sept 1945 HQ; earlier use assumed. In Oct 1941 about 15 divisions of the 6th War Area under Chen Cheng attacked Yichang. Peattie: in Oct 1941 fifteen divisions of the Sixth War Zone advanced to retake Yichang [[bk:peattie-battle:227]]. Start moved from 1 Jul to June 1940: the area was created when the Japanese took Yichang in June 1940, covering northwest Hubei, west Hunan and east Sichuan; boundary with the 5th along the Han River, with the 9th just south of Changde to the Dongting shore; troops: the Upper Yangtze River Defence Army, 20th and 26th AGs, 10 armies, 27 divisions [[bk:guo-zhengmian:p0989]]. In Oct 1940 it attacked Yichang with the 33rd AG on loan from the 5th [[bk:guo-zhengmian:p0990]][[bk:guo-zhengmian:p0991]].",
+     "src": [
+      "zh:抗日战争第六战区",
+      "ja:第一次長沙作戦",
+      "bk:peattie-battle:227",
+      "bk:guo-zhengmian:p0989",
+      "bk:guo-zhengmian:p0990",
+      "bk:guo-zhengmian:p0991"
+     ],
+     "vs": [
+      "a11"
+     ],
+     "ev": "changsha2"
+    },
+    {
+     "from": "1943-02",
+     "to": "1945-09-16",
+     "place": "Enshi, Hubei",
+     "ll": [
+      109.5,
+      30.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "cmd": "Sun Lianzhong 孫連仲 (acting for Chen Cheng 陳誠 in 1943; later Sun Weiru 孫蔚如, handover date not in the sources used)",
+     "provs": [
+      "Hubei"
+     ],
+     "note": "After Chen Cheng left for the Expeditionary Army (Feb 1943) the area was western Hubei; defended against the Japanese 11th Army in the Western Hubei and Changde battles. Peattie confirms Sun Lianzhong as commander of the Sixth War Zone in western Hubei in 1944 [[bk:peattie-battle:409]]; the May-June 1943 Japanese salient reached 100 miles into the Sixth War Zone [[bk:peattie-battle:44]]. In the 1944 Hunan battle only one Sixth War Zone division was sent at first [[bk:peattie-battle:409]]. Atlas text: in the Western Hubei battle (May-Jun 1943) the area held the Yangtze line from Shipai to Nanxian with 14 armies, supported by four Chinese air groups and the US 14th Air Force; the Japanese took Nanxian and Anxiang in May and Yuyangguan on 22 May, the Chinese counter-attacked on 30 May and retook Yidu, Zhijiang and Songzi from 8 June [[bk:zh-atlas:194]][[bk:zh-atlas:197]]. HQ at Enshi with Sun Lianzhong acting commander in the spring 1943 western Hubei battle [[bk:guo-zhengmian:p1139]]; Hsu's chart of late Apr 1943 still names Chen Cheng as commander with Sun Lianzhong acting, and Sun alone from the Oct 1943 Changde chart [[bk:hsu-chang:391]][[bk:hsu-chang:413]]; so the zh Feb 1943 switch is treated as Chen Cheng leaving in fact and Sun commanding. Order of battle, Apr 1943: Upper Yangtze River Defence Force Wu Qiwei (86th Army, Pa-Wan fortress), 18th and 32nd Armies, 10th AG Wang Jingjiu (87th, 94th), 26th AG Zhou Ai (75th, 66th), 29th AG Wang Zanxu (44th, 73rd), 33rd AG Feng Zhian (59th, 77th) [[bk:hsu-chang:391]]. Nov 1943 (Changde): 10th AG (79th, 66th), 29th AG, 26th AG (75th, 32nd), River Defence Force (18th, 86th) [[bk:hsu-chang:413]]. Winter 1944: River Defence Army Wu Qiwei (39th, 30th Armies, naval squadron), 10th AG Wang Jingjiu (66th, 92nd), 26th AG Song Kentang (32nd), 33rd AG Feng Zhian (59th, 77th), and directly the 9th Provisional and 86th Armies [[bk:he-8years:p0178]][[bk:he-8years:p0179]][[bk:he-8years:p0180]][[bk:hsu-chang:443]]. Hsu also lists Mianyang lake-delta guerrilla base with the 128th Division [[bk:hsu-chang:491]].",
+     "src": [
+      "zh:抗日战争第六战区",
+      "bk:peattie-battle:409",
+      "bk:peattie-battle:44",
+      "bk:zh-atlas:194",
+      "bk:zh-atlas:197",
+      "bk:guo-zhengmian:p1139",
+      "bk:hsu-chang:391",
+      "bk:hsu-chang:413",
+      "bk:he-8years:p0178",
+      "bk:he-8years:p0179",
+      "bk:he-8years:p0180",
+      "bk:hsu-chang:443",
+      "bk:hsu-chang:491"
+     ],
+     "ev": "whubei"
+    },
+    {
+     "from": "1945-09-17",
+     "to": "1946-01",
+     "place": "Wuhan",
+     "ll": [
+      114.3,
+      30.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Sun Weiru 孫蔚如",
+     "provs": [
+      "Hubei"
+     ],
+     "note": "HQ moved from Enshi to Wuhan 17 Sep 1945 and took the surrender there on 18 Sep; became the Wuhan Field HQ in 1946. The atlas map of 13 Sep 1945 names Sun Weiru as the 6th War Area commander, over western Hubei and Hunan with Wuhan and Changsha as Japanese assembly points [[bk:zh-atlas:254]]; this differs from Peattie's Sun Lianzhong as 6th commander in 1944 (previous row), who by 13 Sep 1945 appears as commander of an 11th War Area. Hsu names Sun Weiru as 6th War Area commander accepting the Japanese 6th Area Army at Hankou [[bk:hsu-chang:567]], consistent with the atlas.",
+     "src": [
+      "zh:抗日战争第六战区",
+      "bk:zh-atlas:254",
+      "bk:hsu-chang:567"
+     ]
+    }
+   ],
+   "note": "Defended the Yangtze gorges and western Hunan/Hubei. Three establishments: Sep-Oct 1937 (Feng Yuxiang, Tianjin-Pukou); Oct 1939-Apr 1940 (Chen Cheng); from June 1940 (Chen Cheng, then Sun Lianzhong, Sun Weiru) [[bk:guo-zhengmian:p0370]][[bk:guo-zhengmian:p0944]][[bk:guo-zhengmian:p0989]].",
+   "src": [
+    "zh:抗日战争第六战区",
+    "bk:guo-zhengmian:p0370",
+    "bk:guo-zhengmian:p0944",
+    "bk:guo-zhengmian:p0989"
+   ]
+  },
+  {
+   "id": "c-wa7",
+   "name": "7th War Area",
+   "zh": "第七戰區",
+   "side": "nra",
+   "level": "warea",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-11-19",
+     "to": "1938-01-16",
+     "place": "Southern Anhui (Guangde-Wuhu front; HQ at Wuhan)",
+     "ll": [
+      119.2,
+      30.9
+     ],
+     "q": "approx",
+     "r": 80,
+     "cmd": "Liu Xiang 劉湘 (deputy Chen Cheng 陳誠)",
+     "provs": [
+      "Jiangsu",
+      "Zhejiang",
+      "Anhui"
+     ],
+     "note": "First 7th War Area, carved from the 3rd after Shanghai to protect Nanjing; abolished early 1938. Southern Jiangsu, northern Zhejiang, eastern Anhui (part). Start moved to 19 Nov (announced 25 Nov) from 25 Oct (zh): Liu Xiang, formerly commander of the 2nd Reserve Army, was made commander with Chen Cheng his deputy and HQ at Wuhan; his 2nd Column (21st and 23rd Army Corps) went east to hold Guangde-Wuhu, Anji and Xiaofeng [[bk:guo-zhengmian:p0571]]. Hsu's depot account puts the activation on 22 Oct [[bk:hsu-chang:276]]; both readings kept. The 7th War Area is absent from the 17 Jan 1938 order of battle [[bk:hsu-chang:216]][[bk:he-8years:p0050]], so the row ends by 16 Jan. Hsu also has the 7th War Area integrated into the 3rd [[bk:hsu-chang:276]]. Dec 1937: it was told to keep strong forces at Anji and Xiaofeng to strike the flank [[bk:hsu-chang:213]].",
+     "src": [
+      "zh:抗日战争第七战区",
+      "bk:guo-zhengmian:p0571",
+      "bk:hsu-chang:276",
+      "bk:hsu-chang:216",
+      "bk:he-8years:p0050",
+      "bk:hsu-chang:213"
+     ],
+     "ev": "nanjing"
+    },
+    {
+     "from": "1940-08",
+     "to": "1945-09",
+     "place": "Shaoguan, Guangdong",
+     "ll": [
+      113.6,
+      24.7
+     ],
+     "q": "approx",
+     "r": 100,
+     "cmd": "Yu Hanmou 余漢謀",
+     "provs": [
+      "Guangdong",
+      "Fujian",
+      "Jiangxi"
+     ],
+     "note": "Re-formed July/August 1940 for Guangdong (Fujian-Guangdong-Jiangxi border guerrilla zones are listed; those parts only). HQ not stated for the 7th; Shaoguan was the earlier 4th War Area HQ. Surrender area Guangdong including Hong Kong; 23rd Army surrender at Shantou 28 Sep 1945. Peattie: in 1944 the Seventh War Zone was Yu Hanmou's, in Guangdong [[bk:peattie-battle:409]]. On 13 Sep 1945 the atlas names Yu Hanmou as commander of the 7th War Area (Shantou and the Guangdong coast) beside Zhang Fakui's 2nd Front Army to the west [[bk:zh-atlas:254]]. The books show the Guangdong 7th War Area at work in Sept 1941 (Provisional 2nd Army sent from the 7th War Area to Changsha) [[bk:guo-zhengmian:p0984]][[bk:guo-zhengmian:p0985]], supporting the zh start of Aug 1940 for this establishment. Hsu says instead that the 7th War Area was activated in the winter of 1944 with Yu Hanmou, while elsewhere describing a 7th War Area in Aug-Sep 1944 [[bk:hsu-chang:493]][[bk:hsu-chang:425]][[bk:hsu-chang:429]]; both readings kept, the earlier one preferred. Order of battle, winter 1944: 12th AG Yu Hanmou (63rd Army, 65th Army, 9th and 20th Separate Brigades), Guangdong-Fujian-Jiangxi border area command, Qiongya (Hainan) garrison [[bk:he-8years:p0181]][[bk:he-8years:p0182]][[bk:hsu-chang:443]][[bk:hsu-chang:444]]. Early Jan 1945: deputy Jiang Guangnai [[bk:hsu-chang:434]]. Yu Hanmou accepted the Japanese 104th Division at Shantou [[bk:hsu-chang:566]].",
+     "src": [
+      "zh:抗日战争第七战区",
+      "zh:抗日战争第四战区",
+      "bk:peattie-battle:409",
+      "bk:zh-atlas:254",
+      "bk:guo-zhengmian:p0984",
+      "bk:guo-zhengmian:p0985",
+      "bk:hsu-chang:493",
+      "bk:hsu-chang:425",
+      "bk:hsu-chang:429",
+      "bk:he-8years:p0181",
+      "bk:he-8years:p0182",
+      "bk:hsu-chang:443",
+      "bk:hsu-chang:444",
+      "bk:hsu-chang:434",
+      "bk:hsu-chang:566"
+     ]
+    }
+   ],
+   "note": "Two separate periods; the second covered Guangdong. Commanders: Liu Xiang (Nov 1937-Jan 1938), Yu Hanmou (from 1940) [[bk:guo-zhengmian:p0571]][[bk:hsu-chang:443]].",
+   "src": [
+    "zh:抗日战争第七战区",
+    "bk:guo-zhengmian:p0571",
+    "bk:hsu-chang:443"
+   ]
+  },
+  {
+   "id": "c-wa8",
+   "name": "8th War Area",
+   "zh": "第八戰區",
+   "side": "nra",
+   "level": "warea",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-11",
+     "to": "1940-05",
+     "place": "Lanzhou, Gansu",
+     "ll": [
+      103.8,
+      36.1
+     ],
+     "q": "approx",
+     "r": 80,
+     "cmd": "Chiang Kai-shek 蔣中正 (concurrent); deputy Zhu Shaoliang 朱紹良",
+     "provs": [
+      "Gansu",
+      "Ningxia",
+      "Qinghai"
+     ],
+     "note": "Western Inner Mongolia (Suiyuan), Ningxia, Gansu and Qinghai; 5 infantry divisions, 5 cavalry divisions. HQ city is not in the sources used (Lanzhou assumed); Zhu Shaoliang was the real commander. Van de Ven describes the Eighth War Zone as operating in the Mongolia border region with a complex ethnic make-up [[bk:vandeven-war:127]]. Atlas text: in the Winter Offensive of late 1939 the 8th War Area's 35th Army attacked Baotou and fell back on the Wuyuan area; the Japanese and Inner Mongolian forces entered Wuyuan in Feb 1940 and the 35th Army retook it from 20 March 1940 [[bk:zh-atlas:127]]. The early-1939 atlas map labels the 8th over Suiyuan, Ningxia, Gansu and Qinghai [[bk:zh-atlas:100]]. Created Nov 1937 (Gansu and Ningxia first called the 8th War Area then) [[bk:hsu-chang:276]]. Order of battle, Jan 1938: Chiang concurrent commander, Zhu Shaoliang deputy; 17th AG Ma Hongkui (81st Army, Ningxia garrison brigades), 80th Army, 82nd Army Ma Bufang, 5th Cavalry Army Ma Buqing, 191st Division and Ma Zhanshan's Advance Force [[bk:hsu-chang:219]][[bk:he-8years:p0057]][[bk:he-8years:p0058]]. Order of battle, Nov 1938-Jan 1939 (6 infantry divisions, 9 brigades, 4 cavalry divisions): 17th AG (81st Army), 7th AG Men Bingyue (6th Cavalry Army), 80th, 82nd, 5th Cavalry, 2nd Cavalry Army He Zhuguo, New 2nd Army Lu Dachang, 191st Division [[bk:hsu-chang:291]][[bk:hsu-chang:292]][[bk:he-8years:p0091]][[bk:he-8years:p0092]]. HQ city still not stated.",
+     "src": [
+      "zh:抗日战争第八战区",
+      "bk:vandeven-war:127",
+      "bk:zh-atlas:127",
+      "bk:zh-atlas:100",
+      "bk:hsu-chang:276",
+      "bk:hsu-chang:219",
+      "bk:he-8years:p0057",
+      "bk:he-8years:p0058",
+      "bk:hsu-chang:291",
+      "bk:hsu-chang:292",
+      "bk:he-8years:p0091",
+      "bk:he-8years:p0092"
+     ]
+    },
+    {
+     "from": "1940-06",
+     "to": "1945-09",
+     "place": "Gansu / Chongqing office",
+     "ll": [
+      103.8,
+      36.1
+     ],
+     "q": "approx",
+     "r": 250,
+     "cmd": "Zhu Shaoliang 朱紹良",
+     "provs": [
+      "Gansu",
+      "Ningxia",
+      "Qinghai"
+     ],
+     "note": "The zh page says the area was abolished in May 1940 but also lists it with Zhu Shaoliang as commander in 1942 and 1944 (armies 17th, 40th and others); it also says the office moved to Chongqing (Jiulongpo) after 1942. Both readings kept; it merged into the Northwest Field HQ after 1945. Books settle the abolition question in favour of continuity: after the Nanyue conference the Eighth War Zone is one of eight zones, operating in the region bordering Mongolia [[bk:vandeven-war:127]], and in June 1944 the Ministry of Military Operations ordered the Eighth War Zone to contain the Communists [[bk:peattie-battle:415]]; Chiang repeated this to its chief commanders. So the zh \"abolished May 1940\" is most likely a reorganisation, not an end. Marked approx rather than disputed; the HQ city and the commander after 1940 are still not given in the books. Evidence against the zh page's May 1940 abolition: the atlas map of 13 Sep 1945 still numbers an 8th War Area over Gansu, Ningxia and Qinghai (no commander named) [[bk:zh-atlas:254]]. Winter 1944: Zhu Shaoliang commander with Fu Zuoyi deputy commander commanding the Shanxi-Suiyuan group (22nd, 67th, 35th, 3rd Provisional, 4th Cavalry Armies, Northeast Advance Force, Shanxi-Chahar-Suiyuan Advance Force, Deng Baoshan's Shanxi-Shaanxi-Suiyuan border command); 17th AG Ma Hongkui (11th, 81st), 3rd AG Zhao Shoushan (91st), 29th AG Li Tiejun (42nd, New 2nd), 40th AG Ma Bufang (5th Cavalry, 82nd) [[bk:he-8years:p0182]][[bk:he-8years:p0183]][[bk:he-8years:p0184]][[bk:he-8years:p0185]][[bk:he-8years:p0186]][[bk:hsu-chang:444]][[bk:hsu-chang:445]][[bk:hsu-chang:446]]. By Sept 1945 Fu Zuoyi commanded a separate 12th War Area in Suiyuan [[bk:hsu-chang:568]].",
+     "src": [
+      "zh:抗日战争第八战区",
+      "bk:vandeven-war:127",
+      "bk:peattie-battle:415",
+      "bk:zh-atlas:254",
+      "bk:he-8years:p0182",
+      "bk:he-8years:p0183",
+      "bk:he-8years:p0184",
+      "bk:he-8years:p0185",
+      "bk:he-8years:p0186",
+      "bk:hsu-chang:444",
+      "bk:hsu-chang:445",
+      "bk:hsu-chang:446",
+      "bk:hsu-chang:568"
+     ]
+    }
+   ],
+   "note": "Northwest China war area.",
+   "src": [
+    "zh:抗日战争第八战区"
+   ]
+  },
+  {
+   "id": "c-wa9",
+   "name": "9th War Area",
+   "zh": "第九戰區",
+   "side": "nra",
+   "level": "warea",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-01",
+     "to": "1938-06-30",
+     "place": "Wuhan (tri-cities), Hubei: Wuhan Garrison General HQ",
+     "ll": [
+      114.3,
+      30.6
+     ],
+     "q": "approx",
+     "r": 40,
+     "cmd": "Chen Cheng 陳誠 (directly in command)",
+     "provs": [
+      "Hunan",
+      "Jiangxi",
+      "Hubei"
+     ],
+     "note": "Peattie: in early 1938 the central Yangtze command was reorganised by war zones; south of the Yangtze, directly under Chen Cheng, the Ninth War Zone covered Hunan, Jiangxi and Hubei with the tri-cities of Wuhan as command centre, 78 divisions (702,000 men) [[bk:peattie-battle:186]]. This replaces the earlier open question that placed its start in Oct 1938; the month in early 1938 is not given. Correction: before the 9th War Area existed, Chen Cheng commanded the Wuhan Garrison General Headquarters, formed in Feb 1938 [[bk:hsu-chang:276]] with 14 infantry divisions, 'the 9th War Area was not yet activated' [[bk:hsu-chang:220]][[bk:hsu-chang:239]][[bk:he-8years:p0058]][[bk:he-8years:p0059]]. Earlier reading kept: 'Peattie dates the 9th to early 1938 with Wuhan as command centre'. Xue Yue was appointed commander of the garrison's 1st Army Corps on 6 Jun 1938 [[bk:guo-zhengmian:p0724]].",
+     "src": [
+      "bk:peattie-battle:186",
+      "bk:hsu-chang:276",
+      "bk:hsu-chang:220",
+      "bk:hsu-chang:239",
+      "bk:he-8years:p0058",
+      "bk:he-8years:p0059",
+      "bk:guo-zhengmian:p0724"
+     ]
+    },
+    {
+     "from": "1938-07",
+     "to": "1938-10-27",
+     "place": "Wuhan area / Jiangxi-Hubei",
+     "ll": [
+      114.8,
+      30.0
+     ],
+     "q": "approx",
+     "r": 150,
+     "cmd": "Chen Cheng 陳誠 (Xue Yue 薛岳 commanded the 1st Group)",
+     "provs": [
+      "Hubei",
+      "Jiangxi",
+      "Anhui",
+      "Hunan"
+     ],
+     "note": "In the ja Wuhan page the 9th War Area under Chen Cheng holds the south bank of the Yangtze west of the Poyang Lake with the 1st and 2nd Army Groups (Xue Yue, Zhang Fakui); the same page also lists army groups the zh pages place elsewhere (e.g. Shang Zhen's 20th Army Group is under the 1st War Area on the Xuzhou page). Peattie: Ninth War Zone troops held the south bank of the Yangtze in the Wuhan campaign (Fifth War Zone north of it) [[bk:peattie-battle:197]]; van de Ven has the Ninth under Chen Cheng against the Japanese south of the Yangtze [[bk:vandeven-war:104]]. The 9th War Area was activated after the Xuzhou campaign, in June or early July 1938, with Chen Cheng commander over the 1st and 2nd Army Corps (27 armies in Jiangxi west of Poyang Lake, southern Hubei and Hunan); the north bank went to the 5th War Area [[bk:guo-zhengmian:p0724]][[bk:hsu-chang:241]][[bk:hsu-chang:242]]. Start moved to July from 12 Jun (earlier reading). Early July 1938 chart: Chen Cheng commanding, with Shang Zhen's 20th Army Group (32nd Army and others) among its forces [[bk:hsu-chang:237]].",
+     "src": [
+      "ja:武漢作戦",
+      "bk:peattie-battle:197",
+      "bk:vandeven-war:104",
+      "bk:guo-zhengmian:p0724",
+      "bk:hsu-chang:241",
+      "bk:hsu-chang:242",
+      "bk:hsu-chang:237"
+     ],
+     "ev": "wuhan"
+    },
+    {
+     "from": "1938-10-28",
+     "to": "1939-03-16",
+     "place": "Hunan and Jiangxi, between campaigns",
+     "ll": [
+      113.0,
+      28.2
+     ],
+     "q": "approx",
+     "r": 200,
+     "cmd": "Chen Cheng 陳誠 (Xue Yue 薛岳 commanded the 1st Group)",
+     "provs": [
+      "Hunan",
+      "Jiangxi"
+     ],
+     "note": "The War Area existed continuously from early 1938 [[bk:peattie-battle:186]]; this row only bridges the gap between its campaign rows. Its headquarters town for these months is not stated in the sources used, so it is drawn roughly at Changsha. The early-1939 atlas map labels the 9th War Area over northern Hunan and northern Jiangxi, with Changsha and Nanchang inside it and Yueyang/Wuhan on its northern edge [[bk:zh-atlas:100]]. Order of battle, Nov 1938-Jan 1939 (52 infantry divisions): 19th AG Luo Zhuoying (79th, 49th, 70th, 78th, 32nd Armies), 31st AG Tang Enbo (13th, 18th, 92nd, 37th, 52nd), 74th Army directly, Hunan-Hubei-Jiangxi border guerrilla command Fan Songfu (8th, 73rd), 1st AG Long Yun (58th, New 3rd, 60th), 27th AG Yang Sen (20th Army), 30th AG Wang Lingji (72nd), 20th AG Shang Zhen (54th, 53rd, 87th); Chen Cheng commander with Xue Yue acting [[bk:hsu-chang:292]][[bk:hsu-chang:293]][[bk:he-8years:p0092]][[bk:he-8years:p0093]][[bk:he-8years:p0094]].",
+     "src": [
+      "bk:peattie-battle:186",
+      "bk:zh-atlas:100",
+      "bk:hsu-chang:292",
+      "bk:hsu-chang:293",
+      "bk:he-8years:p0092",
+      "bk:he-8years:p0093",
+      "bk:he-8years:p0094"
+     ]
+    },
+    {
+     "from": "1939-03-17",
+     "to": "1939-05-09",
+     "place": "Xiu River front, north of Nanchang, Jiangxi",
+     "ll": [
+      115.7,
+      29.0
+     ],
+     "q": "approx",
+     "r": 80,
+     "cmd": "Xue Yue 薛岳 conducting operations (Chen Cheng 陳誠 nominal); Luo Zhuoying 羅卓英 in the field",
+     "provs": [
+      "Jiangxi",
+      "Hunan"
+     ],
+     "note": "Battle of Nanchang: Peattie names Xue Yue as commander of the campaign with Luo Zhuoying in the field and about 230,000 Chinese troops (incl. guerrillas) along the south bank of the Xiu River [[bk:peattie-battle:201]]; en: Chen Cheng stayed in the nominal post while Xue Yue ran operations. The HQ city is not given, so the front is shown instead.",
+     "src": [
+      "bk:peattie-battle:201",
+      "en:Battle of Nanchang"
+     ],
+     "vs": [
+      "a11"
+     ],
+     "ev": "nanchang"
+    },
+    {
+     "from": "1939-05-10",
+     "to": "1939-09-13",
+     "place": "Hunan and Jiangxi, between campaigns",
+     "ll": [
+      113.0,
+      28.2
+     ],
+     "q": "approx",
+     "r": 200,
+     "cmd": "Xue Yue 薛岳 conducting operations (Chen Cheng 陳誠 nominal); Luo Zhuoying 羅卓英 in the field",
+     "provs": [
+      "Hunan",
+      "Jiangxi"
+     ],
+     "note": "The War Area existed continuously from early 1938 [[bk:peattie-battle:186]]; this row only bridges the gap between its campaign rows. Its headquarters town for these months is not stated in the sources used, so it is drawn roughly at Changsha.",
+     "src": [
+      "bk:peattie-battle:186"
+     ]
+    },
+    {
+     "from": "1939-09-14",
+     "to": "1939-10-14",
+     "place": "Changsha, Hunan",
+     "ll": [
+      113.0,
+      28.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Xue Yue 薛岳 (field command; Chen Cheng 陳誠 in nominal command until Oct 1939)",
+     "provs": [
+      "Hunan",
+      "Jiangxi",
+      "Hubei"
+     ],
+     "note": "First Battle of Changsha: Xue Yue commanded about 240,000 men in 5 army groups; HQ at Changsha. Hubei and Jiangxi only in part. Disputed in the books: Peattie's essay says the Ninth War Zone army (365,000 men) was under Chen Cheng [[bk:peattie-battle:202]], while its chronology and the en page credit the counteroffensive to Xue Yue [[bk:peattie-battle:12]]. Earlier reading kept: Xue Yue as commander, HQ Changsha. Van de Ven notes that in Dec 1939 nineteen Ninth War Zone divisions were sent south to Guangxi [[bk:vandeven-war:128]]. Contradictory dating: the atlas gives the First Changsha battle as 14 Sep-6 Oct 1939 [[bk:zh-atlas:129]], about a week shorter than the end date of this row (14 Oct); the atlas text says Japanese casualties exceeded 20,000 [[bk:zh-atlas:127]]. The row keeps the earlier end date. Chen Cheng left in Oct 1939 to head the re-created 6th War Area (see 6th). By the first Changsha battle (Aug 1939) the area had 7 army groups, 20 armies, 47 divisions: 20th, 15th, 27th, 30th, 1st and 19th AGs and the border command, HQ at Changsha, Chen Cheng commander and Xue Yue acting [[bk:guo-zhengmian:p0889]]; Hsu's chart gives the 19th (Luo Zhuoying), 30th (Wang Lingji), 27th (Yang Sen), 15th (acting Guan Linzheng) and 20th (Shang Zhen) AGs [[bk:hsu-chang:304]].",
+     "src": [
+      "en:Battle of Changsha (1939)",
+      "ja:第一次長沙作戦",
+      "bk:peattie-battle:202",
+      "bk:peattie-battle:12",
+      "bk:vandeven-war:128",
+      "bk:zh-atlas:129",
+      "bk:zh-atlas:127",
+      "bk:guo-zhengmian:p0889",
+      "bk:hsu-chang:304"
+     ],
+     "ev": "changsha1",
+     "vs": [
+      "a11"
+     ]
+    },
+    {
+     "from": "1939-10-15",
+     "to": "1941-09-05",
+     "place": "Hunan and Jiangxi, between campaigns",
+     "ll": [
+      113.0,
+      28.2
+     ],
+     "q": "approx",
+     "r": 200,
+     "cmd": "Xue Yue 薛岳 (field command; Chen Cheng 陳誠 in nominal command until Oct 1939)",
+     "provs": [
+      "Hunan",
+      "Jiangxi"
+     ],
+     "note": "The War Area existed continuously from early 1938 [[bk:peattie-battle:186]]; this row only bridges the gap between its campaign rows. Its headquarters town for these months is not stated in the sources used, so it is drawn roughly at Changsha. Mar 1941 (Shangkao): Luo Zhuoying, deputy commander of the 9th War Area and 19th AG commander, with the 49th, 70th, 74th, 78th and 72nd Armies [[bk:hsu-chang:350]][[bk:hsu-chang:351]].",
+     "src": [
+      "bk:peattie-battle:186",
+      "bk:hsu-chang:350",
+      "bk:hsu-chang:351"
+     ]
+    },
+    {
+     "from": "1941-09-06",
+     "to": "1942-01-15",
+     "place": "Changsha, Hunan",
+     "ll": [
+      113.0,
+      28.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Xue Yue 薛岳",
+     "provs": [
+      "Hunan",
+      "Jiangxi",
+      "Hubei"
+     ],
+     "note": "HQ at Changsha (moved to Xiangtan as the Japanese 11th Army entered the city in Sept 1941); 378,000 troops in 13 armies. Second and Third Changsha. Peattie: the Third Changsha battle (Dec 1941-Jan 1942) faced twenty-two divisions with 190,000 men of the Ninth War Area, as against the larger Sept 1941 force [[bk:peattie-battle:426]]; the Japanese aim in Sept 1941 was to destroy the Ninth War Zone's armies [[bk:peattie-battle:226]]. Atlas dates: Second Changsha 7 Sep-9 Oct 1941 [[bk:zh-atlas:134]]; Third Changsha 24 Dec 1941-15 Jan 1942, with one army (the 10th) holding Changsha and nine armies on the outskirts [[bk:zh-atlas:194]][[bk:zh-atlas:195]]. The atlas text says Chinese casualties and missing in the Second Changsha exceeded 70,000 [[bk:zh-atlas:128]]. HQ at Changsha is named for Sept 1941 [[bk:guo-zhengmian:p0980]]. Aug 1941 chart [[bk:hsu-chang:358]][[bk:hsu-chang:359]]; Dec 1941: 19th AG, 30th AG, 27th AG (20th Army) and others [[bk:hsu-chang:365]].",
+     "src": [
+      "ja:第一次長沙作戦",
+      "ja:第二次長沙作戦",
+      "en:Battle of Changsha (1941)",
+      "en:Battle of Changsha (1941–1942)",
+      "bk:peattie-battle:426",
+      "bk:peattie-battle:226",
+      "bk:zh-atlas:134",
+      "bk:zh-atlas:194",
+      "bk:zh-atlas:195",
+      "bk:zh-atlas:128",
+      "bk:guo-zhengmian:p0980",
+      "bk:hsu-chang:358",
+      "bk:hsu-chang:359",
+      "bk:hsu-chang:365"
+     ],
+     "ev": "changsha2",
+     "vs": [
+      "a11"
+     ]
+    },
+    {
+     "from": "1942-01-16",
+     "to": "1944-05-26",
+     "place": "Hunan and Jiangxi, between campaigns",
+     "ll": [
+      113.0,
+      28.2
+     ],
+     "q": "approx",
+     "r": 200,
+     "cmd": "Xue Yue 薛岳",
+     "provs": [
+      "Hunan",
+      "Jiangxi"
+     ],
+     "note": "The War Area existed continuously from early 1938 [[bk:peattie-battle:186]]; this row only bridges the gap between its campaign rows. Its headquarters town for these months is not stated in the sources used, so it is drawn roughly at Changsha.",
+     "src": [
+      "bk:peattie-battle:186"
+     ]
+    },
+    {
+     "from": "1944-05-27",
+     "to": "1944-08-08",
+     "place": "Hunan, Changsha-Hengyang",
+     "ll": [
+      112.6,
+      27.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Xue Yue 薛岳",
+     "provs": [
+      "Hunan",
+      "Jiangxi",
+      "Hubei"
+     ],
+     "note": "Ichi-Go: Xue Yue's 29 divisions (about 400,000) faced the Japanese 11th Army in Hunan; Fang Xianjue's 10th Army defended Hengyang. Books: Changsha and Hengyang lay in Xue Yue's Ninth War Zone [[bk:peattie-battle:409]]; Changsha fell on 18 June [[bk:peattie-battle:410]]; Xue Yue refused to move the main forces west of the Xiang River [[bk:peattie-battle:414]]. Units from the Third and Sixth War Zones fought under the Ninth's command at the same time [[bk:peattie-battle:414]]. The atlas dates the Changsha-Hengyang battle 27 May-8 Aug 1944 [[bk:zh-atlas:239]], the same span as this row.",
+     "src": [
+      "ja:大陸打通作戦",
+      "en:Battle of Hengyang",
+      "bk:peattie-battle:409",
+      "bk:peattie-battle:410",
+      "bk:peattie-battle:414",
+      "bk:zh-atlas:239"
+     ],
+     "ev": "ichigo2",
+     "vs": [
+      "a11"
+     ]
+    },
+    {
+     "from": "1944-08-09",
+     "to": "1945-09-02",
+     "place": "Hunan and Jiangxi",
+     "ll": [
+      113.0,
+      28.2
+     ],
+     "q": "approx",
+     "r": 200,
+     "cmd": "Xue Yue 薛岳",
+     "provs": [
+      "Hunan",
+      "Jiangxi"
+     ],
+     "note": "The War Area remained in being until the surrender [[bk:peattie-battle:186]]; its headquarters after the fall of Hengyang is not stated in the sources used. On 13 Sep 1945 the atlas still names Xue Yue as commander of a 9th War Area over Hunan-Jiangxi, with Changsha, Hengyang and Nanchang as Japanese assembly points [[bk:zh-atlas:254]]. Order of battle, winter 1944: 1st AG deputy commander Sun Du (58th, New 3rd Armies), 30th AG Wang Lingji (72nd Army), and directly the 4th, 99th, 44th and 2nd Provisional Armies; Xue Yue commander [[bk:he-8years:p0187]][[bk:he-8years:p0188]][[bk:hsu-chang:446]]. Early Jan 1945: deputy commander Wang Lingji; 27th AG Yang Sen, 58th, 99th, 44th Armies [[bk:hsu-chang:434]]. Xue Yue accepted the Japanese 11th Army surrender at Nanchang [[bk:hsu-chang:566]].",
+     "src": [
+      "bk:peattie-battle:186",
+      "bk:zh-atlas:254",
+      "bk:he-8years:p0187",
+      "bk:he-8years:p0188",
+      "bk:hsu-chang:446",
+      "bk:hsu-chang:434",
+      "bk:hsu-chang:566"
+     ]
+    }
+   ],
+   "note": "Hunan-Jiangxi war area, centre of the Changsha battles. Peattie dates its formation to early 1938, under Chen Cheng with Wuhan as command centre [[bk:peattie-battle:186]]; Xue Yue was commander in chief in 1940s battles [[bk:peattie-battle:409]]. No cached zh page exists, so province extent and later HQ moves are approximate. Commanders: Chen Cheng (Wuhan Garrison from early 1938, 9th War Area from mid-1938 to Oct 1939), Xue Yue (acting from Jun 1938 on, formally after Oct 1939) [[bk:guo-zhengmian:p0724]][[bk:guo-zhengmian:p0889]][[bk:he-8years:p0092]].",
+   "src": [
+    "ja:武漢作戦",
+    "ja:第一次長沙作戦",
+    "ja:第二次長沙作戦",
+    "ja:大陸打通作戦",
+    "en:Battle of Hengyang",
+    "bk:peattie-battle:186",
+    "bk:peattie-battle:409",
+    "bk:guo-zhengmian:p0724",
+    "bk:guo-zhengmian:p0889",
+    "bk:he-8years:p0092"
+   ]
+  },
+  {
+   "id": "c-wa10",
+   "name": "10th War Area",
+   "zh": "第十戰區",
+   "side": "nra",
+   "level": "warea",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-12",
+     "to": "1941-06",
+     "place": "Xi'an, Shaanxi",
+     "ll": [
+      108.9,
+      34.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Jiang Dingwen 蔣鼎文 (deputy He Zhuguo 何柱國)",
+     "provs": [
+      "Shaanxi"
+     ],
+     "note": "Created in Dec 1938 when the Xi'an field office was replaced by the Tianshui one; HQ set up at Xi'an in Feb 1939; operational area mainly Shaanxi; blockaded the Shaan-Gan-Ning Border Region. Dissolved June 1941. Van de Ven: the Tenth War Zone in Shaanxi protected the cotton and wheat region, defended Tongguan Pass and watched the Yan'an base [[bk:vandeven-war:127]]; Chiang flew to Xi'an on 20 Dec 1938 to bolster morale in this zone [[bk:vandeven-war:117]]. Peattie also lists the Tenth among the zones that mobilised in 1940 [[bk:peattie-battle:330]]. The early-1939 atlas map labels the 10th War Area over Shaanxi, with Xi'an inside it [[bk:zh-atlas:100]], agreeing with this row. Precursor: the Xi'an Field HQ under Jiang Dingwen, Jan 1938 [[bk:hsu-chang:220]][[bk:he-8years:p0059]][[bk:he-8years:p0060]]. Order of battle, Nov 1938-Jan 1939 (9 infantry divisions): 34th AG Jiang Dingwen concurrently (27th Army Fan Hanjie, 90th Army Li Wen), 16th Army Dong Zhao directly [[bk:hsu-chang:293]][[bk:he-8years:p0094]][[bk:he-8years:p0095]][[bk:guo-zhengmian:p0842]].",
+     "src": [
+      "zh:抗日戰爭第十戰區",
+      "bk:vandeven-war:127",
+      "bk:vandeven-war:117",
+      "bk:peattie-battle:330",
+      "bk:zh-atlas:100",
+      "bk:hsu-chang:220",
+      "bk:he-8years:p0059",
+      "bk:he-8years:p0060",
+      "bk:hsu-chang:293",
+      "bk:he-8years:p0094",
+      "bk:he-8years:p0095",
+      "bk:guo-zhengmian:p0842"
+     ]
+    },
+    {
+     "from": "1944-12",
+     "to": "1945-12",
+     "place": "Lixian (Liquan), Anhui",
+     "ll": [
+      116.3,
+      31.7
+     ],
+     "q": "approx",
+     "r": 100,
+     "cmd": "Li Pinxian 李品仙 (deputies He Zhuguo, Mou Zhongheng 牟中珩)",
+     "provs": [
+      "Anhui",
+      "Jiangsu",
+      "Shandong",
+      "Henan",
+      "Hubei"
+     ],
+     "note": "Re-established in Jan 1945 at wartime Anhui capital Lixian (Liuan, Dabie Mts) to hold east of the Ping-Han railway, south of the Yellow River and north of the Yangtze: all of Shandong and north Jiangsu (the zh page's extent). Took the Japanese 6th Army surrender at Bengbu on 24 Sep 1945. The atlas map of 13 Sep 1945 names Li Pinxian as 10th War Area commander and draws the area over northern Jiangsu and Anhui around Xuzhou and Bengbu, rather than at Lixian [[bk:zh-atlas:254]]; the zh extent given above fits that. The atlas also marks a 10th War Area on the east side of the Henan map of spring 1945 [[bk:zh-atlas:252]]. Start moved to Dec 1944 from Jan 1945 (zh): both books list it in the winter 1944 order of battle and Hsu says it was activated that winter to step up guerrilla work in the Dabie Mountains under Li Pinxian [[bk:hsu-chang:491]][[bk:he-8years:p0189]]. Order of battle: 21st AG Li Pinxian (7th Xu Qiming, 48th, 84th Armies), 15th AG He Zhuguo (2nd Cavalry Army, 51st Army), 19th AG Chen Daqing (1st Provisional, 12th Armies), Shandong Advance Force Li Yannian [[bk:he-8years:p0189]][[bk:he-8years:p0190]][[bk:he-8years:p0191]][[bk:hsu-chang:446]][[bk:hsu-chang:447]]. Li Pinxian accepted the Japanese 65th Division at Xuzhou [[bk:hsu-chang:567]]; the zh page has the 6th Army surrender at Bengbu on 24 Sep, and Hsu lists Bengbu and Anqing as assembly points. Both kept.",
+     "src": [
+      "zh:抗日戰爭第十戰區",
+      "bk:zh-atlas:254",
+      "bk:zh-atlas:252",
+      "bk:hsu-chang:491",
+      "bk:he-8years:p0189",
+      "bk:he-8years:p0190",
+      "bk:he-8years:p0191",
+      "bk:hsu-chang:446",
+      "bk:hsu-chang:447",
+      "bk:hsu-chang:567"
+     ],
+     "vs": [
+      "a6"
+     ]
+    }
+   ],
+   "note": "Two unrelated establishments.",
+   "src": [
+    "zh:抗日戰爭第十戰區"
+   ]
+  },
+  {
+   "id": "c-wahc",
+   "name": "Hebei-Chahar War Zone (guerrilla zone)",
+   "zh": "冀察戰區",
+   "side": "nra",
+   "level": "warea",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-12",
+     "to": "1940-05",
+     "place": "Northern Henan (Linxian-Xinxiang-Mengxian), with units in southern Hebei",
+     "ll": [
+      113.5,
+      35.4
+     ],
+     "q": "approx",
+     "r": 100,
+     "cmd": "Lu Zhonglin 鹿鍾麟 (commander-in-chief); Shi Yousan 石友三 (69th Army)",
+     "provs": [
+      "Hebei",
+      "Henan"
+     ],
+     "note": "Commander named: Lu Zhonglin is commander-in-chief of the Hebei-Chahar War Area in the Nov 1938-Jan 1939 order of battle (5 infantry divisions, 1 cavalry division): 99th Army Zhu Huaibing (Guo calls this army the 97th), 69th Army Shi Yousan, New 5th Army Sun Dianying and the Hebei militia Zhang Yinwu [[bk:hsu-chang:293]][[bk:he-8years:p0096]][[bk:guo-zhengmian:p0843]]. Guo dates the order creating the area to Jan 1939; it covered Hebei, Chahar and the Shandong land north of the Yellow River [[bk:guo-zhengmian:p1379]]. The 97th (Zhu Huaibing) and 40th (Pang Bingxun) Armies and New 5th Army stood in northern Henan; only Shi Yousan's 69th Army was in southern Hebei near Weixian, with Gao Shuxun's New 6th Division at Yanshan-Leling [[bk:guo-zhengmian:p1380]]. By 1940 the zone's Hebei forces were mostly destroyed, and by about May 1940 Lu Zhonglin had been dismissed and Wei Lihuang, 1st War Area, took the post concurrently [[bk:guo-zhengmian:p1380]]. Earlier reading kept: Shi Yousan as vice commander, commander not named, dates inferred from Peattie [[bk:peattie-battle:314]]. Guerrilla zone in the Japanese rear in Hebei and Chahar. The Fifty-first, Sixty-ninth, New Eighth and Ninety-ninth Armies were sent into Shandong and Hebei [[bk:peattie-battle:314]]; Hebei guerrillas of the zone joined the Dec 1939 winter offensive [[bk:peattie-battle:315]]. In 1939 the Eighth Route Army crushed Nationalist guerrilla forces in Hebei including Shi Yousan's [[bk:peattie-battle:316]].",
+     "src": [
+      "bk:peattie-battle:314",
+      "bk:peattie-battle:315",
+      "bk:peattie-battle:316",
+      "bk:vandeven-war:127",
+      "bk:hsu-chang:293",
+      "bk:he-8years:p0096",
+      "bk:guo-zhengmian:p0843",
+      "bk:guo-zhengmian:p1379",
+      "bk:guo-zhengmian:p1380"
+     ],
+     "ev": "winter"
+    },
+    {
+     "from": "1940-06",
+     "to": "1943-04",
+     "place": "Southern Taihang mountains, Shanxi-Henan border",
+     "ll": [
+      113.3,
+      35.5
+     ],
+     "q": "approx",
+     "r": 80,
+     "cmd": "Wei Lihuang 衛立煌 (concurrent, 1st War Area)",
+     "provs": [
+      "Henan",
+      "Shanxi"
+     ],
+     "note": "Guo calls the war area 'in name only' after Lu Zhonglin's removal; the 40th and New 5th Armies fell back into the southern Taihang mountains and were merged as the 24th Army Group under Pang Bingxun, with the 27th Army added, in effect a 1st War Area force [[bk:guo-zhengmian:p1380]]. Hsu records that the July 1940 settlement with the Communists was to abolish the Hebei-Chahar War Area and hand its ground to the 2nd War Area [[bk:hsu-chang:541]]. The area ended in fact in April 1943, when the Japanese attacked the Taihang bases, Sun Dianying went over and Pang Bingxun surrendered at Xinxiang [[bk:guo-zhengmian:p1380]][[bk:guo-zhengmian:p1381]].",
+     "src": [
+      "bk:peattie-battle:314",
+      "bk:peattie-battle:315",
+      "bk:peattie-battle:316",
+      "bk:vandeven-war:127",
+      "bk:guo-zhengmian:p1380",
+      "bk:hsu-chang:541",
+      "bk:guo-zhengmian:p1381"
+     ],
+     "ev": "winter"
+    },
+    {
+     "from": "1943-05",
+     "to": "1945-09",
+     "place": "Henan (39th AG within the 1st War Area)",
+     "ll": [
+      112.8,
+      34.8
+     ],
+     "q": "approx",
+     "r": 150,
+     "cmd": "Gao Shuxun 高樹勳 (commander-in-chief on paper)",
+     "provs": [
+      "Henan"
+     ],
+     "note": "The area survives only on paper: both books' winter 1944 order of battle gives a Hebei-Chahar War Area with Gao Shuxun commander-in-chief (New 8th Army Hu Bohan, New 6th Division Fan Longzhang, 29th Provisional Division) [[bk:he-8years:p0191]][[bk:hsu-chang:447]], and Hsu's Apr 1944 chart puts Gao's 39th AG under the 1st War Area [[bk:hsu-chang:418]]; a Mar 1945 chart still lists it [[bk:hsu-chang:453]].",
+     "src": [
+      "bk:peattie-battle:314",
+      "bk:peattie-battle:315",
+      "bk:peattie-battle:316",
+      "bk:vandeven-war:127",
+      "bk:he-8years:p0191",
+      "bk:hsu-chang:447",
+      "bk:hsu-chang:418",
+      "bk:hsu-chang:453"
+     ],
+     "ev": "winter"
+    }
+   ],
+   "note": "Nationalist guerrilla war zone in the Japanese rear in Hebei-Chahar, one of two set up after Nanyue. Not given a number in the books. Commander-in-chief Lu Zhonglin (to May 1940), then Wei Lihuang concurrently, then Gao Shuxun on paper [[bk:hsu-chang:293]][[bk:guo-zhengmian:p1380]][[bk:he-8years:p0191]].",
+   "src": [
+    "bk:peattie-battle:314",
+    "bk:peattie-battle:316",
+    "bk:vandeven-war:127",
+    "bk:hsu-chang:293",
+    "bk:guo-zhengmian:p1380",
+    "bk:he-8years:p0191"
+   ]
+  },
+  {
+   "id": "c-wasj",
+   "name": "Shandong-Jiangsu War Zone (guerrilla zone)",
+   "zh": "魯蘇戰區",
+   "side": "nra",
+   "level": "warea",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-12",
+     "to": "1943-06",
+     "place": "Yimeng mountains, southern Shandong (HQ Zhuwei); 89th Army in northern Jiangsu",
+     "ll": [
+      118.4,
+      35.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "cmd": "Yu Xuezhong 于學忠 (commander-in-chief); deputy Shen Honglie 沈鴻烈",
+     "provs": [
+      "Shandong",
+      "Jiangsu"
+     ],
+     "note": "Commander named: Yu Xuezhong, commander-in-chief of the Shandong-Jiangsu War Area, with the 51st Army (Yu), 89th Army Han Deqin and 57th Army Miao Chengliu, and Shen Honglie as guerrilla commander and deputy; 7 infantry divisions [[bk:hsu-chang:293]][[bk:he-8years:p0095]][[bk:guo-zhengmian:p0843]]. Guo dates the creating order to Jan 1939; the zone lay east of the Tianjin-Pukou line between the Old Yellow River and the Yangtze, with the 51st Army Mou Zhongheng, 57th Army Miao Chengliu and New 4th Division Wu Huawen around Linyi-Tancheng and the 89th Army and Han Deqin's Jiangsu forces around Baoying, Lianyungang and Yancheng [[bk:guo-zhengmian:p1381]]. HQ: Zhuwei (朱位) in the Yimeng hills and Shen Honglie's HQ at Dongliandian, both lost in the June 1939 Japanese sweep [[bk:guo-zhengmian:p1382]]. The zone held until spring 1943, when Wu Huawen went over to the Japanese; the Military Council then ordered its units out of Shandong into northern Anhui and the area was abolished [[bk:guo-zhengmian:p1381]]. Earlier reading kept: Han Deqin as vice commander, commander not named [[bk:peattie-battle:317]]. Guerrilla zone in the Japanese rear in northern Jiangsu and southern Shandong. Central and northern Jiangsu were Han Deqin's ground [[bk:peattie-battle:317]]; its guerrillas joined the Dec 1939 winter offensive [[bk:peattie-battle:315]]. Yu Xuezhong's Shandong base area was later destroyed by the Japanese [[bk:peattie-battle:316]].",
+     "src": [
+      "bk:peattie-battle:314",
+      "bk:peattie-battle:315",
+      "bk:peattie-battle:316",
+      "bk:peattie-battle:317",
+      "bk:vandeven-war:127",
+      "bk:hsu-chang:293",
+      "bk:he-8years:p0095",
+      "bk:guo-zhengmian:p0843",
+      "bk:guo-zhengmian:p1381",
+      "bk:guo-zhengmian:p1382"
+     ],
+     "ev": "winter"
+    }
+   ],
+   "note": "Nationalist guerrilla war zone in the Japanese rear in Jiangsu-Shandong, one of two set up after Nanyue. Not given a number in the books.",
+   "src": [
+    "bk:peattie-battle:314",
+    "bk:peattie-battle:317",
+    "bk:vandeven-war:127"
+   ]
+  },
+  {
+   "id": "c-wa11",
+   "name": "11th War Area",
+   "zh": "第十一戰區",
+   "side": "nra",
+   "level": "warea",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-08-15",
+     "to": "1945-09-02",
+     "place": "Hebei and Shandong (Beiping, Tianjin, Jinan surrender zone)",
+     "ll": [
+      116.5,
+      38.3
+     ],
+     "q": "approx",
+     "r": 250,
+     "note": "Atlas map of 13 Sep 1945: a numbered 11th War Area under Sun Lianzhong over Hebei and Shandong, with Beiping, Tianjin, Shijiazhuang, Jinan and Qingdao shown as Japanese assembly points [[bk:zh-atlas:254]]. Only the map date is attested; label position gives the centre. Earlier open item (no book numbers an 11th War Area) is resolved by this map; its start date is not given. The map shows it from the surrender on 15 August, because the area was set up to take the Japanese surrender in the north; the exact start date is not given in the sources used. Hsu lists the 11th War Area as a surrender district with two senior commanders: Sun Lianzhong for Beiping-Tianjin (Japanese North China Area Army under Nemoto, surrender at Beiping) and Li Yannian for Jinan, Qingdao and Dezhou (surrender at Jinan) [[bk:hsu-chang:567]]; He's 15-area list gives the 11th War Area (Sun Lianzhong) for Peking-Tianjin the same way [[bk:he-8years:p0234]][[bk:he-8years:p0235]]. No book dates its creation.",
+     "src": [
+      "bk:zh-atlas:254",
+      "bk:hsu-chang:567",
+      "bk:he-8years:p0234",
+      "bk:he-8years:p0235"
+     ],
+     "cmd": "Sun Lianzhong 孫連仲 (Beiping-Tianjin); Li Yannian 李延年 (Jinan-Qingdao-Dezhou)"
+    }
+   ],
+   "note": "Created in 1945 for the surrender in North China; the only book source here is the atlas map of 13 Sep 1945, which names Sun Lianzhong as commander.",
+   "src": [
+    "bk:zh-atlas:254"
+   ]
+  },
+  {
+   "id": "c-wa12",
+   "name": "12th War Area",
+   "zh": "第十二戰區",
+   "side": "nra",
+   "level": "warea",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-08-15",
+     "to": "1945-09-02",
+     "place": "Suiyuan and Chahar (Guisui, Baotou, Datong)",
+     "ll": [
+      112.0,
+      41.0
+     ],
+     "q": "approx",
+     "r": 200,
+     "note": "Atlas map of 13 Sep 1945: a numbered 12th War Area under Fu Zuoyi over Suiyuan and Chahar, with Baotou, Guisui (Hohhot) and Zhangjiakou shown as Japanese assembly or surrender points [[bk:zh-atlas:254]]. Only the map date is attested; its start date is not given. The map shows it from the surrender on 15 August, because the area was set up to take the Japanese surrender in the north; the exact start date is not given in the sources used. Hsu names Fu Zuoyi as commander of the 12th War Area, accepting the Japanese Mongolia Garrison Army at Guisui [[bk:hsu-chang:568]][[bk:he-8years:p0235]]. Before this he was deputy commander of the 8th War Area (winter 1944) [[bk:hsu-chang:444]]. No book dates its creation.",
+     "src": [
+      "bk:zh-atlas:254",
+      "bk:hsu-chang:568",
+      "bk:he-8years:p0235",
+      "bk:hsu-chang:444"
+     ],
+     "cmd": "Fu Zuoyi 傅作義"
+    }
+   ],
+   "note": "Created in 1945 for Chahar and Suiyuan; the only book source here is the atlas map of 13 Sep 1945, which names Fu Zuoyi as commander.",
+   "src": [
+    "bk:zh-atlas:254"
+   ]
+  }
+ ],
+ "open": [
+  "Peattie (p.12 chronology) says the Nanyue conference (25-28 Nov 1938) established ten war zones and two field headquarters; van de Ven (p.127) says eight war zones and two large guerrilla zones. Not reconciled; the two guerrilla zones are entered here as c-wahc and c-wasj. Update: the Nov 1938-Jan 1939 order of battle lists eight war areas (1-5, 8-10) and two named guerrilla zones (Hebei-Chahar, Shandong-Jiangsu), no 6th and no 7th [[bk:hsu-chang:288]][[bk:he-8years:p0084]][[bk:guo-zhengmian:p0842]], which agrees with van de Ven's count (8 + 2) rather than Peattie's.",
+  "Resolved: the 9th War Area was activated in June or early July 1938 under Chen Cheng; from early 1938 to then Chen Cheng commanded the Wuhan Garrison General HQ [[bk:guo-zhengmian:p0724]][[bk:hsu-chang:242]][[bk:hsu-chang:239]]. Peattie's 'early 1938' is kept in the first row's note. Still open: Chen Cheng versus Xue Yue as commander in 1939 (books: Chen commander, Xue acting [[bk:guo-zhengmian:p0889]][[bk:he-8years:p0092]]), and the 9th's HQ between the fall of Wuhan and the 1939 Changsha battle.",
+  "Resolved: Shang Zhen's 20th Army Group was under the 1st War Area in the Zhaokou dyke operation of June 1938 [[bk:guo-zhengmian:p0679]] and under the 9th War Area by early July 1938 [[bk:hsu-chang:237]].",
+  "Largely resolved: Wei Lihuang is the named 1st War Area commander in the Nov 1938 reorganisation [[bk:hsu-chang:289]][[bk:he-8years:p0084]]; the exact take-over day (28 Nov 1938 or Jan 1939) is still not in the books. Van de Ven's Wei leading the Dec 1939 Zhongtiao attack is explained by his 14th Army Group, listed under the 2nd War Area.",
+  "Resolved by the books: the 8th War Area continued after May 1940 (bk:vandeven-war:127, bk:peattie-battle:415); row now approx. Still open: its HQ city and commander after 1940.",
+  "HQ cities now attested: 1st (Zhengzhou to 4 Jun 1938, then Luoyang; Guanzhuang in May 1944), 3rd (Tunxi Nov 1937; Shangrao until Jun 1942), 4th (Shaoguan to Feb 1940; Liuzhou abandoned 10 Nov 1944), 5th (Xuzhou 1937-38; Suixian Oct 1938; Zaoyang to Laohekou May 1940), 6th (Enshi 1943), 9th (Changsha 1939-41), 7th (Wuhan, 1937). Still not stated: 3rd after Jun 1942, 4th 1940-44, 5th after 1940, 7th second period, 8th, 1st in 1939-41.",
+  "The 5th War Area commander in Jun-Oct 1938: Peattie (p.196) has Bai Chongxi replacing the hospitalised Li Zongren; van de Ven (p.104) and Hsu (p.242, July 1938 reorganisation under Li Tsung-jen) still name Li.",
+  "Resolved: May 1941 Zhongtiao force belonged to the 1st War Area (Wei Lihuang), with the 43rd Army transferred from the 2nd [[bk:hsu-chang:354]]; Peattie p.41 stands, the Japanese 37th Division's 'South Route Army of the Second War Area' is the older label.",
+  "Resolved in part: the books give an 11th War Area (Sun Lianzhong, with Li Yannian for Shandong) and a 12th (Fu Zuoyi) as 1945 surrender districts [[bk:hsu-chang:567]][[bk:hsu-chang:568]][[bk:he-8years:p0234]]; no book dates their creation. The Hebei-Chahar and Shandong-Jiangsu commanders are now named (Lu Zhonglin; Yu Xuezhong) [[bk:guo-zhengmian:p0843]].",
+  "Atlas map of early 1939 [[bk:zh-atlas:100]] prints nine numbered war areas (1-6, 8-10; no 7th, since the 4th still covers all Guangdong) plus the 'Hebei-Chahar' and 'Shandong-Jiangsu' zones by name, i.e. neither Peattie's ten (+2 field HQs) nor van de Ven's eight (+2 guerrilla zones) exactly. The 6th area's presence on that map conflicts with the zh page (abolished Feb 1938, re-established Oct 1939); a disputed row was added for Jan-Sep 1939. Update: both books' own order of battle for Jan 1939 omit a 6th War Area, so the atlas label is probably not a real area; best call is that none existed Jan-Sep 1939.",
+  "Atlas map of 13 Sep 1945 [[bk:zh-atlas:254]] shows war areas 1, 2, 3, 5, 6, 7, 8, 9, 10, 11 and 12 (no 4th), with commanders Hu Zongnan, Yan Xishan, Gu Zhutong, Liu Zhi, Sun Weiru, Yu Hanmou, (none named for the 8th), Xue Yue, Li Pinxian, Sun Lianzhong and Fu Zuoyi, plus 1st-4th Front Armies (Lu Han, Zhang Fakui, Tang Enbo, Wang Yaowu) and a 10th Front Army under Chen Yi for Taiwan. 11th and 12th War Areas are added from this map only (single-day rows); their start dates and HQs are still unknown.",
+  "5th War Area start: Guo has it declared and abolished on 20 Aug 1937 and re-created on 16 Oct with Li Zongren; Peattie has Li appointed 28 Aug; Hsu lists the 20 Aug designation [[bk:guo-zhengmian:p0616]][[bk:hsu-chang:175]]. Row split at 15/16 Oct.",
+  "7th War Area (Guangdong): Guo shows it in Sept 1941 [[bk:guo-zhengmian:p0985]]; Hsu says it was activated in winter 1944 yet also names it in Aug 1944 [[bk:hsu-chang:493]]. Start date of Aug 1940 (zh) stays.",
+  "10th War Area (second): zh says Jan 1945; Hsu says winter 1944 [[bk:hsu-chang:491]]. Row starts Dec 1944.",
+  "Hebei-Chahar War Area after 1940: the books give it only on paper (Gao Shuxun, 1944-45) while Guo says it had ceased to exist in Apr 1943; Hsu's Jul 1940 plan to abolish it was apparently not carried out.",
+  "Hsu prints 'Liu Ju-ming, 58th Army' in the 1st War Area's Nov 1938 list where He prints the 68th; the 68th is taken."
+ ]
+}

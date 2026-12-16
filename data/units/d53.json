@@ -1,0 +1,138 @@
+{
+ "id": "d53",
+ "name": "53rd Division",
+ "ja": "第53師団",
+ "callsign": "安 Yasushi (Peace)",
+ "kind": "division",
+ "cohort": "new39",
+ "home": "Kyoto",
+ "raised": "1941-09-16",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Ceased fire on the lower Sittang, Burma, 17 August 1945",
+ "tag": "Fire brigade of the Burma front, 1944-45",
+ "stays": [
+  {
+   "from": "1941-09-16",
+   "th": "JPN",
+   "army": "district",
+   "place": "Kyoto",
+   "note": "Raised from the depot of the 16th Division, once that division was committed to the Pacific war."
+  },
+  {
+   "from": "1944-01",
+   "th": "MAL",
+   "army": "southern",
+   "place": "Singapore (some units via Saigon)",
+   "note": "Mobilised in November 1943 as a reserve for the Southern Army; sailed in December."
+  },
+  {
+   "from": "1944-04",
+   "th": "BUR",
+   "army": "a33",
+   "place": "Indaw, Mawlu and Mogaung",
+   "note": "Fought the Chindits astride the railway and was driven from Mogaung in June."
+  },
+  {
+   "from": "1945-01",
+   "th": "BUR",
+   "army": "a15",
+   "place": "South of Mandalay",
+   "note": "Local reserve on the Irrawaddy front under 15th Army (the month is an estimate); the 119th Infantry attacked Meiktila with the 18th Division in March. Hayashi has the 53rd, reinforced to the Area Army with the 49th Division and the 72nd Independent Mixed Brigade, on the left bank of the Irrawaddy near Namhkam, Mongmit and Mandalay at the end of December 1944 [[bk:hayashi-kogun:99]]."
+  },
+  {
+   "from": "1945-04",
+   "th": "BUR",
+   "army": "burma",
+   "place": "Pyawbwe → Sittang River",
+   "note": "Overrun by tanks near Pyawbwe, then held the lower Sittang."
+  }
+ ],
+ "regiments": [
+  "119th Infantry (Tsuruga)",
+  "128th Infantry (Kyoto)",
+  "151st Infantry (Tsu)"
+ ],
+ "regimentNote": "The 151st Infantry was lent to the 33rd Division for Imphal and largely destroyed.",
+ "commanders": [
+  {
+   "name": "Baba Masao",
+   "ja": "馬場正郎",
+   "from": "1941-10-01"
+  },
+  {
+   "name": "Kono Etsujiro",
+   "ja": "河野悦次郎",
+   "from": "1943-09-25"
+  },
+  {
+   "name": "Takeda Kaoru",
+   "ja": "武田馨",
+   "from": "1944-04-27"
+  },
+  {
+   "name": "Hayashi Yoshihide",
+   "ja": "林義秀",
+   "from": "1945-02-20"
+  }
+ ],
+ "strengthNote": "EN puts losses at Mogaung at 1,600.",
+ "summary": "The 53rd stayed at Kyoto until late 1943 and reached Burma as the front was starting to crack. It was used to plug gaps: against the Chindits, at Mogaung, at Imphal, around Mandalay and on the Sittang.",
+ "story": [
+  {
+   "date": "1943-12",
+   "title": "Leaves Moji",
+   "text": "The division sailed by way of Kaohsiung and landed at Saigon and Singapore in January."
+  },
+  {
+   "date": "1944-04",
+   "title": "Against the Chindits",
+   "text": "Some 4,000 men attacked the airborne stronghold near Mawlu without success. The railway was reopened only when the Chindits moved off in May."
+  },
+  {
+   "date": "1944-06",
+   "title": "Mogaung and Imphal",
+   "text": "The main body was driven out of Mogaung, while the 151st Infantry was worn away in the last weeks before Imphal."
+  },
+  {
+   "date": "1945-04",
+   "title": "Pyawbwe",
+   "text": "After the failure at Meiktila the remnants tried to make a stand and were overrun by tanks."
+  },
+  {
+   "date": "1945-07",
+   "title": "Sittang Bend",
+   "text": "Weakened units fought under shelling and air attack to help the 28th Army break out."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:53rd Division (Imperial Japanese Army)",
+  "ja:第53師団 (日本軍)",
+  "ja:ビルマの戦い",
+  "ja:第33師団 (日本軍)",
+  "en:Battle of Meiktila and Mandalay",
+  "ja:第33軍 (日本軍)",
+  "bk:ness-1:38",
+  "bk:ness-1:39",
+  "bk:hayashi-kogun:99",
+  "bk:hayashi-kogun:135",
+  "bk:dunnigan-encyc:331"
+ ],
+ "uncertain": [
+  "First action in Burma: JA (Burma campaign) has the division's troops at Mawlu in early April 1944; EN dates assignment to 33rd Army to 29 April and arrival near Mandalay to 13 May.",
+  "EN names the regiment sent to Imphal as the 153rd; that belonged to the 49th Division. JA shows it was the 151st.",
+  "Transfers to 15th Army and back to the area army are inferred from orders of battle; the months are estimates.",
+  "Ness's table dates the activation to 19 November 1943 [[bk:ness-1:38]], and his text says the 52nd and 53rd were depot divisions until 1943 [[bk:ness-1:39]]. JA gives 16 September 1941 for the raising and says the division was mobilised in November 1943 [[ja:第53師団 (日本軍)]], so Ness dates the mobilisation. The 1941 date is used for the raising.",
+  "Faded from January 1945: JA says each of the four 15th Army divisions (15th, 31st, 33rd, 53rd) was down to about one regiment's strength [[ja:ビルマの戦い]]. No source gives the 53rd's own figures, so the start date is approximate.",
+  "Hayashi places the 53rd on the left bank of the Irrawaddy, as a reinforcement to the Area Army, at the end of December 1944 [[bk:hayashi-kogun:99]], a month earlier than the January 1945 stay start used here; the stay start remains an estimate. He puts the British-Indian crossing of the Irrawaddy near Pagan at the end of February 1945 [[bk:hayashi-kogun:135]].",
+  "Dunnigan has the division at Kyoto in December 1941 and sent to Burma in early 1944, heavily engaged until the end of the war [[bk:dunnigan-encyc:331]]; this agrees with this page's dates (sailing December 1943, arrival in Burma from January to April 1944)."
+ ],
+ "weak": [
+  [
+   "1945-01",
+   "1945-08",
+   "Down to about one regiment's strength by January 1945 [[ja:ビルマの戦い]]; the 151st Infantry was wrecked at Imphal [[en:53rd Division (Imperial Japanese Army)]]; overrun by tanks near Pyawbwe in April"
+  ]
+ ]
+}

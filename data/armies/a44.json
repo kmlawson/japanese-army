@@ -1,0 +1,111 @@
+{
+ "id": "a44",
+ "name": "44th Army",
+ "ja": "第44軍",
+ "callsign": "遠征 Ensei",
+ "level": "army",
+ "theatre": "MAN",
+ "hq": "Xinjing → Zhengjiatun (Liaoyuan) → Mukden",
+ "periods": [
+  {
+   "from": "1941-07-17",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1941-07-17",
+   "army": "kwantung"
+  },
+  {
+   "from": "1943-10-29",
+   "army": "aa3"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Yamashita Tomoyuki",
+   "ja": "山下奉文",
+   "from": "1941-07-17"
+  },
+  {
+   "name": "Kusaba Tatsumi",
+   "ja": "草場辰巳",
+   "from": "1941-11-06"
+  },
+  {
+   "name": "Kinoshita Hajime",
+   "ja": "木下敏",
+   "from": "1942-12-22"
+  },
+  {
+   "name": "Yoshida Shin",
+   "ja": "吉田悳",
+   "from": "1943-12-07"
+  },
+  {
+   "name": "Hongo Yoshio",
+   "ja": "本郷義夫",
+   "from": "1945-03-01"
+  }
+ ],
+ "tag": "Kwantung Defence Army turned field army on the western approaches",
+ "summary": "The 44th Army began in July 1941 as the Kwantung Defence Army, which guarded railways and rear areas in Manchuria. In May 1945 it was renamed and given a field army's task, the defence of the open western approaches to the central plain. It had three divisions and a weak tank brigade for a front of several hundred kilometres. Soviet tank forces came over the Greater Khingan range faster than anyone had expected. The army was ordered back toward Mukden and Xinjing, and the 107th Division was left surrounded in the mountains.",
+ "story": [
+  {
+   "date": "1941-07-17",
+   "title": "Kwantung Defence Army",
+   "text": "The headquarters was set up under Yamashita during the Kantokuen build-up to run garrison units across Manchuria."
+  },
+  {
+   "date": "1945-05-30",
+   "title": "Renamed the 44th Army",
+   "text": "It became a field army under the 3rd Area Army. The 63rd and 117th Divisions arrived from China to join the 107th. Hayashi dates the renaming of the Kwantung Defence Army as the 44th Army to 5 June 1945, for the defence of west Manchuria, after the 30 May order of battle [[bk:hayashi-kogun:172]]; he gives Hongo Yoshio as commander with headquarters at Liaoyuan and the 63rd, 107th and 117th Divisions [[bk:hayashi-kogun:174]]."
+  },
+  {
+   "date": "1945-08-09",
+   "title": "Withdrawal from the west",
+   "text": "The 3rd Area Army pulled its divisions back to fight along the Mukden railway. The 117th was disarmed at Gongzhuling and the 63rd ended near Mukden."
+  },
+  {
+   "date": "1945-08-29",
+   "title": "The last fight of the 107th Division",
+   "text": "Cut off near Arshan and Wuchakou, the division did not learn of the surrender until Kwantung Army staff officers reached it. About 1,500 of its men died in fighting after 15 August."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1941-12",
+   "title": "As the Kwantung Defence Army",
+   "items": [
+    "1st, 2nd, 3rd, 5th, 9th Independent Garrison Units"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the Soviet invasion",
+   "items": [
+    "63rd, 107th, 117th Divisions",
+    "9th Independent Tank Brigade"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第44軍 (日本軍)",
+  "ja:第3方面軍 (日本軍)",
+  "ja:第63師団 (日本軍)",
+  "ja:第107師団 (日本軍)",
+  "ja:第117師団 (日本軍)",
+  "ja:関東軍",
+  "en:Soviet invasion of Manchuria",
+  "bk:hayashi-kogun:172",
+  "bk:hayashi-kogun:174"
+ ],
+ "uncertain": [
+  "The period runs from the creation of the Kwantung Defence Army; the number 44 dates only from 30 May 1945.",
+  "The reading of 木下敏 is uncertain (Hajime or Satoshi).",
+  "There is no English page in the cache.",
+  "Hayashi has the renaming on 5 June 1945, not 30 May [[bk:hayashi-kogun:172]]; the 30 May date is that of IGHQ's order of battle for the Kwantung Army, so both dates may be right for different steps."
+ ]
+}

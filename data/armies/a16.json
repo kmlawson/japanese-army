@@ -1,0 +1,141 @@
+{
+ "id": "a16",
+ "name": "16th Army",
+ "ja": "第16軍",
+ "callsign": "治 Osamu (Govern)",
+ "level": "army",
+ "theatre": "DEI",
+ "hq": "Saigon → Jakarta (Batavia)",
+ "periods": [
+  {
+   "from": "1941-11-05",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1941-11-06",
+   "army": "southern"
+  },
+  {
+   "from": "1944-03-27",
+   "army": "aa7"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Imamura Hitoshi",
+   "ja": "今村均",
+   "from": "1941-11-06"
+  },
+  {
+   "name": "Harada Kumakichi",
+   "ja": "原田熊吉",
+   "from": "1942-11-09"
+  },
+  {
+   "name": "Nagano Yuichiro",
+   "ja": "長野祐一郎",
+   "from": "1945-04-07"
+  }
+ ],
+ "tag": "Took Java in nine days and governed it for three years",
+ "summary": "Formed to seize the Dutch East Indies and their oil. It worked with divisions released from other fronts: the 38th from Hong Kong and the 48th from the Philippines joined its own 2nd Division. Java fell in nine days in March 1942. The fighting divisions then left for other theatres, and the army spent the rest of the war as Java's military government. Indonesian independence was proclaimed in its capital two days after Japan announced its surrender.",
+ "story": [
+  {
+   "date": "1941-11-05",
+   "title": "Formed for the Indies",
+   "text": "The 2nd Division, mobilised at Sendai in September, is the core. Other formations are to join once Hong Kong and Manila are taken."
+  },
+  {
+   "date": "1942-01-11",
+   "title": "Tarakan seized",
+   "text": "The Sakaguchi Detachment from the 56th Division, three infantry battalions under Major General Sakaguchi Shizuo, works with the navy and takes Tarakan on 11 January. Balikpapan follows on 24 January [[bk:hayashi-kogun:38]]. The task force sailed from Davao on 9 January [[bk:morton-strategy:167]]."
+  },
+  {
+   "date": "1942-01-30",
+   "title": "Ambon attacked",
+   "text": "The 228th Infantry of the 38th Division lands with naval troops. Over the next two weeks navy personnel murder more than 300 Australian and Dutch prisoners at Laha."
+  },
+  {
+   "date": "1942-02-15",
+   "title": "Palembang refineries captured",
+   "text": "Army paratroops drop near the airfield and refineries and link up with 38th Division troops coming up the river; Hayashi has the airhead seized on 14 February and Palembang taken by the 38th on 17 February [[bk:hayashi-kogun:38]]."
+  },
+  {
+   "date": "1942-02-18",
+   "title": "Western convoy sails",
+   "text": "Imamura leaves Cam Ranh Bay with 56 transports carrying his headquarters and the 2nd Division."
+  },
+  {
+   "date": "1942-03-01",
+   "title": "Landings on Java",
+   "text": "The 2nd Division lands in the west, part of the 38th in the centre, and the 48th Division with the Sakaguchi Detachment in the east. Batavia falls on 5 March and Surabaya on 7 March [[bk:hayashi-kogun:39]]. IGHQ had brought the whole operation forward about a month at Terauchi's urging in late December [[bk:hayashi-kogun:38]]."
+  },
+  {
+   "date": "1942-03-09",
+   "title": "Allied surrender",
+   "text": "The Dutch had offered only the Bandung garrison, but the Japanese insist on the whole force. The surrender is broadcast that morning. Hayashi counts about 93,000 Dutch East Indies troops and some 5,000 Americans, British and Australians captured [[bk:hayashi-kogun:39]]."
+  },
+  {
+   "date": "1942-11-09",
+   "title": "Imamura leaves for Rabaul",
+   "text": "He takes over the new 8th Area Army. Harada succeeds him in charge of the occupation of Java."
+  },
+  {
+   "date": "1944-03-27",
+   "title": "Under the 7th Area Army",
+   "text": "Java, Sumatra and Malaya are placed under a single command in Singapore."
+  },
+  {
+   "date": "1945-08-17",
+   "title": "Indonesia declares independence",
+   "text": "Sukarno reads the proclamation in Jakarta. The army remains answerable for order on Java until Allied troops arrive."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1942-03",
+   "title": "Invasion of Java",
+   "items": [
+    "2nd Division",
+    "38th Division (elements)",
+    "48th Division",
+    "Sakaguchi Detachment (from the 56th Division)"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "48th Division (on Timor; attached only from 4 August)",
+    "27th Independent Mixed Brigade",
+    "28th Independent Mixed Brigade"
+   ]
+  }
+ ],
+ "strengthNote": "Planned strength was 97,800 with attachments, 55,000 of them in the first Java landing. Japanese losses on Java are given as 840 killed and 1,784 wounded.",
+ "sources": [
+  "ja:第16軍 (日本軍)",
+  "en:Sixteenth Army (Japan)",
+  "ja:蘭印作戦",
+  "en:Battle of Java (1942)",
+  "en:Battle of Ambon",
+  "ja:第48師団 (日本軍)",
+  "en:Southern Expeditionary Army Group",
+  "bk:hayashi-kogun:30",
+  "bk:hayashi-kogun:38",
+  "bk:hayashi-kogun:39",
+  "bk:morton-strategy:167"
+ ],
+ "uncertain": [
+  "Nagano took command on 7 April 1945 in Japanese and 26 April in English.",
+  "The 48th Division returned to the army only on 4 August 1945, after serving under the 19th and 2nd Armies; its location on Timor is general knowledge.",
+  "The English 1945 list still shows the 38th Division and the Sakaguchi Detachment, both long gone.",
+  "The Dutch surrender was negotiated on 8 March and broadcast on 9 March 1942.",
+  "The Palembang drop is dated 13 February in the English battle article and 14 February in the Japanese campaign article.",
+  "Hayashi gives 31 January for the capture of Ambon (the story here has the landing on 30 January) and 9 February for Makassar and Banjarmasin [[bk:hayashi-kogun:38]].",
+  "Hayashi's November 1941 order of battle gives the 16th Army as the 2nd Division and the 56th Independent Mixed Brigade, with the 38th and 48th Divisions added for Java [[bk:hayashi-kogun:30; bk:hayashi-kogun:38]].",
+  "For Palembang Hayashi has 14 February for the paratroop drop, supporting the Japanese campaign article over the English 13 February [[bk:hayashi-kogun:38]]."
+ ]
+}

@@ -1,0 +1,22 @@
+{"agent":"manual check: stations that began before the landing on that island",
+ "correct":[
+  {"id":"al-us-15mar","from":"1944-10-01","set":{"to":"1945-03-14","place":"Guadalcanal (6th Marine Division forming)","ll":[160.0,-9.4],"approx":true},"note":"The regiment was activated in October 1944 with the 6th Marine Division on Guadalcanal; it reached Okinawa only with the landing of 1 April 1945.","src":["bk:rottman-usmc:139"]},
+  {"id":"al-us-14mar","from":"1944-02-01","set":{"to":"1944-02-03","place":"Roi-Namur","ll":[167.47,9.4]},"note":"With the 4th Marine Division at Roi-Namur, 1–2 February 1944; Saipan and Tinian are separate stations below.","src":["bk:rottman-usmc:136"]},
+  {"id":"al-us-169inf","from":"1943-02-21","set":{"to":"1943-06-29","place":"Russell Islands","ll":[159.1,-9.07]},"note":"With the 43rd Division in the Russells from 21 February 1943; New Georgia is a separate station from 30 June.","src":["bk:morton-strategy:390"]},
+  {"id":"al-us-172inf","from":"1943-02-21","set":{"to":"1943-06-29","place":"Russell Islands","ll":[159.1,-9.07]},"note":"With the 43rd Division in the Russells from 21 February 1943; Rendova and New Georgia are a separate station from 30 June.","src":["bk:morton-strategy:390"]},
+  {"id":"al-us-77infdiv","from":"1944-07-01","set":{"from":"1944-07-21","to":"1944-08-10"},"note":"The division landed on Guam from 21 July 1944 (before that it was afloat in reserve); the island was declared secure on 10 August.","src":["en:Battle of Guam (1944)"]},
+  {"id":"al-us-1provmarbde","from":"1944-06-15","row_place":"Guam","set":{"from":"1944-07-21","to":"1944-08-15"},"note":"The brigade landed on Guam on 21 July 1944; until then it was in floating reserve off Saipan and at Eniwetok.","src":["bk:rottman-usmc:150"]},
+  {"id":"al-us-2raiderreg","from":"1943-09-12","set":{"from":"1943-11-01"},"note":"Formed on New Caledonia on 12 September 1943; its battalions landed at Cape Torokina on 1 November.","src":["bk:rottman-usmc:198"]},
+  {"id":"al-us-27infdiv","from":"1944-01-31","set":{"from":"1944-02-18"},"note":"The 106th Infantry landed on Eniwetok atoll from 18–19 February 1944 (Majuro, taken by one battalion on 31 January, is a separate atoll).","src":["bk:rottman-usmc:318"]},
+  {"id":"al-us-33infdiv","from":"1945-01-01","set":{"from":"1945-02-10"},"note":"The division reached Luzon in February 1945, after the Lingayen landing; the sources used do not date its arrival, so the date is approximate.","src":[]},
+  {"id":"al-nz-fiji-guerrillas","from":"1943-06-01","set":{"from":"1943-06-30"},"note":"The commandos went in with the New Georgia landings from 30 June 1943.","src":["bk:morton-strategy:504"]}
+ ],
+ "units":[
+  {"id":"us-15mar","name":"15th Marines (artillery)","nation":"US","branch":"usmc","level":"regiment","rows":[{"from":"1945-04-01","to":"1945-06-21","place":"Okinawa (6th Marine Division)","ll":[127.8,26.45],"q":"approx","note":"Artillery of the 6th Marine Division on Okinawa from the landing on 1 April 1945.","src":["bk:rottman-usmc:139"]}]},
+  {"id":"us-14mar","name":"14th Marines (artillery)","nation":"US","branch":"usmc","level":"regiment","rows":[
+    {"from":"1944-02-15","to":"1944-05-29","place":"Maui, Hawaii","ll":[-156.47,20.89],"q":"approx","note":"With the 4th Marine Division at its Maui camp between Roi-Namur and Saipan.","src":["bk:rottman-usmc:136"]},
+    {"from":"1944-06-15","to":"1944-07-23","place":"Saipan","ll":[145.75,15.18],"q":"approx","note":"Artillery of the 4th Marine Division on Saipan.","src":["bk:rottman-usmc:136"]},
+    {"from":"1944-07-24","to":"1944-08-01","place":"Tinian","ll":[145.63,15.0],"q":"approx","note":"Artillery of the 4th Marine Division on Tinian.","src":["bk:rottman-usmc:136"]}]},
+  {"id":"us-169inf","name":"169th Infantry Regiment","nation":"US","branch":"army","level":"regiment","rows":[{"from":"1943-06-30","to":"1943-09-21","place":"New Georgia (Zanana, Munda, Baanga)","ll":[157.26,-8.33],"q":"approx","note":"Landed with the 43rd Division from 30 June 1943; took Baanga 13–20 August.","src":["bk:rottman-usmc:286"]}]},
+  {"id":"us-172inf","name":"172d Infantry Regiment","nation":"US","branch":"army","level":"regiment","rows":[{"from":"1943-06-30","to":"1943-09-21","place":"Rendova, New Georgia, Arundel","ll":[157.33,-8.53],"q":"approx","note":"Landed on Rendova on 30 June 1943, then fought on New Georgia; landed on Arundel on 27 August.","src":["bk:morton-strategy:505","bk:rottman-usmc:286"]}]}
+ ]}

@@ -1,0 +1,110 @@
+{
+ "id": "aa2",
+ "name": "2nd Area Army",
+ "ja": "第2方面軍",
+ "callsign": "輝 Kagayaki (Radiance)",
+ "level": "area",
+ "theatre": "DEI",
+ "hq": "Manchuria → Davao → Menado → Sengkang, Celebes",
+ "periods": [
+  {
+   "from": "1942-07-04",
+   "to": "1945-06-13"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1942-07-04",
+   "army": "kwantung"
+  },
+  {
+   "from": "1943-10-30",
+   "army": "ihq"
+  },
+  {
+   "from": "1944-03",
+   "army": "southern"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Anami Korechika",
+   "ja": "阿南惟幾",
+   "from": "1942-07-01"
+  },
+  {
+   "name": "Iimura Jo",
+   "ja": "飯村穣",
+   "from": "1944-12-26"
+  }
+ ],
+ "tag": "Moved from Manchuria to hold the line north of Australia",
+ "summary": "Formed in July 1942 as an area army inside the Kwantung Army, where it directed the 4th and 6th Armies [[bk:ness-1:46]]. In October 1943 it was sent south to build a new defence line through western New Guinea and the Moluccas with the 2nd and 19th Armies. Hollandia, Biak and Morotai were taken before the line was ready. With its forces stranded, the headquarters was closed in June 1945.",
+ "story": [
+  {
+   "date": "1942-07-04",
+   "title": "Formed in Manchuria",
+   "text": "The area army served under the Kwantung Army and directed the 4th and 6th Armies until October 1943 [[bk:ness-1:46]]. The Japanese page does not list them."
+  },
+  {
+   "date": "1943-10-30",
+   "title": "Sent south",
+   "text": "It took over the 2nd and 19th Armies and answered directly to Tokyo. Morton dates the IGHQ orders 29 October 1943 and names Anami's 2nd Area Army, then still in Manchuria, as the headquarters for a separate command under IGHQ, with the 19th Army already in the area and the 2nd Army to follow from Manchuria [[bk:morton-strategy:553]]. Kogun puts the transfer order in the same autumn [[bk:hayashi-kogun:187]], and Anami's own digest has him going south in November 1943 [[bk:hayashi-kogun:221]]."
+  },
+  {
+   "date": "1944-03-14",
+   "title": "Eighteenth Army and Fourth Air Army added",
+   "text": "With Rabaul isolated, IGHQ assigned the 18th Army and the 4th Air Army in New Guinea to Anami and told him to hold the region west of Wewak as long as possible. On 20 June the 18th Army was placed directly under Southern Army [[bk:hayashi-kogun:102; bk:hayashi-kogun:188]]."
+  },
+  {
+   "date": "1944-04-22",
+   "title": "Hollandia lost",
+   "text": "The area army had ordered the 18th Army to move troops there, but few combat units were in place."
+  },
+  {
+   "date": "1944-05-27",
+   "title": "Biak invaded",
+   "text": "Its chief of staff, Numata, was caught on the island during an inspection and left by seaplane in June. Morotai fell in September, leaving the 32nd Division stranded on Halmahera."
+  },
+  {
+   "date": "1945-06-13",
+   "title": "Dissolved",
+   "text": "The 2nd Army inherited its area and went under the Southern Expeditionary Army Group. Kogun adds that the 19th Army headquarters closed with it, leaving the 2nd Army under Teshima Fusataro near Makassar with the 5th, 32nd, 35th and 36th Divisions [[bk:hayashi-kogun:136]]."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1944-05",
+   "title": "Western New Guinea and the Moluccas",
+   "items": [
+    "2nd Army: 35th and 36th Divisions",
+    "19th Army: 5th, 46th and 48th Divisions",
+    "32nd Division (Halmahera)"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第2方面軍 (日本軍)",
+  "en:Second Area Army",
+  "ja:第2軍 (日本軍)",
+  "en:Battle of Hollandia",
+  "en:Battle of Biak",
+  "en:Battle of Morotai",
+  "bk:ness-1:46",
+  "bk:morton-strategy:553",
+  "bk:morton-strategy:555",
+  "bk:hayashi-kogun:102",
+  "bk:hayashi-kogun:136",
+  "bk:hayashi-kogun:187",
+  "bk:hayashi-kogun:188",
+  "bk:hayashi-kogun:221",
+  "bk:pacific-companion:130"
+ ],
+ "uncertain": [
+  "Subordination to the Southern Expeditionary Army Group from March 1944 is general knowledge; the Japanese page names Imperial General Headquarters as last superior.",
+  "The May 1944 snapshot is assembled from several pages.",
+  "Formation of the command in the south: Morton gives 29 October 1943 for the IGHQ orders [[bk:morton-strategy:553]] and Kogun lists the transfer among the October-November 1943 orders [[bk:hayashi-kogun:187]]; the Pacific War Companion says the area army was formed in December [[bk:pacific-companion:130]]. Contradictory evidence on the month; autumn 1943 kept.",
+  "Divisions for the 2nd Army: Morton names the '3d and 36th Divisions, then stationed in China' [[bk:morton-strategy:555]], and the 46th Division from Japan for the 19th Army; the snapshot here has the 35th and 36th for the 2nd Army. The '3d' is probably a misprint for the 35th, but this is not settled."
+ ]
+}

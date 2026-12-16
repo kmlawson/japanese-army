@@ -1,0 +1,113 @@
+{
+ "id": "d64",
+ "name": "64th Division",
+ "ja": "第64師団",
+ "callsign": "開 Kai (Open)",
+ "kind": "division",
+ "cohort": "security",
+ "home": "Hiroshima and Yamaguchi",
+ "raised": "1943-05-01",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered at Changsha, Hunan; repatriated June-August 1946",
+ "tag": "Yangtze garrison that moved up to hold Changsha",
+ "stays": [
+  {
+   "from": "1943-05-01",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Yangzhou → Zhenjiang → Wuxi, Jiangsu",
+   "note": "Formed from the 12th Independent Mixed Brigade; organisation complete on 10 July."
+  },
+  {
+   "from": "1944-03",
+   "th": "CCH",
+   "army": "a11",
+   "place": "Yueyang",
+   "note": "Reassigned to 11th Army for the Hunan offensive; the staging place is inferred. Guo says imperial headquarters brought the 64th over from 13th Army to cover the garrison duties of the divisions sent south [[bk:guo-zhengmian:p1260]]; Hsu's mid-May chart lists it under 11th Army [[bk:hsu-chang:422]]."
+  },
+  {
+   "from": "1944-06-18",
+   "th": "CCH",
+   "army": "a11",
+   "place": "Changsha",
+   "note": "Garrisoned Changsha after its capture on 18 June. Peattie's chronology has the Japanese entering Hunan on 26 May, encircling the city on 8 June, starting the general attack on 17 June and taking it the next day [[bk:peattie-battle:22]]. Van de Ven says two divisions assaulted it, without naming them [[bk:vandeven-war:186]]. Hsu and Guo agree that the 64th was in the second line and not committed in the fight for Changsha and Liuyang; it came up afterwards [[bk:hsu-chang:425; bk:guo-zhengmian:p1265]]."
+  },
+  {
+   "from": "1944-10",
+   "th": "CCH",
+   "army": "a20",
+   "place": "Hunan-Guangxi operation, then Changsha",
+   "note": "Second phase of the Hunan-Guangxi operation; back at Changsha in 1945. Guo lists the 64th with the 27th, 68th and 116th when the 20th Army headquarters was brought to Hengyang in September 1944 [[bk:guo-zhengmian:p1279]]. For the west Hunan offensive of April 1945 an infantry brigade of the division at Yuanjiang sent two independent battalions towards Yiyang on 13 April, and its 69th Brigade then took Yiyang [[bk:guo-zhengmian:p1321]]; Hsu places part of the division between Ningxiang and Yiyang [[bk:hsu-chang:458]]. It surrendered at Changsha with 20th Army [[bk:hsu-chang:566]]."
+  }
+ ],
+ "regiments": [
+  "69th Infantry Brigade (Hiroshima): independent infantry battalions 51-53, 131",
+  "70th Infantry Brigade (Yamaguchi): independent infantry battalions 54, 55, 132, 133"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Funabiki Masayuki",
+   "ja": "船引正之",
+   "from": "1943-06-10"
+  }
+ ],
+ "strengthNote": "Authorised strength rose from 11,676 on 1 May 1943 to 13,637 in December 1943 and 15,212 in July 1945, when a 12-gun mountain artillery battalion was added [[bk:ness-1:127]].",
+ "summary": "The division grew out of the 12th Independent Mixed Brigade in May 1943 and first guarded towns on the lower Yangtze. It was moved to Hunan in 1944, taking over the Changsha area and joining the later stages of Operation Ichi-Go. It was preparing defences at Changsha when the war ended.",
+ "story": [
+  {
+   "date": "1943-05-01",
+   "title": "Formed on the lower Yangtze",
+   "text": "The 12th Independent Mixed Brigade and units raised in the Hiroshima district were combined; the division guarded Yangzhou, Zhenjiang and Wuxi."
+  },
+  {
+   "date": "1944-03",
+   "title": "Ordered to Hunan",
+   "text": "It was transferred to 11th Army for the coming offensive and given the security of the Changsha area."
+  },
+  {
+   "date": "1944-10",
+   "title": "Under 20th Army",
+   "text": "The division joined the second phase of the Hunan-Guangxi operation."
+  },
+  {
+   "date": "1945-04",
+   "title": "West Hunan",
+   "text": "Parts of the division took part in the failed offensive towards Zhijiang. It then drew back to defend Changsha. The Twentieth Army pushed on Zhijiang with only two divisions and a brigade, against a plan that called for five divisions and four brigades; it lost more than 4,000 men and was back by late May [[bk:peattie-battle:438]]."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:64th Division (Imperial Japanese Army)",
+  "ja:第64師団 (日本軍)",
+  "ja:第20軍 (日本軍)",
+  "ja:大陸打通作戦",
+  "en:Battle of West Hunan",
+  "bk:peattie-battle",
+  "bk:vandeven-war",
+  "bk:ness-1",
+  "bk:hsu-chang:422",
+  "bk:hsu-chang:425",
+  "bk:hsu-chang:458",
+  "bk:hsu-chang:566",
+  "bk:guo-zhengmian:p1260",
+  "bk:guo-zhengmian:p1265",
+  "bk:guo-zhengmian:p1279",
+  "bk:guo-zhengmian:p1321",
+  "bk:he-8years:179"
+ ],
+ "uncertain": [
+  "Both EN and JA put the division under 20th Army in July 1943, but 20th Army's own page has it in Manchuria until October 1944. 13th Army, which held the lower Yangtze, is inferred.",
+  "JA says the division moved to Changsha in March 1944, but the city was not captured until 18 June 1944. March is probably the reassignment date.",
+  "EN has the division formed in Hubei; its first garrisons were in Jiangsu.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Funabiki Masayuki.",
+  "The Japanese page says the division fought Chinese troops in South China after October 1944 and only then fell back to Changsha in 1945 [[ja:第64師団 (日本軍)]]. The stay keeps the theatre as Central China and the army as 20th Army; the South China leg has no separate dates in the cached pages.",
+  "Drawn at Yueyang until Changsha fell on 18 June 1944; JA's 'moved to Changsha in March' reads as the date of reassignment.",
+  "Peattie names the Twentieth Army and gives its strength for the Zhijiang attack but does not say which divisions took part [[bk:peattie-battle:438]]; the 64th's share rests on the Japanese pages.",
+  "The 1 February figure in Ness's strength table is printed as 1943 but evidently means 1945 [[bk:ness-1:127]].",
+  "Under 20th Army from September or October 1944: Guo's list of the 20th Army order of battle is tied to September 1944 [[bk:guo-zhengmian:p1279]]; the stay start of October is kept from the earlier sources.",
+  "Guo has the 64th brought from 13th Army to 11th Army before the offensive [[bk:guo-zhengmian:p1260]], while the earlier EN and JA pages put it under 20th Army in July 1943; the 13th Army reading is kept for 1943-44.",
+  "He Yingqin's account of the April 1945 west Hunan offensive places a 64th Division force in a gathering area near Changsha and Xiangxiang [[bk:he-8years:179]]; Hsu puts it between Ningxiang and Yiyang [[bk:hsu-chang:458]] and Guo at Yuanjiang [[bk:guo-zhengmian:p1321]]. The stay is kept at Changsha."
+ ]
+}

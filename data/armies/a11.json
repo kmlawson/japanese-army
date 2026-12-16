@@ -1,0 +1,193 @@
+{
+ "id": "a11",
+ "name": "11th Army",
+ "ja": "第11軍",
+ "callsign": "呂 Ro",
+ "level": "army",
+ "theatre": "CCH",
+ "hq": "Hankou → Liuzhou → Quanzhou (Guangxi)",
+ "periods": [
+  {
+   "from": "1938-07-04",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1938-07-04",
+   "army": "ccea"
+  },
+  {
+   "from": "1939-09-23",
+   "army": "cea"
+  },
+  {
+   "from": "1944-08-26",
+   "army": "aa6"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Okamura Yasuji",
+   "ja": "岡村寧次",
+   "from": "1938-06-23"
+  },
+  {
+   "name": "Sonobe Waichiro",
+   "ja": "園部和一郎",
+   "from": "1940-03-09"
+  },
+  {
+   "name": "Anami Korechika",
+   "ja": "阿南惟幾",
+   "from": "1941-04-10"
+  },
+  {
+   "name": "Tsukada Osamu",
+   "ja": "塚田攻",
+   "from": "1942-07-01"
+  },
+  {
+   "name": "Yokoyama Isamu",
+   "ja": "横山勇",
+   "from": "1942-12-22"
+  },
+  {
+   "name": "Kozuki Yoshio",
+   "ja": "上月良夫",
+   "from": "1944-11-22"
+  },
+  {
+   "name": "Kasahara Yukio",
+   "ja": "笠原幸雄",
+   "from": "1945-04-07"
+  }
+ ],
+ "tag": "The main field army in China: Wuhan, Changsha, Changde, Ichi-Go",
+ "summary": "The 11th Army was the main offensive army in China. It was formed to take Wuhan in 1938 and then fought from Hankou for six years against the Chinese armies of Hunan, Hubei and Jiangxi. Its usual method was a short, strong attack followed by a return to its starting lines, which cost both sides heavily and settled little. Three attacks on Changsha between 1939 and 1942 failed to hold the city. In 1944 it led Ichi-Go through Hunan into Guangxi, and in 1945 it was already retreating when the war ended.",
+ "story": [
+  {
+   "date": "1938-07-04",
+   "title": "Formed for Wuhan",
+   "text": "Under Okamura the army fought up both banks of the Yangtze through the summer heat, with disease as dangerous as the enemy. One division was badly mauled at Wanjialing in October, shortly before Wuhan fell."
+  },
+  {
+   "date": "1939-03",
+   "title": "Nanchang",
+   "text": "An attack across the Xiu River behind massed artillery and gas took Nanchang. The army lost 583 killed and 1,984 wounded."
+  },
+  {
+   "date": "1939-09",
+   "title": "First Changsha",
+   "text": "Columns came close to the city and withdrew in early October, with 850 killed and 2,700 wounded."
+  },
+  {
+   "date": "1940-05-01",
+   "title": "Zaoyang and Yichang",
+   "text": "The army swept both sides of the Han and took Yichang in June at a cost of 1,403 killed and 4,639 wounded. It kept the town as a threat to Chongqing."
+  },
+  {
+   "date": "1941-09",
+   "title": "Second Changsha",
+   "text": "Anami attacked with four divisions and some troops entered the city. They left again within days, after 1,670 killed and 5,184 wounded."
+  },
+  {
+   "date": "1941-12-24",
+   "title": "Third Changsha",
+   "text": "The attack was meant to help the assault on Hong Kong. It ran into a prepared defence, and the retreat in January was a fight for survival; losses were 1,591 killed and 4,412 wounded."
+  },
+  {
+   "date": "1942-05-31",
+   "title": "Zhejiang-Jiangxi, western pincer",
+   "text": "With 26 battalions from the 3rd and 34th Divisions the army attacked on 31 May, took Chinhsien on 2 June and joined the 13th Army from the east on 1 July [[bk:hayashi-kogun:50]]."
+  },
+  {
+   "date": "1943-05",
+   "title": "West Hubei and Changde",
+   "text": "The army struck toward the Yangtze gorges in May and at Changde in November. It took Changde in early December but did not stay; Chinese sources report gas."
+  },
+  {
+   "date": "1944-05-27",
+   "title": "Ichi-Go in Hunan",
+   "text": "More than 360,000 men moved south. Changsha fell on 18 June, but Hengyang held out until 8 August and cost over 19,000 casualties. Hayashi has the 11th Army, under Yokoyama Isamu, start on 27 May, take Changsha on 18 June and the Hengyang airfield on 26 June [[bk:hayashi-kogun:89]]; its divisions in the autumn were the 3rd, 13th, 34th, 40th, 58th and 116th, under the 6th Area Army formed on 23 August [[bk:hayashi-kogun:90]]."
+  },
+  {
+   "date": "1944-11-10",
+   "title": "Guilin and Liuzhou",
+   "text": "The army took both cities on the same day, against area army instructions about Liuzhou. Spearheads entered Guizhou in December and made contact with troops from Indochina. Hayashi dates the capture of Kweilin and Liuchow to 10 November, Nanning (by a part of the army) to 24 November and Tushan in Guizhou to 2 December; the Southern Army's column from Indochina crossed the border on 28 November and made contact on 10 December [[bk:hayashi-kogun:90]]."
+  },
+  {
+   "date": "1945-06-19",
+   "title": "Retreat from Guangxi",
+   "text": "After its best divisions had been called to the lower Yangtze, the headquarters left Liuzhou. It was at Quanzhou in northern Guangxi at the surrender."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1938-07",
+   "title": "Wuhan campaign",
+   "items": [
+    "6th, 9th, 27th, 101st, 106th Divisions",
+    "A brigade of the 17th Division"
+   ]
+  },
+  {
+   "date": "1939-12",
+   "title": "Hankou garrison and field army",
+   "items": [
+    "3rd, 6th, 13th, 33rd, 34th, 39th, 40th Divisions",
+    "14th Independent Mixed Brigade, and the 18th from November"
+   ]
+  },
+  {
+   "date": "1941-12",
+   "title": "Before the third Changsha operation",
+   "items": [
+    "3rd, 6th, 13th, 34th, 39th, 40th Divisions",
+    "14th, 18th Independent Mixed Brigades"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "58th Division",
+    "22nd, 88th Independent Mixed Brigades"
+   ]
+  }
+ ],
+ "strengthNote": "More than 360,000 men in the Hunan stage of Ichi-Go.",
+ "sources": [
+  "ja:第11軍 (日本軍)",
+  "ja:第6方面軍 (日本軍)",
+  "ja:大陸打通作戦",
+  "en:Eleventh Army (Japan)",
+  "en:Battle of Wuhan",
+  "en:Battle of Wanjialing",
+  "en:Battle of Nanchang",
+  "en:Battle of Changsha (1939)",
+  "en:Battle of Zaoyang–Yichang",
+  "en:Battle of Changsha (1941)",
+  "en:Battle of Changsha (1941–1942)",
+  "en:Battle of West Hubei",
+  "en:Battle of Changde",
+  "en:Operation Ichi-Go",
+  "bk:hayashi-kogun:50",
+  "bk:hayashi-kogun:89",
+  "bk:hayashi-kogun:90",
+  "bk:hayashi-kogun:189",
+  "bk:zh-atlas:127",
+  "bk:zh-atlas:194",
+  "bk:senshi-090:7"
+ ],
+ "uncertain": [
+  "Casualty figures are the army's own; Chinese claims for the same battles are many times higher.",
+  "The English page dates Anami's appointment 4 April 1941; the Japanese list gives the 10th.",
+  "The date of passing to the 6th Area Army is given as 26 August or September 1944.",
+  "The final headquarters 全県 is taken to be Quanxian, now Quanzhou in Guangxi, not the Fujian port.",
+  "Hayashi gives 23 August 1944 for the order forming the 6th Area Army [[bk:hayashi-kogun:90; bk:hayashi-kogun:189]], three days before the 26 August used for the army's parent change.",
+  "Hayashi writes that the plan called for 'seven or eight divisions' at the core of the 11th Army for Ichi-Go [[bk:hayashi-kogun:89]]; his later list names six (3rd, 13th, 34th, 40th, 58th, 116th) [[bk:hayashi-kogun:90]]. The 116th Division passed to the 20th Army on 27 September.",
+  "The Chinese atlas gives the 11th Army in the Wuhan area after 1938 as seven divisions and two independent mixed brigades, and the strength of the Dec 1941 Changsha attack as over 70,000 men under Anami [[bk:zh-atlas:127; bk:zh-atlas:194]]. For West Hubei in May 1943 it counts about 100,000 men and a Chinese counter-attack from 30 May that pushed the Japanese back across the Yangtze by 10 June [[bk:zh-atlas:194]]; Chinese totals for Japanese losses in the Nanchang, Suizao and First Changsha battles are 13,000 and over 20,000 (Suizao, First Changsha) [[bk:zh-atlas:127]], well above the army's own returns used here.",
+  "The official history's end-1939 list for the army under Okamura Yasuji gives the 3rd, 6th, 13th, 33rd, 34th, 39th (October) and 40th (October) Divisions and the 14th and 18th Independent Mixed Brigades, with the 101st and 106th Divisions ordered home in November; Sonobe held command in December 1940 and Anami in 1941 [[bk:senshi-090:7; bk:senshi-090:199; bk:senshi-090:409]]. Its headquarters was at Hankou [[bk:senshi-090:356]]."
+ ]
+}

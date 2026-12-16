@@ -1,0 +1,145 @@
+{
+ "id": "a18",
+ "name": "18th Army",
+ "ja": "第18軍",
+ "callsign": "猛 Mo (Fierce)",
+ "level": "army",
+ "theatre": "NGS",
+ "hq": "Rabaul → Madang → Wewak",
+ "periods": [
+  {
+   "from": "1942-11-09",
+   "to": "1945-09"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1942-11-16",
+   "army": "aa8"
+  },
+  {
+   "from": "1944-03",
+   "army": "aa2"
+  },
+  {
+   "from": "1944-06",
+   "army": "southern"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Adachi Hatazo",
+   "ja": "安達二十三",
+   "from": "1942-11-09"
+  }
+ ],
+ "tag": "Three divisions wasted away in New Guinea",
+ "summary": "Formed to hold eastern New Guinea when the 17th Army could no longer manage two campaigns. It lost much of the 51st Division at sea in the Bismarck Sea and was driven step by step from Buna, Lae and Finschhafen. The American landings at Hollandia and Aitape in April 1944 cut it off. After a failed attack at Aitape it withdrew into the mountains near Wewak and starved. About 10,000 men were left out of nearly 140,000 sent to eastern New Guinea [[bk:drea-service:108]]. Ness agrees on about 10,000 [[bk:ness-1:55]].",
+ "story": [
+  {
+   "date": "1942-11-16",
+   "title": "Takes over New Guinea",
+   "text": "The army joins the 8th Area Army as Australian and American troops close on Buna and Gona."
+  },
+  {
+   "date": "1942-11-16",
+   "title": "Army ordered formed",
+   "text": "IGHQ ordered the new army on 16 November under Adachi, built around the South Seas and Yamagata detachments, to hold Lae, Salamaua and Buna; Morton notes Adachi had been chief of staff of the North China Area Army and that the 8th Area Army was created over the 17th and 18th Armies [[bk:hayashi-kogun:55; bk:morton-strategy:368]]."
+  },
+  {
+   "date": "1943-01-19",
+   "title": "Reinforcements at Wewak",
+   "text": "The main bodies of the 20th and 41st Divisions land at Wewak in January and February 1943, with the rest at Hansa by the end of May; Morton notes the Allied air blockade forced much of this force to reach Madang overland and by small boats [[bk:hayashi-kogun:67; bk:morton-strategy:368]]. The 51st Division was meant to join them at Lae, with Adachi's headquarters."
+  },
+  {
+   "date": "1943-03-03",
+   "title": "Battle of the Bismarck Sea",
+   "text": "Aircraft sink all eight transports carrying the 51st Division to Lae, with four destroyers. Adachi survives. Of 6,900 troops about 1,200 reach Lae and 2,700 are brought back to Rabaul. Hayashi has about 130 American aircraft striking the convoy on 3 March and sinking every ship; Morton calls the division 'virtually annihilated' [[bk:hayashi-kogun:67; bk:morton-strategy:368]]."
+  },
+  {
+   "date": "1943-09-16",
+   "title": "Lae lost",
+   "text": "IGHQ ordered Lae and Salamaua evacuated on 30 August and the troops concentrated at Madang; Salamaua fell on 11 September and Lae on the 16th. The 51st Division escapes north over the Sarawaket mountains, losing many men to cold and hunger [[bk:hayashi-kogun:67]]."
+  },
+  {
+   "date": "1943-10",
+   "title": "Finschhafen counter-attacks",
+   "text": "The 20th Division attacks the Australian beachhead and is beaten. It retreats along the coast to Sio by January 1944."
+  },
+  {
+   "date": "1944-04-22",
+   "title": "Cut off by Hollandia",
+   "text": "Adachi had put off an order to shift his troops west. Landings at Hollandia and Aitape on 22 April leave the main body, about 50,000 men, stranded in the east; Hayashi's table has the 51st Division sent towards Hollandia, the 20th towards Aitape and the 41st at Wewak. IGHQ ordered the army to western New Guinea on 2 May but the move could not be made [[bk:hayashi-kogun:104]]."
+  },
+  {
+   "date": "1944-07-10",
+   "title": "Attack at Aitape",
+   "text": "The army throws its remaining strength, the whole of the 20th and 41st Divisions and part of the 51st, against the American line on the Driniumor River. Hayashi says it nearly succeeded but was halted on 3 August; after the fall of Biak on 20 June the army had been placed directly under Southern Army [[bk:hayashi-kogun:105]]."
+  },
+  {
+   "date": "1945-09",
+   "title": "Surrender at Wewak",
+   "text": "The survivors surrender at Cape Wom. A further 1,148 die in the holding camp on Mushu Island."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1943-02",
+   "title": "Build-up in New Guinea",
+   "items": [
+    "20th Division (Wewak)",
+    "41st Division (Wewak)",
+    "51st Division (Rabaul and Lae)",
+    "Buna survivors, including the 21st Independent Mixed Brigade"
+   ]
+  },
+  {
+   "date": "1944-04",
+   "title": "Landings at Hollandia and Aitape",
+   "items": [
+    "51st Division (Nakano; ordered towards Hollandia)",
+    "20th Division (ordered towards Aitape)",
+    "41st Division (Mano; Wewak) [[bk:hayashi-kogun:104]]"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "20th Division",
+    "41st Division",
+    "51st Division"
+   ]
+  }
+ ],
+ "strengthNote": "Drea: about 10,000 left of nearly 140,000 Japanese sent to eastern New Guinea, which counts everyone sent rather than the army's first strength [[bk:drea-service:108]]. The English article says 140,000 and barely 13,000, marked as needing a citation [[en:Eighteenth Army (Japan)]].",
+ "sources": [
+  "ja:第18軍 (日本軍)",
+  "en:Eighteenth Army (Japan)",
+  "en:Battle of the Bismarck Sea",
+  "en:Huon Peninsula campaign",
+  "en:Battle of Hollandia",
+  "ja:第20師団 (日本軍)",
+  "ja:第41師団 (日本軍)",
+  "ja:第51師団 (日本軍)",
+  "bk:drea-service:108",
+  "bk:drea-service:238",
+  "bk:ness-1:55",
+  "bk:hayashi-kogun:55",
+  "bk:hayashi-kogun:67",
+  "bk:hayashi-kogun:104",
+  "bk:hayashi-kogun:105",
+  "bk:hayashi-kogun:188",
+  "bk:morton-strategy:368"
+ ],
+ "uncertain": [
+  "The transfer to the 2nd Area Army in March 1944 is supported by the Hollandia article, which has that command giving Adachi orders; the June 1944 move to the Southern Expeditionary Army Group is from general knowledge. The Japanese page confirms only that Southern was the last superior.",
+  "Bismarck Sea losses differ: the army page gives 3,664 lost and 2,427 rescued.",
+  "The Driniumor River name and the October 1943 dating come from the Aitape disambiguation page and general knowledge.",
+  "The Japanese 41st Division page has its main body reaching Wewak in May 1943, while the Bismarck Sea article says the bulk followed on 12 February.",
+  "Drea says the war minister announced the army provisionally on 9 November 1942 and activated it on 16 November [[bk:drea-service:238]]. The period here starts on the announcement date, as the Japanese page does.",
+  "Hayashi's chronology has the 18th Army passing from the 8th to the 2nd Area Army in March 1944 (after 8 March) and under Southern Army directly on 20 June 1944, as used here [[bk:hayashi-kogun:188]].",
+  "Hayashi counts about 10,000 in the army at war's end [[bk:hayashi-kogun:105]], agreeing with Drea and Ness; he gives no figure for the number originally sent.",
+  "Hayashi dates the order forming the army to 16 November 1942, against the 9 November used for the period start [[bk:hayashi-kogun:55]]."
+ ]
+}

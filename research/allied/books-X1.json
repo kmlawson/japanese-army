@@ -1,0 +1,2670 @@
+{
+ "agent": "X1",
+ "units": [
+  {
+   "id": "uk-14army",
+   "name": "Fourteenth Army (British)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1943-10",
+     "to": "1944-03",
+     "place": "Comilla",
+     "ll": [
+      91.18,
+      23.46
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "a28",
+      "a15"
+     ],
+     "note": "Slim takes command of the newly formed Fourteenth Army in Oct 1943 (formerly Eastern Army); HQ was at Comilla when HA-GO struck in Feb 1944. Under it: IV Corps (Assam/Imphal) and XV Corps (Arakan).",
+     "src": [
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:ch15",
+      "bk:pacific-companion:252"
+     ]
+    },
+    {
+     "from": "1944-03",
+     "to": "1944-07",
+     "place": "Imphal",
+     "ll": [
+      93.94,
+      24.82
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a15",
+      "d31",
+      "d15",
+      "d33"
+     ],
+     "note": "Defeats U-GO: IV Corps held Imphal, supplied by air; XXXIII Corps activated and 2nd British and 7th Indian Divisions relieve Kohima (20 Apr) and reopen the road (22 Jun).",
+     "src": [
+      "bk:pacific-companion:109",
+      "bk:pacific-companion:110"
+     ]
+    },
+    {
+     "from": "1944-12",
+     "to": "1945-05",
+     "place": "Shwebo Plain / Irrawaddy",
+     "ll": [
+      95.0,
+      22.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "a15"
+     ],
+     "note": "Operations Capital then Extended Capital: 19th and 20th Indian Divisions cross the Chindwin early Dec 1944; Irrawaddy crossings Jan-Feb 1945; Meiktila taken 3 Mar; race to Rangoon (units from 17th and 26th Indian Divisions meet 6 May).",
+     "src": [
+      "bk:pacific-companion:116",
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-xvcorps",
+   "name": "XV Corps (British Indian)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-07",
+     "to": "1943-04",
+     "place": "Eastern India (Ranchi/Barrackpore)",
+     "ll": [
+      85.33,
+      23.35
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Raised summer 1942 under Slim with 14th and 26th Indian Divisions; Slim then moved to Ranchi to train 70th Division. Eastern Army (Irwin) ran the 1943 Arakan offensive directly; Slim was recalled to form a corps HQ on 5 Apr 1943.",
+     "src": [
+      "bk:holland-burma44:ch1",
+      "bk:pacific-companion:104",
+      "bk:pacific-companion:105"
+     ]
+    },
+    {
+     "from": "1943-11",
+     "to": "1944-02",
+     "place": "Maungdaw-Buthidaung (Arakan)",
+     "ll": [
+      92.37,
+      20.82
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d55",
+      "a28"
+     ],
+     "note": "Christison takes over XV Corps 15 Nov 1943; 5th Indian Div west and 7th east of the Mayu Range, 81st West African Div on the Kaladan; offensive begins 1 Dec 1943; Maungdaw taken Jan 1944.",
+     "src": [
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:ch5",
+      "bk:pacific-companion:108"
+     ]
+    },
+    {
+     "from": "1944-02-04",
+     "to": "1944-02-25",
+     "place": "Sinzweya (Admin Box)",
+     "ll": [
+      92.34,
+      20.77
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d55",
+      "x-sakaguchi"
+     ],
+     "note": "Battle of the Admin Box (HA-GO): XV Corps casualties 3,506, over half in 7th Indian Division; Japanese left 5,000+ dead. Corps HQ a few miles south of Ramu; Slim puts the whole of 26th Indian Division under it on 5 Feb.",
+     "src": [
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:ch20",
+      "bk:holland-burma44:chPostscript"
+     ]
+    },
+    {
+     "from": "1944-03",
+     "to": "1944-03-18",
+     "place": "Buthidaung",
+     "ll": [
+      92.52,
+      20.87
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d55"
+     ],
+     "note": "Corps resumes offensive: Buthidaung falls 12 Mar to 33rd Brigade; Razabil overrun same day; the tunnels taken six days later.",
+     "src": [
+      "bk:holland-burma44:chPostscript"
+     ]
+    },
+    {
+     "from": "1944-12",
+     "to": "1945-05",
+     "place": "Akyab / Ramree (Arakan)",
+     "ll": [
+      92.9,
+      20.15
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d54"
+     ],
+     "note": "Offensive from Dec 1944 under Allied Land Forces SE Asia; Mayu Peninsula and Akyab seized in Jan 1945; 26th Indian Division lands on Ramree late Jan.",
+     "src": [
+      "bk:pacific-companion:113",
+      "bk:pacific-companion:115"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-ivcorps",
+   "name": "IV Corps (British Indian)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1943-10",
+     "to": "1944-03",
+     "place": "Imphal Plain",
+     "ll": [
+      93.94,
+      24.82
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a15"
+     ],
+     "note": "Under Fourteenth Army in Assam: 17th, 20th and 23rd Indian Divisions, 254th Armoured Brigade and 50th Indian Parachute Brigade.",
+     "src": [
+      "bk:pacific-companion:109",
+      "bk:pacific-companion:252"
+     ]
+    },
+    {
+     "from": "1944-03-09",
+     "to": "1944-07",
+     "place": "Imphal",
+     "ll": [
+      93.94,
+      24.82
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d33",
+      "d15",
+      "d31"
+     ],
+     "note": "Besieged on the plain; 17th and 20th Divisions withdrawn into it by 5 Apr; 5th Indian Division flown in; 23rd at Shenam. Road reopened 22 Jun.",
+     "src": [
+      "bk:pacific-companion:109",
+      "bk:pacific-companion:110"
+     ]
+    },
+    {
+     "from": "1944-12",
+     "to": "1945-03",
+     "place": "Kalewa-Nyaungu-Meiktila",
+     "ll": [
+      94.9,
+      21.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a15"
+     ],
+     "note": "Radio-silent move via Kalewa; 7th Indian Division crosses the Irrawaddy at Nyaungu 14 Feb 1945; 17th Indian Div and 255th Armoured Bde attack Meiktila 21 Feb, take it 3 Mar.",
+     "src": [
+      "bk:pacific-companion:116",
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-xxxiiicorps",
+   "name": "XXXIII Corps (British Indian)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-04",
+     "to": "1944-06",
+     "place": "Dimapur-Kohima",
+     "ll": [
+      93.74,
+      25.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d31"
+     ],
+     "note": "Activated to relieve Kohima; 2nd British Division sent from India via Dimapur; Kohima garrison relieved 20 Apr.",
+     "src": [
+      "bk:pacific-companion:110"
+     ]
+    },
+    {
+     "from": "1945-01",
+     "to": "1945-03",
+     "place": "Irrawaddy north of Mandalay",
+     "ll": [
+      96.08,
+      21.97
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "a15"
+     ],
+     "note": "Advances over the Shwebo plain, crosses the Irrawaddy and threatens Mandalay as the 'hammer' against IV Corps' anvil at Meiktila.",
+     "src": [
+      "bk:pacific-companion:116"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-burcorps",
+   "name": "Burma Corps (BURCORPS)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-03-19",
+     "to": "1942-05",
+     "place": "Irrawaddy valley (Prome-Magwe)",
+     "ll": [
+      95.22,
+      18.82
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a15",
+      "d33",
+      "d55"
+     ],
+     "note": "Formal corps structure created 19 Mar 1942 under Slim; held the western (Irrawaddy) side; 17th Indian Division withdrew from Prome, corps fell back towards Magwe, RAF withdrew end March; Commonwealth forces withdrew into India by May.",
+     "src": [
+      "bk:pacific-companion:101"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-burdiv",
+   "name": "1st Burma Division",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1941-12",
+     "to": "1942-03",
+     "place": "Burma",
+     "ll": [
+      96.15,
+      18.0
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d33",
+      "d55"
+     ],
+     "note": "Prewar garrison, 'in the process of being formed' when the campaign began; moved south to reinforce 17th Indian Division after Sittang (late Feb 1942); Dunnigan: two brigades, existed mostly as an administrative unit, destroyed in the 1942 collapse.",
+     "src": [
+      "bk:pacific-companion:100",
+      "bk:pacific-companion:101",
+      "bk:dunnigan-encyc:115"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-17div",
+   "name": "17th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-01",
+     "to": "1942-02-23",
+     "place": "Moulmein-Bilin-Sittang (Burma)",
+     "ll": [
+      97.3,
+      17.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d33",
+      "d55",
+      "a15"
+     ],
+     "note": "Takes up positions at Moulmein early Jan 1942 (taken 31 Jan); withdraws to Bilin, then Sittang; on 23 Feb the bridge was blown with two brigades still on the east bank (two-thirds of its personnel lost; below 40 percent strength).",
+     "src": [
+      "bk:pacific-companion:73",
+      "bk:pacific-companion:101",
+      "bk:pacific-companion:252"
+     ]
+    },
+    {
+     "from": "1942-03",
+     "to": "1942-05",
+     "place": "Prome",
+     "ll": [
+      95.22,
+      18.82
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d33",
+      "d55"
+     ],
+     "note": "Breaks north through the Japanese 7 Mar; withdraws from Prome after heavy fighting; retreats to India by May 1942 (Dunnigan: with 7th Armoured Brigade formed backbone of resistance at Salween, Sittang and Prome).",
+     "src": [
+      "bk:pacific-companion:101",
+      "bk:dunnigan-encyc:283"
+     ]
+    },
+    {
+     "from": "1944-03",
+     "to": "1944-07",
+     "place": "Tiddim Road / southern Imphal Plain",
+     "ll": [
+      93.66,
+      23.37
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d33"
+     ],
+     "note": "Withdrawn into Imphal with difficulty by 5 Apr 1944; covered the southern entrances to the plain.",
+     "src": [
+      "bk:pacific-companion:109",
+      "bk:pacific-companion:110"
+     ]
+    },
+    {
+     "from": "1945-02-21",
+     "to": "1945-05",
+     "place": "Meiktila",
+     "ll": [
+      95.86,
+      20.88
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a15"
+     ],
+     "note": "With 255th Armoured Brigade attacks Meiktila 21 Feb 1945, takes it 3 Mar; then leapfrogs 5th Indian Division down the Meiktila-Rangoon road; meets 26th Division units 6 May.",
+     "src": [
+      "bk:pacific-companion:116",
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-5div",
+   "name": "5th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-11",
+     "to": "1944-03",
+     "place": "Maungdaw-Razabil (Arakan, west of Mayu Range)",
+     "ll": [
+      92.37,
+      20.82
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d55",
+      "x-sakaguchi"
+     ],
+     "note": "Briggs commanding; XV Corps; brigades 9th, 123rd, 161st. Holds line Razabil-Maungdaw during HA-GO; 9th Brigade HQ and B Echelon in Admin Box; 2nd West Yorks sent over Ngakyedauk Pass 6 Feb; 3/7th Rajputs meet the Box at Ngakyedauk Pass 22 Feb. Replaced in Arakan by 25th Indian Division later in Feb.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:ch20"
+     ]
+    },
+    {
+     "from": "1944-03",
+     "to": "1944-06-22",
+     "place": "Imphal / Ukhrul",
+     "ll": [
+      93.94,
+      24.82
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d15",
+      "d31"
+     ],
+     "note": "161st Brigade flown to Kohima end March; the other two brigades flown to Imphal for the Ukhrul sector; reinforces Imphal by 5 Apr; units meet the Kohima relief force on 22 Jun.",
+     "src": [
+      "bk:pacific-companion:110",
+      "bk:pacific-companion:252"
+     ]
+    },
+    {
+     "from": "1944-07",
+     "to": "1944-09",
+     "place": "Tiddim Road",
+     "ll": [
+      93.66,
+      23.37
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d33"
+     ],
+     "note": "Ordered south down the Tiddim Road after 9 Jul to destroy the 33rd Divisional Group.",
+     "src": [
+      "bk:pacific-companion:110"
+     ]
+    },
+    {
+     "from": "1945-03",
+     "to": "1945-05",
+     "place": "Meiktila-Rangoon road",
+     "ll": [
+      95.86,
+      20.88
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Leapfrogs with 17th Indian Division on the Meiktila-Rangoon axis.",
+     "src": [
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-7div",
+   "name": "7th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-09",
+     "to": "1944-02-03",
+     "place": "Mayu Range east side (Buthidaung front)",
+     "ll": [
+      92.52,
+      20.87
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d55"
+     ],
+     "note": "Raised 1940, first in action Sep 1943 (Dunnigan; Companion: replaces 26th Div in XV Corps by early autumn). Messervy commanding from summer 1943; brigades 33rd, 89th, 114th; plans to take Buthidaung (Jan 1944).",
+     "src": [
+      "bk:dunnigan-encyc:283",
+      "bk:pacific-companion:252",
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:ch12"
+     ]
+    },
+    {
+     "from": "1944-02-04",
+     "to": "1944-02-24",
+     "place": "Sinzweya (Admin Box)",
+     "ll": [
+      92.34,
+      20.77
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d55",
+      "x-sakaguchi"
+     ],
+     "note": "HQ at Laung Chaung overrun 6 Feb; Messervy's HQ falls back to the Admin Box; the division is cut off 7 Feb and supplied by air (2,300 tons dropped); linked up with reinforcements from the north by 24 Feb.",
+     "src": [
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:ch14",
+      "bk:pacific-companion:108"
+     ]
+    },
+    {
+     "from": "1944-04-20",
+     "to": "1944-07",
+     "place": "Kohima",
+     "ll": [
+      94.1,
+      25.67
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d31",
+      "d15"
+     ],
+     "note": "Second major reinforcement after Kohima garrison relieved 20 Apr; with 2nd British Division pushes south to destroy 31st and 15th Divisions and link with Imphal.",
+     "src": [
+      "bk:pacific-companion:110"
+     ]
+    },
+    {
+     "from": "1945-02-14",
+     "to": "1945-05",
+     "place": "Nyaungu (Irrawaddy)",
+     "ll": [
+      94.9,
+      21.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a15"
+     ],
+     "note": "Crosses and lands at Nyaungu 14 Feb 1945 against minimal opposition (IV Corps); later advances down the Irrawaddy basin with 20th Indian Division.",
+     "src": [
+      "bk:pacific-companion:117"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-26div",
+   "name": "26th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-03",
+     "to": "1943-09",
+     "place": "Arakan",
+     "ll": [
+      92.37,
+      20.82
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d55"
+     ],
+     "note": "Dunnigan: into action on the Burma front spring 1943, withdrawn Sep 1943. Holland: its commander Lomax took over 14th Division after Lloyd was sacked in April 1943. Dunnigan adds that it was 'not employed again', which Holland and the Companion contradict (see next rows).",
+     "src": [
+      "bk:dunnigan-encyc:283",
+      "bk:holland-burma44:ch1"
+     ]
+    },
+    {
+     "from": "1944-01",
+     "to": "1944-02-05",
+     "place": "Chittagong",
+     "ll": [
+      91.83,
+      22.34
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Reserve division of XV Corps (Lomax; brigades 4th, 36th, 71st); Slim orders it south 4-5 Feb 1944 and puts the whole division under XV Corps.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:ch15"
+     ]
+    },
+    {
+     "from": "1944-02-06",
+     "to": "1944-02-16",
+     "place": "Bawli Bazar - Taung Bazar",
+     "ll": [
+      92.37,
+      20.68
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d55",
+      "x-sakaguchi"
+     ],
+     "note": "71st Brigade reaches Bawli Bazar 6 Feb; 1st Lincolns (71st Bde) make contact with the Admin Box 15-16 Feb; 4th Brigade and the 81st West African Reconnaissance Regiment push in from the north; 1/18th Garhwal Rifles lent to 5th Division.",
+     "src": [
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:ch20",
+      "bk:holland-burma44:ch24"
+     ]
+    },
+    {
+     "from": "1945-01",
+     "to": "1945-05-03",
+     "place": "Ramree / Rangoon",
+     "ll": [
+      93.7,
+      19.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Lands on Ramree Island late Jan 1945; withdrawn for amphibious training; lands south of Rangoon in late April and takes the city 3 May 1945.",
+     "src": [
+      "bk:pacific-companion:115"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-25div",
+   "name": "25th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02",
+     "to": "1944-04",
+     "place": "Arakan",
+     "ll": [
+      92.37,
+      20.82
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d55"
+     ],
+     "note": "Brought up to replace 5th Indian Division later in Feb 1944; Dunnigan: raised 1942, completed training only early 1944.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:dunnigan-encyc:283"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-9bde",
+   "name": "9th Indian Infantry Brigade",
+   "nation": "IN",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-02-05",
+     "to": "1944-02-22",
+     "place": "Sinzweya (Admin Box)",
+     "ll": [
+      92.34,
+      20.77
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d55"
+     ],
+     "note": "Brig Evans takes command of the Box 6 Feb ('hold at all costs'); HQ under Brig Salomons alongside King Cole's 24th LAA/AT Regt HQ. 2nd West Yorks, 3/9th Jat, 3/14th Punjab.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:ch13",
+      "bk:holland-burma44:chTimeline"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-33bde",
+   "name": "33rd Indian Infantry Brigade",
+   "nation": "IN",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1943-11",
+     "to": "1944-03-12",
+     "place": "Letwedet-Buthidaung",
+     "ll": [
+      92.52,
+      20.87
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d55"
+     ],
+     "note": "1st Queen's, 4/15th Punjab, 4/1st Gurkhas; forward positions east of the Mayu Range from end Nov 1943; fire on 4/5 Feb 1944; takes Buthidaung 12 Mar 1944.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:ch5",
+      "bk:holland-burma44:ch22",
+      "bk:holland-burma44:chPostscript"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-89bde",
+   "name": "89th Indian Infantry Brigade",
+   "nation": "IN",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-01",
+     "to": "1944-02-16",
+     "place": "Awlanbyin-Taung Bazar",
+     "ll": [
+      92.45,
+      20.87
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d55"
+     ],
+     "note": "7th Div reserve in Jan; ordered north 4 Feb to intercept the Tanahashi column near Ingyaung; 4/8th Gurkhas reach the Box; brigade HQ and 2nd KOSB reach the Box early 16 Feb; Crowther takes the eastern sector.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:ch24"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-114bde",
+   "name": "114th Indian Infantry Brigade",
+   "nation": "IN",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1943-11",
+     "to": "1944-02",
+     "place": "Pyinshe Kala Ridge / Kalapanzin",
+     "ll": [
+      92.55,
+      20.95
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d55"
+     ],
+     "note": "Roberts commanding; 1st Somerset LI, 4/14th Punjab, 4/5th Gurkhas; seizes hills east of the Kalapanzin River and the Pyinshe Kala Ridge in Jan 1944; advances along the ridge towards Taung Bazar Feb; ridge found abandoned later in Feb.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:ch12",
+      "bk:holland-burma44:ch22",
+      "bk:holland-burma44:ch24"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-161bde",
+   "name": "161st Indian Infantry Brigade",
+   "nation": "IN",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-02",
+     "to": "1944-03",
+     "place": "Arakan",
+     "ll": [
+      92.37,
+      20.82
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "4th Royal West Kents, 1/1st Punjab, 3/7th Rajputs; in 5th Indian Div.",
+     "src": [
+      "bk:holland-burma44:chOOB"
+     ]
+    },
+    {
+     "from": "1944-03-28",
+     "to": "1944-06-22",
+     "place": "Kohima",
+     "ll": [
+      94.1,
+      25.67
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d31"
+     ],
+     "note": "Flown from the Arakan to Kohima at the end of March and in position just as the Japanese closed in; fights the attritional battle at Kohima.",
+     "src": [
+      "bk:pacific-companion:110",
+      "bk:pacific-companion:252"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-50parabde",
+   "name": "50th Indian Parachute Brigade",
+   "nation": "IN",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-03",
+     "to": "1944-03",
+     "place": "Sangshak",
+     "ll": [
+      94.38,
+      25.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d31",
+      "d15"
+     ],
+     "note": "Part of IV Corps' order of battle; puts up a staunch defence at Sangshak, holding up the Japanese advance towards Kohima and Imphal.",
+     "src": [
+      "bk:pacific-companion:109"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-9div",
+   "name": "9th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1941-12",
+     "to": "1942-02-15",
+     "place": "Malaya-Singapore",
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "a25"
+     ],
+     "note": "Dunnigan: raised early 1941, ill-trained and understrength in Malaya; mauled 'attempting to defend Kuala Lumpur' (note: not corroborated by other books we hold); remnants surrendered on Singapore 15 Feb 1942.",
+     "src": [
+      "bk:dunnigan-encyc:283"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-11div",
+   "name": "11th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1941-12",
+     "to": "1942-02-15",
+     "place": "Malaya-Singapore",
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "a25"
+     ],
+     "note": "Green, missing one brigade; in the Malayan garrison Dec 1941, retreated to Singapore, surrendered 15 Feb 1942.",
+     "src": [
+      "bk:dunnigan-encyc:283"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-kuching-bn",
+   "name": "Indian battalion at Kuching (Sarawak)",
+   "nation": "IN",
+   "branch": "army",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1941-12-22",
+     "to": "1942-04-01",
+     "place": "Kuching",
+     "ll": [
+      110.35,
+      1.55
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-kawaguchi"
+     ],
+     "note": "Defending Indian battalion lost heavily when 1st-2nd/124th landed at Kuching 22 Dec 1941, retreated into northwest Dutch Borneo and surrendered 1 Apr 1942.",
+     "src": [
+      "bk:rottman-conquest:75"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-2div",
+   "name": "2nd (British) Infantry Division",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-04",
+     "to": "1944-03",
+     "place": "India",
+     "ll": [
+      77.2,
+      28.6
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Shipped to India Apr-Jun 1942.",
+     "src": [
+      "bk:dunnigan-encyc:115"
+     ]
+    },
+    {
+     "from": "1944-04",
+     "to": "1944-06",
+     "place": "Dimapur-Kohima",
+     "ll": [
+      93.74,
+      25.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d31",
+      "d15"
+     ],
+     "note": "Sent from India via Dimapur under the new XXXIII Corps; Kohima garrison relieved 20 Apr; pushes south with 7th Indian Division to destroy the Japanese 31st and 15th Divisions.",
+     "src": [
+      "bk:pacific-companion:110",
+      "bk:dunnigan-encyc:115"
+     ]
+    },
+    {
+     "from": "1945-02-24",
+     "to": "1945-03",
+     "place": "Irrawaddy south of Mandalay",
+     "ll": [
+      96.0,
+      21.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a15"
+     ],
+     "note": "Crosses the Irrawaddy 24 Feb 1945 (Companion); Dunnigan: pulled back to India in March 1945 to retrain for Thailand/Malaya.",
+     "src": [
+      "bk:pacific-companion:117",
+      "bk:dunnigan-encyc:115"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-36div",
+   "name": "36th (British) Infantry Division",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-01",
+     "to": "1944-02-15",
+     "place": "Calcutta - Chittagong",
+     "ll": [
+      91.83,
+      22.34
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "In Calcutta end Jan 1944, brought to Chittagong as reserve to replace 26th Indian Div; due at Chittagong by 15 Feb.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:chTimeline"
+     ]
+    },
+    {
+     "from": "1944-02-16",
+     "to": "1944-03",
+     "place": "Goppe Pass",
+     "ll": [
+      92.31,
+      20.95
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d55"
+     ],
+     "note": "Advancing from the north, clearing the Goppe Pass towards the Admin Box in late Feb.",
+     "src": [
+      "bk:holland-burma44:ch24",
+      "bk:holland-burma44:chOOB"
+     ]
+    },
+    {
+     "from": "1945-02",
+     "to": "1945-05",
+     "place": "Mandalay-Rangoon",
+     "ll": [
+      96.08,
+      21.97
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Dunnigan: originally 36th Indian Division, transferred to the British Army mid-1944; fought in liberation of Mandalay and Rangoon Feb-May 1945 (not corroborated in our other books; Rangoon fell to 26th Indian Div amphibious landing 3 May per Companion).",
+     "src": [
+      "bk:dunnigan-encyc:115",
+      "bk:dunnigan-encyc:283"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-70div",
+   "name": "70th (British) Division",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-07",
+     "to": "1943-04",
+     "place": "Ranchi",
+     "ll": [
+      85.33,
+      23.35
+     ],
+     "q": "disputed",
+     "r": 0,
+     "vs": [],
+     "note": "Holland: Slim, after XV Corps was raised (1942), is given 70th British Division and 50th Armoured Brigade at Ranchi for jungle training. Dunnigan: division shipped to India only in Sep 1943, then broken up to form the Chindits. Dates conflict; kept both.",
+     "src": [
+      "bk:holland-burma44:ch1",
+      "bk:dunnigan-encyc:115"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-18div",
+   "name": "18th (British) Infantry Division",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-01-29",
+     "to": "1942-02-15",
+     "place": "Singapore",
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a25",
+      "d5",
+      "d18"
+     ],
+     "note": "Arrives Singapore 29 Jan 1942 (HQ and two brigades disembarked barely two weeks before the fall); surrendered 15 Feb. Churchill had wanted it diverted to Rangoon; blocked by Australian protest.",
+     "src": [
+      "bk:dunnigan-encyc:115",
+      "bk:pacific-companion:70",
+      "bk:pacific-companion:72"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-1malayabde",
+   "name": "1st Malaya Infantry Brigade",
+   "nation": "UK",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1941-12",
+     "to": "1942-02-14",
+     "place": "Singapore",
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "q": "disputed",
+     "r": 0,
+     "vs": [
+      "a25"
+     ],
+     "note": "British, Indian and Malay battalion each; Dunnigan says surrendered 14 Feb 1942 (other sources give 15 Feb for Singapore's surrender).",
+     "src": [
+      "bk:dunnigan-encyc:115"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-2malayabde",
+   "name": "2nd Malaya Infantry Brigade",
+   "nation": "UK",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1940-09",
+     "to": "1942-02-14",
+     "place": "Singapore",
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "q": "disputed",
+     "r": 0,
+     "vs": [
+      "a25"
+     ],
+     "note": "Formed Sep 1940 from British and Indian troops; garrison of Fortress Singapore; captured 14 Feb 1942 per Dunnigan.",
+     "src": [
+      "bk:dunnigan-encyc:115"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-7armdbde",
+   "name": "7th Armoured Brigade",
+   "nation": "UK",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1942-02",
+     "to": "1942-05",
+     "place": "Burma",
+     "ll": [
+      96.15,
+      18.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d33",
+      "d55"
+     ],
+     "note": "Landed in Burma Feb 1942; with 17th Indian Division the backbone of resistance; briefly attached to the Chinese 38th Division; withdrawn to India May 1942.",
+     "src": [
+      "bk:dunnigan-encyc:115",
+      "bk:pacific-companion:101"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wa-81div",
+   "name": "81st (West African) Division",
+   "nation": "WA",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-08",
+     "to": "1943-12",
+     "place": "India",
+     "ll": [
+      91.2,
+      23.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Formed Mar 1943 in Nigeria; in India Aug-Dec 1943.",
+     "src": [
+      "bk:dunnigan-encyc:115"
+     ]
+    },
+    {
+     "from": "1943-12",
+     "to": "1944-04",
+     "place": "Kaladan Valley",
+     "ll": [
+      92.9,
+      20.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d55"
+     ],
+     "note": "Two brigades in the Kaladan Valley east of the Mayu Range, supplied wholly by air; put pressure on Japanese flank; not directly in the Admin Box battle; 81st Reconnaissance Regiment attached to 26th Indian Division and pushed towards Taung Bazar from the north (Feb).",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:ch12",
+      "bk:holland-burma44:ch15",
+      "bk:holland-burma44:ch20",
+      "bk:pacific-companion:108"
+     ]
+    },
+    {
+     "from": "1944-04",
+     "to": "1945-03",
+     "place": "Arakan/Burma",
+     "ll": [
+      92.9,
+      20.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d54"
+     ],
+     "note": "Dunnigan: served in Burma until March 1945, 'taking part in the British landings in the Arakan'.",
+     "src": [
+      "bk:dunnigan-encyc:115"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wa-82div",
+   "name": "82nd (West African) Division",
+   "nation": "WA",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-08",
+     "to": "1945-08",
+     "place": "Arakan",
+     "ll": [
+      92.9,
+      20.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d54"
+     ],
+     "note": "Formed Aug 1943 in Nigeria (partly illegible OCR); in India Aug-Nov 1944, then Burma until war's end in the Arakan campaign.",
+     "src": [
+      "bk:dunnigan-encyc:115"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ea-11div",
+   "name": "11th (East African) Division",
+   "nation": "EA",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-06",
+     "to": "1945-04",
+     "place": "Burma (Tiddim Road)",
+     "ll": [
+      93.66,
+      23.37
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d33"
+     ],
+     "note": "Formed Feb 1943; in Burma June 1944-April 1945. After 9 Jul 1944 ordered to follow along the flank (Tiddim Road) to destroy Fifteenth Army elements.",
+     "src": [
+      "bk:dunnigan-encyc:115",
+      "bk:pacific-companion:110"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-chindits-77bde",
+   "name": "77th Indian Infantry Brigade (Chindits)",
+   "nation": "IN",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1943-02",
+     "to": "1943-04",
+     "place": "Chindwin-Irrawaddy, central Burma",
+     "ll": [
+      95.5,
+      23.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a15",
+      "d18",
+      "d33"
+     ],
+     "note": "First Chindit expedition: Wingate's brigade crosses the Chindwin north of Kalewa and penetrates central Burma; Fifteenth Army mops up from mid-March 1943; about 3,000 men, about a third lost.",
+     "src": [
+      "bk:hayashi-kogun:92",
+      "bk:pacific-companion:105",
+      "bk:dunnigan-encyc:169"
+     ]
+    },
+    {
+     "from": "1944-03",
+     "to": "1944-06",
+     "place": "Mogaung",
+     "ll": [
+      96.9,
+      25.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "note": "Second expedition: flown into strongholds from 11 Mar 1944; on 4 Jun Chindit brigades attack towards Mogaung (Calvert); lost nearly 1,600 men in the Myitkyina operation (Dunnigan).",
+     "src": [
+      "bk:pacific-companion:111",
+      "bk:pacific-companion:112",
+      "bk:dunnigan-encyc:169"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-chindits",
+   "name": "Special Force (Chindits)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-03-05",
+     "to": "1944-08",
+     "place": "Northern Burma (strongholds)",
+     "ll": [
+      96.0,
+      24.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18",
+      "a15"
+     ],
+     "note": "Second operation: six brigades, over 23,000 men; Wingate killed in air crash late March, Lentaigne succeeds; aim to cut 18th Division's communications and support Stilwell on Myitkyina; withdrawn late June, unit disbanded after returning to India. Dunnigan lists brigades: 3rd West African, 14th, 16th, 23rd British, 77th and 111th Indian; 3rd Indian Division disbanded 1943 to help form it, 70th Division broken up too.",
+     "src": [
+      "bk:pacific-companion:110",
+      "bk:pacific-companion:111",
+      "bk:pacific-companion:112",
+      "bk:dunnigan-encyc:169",
+      "bk:dunnigan-encyc:283",
+      "bk:dunnigan-encyc:115"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-chindits-14bde",
+   "name": "14th (British) Infantry Brigade (Chindits)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-03",
+     "to": "1944-06",
+     "place": "Northern Burma (strongholds)",
+     "ll": [
+      96.0,
+      24.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "note": "One of the six Chindit brigades of the second expedition, March-June 1944 (Dunnigan lists the brigade; place from the Companion's description of strongholds and Mogaung).",
+     "src": [
+      "bk:dunnigan-encyc:169",
+      "bk:pacific-companion:110"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-chindits-16bde",
+   "name": "16th (British) Infantry Brigade (Chindits)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-03",
+     "to": "1944-06",
+     "place": "Northern Burma (strongholds)",
+     "ll": [
+      96.0,
+      24.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "note": "One of the six Chindit brigades of the second expedition, March-June 1944 (Dunnigan lists the brigade; place from the Companion's description of strongholds and Mogaung).",
+     "src": [
+      "bk:dunnigan-encyc:169",
+      "bk:pacific-companion:110"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-chindits-23bde",
+   "name": "23rd (British) Infantry Brigade (Chindits)",
+   "nation": "UK",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-03",
+     "to": "1944-06",
+     "place": "Northern Burma (strongholds)",
+     "ll": [
+      96.0,
+      24.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "note": "One of the six Chindit brigades of the second expedition, March-June 1944 (Dunnigan lists the brigade; place from the Companion's description of strongholds and Mogaung).",
+     "src": [
+      "bk:dunnigan-encyc:169",
+      "bk:pacific-companion:110"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-chindits-111bde",
+   "name": "111th Indian Infantry Brigade (Chindits)",
+   "nation": "IN",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-03",
+     "to": "1944-06",
+     "place": "Northern Burma (strongholds)",
+     "ll": [
+      96.0,
+      24.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "note": "One of the six Chindit brigades of the second expedition, March-June 1944 (Dunnigan lists the brigade; place from the Companion's description of strongholds and Mogaung).",
+     "src": [
+      "bk:dunnigan-encyc:169",
+      "bk:pacific-companion:110"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-chindits-3wabde",
+   "name": "3rd West African Brigade (Chindits)",
+   "nation": "WA",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-03",
+     "to": "1944-06",
+     "place": "Northern Burma (strongholds)",
+     "ll": [
+      96.0,
+      24.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "note": "One of the six Chindit brigades of the second expedition, March-June 1944 (Dunnigan lists the brigade; place from the Companion's description of strongholds and Mogaung).",
+     "src": [
+      "bk:dunnigan-encyc:169",
+      "bk:pacific-companion:110"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-1army-burma",
+   "name": "Chinese First Army (Hukawng Valley)",
+   "nation": "CN",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1944-01",
+     "to": "1944-06-16",
+     "place": "Hukawng Valley - Kamaing",
+     "ll": [
+      96.7,
+      25.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "note": "Newly activated, two or three divisions; attacking the Japanese 18th Division from about mid-Jan 1944, advancing to Kamaing district; pushed to Kamaing 16 Jun.",
+     "src": [
+      "bk:hayashi-kogun:95",
+      "bk:hayashi-kogun:97"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-yforce",
+   "name": "Chinese forces on the Salween (Yunnan)",
+   "nation": "CN",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1944-01",
+     "to": "1944-09",
+     "place": "Upper Salween (Yunnan)",
+     "ll": [
+      98.9,
+      25.1
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "note": "Hayashi: no less than ten Chinese divisions crossed the Upper Salween (p.95), later described as some 16 divisions counterattacking the Japanese 56th Division (p.98); Hui-tung Bridge crossing at stake. Counts disagree within the book.",
+     "src": [
+      "bk:hayashi-kogun:95",
+      "bk:hayashi-kogun:98"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-burma42",
+   "name": "Chinese Expeditionary forces in Burma 1942",
+   "nation": "CN",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1942-03",
+     "to": "1942-05",
+     "place": "Sittang valley - Mandalay",
+     "ll": [
+      96.5,
+      20.0
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d55",
+      "d33"
+     ],
+     "note": "Chinese forces entered Burma and covered the Sittang River valley and the plains towards Mandalay (March 1942); outfought and forced to withdraw to China. One Chinese division (38th) briefly had 7th Armoured Brigade attached.",
+     "src": [
+      "bk:pacific-companion:101",
+      "bk:dunnigan-encyc:115"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-8div",
+   "name": "8th Australian Division (AIF)",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1941-12",
+     "to": "1942-02-15",
+     "place": "Malaya-Singapore",
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a25"
+     ],
+     "note": "Most of the division sent to Malaya 1941; in action by mid-Jan 1942, 1,700 killed and 1,300 wounded; the remaining 15,000 captured at the fall of Singapore 15 Feb. Single battalions were detached to New Britain, Ambon and Timor.",
+     "src": [
+      "bk:pacific-companion:143",
+      "bk:pacific-companion:144"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-rabaul-garrison",
+   "name": "Australian garrison at Rabaul",
+   "nation": "AU",
+   "branch": "army",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-01-23",
+     "to": "1942-01-23",
+     "place": "Rabaul",
+     "ll": [
+      152.17,
+      -4.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-southseas"
+     ],
+     "note": "About 1,400 Australian troops with no fortifications or combat aircraft, no effort to reinforce or evacuate; routed by the South Seas Detachment landing after midnight on the 23rd; survivors headed for the north coast.",
+     "src": [
+      "bk:rottman-conquest:86"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-ambon-bn",
+   "name": "Australian reinforced battalion at Ambon",
+   "nation": "AU",
+   "branch": "army",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-01-30",
+     "to": "1942-02-01",
+     "place": "Ambon",
+     "ll": [
+      128.18,
+      -3.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-ito"
+     ],
+     "note": "Reinforced Australian battalion of 1,170 and 2,800 NEI troops defended the Laitimor Peninsula; Japanese SNLF and the Ito Detachment landed night of 30/31 Jan; Dutch surrendered 31 Jan, Australians 1 Feb.",
+     "src": [
+      "bk:rottman-conquest:78"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-timor-force",
+   "name": "Australian-Dutch force on Dutch Timor",
+   "nation": "AU",
+   "branch": "army",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-02-20",
+     "to": "1942-02-24",
+     "place": "Koepang (Dutch Timor)",
+     "ll": [
+      123.58,
+      -10.17
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-ito",
+      "d48"
+     ],
+     "note": "600 Dutch and 1,320 Australian troops defended Dutch Timor; Yokosuka 3rd SNLF landed 20 Feb behind them and 350 paratroopers dropped; Australians withdrew into Portuguese Timor on the 24th, the 250 survivors joining the commando company.",
+     "src": [
+      "bk:rottman-conquest:78",
+      "bk:rottman-conquest:80"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-timor-commandos",
+   "name": "Australian commandos, Portuguese Timor",
+   "nation": "AU",
+   "branch": "army",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-02",
+     "to": "1942-12",
+     "place": "Dili / East Timor",
+     "ll": [
+      125.57,
+      -8.55
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "x-ito",
+      "d48"
+     ],
+     "note": "320 Australian commandos and 260 Dutch occupied Dili; after the Japanese landing there on 20 Feb they fought a guerrilla war on East Timor, first tying down the Ito Detachment and later the entire relieving 48th Division.",
+     "src": [
+      "bk:rottman-conquest:79",
+      "bk:rottman-conquest:80"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-java-troops",
+   "name": "Australian troops on Java",
+   "nation": "AU",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1942-02",
+     "to": "1942-03-12",
+     "place": "Bandoeng",
+     "ll": [
+      107.6,
+      -6.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d2",
+      "d48",
+      "x-shoji"
+     ],
+     "note": "About 3,000 Australian (and 3,500 British, one US artillery battalion) troops backed three Dutch 'divisions'; surrendered 12 Mar 1942 (5,600 British, 2,800 Australians, 900 Americans). Companion says only two Australian battalions remained; counts differ.",
+     "src": [
+      "bk:rottman-conquest:80",
+      "bk:rottman-conquest:82",
+      "bk:pacific-companion:72"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-6div",
+   "name": "6th Australian Division (AIF)",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-02",
+     "to": "1942-03",
+     "place": "Indian Ocean (convoys homeward)",
+     "ll": [
+      75.0,
+      -5.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Two of the three AIF divisions from the Middle East were crossing the Indian Ocean in Feb 1942; Wavell/Churchill sought to divert them to Rangoon; Australia refused and on 23 Feb ordered them home (Morton names the 6th and 7th).",
+     "src": [
+      "bk:morton-strategy:176",
+      "bk:pacific-companion:72",
+      "bk:pacific-companion:144"
+     ]
+    },
+    {
+     "from": "1942-09",
+     "to": "1942-11",
+     "place": "Papua",
+     "ll": [
+      147.15,
+      -9.45
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "x-southseas"
+     ],
+     "note": "A brigade of the 6th Division reinforces the Australians for the counteroffensive over the Owen Stanleys (after 18 Sep 1942).",
+     "src": [
+      "bk:pacific-companion:148"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-7div",
+   "name": "7th Australian Division (AIF)",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-04",
+     "to": "1942-08",
+     "place": "Australia (held in reserve)",
+     "ll": [
+      153.03,
+      -27.47
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Returned from the Middle East to Australia; MacArthur kept his best troops, the 7th Division, back for the planned offensive.",
+     "src": [
+      "bk:pacific-companion:144"
+     ]
+    },
+    {
+     "from": "1942-08-26",
+     "to": "1942-09-02",
+     "place": "Milne Bay",
+     "ll": [
+      150.4,
+      -10.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-southseas"
+     ],
+     "note": "A brigade of the 7th Division with a militia brigade drove back the Japanese marines and forced them to evacuate; Rottman: Japanese Milne Bay assault fails.",
+     "src": [
+      "bk:pacific-companion:146",
+      "bk:rottman-south:49"
+     ]
+    },
+    {
+     "from": "1942-08-26",
+     "to": "1942-09-30",
+     "place": "Kokoda Trail (Isurava)",
+     "ll": [
+      147.6,
+      -8.95
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-southseas"
+     ],
+     "note": "21st Brigade (Potts) relieves the 39th Battalion from 26 Aug; 21st relieved by 25th Brigade.",
+     "src": [
+      "bk:pacific-companion:146",
+      "bk:pacific-companion:147"
+     ]
+    },
+    {
+     "from": "1942-11",
+     "to": "1943-01-22",
+     "place": "Buna-Gona",
+     "ll": [
+      148.4,
+      -8.65
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-southseas",
+      "d38",
+      "x-229inf"
+     ],
+     "note": "With 32nd US Division in the Buna, Gona, Sanananda battles; Gona and Basabua fall 8-9 Dec; whole Buna-Gona phase needed seven Australian brigades and four US regiments; 18th Australian Brigade committed at Buna; Papuan campaign ends 22 Jan 1943.",
+     "src": [
+      "bk:pacific-companion:148",
+      "bk:pacific-companion:149",
+      "bk:rottman-south:75",
+      "bk:rottman-south:77"
+     ]
+    },
+    {
+     "from": "1943-09-05",
+     "to": "1943-09-16",
+     "place": "Nadzab-Lae",
+     "ll": [
+      147.0,
+      -6.73
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d51",
+      "a18"
+     ],
+     "note": "First troops flown into Nadzab after US parachute regiment drop; advance eastward down the Markham Valley from the 10th; Lae captured 16 Sep 1943.",
+     "src": [
+      "bk:pacific-companion:149",
+      "bk:morton-strategy:563",
+      "bk:rottman-south:84"
+     ]
+    },
+    {
+     "from": "1943-09-19",
+     "to": "1944-01-31",
+     "place": "Ramu Valley - Shaggy Ridge",
+     "ll": [
+      146.1,
+      -5.95
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d20",
+      "d41",
+      "d51"
+     ],
+     "note": "Reverses axis into the Ramu Valley (21st Bde at Kaiapit 20 Sep 1943), then the Finisterre range; Shaggy Ridge high point taken 31 Jan 1944; elements met the 32nd US Division 21 Mar 1944; relieved by 11th Australian Division.",
+     "src": [
+      "bk:pacific-companion:149",
+      "bk:pacific-companion:150",
+      "bk:morton-strategy:582"
+     ]
+    },
+    {
+     "from": "1945-07-01",
+     "to": "1945-07-01",
+     "place": "Balikpapan",
+     "ll": [
+      116.83,
+      -1.27
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Landing 1 July 1945, 'the last large-scale amphibious operation of the war'; Blamey had opposed it.",
+     "src": [
+      "bk:pacific-companion:154",
+      "bk:pacific-companion:155"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-9div",
+   "name": "9th Australian Division (AIF)",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-10",
+     "to": "1943-02",
+     "place": "Middle East (El Alamein)",
+     "ll": [
+      28.9,
+      30.8
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Kept in the Middle East during 1942; returned to Australia in early 1943.",
+     "src": [
+      "bk:pacific-companion:144",
+      "bk:pacific-companion:148"
+     ]
+    },
+    {
+     "from": "1943-09-04",
+     "to": "1943-09-16",
+     "place": "East of Lae",
+     "ll": [
+      147.2,
+      -6.75
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d51",
+      "a18"
+     ],
+     "note": "Amphibious landing east of Lae on 4 Sep: one brigade 16 miles east, another four miles closer (Morton); an Australian division landed 18 miles south of Lae (Rottman). Position wording differs.",
+     "src": [
+      "bk:morton-strategy:563",
+      "bk:pacific-companion:149",
+      "bk:rottman-south:84"
+     ]
+    },
+    {
+     "from": "1943-09-22",
+     "to": "1943-12",
+     "place": "Finschhafen-Sattelberg",
+     "ll": [
+      147.85,
+      -6.62
+     ],
+     "q": "disputed",
+     "r": 0,
+     "vs": [
+      "d20",
+      "d41",
+      "d51"
+     ],
+     "note": "Morton and Rottman: one brigade landed at Finschhafen 22 Sep 1943, town and airfield taken 2 Oct; Companion: 'on October 2 the 9th Division conducted an amphibious landing' (probably the capture date). Sattelberg attacked 27 Nov and cleared; Japanese not routed until 8 Dec.",
+     "src": [
+      "bk:morton-strategy:566",
+      "bk:rottman-south:85",
+      "bk:pacific-companion:149",
+      "bk:pacific-companion:150"
+     ]
+    },
+    {
+     "from": "1945-06-10",
+     "to": "1945-07",
+     "place": "Labuan / Brunei",
+     "ll": [
+      115.25,
+      5.28
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Two brigades land on Labuan Island and the Brunei mainland on 10 Jun 1945.",
+     "src": [
+      "bk:pacific-companion:154"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-1corps",
+   "name": "1st Australian Corps (Herring/Morshead)",
+   "nation": "AU",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-11",
+     "to": "1943-01",
+     "place": "Papua north coast",
+     "ll": [
+      148.4,
+      -8.65
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-southseas"
+     ],
+     "note": "Lt-Gen Herring commands 1st Australian Corps on the north coast of Papua under Blamey's New Guinea Force.",
+     "src": [
+      "bk:pacific-companion:148"
+     ]
+    },
+    {
+     "from": "1943-03",
+     "to": "1943-12",
+     "place": "New Guinea (Lae-Finschhafen)",
+     "ll": [
+      147.0,
+      -6.73
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a18"
+     ],
+     "note": "Under New Guinea Force; Alamo Force (Krueger) kept separate under MacArthur; five Australian divisions deployed 1943-Apr 1944.",
+     "src": [
+      "bk:pacific-companion:148",
+      "bk:pacific-companion:149",
+      "bk:pacific-companion:150"
+     ]
+    },
+    {
+     "from": "1945-05-01",
+     "to": "1945-07",
+     "place": "Borneo (HQ Morotai)",
+     "ll": [
+      128.0,
+      2.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Under Morshead, HQ at Morotai; Tarakan (1 May), Labuan/Brunei (10 Jun), Balikpapan (1 Jul).",
+     "src": [
+      "bk:pacific-companion:154",
+      "bk:pacific-companion:155"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-3div",
+   "name": "3rd Australian Division (militia)",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-03",
+     "to": "1943-09",
+     "place": "Wau-Salamaua",
+     "ll": [
+      147.05,
+      -7.03
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d51"
+     ],
+     "note": "Advances through jungle and mountains from Wau to Salamaua in the first half of 1943; Salamaua falls 11 Sep.",
+     "src": [
+      "bk:pacific-companion:148",
+      "bk:pacific-companion:149"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-5div",
+   "name": "5th Australian Division",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-12",
+     "to": "1944-04",
+     "place": "New Guinea coast (Huon Peninsula)",
+     "ll": [
+      146.5,
+      -6.0
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d20",
+      "d41"
+     ],
+     "note": "Relieves the 9th Division and advances along the New Guinea coast.",
+     "src": [
+      "bk:pacific-companion:150"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-11div",
+   "name": "11th Australian Division",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02",
+     "to": "1944-04-24",
+     "place": "Madang",
+     "ll": [
+      145.8,
+      -5.22
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a18",
+      "d20",
+      "d41"
+     ],
+     "note": "Relieves the 7th Division; its troops enter Madang 24 Apr 1944 (Rottman: Australians entered Madang 24 Apr) and meet US troops.",
+     "src": [
+      "bk:pacific-companion:150",
+      "bk:rottman-south:86"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-26bde",
+   "name": "26th Australian Infantry Brigade",
+   "nation": "AU",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1945-05-01",
+     "to": "1945-06",
+     "place": "Tarakan",
+     "ll": [
+      117.57,
+      3.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Landed 1 May 1945 on Tarakan under 1st Tactical Air Force cover to seize the airfield and oilfields.",
+     "src": [
+      "bk:pacific-companion:154"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-bougainville-1944",
+   "name": "Australian forces on Bougainville",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-10",
+     "to": "1944-12",
+     "place": "Bougainville",
+     "ll": [
+      155.5,
+      -6.2
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Australian troops relieve American forces between Oct and Dec 1944 to contain the 31,000 Japanese; unit not named in this source.",
+     "src": [
+      "bk:rottman-south:72"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-wewak-1944",
+   "name": "Australian forces at Wewak",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-11",
+     "to": "1945-05",
+     "place": "Wewak",
+     "ll": [
+      143.63,
+      -3.55
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "a18",
+      "d20",
+      "d41"
+     ],
+     "note": "Australian forces relieve the Americans in Nov 1944 to contain the 18th Army at Wewak; by 1945 18th Army down to 13,500 hemmed in by Australians.",
+     "src": [
+      "bk:rottman-south:86",
+      "bk:rottman-south:87"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nz-3div",
+   "name": "3rd New Zealand Division",
+   "nation": "NZ",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-05",
+     "to": "1943-06",
+     "place": "Fiji",
+     "ll": [
+      178.44,
+      -18.14
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "14th NZ Brigade deployed to Fiji May 1942 to join 8th Brigade (there since late 1940); they came under the newly formed 3rd NZ Division. Fiji was garrisoned by NZ troops and one American pursuit squadron when 37th US Division was proposed as reinforcement. New Zealand forces land on Arundel Aug 1943 (Rottman chronology).",
+     "src": [
+      "bk:pacific-companion:155",
+      "bk:morton-strategy:223",
+      "bk:rottman-south:91"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nz-2div",
+   "name": "2nd New Zealand Division",
+   "nation": "NZ",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1941-12",
+     "to": "1944-12",
+     "place": "Middle East / Italy",
+     "ll": [
+      31.2,
+      30.0
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "New Zealand decided (and re-confirmed in 1943 and 1944) to keep its division in the Middle East rather than recall it; fought at El Alamein Oct-Nov 1942.",
+     "src": [
+      "bk:pacific-companion:155"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fj-commandos",
+   "name": "Fijian commandos",
+   "nation": "FJ",
+   "branch": "army",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1943-06",
+     "to": "1943-07",
+     "place": "New Georgia",
+     "ll": [
+      157.8,
+      -8.3
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Fijian commandos part of the New Georgia Occupation Force under Hester (43rd Division).",
+     "src": [
+      "bk:morton-strategy:504"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl-knil-java",
+   "name": "Royal Netherlands East Indies Army on Java",
+   "nation": "NL",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1942-02-27",
+     "to": "1942-03-09",
+     "place": "Bandoeng / Soerabaja",
+     "ll": [
+      107.6,
+      -6.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d2",
+      "d48",
+      "x-sakaguchi",
+      "x-shoji"
+     ],
+     "note": "Three Dutch 'divisions' (large brigades) with 9,000 regulars, 14,000 volunteers, 126,000 native troops; ABDA dissolved 25 Feb, command passes to the Dutch; Japanese land 28 Feb/1 Mar; Dutch commander surrendered 66,250 troops 8-9 Mar; Soerabaja forces surrendered 9 Mar on Madoera.",
+     "src": [
+      "bk:rottman-conquest:80",
+      "bk:rottman-conquest:82",
+      "bk:pacific-companion:72"
+     ]
+    },
+    {
+     "from": "1942-03-01",
+     "to": "1942-03-08",
+     "place": "Soebang",
+     "ll": [
+      107.75,
+      -6.57
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-shoji"
+     ],
+     "note": "1st Dutch Division counterattack forces the Shoji Detachment to withdraw from Soebang before it regains the ground.",
+     "src": [
+      "bk:rottman-conquest:81"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl-knil-sumatra",
+   "name": "Dutch forces on Sumatra",
+   "nation": "NL",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1942-02-14",
+     "to": "1942-03-28",
+     "place": "Palembang - Fort de Koch",
+     "ll": [
+      104.75,
+      -2.98
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d38",
+      "x-nagano"
+     ],
+     "note": "4,500 NEI troops plus Australian and British aircrews/service personnel; Palembang falls 15 Feb; 3,000 Commonwealth and Dutch evacuated to Java 17 Feb; remaining 2,000 Dutch surrender 28 Mar.",
+     "src": [
+      "bk:rottman-conquest:80"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl-ambon-timor",
+   "name": "Dutch troops on Ambon and Timor",
+   "nation": "NL",
+   "branch": "army",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-01-30",
+     "to": "1942-02-24",
+     "place": "Ambon / Koepang",
+     "ll": [
+      128.18,
+      -3.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-ito"
+     ],
+     "note": "2,800 NEI troops on Ambon (surrendered 31 Jan); 600 Dutch on Dutch Timor; 260 Dutch with 320 Australian commandos occupied Dili.",
+     "src": [
+      "bk:rottman-conquest:78",
+      "bk:rottman-conquest:79"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ph-northluzonforce",
+   "name": "North Luzon Force (US-Filipino)",
+   "nation": "PH",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1941-12-25",
+     "to": "1942-01-06",
+     "place": "Lingayen - San Fernando - Bataan",
+     "ll": [
+      120.4,
+      15.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d48",
+      "d16"
+     ],
+     "note": "Conducted a holding action to keep the road open to Bataan as the 48th Division pushed to trap the southern force.",
+     "src": [
+      "bk:rottman-conquest:65"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ph-southluzonforce",
+   "name": "South Luzon Force (US-Filipino)",
+   "nation": "PH",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1941-12",
+     "to": "1942-01-02",
+     "place": "Manila - Bataan",
+     "ll": [
+      120.98,
+      14.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d48",
+      "d16"
+     ],
+     "note": "Passed through Manila and reached Bataan by 2 Jan 1942; withdrawal into Bataan completed 6 Jan; US-Filipino losses 13,000 to that point.",
+     "src": [
+      "bk:rottman-conquest:65"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ph-bataan",
+   "name": "US-Filipino forces on Bataan and Corregidor",
+   "nation": "PH",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1942-01-07",
+     "to": "1942-04-09",
+     "place": "Bataan",
+     "ll": [
+      120.42,
+      14.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d16",
+      "d4",
+      "ib65",
+      "d48"
+     ],
+     "note": "About 80,000 poorly armed and supplied troops; about 75,000 surrender 9 Apr 1942; 10,260 hold on Corregidor. Philippine Army about 120,000 plus 12,000 Philippine Scouts and 10,500 US at the outset.",
+     "src": [
+      "bk:rottman-conquest:60",
+      "bk:rottman-conquest:67",
+      "bk:rottman-conquest:71"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ph-visayas-mindanao",
+   "name": "US-Filipino forces, Visayas and Mindanao",
+   "nation": "PH",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1942-04-10",
+     "to": "1942-05-10",
+     "place": "Cebu - Panay - Mindanao",
+     "ll": [
+      124.5,
+      8.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-kawaguchi",
+      "d5",
+      "x-miura"
+     ],
+     "note": "Cebu (6,500 defenders) secured 19 Apr; Panay (7,000) 20 Apr; Mindanao US-Filipino force surrendered 10 May 1942.",
+     "src": [
+      "bk:rottman-conquest:72"
+     ]
+    }
+   ]
+  }
+ ]
+}

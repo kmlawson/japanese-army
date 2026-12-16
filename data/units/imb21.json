@@ -1,0 +1,133 @@
+{
+ "id": "imb21",
+ "name": "21st Independent Mixed Brigade",
+ "ja": "独立混成第21旅団",
+ "callsign": null,
+ "kind": "brigade",
+ "cohort": "detached",
+ "home": "Sasayama, Hyogo (170th Infantry)",
+ "raised": "1941-01-13",
+ "ended": "1943-07",
+ "fate": "converted",
+ "fateNote": "Disbanded mid-1943; Wake battalion converted",
+ "tag": "One regiment spread from Hanoi to Buna and Wake",
+ "stays": [
+  {
+   "from": "1941-01-25",
+   "th": "IDC",
+   "army": "scaa",
+   "place": "Haiphong and Hanoi",
+   "note": "Landed on 25 January as the Indochina Expeditionary Army, built on the 170th Infantry. Renamed the brigade in July 1941."
+  },
+  {
+   "from": "1941-11",
+   "th": "IDC",
+   "army": "southern",
+   "place": "Northern Indochina",
+   "note": "Guarded key points and disarmed French troops when war began. Hayashi's Southern Army order of battle for the opening of the war lists the 21st Independent Mixed Brigade among forces under Southern Army's direct control [[bk:hayashi-kogun:32]]."
+  },
+  {
+   "from": "1942-09-14",
+   "th": "IDC",
+   "army": "ihq",
+   "place": "Saigon → Guam",
+   "note": "Taken from the Southern Army into direct Imperial Headquarters control for island garrison duty; sailed from Saigon on 21 October."
+  },
+  {
+   "from": "1942-11-05",
+   "th": "CPA",
+   "army": "a17",
+   "place": "Guam → Palau",
+   "note": "Joined 17th Army on 3 November. Sailed from Guam on 8 November and reached Palau on 12 November, then was diverted south."
+  },
+  {
+   "from": "1942-11-22",
+   "th": "NGS",
+   "army": "a18",
+   "place": "Rabaul → Gona and Buna, Papua",
+   "note": "Landed in stages from Rabaul under 18th Army; the first wave was badly hurt before it could advance."
+  },
+  {
+   "from": "1943-01-20",
+   "th": "NGS",
+   "army": "a18",
+   "place": "Kumusi → Lae–Salamaua → Rabaul",
+   "note": "Withdrew along the coast until the regiment was struck off."
+  }
+ ],
+ "regiments": [
+  "170th Infantry (Sasayama)"
+ ],
+ "regimentNote": "The regiment's 2nd Battalion garrisoned Wake from October 1942.",
+ "commanders": [
+  {
+   "name": "Yamagata Tsuyuo",
+   "ja": "山県栗花生",
+   "from": "1942"
+  }
+ ],
+ "strengthNote": "Rottman gives about 5,000 men, built on the 3,360-man 170th Infantry [[bk:rottman-conquest:36]]. 228 died when the Boston Maru was torpedoed [[ja:歩兵第170連隊]].",
+ "summary": "Formed round a single regiment taken from the 104th Division, the brigade occupied northern Indochina. In late 1942 it was meant for Guam and Wake but was redirected into the disaster at Buna–Gona. It was disbanded in 1943 and the battalion on Wake became part of a new garrison unit.",
+ "story": [
+  {
+   "date": "1941-01-25",
+   "title": "Haiphong",
+   "text": "The 170th Infantry landed to garrison northern Indochina and watch the supply routes to China."
+  },
+  {
+   "date": "1942-11-16",
+   "title": "Colours lost at sea",
+   "text": "The submarine USS Seal sank the Boston Maru off Palau. The regimental colours went down with 228 men."
+  },
+  {
+   "date": "1942-12-02",
+   "title": "Landing near the Kumusi",
+   "text": "Yamagata's first wave came ashore near the Kumusi mouth under air attack and moved east to join the 18th Army troops round Gona. JA says its 3rd Battalion was wiped out by 10 December [[ja:歩兵第170連隊]]. Rottman says only 500 men of that battalion got ashore [[bk:rottman-south:77]]."
+  },
+  {
+   "date": "1942-12-19",
+   "title": "Second wave and the end at Sanananda",
+   "text": "The 1st Battalion landed in December and was annihilated at Sanananda by 21 January 1943 [[bk:rottman-south:77-80]]. JA has it landing on 13 December and the brigade ordered back to the Kumusi on 20 January [[ja:歩兵第170連隊]]."
+  },
+  {
+   "date": "1943-06-12",
+   "title": "Struck off",
+   "text": "The regiment was ordered disbanded. The battalion on Wake was reorganised as the South Seas 3rd Garrison Unit."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d104",
+  "date": "1941-01-13"
+ },
+ "mergeTo": null,
+ "sources": [
+  "en:21st Independent Mixed Brigade",
+  "ja:歩兵第170連隊",
+  "ja:第104師団 (日本軍)",
+  "en:Battle of Buna–Gona",
+  "bk:rottman-conquest:36",
+  "bk:rottman-south:77",
+  "bk:rottman-south:77-80",
+  "bk:rottman-conquest:16",
+  "bk:ness-1:198-199",
+  "bk:hayashi-kogun:32"
+ ],
+ "uncertain": [
+  "The brigade's raising is dated differently: January 1941 [[bk:rottman-conquest:16]], February-March 1941 [[bk:ness-1:198-199]], and a temporary formation order of 13 January 1941 with the brigade title only from July 1941 [[ja:歩兵第170連隊]]. The 13 January date is used for `raised`; July is used for the brigade name.",
+  "EN says the 170th came from the '140th Division' and the brigade was formed in January 1941 [[en:21st Independent Mixed Brigade]]; JA says the 104th Division [[ja:第104師団 (日本軍)]]. JA is followed.",
+  "EN mentions a stop in Malaya, which JA does not support.",
+  "Strength: Rottman says about 5,000 [[bk:rottman-conquest:36]]. No source in the cache gives a total for the shipment of October 1942, though JA says 228 was one third of those aboard the Boston Maru.",
+  "Higher command from November 1941 is inferred from the creation of the Southern Army; JA shows it leaving that army on 1942-09-14 for Imperial Headquarters, then joining 17th Army on 1942-11-03 and 18th Army later in November [[ja:歩兵第170連隊]].",
+  "The destruction of the first battalion is told differently: JA has the 3rd Battalion lost by 10 December; Rottman has 500 men of it landing on 2 December and the 1st Battalion annihilated by 21 January [[bk:rottman-south:77-80]].",
+  "Yamagata's start date is not in the sources used. The JA regiment page gives 1943-06-12 for the regiment; EN gives July 1943 for the brigade.",
+  "The Southern Army assignment from November 1941, inferred above from the creation of that army, is confirmed by Hayashi's order of battle for the start of the war [[bk:hayashi-kogun:32]]."
+ ],
+ "weak": [
+  [
+   "1943-01",
+   "1943-07",
+   "Badly mauled at Buna and on the coast retreat; the regiment was struck off and the remnant withdrew to Rabaul"
+  ]
+ ]
+}

@@ -1,0 +1,1079 @@
+{
+ "id": "peleliu",
+ "title": "Peleliu and Angaur",
+ "ja": "ペリリュー・アンガウルの戦い",
+ "from": "1944-09-15",
+ "to": "1944-11-27",
+ "place": "Palau Islands",
+ "events": [
+  "peleliu"
+ ],
+ "lead": "On 15 September 1944 the U.S. 1st Marine Division landed on Peleliu in the Palau Islands, and two days later the Army's 81st Division landed on Angaur. Both islands were held by parts of the 14th Division, a Manchuria garrison division. Colonel Nakagawa's 2nd Infantry did not make a mass charge at the beach. It fought from about 500 caves in the coral ridges and held out for 73 days, and the Americans lost heavily. The island was no longer needed for the invasion of the Philippines, and the main body of the 14th Division on Babeldaob was never attacked and starved until the war ended.",
+ "why": [
+  "The Palaus lay on the western edge of the Absolute National Defense Zone, between the Marianas and the Philippines. There were airfields on Peleliu and Babeldaob. After the carrier battle of the Philippine Sea in June, the aircraft that were to defend the Palaus were gone, and the islands had value only as a base the Americans might use against the Philippines. The Japanese army sent the 14th Division, which had been in Manchuria since 1940, to hold them.",
+  "The division reached Palau on 24 April 1944 and was put under the 31st Army. Its commander, Lieutenant General Inoue, kept the main body on Babeldaob, including the 15th Infantry, which was trained for counter-landings by boat, and sent the 2nd Infantry and a battalion of the 15th to Peleliu. One battalion of the 59th Infantry went to Angaur. The army staff had circulated lessons from the Marianas on 20 July, and Nakagawa had been briefed in March on American methods. The plan was to give up the beach quickly, keep men and guns underground and make the Americans pay for every hill.",
+  "The Americans meant to take Peleliu and Angaur for airfields, and Admiral Halsey wanted to cancel the operation and use the troops at Leyte. Nimitz overruled him. General Rupertus of the 1st Marine Division expected to finish in four days."
+ ],
+ "facts": [
+  {
+   "label": "Garrison on Peleliu",
+   "value": "About 10,500 army troops with attached units by the Japanese article, plus navy and Korean workers. The English article gives about 5,500 army and 4,000 navy",
+   "src": [
+    "ja:ペリリューの戦い",
+    "en:Battle of Peleliu"
+   ]
+  },
+  {
+   "label": "Garrison on Angaur",
+   "value": "About 1,400, the 1st Battalion of the 59th Infantry (the Japanese division page says about 1,200)",
+   "src": [
+    "en:Battle of Angaur",
+    "ja:アンガウルの戦い",
+    "ja:第14師団 (日本軍)"
+   ]
+  },
+  {
+   "label": "Japanese dead",
+   "value": "10,695 of about 11,000 on Peleliu and 1,338 of about 1,400 on Angaur",
+   "src": [
+    "en:14th Division (Imperial Japanese Army)"
+   ]
+  },
+  {
+   "label": "Survivors on Peleliu",
+   "value": "34 soldiers who came out in April 1947 and about 302 prisoners, many of them Korean workers",
+   "src": [
+    "ja:ペリリューの戦い"
+   ]
+  },
+  {
+   "label": "American casualties on Peleliu",
+   "value": "The 1st Marine Division had over 6,500 and the 81st Division 3,300. The Japanese article gives 1,684 to 2,336 dead and 7,160 to 8,450 wounded",
+   "src": [
+    "en:Battle of Peleliu",
+    "ja:ペリリューの戦い"
+   ]
+  },
+  {
+   "label": "First day on Peleliu",
+   "value": "1,111 American casualties by the Japanese article; 200 dead and 900 wounded by the English one",
+   "src": [
+    "ja:ペリリューの戦い",
+    "en:Battle of Peleliu"
+   ]
+  },
+  {
+   "label": "Length of the fight on Peleliu",
+   "value": "73 days, from the landing on 15 September to 27 November",
+   "src": [
+    "ja:ペリリューの戦い"
+   ]
+  },
+  {
+   "label": "Messages of praise to the Peleliu garrison",
+   "value": "11 from the Emperor; the Japanese article calls the eleventh unprecedented in army history",
+   "src": [
+    "ja:ペリリューの戦い"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "palau",
+   "title": "The Palau Islands",
+   "labels": [
+    {
+     "n": "Babeldaob",
+     "at": [
+      134.58,
+      7.5
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Koror and 14th Division headquarters",
+     "at": [
+      134.48,
+      7.34
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Arumizu pier",
+     "at": [
+      134.5,
+      7.39
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Peleliu",
+     "at": [
+      134.25,
+      7.02
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Angaur",
+     "at": [
+      134.13,
+      6.91
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Ngesebus",
+     "at": [
+      134.265,
+      7.07
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Philippine Sea",
+     "at": [
+      134.15,
+      7.4
+     ],
+     "k": "sea",
+     "side": "t"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       134.7,
+       7.78
+      ],
+      [
+       134.6,
+       7.55
+      ]
+     ],
+     "label": "14th Division arrives at Palau, April"
+    },
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       134.5,
+       7.38
+      ],
+      [
+       134.27,
+       7.04
+      ]
+     ],
+     "label": "2nd Infantry and 3rd Bn, 15th Infantry to Peleliu"
+    },
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       134.5,
+       7.36
+      ],
+      [
+       134.14,
+       6.92
+      ]
+     ],
+     "label": "1st Bn, 59th Infantry to Angaur"
+    },
+    {
+     "p": [
+      1,
+      2
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       134.05,
+       7.02
+      ],
+      [
+       134.2,
+       7.02
+      ]
+     ],
+     "label": "1st Marine Division, 15 Sept"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       134.17,
+       6.95
+      ],
+      [
+       134.15,
+       6.93
+      ]
+     ],
+     "label": "81st Division, 17 Sept"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       134.05,
+       6.88
+      ],
+      [
+       134.11,
+       6.89
+      ]
+     ],
+     "label": "81st Division, 17 Sept"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       134.5,
+       7.39
+      ],
+      [
+       134.42,
+       7.25
+      ],
+      [
+       134.32,
+       7.12
+      ],
+      [
+       134.268,
+       7.07
+      ]
+     ],
+     "label": "2nd Bn, 15th Infantry, 22-24 Sept"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       134.45,
+       7.3
+      ],
+      [
+       134.55,
+       7.4
+      ],
+      [
+       134.6,
+       7.6
+      ],
+      [
+       134.52,
+       7.7
+      ]
+     ],
+     "label": "Main body of the division, never attacked"
+    }
+   ]
+  },
+  {
+   "key": "peleliu",
+   "title": "Peleliu",
+   "labels": [
+    {
+     "n": "White Beaches",
+     "at": [
+      134.221,
+      7.033
+     ],
+     "k": "beach",
+     "side": "l"
+    },
+    {
+     "n": "Orange Beaches",
+     "at": [
+      134.221,
+      7.012
+     ],
+     "k": "beach",
+     "side": "l"
+    },
+    {
+     "n": "The Point",
+     "at": [
+      134.2225,
+      7.042
+     ],
+     "k": "point",
+     "side": "l"
+    },
+    {
+     "n": "Airfield",
+     "at": [
+      134.238,
+      7.012
+     ],
+     "k": "air",
+     "side": "r"
+    },
+    {
+     "n": "Umurbrogol (Bloody Nose Ridge)",
+     "at": [
+      134.246,
+      7.035
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Five Sisters",
+     "at": [
+      134.252,
+      7.03
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Mito Hill",
+     "at": [
+      134.253,
+      7.05
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Ngesebus",
+     "at": [
+      134.263,
+      7.068
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Garekoru dock",
+     "at": [
+      134.255,
+      7.06
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Southern tip",
+     "at": [
+      134.245,
+      6.985
+     ],
+     "k": "point",
+     "side": "r"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      1,
+      2
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       134.19,
+       7.03
+      ],
+      [
+       134.22,
+       7.032
+      ]
+     ],
+     "label": "1st Marines"
+    },
+    {
+     "p": [
+      1,
+      2
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       134.19,
+       7.012
+      ],
+      [
+       134.221,
+       7.012
+      ]
+     ],
+     "label": "5th and 7th Marines"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       134.245,
+       7.025
+      ],
+      [
+       134.232,
+       7.016
+      ]
+     ],
+     "label": "Amano's tanks, 15 Sept"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       134.222,
+       7.012
+      ],
+      [
+       134.238,
+       7.012
+      ],
+      [
+       134.255,
+       7.012
+      ]
+     ],
+     "label": "5th Marines cross the airfield"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       134.222,
+       7.005
+      ],
+      [
+       134.24,
+       6.992
+      ],
+      [
+       134.245,
+       6.985
+      ]
+     ],
+     "label": "7th Marines clear the south"
+    },
+    {
+     "p": [
+      4,
+      7
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       134.236,
+       7.03
+      ],
+      [
+       134.246,
+       7.042
+      ],
+      [
+       134.256,
+       7.036
+      ],
+      [
+       134.256,
+       7.025
+      ]
+     ],
+     "label": "Cave line, Umurbrogol and Five Sisters"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       134.225,
+       7.035
+      ],
+      [
+       134.24,
+       7.036
+      ]
+     ],
+     "label": "1st Marines, Sept 16-23"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       134.275,
+       7.078
+      ],
+      [
+       134.257,
+       7.058
+      ]
+     ],
+     "label": "2nd Bn, 15th Infantry lands at Garekoru, 22-24 Sept"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       134.228,
+       7.045
+      ],
+      [
+       134.25,
+       7.055
+      ],
+      [
+       134.262,
+       7.068
+      ]
+     ],
+     "label": "5th Marines clear the north and land on Ngesebus, 28 Sept"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       134.235,
+       7.01
+      ],
+      [
+       134.246,
+       7.028
+      ]
+     ],
+     "label": "81st Division relieves the Marines, October"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       134.24,
+       7.036
+      ],
+      [
+       134.248,
+       7.04
+      ],
+      [
+       134.252,
+       7.034
+      ]
+     ],
+     "label": "Last pocket round Nakagawa's command post"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1944-04-24",
+   "to": "1944-09-14",
+   "title": "A new defence in the Palaus",
+   "text": "The 14th Division landed at Palau on 24 April. Colonel Nakagawa's 2nd Infantry, from Mito, took Peleliu with the 3rd Battalion of the 15th Infantry. Most of the rest of the 15th and the 59th Infantry stayed on Babeldaob as a mobile reserve, with one battalion of the 59th on Angaur. The engineers made a belt of obstacles in the shallows and joined by tunnels the 500 or so caves of the Umurbrogol hills, some of them old phosphate mines. Naval and air units shared the island, with about 3,000 Korean workers. The islanders were moved to Babeldaob and Koror by August. American carrier planes began bombing on 6 September, and ships shelled the island from 12 September. Hayashi says the 14th Division was diverted from Manchuria to the Palaus on 20 March 1944 and put under the Thirty-first Army.",
+   "units": [
+    "d14"
+   ],
+   "at": [
+    134.245,
+    7.03
+   ],
+   "src": [
+    "ja:ペリリューの戦い",
+    "ja:第14師団 (日本軍)",
+    "bk:ness-1:143",
+    "en:Battle of Peleliu",
+    "bk:hayashi-kogun:78"
+   ]
+  },
+  {
+   "from": "1944-09-15",
+   "to": "1944-09-15",
+   "title": "The West Beaches",
+   "text": "The 1st, 5th and 7th Marines landed on five beaches on the west coast at 08:32. The bombardment had destroyed the dummy obstacles but not the main positions. Guns in caves on the flanks, with steel doors that opened to fire, hit the landing craft as they reached the reef. Mortars fired at ranges set before the landing. By the Japanese count over 60 landing vehicles were lost that morning. In the afternoon Captain Amano's tank unit, 17 light tanks with infantry riding on them, counter-attacked across the airfield. Most were destroyed by tank fire, bazookas and aircraft. By dark the Americans held a strip 3.2 km long and 450 m deep.",
+   "units": [
+    "d14"
+   ],
+   "at": [
+    134.222,
+    7.022
+   ],
+   "src": [
+    "ja:ペリリューの戦い",
+    "en:Battle of Peleliu"
+   ]
+  },
+  {
+   "from": "1944-09-16",
+   "to": "1944-09-20",
+   "title": "The airfield and the south",
+   "text": "On 16 September the 5th Marines crossed the open airfield under fire from the high ground to the north and took it by evening. A beach strongpoint, Ishimatsu, held out until its company commander ran at a tank with explosives, and the survivors withdrew under orders, leaving the badly wounded. The 7th Marines went south and reached the tip by noon. The 3rd Battalion of the 15th Infantry died there by 18 September. Nakagawa told the division on 18 September that he did not need reinforcements. By the Japanese count the fighting in the south cost 2,609 Japanese dead against 497 American casualties in four days.",
+   "units": [
+    "d14"
+   ],
+   "at": [
+    134.24,
+    7.0
+   ],
+   "src": [
+    "ja:ペリリューの戦い",
+    "bk:hayashi-kogun:120"
+   ]
+  },
+  {
+   "from": "1944-09-17",
+   "to": "1944-10-22",
+   "title": "Angaur",
+   "text": "The 81st Division landed on Angaur on 17 September, on the northeast and southwest coasts, away from the beach Major Goto had fortified. Goto commanded the 1st Battalion, 59th Infantry. Bombardment had destroyed his radios, and he could not hear from Palau. His night counter-attacks on 17 and 18 September were beaten back by dawn. On 19 September the Americans took Saipan village, and on 23 September the 321st Infantry left for Peleliu. About 750 men held the Romauldo hills, and by 25 September the Americans had reached the Bowl. Goto was killed on 19 October. The last fighting was on 22 October. The Emperor's praise was sent on 28 October. Rottman gives the Angaur landing as 08:30 on 17 September and the island as secured on 20 September, and says the 81st Division first made a demonstration off Babeldaob on 15 September.",
+   "units": [
+    "d14"
+   ],
+   "at": [
+    134.13,
+    6.91
+   ],
+   "src": [
+    "ja:アンガウルの戦い",
+    "en:Battle of Angaur",
+    "bk:rottman-usmc:342",
+    "bk:rottman-usmc:343",
+    "bk:rottman-usmc:346"
+   ]
+  },
+  {
+   "from": "1944-09-16",
+   "to": "1944-09-25",
+   "title": "The ridges",
+   "text": "After the beaches and the airfield, Nakagawa had the survivors withdraw into the hills and forbade charges. Men were to stay in the caves, shoot when the Americans came close and live as long as they could. The caves were joined by tunnels and covered each other, so a gun fired from one would be silent while another opened up. By 21 September the 1st Marines had 1,749 casualties of about 3,000 men, with the 1st Battalion down to 71 percent. They were relieved on 23 September. The Americans named the ridge Bloody Nose Ridge and the central group the Five Sisters, and the whole 1st Marine Division was later withdrawn.",
+   "units": [
+    "d14"
+   ],
+   "at": [
+    134.246,
+    7.036
+   ],
+   "src": [
+    "ja:ペリリューの戦い",
+    "en:Battle of Peleliu"
+   ]
+  },
+  {
+   "from": "1944-09-22",
+   "to": "1944-09-28",
+   "title": "The counter-landing",
+   "text": "General Inoue ordered the 15th Infantry's 2nd Battalion to reinforce Peleliu by barge. Nakagawa had already said it was not needed, and Iida also thought it a waste. On the night of 22 September the 5th Company, 215 men, got through. On 23 September Major Iida's main body, 570 men with six mountain guns, was caught by a destroyer and by cruisers in the shallows. Most of the heavy weapons were lost. Iida's men lived on in caves near Garekoru dock and raided the airfield at night. By 28 September Iida had fewer than 100 men with him and joined Nakagawa that day. Ness says most of the battalion's men arrived but lost nearly all their heavy weapons.",
+   "units": [
+    "d14"
+   ],
+   "at": [
+    134.27,
+    7.07
+   ],
+   "src": [
+    "ja:ペリリューの戦い",
+    "bk:ness-1:143",
+    "en:14th Division (Imperial Japanese Army)"
+   ]
+  },
+  {
+   "from": "1944-09-24",
+   "to": "1944-10-02",
+   "title": "The north: Mito Hill and Ngesebus",
+   "text": "The 5th Marines turned north on 24 September and met the 346th Independent Infantry Battalion under Major Hikino at Mito Hill. Its tunnels had stores and water inside. The Marines closed the entrances with bulldozer tanks and shot men as they came out the other side. On 27 September Hikino's men were nearly gone, and 84 Korean workers and seven Japanese workers gave up. Hikino led the survivors out on 28 September and was destroyed, and the last men on the hill died on 2 October. On 28 September the 5th Marines landed on Ngesebus Island, where about 470 Japanese died against about 50 American casualties. Rottman says the 3rd Battalion, 5th Marines seized Ngesebus, Kongauru and Murphy Islands on 28 and 29 September, and that about 500 Japanese defended Ngesebus and Kongauru.",
+   "units": [
+    "d14"
+   ],
+   "at": [
+    134.254,
+    7.055
+   ],
+   "src": [
+    "ja:ペリリューの戦い",
+    "bk:rottman-usmc:343",
+    "bk:rottman-usmc:347"
+   ]
+  },
+  {
+   "from": "1944-10-03",
+   "to": "1944-10-31",
+   "title": "The pocket and the water",
+   "text": "From 3 October the Americans attacked the Umurbrogol from every side. The 7th Marines made a last attack on 5 October and lost 1,497 men in the regiment's time on the island. The Marines' tanks left on 1 October. The 5th Marines and the Army's 321st and 323rd Regiments held the Japanese into a space about 300 m wide and 450 m long by mid-October. The 5th Marines left on 15 October, and the whole division was gone. On 17 October the Americans took the one pond. Night water parties were shot, and on 28 October the Americans fenced the source. By the end of October Nakagawa had about 500 men. Rottman says the Army 321st Regimental Combat Team landed on the Orange Beaches on 22 September and relieved the 1st Marines, who were down to 45 percent strength. It relieved the 5th Marines on 14 and 15 October. The 1st Marine Division was not fully relieved until 20 October, and the 5th Marines stayed in defensive positions until 26 October.",
+   "units": [
+    "d14"
+   ],
+   "at": [
+    134.25,
+    7.03
+   ],
+   "src": [
+    "ja:ペリリューの戦い",
+    "bk:rottman-usmc:343",
+    "bk:rottman-usmc:346"
+   ]
+  },
+  {
+   "from": "1944-11-01",
+   "to": "1944-11-27",
+   "title": "The last caves and the end",
+   "text": "Two Army regiments attacked on 2 November and again on 13 November, with tanks and flamethrowers. The Japanese engineers mined a road with aerial bombs and destroyed three tanks. On 22 November the Americans were within a few hundred meters of the command post at Mount Taisan. On 24 November, when they were about ten meters away, Nakagawa sent the farewell telegram, the code word Sakura three times, and killed himself with Major General Murai and Major Iida. Captain Nemoto led 55 men in a night attack and all died by 27 November, the day the Americans took the island. About 50 men in other caves went on fighting, and 34 of them came out in April 1947.",
+   "units": [
+    "d14"
+   ],
+   "at": [
+    134.248,
+    7.036
+   ],
+   "src": [
+    "ja:ペリリューの戦い",
+    "en:14th Division (Imperial Japanese Army)"
+   ]
+  },
+  {
+   "from": "1944-11-02",
+   "to": "1945-09-02",
+   "title": "The bypassed main body on Babeldaob",
+   "text": "The rest of the division, on Babeldaob and Koror, was never invaded. General Inoue kept hoping to relieve Peleliu. In July he had formed units of swimmers to attack ships with explosives and re-formed them on 2 November as 300 men. A party of them raided an American-held islet on the night of 8 November and killed nine men. The division's chief of staff, Colonel Tada, had said from the first that there were too few boats. Air raids and starvation killed many men. Inoue signed the surrender for the Palau garrison on 2 September 1945. The sources do not give the number of dead.",
+   "units": [
+    "d14"
+   ],
+   "at": [
+    134.55,
+    7.5
+   ],
+   "src": [
+    "ja:第14師団 (日本軍)",
+    "en:14th Division (Imperial Japanese Army)",
+    "en:Mariana and Palau Islands campaign",
+    "ja:ペリリューの戦い",
+    "bk:ness-1:143"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": "d14",
+   "name": "14th Division, headquarters and main body on Babeldaob",
+   "role": "Held the Palaus from Babeldaob and Koror; supplied the garrisons and sent a reinforcement to Peleliu",
+   "strength": "Not given for 1944 by the Japanese sources; Rottman calls it a reinforced 35,000-man division on Koror",
+   "commander": "Lt. Gen. Inoue Sadae; Col. Tada, chief of staff",
+   "fate": "Peleliu and Angaur garrisons died. The main body, never attacked, surrendered on 2 September 1945",
+   "src": [
+    "ja:第14師団 (日本軍)",
+    "en:14th Division (Imperial Japanese Army)",
+    "bk:ness-1:143",
+    "bk:rottman-usmc:346"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "2nd Infantry (Mito), Peleliu Sector Unit",
+   "role": "Core of the Peleliu defence, with attached artillery, engineers and a tank unit (Rottman adds the 3rd Battalion, 15th Infantry, a field artillery battalion, mortar companies, machine cannon units and 13 to 15 light tanks)",
+   "strength": "About 10,500 with attachments by the Japanese article; 5,500 army in the English one; Rottman: about 6,500 IJA troops before reinforcement and up to 10,700 IJA and IJN in all",
+   "commander": "Col. Nakagawa Kunio",
+   "fate": "Destroyed by 27 November; Nakagawa killed himself on 24 November",
+   "src": [
+    "ja:ペリリューの戦い",
+    "en:Battle of Peleliu",
+    "bk:rottman-usmc:347"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "3rd Battalion, 15th Infantry",
+   "role": "Southern sector of Peleliu, behind the beaches called Ayame and Renge",
+   "strength": "Not given",
+   "commander": "Capt. Chiaki",
+   "fate": "Destroyed in the south by 18 September",
+   "src": [
+    "ja:ペリリューの戦い"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "2nd Battalion, 15th Infantry (Takasaki)",
+   "role": "Counter-landing from Babeldaob on 22-24 September",
+   "strength": "215 in the first party, 570 in the main body",
+   "commander": "Maj. Iida",
+   "fate": "Landed at the north end, destroyed in the caves; Iida died on 24 November",
+   "src": [
+    "ja:ペリリューの戦い",
+    "bk:ness-1:143"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "346th Independent Infantry Battalion",
+   "role": "North end of Peleliu, in the tunnels of Mito Hill; Rottman lists it as part of the 53rd Independent Mixed Brigade",
+   "strength": "Not given",
+   "commander": "Maj. Hikino",
+   "fate": "Destroyed on 2 October",
+   "src": [
+    "ja:ペリリューの戦い",
+    "en:Battle of Peleliu",
+    "bk:rottman-usmc:347"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "1st Battalion, 59th Infantry (Utsunomiya), Angaur",
+   "role": "Garrison of Angaur, fighting from Romauldo hills and the Bowl",
+   "strength": "About 1,400",
+   "commander": "Maj. Goto Ushio",
+   "fate": "Destroyed; Goto was killed on 19 October",
+   "src": [
+    "ja:アンガウルの戦い",
+    "en:Battle of Angaur"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Navy air and base units on Peleliu",
+   "role": "Western Carolines Air Group, 45th Guard Force detachment, construction and communications units, with about 3,000 Korean workers; Rottman lists detachments of the 43rd and 45th Guard Forces, the 114th and 126th Antiaircraft Units, three construction battalions and 1,400 air base personnel of the West Carolines Airfield Unit, about 3,000 in all",
+   "strength": "About 4,000 navy by the English article",
+   "commander": "Capt. Otani",
+   "fate": "Destroyed with the garrison",
+   "src": [
+    "ja:ペリリューの戦い",
+    "en:Battle of Peleliu",
+    "bk:rottman-usmc:347"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "1st Marine Division",
+   "role": "Landed on Peleliu with the 1st, 5th and 7th Marines",
+   "strength": "24,234",
+   "commander": "Maj. Gen. William Rupertus",
+   "fate": "Withdrawn by 15 October after 6,500 casualties; Rottman says it was not fully relieved until 20 October",
+   "side": "us",
+   "src": [
+    "ja:ペリリューの戦い",
+    "en:Battle of Peleliu",
+    "bk:rottman-usmc:343"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "81st Infantry Division",
+   "role": "Took Angaur, then relieved the Marines on Peleliu with the 321st and 323rd Regiments; its 323rd Regimental Combat Team first secured ten islets of Ulithi on 21 to 25 September (Rottman)",
+   "strength": "19,741",
+   "commander": "Maj. Gen. Paul Mueller",
+   "fate": "About 3,300 casualties on Peleliu",
+   "side": "us",
+   "src": [
+    "ja:ペリリューの戦い",
+    "en:Battle of Peleliu",
+    "en:Battle of Angaur",
+    "bk:rottman-usmc:342",
+    "bk:rottman-usmc:346"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "The cave defence and what it cost",
+   "text": [
+    "The 14th Division was told of American methods in March and received the army's lessons from Saipan in July. It dug defences in depth, moved the weapons into caves with steel doors and built a belt of obstacles in the shallows, many of them decoys. The beach line was meant to delay the Americans, and the main line was the Umurbrogol hills. Nakagawa told his men to live as long as they could. The coral rock made the Americans' own foxholes hard to dig.",
+    "In the Japanese article's count the Americans fired about 1,589 rounds for each Japanese soldier killed. Nimitz is quoted as saying the loss rate, about 40 percent, was higher than in any other American amphibious landing. The airfield was not ready to support the Philippines landings in time, and Ulithi, taken without a fight, became the American fleet base.",
+    "The English article says American planners made few changes after Peleliu before Iwo Jima and Okinawa. The Japanese Guam article says the Japanese army used the same method on Iwo Jima and Okinawa."
+   ],
+   "src": [
+    "ja:ペリリューの戦い",
+    "en:Battle of Peleliu",
+    "en:Battle of Angaur"
+   ]
+  },
+  {
+   "title": "Islanders and workers",
+   "text": [
+    "About 1,060 civilians lived on Peleliu in mid-1943. They were 160 Japanese and 899 Palauans, and one Korean. From September 1943 to August 1944 they were moved to Babeldaob and Koror. None were in the fighting. On Angaur the Japanese moved the old people, women and children to Babeldaob and kept about 180 young Palauan men as military laborers.",
+    "About 3,000 Korean workers were on Peleliu by the Japanese count. Many gave up early. The Marines took 84 Korean and seven Japanese workers at Mito Hill on 27 September. The Japanese article says some hold that most of the 302 prisoners were Korean workers and that only 14 were soldiers, wounded when taken. It points out that this account contradicts itself."
+   ],
+   "src": [
+    "ja:ペリリューの戦い",
+    "ja:アンガウルの戦い"
+   ]
+  },
+  {
+   "title": "The main body on Babeldaob",
+   "text": [
+    "After Peleliu the Americans did not land on Babeldaob or Koror. They took Ulithi without a fight and went on to the Philippines. The 14th Division's main body, with the rest of the 59th and 15th Infantry and the 53rd Mixed Brigade of seven battalions, stayed where it was. American attacks on shipping stopped it from sending reinforcements by sea, and it was bombed. The Japanese division page says it suffered many losses from air raids and hunger before the end of the war.",
+    "The sources used here do not give numbers for the dead, and they do not say how the food ran out. The English campaign article says the Palau garrison was bypassed and surrendered after the war. Inoue signed the surrender on 2 September 1945. The Japanese division page says the main body ended the war on Babeldaob on 15 August.",
+    "The 53rd Brigade's battalions are not listed as destroyed at Peleliu, but the 346th Battalion, which came from Koror, was."
+   ],
+   "src": [
+    "ja:第14師団 (日本軍)",
+    "en:14th Division (Imperial Japanese Army)",
+    "en:Mariana and Palau Islands campaign",
+    "bk:ness-1:204"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Nakagawa Kunio",
+   "ja": "中川州男",
+   "who": "Colonel, commanded the 2nd Infantry and the Peleliu Sector Unit. Killed himself on 24 November and was promoted two ranks after death",
+   "src": [
+    "ja:ペリリューの戦い"
+   ]
+  },
+  {
+   "name": "Inoue Sadae",
+   "ja": "井上貞衛",
+   "who": "Lieutenant general, commanded the 14th Division and the Palau group from Koror. Signed the surrender on 2 September 1945",
+   "src": [
+    "ja:第14師団 (日本軍)",
+    "ja:ペリリューの戦い"
+   ]
+  },
+  {
+   "name": "Murai",
+   "ja": "村井權治郎",
+   "who": "Major general, a staff officer sent by the division to Peleliu. Died with Nakagawa on 24 November",
+   "src": [
+    "ja:ペリリューの戦い",
+    "en:Battle of Peleliu"
+   ]
+  },
+  {
+   "name": "Tada",
+   "ja": "多田督知",
+   "who": "Colonel, chief of staff of the 14th Division. Argued against sending a reinforcement to Peleliu",
+   "src": [
+    "ja:ペリリューの戦い",
+    "ja:第14師団 (日本軍)"
+   ]
+  },
+  {
+   "name": "Fukui",
+   "ja": "福井義介",
+   "who": "Colonel, commanded the 15th Infantry and pressed for a counter-landing",
+   "src": [
+    "ja:ペリリューの戦い"
+   ]
+  },
+  {
+   "name": "Iida",
+   "ja": "飯田義栄",
+   "who": "Major, commanded the 2nd Battalion of the 15th Infantry. Landed on Peleliu on 23 September and died with Nakagawa on 24 November",
+   "src": [
+    "ja:ペリリューの戦い"
+   ]
+  },
+  {
+   "name": "Goto Ushio",
+   "ja": "後藤丑雄",
+   "who": "Major, commanded the 1st Battalion of the 59th Infantry and the garrison of Angaur. Killed on 19 October",
+   "src": [
+    "ja:アンガウルの戦い",
+    "en:Battle of Angaur"
+   ]
+  },
+  {
+   "name": "Yamaguchi",
+   "ja": "山口",
+   "who": "Second lieutenant, the senior man of the 34 who surrendered in April 1947",
+   "src": [
+    "ja:ペリリューの戦い"
+   ]
+  }
+ ],
+ "differ": [
+  "Garrison of Peleliu: the Japanese article gives about 10,500 army troops, including the 2nd Infantry, the 15th Infantry's battalions and attachments, with the navy and workers counted separately. The English article says about 5,500 army troops and 4,000 navy. The Japanese division page says about 10,000 were posted to Peleliu on 24 April, and the English division page says 10,695 of 11,000 defenders died.",
+  "Garrison of Angaur: the English articles say 1,400. The Japanese division page says about 1,200.",
+  "The counter-landing: the English division article says the move of the 15th Infantry's 2nd Battalion was cancelled. The Japanese Peleliu article gives a detailed account of its landing, and Ness (bk:ness-1:143) says it moved by small boats and most of the men arrived but lost nearly all their heavy weapons. The English Peleliu article says the 2nd Battalion of the 15th Infantry was isolated at the southern tip, where the Japanese article puts the 3rd Battalion. This page follows the Japanese article and Ness. Numbers landed: 215 and 570 by the Japanese article, with about 100 left on 28 September.",
+  "American losses: the Japanese article gives 1,684 to 2,336 dead and 7,160 to 8,450 wounded. The English article says over 6,500 casualties in the 1st Marine Division and 3,300 in the 81st Division. Nimitz is quoted in the Japanese article as saying about 10,000 casualties including 2,000 dead.",
+  "The first day: the Japanese article gives 1,111 American casualties. The English article gives 200 dead and 900 wounded. The Marines' official count of landing vehicles lost was 26; the Japanese article says over 60, which agrees with the English article's 60 by 09:30.",
+  "The survivors: the Japanese article says 34 men surrendered in April 1947, but only about 20 appear in the surrender photograph. It also gives 302 prisoners, which some say were mostly Korean workers, and a claim that only 14 soldiers were taken.",
+  "The end on Angaur: the Japanese article says Goto and the survivors died in a last night attack on 19 October, and the English article says Goto was killed on 19 October defending a cave and that the last fighting was on 22 October.",
+  "Garrison of Peleliu: Rottman gives about 6,500 IJA troops before the counter-landing and up to 10,700 IJA and IJN in all, which fits the English article's 5,500 army and 4,000 navy only roughly. The Japanese article's 10,500 army troops is higher. Rottman counts about 3,000 navy troops.",
+  "Dead and prisoners: Rottman gives about 10,900 Japanese killed on Peleliu and 19 IJA and IJN troops and 202 Korean and Okinawan laborers taken prisoner. The Japanese article gives about 302 prisoners and a claim that only 14 were soldiers.",
+  "Ulithi: this page says the Americans took Ulithi without a fight. Rottman says the 323rd Regimental Combat Team secured ten unoccupied islets there on 21 to 25 September.",
+  "The Army relief: the Japanese article puts the 321st Infantry's move to Peleliu on 23 September. Rottman says it landed on 22 September and relieved the 1st Marines.",
+  "Marine departure: this page follows the Japanese article in having the Marines gone by 15 October. Rottman says official histories end Marine participation on 14 October, but the 1st Marine Division was not fully relieved until 20 October and the 5th Marines held positions until 26 October.",
+  "The 14th Division's size: Rottman says it was a reinforced 35,000-man division on Koror, directly under the Southern Army with the Palau District Group. Hayashi says the Thirty-first Army held it from 20 March 1944.",
+  "Hayashi says the Peleliu garrison was three infantry battalions of the 14th Division and one artillery battalion, that the airfield fell by the night of the 16th and that Angaur was lost by the 20th. He says the Marines had almost all of Peleliu by 30 September, while resistance of the remnants went on for about two months."
+ ],
+ "sources": [
+  "ja:ペリリューの戦い",
+  "en:Battle of Peleliu",
+  "ja:アンガウルの戦い",
+  "en:Battle of Angaur",
+  "ja:第14師団 (日本軍)",
+  "en:14th Division (Imperial Japanese Army)",
+  "en:Mariana and Palau Islands campaign",
+  "bk:ness-1",
+  "bk:rottman-usmc",
+  "bk:hayashi-kogun"
+ ]
+}

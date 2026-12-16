@@ -1,0 +1,133 @@
+{
+ "id": "district",
+ "name": "Home district armies and General Armies",
+ "ja": "東部軍・中部軍・西部軍・北部軍、第1総軍・第2総軍",
+ "callsign": null,
+ "level": "district",
+ "theatre": "JPN",
+ "hq": "Tokyo, Osaka, Fukuoka, Sapporo; 1st General Army at Tokyo, 2nd at Hiroshima",
+ "periods": [
+  {
+   "from": "1937-01",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1937-01",
+   "army": "ihq"
+  },
+  {
+   "from": "1941-07-05",
+   "army": "gdc"
+  },
+  {
+   "from": "1945-04-08",
+   "army": "ihq"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Sugiyama Hajime (1st General Army)",
+   "ja": "杉山元",
+   "from": "1945-04-07"
+  },
+  {
+   "name": "Hata Shunroku (2nd General Army)",
+   "ja": "畑俊六",
+   "from": "1945-04-07"
+  }
+ ],
+ "tag": "Training and defence commands at home, rebuilt in 1945 for invasion",
+ "summary": "This entry gathers the army commands inside Japan. For most of the war the Eastern, Central, Western and Northern Armies raised, trained and shipped out divisions and ran air defence for their regions. In February 1945 they were split into area armies, which would fight, and army districts, which handled administration and supply. In April two General Armies were placed over them, one for the east and one for the west. Dozens of new divisions were raised for the expected battle in Kyushu and the Kanto, many without enough rifles, and the surrender came before any landing.",
+ "story": [
+  {
+   "date": "1941-07-05",
+   "title": "Under the General Defence Command",
+   "text": "The district armies came under a common headquarters for home defence, while continuing to prepare divisions for the fronts overseas."
+  },
+  {
+   "date": "1944-07",
+   "title": "After the Marianas",
+   "text": "Only about 456,000 men were in the eastern, central and western armies. Coastal positions were begun and the first divisions were raised to stay at home."
+  },
+  {
+   "date": "1945-02",
+   "title": "Area armies replace district armies",
+   "text": "The 11th Area Army was set up at Sendai, the 12th at Tokyo, the 13th at Nagoya, the 15th at Osaka and the 16th at Fukuoka, beside the existing 5th at Sapporo. Kogun says IGHQ ordered this on 22 January 1945: army headquarters were abolished and area army and army district headquarters created, with one commander for each pair. The districts named are Northern (Sapporo), Northeastern (Sendai), Eastern (Tokyo), Tokai (Nagoya), Central (Osaka), Shikoku (Zentsuji), Western (Fukuoka), Korea (Seoul) and Formosa (Taipei) [[bk:hayashi-kogun:155]]."
+  },
+  {
+   "date": "1945-04-08",
+   "title": "Two General Armies",
+   "text": "The headquarters were formed for Ketsu-go, the plan for the decisive battle at home. American plans foresaw a landing in Kyushu on 1 November and one near Tokyo in March 1946. Kogun dates the IGHQ order 5 April: the First General Army under Sugiyama (11th, 12th and 13th Area Armies), the Second under Hata (15th and 16th), and an Air General Army under Kawabe Masakazu; the 5th Area Army stayed directly under IGHQ [[bk:hayashi-kogun:156]]. It also records the 18 coastal divisions ordered on 28 February, the eight elite divisions of 2 April and 19 more divisions on 23 May [[bk:hayashi-kogun:156]]."
+  },
+  {
+   "date": "1945-08-06",
+   "title": "Hiroshima and the surrender",
+   "text": "The atomic bomb destroyed the city that housed the 2nd General Army, whose survivors helped to direct relief. On the night of 14 August officers in Tokyo tried to stop the surrender, and the 12th Area Army commander Tanaka Shizuichi put the revolt down."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1941-07",
+   "title": "District armies",
+   "items": [
+    "Eastern Army: 2nd, 51st, 52nd Divisions",
+    "Central Army: 53rd, 54th Divisions",
+    "Western Army: 55th, 56th Divisions",
+    "Northern Army: 7th Division, Karafuto Mixed Brigade",
+    "Depot divisions in every district"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "General Armies at the surrender",
+   "items": [
+    "1st General Army, 11th Area Army: 50th Army; 72nd, 142nd, 222nd, 322nd Divisions",
+    "1st General Army, 12th Area Army: 36th, 51st, 52nd, 53rd Armies, Tokyo Bay Corps, Tokyo Defence Army; 321st Division",
+    "1st General Army, 13th Area Army: 54th Army; 73rd, 153rd, 229th Divisions",
+    "2nd General Army, 15th Area Army: 55th, 59th Armies; 144th, 225th Divisions",
+    "2nd General Army, 16th Area Army: 40th, 56th, 57th Armies; 25th, 57th, 77th, 206th, 212th, 216th Divisions"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "Homeland deployment (Kogun)",
+   "items": [
+    "1st General Army (Sugiyama): 11th Area Army (Fujie Keisuke, Sendai): 50th Army with 157th and 308th Divisions; 72nd, 142nd, 222nd, 322nd direct",
+    "12th Area Army (Tanaka Shizuichi, Tokyo): 36th Army (201st, 202nd, 209th, 93rd, 81st, 214th, 1st and 4th Tank Divisions), 51st, 52nd and 53rd Armies, Tokyo Bay Army Corps (354th), Tokyo Defence Army (Iimura Jo); 321st direct",
+    "13th Area Army (Okada Tasuku, Nagoya): 54th Army (73rd, 143rd, 224th, 355th); 153rd and 229th direct",
+    "2nd General Army (Hata): 15th Area Army (Uchiyama Eitaro, Osaka): 55th Army (11th, 155th, 205th, 344th) and 59th Army (230th, 231st); 144th and 225th direct",
+    "16th Area Army (Yokoyama Isamu, Fukuoka): 56th Army (Shichida Ichiro; 145th, 351st, 312th) and 57th Army (86th, 154th, 156th, 212th)"
+   ]
+  }
+ ],
+ "strengthNote": "About 456,000 men in the eastern, central and western armies in mid-1944; several million in the homeland by August 1945.",
+ "sources": [
+  "ja:防衛総司令部",
+  "ja:本土決戦",
+  "ja:第1総軍 (日本軍)",
+  "ja:第2総軍 (日本軍)",
+  "ja:第11方面軍 (日本軍)",
+  "ja:第12方面軍 (日本軍)",
+  "ja:第13方面軍 (日本軍)",
+  "ja:第15方面軍 (日本軍)",
+  "ja:第16方面軍 (日本軍)",
+  "en:General Defense Command",
+  "en:Operation Downfall",
+  "bk:hayashi-kogun:155",
+  "bk:hayashi-kogun:156",
+  "bk:hayashi-kogun:163-165",
+  "bk:hayashi-kogun:225",
+  "bk:hayashi-kogun:235",
+  "bk:rottman-usmc:379-380"
+ ],
+ "uncertain": [
+  "This is a composite entry, not one army. Only the two General Army commanders are listed; the cache has no commander lists for the Eastern, Central, Western and Northern Armies.",
+  "The Central and Northern Armies date from 1940 and Central grew out of a regional defence headquarters; the cache does not give dates for the others. The period from January 1937 stands for home commands in general.",
+  "Some area army headquarters cities are from general knowledge.",
+  "Dates: the area army and district order is 22 January 1945 in Kogun [[bk:hayashi-kogun:155]], where the sources behind the story give February; the General Armies were ordered on 5 April [[bk:hayashi-kogun:156]], where the district file uses 8 April. Order dates against effective dates are likely, but this is not settled.",
+  "Rottman, writing from the American invasion plans, lists the 40th Army at Ijuin under the 16th Area Army (146th, 206th and 303rd Divisions, 125th Independent Mixed Brigade; about 45,000 troops on the Satsuma peninsula and 478,192 on Kyushu), the 52nd Army on the Boso peninsula (3rd Guards, 147th, 152nd, 234th Divisions, 3rd Tank Brigade) and the 36th Army as Kanto reserve (81st, 93rd, 201st, 202nd, 209th, 214th Divisions, 1st and 4th Armoured) [[bk:rottman-usmc:379-380]]. Kogun's August list differs in some divisions; the sources describe different moments.",
+  "Kogun's biographical digests give Sugiyama as commander of the First General Army from April 1945 [[bk:hayashi-kogun:235]], and Iimura as commander of the Tokyo Defence Army from June 1945 [[bk:hayashi-kogun:225]]."
+ ]
+}

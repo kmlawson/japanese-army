@@ -1,0 +1,101 @@
+{
+ "id": "aa1",
+ "name": "1st Area Army",
+ "ja": "第1方面軍",
+ "callsign": "鋭 Ei",
+ "level": "area",
+ "theatre": "MAN",
+ "hq": "Mudanjiang → Dunhua",
+ "periods": [
+  {
+   "from": "1942-07-04",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1942-07-04",
+   "army": "kwantung"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Yamashita Tomoyuki",
+   "ja": "山下奉文",
+   "from": "1942-07-01"
+  },
+  {
+   "name": "Kita Seiichi",
+   "ja": "喜多誠一",
+   "from": "1944-09-26"
+  }
+ ],
+ "tag": "Commanded eastern Manchuria from the Ussuri to Korea",
+ "summary": "The 1st Area Army was formed in July 1942 to direct the armies on the eastern border of Manchuria. It would have led the main attack if Japan had gone to war with the USSR. Yamashita was sent to command it after the capture of Singapore and stayed until he was called to the Philippines in 1944. By 1945 its regular divisions had gone, and new ones held the line from Hutou to Hunchun. The Soviet 1st Far Eastern Front broke through them in August, after hard fighting at Mudanjiang.",
+ "story": [
+  {
+   "date": "1942-07-04",
+   "title": "Formed for the eastern front",
+   "text": "The area army took charge of the 2nd, 3rd, 5th and 20th Armies. Kogun says the First and Second Area Armies, a Second Army, a Mechanized Army and two armoured divisions were all activated soon after the first-phase southern operations, with the aim of seizing an opening against the USSR if the German summer offensive of 1942 succeeded [[bk:hayashi-kogun:171]]."
+  },
+  {
+   "date": "1944-09-26",
+   "title": "Yamashita leaves",
+   "text": "He went to the Philippines to face the American landing, and Kita replaced him. Most of the original divisions left in the same year. Kogun's biographical digests give Yamashita's First Area Army command from July 1942 and Kita's from September 1944 [[bk:hayashi-kogun:227; bk:hayashi-kogun:240]]."
+  },
+  {
+   "date": "1945-01-16",
+   "title": "Border garrisons rebuilt",
+   "text": "IGHQ ordered the frontier garrisons reorganised into eight infantry divisions, the 121st to 128th, with four mixed brigades, while the 11th, 25th, 57th and 1st Tank Divisions went home. Most of the 1945 divisions in the area army were of this new type [[bk:hayashi-kogun:171]]."
+  },
+  {
+   "date": "1945-05-30",
+   "title": "Delaying battle ordered",
+   "text": "IGHQ's order of battle of 30 May changed the Kwantung Army's mission from offence to a long defence of the zone south of the Xinjing-Tumen railway. The 3rd Army moved to Yanji to take positions along that railway, and a last redoubt line ran from Hoeryong via Antu and Tonghua to Yingkou [[bk:hayashi-kogun:172-173]]."
+  },
+  {
+   "date": "1945-08-09",
+   "title": "Soviet invasion",
+   "text": "The 3rd and 5th Armies were attacked along the whole border. The area army directed the fighting from the Dunhua area, where the last line was to be held, until the ceasefire. Kogun's final order of battle matches the August snapshot: Kita at Mudanjiang, the 3rd Army (Murakami Keisaku) with the 79th, 112th, 127th and 128th Divisions, the 5th Army (Shimizu Noritsune) with the 124th, 126th and 135th, and the 122nd, 134th and 139th directly under the area army [[bk:hayashi-kogun:173-174]]. It says the Kwantung Army had expected the Soviet attack in September or later [[bk:hayashi-kogun:173]]."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1943-07",
+   "title": "Eastern border",
+   "items": [
+    "2nd Army: 71st Division",
+    "3rd Army: 9th, 12th Divisions",
+    "5th Army: 11th, 24th Divisions",
+    "20th Army: 8th, 25th Divisions",
+    "Direct: 28th Division"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the Soviet invasion",
+   "items": [
+    "3rd Army: 79th, 112th, 127th, 128th Divisions",
+    "5th Army: 124th, 126th, 135th Divisions",
+    "Direct: 122nd, 134th, 139th Divisions"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第1方面軍 (日本軍)",
+  "ja:関東軍",
+  "en:First Area Army",
+  "en:Kantokuen",
+  "en:Soviet invasion of Manchuria",
+  "bk:hayashi-kogun:171",
+  "bk:hayashi-kogun:172-173",
+  "bk:hayashi-kogun:173-174",
+  "bk:hayashi-kogun:227",
+  "bk:hayashi-kogun:240"
+ ],
+ "uncertain": [
+  "The source dates the first snapshot only to 1943.",
+  "The day of formation is given as 1 or 4 July 1942."
+ ]
+}

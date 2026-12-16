@@ -1,0 +1,2308 @@
+{
+ "slice": "swpa",
+ "units": [
+  {
+   "id": "us-6army",
+   "name": "Sixth Army (Alamo Force)",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1943-12-15",
+     "to": "1944-02-10",
+     "place": "Western New Britain and Saidor",
+     "ll": [
+      148.45,
+      -5.45
+     ],
+     "q": "approx",
+     "r": 300,
+     "ev": "gloucester",
+     "note": "Alamo Force (the Sixth Army headquarters) ran Arawe (15 Dec 1943), Cape Gloucester (26 Dec) and the Saidor landing (2 Jan 1944); Krueger declared Saidor finished on 10 Feb 1944.",
+     "src": [
+      "en:New Britain campaign",
+      "bk:morton-strategy:582"
+     ]
+    },
+    {
+     "from": "1944-02-29",
+     "to": "1944-09-14",
+     "place": "Northern New Guinea coast and the Admiralties",
+     "ll": [
+      140.72,
+      -2.53
+     ],
+     "q": "approx",
+     "r": 900,
+     "ev": "hollandia",
+     "note": "Alamo Force took Los Negros (29 Feb), Hollandia and Aitape (22 Apr), Wakde and Sarmi (17 May), Biak (27 May), Noemfoor (2 Jul) and Sansapor (30 Jul).",
+     "src": [
+      "bk:pacific-companion:132-133",
+      "en:Admiralty Islands campaign",
+      "en:Battle of Hollandia"
+     ]
+    },
+    {
+     "from": "1944-09-15",
+     "to": "1944-10-19",
+     "place": "Morotai and staging for Leyte",
+     "ll": [
+      128.35,
+      2.35
+     ],
+     "q": "approx",
+     "r": 500,
+     "ev": "morotai",
+     "note": "The Tradewind Task Force (XI Corps HQ, 31st Division, 126th RCT) landed on Morotai on 15 Sep and came under Sixth Army; the Leyte staging dates are not given in the cached sources.",
+     "src": [
+      "en:Battle of Morotai"
+     ]
+    },
+    {
+     "from": "1944-10-20",
+     "to": "1945-01-08",
+     "place": "Leyte, with Mindoro landed 15 Dec",
+     "ll": [
+      125.0,
+      11.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d16",
+      "d1",
+      "d26",
+      "d30"
+     ],
+     "ev": "leyte",
+     "note": "Krueger landed X and XXIV Corps on 20 Oct; the Mindoro landing was a Sixth Army operation on 15 Dec; Eighth Army took over Leyte and Samar on 26 Dec.",
+     "src": [
+      "en:Battle of Leyte",
+      "en:Philippines campaign (1944–1945)"
+     ]
+    },
+    {
+     "from": "1945-01-09",
+     "to": "1945-06-30",
+     "place": "Lingayen Gulf and Luzon",
+     "ll": [
+      120.25,
+      16.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d23",
+      "d10",
+      "t2",
+      "d8",
+      "d19",
+      "d105"
+     ],
+     "ev": "luzon45",
+     "note": "Sixth Army landed I and XIV Corps at Lingayen on 9 Jan and ran the Luzon campaign until 30 Jun; Eighth Army took over from 1 Jul.",
+     "src": [
+      "en:Battle of Luzon",
+      "en:Philippines campaign (1944–1945)",
+      "ja:ルソン島の戦い"
+     ]
+    }
+   ],
+   "note": "Alamo Force was the Sixth Army headquarters in New Guinea and New Britain. Luzon strength 143,993 (17 Jan) to 232,925 (12 Feb) assigned.",
+   "src": [
+    "bk:morton-strategy:582",
+    "bk:pacific-companion:132-133",
+    "en:Admiralty Islands campaign",
+    "en:Battle of Hollandia",
+    "en:Battle of Leyte",
+    "en:Battle of Luzon",
+    "en:Battle of Morotai",
+    "en:New Britain campaign",
+    "en:Philippines campaign (1944–1945)",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-8army",
+   "name": "Eighth Army",
+   "nation": "US",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1944-12-26",
+     "to": "1945-01-28",
+     "place": "Leyte and Samar",
+     "ll": [
+      125.0,
+      11.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "leyte",
+     "note": "MacArthur transferred control of Leyte and Samar operations to Eighth Army on 26 Dec 1944; the guerrilla phase on Leyte ran to March 1945.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    },
+    {
+     "from": "1945-01-29",
+     "to": "1945-02-27",
+     "place": "Southern and western Luzon (Zambales, Nasugbu, Bataan, Corregidor)",
+     "ll": [
+      120.63,
+      14.07
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "luzon45",
+     "note": "Eighth Army's XI Corps landed in Zambales near San Antonio about 29-30 Jan, and Eighth Army put the 11th Airborne Division ashore at Nasugbu on 31 Jan; the 11th Airborne passed to Sixth Army on 10 Feb.",
+     "src": [
+      "en:Battle of Manila (1945)",
+      "ja:ルソン島の戦い"
+     ]
+    },
+    {
+     "from": "1945-02-28",
+     "to": "1945-03-09",
+     "place": "Palawan",
+     "ll": [
+      118.74,
+      9.74
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "mindanao45",
+     "note": "Eighth Army landed at Puerto Princesa, Palawan, on 28 Feb; mopping up lasted to late April.",
+     "src": [
+      "en:Philippines campaign (1944–1945)"
+     ]
+    },
+    {
+     "from": "1945-03-10",
+     "to": "1945-06-30",
+     "place": "Zamboanga, the Visayas and Mindanao",
+     "ll": [
+      124.0,
+      8.5
+     ],
+     "q": "approx",
+     "r": 450,
+     "vs": [
+      "d30",
+      "d100"
+     ],
+     "ev": "mindanao45",
+     "note": "VICTOR operations: Zamboanga and Sulu (10 Mar), Panay (18 Mar), Negros and Cebu (26-29 Mar), Illana Bay and Mindanao (17 Apr).",
+     "src": [
+      "en:Battle of Mindanao",
+      "en:Battle of Visayas",
+      "en:Philippines campaign (1944–1945)"
+     ]
+    },
+    {
+     "from": "1945-07-01",
+     "to": "1945-08-15",
+     "place": "Luzon and Mindanao",
+     "ll": [
+      121.0,
+      16.0
+     ],
+     "q": "approx",
+     "r": 500,
+     "ev": "luzon45",
+     "note": "Eighth Army took over the Luzon front from Sixth Army on 1 Jul (72,922 actual strength) and Mindanao fighting continued to the surrender.",
+     "src": [
+      "en:Battle of Luzon",
+      "en:Battle of Mindanao"
+     ]
+    }
+   ],
+   "note": "Lt. Gen. Robert L. Eichelberger. Before Eighth Army he commanded I Corps at Hollandia and the Hurricane Task Force at Biak (from 15 Jun 1944).",
+   "src": [
+    "en:Battle of Leyte",
+    "en:Battle of Luzon",
+    "en:Battle of Manila (1945)",
+    "en:Battle of Mindanao",
+    "en:Battle of Visayas",
+    "en:Philippines campaign (1944–1945)",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-1corps",
+   "name": "I Corps",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-04-22",
+     "to": "1944-06-06",
+     "place": "Hollandia and Aitape",
+     "ll": [
+      140.72,
+      -2.53
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-6army",
+     "ev": "hollandia",
+     "note": "Eichelberger's I Corps provided most of the ground forces for Operations Reckless (Hollandia, 24th and 41st Divisions) and Persecution (Aitape).",
+     "src": [
+      "en:Battle of Hollandia",
+      "ja:ホーランジアの戦い"
+     ]
+    },
+    {
+     "from": "1945-01-09",
+     "to": "1945-08-15",
+     "place": "Lingayen to northern Luzon",
+     "ll": [
+      120.4,
+      16.14
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-6army",
+     "vs": [
+      "t2",
+      "d23",
+      "d10"
+     ],
+     "ev": "luzon45",
+     "note": "I Corps (Swift) landed 6th and 43rd Divisions at San Fabian on 9 Jan, fought the 2nd Tank Division at Lupao and San Jose, then pushed into the northern mountains (Baguio fell 26 Apr; Balete and Salacsac Passes in the spring).",
+     "src": [
+      "en:Battle of Luzon",
+      "ja:ルソン島の戦い"
+     ]
+    }
+   ],
+   "note": "Maj. Gen. Innis P. Swift on Luzon. Eichelberger commanded it at Hollandia.",
+   "src": [
+    "en:Battle of Hollandia",
+    "en:Battle of Luzon",
+    "ja:ホーランジアの戦い",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-10corps",
+   "name": "X Corps",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-10-20",
+     "to": "1944-12-26",
+     "place": "Leyte (Tacloban, Leyte Valley, Carigara, Ormoc Valley)",
+     "ll": [
+      125.0,
+      11.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-6army",
+     "vs": [
+      "d1",
+      "d16"
+     ],
+     "ev": "leyte",
+     "note": "Sibert's X Corps (24th Infantry and 1st Cavalry Divisions) landed north of Dulag at Tacloban on 20 Oct, took Leyte Valley and fought up Highway 2 to Breakneck and Kilay Ridges.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    },
+    {
+     "from": "1945-04-17",
+     "to": "1945-08-15",
+     "place": "Mindanao (Illana Bay, Davao, Sayre Highway)",
+     "ll": [
+      124.28,
+      7.37
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-8army",
+     "vs": [
+      "d30",
+      "d100"
+     ],
+     "ev": "mindanao45",
+     "note": "X Corps with the 24th and 31st Divisions was ordered to clear Mindanao; landed at Parang and Malabang 17 Apr, took Davao 3 May.",
+     "src": [
+      "en:Battle of Mindanao"
+     ]
+    }
+   ],
+   "note": "Maj. Gen. Franklin C. Sibert.",
+   "src": [
+    "en:Battle of Leyte",
+    "en:Battle of Mindanao"
+   ]
+  },
+  {
+   "id": "us-24corps",
+   "name": "XXIV Corps",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-10-20",
+     "to": "1944-12-26",
+     "place": "Leyte (Dulag, Burauen, Ormoc)",
+     "ll": [
+      125.03,
+      10.95
+     ],
+     "q": "approx",
+     "r": 40,
+     "parent": "us-6army",
+     "vs": [
+      "d16",
+      "d26"
+     ],
+     "ev": "leyte",
+     "note": "Hodge's XXIV Corps (7th, 96th, 77th and, from 22 Nov, 11th Airborne Divisions) landed at Dulag/San Jose, then fought Shoestring Ridge, the Ridges and took Ormoc on 10 Dec. End date is when Eighth Army took over Leyte; the corps's later Okinawa role is outside this slice.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Leyte"
+   ]
+  },
+  {
+   "id": "us-11corps",
+   "name": "XI Corps",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-09-15",
+     "to": "1944-10-04",
+     "place": "Morotai",
+     "ll": [
+      128.35,
+      2.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-6army",
+     "ev": "morotai",
+     "note": "XI Corps headquarters was a main combat element of the Tradewind Task Force (Maj. Gen. Charles P. Hall) that landed on Morotai on 15 Sep.",
+     "src": [
+      "en:Battle of Morotai"
+     ]
+    },
+    {
+     "from": "1945-01-29",
+     "to": "1945-02-27",
+     "place": "Zambales coast, Subic Bay and Bataan",
+     "ll": [
+      120.0,
+      14.95
+     ],
+     "q": "disputed",
+     "r": 30,
+     "parent": "us-8army",
+     "ev": "luzon45",
+     "note": "XI Corps (Eighth Army) landed at San Antonio near Subic Bay about 29-30 Jan; its 38th Division then moved on Bataan. Date from the Japanese article; the English Luzon article gives a vague 15 Jan 'second landing'.",
+     "src": [
+      "ja:ルソン島の戦い",
+      "en:Battle of Luzon"
+     ]
+    },
+    {
+     "from": "1945-02-28",
+     "to": "1945-05-30",
+     "place": "Ipo and Wawa Dams, Sierra Madre",
+     "ll": [
+      121.13,
+      14.88
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "d8"
+     ],
+     "ev": "luzon45",
+     "note": "XI Corps relieved XIV Corps in front of the Shimbu Group and fought the 28 Feb-30 May Wawa and Ipo Dam battles; guerrillas helped.",
+     "src": [
+      "en:Philippines campaign (1944–1945)",
+      "ja:ルソン島の戦い"
+     ]
+    }
+   ],
+   "note": "Maj. Gen. Charles P. Hall. Which army controlled XI Corps in the dam battles is not stated in the cached sources.",
+   "src": [
+    "en:Battle of Luzon",
+    "en:Battle of Morotai",
+    "en:Philippines campaign (1944–1945)",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-14corps",
+   "name": "XIV Corps",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1945-01-09",
+     "to": "1945-02-02",
+     "place": "Lingayen to Clark Field",
+     "ll": [
+      120.55,
+      15.18
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-6army",
+     "vs": [
+      "t2",
+      "x-nagayoshi"
+     ],
+     "ev": "luzon45",
+     "note": "Griswold's XIV Corps (37th and 40th Divisions) landed on the Lingayen right flank on 9 Jan and drove south; the Clark assault opened 23-25 Jan and the airfields were declared taken about 30 Jan.",
+     "src": [
+      "en:Battle of Luzon",
+      "ja:ルソン島の戦い"
+     ]
+    },
+    {
+     "from": "1945-02-03",
+     "to": "1945-03-03",
+     "place": "Manila",
+     "ll": [
+      120.98,
+      14.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-6army",
+     "ev": "luzon45",
+     "note": "XIV Corps with the 37th Division, 1st Cavalry Division and (from 10 Feb) the 11th Airborne took Manila from 3 Feb; the city was declared secured on 3 Mar.",
+     "src": [
+      "en:Battle of Manila (1945)",
+      "en:Battle of Luzon"
+     ]
+    }
+   ],
+   "note": "Maj. Gen. Oscar W. Griswold. Its later Shimbu role before XI Corps relieved it is not dated in the cached sources.",
+   "src": [
+    "en:Battle of Luzon",
+    "en:Battle of Manila (1945)",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-1cavdiv",
+   "name": "1st Cavalry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-29",
+     "to": "1944-05-18",
+     "place": "Admiralty Islands (Los Negros, Manus)",
+     "ll": [
+      147.42,
+      -2.05
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-6army",
+     "ev": "gloucester",
+     "note": "Task Force Brewer: 2nd Squadron, 5th Cavalry landed on Los Negros on 29 Feb; the rest of the division followed 4-9 Mar and landed on Manus 15 Mar; the campaign ended 18 May.",
+     "src": [
+      "en:Admiralty Islands campaign",
+      "ja:アドミラルティ諸島の戦い",
+      "bk:pacific-companion:132-133"
+     ]
+    },
+    {
+     "from": "1944-10-20",
+     "to": "1944-12-28",
+     "place": "Leyte (Tacloban, Ormoc Valley)",
+     "ll": [
+      125.0,
+      11.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-10corps",
+     "vs": [
+      "d1"
+     ],
+     "ev": "leyte",
+     "note": "Held Tacloban airfield on A-day, took Tacloban 21 Oct, the 8th Cavalry went to Samar, and in December the division fought south on Highway 2; reached the west coast 28 Dec.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    },
+    {
+     "from": "1945-01-27",
+     "to": "1945-03-03",
+     "place": "San Fabian to Manila",
+     "ll": [
+      120.98,
+      14.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-14corps",
+     "ev": "luzon45",
+     "note": "Landed at San Fabian by 27 Jan; the Flying Column entered Manila's northern edge on 3 Feb, freed Santo Tomas and reached Manila Bay on 12 Feb.",
+     "src": [
+      "en:Battle of Manila (1945)",
+      "en:Battle of Luzon"
+     ]
+    }
+   ],
+   "note": "Maj. Gen. Innis Swift in the Admiralties, Verne Mudge on Leyte and Luzon.",
+   "src": [
+    "bk:pacific-companion:132-133",
+    "en:Admiralty Islands campaign",
+    "en:Battle of Leyte",
+    "en:Battle of Luzon",
+    "en:Battle of Manila (1945)",
+    "ja:アドミラルティ諸島の戦い"
+   ]
+  },
+  {
+   "id": "us-tfbrewer",
+   "name": "Task Force Brewer (2nd Sqn, 5th Cavalry)",
+   "nation": "US",
+   "branch": "army",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1944-02-29",
+     "to": "1944-03-04",
+     "place": "Hyane Harbour, Los Negros",
+     "ll": [
+      147.42,
+      -2.05
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-1cavdiv",
+     "note": "Brig. Gen. William C. Chase's reconnaissance in force held the Momote airstrip against Baba Force night attacks until the 2nd Squadron, 7th Cavalry arrived on 4 Mar.",
+     "src": [
+      "en:Admiralty Islands campaign"
+     ]
+    }
+   ],
+   "src": [
+    "en:Admiralty Islands campaign"
+   ]
+  },
+  {
+   "id": "us-24infdiv",
+   "name": "24th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-04-22",
+     "to": "1944-06-06",
+     "place": "Tanahmerah Bay and Hollandia",
+     "ll": [
+      140.28,
+      -2.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-1corps",
+     "ev": "hollandia",
+     "note": "First combat for the division: 19th and 21st RCTs landed at Tanahmerah Bay, found the beaches unusable and were diverted to Humboldt Bay.",
+     "src": [
+      "en:Battle of Hollandia"
+     ]
+    },
+    {
+     "from": "1944-10-20",
+     "to": "1944-12-30",
+     "place": "Leyte (Red Beach, Leyte Valley, Breakneck Ridge)",
+     "ll": [
+      125.0,
+      11.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-10corps",
+     "vs": [
+      "d1",
+      "d16"
+     ],
+     "ev": "leyte",
+     "note": "Landed in the north; 19th and 34th Infantry cleared the Leyte Valley to Carigara, the 21st fought at Breakneck Ridge from 7 Nov; division cleared the northwest corner 28 Dec.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    },
+    {
+     "from": "1945-04-17",
+     "to": "1945-08-15",
+     "place": "Mindanao (Parang, Digos, Davao)",
+     "ll": [
+      125.35,
+      6.75
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-10corps",
+     "vs": [
+      "d100",
+      "d30"
+     ],
+     "ev": "mindanao45",
+     "note": "Landed Illana Bay 17 Apr, reached Digos 27 Apr, entered Davao 3 May, then fought the 100th Division through the abaca fields.",
+     "src": [
+      "en:Battle of Mindanao"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Hollandia",
+    "en:Battle of Leyte",
+    "en:Battle of Mindanao"
+   ]
+  },
+  {
+   "id": "us-34inf",
+   "name": "34th Infantry Regiment (24th Division)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-06-15",
+     "to": "1944-06-27",
+     "place": "Biak (Borokoe and Sorido airfields)",
+     "ll": [
+      136.1,
+      -1.2
+     ],
+     "q": "approx",
+     "r": 15,
+     "parent": "us-41infdiv",
+     "ev": "biak",
+     "note": "The 34th RCT reinforced the 41st Division after Fuller was relieved and Eichelberger took over on 15 Jun; occupied Borokoe and Sorido dromes almost unopposed. Exact days are inferred.",
+     "src": [
+      "en:Battle of Biak"
+     ]
+    },
+    {
+     "from": "1945-02-16",
+     "to": "1945-02-28",
+     "place": "Corregidor (San Jose / Black Beach)",
+     "ll": [
+      120.58,
+      14.38
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-24infdiv",
+     "note": "Its reinforced 3rd Battalion landed at Black Beach at about 10:30 on 16 Feb; organized resistance ended by the end of February.",
+     "src": [
+      "en:Philippines campaign (1944–1945)"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Biak",
+    "en:Philippines campaign (1944–1945)"
+   ]
+  },
+  {
+   "id": "us-41infdiv",
+   "name": "41st Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-04-22",
+     "to": "1944-05-26",
+     "place": "Humboldt Bay and Hollandia",
+     "ll": [
+      140.72,
+      -2.53
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-1corps",
+     "ev": "hollandia",
+     "note": "162nd and 186th RCTs landed at White 1 and White 2 and took Pancake Hill within an hour; staged from Cape Cretin.",
+     "src": [
+      "en:Battle of Hollandia"
+     ]
+    },
+    {
+     "from": "1944-05-27",
+     "to": "1944-08-17",
+     "place": "Biak (Bosnek, Mokmer, West Caves)",
+     "ll": [
+      136.1,
+      -1.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-6army",
+     "vs": [
+      "d36",
+      "d35"
+     ],
+     "ev": "biak",
+     "note": "Landed 27 May; 162nd Infantry first, then 163rd and 186th; Mokmer strip taken 7 Jun but not usable until 22 Jun; Fuller relieved and Eichelberger took the Hurricane Task Force 15 Jun.",
+     "src": [
+      "en:Battle of Biak",
+      "ja:ビアク島の戦い"
+     ]
+    },
+    {
+     "from": "1945-03-10",
+     "to": "1945-06-15",
+     "place": "Zamboanga and the Sulu Archipelago",
+     "ll": [
+      122.08,
+      6.91
+     ],
+     "q": "approx",
+     "r": 150,
+     "parent": "us-8army",
+     "ev": "mindanao45",
+     "note": "162nd and 163rd landed at San Mateo, Zamboanga on 10 Mar; fought the 54th Independent Mixed Brigade in the hills; Sulu islands and Jolo (15-22 Apr) followed. End date approximate.",
+     "src": [
+      "en:Battle of Mindanao"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Biak",
+    "en:Battle of Hollandia",
+    "en:Battle of Mindanao",
+    "ja:ビアク島の戦い"
+   ]
+  },
+  {
+   "id": "us-162rct",
+   "name": "162nd Regimental Combat Team (41st Division)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-06-30",
+     "to": "1943-08-19",
+     "place": "Nassau Bay and Roosevelt Ridge",
+     "ll": [
+      147.09,
+      -7.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-41infdiv",
+     "vs": [
+      "d51"
+     ],
+     "ev": "lae",
+     "note": "Landed unopposed at Nassau Bay 30 Jun-4 Jul with 2nd Engineer Special Brigade; fought at Roosevelt Ridge 21 Jul-14 Aug and helped at Mount Tambu; lost 81 killed and 396 wounded (English) or 102 and 447 (Japanese article).",
+     "src": [
+      "en:Salamaua–Lae campaign",
+      "ja:ラエ・サラモアの戦い"
+     ]
+    }
+   ],
+   "src": [
+    "en:Salamaua–Lae campaign",
+    "ja:ラエ・サラモアの戦い"
+   ]
+  },
+  {
+   "id": "us-503pir",
+   "name": "503rd Parachute Infantry Regiment",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-09-05",
+     "to": "1943-09-05",
+     "place": "Nadzab",
+     "ll": [
+      146.72,
+      -6.57
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "lae",
+     "note": "Dropped on the Nadzab plain 5 Sep 1943 with part of the Australian 7th Division in the Lae operation.",
+     "src": [
+      "en:Salamaua–Lae campaign",
+      "ja:ラエ・サラモアの戦い"
+     ]
+    },
+    {
+     "from": "1945-02-16",
+     "to": "1945-02-28",
+     "place": "Corregidor (Topside)",
+     "ll": [
+      120.58,
+      14.38
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-24infdiv",
+     "note": "Jumped onto Topside at about 08:30 on 16 Feb (Rock Force, Col. George M. Jones) with the 462nd Parachute Field Artillery and 161st Engineers; resistance cleared by the end of February.",
+     "src": [
+      "en:Philippines campaign (1944–1945)",
+      "ja:ルソン島の戦い"
+     ]
+    }
+   ],
+   "note": "Regimental combat team also held in reserve for the Visayas operation (Mar 1945).",
+   "src": [
+    "en:Philippines campaign (1944–1945)",
+    "en:Salamaua–Lae campaign",
+    "ja:ラエ・サラモアの戦い",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-32infdiv",
+   "name": "32nd Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-01-02",
+     "to": "1944-02-10",
+     "place": "Saidor",
+     "ll": [
+      146.46,
+      -5.62
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-6army",
+     "ev": "lae",
+     "note": "Landed at Saidor on 2 Jan 1944 with almost no opposition, built an airfield; Krueger announced the operation over 10 Feb when the Australians reached it.",
+     "src": [
+      "bk:morton-strategy:582",
+      "bk:pacific-companion:128-129"
+     ]
+    },
+    {
+     "from": "1944-11-14",
+     "to": "1944-12-31",
+     "place": "Leyte (Kilay Ridge, Ormoc Valley)",
+     "ll": [
+      125.0,
+      11.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-10corps",
+     "vs": [
+      "d1"
+     ],
+     "ev": "leyte",
+     "note": "Landed 14 Nov as reserve; took over Breakneck and Kilay Ridges and cleared the area by 14 Dec; the 126th and 127th fought on Highway 2 vs the 1st Division; linked with 1st Cavalry 19 Dec.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    },
+    {
+     "from": "1945-03-01",
+     "to": "1945-05-31",
+     "place": "Salacsac Pass and Santa Fe, Luzon",
+     "ll": [
+      121.1,
+      16.2
+     ],
+     "q": "approx",
+     "r": 40,
+     "parent": "us-1corps",
+     "vs": [
+      "t2"
+     ],
+     "ev": "luzon45",
+     "note": "Fought 2nd Tank Division troops reorganized as infantry at Salacsac Pass (second pass early April, first pass 8 May) beside the 25th Division at Balete. Start and end are approximate.",
+     "src": [
+      "ja:ルソン島の戦い"
+     ]
+    }
+   ],
+   "src": [
+    "bk:morton-strategy:582",
+    "bk:pacific-companion:128-129",
+    "en:Battle of Leyte",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-37infdiv",
+   "name": "37th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-01-09",
+     "to": "1945-02-03",
+     "place": "Lingayen to Clark Field and Manila approach",
+     "ll": [
+      120.55,
+      15.18
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-14corps",
+     "ev": "luzon45",
+     "note": "Landed on the left (Crimson, Yellow) beaches 9 Jan and spearheaded the drive south; 12 Jan MacArthur ordered speed to Manila.",
+     "src": [
+      "en:Battle of Luzon",
+      "en:Battle of Manila (1945)"
+     ]
+    },
+    {
+     "from": "1945-02-04",
+     "to": "1945-03-03",
+     "place": "Manila",
+     "ll": [
+      120.98,
+      14.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-14corps",
+     "ev": "luzon45",
+     "note": "Freed Bilibid prisoners 4 Feb, entered the city 5 Feb, 148th Infantry crossed the Pasig 7 Feb and took the Legislative Building 28 Feb.",
+     "src": [
+      "en:Battle of Manila (1945)"
+     ]
+    },
+    {
+     "from": "1945-04-01",
+     "to": "1945-04-26",
+     "place": "Naguilian road toward Baguio",
+     "ll": [
+      120.6,
+      16.4
+     ],
+     "q": "approx",
+     "r": 40,
+     "parent": "us-1corps",
+     "vs": [
+      "d23"
+     ],
+     "ev": "luzon45",
+     "note": "Fresh to the Baguio fight, the division went round by the Naguilian road in April; Baguio fell 26 Apr. Start approximate.",
+     "src": [
+      "ja:ルソン島の戦い"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Luzon",
+    "en:Battle of Manila (1945)",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-40infdiv",
+   "name": "40th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-04-23",
+     "to": "1944-10-31",
+     "place": "Western New Britain (Cape Gloucester, Arawe)",
+     "ll": [
+      148.45,
+      -5.45
+     ],
+     "q": "approx",
+     "r": 100,
+     "parent": "us-6army",
+     "ev": "gloucester",
+     "note": "Relieved the 1st Marine Division and 112th Cavalry between 23 Apr and 4 May 1944; in Oct 1944 it was ordered to the Philippines and the Australian 5th Division took over. End date approximate.",
+     "src": [
+      "bk:rottman-usmc:129",
+      "en:New Britain campaign"
+     ]
+    },
+    {
+     "from": "1945-01-09",
+     "to": "1945-03-17",
+     "place": "Lingayen and Clark Field",
+     "ll": [
+      120.55,
+      15.18
+     ],
+     "q": "approx",
+     "r": 40,
+     "parent": "us-14corps",
+     "vs": [
+      "t2"
+     ],
+     "ev": "luzon45",
+     "note": "Landed on the right (Orange, Green) beaches 9 Jan, with XIV Corps at Clark from 25 Jan; later described as veterans of the Luzon fighting. End date inferred from the 18 Mar Panay landing.",
+     "src": [
+      "en:Battle of Luzon",
+      "ja:ルソン島の戦い",
+      "en:Battle of Visayas"
+     ]
+    },
+    {
+     "from": "1945-03-18",
+     "to": "1945-08-15",
+     "place": "Panay and northwest Negros",
+     "ll": [
+      122.9,
+      10.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-8army",
+     "ev": "mindanao45",
+     "note": "VICTOR I: the 185th Infantry landed at Tigbauan, Panay on 18 Mar, then Pulupandan, Negros 29 Mar; Bacolod fell 30 Mar; the mountain fight lasted into August.",
+     "src": [
+      "en:Battle of Visayas"
+     ]
+    }
+   ],
+   "src": [
+    "bk:rottman-usmc:129",
+    "en:Battle of Luzon",
+    "en:Battle of Visayas",
+    "en:New Britain campaign",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-43infdiv",
+   "name": "43rd Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-01-09",
+     "to": "1945-02-22",
+     "place": "Lingayen (San Fabian) and central Luzon",
+     "ll": [
+      120.4,
+      16.14
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-1corps",
+     "ev": "luzon45",
+     "note": "Landed on the White (left) beaches at San Fabian 9 Jan.",
+     "src": [
+      "en:Battle of Luzon",
+      "ja:ルソン島の戦い"
+     ]
+    },
+    {
+     "from": "1945-02-23",
+     "to": "1945-06-30",
+     "place": "Shimbu front east of Manila",
+     "ll": [
+      121.3,
+      14.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "parent": "us-14corps",
+     "vs": [
+      "d8"
+     ],
+     "ev": "luzon45",
+     "note": "With the 6th Division began the encirclement of the Shimbu Group's first line on 23 Feb. End date approximate.",
+     "src": [
+      "ja:ルソン島の戦い"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Luzon",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-6infdiv",
+   "name": "6th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-01-09",
+     "to": "1945-02-22",
+     "place": "Lingayen (San Fabian) and central Luzon",
+     "ll": [
+      120.4,
+      16.14
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-1corps",
+     "ev": "luzon45",
+     "note": "Landed on the Blue (right) beaches at San Fabian 9 Jan; Maj. Gen. Edwin D. Patrick was later killed.",
+     "src": [
+      "en:Battle of Luzon",
+      "ja:ルソン島の戦い"
+     ]
+    },
+    {
+     "from": "1945-02-23",
+     "to": "1945-06-30",
+     "place": "Shimbu front east of Manila",
+     "ll": [
+      121.3,
+      14.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "parent": "us-14corps",
+     "vs": [
+      "d8"
+     ],
+     "ev": "luzon45",
+     "note": "Began the encirclement of the Shimbu Group's first line on 23 Feb; the Japanese second attack in mid-March badly wounded the division commander and killed a regiment commander. End date approximate.",
+     "src": [
+      "ja:ルソン島の戦い"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Luzon",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-25infdiv",
+   "name": "25th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-03-01",
+     "to": "1945-05-31",
+     "place": "Balete Pass and the road to the Cagayan Valley",
+     "ll": [
+      121.0,
+      16.2
+     ],
+     "q": "approx",
+     "r": 30,
+     "parent": "us-1corps",
+     "vs": [
+      "d10"
+     ],
+     "ev": "luzon45",
+     "note": "Fought the Japanese 10th Division along Route 5 from early March; Balete Pass fell in mid-May; division lost 685 killed and 2,090 wounded. Dates approximate.",
+     "src": [
+      "ja:ルソン島の戦い"
+     ]
+    }
+   ],
+   "src": [
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-33infdiv",
+   "name": "33rd Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-02-20",
+     "to": "1945-04-26",
+     "place": "Route 11 toward Baguio",
+     "ll": [
+      120.6,
+      16.4
+     ],
+     "q": "approx",
+     "r": 40,
+     "parent": "us-1corps",
+     "vs": [
+      "d23"
+     ],
+     "ev": "luzon45",
+     "note": "Advanced up Route 11 and was stopped at Camp 3 by the 23rd Division and 58th Brigade; Baguio fell 26 Apr. Start approximate ('late February').",
+     "src": [
+      "ja:ルソン島の戦い"
+     ]
+    }
+   ],
+   "src": [
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-136inf",
+   "name": "136th Infantry Regiment (33rd Division)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-12-26",
+     "to": "1945-01-14",
+     "place": "Morotai (west coast, Hill 40)",
+     "ll": [
+      128.2,
+      2.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-33infdiv",
+     "vs": [
+      "d32"
+     ],
+     "ev": "morotai",
+     "note": "Brought from New Guinea to attack the Japanese 211th Infantry Regiment; claimed 870 killed for 46 killed and 127 wounded by 14 Jan.",
+     "src": [
+      "en:Battle of Morotai"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Morotai"
+   ]
+  },
+  {
+   "id": "us-31infdiv",
+   "name": "31st Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-09-15",
+     "to": "1945-04-12",
+     "place": "Morotai",
+     "ll": [
+      128.35,
+      2.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-11corps",
+     "vs": [
+      "d32"
+     ],
+     "ev": "morotai",
+     "note": "The 155th, 167th and 124th RCTs landed 15 Sep; division took the Mapia Islands 15-18 Nov; last elements left 12 Apr 1945 after the 93rd Division arrived.",
+     "src": [
+      "en:Battle of Morotai"
+     ]
+    },
+    {
+     "from": "1945-04-22",
+     "to": "1945-08-15",
+     "place": "Mindanao (Kabacan, Kibawe, Sayre Highway, Agusan)",
+     "ll": [
+      125.0,
+      7.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-10corps",
+     "vs": [
+      "d30"
+     ],
+     "ev": "mindanao45",
+     "note": "Landed 22 Apr, went north up Sayre Highway; 155th took Malaybalay 21 May; pursued the 30th Division into the Agusan jungle in June.",
+     "src": [
+      "en:Battle of Mindanao"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Mindanao",
+    "en:Battle of Morotai"
+   ]
+  },
+  {
+   "id": "us-93infdiv",
+   "name": "93rd Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-04-01",
+     "to": "1945-08-26",
+     "place": "Morotai",
+     "ll": [
+      128.35,
+      2.35
+     ],
+     "q": "approx",
+     "r": 20,
+     "ev": "morotai",
+     "note": "Segregated Black division arrived in April 1945 to replace the 31st; patrolled for the 500-600 Japanese left, captured Col. Ouchi 2 Aug and took the Halmahera surrender 26 Aug.",
+     "src": [
+      "en:Battle of Morotai"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Morotai"
+   ]
+  },
+  {
+   "id": "us-11airdiv",
+   "name": "11th Airborne Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-11-22",
+     "to": "1944-12-26",
+     "place": "Leyte (Burauen, central mountains)",
+     "ll": [
+      124.9,
+      10.99
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-24corps",
+     "vs": [
+      "d16",
+      "d26"
+     ],
+     "ev": "leyte",
+     "note": "Arrived 22 Nov; 511th Parachute Infantry crossed the mountains to Mahonag by 6 Dec, the day Japanese paratroops hit Buri and San Pablo; division defeated the Burauen attack by 9 Dec.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    },
+    {
+     "from": "1945-01-31",
+     "to": "1945-02-10",
+     "place": "Nasugbu to Fort McKinley",
+     "ll": [
+      120.63,
+      14.07
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-8army",
+     "ev": "luzon45",
+     "note": "187th and 188th Glider Infantry landed unopposed at Nasugbu on 31 Jan under Eighth Army; the 511th jumped on 3 Feb; division came under Sixth Army 10 Feb.",
+     "src": [
+      "en:Battle of Manila (1945)",
+      "ja:ルソン島の戦い"
+     ]
+    },
+    {
+     "from": "1945-02-11",
+     "to": "1945-03-03",
+     "place": "South of Manila",
+     "ll": [
+      120.98,
+      14.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-14corps",
+     "ev": "luzon45",
+     "note": "Halted by heavy resistance south of the city on 4 Feb, took the last outer defenses on 11 Feb and Fort William McKinley on 17 Feb.",
+     "src": [
+      "en:Battle of Manila (1945)",
+      "en:Battle of Luzon"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Leyte",
+    "en:Battle of Luzon",
+    "en:Battle of Manila (1945)",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-77infdiv",
+   "name": "77th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-11-23",
+     "to": "1944-12-06",
+     "place": "Leyte (reserve landing)",
+     "ll": [
+      125.0,
+      11.25
+     ],
+     "q": "approx",
+     "r": 40,
+     "parent": "us-24corps",
+     "ev": "leyte",
+     "note": "Listed as a reserve division landed on 23 Nov.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    },
+    {
+     "from": "1944-12-07",
+     "to": "1944-12-26",
+     "place": "Ormoc and Palompon",
+     "ll": [
+      124.61,
+      11.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-24corps",
+     "ev": "leyte",
+     "note": "Landed south of Ormoc 7 Dec, took Ormoc 10 Dec, Cogan blockhouse 14 Dec, Valencia 18 Dec and Palompon 25 Dec.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Leyte"
+   ]
+  },
+  {
+   "id": "us-7infdiv",
+   "name": "7th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-10-20",
+     "to": "1944-12-26",
+     "place": "Dulag, Burauen, Baybay and Ormoc",
+     "ll": [
+      125.03,
+      10.95
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-24corps",
+     "vs": [
+      "d26",
+      "d16"
+     ],
+     "ev": "leyte",
+     "note": "Landed at Dulag 20 Oct, cleared Buri and Dagami, Shoestring Ridge 23-29 Nov, took Hills 918 and 380 by 8 Dec, linked with the 77th 11 Dec.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Leyte"
+   ]
+  },
+  {
+   "id": "us-96infdiv",
+   "name": "96th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-10-20",
+     "to": "1944-12-26",
+     "place": "Catmon Hill and southern Leyte Valley",
+     "ll": [
+      125.03,
+      10.95
+     ],
+     "q": "approx",
+     "r": 30,
+     "parent": "us-24corps",
+     "ev": "leyte",
+     "note": "Cleared Catmon Hill by 31 Oct; the 382nd helped stop the Burauen attack 6-9 Dec. Exit date not stated; end is when Eighth Army took over.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Leyte"
+   ]
+  },
+  {
+   "id": "us-38infdiv",
+   "name": "38th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-12-06",
+     "to": "1944-12-09",
+     "place": "Burauen airfields, Leyte (149th Infantry only)",
+     "ll": [
+      124.9,
+      10.99
+     ],
+     "q": "approx",
+     "r": 15,
+     "parent": "us-24corps",
+     "vs": [
+      "d16",
+      "d26"
+     ],
+     "ev": "leyte",
+     "note": "The 149th Infantry helped the 11th Airborne contain the Japanese airfield attack.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    },
+    {
+     "from": "1945-01-30",
+     "to": "1945-02-28",
+     "place": "Bataan, Mariveles and Corregidor staging",
+     "ll": [
+      120.5,
+      14.43
+     ],
+     "q": "approx",
+     "r": 30,
+     "parent": "us-11corps",
+     "vs": [
+      "x-nagayoshi"
+     ],
+     "ev": "luzon45",
+     "note": "Landed near San Antonio, Zambales 30 Jan and drove on Bataan; elements landed at Mariveles 15 Feb as the Corregidor staging area. End approximate.",
+     "src": [
+      "ja:ルソン島の戦い",
+      "en:Philippines campaign (1944–1945)"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Leyte",
+    "en:Philippines campaign (1944–1945)",
+    "ja:ルソン島の戦い"
+   ]
+  },
+  {
+   "id": "us-americal",
+   "name": "Americal Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-03-26",
+     "to": "1945-08-15",
+     "place": "Cebu, Bohol and southeast Negros",
+     "ll": [
+      123.9,
+      10.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-8army",
+     "ev": "mindanao45",
+     "note": "VICTOR II: 182nd and 132nd Infantry landed at Talisay Beach 26 Mar; Cebu City 27 Mar; Japanese pushed north by 16 Apr; Bohol 11 Apr; Dumaguete area 26 Apr-28 May; 8,500 Japanese held out in northern Cebu to the end.",
+     "src": [
+      "en:Battle of Visayas"
+     ]
+    }
+   ],
+   "note": "Maj. Gen. William H. Arnold. 417 killed and 1,700 wounded in the Visayas.",
+   "src": [
+    "en:Battle of Visayas"
+   ]
+  },
+  {
+   "id": "us-112cav",
+   "name": "112th Cavalry Regiment (Task Force Director)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-12-15",
+     "to": "1944-02-15",
+     "place": "Arawe Peninsula, New Britain",
+     "ll": [
+      148.0,
+      -6.3
+     ],
+     "q": "approx",
+     "r": 20,
+     "parent": "us-6army",
+     "ev": "gloucester",
+     "note": "Landed 15 Dec 1943 as the Director Task Force (Brig. Gen. Julian Cunningham); Japanese withdrew only in mid-February. Marine LVT company and 2nd Bn, 158th Infantry helped.",
+     "src": [
+      "en:New Britain campaign",
+      "bk:morton-strategy:582",
+      "bk:rottman-usmc:306"
+     ]
+    }
+   ],
+   "src": [
+    "bk:morton-strategy:582",
+    "bk:rottman-usmc:306",
+    "en:New Britain campaign"
+   ]
+  },
+  {
+   "id": "us-1mardiv",
+   "name": "1st Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-01-01",
+     "to": "1943-09-30",
+     "place": "Melbourne, Australia",
+     "ll": [
+      144.96,
+      -37.81
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Rest and refit after Guadalcanal; the Division departed for eastern New Guinea and Goodenough Island between Sep and Nov 1943. Start month approximate.",
+     "src": [
+      "bk:rottman-usmc:129"
+     ]
+    },
+    {
+     "from": "1943-10-01",
+     "to": "1943-12-25",
+     "place": "Goodenough Island and Dobodura, New Guinea",
+     "ll": [
+      148.4,
+      -8.77
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Dispersal areas; headquarters at Dobodura. Exact stay dates are not given.",
+     "src": [
+      "bk:rottman-usmc:129"
+     ]
+    },
+    {
+     "from": "1943-12-26",
+     "to": "1944-05-04",
+     "place": "Cape Gloucester and Talasea, New Britain",
+     "ll": [
+      148.45,
+      -5.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-6army",
+     "vs": [
+      "ib65",
+      "d17"
+     ],
+     "ev": "gloucester",
+     "note": "Landed 26 Dec under Sixth Army; Marine participation officially ended 25 Apr 1944; 40th Division relieved it 23 Apr-4 May; ADC Group (7th Marines) landed 28 Dec.",
+     "src": [
+      "bk:rottman-usmc:129",
+      "bk:rottman-usmc:306",
+      "bk:rottman-usmc:311",
+      "en:New Britain campaign"
+     ]
+    },
+    {
+     "from": "1944-05-05",
+     "to": "1944-09-14",
+     "place": "Pavuvu, Russell Islands",
+     "ll": [
+      159.1,
+      -9.07
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Rest under Pacific Ocean Areas (attached to III Amphibious Corps); end is the day before Peleliu, inferred.",
+     "src": [
+      "bk:rottman-usmc:129"
+     ]
+    }
+   ],
+   "note": "Peleliu and Okinawa are in other slices.",
+   "src": [
+    "bk:rottman-usmc:129",
+    "bk:rottman-usmc:306",
+    "bk:rottman-usmc:311",
+    "en:New Britain campaign"
+   ]
+  },
+  {
+   "id": "us-5marines",
+   "name": "5th Marines (Landing Team A, Volupai-Talasea)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-03-06",
+     "to": "1944-03-09",
+     "place": "Volupai and Talasea, Willaumez Peninsula",
+     "ll": [
+      150.0,
+      -5.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-1mardiv",
+     "ev": "gloucester",
+     "note": "Landed on Beach Red near Volupai 6 Mar (Operation APPEASE) with 3rd Engineer Special Brigade units; area secured 9 Mar; fought part of the Terunuma Force (54th Infantry).",
+     "src": [
+      "bk:rottman-usmc:309",
+      "bk:rottman-usmc:310"
+     ]
+    }
+   ],
+   "src": [
+    "bk:rottman-usmc:309",
+    "bk:rottman-usmc:310"
+   ]
+  },
+  {
+   "id": "us-7marines",
+   "name": "7th Marines (Combat Team C, ADC Group)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-12-26",
+     "to": "1944-03-01",
+     "place": "Cape Gloucester and Silimati Point",
+     "ll": [
+      148.45,
+      -5.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-1mardiv",
+     "ev": "gloucester",
+     "note": "Combat Team C (GREYHOUND Group) provided the assistant division commander group from 28 Dec 1943 to secure the beachhead.",
+     "src": [
+      "bk:rottman-usmc:306",
+      "bk:rottman-usmc:152"
+     ]
+    }
+   ],
+   "src": [
+    "bk:rottman-usmc:152",
+    "bk:rottman-usmc:306"
+   ]
+  },
+  {
+   "id": "us-vac-arty",
+   "name": "V Amphibious Corps Artillery (USMC)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-10-21",
+     "to": "1944-12-13",
+     "place": "Leyte",
+     "ll": [
+      124.9,
+      10.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "leyte",
+     "note": "About 1,500 Marine artillerymen under Brig. Gen. Thomas E. Bourke, the only Marine ground unit in the Philippines campaign; part fought at Shoestring Ridge (Battery B, 11th 155mm Gun Bn).",
+     "src": [
+      "en:Philippines campaign (1944–1945)",
+      "en:Battle of Leyte"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Leyte",
+    "en:Philippines campaign (1944–1945)"
+   ]
+  },
+  {
+   "id": "us-magszam",
+   "name": "Marine Aircraft Groups Zamboanga",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1945-03-10",
+     "to": "1945-04-22",
+     "place": "Dipolog and Malabang, Mindanao",
+     "ll": [
+      124.06,
+      7.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "mindanao45",
+     "note": "Flew from the Dipolog airstrip to cover the Zamboanga landing, moved to Malabang 5 Apr; Marine Aircraft Group 24 arrived at Malabang 22 Apr.",
+     "src": [
+      "en:Battle of Mindanao"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Mindanao"
+   ]
+  },
+  {
+   "id": "us-2esb",
+   "name": "2nd Engineer Special Brigade",
+   "nation": "US",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1943-06-30",
+     "to": "1943-07-04",
+     "place": "Nassau Bay",
+     "ll": [
+      147.09,
+      -7.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "lae",
+     "note": "Engineers supported the 162nd RCT's landing at Nassau Bay.",
+     "src": [
+      "en:Salamaua–Lae campaign"
+     ]
+    },
+    {
+     "from": "1944-12-25",
+     "to": "1944-12-25",
+     "place": "Palompon, Leyte",
+     "ll": [
+      124.38,
+      11.05
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "leyte",
+     "note": "Mortar boats supported the 1st Bn, 305th Infantry landing at Palompon.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Leyte",
+    "en:Salamaua–Lae campaign"
+   ]
+  },
+  {
+   "id": "us-3esb",
+   "name": "3rd Engineer Special Brigade",
+   "nation": "US",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-03-06",
+     "to": "1944-03-09",
+     "place": "Volupai and Talasea",
+     "ll": [
+      150.0,
+      -5.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "gloucester",
+     "note": "Detachments joined the APPEASE Attack Group with the 5th Marines.",
+     "src": [
+      "bk:rottman-usmc:309"
+     ]
+    },
+    {
+     "from": "1945-04-22",
+     "to": "1945-04-22",
+     "place": "Kabacan, Mindanao River",
+     "ll": [
+      124.82,
+      7.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "mindanao45",
+     "note": "The 533rd Engineer Boat and Shore Regiment's gunboats took Kabacan.",
+     "src": [
+      "en:Battle of Mindanao"
+     ]
+    }
+   ],
+   "src": [
+    "bk:rottman-usmc:309",
+    "en:Battle of Mindanao"
+   ]
+  },
+  {
+   "id": "us-6rangers",
+   "name": "6th Ranger Battalion",
+   "nation": "US",
+   "branch": "army",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1944-10-17",
+     "to": "1944-10-19",
+     "place": "Suluan, Dinagat and Homonhon, Leyte Gulf",
+     "ll": [
+      125.8,
+      10.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-6army",
+     "ev": "leyte",
+     "note": "Seized the islands guarding Leyte Gulf and put up navigation lights ahead of A-day.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Leyte"
+   ]
+  },
+  {
+   "id": "us-mindorotf",
+   "name": "Mindoro Task Force (Dunckel)",
+   "nation": "US",
+   "branch": "army",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1944-12-15",
+     "to": "1944-12-28",
+     "place": "San Jose, Mindoro",
+     "ll": [
+      121.05,
+      12.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-6army",
+     "ev": "leyte",
+     "note": "Brig. Gen. William C. Dunckel's force took Mindoro with the Seventh Fleet; two airbases were ready by 28 Dec. The regiments are not named in the cached sources.",
+     "src": [
+      "en:Battle of Luzon",
+      "en:Philippines campaign (1944–1945)"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Luzon",
+    "en:Philippines campaign (1944–1945)"
+   ]
+  },
+  {
+   "id": "us-tf77",
+   "name": "Task Force 77 (Seventh Fleet attack force)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1944-04-20",
+     "to": "1944-04-22",
+     "place": "Hollandia and Aitape",
+     "ll": [
+      140.72,
+      -2.53
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "hollandia",
+     "note": "Rear Adm. Daniel Barbey's Task Force 77 (200 vessels) carried I Corps; Task Force 74 (Crutchley) and Task Force 75 (Berkey) bombarded.",
+     "src": [
+      "en:Battle of Hollandia"
+     ]
+    },
+    {
+     "from": "1944-09-15",
+     "to": "1944-09-15",
+     "place": "Morotai",
+     "ll": [
+      128.35,
+      2.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "morotai",
+     "note": "Task Force 77 transported and covered the Tradewind landing.",
+     "src": [
+      "en:Battle of Morotai"
+     ]
+    },
+    {
+     "from": "1944-10-17",
+     "to": "1944-10-26",
+     "place": "Leyte Gulf",
+     "ll": [
+      125.0,
+      11.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "leyte",
+     "note": "Kinkaid's Central Philippines Attack Force: TF 78 (Barbey, X Corps) and TF 79 (Wilkinson, XXIV Corps).",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Hollandia",
+    "en:Battle of Leyte",
+    "en:Battle of Morotai"
+   ]
+  },
+  {
+   "id": "us-tf78",
+   "name": "Task Force 78 (Northern Attack Force)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1944-10-20",
+     "to": "1944-10-20",
+     "place": "Tacloban beaches, Leyte",
+     "ll": [
+      125.0,
+      11.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-tf77",
+     "ev": "leyte",
+     "note": "Barbey carried X Corps.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    },
+    {
+     "from": "1945-01-09",
+     "to": "1945-01-09",
+     "place": "San Fabian, Lingayen Gulf",
+     "ll": [
+      120.4,
+      16.14
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "luzon45",
+     "note": "Barbey carried I Corps.",
+     "src": [
+      "en:Battle of Luzon"
+     ]
+    },
+    {
+     "from": "1945-04-17",
+     "to": "1945-04-17",
+     "place": "Illana Bay, Mindanao",
+     "ll": [
+      124.28,
+      7.37
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "mindanao45",
+     "note": "Task Group 78.2 (Rear Adm. Albert Noble) carried the 24th Division and X Corps HQ to Parang and Malabang.",
+     "src": [
+      "en:Battle of Mindanao"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Leyte",
+    "en:Battle of Luzon",
+    "en:Battle of Mindanao"
+   ]
+  },
+  {
+   "id": "us-tf79",
+   "name": "Task Force 79 (Southern Attack Force)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1944-10-20",
+     "to": "1944-10-20",
+     "place": "Dulag and San Jose, Leyte",
+     "ll": [
+      125.03,
+      10.95
+     ],
+     "q": "sure",
+     "r": 0,
+     "parent": "us-tf77",
+     "ev": "leyte",
+     "note": "Wilkinson carried XXIV Corps.",
+     "src": [
+      "en:Battle of Leyte"
+     ]
+    },
+    {
+     "from": "1945-01-09",
+     "to": "1945-01-09",
+     "place": "Lingayen beaches",
+     "ll": [
+      120.25,
+      16.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "luzon45",
+     "note": "Wilkinson carried XIV Corps.",
+     "src": [
+      "en:Battle of Luzon"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Leyte",
+    "en:Battle of Luzon"
+   ]
+  },
+  {
+   "id": "us-5af",
+   "name": "Fifth Air Force",
+   "nation": "US",
+   "branch": "aaf",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1944-03-30",
+     "to": "1944-04-03",
+     "place": "Hollandia airfields (strikes)",
+     "ll": [
+      140.72,
+      -2.53
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "hollandia",
+     "note": "With the RAAF it destroyed about 340 aircraft on the ground and 60 in the air.",
+     "src": [
+      "en:Battle of Hollandia"
+     ]
+    },
+    {
+     "from": "1944-06-02",
+     "to": "1944-08-31",
+     "place": "Owi Island (Biak)",
+     "ll": [
+      136.2,
+      -1.2
+     ],
+     "q": "approx",
+     "r": 15,
+     "ev": "biak",
+     "note": "Owi captured 2 Jun; two 7,000-ft strips built, with a bomber group, two fighter groups and a night-fighter group. End approximate.",
+     "src": [
+      "en:Battle of Biak"
+     ]
+    },
+    {
+     "from": "1944-10-20",
+     "to": "1945-08-15",
+     "place": "Leyte and Luzon (direct support)",
+     "ll": [
+      125.0,
+      11.25
+     ],
+     "q": "approx",
+     "r": 600,
+     "ev": "leyte",
+     "note": "Kenney's Fifth Air Force supported Sixth Army through Leyte and Luzon (1,294 aircraft, about two thirds operable, during the Sixth Army phase).",
+     "src": [
+      "en:Battle of Leyte",
+      "en:Battle of Luzon"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Biak",
+    "en:Battle of Hollandia",
+    "en:Battle of Leyte",
+    "en:Battle of Luzon"
+   ]
+  },
+  {
+   "id": "us-13af",
+   "name": "Thirteenth Air Force",
+   "nation": "US",
+   "branch": "aaf",
+   "level": "airforce",
+   "rows": [
+    {
+     "from": "1944-10-04",
+     "to": "1945-08-15",
+     "place": "Morotai (strikes on the NEI and southern Philippines)",
+     "ll": [
+      128.35,
+      2.35
+     ],
+     "q": "approx",
+     "r": 20,
+     "ev": "morotai",
+     "note": "Based at Morotai after Leyte was secured; also bombed Zamboanga. Start is inferred.",
+     "src": [
+      "en:Battle of Morotai",
+      "en:Battle of Mindanao"
+     ]
+    }
+   ],
+   "src": [
+    "en:Battle of Mindanao",
+    "en:Battle of Morotai"
+   ]
+  }
+ ],
+ "open": [
+  "No cached page or book text names the US units at Wakde-Sarmi (17 May 1944), Noemfoor (2 Jul), Sansapor (30 Jul), Aitape/Persecution (22 Apr) or the Driniumor River (10 Jul-25 Aug 1944); only dates are given (pacific-companion 132-133, en:Battle of Hollandia). Those rows are absorbed in the Sixth Army row.",
+  "No Mindoro page is cached; the units at the 15 Dec 1944 landing are unnamed in local sources. Also missing: Los Banos raid, Cabanatuan raid, Baguio details, Aparri drop (ja says 'Allies parachuted' 23 Jun 1945, unit unnamed), Palawan, Corregidor/Fort Drum details.",
+  "en:Battle of Luzon says a second amphibious landing took place 15 Jan 1945 about 45 mi southwest of Manila; ja:ルソン島の戦い gives XI Corps landing 30 Jan at San Antonio (Subic) and Nasugbu 31 Jan; the 15 Jan date looks wrong.",
+  "en:Battle of Manila (1945) infobox lists an '8th Infantry Division' under XIV Corps; the US 8th Division was in Europe, so this is probably an error (possibly the Japanese 8th). Not recorded.",
+  "Palawan landing: 28 Feb (en:Philippines campaign) vs en:Battle of Mindanao saying VICTOR III (Palawan) was 'concurrent' with 10 Mar Zamboanga.",
+  "Ending dates for the 96th, 7th, 24th Divisions on Leyte and the 6th/43rd/25th/33rd/32nd on Luzon are not stated; ends are Eighth Army takeover or approximations.",
+  "Casualty figures for 162nd RCT at Salamaua differ: en 81 killed/396 wounded; ja 102/447.",
+  "Leyte: 77th Division listed as landing 23 Nov (reserve list) but main landing at Ormoc on 7 Dec; 1st Cavalry Division Luzon landing date taken as 27 Jan (en:Battle of Manila).",
+  "Pacific War Companion printed pages (128-129, 132-133) are read from text order and page footers; the exact page of each sentence is uncertain.",
+  "Not covered: 1st Marine Division at Peleliu and Okinawa, 24th Corps on Okinawa, III Amphibious Corps (other slices)."
+ ]
+}

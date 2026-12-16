@@ -1,0 +1,101 @@
+{
+ "id": "aa10",
+ "name": "10th Area Army",
+ "ja": "第10方面軍",
+ "callsign": "湾 Wan (Bay)",
+ "level": "area",
+ "theatre": "FOR",
+ "hq": "Taipei (Taihoku)",
+ "periods": [
+  {
+   "from": "1944-09-22",
+   "to": "1945-10-25"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1944-09-22",
+   "army": "ihq"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Ando Rikichi",
+   "ja": "安藤利吉",
+   "from": "1944-09-22"
+  }
+ ],
+ "tag": "Guarded Formosa while its 32nd Army died on Okinawa",
+ "summary": "Built on the Taiwan Army to prepare Formosa for invasion, with Ando also serving as governor-general. It controlled the 32nd Army in the Ryukyus as well. Five divisions were gathered on Formosa, one of them taken from Okinawa, but the Americans landed on Okinawa instead. Formosa was bombed but not invaded.",
+ "story": [
+  {
+   "date": "1944-09-22",
+   "title": "Formed",
+   "text": "Ando adds the area army to his command of the Taiwan Army."
+  },
+  {
+   "date": "1944-12",
+   "title": "9th Division brought from Okinawa",
+   "text": "The transfer strengthens Formosa and weakens the 32nd Army."
+  },
+  {
+   "date": "1944-12-30",
+   "title": "Army commander made governor-general",
+   "text": "Kogun's war diary records that the Formosa Army commander took the governor-generalship in addition to his command [[bk:hayashi-kogun:189]]."
+  },
+  {
+   "date": "1945-01-16",
+   "title": "40th Army assigned",
+   "text": "A second army headquarters takes over part of the island until it moves to Kyushu in May. Kogun dates the 40th Army headquarters to 8 January 1945, under Nakazawa Mitsuo at Chiayi (Kagi) in the south, with the 9th and 71st Divisions assigned, bringing the island to five divisions and six brigades [[bk:hayashi-kogun:140]]."
+  },
+  {
+   "date": "1945-02-03",
+   "title": "Ordered to block the American advance",
+   "text": "IGHQ told Ando to crush American attempts to advance air and sea bases towards Formosa and Okinawa, without ordering a decisive battle there, and Ando in turn had the 32nd Army counter-attack on Okinawa on 8 April [[bk:hayashi-kogun:140; bk:hayashi-kogun:142]]. Rottman counts 77,199 Japanese army troops on Okinawa, all under the 10th Area Army [[bk:rottman-usmc:373]]."
+  },
+  {
+   "date": "1945-06-20",
+   "title": "Mission rewritten",
+   "text": "With Okinawa nearly lost, the area army is told to defend Formosa and the Sakishima Islands."
+  },
+  {
+   "date": "1945-10-25",
+   "title": "Handover",
+   "text": "Ando's command ends as the Republic of China takes over Taiwan."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1945-05",
+   "title": "Defence of Formosa and the Ryukyus",
+   "items": [
+    "32nd Army (Okinawa)",
+    "9th Division",
+    "12th Division",
+    "50th Division",
+    "66th Division",
+    "71st Division",
+    "8th Air Division",
+    "Seven independent mixed brigades"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第10方面軍 (日本軍)",
+  "en:Tenth Area Army",
+  "ja:台湾軍 (日本軍)",
+  "ja:第9師団 (日本軍)",
+  "bk:hayashi-kogun:130",
+  "bk:hayashi-kogun:140",
+  "bk:hayashi-kogun:142",
+  "bk:hayashi-kogun:155",
+  "bk:hayashi-kogun:189",
+  "bk:rottman-usmc:373"
+ ],
+ "uncertain": [
+  "English gives 29 September 1944 for formation.",
+  "The 40th Army: Kogun gives 8 January 1945 [[bk:hayashi-kogun:140]], the Japanese-based story 16 January; Kogun lists the divisions on Formosa as the 9th, 10th, 50th, 66th and 71st, where the snapshot has the 12th instead of the 10th. The same book has the 10th landing on Luzon on 23 December 1944 [[bk:hayashi-kogun:130]]; contradictory evidence.",
+  "The Formosa Army District (with the 10th Area Army) was ordered on 22 January 1945 according to Kogun [[bk:hayashi-kogun:155]]; the Taiwan Army file uses 1 February for the district."
+ ]
+}

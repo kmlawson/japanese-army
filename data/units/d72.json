@@ -1,0 +1,86 @@
+{
+ "id": "d72",
+ "name": "72nd Division",
+ "ja": "第72師団",
+ "callsign": "伝 Den/Ten (Transmit)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Sendai",
+ "raised": "1944-04-04",
+ "ended": "1945-08",
+ "fate": "demobilised",
+ "fateNote": "Demobilised by October 1945",
+ "tag": "Home reserve for an invasion of Kantō or the north",
+ "stays": [
+  {
+   "from": "1944-04-04",
+   "th": "JPN",
+   "army": "district",
+   "place": "Sendai",
+   "note": "Formed from the depot of the 2nd Division under Eastern District Army."
+  },
+  {
+   "from": "1945-02-01",
+   "th": "JPN",
+   "army": "aa11",
+   "place": "Fukushima",
+   "note": "Mobile reserve, ready to move to Kantō or Aomori. Hayashi lists the 72nd (Fukushima) directly under 11th Area Army, with the 142nd, 222nd and 322nd Divisions, just before the surrender [[bk:hayashi-kogun:164]]."
+  }
+ ],
+ "regiments": [
+  "134th Infantry (Sendai)",
+  "152nd Infantry (Yamagata)",
+  "155th Infantry (Aizu-Wakamatsu)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Ōga Shigeru",
+   "ja": "大賀茂",
+   "from": "1944-04-06"
+  },
+  {
+   "name": "Shigeta Tokumatsu",
+   "ja": "重田徳松",
+   "from": "1944-07-08"
+  },
+  {
+   "name": "Chiba Kumaji",
+   "ja": "千葉熊治",
+   "from": "1945-04-07"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The 72nd was raised at Sendai in April 1944, when only three other divisions remained in the main home islands by the Japanese account. It never left northern Honshu and was held in Fukushima as a counter-attack force for the expected invasion.",
+ "story": [
+  {
+   "date": "1944-04-04",
+   "title": "Raised from the 2nd Division's depot",
+   "text": "It was formed at Sendai as the home garrison was running thin; the 43rd Division was about to leave for Saipan."
+  },
+  {
+   "date": "1945-02-01",
+   "title": "Moved to Fukushima",
+   "text": "Under the new 11th Area Army it became a mobile division that could be sent south to Kantō or north to Aomori."
+  },
+  {
+   "date": "1945-08",
+   "title": "War ends in the north",
+   "text": "The division was still a mobile reserve for northern Honshu at the surrender and was demobilised by October. EN has it at Aomori by August; JA gives Fukushima [[en:72nd Division (Imperial Japanese Army); ja:第72師団 (日本軍)]]."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:72nd Division (Imperial Japanese Army)",
+  "ja:第72師団 (日本軍)",
+  "ja:第11方面軍 (日本軍)",
+  "bk:hayashi-kogun:164",
+  "bk:hayashi-kogun:234"
+ ],
+ "uncertain": [
+  "EN says the division was sent to Aomori by August 1945; JA describes Aomori only as a possible destination and gives Fukushima as its final position.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Shigeta Tokumatsu, Chiba Kumaji.",
+  "Ness's Table 1.4 gives 6 July 1944 for the activation of the 72nd, 77th and 84th Divisions and says they were all raised in the homeland [[bk:ness-1:54]]. The site keeps 4 April 1944 from the Japanese and English division pages [[ja:第72師団 (日本軍)]].",
+  "Hayashi's biography of Shigeta Tokumatsu has him commanding the 72nd Division from July 1944 and 52nd Army from April 1945 [[bk:hayashi-kogun:234]]. The site has him from 8 July 1944 and Chiba Kumaji from 7 April 1945, which agrees."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "aa18",
+ "name": "18th Area Army",
+ "ja": "第18方面軍",
+ "callsign": "義 Gi (Righteousness)",
+ "level": "area",
+ "theatre": "IDC",
+ "hq": "Bangkok",
+ "periods": [
+  {
+   "from": "1943-01-04",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1943-01-04",
+   "army": "southern"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Nakamura Aketo",
+   "ja": "中村明人",
+   "from": "1943-01-04"
+  }
+ ],
+ "tag": "Watched over an uneasy ally in Thailand",
+ "summary": "Began as the Thailand Garrison Army, stationed in a country that was formally Japan's ally. It became the 39th Army in December 1944 and an area army in July 1945, as troops from Burma and China gathered in Thailand. Nakamura commanded it throughout. It saw no major fighting.",
+ "story": [
+  {
+   "date": "1943-01-04",
+   "title": "Thailand Garrison Army formed",
+   "text": "Nakamura sets up in Bangkok to secure the country and its communications. Kogun's war diary lists the order for a 'Thailand Occupation Army' headquarters in the same month, January 1943 [[bk:hayashi-kogun:186]]."
+  },
+  {
+   "date": "1944-12-14",
+   "title": "Becomes the 39th Army",
+   "text": "The garrison is turned into a field army as the Burma front weakens."
+  },
+  {
+   "date": "1945-07-07",
+   "title": "Raised to area army",
+   "text": "The 15th Army, driven out of Burma, comes under its command. Kogun's list of deployments at the end of the war names Nakamura Akito as commander and shows the 15th Army (Katamura Shihachi), badly mauled at Imphal, under him [[bk:hayashi-kogun:136]]."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "15th Army: 4th and 56th Divisions",
+    "15th Division",
+    "22nd Division",
+    "29th Independent Mixed Brigade"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第18方面軍 (日本軍)",
+  "en:Eighteenth Area Army",
+  "ja:第15軍 (日本軍)",
+  "bk:ness-1:63",
+  "bk:hayashi-kogun:136",
+  "bk:hayashi-kogun:186",
+  "bk:hayashi-kogun:187"
+ ],
+ "uncertain": [
+  "The period covers its predecessors: Thailand Garrison Army to 14 December 1944, then 39th Army to 7 July 1945.",
+  "English lists only the 15th Army's headquarters relationship; its divisions are taken from the Japanese page.",
+  "Ness lists the 18th Area Army on 7 July 1945 as the 15th Army (4th and 56th Divisions) plus the 15th, 22nd, 37th and 53rd Divisions [[bk:ness-1:63]]. The site gives the 37th to the 38th Army and the 53rd to the Burma Area Army, and Ness elsewhere puts the 22nd in Indochina [[bk:ness-1:63]]. The Japanese page list is used [[ja:第18方面軍 (日本軍)]].",
+  "Kogun's war diary lists the renaming of the Thailand Occupation Army headquarters as the 39th Army, and of the Indochina Occupation Army as the 38th Army, among the December 1943 entries [[bk:hayashi-kogun:187]]; the Japanese page used here dates the 39th Army to 14 December 1944. Contradictory evidence; the 38th Army renaming may be the 1943 event."
+ ]
+}

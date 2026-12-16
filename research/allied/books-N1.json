@@ -1,0 +1,707 @@
+{
+ "agent": "N1",
+ "units": [
+  {
+   "id": "us-1defbn",
+   "name": "1st Defense Battalion (Wake detachment)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1941-12-07",
+     "to": "1941-12-23",
+     "place": "Wake",
+     "ll": [
+      166.63,
+      19.29
+     ],
+     "q": "sure",
+     "vs": [
+      "n-maizuru2",
+      "n-guard65"
+     ],
+     "note": "449 Marines (61 aviation), 69 Navy, 5 USAAF and almost 400 civilian volunteers under a Navy commander; beat off the landing of 11 Dec; surrendered 23 Dec 1941",
+     "src": [
+      "bk:rottman-usmc:266",
+      "bk:rottman-usmc:267",
+      "bk:rottman-usmc:268"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-vmf211",
+   "name": "Marine Fighting Squadron 211 (ground echelon, Wake)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1941-12-07",
+     "to": "1941-12-23",
+     "place": "Wake",
+     "ll": [
+      166.63,
+      19.29
+     ],
+     "q": "sure",
+     "vs": [
+      "n-maizuru2"
+     ],
+     "note": "Ground echelon served as infantry beside the 1st Defense Battalion; the rear echelon sailed with Task Force 14",
+     "src": [
+      "bk:rottman-usmc:267"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-tf14",
+   "name": "Wake Relief Expedition (Task Force 14)",
+   "nation": "US",
+   "branch": "navy",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1941-12-15",
+     "to": "1941-12-23",
+     "place": "Hawaii to Wake",
+     "ll": [
+      -157.9,
+      21.3
+     ],
+     "q": "approx",
+     "vs": [
+      "n-guard65"
+     ],
+     "note": "Left the Hawaii area on 15-16 Dec with 4th Defense Battalion elements; recalled on 23 Dec when 515 miles from Wake",
+     "src": [
+      "bk:rottman-usmc:267"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-4thmar",
+   "name": "4th Marines (Corregidor)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-05-05",
+     "to": "1942-05-06",
+     "place": "Corregidor",
+     "ll": [
+      120.58,
+      14.38
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Final organisation of 3,891 men (1,440 Marines) as the beach-defence infantry of the Harbor Defenses; the Japanese 4th Division landed 5 May and the island surrendered 6 May 1942",
+     "src": [
+      "bk:rottman-usmc:268",
+      "bk:rottman-usmc:269",
+      "bk:rottman-usmc:270"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-6defbn",
+   "name": "6th Defense Battalion (Midway)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-06-04",
+     "to": "1942-06-07",
+     "place": "Midway (Sand and Eastern Islands)",
+     "ll": [
+      177.37,
+      28.2
+     ],
+     "q": "sure",
+     "vs": [
+      "n-yokosuka5"
+     ],
+     "note": "Manned the 7-inch and 3-inch batteries and anti-aircraft guns with 3rd Defense Battalion elements and Company D, 2nd Raider Battalion; the Japanese 2nd Combined SNLF and Ichiki Detachment never landed",
+     "src": [
+      "bk:rottman-usmc:272",
+      "bk:hayashi-kogun:55"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1mardiv",
+   "name": "1st Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-08-07",
+     "to": null,
+     "place": "Guadalcanal and Tulagi",
+     "ll": [
+      160.0,
+      -9.43
+     ],
+     "q": "sure",
+     "vs": [
+      "n-def-gtul",
+      "n-kure3",
+      "n-yokosuka5"
+     ],
+     "note": "Landed 7 Aug 1942 in Task Force 62.8; about 16,075 Marines and sailors remained after the carriers left on 9 Aug; Tulagi taken 8 Aug; operation secured 9 Feb 1943",
+     "src": [
+      "bk:rottman-usmc:272",
+      "bk:rottman-usmc:273",
+      "bk:rottman-usmc:280"
+     ]
+    },
+    {
+     "from": "1943-12-26",
+     "to": "1944-04-25",
+     "place": "Cape Gloucester, New Britain",
+     "ll": [
+      148.4,
+      -5.45
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Operation Backhander; Marines took the Cape Gloucester airfield and then the Volupai-Talasea area; last elements left 4 May 1944",
+     "src": [
+      "bk:rottman-usmc:306",
+      "bk:rottman-usmc:310"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1raidreg",
+   "name": "1st Marine Raider Regiment",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1943-07-05",
+     "to": "1943-08-28",
+     "place": "Dragons Peninsula, New Georgia",
+     "ll": [
+      157.22,
+      -8.13
+     ],
+     "q": "sure",
+     "vs": [
+      "n-csnlf8"
+     ],
+     "note": "Northern Landing Group; landed unopposed at Rice Anchorage and took Enogai and the Dragons Peninsula",
+     "src": [
+      "bk:rottman-usmc:287"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-4raidbn",
+   "name": "4th Marine Raider Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1943-06-21",
+     "to": "1943-07-03",
+     "place": "Segi Point, Viru Harbor and Wickham Anchorage",
+     "ll": [
+      157.72,
+      -8.72
+     ],
+     "q": "approx",
+     "vs": [
+      "n-csnlf8"
+     ],
+     "note": "Landed at Segi Point 21 Jun, took Viru Harbor 1 Jul and Wickham Anchorage 30 Jun to 3 Jul 1943",
+     "src": [
+      "bk:rottman-usmc:284",
+      "bk:rottman-usmc:285"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-43infdiv",
+   "name": "43rd Infantry Division (US Army)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-02-21",
+     "to": "1943-03-20",
+     "place": "Russell Islands",
+     "ll": [
+      159.1,
+      -9.07
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Occupation Force of about 9,000, landing on unoccupied Pavuvu and Banika; first Japanese air raid 6 Mar",
+     "src": [
+      "bk:rottman-usmc:282"
+     ]
+    },
+    {
+     "from": "1943-06-30",
+     "to": null,
+     "place": "New Georgia (Rendova, Munda)",
+     "ll": [
+      157.27,
+      -8.33
+     ],
+     "q": "sure",
+     "vs": [
+      "n-csnlf8"
+     ],
+     "note": "With the 37th and 25th Infantry Divisions in the New Georgia campaign",
+     "src": [
+      "bk:rottman-usmc:283"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-37infdiv",
+   "name": "37th Infantry Division (US Army)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-11-07",
+     "to": "1943-11-19",
+     "place": "Cape Torokina, Bougainville",
+     "ll": [
+      155.05,
+      -6.25
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Arrived 7-19 Nov 1943 to defend the perimeter the 3rd Marine Division took on 1 Nov",
+     "src": [
+      "bk:rottman-usmc:293",
+      "bk:hayashi-kogun:205"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3mardiv",
+   "name": "3rd Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-11-01",
+     "to": "1943-12-15",
+     "place": "Cape Torokina, Empress Augusta Bay, Bougainville",
+     "ll": [
+      155.05,
+      -6.25
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Landed 1 Nov 1943 against 270 men of the 6th Division's 23rd Infantry on the cape; Japanese counterlanding of 850 on 7 Nov; the Army took over on 15 Dec",
+     "src": [
+      "bk:rottman-usmc:293",
+      "bk:rottman-usmc:299",
+      "bk:hayashi-kogun:205"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2parabn",
+   "name": "2nd Parachute Battalion (Marine)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1943-10-28",
+     "to": "1943-11-05",
+     "place": "Choiseul Island",
+     "ll": [
+      156.5,
+      -6.9
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Diversion landing (Operation Blissful); unopposed, with over 140 Japanese killed in raids on Sangigai and Choiseul Bay",
+     "src": [
+      "bk:rottman-usmc:292",
+      "bk:rottman-usmc:293"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nz-3div",
+   "name": "3rd New Zealand Division",
+   "nation": "NZ",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-05-14",
+     "to": "1942-11",
+     "place": "Viti Levu, Fiji",
+     "ll": [
+      178.0,
+      -17.8
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Formed 14 May 1942 from B Force; 10,000 men in the 8th and 14th Brigade Groups",
+     "src": [
+      "bk:rottman-usmc:292"
+     ]
+    },
+    {
+     "from": "1942-11",
+     "to": "1943-02",
+     "place": "New Caledonia",
+     "ll": [
+      166.4,
+      -21.5
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Extensive training between Nov 1942 and Feb 1943",
+     "src": [
+      "bk:rottman-usmc:292"
+     ]
+    },
+    {
+     "from": "1943-08",
+     "to": null,
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.43
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Moved there in Aug 1943",
+     "src": [
+      "bk:rottman-usmc:292"
+     ]
+    },
+    {
+     "from": "1943-10-27",
+     "to": "1943-11-12",
+     "place": "Treasury Islands (Mono and Stirling)",
+     "ll": [
+      155.58,
+      -7.4
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "The 8th Brigade went ashore in the Treasury Islands (Kogun); on Mono the New Zealanders killed 205 of 213 Japanese",
+     "src": [
+      "bk:rottman-usmc:292",
+      "bk:rottman-usmc:305",
+      "bk:hayashi-kogun:205"
+     ]
+    },
+    {
+     "from": "1944-02",
+     "to": "1944-03",
+     "place": "Green Islands",
+     "ll": [
+      154.2,
+      -4.4
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Seized the Green Islands; division withdrawn to New Caledonia and deactivated 20 Oct 1944",
+     "src": [
+      "bk:rottman-usmc:292"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2mardiv",
+   "name": "2nd Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-23",
+     "place": "Tarawa (Betio)",
+     "ll": [
+      173.0,
+      1.43
+     ],
+     "q": "sure",
+     "vs": [
+      "n-sbf3",
+      "n-sasebo7",
+      "n-yokosuka6"
+     ],
+     "note": "Against about 4,866 Japanese; 4,690 Japanese and Korean dead, 17 Japanese and 139 Koreans taken",
+     "src": [
+      "bk:rottman-usmc:305",
+      "bk:hayashi-kogun:205"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-27infdiv",
+   "name": "27th Infantry Division (US Army)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-11-20",
+     "to": "1943-11-23",
+     "place": "Makin (Butaritari)",
+     "ll": [
+      172.99,
+      3.07
+     ],
+     "q": "sure",
+     "vs": [
+      "n-sbf3"
+     ],
+     "note": "165th Infantry Regiment (reinforced) as the Northern Landing Force; Butaritari secured 23 Nov 1943",
+     "src": [
+      "bk:rottman-usmc:300",
+      "bk:rottman-usmc:305"
+     ]
+    },
+    {
+     "from": "1944-06-16",
+     "to": "1944-07-09",
+     "place": "Saipan",
+     "ll": [
+      145.75,
+      15.18
+     ],
+     "q": "sure",
+     "vs": [
+      "n-bf5"
+     ],
+     "note": "165th RCT landed 16 Jun, 105th 17 Jun, 106th 20 Jun on the 4th Marine Division's beaches",
+     "src": [
+      "bk:rottman-usmc:319",
+      "bk:rottman-usmc:327"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-4mardiv",
+   "name": "4th Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-01",
+     "to": "1944-02-08",
+     "place": "Roi-Namur",
+     "ll": [
+      167.47,
+      9.4
+     ],
+     "q": "sure",
+     "vs": [
+      "n-guard61",
+      "n-bf6"
+     ],
+     "note": "RCT 23 took Roi and RCT 24 Namur against 345 men of the 61st Guard Force and 2,150 air personnel; 3,472 Japanese counted dead, 91 prisoners",
+     "src": [
+      "bk:rottman-usmc:315"
+     ]
+    },
+    {
+     "from": "1944-06-15",
+     "to": null,
+     "place": "Saipan",
+     "ll": [
+      145.75,
+      15.18
+     ],
+     "q": "sure",
+     "vs": [
+      "n-bf5",
+      "n-guard55"
+     ],
+     "note": "Landed 15 Jun 1944 on the beaches later used by the 27th Infantry Division",
+     "src": [
+      "bk:rottman-usmc:319",
+      "bk:rottman-usmc:327"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-503pir",
+   "name": "503rd Parachute Infantry Regiment",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1945-02-16",
+     "to": null,
+     "place": "Corregidor",
+     "ll": [
+      120.58,
+      14.38
+     ],
+     "q": "sure",
+     "vs": [
+      "n-corregidor"
+     ],
+     "note": "Combat jump onto Corregidor, reinforced by a battalion of the 34th Infantry from landing craft; American casualties 223 dead and 1,107 wounded",
+     "src": [
+      "bk:dunnigan-encyc:182"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-new22div",
+   "name": "New 22nd Division (Chinese)",
+   "nation": "CN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-06",
+     "to": null,
+     "place": "India (from Burma)",
+     "ll": [
+      85.3,
+      23.4
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Withdrew to India after the Allied collapse in Burma in mid-1942; retrained by the US; flown back to China with the 14th Division in Dec 1944; helped clear the Burma Road from Yunnan in Jan 1945",
+     "src": [
+      "bk:dunnigan-encyc:163"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-new38div",
+   "name": "New 38th Division (Chinese)",
+   "nation": "CN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-06",
+     "to": null,
+     "place": "India (from Burma)",
+     "ll": [
+      85.3,
+      23.4
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Withdrew to India with the New 22nd in mid-1942 and was reorganised under Stilwell",
+     "src": [
+      "bk:dunnigan-encyc:163"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-new30div",
+   "name": "New 30th Division (Chinese)",
+   "nation": "CN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-01",
+     "to": null,
+     "place": "India",
+     "ll": [
+      85.3,
+      23.4
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Flown over the Hump to India in 1943",
+     "src": [
+      "bk:dunnigan-encyc:163"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-14div",
+   "name": "14th and 50th Divisions (Chinese)",
+   "nation": "CN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-04",
+     "to": null,
+     "place": "India",
+     "ll": [
+      85.3,
+      23.4
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Flown to India in April 1944, mostly men without equipment; the 14th went back to China in Dec 1944",
+     "src": [
+      "bk:dunnigan-encyc:163"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-1provtankgp",
+   "name": "Sino-American First Provisional Tank Group",
+   "nation": "CN",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-01",
+     "to": "1945-03",
+     "place": "Burma",
+     "ll": [
+      96.0,
+      22.0
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Organised in India to support Chinese and American operations in Burma",
+     "src": [
+      "bk:dunnigan-encyc:163"
+     ]
+    }
+   ]
+  }
+ ]
+}

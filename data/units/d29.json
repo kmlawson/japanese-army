@@ -1,0 +1,111 @@
+{
+ "id": "d29",
+ "name": "29th Division",
+ "ja": "第29師団",
+ "callsign": "雷 Ikazuchi (Thunder)",
+ "kind": "division",
+ "cohort": "new39",
+ "home": "Nagoya, Honshu",
+ "raised": "1941-04-01",
+ "ended": "1944-08-11",
+ "fate": "destroyed",
+ "fateNote": "Annihilated on Guam and Tinian, July-August 1944.",
+ "tag": "Kwantung Army reserve destroyed on Guam and Tinian",
+ "stays": [
+  {
+   "from": "1941-04",
+   "th": "MAN",
+   "army": "kwantung",
+   "place": "Nagoya → Liaoyang",
+   "note": "Strategic reserve. 50th Infantry reached Liaoyang from 16 April 1941; 18th Infantry joined from China in July 1942."
+  },
+  {
+   "from": "1944-03-04",
+   "th": "CPA",
+   "army": "a31",
+   "place": "Guam; 50th Infantry on Tinian",
+   "note": "Reorganised for island warfare. Lost 2,358 men of the 18th Infantry when a transport was torpedoed on 29 February. Hayashi says IGHQ ordered the division on 10 February 1944 to leave Liaoyang, where it was under the direct control of the Kwantung Army, 'for Saipan' [[bk:hayashi-kogun:76]]. His Marianas order of battle has the Guam area under the 29th Division commander Takashina with the 48th Independent Mixed Brigade [[bk:hayashi-kogun:106]]. Rottman has the 29th doubling as headquarters of the Southern Marianas Army Group, taking Tinian under its command on 7 July 1944 from the Northern Marianas Army Group (43rd Division) [[bk:rottman-usmc:333; bk:rottman-usmc:341]].",
+   "dep": "1944-02-24"
+  }
+ ],
+ "regiments": [
+  "18th Infantry (Toyohashi)",
+  "38th Infantry (Nara)",
+  "50th Infantry (Matsumoto)"
+ ],
+ "regimentNote": "18th Infantry was absent in China with the 3rd Division until July 1942.",
+ "commanders": [
+  {
+   "name": "Uemura Toshimichi",
+   "ja": "上村利道",
+   "from": "1941-04-01"
+  },
+  {
+   "name": "Takashina Takeshi",
+   "ja": "高品彪",
+   "from": "1943-10-29"
+  }
+ ],
+ "strengthNote": "JA gives the Guam garrison as 20,810, of whom 19,135 died and 1,305 survived. These figures cover all units on the island, and the parts add up to 20,440, so 370 men are unaccounted for [[ja:第29師団 (日本軍)]]. Rottman puts the army on Guam at about 11,500 men, with the 29th Division and the 48th Independent Mixed Brigade, plus about 4,600 naval troops and 3,000 air service troops reorganised for ground combat [[bk:rottman-usmc:341; bk:rottman-usmc:342]]; on Tinian about 5,052 army troops, chiefly the 50th Infantry [[bk:rottman-usmc:333]]. Rottman counts 10,971 Japanese dead on Guam by 10 August 1944 and 18,377 by the end of August 1945, with 1,250 prisoners [[bk:rottman-usmc:342]].",
+ "summary": "The 29th combined regiments from three older divisions and served as the Kwantung Army's reserve at Liaoyang. Rebuilt as a lighter island-defence division in February 1944, it was rushed to the Marianas and lost much of a regiment on the way. The main body died on Guam and the 50th Infantry on Tinian.",
+ "story": [
+  {
+   "date": "1941-04-01",
+   "title": "Formed at Nagoya",
+   "text": "The division was put together early because of rising tension and sent to Liaoyang with one regiment still missing."
+  },
+  {
+   "date": "1944-02-29",
+   "title": "Sakito Maru sunk",
+   "text": "The submarine Trout torpedoed the ship carrying the 18th Infantry. Its colonel and 2,357 of his men were lost; survivors were re-formed on Saipan and then sent to Guam."
+  },
+  {
+   "date": "1944-03-04",
+   "title": "Landing on Guam",
+   "text": "Headquarters and the 38th Infantry reached Guam. The 50th Infantry went to Tinian in place of the shattered 18th."
+  },
+  {
+   "date": "1944-07-21",
+   "title": "Americans land on Guam",
+   "text": "The 38th Infantry fought alone at Showa Bay (Asan) and lost most of its strength in counter-attacks on the first night, while the main body faced the landing at Akashi Bay (Agat) [[ja:第29師団 (日本軍); en:Battle of Guam (1944)]]."
+  },
+  {
+   "date": "1944-07-25",
+   "title": "Failed counter-offensive",
+   "text": "Takashina threw his remaining troops at the beachhead overnight. About 3,500 men were lost; he was killed on 28 July."
+  },
+  {
+   "date": "1944-08-02",
+   "title": "End on Tinian and Guam",
+   "text": "Colonel Ogata led the last attack of the 50th Infantry on Tinian. Organised resistance on Guam ended on 11 August; one of the division's sergeants, Yokoi Shōichi, hid there until 1972."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:29th Division (Imperial Japanese Army)",
+  "ja:第29師団 (日本軍)",
+  "ja:歩兵第18連隊",
+  "ja:歩兵第50連隊",
+  "ja:第31軍 (日本軍)",
+  "en:Battle of Guam (1944)",
+  "en:Battle of Tinian",
+  "bk:hayashi-kogun:76",
+  "bk:hayashi-kogun:106",
+  "bk:hayashi-kogun:238",
+  "bk:rottman-usmc:333",
+  "bk:rottman-usmc:341",
+  "bk:rottman-usmc:342",
+  "bk:dunnigan-encyc:330"
+ ],
+ "uncertain": [
+  "EN has organised resistance on Guam ending 10 August and the division dissolved in September 1945; JA's 11 August 1944 is used as the end.",
+  "Sinking losses: 2,358 of the 18th Infantry in JA; EN's Guam page gives more than 4,000 troops aboard with about 1,600-1,700 rescued.",
+  "The 50th Infantry's page gives 15 March 1944 for taking over Tinian, JA's division page 4 March.",
+  "It was under Eastern Army for ten days in February 1944 while reorganising; omitted as trivial.",
+  "JA's garrison total of 20,810 does not equal its own 19,135 dead plus 1,305 survivors (20,440); the figures are given as printed [[ja:第29師団 (日本軍)]].",
+  "Garrison size on Guam: JA gives 20,810 for all units on the island [[ja:第29師団 (日本軍)]]; Rottman gives about 11,500 army troops plus about 4,600 navy and 3,000 air-unit troops, around 19,000 in all [[bk:rottman-usmc:341; bk:rottman-usmc:342]]. The totals are close once navy and air troops are added, but the army-only figures differ widely.",
+  "Dead on Guam: JA 19,135 [[ja:第29師団 (日本軍)]] against Rottman's 18,377 counted by August 1945 [[bk:rottman-usmc:342]]; these are counts of different dates and bases.",
+  "Destination of the February 1944 order: Hayashi says Saipan [[bk:hayashi-kogun:76]]; JA and Rottman have the headquarters and the 38th Infantry on Guam, with Saipan only a staging point for the shattered 18th Infantry [[ja:第29師団 (日本軍); bk:rottman-usmc:341]].",
+  "Hayashi's digest confirms Uemura Toshimichi as division commander from April 1941, then the 5th Army from October 1943 [[bk:hayashi-kogun:238]]."
+ ]
+}

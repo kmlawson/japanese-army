@@ -1,0 +1,132 @@
+{
+ "id": "d30",
+ "name": "30th Division",
+ "ja": "第30師団",
+ "callsign": "豹 Hyō (Panther)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Pyongyang, Korea",
+ "raised": "1943-05-14",
+ "ended": "1945-09-08",
+ "fate": "surrendered",
+ "fateNote": "Remnants held out in the mountains of central Mindanao; Morozumi signed the surrender on 8 September 1945.",
+ "tag": "Korea-raised division split between Leyte and Mindanao",
+ "stays": [
+  {
+   "from": "1943-05-14",
+   "th": "KOR",
+   "army": "korea",
+   "place": "Pyongyang",
+   "note": "Assembled from one regiment each of the 5th, 19th and 20th Divisions."
+  },
+  {
+   "from": "1944-04",
+   "th": "PHI",
+   "army": "a14",
+   "place": "Cagayan, Mindanao",
+   "note": "Moved from Korea to garrison Mindanao, under 14th Army."
+  },
+  {
+   "from": "1944-08-04",
+   "th": "PHI",
+   "army": "a35",
+   "place": "Cagayan, Mindanao; part to Leyte",
+   "note": "Passed to 35th Army on its creation on 4 August 1944. Two of its three regiments, the 41st and 77th Infantry, went to Leyte from October [[ja:レイテ島の戦い]]. Hayashi lists four infantry battalions of the 30th Division among the units arriving on Leyte in the weeks after the American landing, beside the 16th and 1st Divisions and two battalions of the 102nd [[bk:hayashi-kogun:125]]; this matches EN's two battalions on 20 October and two more on 26 October."
+  },
+  {
+   "from": "1945-06-02",
+   "th": "PHI",
+   "army": "a35",
+   "place": "Agusan valley, Mindanao",
+   "note": "Pushed east in June by attacks from north and south; many died of hunger and disease on the march. JA has it reaching Waloe on 1 August [[ja:ミンダナオ島の戦い]]; EN has the Americans there first (see uncertain)."
+  }
+ ],
+ "regiments": [
+  "41st Infantry (Fukuyama)",
+  "74th Infantry (Hamhung)",
+  "77th Infantry (Pyongyang)"
+ ],
+ "regimentNote": "The 41st and 77th Infantry went to Leyte from October 1944; the 41st landed first and was destroyed there [[ja:レイテ島の戦い; ja:ミンダナオ島の戦い]]. The 74th stayed on Mindanao. JA's regiment page dates the 41st's transfer from the 5th Division to August 1943 [[ja:歩兵第41連隊]], but the division page lists it among the three regiments of the 14 May 1943 order [[ja:第30師団 (日本軍)]].",
+ "commanders": [
+  {
+   "name": "Kobayashi Asasaburō",
+   "ja": "小林浅三郎",
+   "from": "1943-06-10"
+  },
+  {
+   "name": "Morozumi Gyōsaku",
+   "ja": "両角業作",
+   "from": "1944-03-28"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The 30th was put together at Pyongyang in 1943 from regiments of three older divisions. It went to Mindanao in 1944, and several of its battalions were fed into the losing battle for Leyte. The rest was broken up by the American advance across Mindanao in 1945 and ended the war hiding in the mountains.",
+ "story": [
+  {
+   "date": "1943-05-14",
+   "title": "Formation ordered",
+   "text": "Three existing regiments were brought together at Pyongyang rather than raising new ones."
+  },
+  {
+   "date": "1944-08-04",
+   "title": "Under 35th Army",
+   "text": "The new army took charge of the southern Philippines, with the division defending Mindanao."
+  },
+  {
+   "date": "1944-10-26",
+   "title": "41st Infantry on Leyte",
+   "text": "More of the regiment landed at Albuera and it was sent toward Jaro, which fell before it could arrive. It fought in the hills nearby."
+  },
+  {
+   "date": "1944-12-07",
+   "title": "Ormoc landing",
+   "text": "The division's Nonaka Battalion met the American landing near Ipil and was driven from the beaches with heavy losses by the next night."
+  },
+  {
+   "date": "1945-05-06",
+   "title": "Delaying action at Maramag",
+   "text": "One battalion held up the American advance for six days while the rest of the division tried to regroup in northern Mindanao."
+  },
+  {
+   "date": "1945-06-27",
+   "title": "Retreat meets the Americans at Waloe",
+   "text": "EN has American troops reaching the intended refuge first, with a skirmish on 27 June that sent the Japanese west. The division broke into groups that survived in the mountains until the surrender [[en:30th Division (Imperial Japanese Army)]]."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:30th Division (Imperial Japanese Army)",
+  "ja:第30師団 (日本軍)",
+  "ja:歩兵第41連隊",
+  "ja:第14方面軍 (日本軍)",
+  "ja:第35軍 (日本軍)",
+  "en:Battle of Mindanao",
+  "bk:ness-1:54",
+  "bk:ness-1:58",
+  "bk:ness-1:164",
+  "ja:ミンダナオ島の戦い",
+  "bk:hayashi-kogun:125",
+  "bk:dunnigan-encyc:330"
+ ],
+ "uncertain": [
+  "JA's division page dates the move south to August 1944; the 14th Area Army page has it assigned and sent to Mindanao in April 1944. April is used; the landing date is not given.",
+  "The first months were under 14th Army; one stay is shown under 35th Army, which took over in August 1944.",
+  "Korea Army control at Pyongyang is inferred from location.",
+  "Ness's table dates the activation to 12 April 1944 [[bk:ness-1:54]]; JA and EN give 14 May 1943, the order that assembled the division at Pyongyang [[ja:第30師団 (日本軍); en:30th Division (Imperial Japanese Army)]]. Ness's late-division dates look like activation for overseas duty (his text says the 47th was 'activated for duty overseas' [[bk:ness-1:164]]), so the two may be different events. The JA date is used.",
+  "Ness says the division reached northern Mindanao in May 1944 [[bk:ness-1:58]]; April is used from the 14th Area Army page.",
+  "The first Philippine stays are drawn at Cagayan on the north coast of Mindanao, where the division was spread from the north coast to the centre [[ja:ミンダナオ島の戦い]]; Ness says only that it defended northern Mindanao and gives May 1944 for the arrival [[bk:ness-1:58]]. The stay starts in April 1944 on the 14th Area Army page. The Agusan stay point is approximate.",
+  "Waloe: EN says US troops reached it first and the division skirmished there on 27 June and fell back west [[en:30th Division (Imperial Japanese Army)]]; JA says the division reached it on 1 August, met a US battalion landed on 24 June, and ended the war at Johnson to the south-east [[ja:ミンダナオ島の戦い]]. The story entry follows EN, the stay note follows JA.",
+  "Ness's table lists its fate as 'destroyed Mindanao 3/45' [[bk:ness-1:54]]; JA and EN have the division fighting and then surviving in the mountains until the surrender, which this page follows [[ja:ミンダナオ島の戦い; en:30th Division (Imperial Japanese Army)]].",
+  "EN has two battalions of the 41st landing on Leyte on 20 October and two more on 26 October [[en:30th Division (Imperial Japanese Army)]]; JA has the 41st leaving Mindanao on 24 October [[ja:レイテ島の戦い]].",
+  "The end date follows the signing of the surrender by Morozumi on 8 September 1945 [[ja:ミンダナオ島の戦い]]; EN has survivors holding out to 15 August [[en:30th Division (Imperial Japanese Army)]].",
+  "Hayashi's list of Leyte reinforcements gives four infantry battalions for the 30th Division [[bk:hayashi-kogun:125]] (the scan runs the lines together, so the figure is read from the order of the list); EN has 2+2 battalions landing on 20 and 26 October [[en:30th Division (Imperial Japanese Army)]]. The two agree.",
+  "Dunnigan says the 30th Division was activated in Korea in June 1943 and 'destroyed on Leyte Island in late 1944' [[bk:dunnigan-encyc:330]]. JA and EN give 14 May 1943 for the activation order and have the main body in Mindanao, where it survived to the surrender; only the 41st and 77th Infantry went to Leyte [[ja:第30師団 (日本軍); ja:ミンダナオ島の戦い]]. Dunnigan is not followed."
+ ],
+ "weak": [
+  [
+   "1945-05-10",
+   "1945-09-08",
+   "Line broken at Kabacan and Kibawe, the division split, then a retreat to the Agusan valley from 2 June; starvation, about 3,000 survivors after 2,500 killed, 2,100 dead of disease and 5,600 missing [[ja:ミンダナオ島の戦い; en:Battle of Mindanao; en:30th Division (Imperial Japanese Army)]]"
+  ]
+ ]
+}

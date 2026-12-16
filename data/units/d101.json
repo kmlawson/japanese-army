@@ -1,0 +1,163 @@
+{
+ "id": "d101",
+ "name": "101st Division",
+ "ja": "第101師団",
+ "callsign": null,
+ "kind": "division",
+ "cohort": "wartime37",
+ "home": "Tokyo (1st Division district)",
+ "raised": "1937-09-01",
+ "ended": "1940-02-25",
+ "fate": "demobilised",
+ "fateNote": "Disbanded in Tokyo, February 1940",
+ "tag": "Tokyo reservists bled at Shanghai and Wuhan",
+ "stays": [
+  {
+   "from": "1937-09-01",
+   "th": "JPN",
+   "army": "district",
+   "place": "Tokyo",
+   "note": "Raised by the 1st Division’s depot. Peattie describes it as a reserve division filled with recalled overage reservists, many in their thirties, sent ostensibly for garrison duty in Shanghai [[bk:peattie-battle:172]]. Mobilisation was ordered on 1 September [[bk:senshi-086:296-297]]."
+  },
+  {
+   "from": "1937-09-22",
+   "th": "CCH",
+   "army": "sea",
+   "place": "Shanghai",
+   "note": "Left Kobe on 18 September and landed between Wusong and Shanghai on 22 September [[bk:senshi-086:378-379]], without its supply and medical units [[bk:peattie-battle:172]]. Thrown into the fight on 5 October, it made the main assault across Suzhou Creek on 7 October on the left of the Third Division, then on 10 October was pulled back to cover that division's flank; it later reinforced the Ninth Division in the pursuit [[bk:peattie-battle:172; bk:peattie-battle:173; bk:peattie-battle:175]]. It took Jiading on 13 November and on 14 November became Area Army reserve with the 3rd Division, guarding Shanghai [[bk:senshi-086:404-405]]."
+  },
+  {
+   "from": "1937-12-10",
+   "th": "CCH",
+   "army": "a10",
+   "place": "Lake Tai → Hangzhou",
+   "note": "Placed under Tenth Army on 7 December for the attack on Hangzhou; it left Shanghai on 10 December, assembled near Huzhou on the 19th, advanced by Wukang and Deqing and entered Hangzhou on 24 December with the 18th Division. The army had been told on 11 December that it would go back to Shanghai after the city fell [[bk:senshi-086:428-429;bk:senshi-086:430-431]]."
+  },
+  {
+   "from": "1938-01",
+   "th": "CCH",
+   "army": "sea",
+   "place": "Shanghai",
+   "note": "Back at Shanghai as the garrison. The month is an assumption; no source seen dates the return [[bk:senshi-086:428-429]]."
+  },
+  {
+   "from": "1938-02-18",
+   "th": "CCH",
+   "army": "ccea",
+   "place": "Shanghai",
+   "note": "Entered the new Central China Expeditionary Army, whose order of battle took effect on 18 February [[bk:senshi-086:488-489]]. JA lists the Xuzhou campaign, but no source used here gives its position, so it is drawn on the Shanghai garrison [[ja:第101師団 (日本軍)]]."
+  },
+  {
+   "from": "1938-07-04",
+   "th": "CCH",
+   "army": "a11",
+   "place": "Lushan",
+   "note": "Joined 11th Army for the Wuhan campaign, with the 106th Division and the Namita Detachment advancing along the hilly south bank of the Yangtze [[bk:peattie-battle:210; bk:peattie-battle:211]]. Sent into the Lushan area, where like the 106th it suffered heavy losses, by 9 August; crossed Poyang Lake in August [[bk:peattie-battle:212]]."
+  },
+  {
+   "from": "1938-09-20",
+   "th": "CCH",
+   "army": "a11",
+   "place": "De’an",
+   "note": "Came up to relieve the 106th Division west of De’an at Wanjialing."
+  },
+  {
+   "from": "1939-03-20",
+   "th": "CCH",
+   "army": "a11",
+   "place": "Nanchang",
+   "note": "Nanchang offensive: crossed the Xiu River at dusk on 20 March with the 106th Division and drove straight at the city, which it took on the evening of 27 March [[bk:peattie-battle:216]]. Held the sector until the demobilisation order."
+  },
+  {
+   "from": "1939-11-20",
+   "th": "JPN",
+   "army": "district",
+   "place": "Tokyo",
+   "note": "Demobilisation was ordered on 7 November 1939; the 34th Division took over Nanchang on 17 November [[ja:第34師団 (日本軍)]]. The shipping date is not in the sources used. By the Chinese winter offensive that began late in 1939 Peattie already has the division back in Japan [[bk:peattie-battle:220]]."
+  }
+ ],
+ "regiments": [
+  "101st Infantry (Tokyo)",
+  "103rd Infantry (Tokyo)",
+  "149th Infantry (Kofu)",
+  "157th Infantry (Sakura)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Ito Masayoshi",
+   "ja": "伊東政喜",
+   "from": "1937-09-03"
+  },
+  {
+   "name": "Saito Yaheita",
+   "ja": "斎藤弥平太",
+   "from": "1938-11-09"
+  }
+ ],
+ "strengthNote": "4,829 men died from all causes between September 1937 and January 1940 [[en:101st Division (Imperial Japanese Army)]]. At Shanghai it lost 873 killed and 3,801 wounded (4,674 in all), including upward of 3,000 men within ten days of going into the line [[bk:peattie-battle:175; bk:peattie-battle:173]].",
+ "summary": "A reserve division of older Tokyo-area men, thrown into the worst of the Shanghai fighting a month after it was raised. It suffered again south of the Yangtze in 1938, took part in the capture of Nanchang, and was disbanded in early 1940.",
+ "story": [
+  {
+   "date": "1937-10",
+   "title": "Wenzaobin creek and Dachang",
+   "text": "The division held the left of the October offensive, facing Dachang. One regimental commander, Kano, was killed before the town fell on 26 October. Peattie says the reservists, many in their thirties with families, were sent in on 5 October and made the main assault on Suzhou Creek on 7 October; the loss of upward of 3,000 of them in ten days shocked Japan [[bk:peattie-battle:172; bk:peattie-battle:173]]."
+  },
+  {
+   "date": "1937-12-03",
+   "title": "Parade in Shanghai",
+   "text": "It marched through the International Settlement while other divisions advanced on Nanjing."
+  },
+  {
+   "date": "1938-08-20",
+   "title": "Across Poyang Lake",
+   "text": "It landed near Lushan to support the 106th Division, but its attack on De’an stalled. It later helped to relieve that division at Wanjialing. Peattie says it and the 106th were so badly hurt in the Lushan hills that the Nanchang attack had to be postponed to March 1939 [[bk:peattie-battle:212; bk:peattie-battle:216]]."
+  },
+  {
+   "date": "1939-03-20",
+   "title": "Nanchang",
+   "text": "With massed artillery support it crossed the Xiushui and advanced on Nanchang. The whole operation cost the 11th Army about 500 killed and 1,700 wounded [[bk:peattie-battle:216]]."
+  },
+  {
+   "date": "1939-11-07",
+   "title": "Demobilisation ordered",
+   "text": "The division reached Japan in January and was disbanded on 25 February 1940."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:101st Division (Imperial Japanese Army)",
+  "ja:第101師団 (日本軍)",
+  "en:Battle of Shanghai",
+  "en:Battle of Wuhan",
+  "en:Battle of Wanjialing",
+  "en:Battle of Changsha (1939)",
+  "ja:第11軍 (日本軍)",
+  "ja:第34師団 (日本軍)",
+  "bk:peattie-battle",
+  "bk:peattie-battle:172",
+  "bk:peattie-battle:212",
+  "bk:peattie-battle:216",
+  "bk:senshi-086:378-379",
+  "bk:senshi-086:404-405",
+  "bk:senshi-086:430-431",
+  "bk:senshi-086:488-489"
+ ],
+ "uncertain": [
+  "EN has the division in the Battle of Nanjing and taking Zhenjiang across the river [[en:101st Division (Imperial Japanese Army)]]; JA has it around Shanghai and Jiading and parading in the Settlement on 3 December [[ja:第101師団 (日本軍)]]. JA is followed.",
+  "JA gives demobilisation on 7 November 1939; EN says the return to Japan was in January 1940.",
+  "EN says it was built on an independent mixed brigade at Lu’an; JA says the 1st Division’s depot raised it.",
+  "No source used here dates the return voyage. The map moves it home on 20 November 1939, three days after the 34th Division took over Nanchang [[ja:第34師団 (日本軍)]]; EN puts the return in January 1940 [[en:101st Division (Imperial Japanese Army)]]. The Wanjialing date for the relief is inferred from the 106th Division story [[en:Battle of Wanjialing]].",
+  "Peattie names the line the 101st attacked as Suzhou Creek, on the way to Dachang, and calls it a reserve division sent in to the fighting on 5 October [[bk:peattie-battle:172; bk:peattie-battle:173]]; the 'Wenzaobin creek' wording comes from the Japanese page. The two are taken as the same sector.",
+  "Peattie's casualty table gives 873 killed and 3,801 wounded for the 101st at Shanghai, a battle-casualty count; the English page's 4,829 deaths from all causes covers the whole period to 1940 and is a different measure [[bk:peattie-battle:175; en:101st Division (Imperial Japanese Army)]].",
+  "Return from China: Peattie shows the division already transferred back to Japan by the Chinese winter offensive of December 1939 [[bk:peattie-battle:220]], which supports the Japanese page's November 1939 over the English page's January 1940.",
+  "Nanjing campaign: the official history has the division sent to Hangzhou, entering it on 24 December 1937 [[bk:senshi-086:430-431]]. That fits neither EN's reading (Nanjing and Zhenjiang) nor a Shanghai-only role, so the stays now show Shanghai, then Hangzhou, then Shanghai again."
+ ],
+ "weak": [
+  [
+   "1939-11-07",
+   "1940-02-25",
+   "Demobilised on 7 November 1939 and abolished on 25 February 1940: a paper unit with no men under arms [[ja:第101師団 (日本軍)]]"
+  ]
+ ]
+}

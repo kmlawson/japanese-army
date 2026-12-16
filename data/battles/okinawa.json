@@ -1,0 +1,1465 @@
+{
+ "id": "okinawa",
+ "title": "Okinawa",
+ "ja": "沖縄戦",
+ "from": "1945-03-26",
+ "to": "1945-06-23",
+ "place": "Okinawa Island and the Kerama Islands, Ryukyu Islands",
+ "events": [
+  "okinawa"
+ ],
+ "lead": "American forces landed on the west coast of Okinawa on 1 April 1945 with about 183,000 men in the first assault. The Japanese 32nd Army gave up the beaches and both nearby airfields and fought from tunnels and caves in the south for almost three months. By the Okinawa prefecture's count about 94,000 soldiers and conscripts died on the Japanese side and about 94,000 civilians, most of them in the last weeks, after the army retreated into the crowded south.",
+ "why": [
+  "The 32nd Army was formed in early 1944, and its first job was to build airfields. The fall of Saipan changed that. Imperial headquarters sent in divisions from July 1944. In January 1945 its operations outline treated Okinawa as a sacrificial stone, a place to hold the enemy while the home islands were readied. Emperor Hirohito and the high command still hoped for a decisive battle that would change the course of the war. The 32nd Army staff wanted a long fight on the ground. The army and navy air units wanted the airfields held to support their kamikaze attacks. These aims did not fit together, and the dispute over the airfields shaped the whole battle.",
+  "The Americans prepared the largest amphibious operation of the Pacific war. The landing force had 1,213 ships and 564 carrier aircraft, backed by a fast carrier force and the British Pacific Fleet. American intelligence put the Japanese garrison at 55,000 to 65,000 men and 198 guns. Unlike Iwo Jima, Okinawa was full of people. The prefecture had about 490,000 residents."
+ ],
+ "facts": [
+  {
+   "label": "Japanese strength on the main island",
+   "value": "116,400 by Yahara's count: about 50,000 field troops, 3,000 naval, 20,000 rear troops, 30,000 to 35,000 called up on the island. The parts add up to only 103,000 to 108,000, and the gap is unexplained",
+   "src": [
+    "ja:沖縄戦"
+   ]
+  },
+  {
+   "label": "US landing force",
+   "value": "About 183,000 in the first assault; 182,821 under Tenth Army at the start",
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa"
+   ]
+  },
+  {
+   "label": "Japanese military dead",
+   "value": "94,136 by the prefecture: 65,908 from outside Okinawa, 28,228 Okinawans in service",
+   "src": [
+    "ja:沖縄戦"
+   ]
+  },
+  {
+   "label": "Civilian dead",
+   "value": "About 94,000 (prefecture); Drea says 100,000; Edgerton about 150,000",
+   "src": [
+    "ja:沖縄戦",
+    "bk:drea-imperial:248",
+    "bk:edgerton-warriors:299"
+   ]
+  },
+  {
+   "label": "Civilians evacuated before the battle",
+   "value": "About 80,000 in 187 sailings, 5,586 of them schoolchildren",
+   "src": [
+    "ja:沖縄戦",
+    "bk:drea-imperial:246"
+   ]
+  },
+  {
+   "label": "Okinawans called up",
+   "value": "Over 25,000 in the Defense Corps, 13,000 or more killed; 1,780 schoolboys in the Blood and Iron Corps, about half killed",
+   "src": [
+    "ja:沖縄戦"
+   ]
+  },
+  {
+   "label": "US dead and wounded",
+   "value": "Killed: 12,520 (US Army history) to 14,010 (names on the Cornerstone of Peace). Dead and missing together: 20,195. Wounded: 36,361 to 55,162. The sources define these groups differently",
+   "src": [
+    "ja:沖縄戦"
+   ]
+  },
+  {
+   "label": "US ships and kamikaze",
+   "value": "36 ships sunk, 368 damaged, 4,907 sailors dead; about 1,900 Japanese suicide aircraft",
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:drea-imperial:248"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "okinawa",
+   "title": "The island and the landings",
+   "labels": [
+    {
+     "n": "Hagushi beaches",
+     "at": [
+      127.715,
+      26.37
+     ],
+     "k": "beach",
+     "side": "l"
+    },
+    {
+     "n": "Yontan (Kita) airfield",
+     "at": [
+      127.745,
+      26.395
+     ],
+     "k": "air",
+     "side": "r"
+    },
+    {
+     "n": "Kadena (Naka) airfield",
+     "at": [
+      127.77,
+      26.355
+     ],
+     "k": "air",
+     "side": "r"
+    },
+    {
+     "n": "Naha",
+     "at": [
+      127.68,
+      26.215
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Shuri",
+     "at": [
+      127.72,
+      26.22
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Mabuni",
+     "at": [
+      127.722,
+      26.093
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Nakagusuku Bay",
+     "at": [
+      127.84,
+      26.27
+     ],
+     "k": "sea"
+    },
+    {
+     "n": "Ishikawa isthmus",
+     "at": [
+      127.83,
+      26.44
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Motobu peninsula, Yaedake",
+     "at": [
+      127.92,
+      26.645
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Ie Shima",
+     "at": [
+      127.79,
+      26.725
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Hedo Point",
+     "at": [
+      128.26,
+      26.87
+     ],
+     "k": "point",
+     "side": "b"
+    },
+    {
+     "n": "Keise Shima",
+     "at": [
+      127.615,
+      26.22
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Kerama Islands, 24 km west of here",
+     "at": [
+      127.56,
+      26.19
+     ],
+     "k": "sea",
+     "side": "r"
+    },
+    {
+     "n": "Minatogawa coast (feint)",
+     "at": [
+      127.755,
+      26.122
+     ],
+     "k": "beach",
+     "side": "r"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      2
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       127.56,
+       26.205
+      ],
+      [
+       127.61,
+       26.22
+      ]
+     ],
+     "label": "77th Division and Long Tom guns, 31 March"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       127.52,
+       26.31
+      ],
+      [
+       127.64,
+       26.355
+      ],
+      [
+       127.715,
+       26.37
+      ]
+     ],
+     "label": "Four divisions land, 1 April"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       127.88,
+       26.0
+      ],
+      [
+       127.8,
+       26.06
+      ],
+      [
+       127.757,
+       26.12
+      ]
+     ],
+     "label": "2nd Marine Division feint"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       127.74,
+       26.36
+      ],
+      [
+       127.79,
+       26.347
+      ],
+      [
+       127.828,
+       26.335
+      ]
+     ],
+     "label": "7th Division reaches the east coast, 3 April"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       127.76,
+       26.4
+      ],
+      [
+       127.82,
+       26.52
+      ],
+      [
+       127.91,
+       26.63
+      ]
+     ],
+     "label": "6th Marine Division, to 22 April"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       127.88,
+       26.68
+      ],
+      [
+       128.1,
+       26.78
+      ],
+      [
+       128.255,
+       26.865
+      ]
+     ],
+     "label": "To Hedo Point, 13 April"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       127.66,
+       26.6
+      ],
+      [
+       127.74,
+       26.69
+      ],
+      [
+       127.785,
+       26.715
+      ]
+     ],
+     "label": "77th Division, Ie Shima, 16 April"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       127.72,
+       26.215
+      ],
+      [
+       127.725,
+       26.17
+      ],
+      [
+       127.725,
+       26.13
+      ],
+      [
+       127.722,
+       26.096
+      ]
+     ],
+     "label": "32nd Army to Mabuni, 27 to 30 May"
+    },
+    {
+     "p": [
+      6,
+      7,
+      8
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       127.68,
+       26.27
+      ],
+      [
+       127.74,
+       26.262
+      ],
+      [
+       127.78,
+       26.25
+      ],
+      [
+       127.81,
+       26.235
+      ]
+     ],
+     "label": "Shuri outer line"
+    }
+   ]
+  },
+  {
+   "key": "southokinawa",
+   "title": "The southern battlefield",
+   "labels": [
+    {
+     "n": "Futenma",
+     "at": [
+      127.775,
+      26.285
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "The Pinnacle",
+     "at": [
+      127.768,
+      26.302
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Kakazu Ridge",
+     "at": [
+      127.737,
+      26.259
+     ],
+     "k": "hill",
+     "side": "l"
+    },
+    {
+     "n": "Maeda (Hacksaw Ridge)",
+     "at": [
+      127.752,
+      26.248
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Tanabaru",
+     "at": [
+      127.775,
+      26.25
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Shuri",
+     "at": [
+      127.72,
+      26.217
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Naha",
+     "at": [
+      127.675,
+      26.213
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Sugar Loaf",
+     "at": [
+      127.696,
+      26.225
+     ],
+     "k": "hill",
+     "side": "l"
+    },
+    {
+     "n": "Conical Hill",
+     "at": [
+      127.752,
+      26.21
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Yonabaru",
+     "at": [
+      127.78,
+      26.2
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Oroku",
+     "at": [
+      127.67,
+      26.185
+     ],
+     "k": "point",
+     "side": "l"
+    },
+    {
+     "n": "Itoman",
+     "at": [
+      127.69,
+      26.127
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Yaeju-dake",
+     "at": [
+      127.73,
+      26.138
+     ],
+     "k": "hill",
+     "side": "t"
+    },
+    {
+     "n": "Kunishi",
+     "at": [
+      127.703,
+      26.105
+     ],
+     "k": "hill",
+     "side": "l"
+    },
+    {
+     "n": "Mabuni (Hill 89)",
+     "at": [
+      127.722,
+      26.093
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Chinen peninsula",
+     "at": [
+      127.82,
+      26.165
+     ],
+     "k": "point",
+     "side": "r"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       127.75,
+       26.335
+      ],
+      [
+       127.745,
+       26.3
+      ],
+      [
+       127.738,
+       26.265
+      ]
+     ],
+     "label": "Kaya detachment delays, 2 to 5 April"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       127.725,
+       26.255
+      ],
+      [
+       127.74,
+       26.285
+      ],
+      [
+       127.752,
+       26.31
+      ]
+     ],
+     "label": "Night attacks, 8 and 12 April"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       127.75,
+       26.355
+      ],
+      [
+       127.755,
+       26.32
+      ],
+      [
+       127.76,
+       26.29
+      ]
+     ],
+     "label": "7th and 96th Divisions"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       127.69,
+       26.268
+      ],
+      [
+       127.737,
+       26.262
+      ],
+      [
+       127.775,
+       26.255
+      ],
+      [
+       127.805,
+       26.24
+      ]
+     ],
+     "label": "Kakazu and Maeda line"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       127.745,
+       26.3
+      ],
+      [
+       127.738,
+       26.265
+      ]
+     ],
+     "label": "96th Division, 19 April"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       127.76,
+       26.29
+      ],
+      [
+       127.753,
+       26.25
+      ]
+     ],
+     "label": "77th Division, Maeda"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       127.775,
+       26.235
+      ],
+      [
+       127.778,
+       26.255
+      ],
+      [
+       127.777,
+       26.28
+      ]
+     ],
+     "label": "24th Division and tanks, 3 to 4 May"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       127.67,
+       26.215
+      ],
+      [
+       127.655,
+       26.27
+      ],
+      [
+       127.69,
+       26.335
+      ]
+     ],
+     "label": "West coast landing party"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       127.8,
+       26.185
+      ],
+      [
+       127.83,
+       26.23
+      ],
+      [
+       127.815,
+       26.27
+      ]
+     ],
+     "label": "East coast landing party"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       127.665,
+       26.235
+      ],
+      [
+       127.7,
+       26.225
+      ],
+      [
+       127.735,
+       26.225
+      ],
+      [
+       127.76,
+       26.215
+      ],
+      [
+       127.785,
+       26.205
+      ]
+     ],
+     "label": "Shuri line"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       127.69,
+       26.255
+      ],
+      [
+       127.696,
+       26.226
+      ]
+     ],
+     "label": "6th Marine Division, Sugar Loaf"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       127.775,
+       26.235
+      ],
+      [
+       127.753,
+       26.212
+      ]
+     ],
+     "label": "96th Division, Conical Hill"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       127.72,
+       26.215
+      ],
+      [
+       127.72,
+       26.17
+      ],
+      [
+       127.725,
+       26.135
+      ],
+      [
+       127.722,
+       26.096
+      ]
+     ],
+     "label": "Withdrawal south, 26 to 30 May"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       127.6,
+       26.2
+      ],
+      [
+       127.64,
+       26.195
+      ],
+      [
+       127.665,
+       26.19
+      ]
+     ],
+     "label": "6th Marines land at Oroku, 4 June"
+    },
+    {
+     "p": [
+      10
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       127.65,
+       26.09
+      ],
+      [
+       127.695,
+       26.115
+      ],
+      [
+       127.74,
+       26.145
+      ],
+      [
+       127.79,
+       26.125
+      ]
+     ],
+     "label": "Last line, Kiyan to Yaeju-dake"
+    },
+    {
+     "p": [
+      10
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       127.7,
+       26.16
+      ],
+      [
+       127.703,
+       26.11
+      ]
+     ],
+     "label": "Kunishi, 12 to 17 June"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1944-02-01",
+   "to": "1945-01-22",
+   "title": "A new army, then the loss of the 9th Division",
+   "text": "The 32nd Army was formed in early 1944 mainly to build airfields. After Saipan fell, Tokyo sent the 9th Division in July, the 62nd and 24th Divisions in August, the 44th Independent Mixed Brigade, an artillery command under Wada Kosuke, and the 28th Division for Miyako Island. The brigade's troopship was sunk by a submarine. Of 4,657 men only about 600 reached the island. Ushijima Mitsuru took command on 11 August with Cho Isamu as chief of staff. In November Tokyo asked for one division for Leyte. Yahara Hiromichi gave up the 9th, a well trained division with light mountain guns, and kept the 24th with its heavy howitzers. The order came on 13 November. The 9th sailed for Taiwan between mid-December and mid-January, taking nearly a third of the army's strength. Hayashi adds that Imperial headquarters planned to send the 84th Division to Okinawa to fill the gap, but the transfer was suspended in favor of homeland defense, and the 9th and 71st Divisions went to the new Fortieth Army on Formosa.",
+   "units": [
+    "d9",
+    "d24",
+    "d62",
+    "x-imb44",
+    "d28"
+   ],
+   "at": [
+    127.7,
+    26.2
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "bk:ness-1:203",
+    "bk:hayashi-kogun:140"
+   ]
+  },
+  {
+   "from": "1944-07-07",
+   "to": "1945-03-31",
+   "title": "Evacuation, and the Tsushima Maru",
+   "text": "After Saipan fell on 7 July 1944 the cabinet ordered the old, the young and women out of Okinawa. The target was 100,000, with 80,000 going to Japan and 20,000 to Taiwan. The first ship sailed on 21 July. On 22 August the Tsushima Maru, carrying schoolchildren, was torpedoed. The Japanese article counts about 1,500 dead. Drea counts more than 700 schoolchildren. The air raid of 10 October then burned 90 percent of Naha and pushed more people to leave. By early March 1945 a total of 187 sailings had taken about 80,000 people away. Inside the island the army ordered the old and the children to move to the north. Only 85,000 went, a third of the plan, and on 31 March the army forbade further moves north.",
+   "units": [],
+   "at": [
+    127.68,
+    26.215
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "bk:drea-imperial:246"
+   ]
+  },
+  {
+   "from": "1945-03-23",
+   "to": "1945-03-31",
+   "title": "The Kerama Islands",
+   "text": "American carrier aircraft and ships struck Okinawa from 23 March. On 26 March the 77th Division landed on Zamami and other Kerama islands 24 kilometers (15 miles) west of Naha. The islands were held by three maritime raiding battalions with Maru-re suicide boats. By 29 March they were fully occupied, with 530 Japanese killed and 121 taken prisoner. American losses were 31 dead and 81 wounded in the Japanese article, 27 dead in the English one. On 28 March, on Tokashiki, 394 civilians died in mass suicides. The English article says soldiers forced them [[en:Battle of Okinawa]], while Drea calls the account of the garrison captain's orders alleged and notes the lawsuit against it [[bk:drea-imperial:301]]. See the section on forced deaths. On 31 March 155 mm Long Tom guns were set up on Keise Shima, near Naha. Rottman gives the Kerama garrison as 975 men of the 5th Sea Raiding Base, with three sea raiding regiments, and 530 dead and 121 prisoners, which agrees with the Japanese article. Keise Shima was taken on 31 March by the 420th Field Artillery Group.",
+   "units": [],
+   "at": [
+    127.56,
+    26.2
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:drea-imperial:247",
+    "bk:rottman-usmc:358",
+    "bk:rottman-usmc:375",
+    "bk:rottman-usmc:376",
+    "bk:hayashi-kogun:141"
+   ]
+  },
+  {
+   "from": "1945-04-01",
+   "to": "1945-04-03",
+   "title": "Landing at Hagushi: the airfields are given up",
+   "text": "On 1 April the 7th and 96th Infantry Divisions and the 1st and 6th Marine Divisions landed on the Hagushi beaches, after a bombardment by 10 battleships, 9 cruisers, 23 destroyers and 177 gunboats. Facing them were the Kaya detachment, about one battalion, and a hastily raised special regiment. About 60,000 men were ashore by night. They took Yontan and Kadena airfields on the first day. After the 9th Division left, the army fought in the south and left the airfields outside its main position. They were damaged only in part. By 3 April the 7th Division reached the east coast and cut the island in two. Imperial headquarters and the Combined Fleet demanded that the airfields be retaken. Emperor Hirohito asked on 3 April why the army did not attack. Rottman gives H-Hour as 08:30 and says Tenth Army put 182,821 assault troops into the operation, 88,500 of them Marines, and 66,636 Marines in the initial assault. Hayashi says about 50,000 were ashore by dusk and that Yontan and Kadena were taken by noon.",
+   "units": [
+    "d24",
+    "d62"
+   ],
+   "at": [
+    127.72,
+    26.36
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:drea-service:199-200",
+    "bk:rottman-usmc:358",
+    "bk:hayashi-kogun:141"
+   ]
+  },
+  {
+   "from": "1945-04-02",
+   "to": "1945-04-14",
+   "title": "Outposts and the first night attacks",
+   "text": "Lt. Col. Kaya Yokichi's detachment of about 1,000 men delayed the advance from 2 to 5 April, lost half its men, and reported 10 tanks and 600 enemy killed. At the Pinnacle 150 men of one company held until 6 April, when 30 were left. Cho argued for an attack. Yahara opposed it. Ushijima decided to attack. The plan was cancelled on 4 April when a landing was reported near Minatogawa, in fact a feint by the 2nd Marine Division. Night attacks on 8 and 12 April cost the 62nd Division two battalions. The English article dates the attacks 12 to 14 April. By 13 April the army went back to Yahara's plan of attrition. Hayashi says the 8 April night attack had the 62nd Division as the first wave and the 24th as the second, and that it was suspended on 13 April.",
+   "units": [
+    "d62"
+   ],
+   "at": [
+    127.74,
+    26.3
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:drea-service:199-200",
+    "bk:hayashi-kogun:142"
+   ]
+  },
+  {
+   "from": "1945-04-07",
+   "to": "1945-04-22",
+   "title": "The north: Motobu and Ie Shima",
+   "text": "Few Japanese were in the north, mainly a battalion of the 44th Brigade's 2nd Infantry Unit, led by Col. Udo Takehiko. The 6th Marine Division swept up the Ishikawa isthmus, and its patrols reached Hedo Point on 13 April. The defenders held the mountains of Motobu until 18 April and the area was cleared by 22 April. The Marines lost 243 killed and missing and 1,061 wounded. The 77th Division landed on Ie Shima on 16 April, where about 2,000 Japanese defended, half of them local conscripts, with 5,000 of the island's 8,000 civilians still there. By 21 April 4,706 Japanese, many of them civilians, were dead and 149 were taken prisoner, by the American count; the Japanese article gives three [[bk:rottman-usmc:376]]. The Americans lost 218 dead and missing, among them the reporter Ernie Pyle. Rottman gives Ie Shima as landed at 07:58 on 16 April and secured at 17:30 on 21 April, with 3,000 Japanese there (the 1st Battalion of the 2nd Infantry Unit, called the Igawa Unit, a specially established battalion and service troops, including about 1,500 civilian volunteers), 4,706 known dead and 149 prisoners. On Tsugen Shima 250 Japanese guards lost 243 dead; the island was taken on 10 and 11 April. The Udo force was also called the Kunigami Detachment.",
+   "units": [
+    "x-imb44"
+   ],
+   "at": [
+    127.8,
+    26.66
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:rottman-usmc:358",
+    "bk:rottman-usmc:375",
+    "bk:rottman-usmc:376"
+   ]
+  },
+  {
+   "from": "1945-04-19",
+   "to": "1945-05-06",
+   "title": "Kakazu and Maeda",
+   "text": "On 19 April 650 aircraft and a heavy naval barrage opened the main American attack on the Shuri outer line. The Japanese waited in caves on reverse slopes. At Kakazu, 22 of the 30 American tanks were lost in one day and the corps suffered 720 casualties. The 62nd Division held the ridge. In the days from 19 to 23 April the 32nd Army lost 2,490 killed and 2,665 wounded. On 22 April Yahara decided to bring the 24th Division and the 44th Brigade up to the Shuri line. The 62nd pulled back on 23 April. On the Maeda line the American 381st Infantry lost 60 percent of its strength. The 77th Division took the ridge on 6 May.",
+   "units": [
+    "d62",
+    "d24",
+    "x-imb44"
+   ],
+   "at": [
+    127.745,
+    26.26
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa"
+   ]
+  },
+  {
+   "from": "1945-05-03",
+   "to": "1945-05-05",
+   "title": "The second counterattack",
+   "text": "On 29 April Cho wanted another attack. Yahara opposed it and predicted Japanese losses of five to one. Ushijima sided with Cho. On the night of 3 May 5,000 shells opened the attack. The 24th Division and the 27th Tank Regiment advanced toward Futenma. Landing parties went out in boats and fishing canoes behind the American lines and were wrecked. About 443 died on the west coast. On 4 May the guns fired 13,000 rounds, and the Americans destroyed 59 of them. The 32nd Infantry's first battalion retook the Tanabaru heights. The army lost 6,237 dead and the Americans 1,067 casualties. On 5 May Ushijima apologized to Yahara and gave him command. Hayashi says each division was cut to 20 to 25 percent of its strength and the army broke off the attack on the evening of 5 May.",
+   "units": [
+    "d24"
+   ],
+   "at": [
+    127.77,
+    26.26
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:hayashi-kogun:142",
+    "bk:hayashi-kogun:143"
+   ]
+  },
+  {
+   "from": "1945-05-10",
+   "to": "1945-05-26",
+   "title": "Sugar Loaf, Conical Hill and the Shuri line",
+   "text": "The Americans attacked all along the Shuri line from 11 May. At Sugar Loaf, the 44th Brigade's 15th Independent Mixed Regiment fought the 6th Marine Division. It fell on 19 May, on the eleventh attack. The Marines had 2,622 casualties and 1,289 cases of combat stress. On the east, the 96th Division fought the 24th Division's 89th Infantry for Conical Hill, and the English article says it was taken on 13 May. Rain began on 21 May. That day Yahara put three plans to the staff: stay at Shuri, fall back to the Chinen peninsula, or fall back to the Kiyan peninsula. Fujioka of the 62nd wanted to stay. Ushijima approved the Kiyan plan on 22 May.",
+   "units": [
+    "d24",
+    "d62",
+    "x-imb44"
+   ],
+   "at": [
+    127.72,
+    26.225
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa"
+   ]
+  },
+  {
+   "from": "1945-05-26",
+   "to": "1945-06-13",
+   "title": "Retreat to the south, and Oroku",
+   "text": "A naval reconnaissance plane saw the move on 26 May. The headquarters left Shuri on 27 May and reached Mabuni on 30 May. Of 45,000 men who moved, about 30,000 reached the new positions. Marines entered the empty Shuri castle on 29 May. Governor Shimada was told on 22 May and objected, saying the move would raise civilian deaths. The order for civilians to go to the Chinen peninsula came on 29 May, seven days late, and could not be carried out. Admiral Ota's naval force misread its orders, left Oroku on 26 May and went back on 28 May. The 6th Marine Division landed there on 4 June, and Ota killed himself on 13 June. On the night of 24 May, Hayashi says, 152 men of the Giretsu Airborne Unit landed on North and Central Airfields and held them for a time. Rottman says a raid by about 40 men of the 1st Raiding Brigade was aimed at Yontan, and that only one of five aircraft landed.",
+   "units": [
+    "d24",
+    "d62"
+   ],
+   "at": [
+    127.74,
+    26.15
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:hayashi-kogun:143",
+    "bk:rottman-usmc:375",
+    "bk:rottman-usmc:376"
+   ]
+  },
+  {
+   "from": "1945-06-05",
+   "to": "1945-06-23",
+   "title": "Mabuni: the end",
+   "text": "On 5 June the Americans attacked the whole southern line. The Japanese had over 30,000 men but only 11,000 infantry. The 44th Brigade held Yaeju-dake until 12 June and was destroyed on the 13th. At Kunishi the 32nd and 22nd Infantry fought the Marines, and the 22nd's colonel was killed on 17 June. Buckner's surrender note was rejected on 17 June, and a shell killed him on 18 June. That day Ushijima dissolved the student nursing corps, and the army's last order forbade the shame of becoming a prisoner. In the last days, about 4,000 men a day died, the Japanese article says, citing the US Army history [[ja:沖縄戦]]. Ushijima and Cho killed themselves at about 4 a.m. on 23 June, a date now kept in Okinawa as Irei no Hi, the day of mourning. Rottman says the island was secured at 17:00 on 21 June. Hayashi says Ushijima sent his last message on 21 June and, in a note, dates the suicides before dawn on 22 June.",
+   "units": [
+    "d24",
+    "d62",
+    "x-imb44"
+   ],
+   "at": [
+    127.722,
+    26.093
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:drea-imperial:248",
+    "bk:rottman-usmc:358",
+    "bk:hayashi-kogun:143",
+    "bk:hayashi-kogun:215"
+   ]
+  },
+  {
+   "from": "1945-06-23",
+   "to": "1945-09-07",
+   "title": "Mopping up and surrender",
+   "text": "From 23 to 30 June the Americans reported 8,975 Japanese killed and 2,902 captured, at a cost of 783 casualties. They declared the campaign over on 2 July. Some units fought on. The 24th Division's 32nd Infantry under Col. Hokugo went from about 3,000 men to 250 and surrendered on 29 August. The Americans counted about 10,755 prisoners by the end (7,401 soldiers and 3,339 unarmed labourers in Rottman), [[bk:hayashi-kogun:215; bk:rottman-usmc:376]] against 16,346 in the Japanese article, the first time thousands of Japanese had surrendered in the Pacific war, many of them Okinawans. On 7 September Nomi of the 28th Division signed the surrender at Moromi, on the Kadena base. Yahara had been captured while trying to carry reports to Tokyo.",
+   "units": [
+    "d24",
+    "d28"
+   ],
+   "at": [
+    127.77,
+    26.35
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": null,
+   "name": "32nd Army headquarters",
+   "role": "Fought the battle from tunnels under Shuri, then from Mabuni",
+   "strength": "116,400 on the main island by Yahara's count; Rottman: 77,199 IJA troops (29,000 of them labor and service units), 3,825 navy, and about 6,000 civilian naval employees",
+   "commander": "Lt. Gen. Ushijima Mitsuru; chief of staff Lt. Gen. Cho Isamu; senior staff officer Col. Yahara Hiromichi",
+   "fate": "Ushijima and Cho killed themselves on 23 June; Yahara was captured",
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:rottman-usmc:373",
+    "bk:rottman-usmc:376"
+   ]
+  },
+  {
+   "unit": "d24",
+   "name": "24th Division",
+   "role": "22nd, 32nd and 89th Infantry. Raised at Harbin. Army reserve in the south until 23 April, then the east of the Shuri line, and it led the 4 May attack",
+   "strength": "Artillery of 12 15 cm howitzers, 16 10 cm howitzers and 8 field guns; Rottman: 14,360 men",
+   "commander": "Lt. Gen. Amamiya Tatsumi",
+   "fate": "Destroyed in the south; the 32nd Infantry fell from about 3,000 to 250 men",
+   "src": [
+    "ja:沖縄戦",
+    "bk:rottman-usmc:374"
+   ]
+  },
+  {
+   "unit": "d62",
+   "name": "62nd Division",
+   "role": "Brought from China in August 1944, with no divisional artillery but with fighting experience. Held Kakazu and Maeda, with the Kaya detachment forward",
+   "strength": "Two brigades; the Kaya detachment was about 1,000 men; Rottman: 11,623, formed from the 63rd and 64th Brigades of independent infantry battalions; Hayashi quotes about 14,000 by April 1945",
+   "commander": "Lt. Gen. Fujioka Takeo",
+   "fate": "Destroyed in the south by June",
+   "src": [
+    "ja:沖縄戦",
+    "bk:ness-1:110-111",
+    "bk:rottman-usmc:374",
+    "bk:hayashi-kogun:214"
+   ]
+  },
+  {
+   "unit": "x-imb44",
+   "name": "44th Independent Mixed Brigade",
+   "role": "15th Independent Mixed Regiment and 2nd Infantry Unit. Held the north, Sugar Loaf and Yaeju-dake",
+   "strength": "4,657 men on paper; only about 600 reached Okinawa after the sinking, then reinforced locally; Rottman: 4,485",
+   "commander": "Suzuki Shigeji (Japanese article)",
+   "fate": "Main force destroyed 13 June at Yaeju-dake; the 2nd Infantry Unit was cleared from the north in April",
+   "src": [
+    "ja:沖縄戦",
+    "bk:ness-1:203",
+    "bk:rottman-usmc:374"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "5th Artillery Command and army artillery",
+   "role": "Controlled the army's non-divisional artillery",
+   "strength": "More than 400 guns; Rottman: 5,300 in the 5th Artillery Group",
+   "commander": "Wada Kosuke",
+   "fate": "Exposed itself on 4 May and lost many guns to counter-battery fire",
+   "src": [
+    "ja:沖縄戦",
+    "bk:ness-1:331",
+    "bk:rottman-usmc:374",
+    "bk:rottman-usmc:375"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "27th Tank Regiment",
+   "role": "Dug in its last tanks as pillboxes after 4 May",
+   "strength": "14 medium and 12 light tanks (Japanese article); 13 light and 14 medium (Rottman)",
+   "commander": "Murakami",
+   "fate": "Last tanks lost by 26 May; commander killed 27 May",
+   "src": [
+    "ja:沖縄戦",
+    "bk:ness-1:307",
+    "bk:rottman-usmc:374"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Naval Okinawa Area Base Force",
+   "role": "Airfield and base troops formed into landing units at Oroku",
+   "strength": "About 2,000 in the Japanese article; 9,000 in the English; Rottman: 3,825 navy and about 6,000 civilian employees",
+   "commander": "Rear Adm. Ota Minoru",
+   "fate": "Surrounded 11 June; Ota killed himself on 13 June",
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:rottman-usmc:376"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Defense Corps, Blood and Iron Corps and student nurses",
+   "role": "Okinawan men aged 17 to 45 in the Defense Corps, about 1,780 schoolboys, and girls' school nursing units",
+   "strength": "Over 25,000 recalled to service; 1,780 schoolboys; Rottman: 39,000 Okinawan Boeitai in all, 16,600 of them attached to army units",
+   "commander": "",
+   "fate": "13,000 or more of the Defense Corps and about half the schoolboys died",
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:rottman-usmc:375"
+   ]
+  },
+  {
+   "unit": "d9",
+   "name": "9th Division",
+   "role": "Intended as the army's best division; sent to Taiwan and never fought on Okinawa",
+   "strength": "About a third of the army's strength",
+   "commander": "",
+   "fate": "Left between mid-December 1944 and mid-January 1945",
+   "src": [
+    "ja:沖縄戦"
+   ]
+  },
+  {
+   "unit": "d28",
+   "name": "28th Division",
+   "role": "Held Miyako, away from the main battle; the 45th Independent Mixed Brigade, not this division, held Ishigaki",
+   "strength": "",
+   "commander": "Nomi Toshiro",
+   "fate": "Signed the army's surrender on 7 September",
+   "src": [
+    "ja:沖縄戦"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "US Tenth Army",
+   "role": "XXIV Corps (7th, 27th, 77th and 96th Infantry Divisions) and III Amphibious Corps (1st and 6th Marine Divisions, 2nd Marine Division in a feint)",
+   "strength": "182,821 at the start; Rottman: 88,500 Marines among them; the 81st Division was held in New Caledonia as area reserve and the 27th Division was floating reserve, with the 2nd Marine Division making demonstrations off the southeast coast",
+   "commander": "Lt. Gen. Simon Buckner (killed 18 June), then Geiger, then Stilwell",
+   "fate": "Killed: 12,520 to 14,010. Dead and missing: 20,195 (the sources count differently)",
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:rottman-usmc:358"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "Allied fleets",
+   "role": "Fifth Fleet with British Task Force 57 against the Sakishima airfields",
+   "strength": "1,213 ships in the amphibious force",
+   "commander": "Adm. Spruance",
+   "fate": "36 ships sunk and 368 damaged",
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "The plan, the guns and the caves",
+   "text": [
+    "The loss of the 9th Division forced a new plan. The army had meant to fight a mobile decisive battle. It now chose attrition in the south and moved the 24th Division there. The northern and central airfields were left outside the main position, with only delaying action and harassing artillery. Yahara's plan was a ground fight he called 寝技, a wrestling hold on the ground. The army headquarters was dug under Shuri castle from December 1944, more than 1,000 meters of tunnel, with the help of many townspeople and Normal School students. Yahara had opposed the effort. Cho insisted on it.",
+    "The army had more than 400 guns under the 5th Artillery Command, and the 24th Division's artillery was heavy. The Americans called the Shuri position a little Siegfried Line, and one Marine officer called it a battleship buried in the earth. Ness says the army's medium artillery regiments proved ineffective, because fire was almost never massed and communications were too poor to shift it. The 4 May attack brought the guns into the open, and the Americans destroyed 59 of them."
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "bk:ness-1:331"
+   ]
+  },
+  {
+   "title": "Mobilising the island",
+   "text": [
+    "The army called up Okinawan men aged 17 to 45. About 30,000 had already been sent to units outside the island, and 65,000 were called in all. More than 25,000 were drafted into the Defense Corps in two call-ups, in October 1944 and January 1945, and over 13,000 died. About 1,780 boys aged 14 to 17 were formed into the Blood and Iron Imperial Corps. About half were killed, some in suicide attacks on tanks. The call-up of boys under 17 had no basis in law. Girls from the teachers' college and girls' schools worked as nurses, the Himeyuri and Shiraume corps. Their service was called volunteering, but the military ordered the schools to supply them, and some papers were forged. Cho said that every islander should become a soldier and that each should kill ten. In January 1945 he wrote that the army would confiscate all food once the enemy landed."
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:drea-imperial:246",
+    "bk:drea-imperial:247"
+   ]
+  },
+  {
+   "title": "Deaths ordered or forced by the army",
+   "text": [
+    "Mass suicides took place in many places. The best known are Tokashiki, where the English article says 394 people died on 28 March, and the Chibichiri cave at Yomitan, where 83 died [[ja:沖縄戦]]. Some researchers put the total at more than 1,000 [[ja:沖縄戦]]. Survivors testify that soldiers handed out grenades and told civilians that the Americans would rape and kill them [[en:Battle of Okinawa]]. The Japanese article says some hold that the army ordered the deaths, while others hold that the stories were invented to win survivors' benefits [[ja:沖縄戦]]. Drea says that on Tokashiki an army captain is alleged to have executed dozens and forced over 300 to kill themselves. A former garrison commander and the captain's brother sued over this claim and lost in March 2008 [[bk:drea-imperial:301]]. The Osaka court held that the military was deeply involved, citing grenades given out and the absence of mass suicides where no troops were stationed [[en:Battle of Okinawa]]. In 2007 the education ministry told publishers to reword texts on forced suicides, and after a large protest in Okinawa it partly reversed itself [[en:Battle of Okinawa]].",
+    "Soldiers also killed islanders directly. Aniya estimates about 1,000. Ota Masahide puts the number killed as suspected spies at several hundred to more than 1,000. Only 14 cases of shooting by the army were officially recognized. The army had banned the Okinawan dialect, so people who spoke only dialect were under suspicion. Soldiers killed 22 people on Kume Island and 35 in the Tonokiya incident. The school head Teruya Chuei was also killed. Soldiers took food, drove families out of caves and used civilians as shields. The army gave poison to many wounded. Some low-ranking soldiers did protect civilians."
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:drea-imperial:247",
+    "bk:drea-imperial:301"
+   ]
+  },
+  {
+   "title": "The retreat into the crowded south",
+   "text": [
+    "Tens of thousands of civilians were in the south. Some had been told to move there and others had fled there. The Japanese article says Yahara's retreat plan took little account of them. Governor Shimada was told on 22 May and objected that it would raise civilian deaths. The order to go to Chinen came seven days late and was not workable. The prefecture's monthly count of civilian dead rises from 19,451 in April to 24,627 in May and 46,826 in June. The article says that about 60 percent of civilian deaths occurred in the south after the retreat. In the south soldiers and civilians shared the caves. In Ginowan village the Japanese article gives 48 percent civilian deaths in the southern districts where soldiers and civilians shared caves, against 13 percent in the northern districts where the army left early. The last army order told the men not to be taken prisoner."
+   ],
+   "src": [
+    "ja:沖縄戦"
+   ]
+  },
+  {
+   "title": "Counting the dead, and the camps",
+   "text": [
+    "No count of civilian dead is exact. The prefecture's 1950 table gives 188,136 Japanese dead. It divides them into 65,908 soldiers from outside Okinawa, 28,228 Okinawan soldiers and employees, 55,246 civilians who took part in combat and an estimated 38,754 other civilians. The last two groups make 94,000. Drea gives 100,000 and Edgerton about 150,000. The US Tenth Army counted 142,058 bodies and thought about 42,000 were civilians killed in the crossfire. The Cornerstone of Peace lists 242,046 names, but it covers a longer period and all nationalities. The Americans set up 16 civilian camps. Hunger and malaria killed many people in them, and 312 people from Urasoe died there. American troops also killed civilians, shooting the men taken prisoner at Kunishi, for example. The Japanese article reports many cases of rape by American soldiers. The English article adds that Japanese soldiers raped women in June."
+   ],
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa",
+    "bk:drea-imperial:248",
+    "bk:edgerton-warriors:299"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Ushijima Mitsuru",
+   "ja": "牛島満",
+   "who": "Commanded the 32nd Army from 11 August 1944 and approved both the counterattacks and the retreat. Killed himself on 23 June 1945",
+   "src": [
+    "ja:沖縄戦"
+   ]
+  },
+  {
+   "name": "Cho Isamu",
+   "ja": "長勇",
+   "who": "Chief of staff who pressed for attacks, and who wrote that the army would take all food. Killed himself with Ushijima",
+   "src": [
+    "ja:沖縄戦",
+    "bk:drea-imperial:246"
+   ]
+  },
+  {
+   "name": "Yahara Hiromichi",
+   "ja": "八原博通",
+   "who": "Senior staff officer who designed the cave defense and the retreat to Kiyan. Ordered by Ushijima to survive. Captured while trying to carry reports to Tokyo",
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa"
+   ]
+  },
+  {
+   "name": "Ota Minoru",
+   "ja": "大田実",
+   "who": "Commanded the naval force at Oroku. Sent a farewell telegram on 6 June to the navy vice minister about how Okinawans had fought. Killed himself on 13 June",
+   "src": [
+    "ja:沖縄戦"
+   ]
+  },
+  {
+   "name": "Shimada Akira",
+   "ja": "島田叡",
+   "who": "Governor from 31 January 1945. Objected to the withdrawal plan. Ordered the prefectural and police organs dissolved on 9 June and went missing after 18 June",
+   "src": [
+    "ja:沖縄戦"
+   ]
+  },
+  {
+   "name": "Simon B. Buckner",
+   "ja": "サイモン・B・バックナー",
+   "who": "Commander of the US Tenth Army. Killed by a shell on 18 June, the highest ranking American killed by enemy attack in the war",
+   "src": [
+    "ja:沖縄戦",
+    "en:Battle of Okinawa"
+   ]
+  }
+ ],
+ "differ": [
+  "Japanese strength: Yahara, in the Japanese article, gives 116,400 on the main island. The English article gives 67,000 to 77,000 regular troops, 9,000 naval troops and 39,000 drafted Okinawans. Edgerton says 110,000.",
+  "Okinawans drafted: the Japanese article's text says about 35,000, its infobox says about 30,000, Drea says 25,000 recalled, and the English article says 39,000 including 15,000 non-uniformed laborers.",
+  "Population of Okinawa in 1945: the Japanese article says about 490,000 natives of Okinawa were present at the start of the battle and, elsewhere, that Imperial Headquarters planned the evacuation of 590,000 prefectural residents. The two figures are not reconciled.",
+  "Civilian dead: the prefecture's 1950 figure of 94,000 is used in the Japanese article, Drea says 100,000, Edgerton about 150,000 and the US Tenth Army about 42,000 out of 142,058 bodies counted.",
+  "American dead: 12,520 killed in the US Army history, 14,010 American names on the Cornerstone of Peace, 20,195 dead and missing in total, and over 65,000 casualties in Drea.",
+  "Tsushima Maru: about 1,500 dead in the Japanese article, over 700 schoolchildren in Drea.",
+  "Tokashiki: the English article gives 394 civilians forced by soldiers to kill themselves, Drea reports as alleged that more than 300 were coerced and dozens executed, and the lawsuit by the captain's brother and the former garrison commander claims no such order was given.",
+  "The first counterattack: the Japanese article has plans for 4 and 6 April cancelled and night attacks on 8 and 12 April. Drea-service has an attack planned for 6 April and cancelled on the night of 4 April. The English article has the attack on 12 to 14 April.",
+  "Conical Hill: the English article says it was captured on 13 May. The Japanese article says the 96th Division took it by about 21 May.",
+  "Naval garrison at Oroku: about 2,000 in the Japanese article, about 4,000 died inside the headquarters in the English one, and Ness-1 gives about 8,900 for the whole base force.",
+  "Ushijima's death: about 4 a.m. on 23 June in the Japanese article, with 20 and 22 June also named. Edgerton says about 22 June. The English article says organized resistance ended on 21 June.",
+  "Suicide aircraft: the Japanese article says about 1,900 were used. Drea says about 2,500 special attack aircraft sank 36 ships.",
+  "Date of the 9th Division's departure: the Japanese article says mid-December 1944 to mid-January 1945. It dates the order 13 November. This site's page for the division gives 17 November.",
+  "The guns: the Japanese article stresses the strength of the army's artillery. Ness-1 says the medium artillery was ineffective.",
+  "IJA strength: Rottman counts 77,199 IJA troops on Okinawa (29,000 of them labor and service), about 3,825 navy and 6,000 civilian naval employees, plus 39,000 Okinawan Boeitai. The Japanese article's 116,400 is Yahara's figure. The English article's 67,000 to 77,000 regulars is close to Rottman.",
+  "Prisoners: Hayashi, after Appleman, gives 10,755 prisoners and, for counted dead, 107,539, with another 23,764 sealed in caves or buried by the Japanese. Rottman gives 7,401 combatant prisoners plus 3,339 unarmed laborers and 15 combatant civilians, and about 66,000 combatants killed. The Japanese article's 16,346 prisoners is higher than both. This page uses the American count of about 10,755, which both books take from the US Army official history.",
+  "Ie Shima: the Japanese article says three prisoners and about 2,000 defenders. Rottman gives 3,000 defenders, 4,706 known dead and 149 prisoners. This page uses the American count of 149 prisoners.",
+  "The airborne raid: Hayashi says 152 men of the Giretsu Airborne Unit seized North and Central Airfields on the night of 24 May. Rottman says about 40 men of the 1st Raiding Brigade, aimed at Yontan, and that only one of five aircraft landed.",
+  "Ushijima's death: Hayashi's note says before dawn on 22 June, with the bodies found three days later, and that organized resistance was declared over on 21 June. The Japanese article says about 4 a.m. on 23 June. Rottman says the island was secured on 21 June at 17:00.",
+  "Men ashore on the first day: Hayashi says about 50,000 by dusk. The Japanese article says about 60,000.",
+  "The second counterattack: the Japanese article has it ending about 5 May with 6,237 Japanese dead. Hayashi says the army broke off on the evening of 5 May after each division fell to 20 to 25 percent and artillery to half.",
+  "Name of the northern force: Hayashi calls it the Kunisaki Detachment. Rottman says the 2nd Infantry Unit was also known as the Udo Force or Kunigami Detachment.",
+  "American casualties: Hayashi, after Appleman, gives 49,151 battle casualties including 12,520 killed or missing, plus 26,221 non-battle casualties and 763 aircraft lost. Hayashi gives 7,830 Japanese aircraft shot down."
+ ],
+ "sources": [
+  "ja:沖縄戦",
+  "en:Battle of Okinawa",
+  "bk:drea-imperial",
+  "bk:drea-service",
+  "bk:ness-1",
+  "bk:edgerton-warriors",
+  "bk:rottman-usmc",
+  "bk:hayashi-kogun"
+ ]
+}

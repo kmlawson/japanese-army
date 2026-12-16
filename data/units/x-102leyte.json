@@ -1,0 +1,74 @@
+{
+ "id": "x-102leyte",
+ "name": "102nd Division detachment on Leyte",
+ "ja": "第102師団の一部（レイテ島）",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "Kumamoto (77th and 78th Infantry Brigades)",
+ "raised": "1944-10-26",
+ "ended": "1945-01",
+ "fate": "merged",
+ "fateNote": "Most died on Leyte; the headquarters party went back to Cebu",
+ "tag": "Part of the garrison division fed into Leyte",
+ "stays": [
+  {
+   "from": "1944-10-26",
+   "th": "PHI",
+   "army": "a35",
+   "place": "Ormoc → Mt Pina, Leyte",
+   "note": "Two battalions, then the commander with more troops, covered the 1st Division's flank [[ja:第102師団 (日本軍)]]. Hayashi says Suzuki sent two infantry battalions each from the 30th and 102nd Divisions, and that two battalions of the 102nd under Lt Gen Fukuei Shinpei were among the units on Leyte by 1 November; the 102nd moved forward on the right flank of the 1st Division from 18 November [[bk:hayashi-kogun:125]]. The division's defence zone before the landing was the Visayas, under the 35th Army headquartered on Cebu [[bk:hayashi-kogun:122]]."
+  }
+ ],
+ "regiments": [
+  "Independent infantry battalions of the 77th and 78th Brigades"
+ ],
+ "regimentNote": null,
+ "commanders": [],
+ "strengthNote": "The Japanese Leyte article lists 3,142 men of 'part of the 102nd Division' taking part and 2,822 dead [[ja:レイテ島の戦い]]. The division as a whole was about 15,500 men [[bk:ness-1:160]].",
+ "summary": "The 102nd was built to be scattered across the central Philippines. When the Americans landed on Leyte, two of its battalions were rushed over, followed by the commander with part of his reserve. They covered the flank of the 1st Division around Mount Pina and Limon and were broken with it.",
+ "story": [
+  {
+   "date": "1944-10-26",
+   "title": "Battalions sent to Leyte",
+   "text": "Two battalions crossed first, then the commander with the troops at hand; the rest of the division stayed on Cebu, Panay, Negros and Palawan [[ja:第102師団 (日本軍)]]."
+  },
+  {
+   "date": "1945-01",
+   "title": "Headquarters back on Cebu",
+   "text": "The headquarters withdrew from Leyte without permission and returned to the Visayas; the divisional commander had been suspended for it [[ja:第102師団 (日本軍)]]."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d102",
+  "date": "1944-10-26"
+ },
+ "mergeTo": {
+  "unit": "d102",
+  "date": "1945-01"
+ },
+ "sources": [
+  "ja:第102師団 (日本軍)",
+  "en:102nd Division (Imperial Japanese Army)",
+  "ja:レイテ島の戦い",
+  "bk:ness-1:160",
+  "bk:hayashi-kogun:125",
+  "bk:hayashi-kogun:122",
+  "bk:dunnigan-encyc"
+ ],
+ "uncertain": [
+  "The strength that went to Leyte is not stated; the only figure is the casualty table's 3,142 for 'part of the 102nd Division' [[ja:レイテ島の戦い]]. The mid-January return date of the headquarters is the month used on the division page.",
+  "Ness mentions elements of the 102nd on Palawan and Panay in early 1945 [[bk:ness-1:60]].",
+  "The first two battalions crossed earlier than 26 October (JA: before the first Tago convoy failed); 26 October is EN's date for the division assembling at Ormoc, so the start date is approximate [[ja:第102師団 (日本軍); ja:レイテ島の戦い; en:102nd Division (Imperial Japanese Army)]].",
+  "Hayashi names the 102nd Division's commander as Lt Gen Fukuei Shinpei and says 'two infantry battalions, 102d Division' were on Leyte by 1 November, with the division itself pushing forward on 18 November [[bk:hayashi-kogun:125]]. This agrees with JA that the commander went over with part of the division, but is vaguer about the date than the 26 October start used here.",
+  "Dunnigan and Nofi say the 102nd Division was activated from the 31st Independent Mixed Brigade in the central Visayas in mid-1944 and destroyed there by US and Philippine troops in early 1945 [[bk:dunnigan-encyc]] (entry 'Japanese Army, Notable Divisions'). This page follows JA, where the headquarters returned to Cebu."
+ ],
+ "weak": [
+  [
+   "1944-12-21",
+   "1945-01",
+   "The Leyte battle was lost; the commander left in late December, and 2,822 of the 3,142 men of the 102nd Division elements on Leyte died [[ja:第102師団 (日本軍); ja:レイテ島の戦い]]"
+  ]
+ ]
+}

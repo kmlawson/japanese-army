@@ -1,0 +1,87 @@
+{
+ "id": "d107",
+ "name": "107th Division",
+ "ja": "第107師団",
+ "callsign": "凪 Nagi (Calm)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Hirosaki and Akita",
+ "raised": "1944-05-16",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Stopped fighting on 29 August 1945, two weeks after the surrender",
+ "tag": "Fought on in Inner Mongolia until 29 August 1945",
+ "stays": [
+  {
+   "from": "1944-05-16",
+   "th": "MAN",
+   "army": "kwantung",
+   "place": "Arxan, western Manchuria",
+   "note": "Formed from the Arxan garrison and the 7th Independent Mixed Regiment."
+  },
+  {
+   "from": "1945-05-30",
+   "th": "MAN",
+   "army": "a44",
+   "place": "Arxan → Inder (Jalaid Banner)",
+   "note": "Under 44th Army from 30 May 1945. In August it was ordered back towards Changchun after the Soviet attack, was cut off, and retreated into the mountains. Hayashi's August 1945 order of battle lists it with the 63rd and 117th Divisions under 44th Army (Lieutenant General Hongo Yoshio, headquarters Liaoyuan), a force charged with the defence of western Manchuria alongside 30th Army [[bk:hayashi-kogun:174]]."
+  }
+ ],
+ "regiments": [
+  "90th Infantry (Hirosaki)",
+  "177th Infantry (Hirosaki)",
+  "178th Infantry (Akita)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Abe Kōichi",
+   "ja": "安部孝一",
+   "from": "1944-05-19"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The 107th replaced divisions sent south from Manchuria and guarded the remote Arxan sector near the Mongolian border. Ordered to retreat after the Soviet attack, it was surrounded, broke out into the mountains and lost contact with headquarters. It went on fighting until staff officers found it at the end of August 1945.",
+ "story": [
+  {
+   "date": "1944-05-16",
+   "title": "Formed at Arxan",
+   "text": "The local garrison and the 7th Independent Mixed Regiment became a three-regiment division."
+  },
+  {
+   "date": "1945-08-14",
+   "title": "Cut off on the retreat",
+   "text": "Falling back on orders from the Kwantung Army, it ran into Soviet armour and was surrounded the next day. It suffered heavily before slipping away to the north."
+  },
+  {
+   "date": "1945-08-18",
+   "title": "A broadcast disbelieved",
+   "text": "Headquarters picked up a radio report that the war was over. The commander later wrote that he told his men but suspected a trick, and the division carried on."
+  },
+  {
+   "date": "1945-08-29",
+   "title": "Found and stopped",
+   "text": "Kwantung Army staff officers, sent at Soviet request, located the division after a two-day search. About 1,500 men had died in the fighting, and some 2,000 more died in Soviet captivity."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:107th Division (Imperial Japanese Army)",
+  "ja:第107師団 (日本軍)",
+  "ja:第44軍 (日本軍)",
+  "ja:第3方面軍 (日本軍)",
+  "bk:hayashi-kogun:174"
+ ],
+ "uncertain": [
+  "JA gives 29 August for the end of fighting, after an attack on the Soviets on 25 August [[ja:第107師団 (日本軍)]]; EN says contact was re-established on 25 August and the formal surrender came on 27 August [[en:107th Division (Imperial Japanese Army)]]. JA is followed.",
+  "EN has the division under 44th Army from the start [[en:107th Division (Imperial Japanese Army)]], but that army was created only on 30 May 1945 from the Kwantung Defence Army [[ja:第44軍 (日本軍)]]; the earlier command is simplified to Kwantung Army.",
+  "Hayashi puts 44th Army headquarters at Liaoyuan and lists the 107th with the 63rd and 117th under it [[bk:hayashi-kogun:174]]; the stay keeps the division's own Arxan and Inder positions from JA, which Hayashi does not give."
+ ],
+ "weak": [
+  [
+   "1945-08-15",
+   "",
+   "Surrounded by Soviet armour on 15 August, it broke out into the mountains and lost contact with headquarters; about 1,500 men died in the fighting [[ja:第107師団 (日本軍); en:107th Division (Imperial Japanese Army)]]."
+  ]
+ ]
+}

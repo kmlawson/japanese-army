@@ -1,0 +1,175 @@
+{
+ "id": "d41",
+ "name": "41st Division",
+ "ja": "第41師団",
+ "callsign": "河 Kawa (River)",
+ "kind": "division",
+ "cohort": "new39",
+ "home": "Utsunomiya (recruiting area); formed at Yongsan, Korea",
+ "raised": "1939-06-30",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Remnants surrendered in the mountains inland from Wewak, New Guinea",
+ "tag": "From Shanxi garrison to starvation in New Guinea",
+ "stays": [
+  {
+   "from": "1939-06-30",
+   "th": "KOR",
+   "army": "korea",
+   "place": "Yongsan (Seoul)",
+   "note": "Raised for occupation duty in China, with men from the Utsunomiya recruiting area."
+  },
+  {
+   "from": "1939-10",
+   "th": "NCH",
+   "army": "a1",
+   "place": "Shanxi",
+   "note": "About three years of garrison and anti-guerrilla operations. In September 1939 First Army held south-west Shanxi with the 36th, 37th and 41st Divisions and three independent mixed brigades, about 133,000 men in all [[bk:peattie-battle:330]]. In the Zhongtiao Mountains battle it was stationed near Linfen, took part in the pre-offensive attack east of Jiangxian on 10 March 1941, and on the evening of 7 May advanced south from Yicheng and Jiangxian with the 9th Independent Mixed Brigade, through Hengling Pass, to cut the Chinese 5th and 14th Army Groups apart at Yuanqu [[bk:guo-zhengmian:p0962;bk:guo-zhengmian:p0966;bk:guo-zhengmian:p0973;bk:hsu-chang:354;bk:hsu-chang:355]]. In 1942 the Chinese official account says the Nara Detachment (two battalions of the 237th Infantry, one of the 238th, and a gun battalion), drawn from the division 'stationed at Dezhou', reached Lishui in Zhejiang on 8 July 1942 [[bk:guo-zhengmian:p1116;bk:guo-zhengmian:p1125]]."
+  },
+  {
+   "from": "1943-02",
+   "th": "NGS",
+   "army": "a18",
+   "place": "Wewak and the north-east New Guinea coast",
+   "note": "Assigned to 18th Army in November 1942. The first troops arrived in February 1943; JA has the main body in May. A regiment was sent on toward Lae and the Huon Peninsula. Hayashi says IGHQ ordered the 41st Division (in China) and the 20th (in Korea) into Eighth Area Army's order of battle on 23 December 1942, and that naval vessels carried the main bodies of the 20th and 41st to Wewak in January 1943, the rest following to Hansa Bay by the end of May [[bk:hayashi-kogun:61; bk:hayashi-kogun:67]]. Morton likewise has the bulk of the 20th and 41st landed at Wewak in January and February, with Adachi planning to hold Madang and Wewak with them [[bk:morton-strategy:368]]."
+  },
+  {
+   "from": "1944-07-10",
+   "th": "NGS",
+   "army": "a18",
+   "place": "Driniumor River, near Aitape",
+   "note": "Formed the core of the last 18th Army offensive, which failed with heavy loss."
+  },
+  {
+   "from": "1944-08",
+   "th": "NGS",
+   "army": "a18",
+   "place": "Prince Alexander Mountains, inland from Wewak",
+   "note": "Withdrew into the hills; most further losses were to hunger and disease."
+  }
+ ],
+ "regiments": [
+  "237th Infantry (Mito)",
+  "238th Infantry (Takasaki)",
+  "239th Infantry (Utsunomiya)"
+ ],
+ "regimentNote": "Part of the 238th Infantry was sent toward Lae and Finschhafen in 1943.",
+ "commanders": [
+  {
+   "name": "Tanabe Moritake",
+   "ja": "田辺盛武",
+   "from": "1939-10-02"
+  },
+  {
+   "name": "Shimizu Noritsune",
+   "ja": "清水規矩",
+   "from": "1941-03-01"
+  },
+  {
+   "name": "Abe Heisuke",
+   "ja": "阿部平輔",
+   "from": "1942-07-01"
+  },
+  {
+   "name": "Mano Goro",
+   "ja": "真野五郎",
+   "from": "1943-06-14"
+  }
+ ],
+ "strengthNote": "One of the ten 'wartime' security divisions raised in 1939 [[bk:ness-1:86]]; in May 1941 its infantry regiments were authorised 3,190 men and 309 horses [[bk:ness-1:113]]; in New Guinea its regiments lost their horses [[bk:ness-1:136]].",
+ "summary": "The 41st spent three quiet years as an occupation division in Shanxi before being called to the Pacific in November 1942. Meant at first for the Solomons, it went to Wewak instead. Its attack at the Driniumor River in July 1944 was the last major effort of the 18th Army; the survivors starved in the hills behind the coast.",
+ "story": [
+  {
+   "date": "1939-10-02",
+   "title": "Assigned to First Army",
+   "text": "Under Tanabe Moritake the division took over garrison duty in Shanxi."
+  },
+  {
+   "date": "1941-05-07",
+   "title": "Battle of South Shanxi",
+   "text": "It served alongside the 36th and 37th Divisions in the offensive against Nationalist forces in the Zhongtiao region. Peattie's chronology dates the start of the offensive that drove Wei Lihuang's forces out of the Zhongtiao Mountains to 7 May [[bk:peattie-battle:15]]."
+  },
+  {
+   "date": "1942-11",
+   "title": "Ordered to the South Pacific",
+   "text": "The division was earmarked for Guadalcanal, but failure there turned it to New Guinea."
+  },
+  {
+   "date": "1943-02",
+   "title": "First troops land at Wewak",
+   "text": "EN has the bulk of the division ashore on 12 February 1943 [[en:41st Division (Imperial Japanese Army)]]; JA has only the 239th Infantry arriving in late February and the main body in May [[ja:第41師団 (日本軍)]]. The first ships came in without the losses that destroyed the 51st Division's convoy in early March."
+  },
+  {
+   "date": "1943-06-11",
+   "title": "Commander dies",
+   "text": "Abe Heisuke died of illness in New Guinea and was succeeded by Mano Goro."
+  },
+  {
+   "date": "1943-09",
+   "title": "Huon Peninsula",
+   "text": "The 238th Infantry was drawn into the fighting around Lae and Finschhafen while most of the division stayed farther west."
+  },
+  {
+   "date": "1944-07-10",
+   "title": "Attack across the Driniumor",
+   "text": "Cut off by American landings at Aitape, the 18th Army attacked with what it had left. JA describes the attack as built mainly on this division [[ja:第41師団 (日本軍)]]; Ness places the 20th Division at Aitape beside the 41st at Wewak [[bk:ness-1:55]]. The offensive collapsed. Hayashi says the attack of 10 July used the whole strength of the 20th and 41st Divisions plus part of the 51st and was halted on 3 August [[bk:hayashi-kogun:105]]."
+  },
+  {
+   "date": "1944-08",
+   "title": "Into the mountains",
+   "text": "The remnants fell back to the Prince Alexander range and lived off the land until the surrender."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:41st Division (Imperial Japanese Army)",
+  "ja:第41師団 (日本軍)",
+  "en:Battle of the Bismarck Sea",
+  "en:Huon Peninsula campaign",
+  "en:Battle of Aitape",
+  "en:Battle of South Shanxi",
+  "ja:第18軍 (日本軍)",
+  "bk:ness-1:55",
+  "bk:peattie-battle:330",
+  "bk:peattie-battle:15",
+  "bk:ness-1:48",
+  "bk:ness-1:86",
+  "bk:ness-1:113",
+  "bk:ness-1:136",
+  "bk:hayashi-kogun:61",
+  "bk:hayashi-kogun:67",
+  "bk:hayashi-kogun:105",
+  "bk:morton-strategy:368",
+  "bk:dunnigan-encyc:330",
+  "bk:guo-zhengmian:p0962",
+  "bk:guo-zhengmian:p0966",
+  "bk:guo-zhengmian:p0973",
+  "bk:guo-zhengmian:p1116",
+  "bk:guo-zhengmian:p1125",
+  "bk:hsu-chang:354",
+  "bk:hsu-chang:355"
+ ],
+ "uncertain": [
+  "Place of raising: both infoboxes and JA say Yongsan, Korea; the EN text says Utsunomiya.",
+  "Landing at Wewak: EN pages put the bulk of the division there on 12 February 1943; JA has the 239th Infantry in late February and the main body only in May.",
+  "EN places the division at Qingdao in December 1941. JA keeps it in Shanxi under First Army for about three years; JA followed.",
+  "The date of the withdrawal from the Driniumor (August 1944) rests on the EN battle page, which ends the battle on 25 August.",
+  "Aitape stay and mountain stay are divided by inference. The month of the Battle of South Shanxi is from general knowledge.",
+  "Which divisions made the Driniumor attack: JA centres it on the 41st [[ja:第41師団 (日本軍)]], while Ness lists the 20th Division at Aitape and the 41st at Wewak [[bk:ness-1:55]]. The stay follows JA.",
+  "Weak from August 1944: the starvation claim rests on this page's own stay note; no English or Japanese article page states it, and JA's 41st Division page is silent on it.",
+  "Move to New Guinea: Ness says IGHQ ordered the 41st from China to the 8th Area Army on 23 December 1942 and that it reached Wewak in January 1943 'from northern China' [[bk:ness-1:48]]; JA has the first troops in February and the main body in May [[ja:第41師団 (日本軍)]]; EN has 12 February [[en:41st Division (Imperial Japanese Army)]]. The stay keeps February 1943.",
+  "Peattie places the 41st Division in First Army in September 1939, which supports the October 1939 arrival date only loosely [[bk:peattie-battle:330]].",
+  "Date of the move to New Guinea: Hayashi says the main bodies of the 20th and 41st reached Wewak by sea in January 1943 [[bk:hayashi-kogun:67]]; Morton has them landing in January and February [[bk:morton-strategy:368]]; EN says 12 February and JA only late February (239th Infantry) with the main body in May. The stay keeps February 1943.",
+  "Assignment: Hayashi dates the IGHQ order to join Eighth Area Army to 23 December 1942 [[bk:hayashi-kogun:61]]; the story here, from JA and EN, has the call to the South Pacific in November 1942.",
+  "End of the Driniumor attack: Hayashi has the assaults halted on 3 August 1944 [[bk:hayashi-kogun:105]], while the EN battle page used for the stay ends the battle on 25 August. Hayashi also says the whole of the 20th and 41st took part, which fits JA's account better than Ness's allocation.",
+  "Dunnigan has the 41st in China at the outbreak of war, moved to New Guinea in early 1943 and fighting at Madang, Aitape, Hollandia and Wewak, nearly eliminated by the end of 1944 [[bk:dunnigan-encyc:330]]; Hollandia is not a place the sources here put this division.",
+  "A Chinese account puts the 41st Division at Dezhou (Shandong–Hebei border) in 1942 [[bk:guo-zhengmian:p1116]], while JA keeps it in Shanxi under First Army to 1943 and the same book places it near Linfen in May 1941 [[bk:guo-zhengmian:p0962]]; EN's Qingdao in December 1941 points the same way as Dezhou. The Shanxi stay is kept because the Dezhou source is a passing description of a detachment's origin, but the division may have moved to Shandong after the 1941 battle; the date and extent of that move are unknown. Hsu's 1940 order of battle lists the 41st Division with the 37th and 36th around the Zhongtiao Mountains [[bk:hsu-chang:354]]. The commander Shimizu Noritsune is named for May 1941, matching our list [[bk:guo-zhengmian:p0973]]."
+ ],
+ "weak": [
+  [
+   "1944-08",
+   "1945-08",
+   "After the failed Driniumor offensive the division withdrew into the hills inland from Wewak, cut off, with further losses mostly to hunger and disease [[en:Battle of Aitape]]"
+  ]
+ ]
+}

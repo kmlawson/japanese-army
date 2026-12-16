@@ -1,0 +1,1191 @@
+{
+ "id": "xuzhou",
+ "group": "china",
+ "title": "Xuzhou and Taierzhuang",
+ "ja": "徐州会戦",
+ "from": "1938-03-13",
+ "to": "1938-06-17",
+ "place": "Southern Shandong, northern Jiangsu and Anhui, eastern Henan",
+ "events": [
+  "taierzhuang",
+  "xuzhou"
+ ],
+ "lead": "In March 1938 two Japanese columns from the 2nd Army went south toward the rail junction at Xuzhou against the General Staff's policy of a pause. At Taierzhuang, a canal town, a Chinese army of about 100,000 surrounded them and they withdrew on 7 April. Tokyo answered by ordering a campaign to trap the Chinese armies at Xuzhou. Seven Japanese divisions closed in from north and south. The city fell on 19 May, but the main Chinese force had left. The pursuit ended in June when the Chinese breached the Yellow River dikes, and the flood killed civilians in the tens or hundreds of thousands.",
+ "why": [
+  "After the fall of Nanjing in December 1937 the General Staff decided to stop and build up strength. An imperial conference on 16 February 1938 confirmed that no new operations would begin until the summer [[ja:台児荘の戦い]]. The armies in the field disagreed. The North China Area Army, which had reached the Yellow River, and the army in the Nanjing area both wanted to join up by taking the Tianjin to Pukou railway. Xuzhou lies where that line crosses the Longhai line from east to west, so it was the obvious prize [[ja:徐州会戦]].",
+  "The Chinese 5th War Zone under Li Zongren gathered 400,000 to 500,000 men around the city, and 600,000 after Taierzhuang, by the Japanese article's count [[ja:徐州会戦]]. Chiang Kai-shek ranked the defense of Xuzhou first. The English article says he wanted to buy time and draw the Japanese into the center of China, where they would be stretched out [[en:Battle of Xuzhou]]."
+ ],
+ "facts": [
+  {
+   "label": "Chinese troops near Xuzhou",
+   "value": "400,000 to 500,000, rising to about 600,000 (Japanese article); 300,000 to 600,000 (English article)",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou"
+   ]
+  },
+  {
+   "label": "Japanese casualties at Taierzhuang",
+   "value": "2,369 dead and 9,615 wounded (5th and 10th Divisions, Japanese article)",
+   "src": [
+    "ja:台児荘の戦い"
+   ]
+  },
+  {
+   "label": "Chinese claim for Taierzhuang",
+   "value": "More than 20,000 Japanese killed or wounded",
+   "src": [
+    "ja:台児荘の戦い",
+    "en:Battle of Taierzhuang"
+   ]
+  },
+  {
+   "label": "Japanese dead and wounded in the whole campaign",
+   "value": "2,130 dead and 8,586 wounded from February to May",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "label": "Fall of Xuzhou",
+   "value": "19 May 1938, taken after the main Chinese force had left",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou"
+   ]
+  },
+  {
+   "label": "Chinese who broke out",
+   "value": "200,000 to 300,000 men in about 40 divisions (English article)",
+   "src": [
+    "en:Battle of Xuzhou"
+   ]
+  },
+  {
+   "label": "Yellow River flood",
+   "value": "About 54,000 square kilometers flooded; 400,000 to 500,000 dead and 3 million refugees (English article)",
+   "src": [
+    "en:Battle of Xuzhou"
+   ]
+  },
+  {
+   "label": "Japanese estimate of Chinese losses",
+   "value": "About one tenth of Chinese strength, perhaps 60,000",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "xuzhou",
+   "title": "Xuzhou and the rail lines",
+   "labels": [
+    {
+     "n": "Xuzhou",
+     "at": [
+      117.18,
+      34.27
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Taierzhuang",
+     "at": [
+      117.73,
+      34.57
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Linyi",
+     "at": [
+      118.35,
+      35.05
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Tangtou",
+     "at": [
+      118.3,
+      34.7
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Pizhou",
+     "at": [
+      117.95,
+      34.32
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Yuwang Mountain",
+     "at": [
+      117.55,
+      34.42
+     ],
+     "k": "hill",
+     "side": "b"
+    },
+    {
+     "n": "Tengxian",
+     "at": [
+      117.16,
+      35.08
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Jining",
+     "at": [
+      116.59,
+      35.41
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Yanzhou",
+     "at": [
+      116.84,
+      35.55
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Lake Weishan",
+     "at": [
+      117.2,
+      34.75
+     ],
+     "k": "sea"
+    },
+    {
+     "n": "Xiao County",
+     "at": [
+      116.93,
+      34.18
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Suxian",
+     "at": [
+      117.0,
+      33.6
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Bengbu",
+     "at": [
+      117.39,
+      32.92
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Mengcheng",
+     "at": [
+      116.57,
+      33.26
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Yongcheng",
+     "at": [
+      116.4,
+      33.93
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Shangqiu",
+     "at": [
+      115.65,
+      34.41
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Lanfeng",
+     "at": [
+      114.82,
+      34.85
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Zhoukou",
+     "at": [
+      114.65,
+      33.63
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Lianyungang",
+     "at": [
+      119.2,
+      34.6
+     ],
+     "k": "point",
+     "side": "l"
+    },
+    {
+     "n": "Huai River",
+     "at": [
+      116.2,
+      32.95
+     ],
+     "k": "sea"
+    },
+    {
+     "n": "Yellow River dikes at Zhongmu and Huayuankou (off the map, 90 km west)",
+     "at": [
+      114.55,
+      34.95
+     ],
+     "k": "point",
+     "side": "r"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       116.59,
+       35.41
+      ],
+      [
+       117.16,
+       35.08
+      ]
+     ],
+     "label": "10th Division, Jining to Tengxian"
+    },
+    {
+     "p": [
+      0
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       118.35,
+       35.05
+      ],
+      [
+       118.3,
+       34.7
+      ]
+     ],
+     "label": "Sakamoto Detachment (5th Division), Linyi to Tangtou"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       117.16,
+       35.08
+      ],
+      [
+       117.55,
+       34.8
+      ],
+      [
+       117.73,
+       34.58
+      ]
+     ],
+     "label": "Seya Detachment (10th Division) at Taierzhuang"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       117.18,
+       34.27
+      ],
+      [
+       117.6,
+       34.5
+      ]
+     ],
+     "label": "Chinese 20th Army Corps"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       118.3,
+       34.7
+      ],
+      [
+       117.95,
+       34.62
+      ],
+      [
+       117.78,
+       34.57
+      ]
+     ],
+     "label": "Sakamoto Detachment tries to reach Taierzhuang"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       117.73,
+       34.57
+      ],
+      [
+       117.55,
+       34.8
+      ]
+     ],
+     "label": "Seya Detachment leaves, night of 6 April"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       116.9,
+       35.4
+      ],
+      [
+       116.95,
+       34.9
+      ],
+      [
+       117.15,
+       34.35
+      ]
+     ],
+     "label": "Plan: 14th and 16th Divisions down the west shore of Lake Weishan"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       117.39,
+       32.92
+      ],
+      [
+       117.2,
+       33.5
+      ],
+      [
+       117.18,
+       34.2
+      ]
+     ],
+     "label": "Plan: 9th, 13th and 3rd Divisions north from the Huai"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       118.35,
+       35.05
+      ],
+      [
+       118.1,
+       34.7
+      ],
+      [
+       118.0,
+       34.45
+      ]
+     ],
+     "label": "Kunisaki Detachment, surrounded from 26 April"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       116.84,
+       35.55
+      ],
+      [
+       116.97,
+       35.3
+      ],
+      [
+       117.16,
+       35.0
+      ]
+     ],
+     "label": "16th Division from Jining, early May"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       117.39,
+       32.92
+      ],
+      [
+       117.0,
+       33.6
+      ]
+     ],
+     "label": "3rd Division toward Suxian"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       116.57,
+       33.26
+      ],
+      [
+       116.93,
+       34.18
+      ]
+     ],
+     "label": "9th Division toward Xiao County"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       116.57,
+       33.26
+      ],
+      [
+       116.4,
+       33.93
+      ],
+      [
+       116.0,
+       34.35
+      ]
+     ],
+     "label": "Iwanaka tank detachment, Yongcheng to the Longhai line"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       117.0,
+       33.6
+      ],
+      [
+       117.18,
+       34.25
+      ]
+     ],
+     "label": "Into Xuzhou, 19 May"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "us",
+     "kind": "move",
+     "pts": [
+      [
+       117.18,
+       34.27
+      ],
+      [
+       117.6,
+       33.7
+      ],
+      [
+       117.3,
+       33.2
+      ],
+      [
+       116.5,
+       33.0
+      ]
+     ],
+     "label": "Chinese breakout south and west"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       114.9,
+       35.55
+      ],
+      [
+       114.85,
+       34.85
+      ]
+     ],
+     "label": "14th Division crosses the Yellow River, 12 May"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       114.82,
+       34.85
+      ],
+      [
+       114.55,
+       34.8
+      ]
+     ],
+     "label": "Toward Kaifeng and Zhongmu"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "move",
+     "pts": [
+      [
+       114.55,
+       34.7
+      ],
+      [
+       114.65,
+       33.65
+      ]
+     ],
+     "label": "Flood reached Zhoukou"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1938-03-13",
+   "to": "1938-03-23",
+   "title": "The 2nd Army goes beyond its orders",
+   "at": [
+    117.2,
+    35.1
+   ],
+   "units": [
+    "d10",
+    "d5"
+   ],
+   "text": "The 2nd Army, part of the North China Area Army, had been told to hold. On 17 February it ordered the 10th Division at Jining to attack south and sent part of the 5th Division to Linyi, about 60 km past the limit set by Imperial General Headquarters. The 5th Division's Sakamoto Detachment went on south and took Tangtou on 5 March. The chief of operations in Tokyo, Kawabe Torashiro, had argued for a pause and was relieved on 1 March. His replacement, Inada Masazumi, approved the army's request to defeat the enemy in front of it. On 13 March the 2nd Army ordered the 10th Division to destroy the Chinese up to the Grand Canal line from Hanzhuang to Taierzhuang. The Chinese official history adds the earlier moves: Han Fuqu's 3rd Army Group fell back from northern Shandong in mid-November 1937 and withdrew again after Jinan fell on 27 December, and Chiang had Han executed for it. Sun Tonghsuan then led the group. The 5th Division passed Weixian on 8 January and reached Qingdao in mid-January [[bk:hsu-chang:224]]. The 59th Corps was moved from Teng County to Linyi and counterattacked the 5th Division there from 12 March [[bk:hsu-chang:225]].",
+   "src": [
+    "ja:台児荘の戦い",
+    "ja:徐州会戦",
+    "bk:hsu-chang:224",
+    "bk:hsu-chang:225"
+   ]
+  },
+  {
+   "from": "1938-03-24",
+   "to": "1938-04-02",
+   "title": "The attack on Taierzhuang",
+   "at": [
+    117.73,
+    34.57
+   ],
+   "units": [
+    "d10"
+   ],
+   "text": "The 10th Division's Seya Detachment, built on the 33rd Brigade, sent the 2nd Battalion of the 63rd Infantry and an artillery battalion against the town. The Chinese had cleared the civilians out in December and fortified it. Three divisions of Sun Lianzhong's 2nd Group Army held it. The Japanese took the northeast corner but lost more than a hundred men and were surrounded. A relief battalion arrived on 28 March and ran out of ammunition. On 29 March the 10th and 63rd Infantry took the east and south gates, with heavy losses. The Chinese 2nd Group Army lost about 70 percent of its men, and the 31st Division under Chi Fengcheng held on in hand-to-hand fighting. Hsu and Chang say the Chinese 85th Corps of Tang Enbo's 20th Army reached Guanqiao on 16 March, that the 10th Division took Teng County on 17 March with the 122nd Division of the 22nd Army Group defending it, and that Sun Lianzhong's 2nd Army Group held the east-west line at Taierzhuang while the 20th Army faced the enemy east of Yi County [[bk:hsu-chang:226]].",
+   "src": [
+    "ja:台児荘の戦い",
+    "en:Battle of Taierzhuang",
+    "bk:hsu-chang:226"
+   ]
+  },
+  {
+   "from": "1938-04-03",
+   "to": "1938-04-07",
+   "title": "Encirclement and withdrawal",
+   "at": [
+    117.8,
+    34.57
+   ],
+   "units": [
+    "d10",
+    "d5"
+   ],
+   "text": "The Sakamoto Detachment was ordered on 29 March to break off its attack on Linyi and relieve the Seya Detachment. By 2 April it was 5 or 6 km east of Taierzhuang. Tang Enbo's 20th Army Corps marched in parallel with it for three days and neither side noticed. The Chinese used German 15 cm howitzers for the first time and also anti-tank guns. On 5 April the 5th Division's commander ordered Sakamoto to turn back toward Linyi, either from a mistaken belief that Taierzhuang had been taken or from a signal error. Seya then decided to leave, left on his own after dark on 6 April and was found to have gone when Sakamoto turned around again on 7 April. The Chinese history says Chiang Kai-shek and Bai Chongxi reached Xuzhou on 24 March. It says the 55th Corps crossed the lake to cut the railway north of Lincheng, the 75th Corps and the 139th Division of the 32nd Corps met the Itagaki column at Chahe, and the bulk of the 10th Division and part of the 5th were wiped out by the night of 6 April [[bk:hsu-chang:227]].",
+   "src": [
+    "ja:台児荘の戦い",
+    "en:Battle of Taierzhuang",
+    "bk:hsu-chang:227"
+   ]
+  },
+  {
+   "from": "1938-04-07",
+   "to": "1938-04-18",
+   "title": "From a local defeat to a campaign",
+   "at": [
+    117.18,
+    34.27
+   ],
+   "units": [
+    "d14",
+    "d16",
+    "d114"
+   ],
+   "text": "On 7 April Imperial General Headquarters ordered the North China Area Army and the Central China Expeditionary Army to defeat the enemy near Xuzhou. The decision to avoid widening the war had lasted less than two months. The plan was for the 5th and 10th Divisions to draw the Chinese in, for the 14th and 16th Divisions to come down west of Lake Weishan, and for the 9th and 13th Divisions to come north from the south. Two mixed brigades came from the Kwantung Army. The 114th Division was left to guard the rear. At the planning meeting staff officers disagreed on whether to take Xuzhou or to trap the Chinese army, and the orders did not settle it. The Chinese atlas map shows the 5th Division moving on Weixian and Qingdao on 8 to 12 January 1938 with a naval landing party at Qingdao, and the Chinese 3rd Group Army at Tai'an, the 2nd Group Army at Zouxian and Teng County and the 59th Army at Linyi. Hsu and Chang say the Chinese gave up Linyi on 17 April, two days before the Japanese date for its capture, and that the 46th and 60th Corps came from Wuhan on 20 April [[bk:hsu-chang:228]] [[bk:hsu-chang:229]].",
+   "src": [
+    "ja:徐州会戦",
+    "ja:台児荘の戦い",
+    "bk:zh-atlas:80",
+    "bk:hsu-chang:228",
+    "bk:hsu-chang:229"
+   ]
+  },
+  {
+   "from": "1938-04-19",
+   "to": "1938-05-10",
+   "title": "The northern columns are held",
+   "at": [
+    118.0,
+    34.5
+   ],
+   "units": [
+    "d5",
+    "d10",
+    "d16",
+    "x-kunisaki"
+   ],
+   "text": "The Kunisaki Detachment of the 5th Division attacked Linyi on 19 April and took it. It then went south along the Yi River. On 26 April six Chinese divisions surrounded it at Beilaogou, south of Matou, and for 20 days it could not move. The Sakamoto Detachment to its west was surrounded too. The 5th and 10th Divisions could not go forward against the numbers in front of them, and their losses rose. On 7 May the army commander, Prince Higashikuni, ordered the main offensive. Only the 16th Division could move, and it came south through Jining. Kunisaki turned to the attack after the Katagiri Detachment of the 16th Division arrived on 10 May. On the Chinese side the 3rd Army lost half its men and was pulled back to Pei County for rest on 24 April, and the 69th Corps, brought from southern Hebei, went through Tancheng to hit the Japanese rear near Linyi [[bk:hsu-chang:229]].",
+   "src": [
+    "ja:徐州会戦",
+    "ja:第2軍 (日本軍)",
+    "bk:hsu-chang:229"
+   ]
+  },
+  {
+   "from": "1938-05-05",
+   "to": "1938-05-14",
+   "title": "The southern columns advance",
+   "at": [
+    117.2,
+    33.5
+   ],
+   "units": [
+    "d9",
+    "d13",
+    "d3",
+    "d101",
+    "d6"
+   ],
+   "text": "General Hata Shunroku, who commanded the Central China force, ordered the 9th and 13th Divisions forward on 5 May. When he learned that the 2nd Army was in trouble he also sent the 3rd Division, which had been guarding Nanjing. Two detachments covered the flanks: the Sato Detachment from the 101st Division took Funing in Jiangsu on 7 May, and the Sakai Detachment from the 6th Division took Luzhou in Anhui on 14 May, a city the English article calls Hefei. Li Zongren was shifting troops from the Linyi front. Hata took it for a retreat and told the 9th and 13th Divisions to hurry. The 13th Division marched faster than the others. The atlas shows the Sakai Detachment at Chaoxian and Hefei on 30 April, and the 11th Division detachment and the Sato Detachment of the 101st Division taking Dongtai on 24 April and Yancheng on 27 April before Funing. The Chinese history says the 26th Army Group under Xu Yuanquan attacked from Hefei in early May but was scattered, and that the 21st Army Group fell back west as the 9th Division and a mechanized force moved north from Huaiyuan toward Mengcheng. Mengcheng fell on 9 May [[bk:hsu-chang:229]] [[bk:hsu-chang:230]].",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou",
+    "bk:zh-atlas:80",
+    "bk:hsu-chang:229",
+    "bk:hsu-chang:230"
+   ]
+  },
+  {
+   "from": "1938-05-12",
+   "to": "1938-05-25",
+   "title": "Xuzhou is empty when it falls",
+   "at": [
+    117.18,
+    34.27
+   ],
+   "units": [
+    "d13",
+    "d3",
+    "d9",
+    "d16"
+   ],
+   "text": "The Iwanaka Detachment, built on the 1st Tank Battalion, took Yongcheng on 12 May and blew up the Longhai railway bridge near Wangge on 14 May. A tank detachment from the 16th Division broke the line in three places the next day. On 16 May Li Zongren decided to give up Xuzhou. He ordered the 5th War Zone to break up into five groups, each with its own route, and left Zhang Zizhong's 59th Army to cover them. The Chinese slipped out at night. On 17 May the 13th Division's 65th Infantry took a hill southwest of the city. The 3rd Division attacked Su County on the 18th. On 19 May the 65th Infantry and the tank detachment entered an empty Xuzhou. The atlas dates the fall of Xuzhou to 19 May and shows the 10th Division pushing west to Yongcheng after the city fell. Hsu and Chang say the order to break out went out on 15 May, a day earlier than the Japanese article's date for Li's decision. They leave the 24th Army Group in northern Jiangsu and the 69th Corps and marines in Shandong for guerrilla war. Suxian, Xiaoxian and Peixian fell on 18 May and the Chinese left Xuzhou on the night of 19 May [[bk:hsu-chang:230]].",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou",
+    "bk:zh-atlas:80",
+    "bk:hsu-chang:230"
+   ]
+  },
+  {
+   "from": "1938-05-12",
+   "to": "1938-06-04",
+   "title": "The 14th Division at Lanfeng",
+   "at": [
+    114.82,
+    34.85
+   ],
+   "units": [
+    "d14",
+    "d16"
+   ],
+   "text": "The 1st Army wanted to take Kaifeng to prepare for the Wuhan operation, but the area army allowed it only to go as far as Lanfeng. On 12 May the 14th Division crossed the Yellow River on its own, after its supporting detachment had been moved to the 2nd Army. Its supplies were attacked, and by late May food and ammunition were short. On 21 May it cut the Longhai line. The Chinese 27th Army defended Lanfeng and fired a French 24 cm railway gun. The 14th Division took the town on 24 May after the defenders had left, and 12 Chinese divisions surrounded it. The 16th Division reached Qixian on 31 May, and the Chinese lifted the siege. The Chinese history places the defense of eastern Henan under the 1st War Area, with the 64th, 74th, 8th and 27th Corps, and says the 5th and 1st War Areas' boundary was moved on 10 May so that western Shandong came under the 1st War Area [[bk:hsu-chang:230]] [[bk:hsu-chang:231]].",
+   "src": [
+    "ja:徐州会戦",
+    "bk:hsu-chang:230",
+    "bk:hsu-chang:231"
+   ]
+  },
+  {
+   "from": "1938-06-02",
+   "to": "1938-06-17",
+   "title": "The pursuit stops at the flood",
+   "at": [
+    114.6,
+    34.8
+   ],
+   "units": [
+    "d14",
+    "d16",
+    "d10"
+   ],
+   "text": "On 2 June the area army ordered the pursuit past Lanfeng, though Imperial General Headquarters had set the limit there. The 14th Division took Kaifeng on 5 June and a detachment took Zhongmu on 7 June. The 16th Division went toward Weishi. The Chinese 1st War Zone deputy commander, Liu Zhi, proposed flooding the Yellow River, and Chiang Kai-shek approved on 4 June. A dike was broken near Sanliuzhai on 7 June but the river did not flood, and another at Huayuankou on 9 June seemed to fail. Heavy rain on 11 June raised the river, and water poured through the first gap that night. On 17 June the 2nd Army pulled its divisions back. The Chinese history gives no order to flood. It says the main force of the 1st War Area withdrew west of the Beijing to Hankou railway on 31 May, leaving the 32nd and 39th Corps under Shang Zhen at Kaifeng and Zhongmu, and that when the river rose on about 8 June Huayuankou was flooded and the Japanese 2nd Corps hurried back [[bk:hsu-chang:235]].",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou",
+    "bk:hsu-chang:235"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": null,
+   "name": "North China Area Army",
+   "role": "Held the north: 1st Army and 2nd Army",
+   "strength": "Not given in the sources used",
+   "commander": "Gen. Terauchi Hisaichi",
+   "fate": "Pushed on to Lanfeng; stopped by the flood",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "2nd Army",
+   "role": "The northern thrust from Shandong: 5th, 10th and 16th Divisions and two mixed brigades from the Kwantung Army",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Nishio Toshizo; Lt. Gen. Prince Higashikuni Naruhiko from 30 April",
+   "fate": "Moved to central China for Wuhan",
+   "src": [
+    "ja:徐州会戦",
+    "ja:台児荘の戦い",
+    "ja:第2軍 (日本軍)"
+   ]
+  },
+  {
+   "unit": "d5",
+   "name": "5th Division (Sakamoto and Kunisaki Detachments)",
+   "role": "Linyi and the Yi River road",
+   "strength": "Killed 1,281 and wounded 5,478 at Taierzhuang",
+   "commander": "Lt. Gen. Itagaki Seishiro",
+   "fate": "Surrounded at Beilaogou; went to the Canton operation in the fall",
+   "src": [
+    "ja:台児荘の戦い",
+    "ja:徐州会戦",
+    "bk:ness-1:34"
+   ]
+  },
+  {
+   "unit": "x-kunisaki",
+   "name": "Kunisaki Detachment",
+   "role": "Part of the 5th Division, 41st Infantry and a mountain artillery regiment",
+   "strength": "Not given in the sources used",
+   "commander": "Maj. Gen. Kunisaki Noboru",
+   "fate": "Surrounded for 20 days from 26 April",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "unit": "d10",
+   "name": "10th Division (Seya Detachment)",
+   "role": "Jining to Taierzhuang",
+   "strength": "Killed 1,088 and wounded 4,137 at Taierzhuang",
+   "commander": "Lt. Gen. Isogai Rensuke; Maj. Gen. Seya, 33rd Brigade",
+   "fate": "Fought at Wuhan under the 2nd Army; Seya was retired to the reserve",
+   "src": [
+    "ja:台児荘の戦い",
+    "ja:徐州会戦",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "unit": "d16",
+   "name": "16th Division",
+   "role": "Down from Jining; then Qixian and Weishi",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Nakajima Kesago",
+   "fate": "Reached Qixian on 31 May and ended the siege of the 14th Division",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "unit": "d114",
+   "name": "114th Division (first)",
+   "role": "Rear security",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Suematsu Shigeji",
+   "fate": "Stayed in the rear",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "1st Army",
+   "role": "Crossed the Yellow River toward Lanfeng",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Katsuki Kiyoshi, then Lt. Gen. Umezu Yoshijiro",
+   "fate": "Katsuki was replaced on 4 June",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "unit": "d14",
+   "name": "14th Division",
+   "role": "Crossed the Yellow River 12 May; Lanfeng; Kaifeng",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Doihara Kenji",
+   "fate": "Pulled back with the others on 17 June",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Central China Expeditionary Army (southern columns)",
+   "role": "3rd, 9th and 13th Divisions, the Sato and Sakai Detachments and the Iwanaka tank detachment",
+   "strength": "Not given in the sources used",
+   "commander": "Gen. Hata Shunroku",
+   "fate": "Took Xuzhou from the south",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou"
+   ]
+  },
+  {
+   "unit": "d3",
+   "name": "3rd Division",
+   "role": "From Nanjing garrison to Suxian",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Fujita Susumu",
+   "fate": "Fought at Wuhan",
+   "src": [
+    "ja:徐州会戦",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "unit": "d9",
+   "name": "9th Division",
+   "role": "Mengcheng and Xiao County",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Yoshizumi Ryosuke",
+   "fate": "Fought at Wuhan",
+   "src": [
+    "ja:徐州会戦",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "unit": "d13",
+   "name": "13th Division",
+   "role": "Forced marches; 65th Infantry took Xuzhou",
+   "strength": "Not given in the sources used",
+   "commander": "Lt. Gen. Ogisu Ritsuhei",
+   "fate": "Fought at Wuhan",
+   "src": [
+    "ja:徐州会戦",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "unit": "d101",
+   "name": "Sato Detachment (101st Division)",
+   "role": "Flank guard; Funing, 7 May",
+   "strength": "Not given in the sources used",
+   "commander": "Maj. Gen. Sato Shozaburo",
+   "fate": "Division fought at Wuhan",
+   "src": [
+    "ja:徐州会戦",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "unit": "d6",
+   "name": "Sakai Detachment (6th Division)",
+   "role": "Flank guard; Luzhou, 14 May",
+   "strength": "Not given in the sources used",
+   "commander": "Maj. Gen. Sakai Tokutaro",
+   "fate": "Division fought at Wuhan",
+   "src": [
+    "ja:徐州会戦",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "5th War Zone",
+   "role": "Defended Xuzhou: Sun Lianzhong's 2nd Group Army, Tang Enbo's 20th Army Corps, the Guangxi, Sichuan and Yunnan armies; Hsu and Chang list the 2nd, 3rd, 11th, 19th, 21st, 22nd, 24th, 26th and 27th Army Groups, the 20th Army, and the 51st, 59th, 69th and 75th Corps, with the 59th Corps under Zhang Zizhong at Linyi",
+   "strength": "400,000 to 500,000, then about 600,000",
+   "commander": "Gen. Li Zongren",
+   "fate": "Left Xuzhou by 21 May",
+   "src": [
+    "ja:台児荘の戦い",
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou",
+    "bk:hsu-chang:223",
+    "bk:hsu-chang:224"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "1st War Zone",
+   "role": "Held the Henan front and flooded the Yellow River",
+   "strength": "12 divisions around Lanfeng",
+   "commander": "Cheng Qian",
+   "fate": "Held Lanfeng; breached the dikes in June",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "2nd Army Group and 20th Army (Taierzhuang)",
+   "role": "Sun Lianzhong's 2nd Army Group (30th and 42nd Corps, including the 31st Division under Chi Fengcheng) and Tang Enbo's 20th Army (13th, 52nd and 85th Corps) held Taierzhuang and struck the flanks",
+   "strength": "Not given in the sources used",
+   "commander": "Sun Lianzhong; Tang Enbo",
+   "fate": "Joined the breakout from Xuzhou in May",
+   "src": [
+    "bk:hsu-chang:221",
+    "bk:hsu-chang:226",
+    "bk:hsu-chang:227"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "What happened at Taierzhuang",
+   "text": [
+    "The two sides tell the story very differently. The Chinese made it a great victory and announced that more than 20,000 Japanese had been killed or wounded and that two divisions had been wiped out. Guo Moruo, who ran the propaganda department, later said the report was exaggerated [[ja:台児荘の戦い]]. Ness repeats a claim that all but 2,000 of 16,000 men had died [[bk:ness-1:70]].",
+    "Japanese sources say the detachments withdrew by plan. Inada later said the retreat was not a defeat. The Japanese article agrees that it was the first pull-back since July 1937 and that the losses were fairly heavy. It counts 2,369 dead and 9,615 wounded in the 5th and 10th Divisions [[ja:台児荘の戦い]].",
+    "After the Japanese withdrew, the Chinese only mopped up. Li Zongren did not order a pursuit, and Tang Enbo's lightly damaged corps was not used. The German adviser Falkenhausen is said to have been desperate over it [[ja:台児荘の戦い]]. One effect was that Japan now knew the Chinese main force was near Xuzhou, which led to the campaign."
+   ],
+   "src": [
+    "ja:台児荘の戦い",
+    "en:Battle of Taierzhuang",
+    "bk:ness-1:70"
+   ]
+  },
+  {
+   "title": "Command and supply",
+   "text": [
+    "Each Japanese army had its own aims. The 2nd Army and the North China Area Army wanted to take Xuzhou. The Central China army wanted to trap the enemy. The 13th Division's fast march is blamed by Imperial General Headquarters for breaking the ring before it was closed [[ja:徐州会戦]]. The Japanese force was about a third of the Chinese force, which was too few for a ring across so wide an area.",
+    "The 14th Division's fight at Lanfeng shows the problem. It crossed the Yellow River without its supporting detachment, its supply line was cut, and the 1st Army refused repeated orders from the area army to send it east. The 1st Army commander was replaced on 4 June [[ja:徐州会戦]]."
+   ],
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "title": "The Yellow River dike breach",
+   "text": [
+    "The 1st War Zone's deputy commander proposed on 4 June to flood the river to stop the Japanese columns coming toward Zhengzhou and Wuhan, and Chiang Kai-shek approved. Troops tried at Sanliuzhai on 7 June and at Huayuankou on 9 June. The Japanese article says the first cuts looked ineffective. Heavy rain on 11 June raised the river, and the flood broke out at Sanliuzhai that night. It spread south to Zhoukou and began to fall from 17 June [[ja:徐州会戦]]. The English article puts the breach on 9 June at Huayuankou [[en:Battle of Xuzhou]].",
+    "The flood stopped the Japanese advance. The 27th Brigade at Zhongmu and the 16th Division at Weishi were cut off, and 2nd Army engineers rescued them in iron boats and also helped to repair dikes and save villagers [[ja:徐州会戦]]. The Japanese article says the military effect was small, because the Chinese had hoped to flood Xuzhou and the Tianjin to Pukou line, and the rainy season had not begun [[ja:徐州会戦]]. The flood also closed the Huai valley, so the 2nd Army had to go into the Dabie Mountains for the Wuhan campaign [[ja:武漢作戦]].",
+    "The English article says the flood covered about 54,000 square kilometers, made 3 million to 5 million refugees, and caused 400,000 to 500,000 deaths, mainly from disease and famine up to 1943. It says that historians still argue about whether it was needed [[en:Battle of Xuzhou]]. The English Wuhan article gives 500,000 to 900,000 civilian deaths [[en:Battle of Wuhan]]."
+   ],
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou",
+    "ja:武漢作戦",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "title": "The city and the countryside",
+   "text": [
+    "Xuzhou had been bombed since August 1937. Both the retreating Chinese and the advancing Japanese destroyed bridges and buildings. Canadian Jesuits who stayed said that more than a third of the houses were destroyed and most of the people had fled. About 700 civilians were killed in one air raid on 14 May [[en:Battle of Xuzhou]].",
+    "The English article says that missionaries reported massacres by Japanese troops in the villages around Xuzhou. The Japanese article says Okamura Yasuji recalled that after the war Chinese friends named an atrocity at Xuzhou among the three worst of the war, but that Japanese records contain nothing about it [[en:Battle of Xuzhou,ja:徐州会戦]]."
+   ],
+   "src": [
+    "en:Battle of Xuzhou",
+    "ja:徐州会戦"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Li Zongren",
+   "ja": "李宗仁",
+   "who": "Commanded the Chinese 5th War Zone; decided on 16 May to give up Xuzhou",
+   "src": [
+    "ja:徐州会戦",
+    "ja:台児荘の戦い"
+   ]
+  },
+  {
+   "name": "Tang Enbo",
+   "ja": "湯恩伯",
+   "who": "Commanded the 20th Army Corps, the strongest Chinese force at Taierzhuang",
+   "src": [
+    "ja:台児荘の戦い",
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "name": "Sun Lianzhong",
+   "ja": "孫連仲",
+   "who": "Commanded the 2nd Group Army that held Taierzhuang",
+   "src": [
+    "ja:台児荘の戦い"
+   ]
+  },
+  {
+   "name": "Itagaki Seishiro",
+   "ja": "板垣征四郎",
+   "who": "Commanded the 5th Division; his order on 5 April sent the Sakamoto Detachment away",
+   "src": [
+    "ja:台児荘の戦い"
+   ]
+  },
+  {
+   "name": "Isogai Rensuke",
+   "ja": "磯谷廉介",
+   "who": "Commanded the 10th Division at Taierzhuang",
+   "src": [
+    "ja:台児荘の戦い"
+   ]
+  },
+  {
+   "name": "Higashikuni Naruhiko",
+   "ja": "東久邇宮稔彦王",
+   "who": "Imperial prince; commanded the 2nd Army from 30 April",
+   "src": [
+    "ja:徐州会戦",
+    "ja:第2軍 (日本軍)"
+   ]
+  },
+  {
+   "name": "Hata Shunroku",
+   "ja": "畑俊六",
+   "who": "Commanded the Central China Expeditionary Army that came up from the south",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "name": "Inada Masazumi",
+   "ja": "稲田正純",
+   "who": "Became chief of operations on 1 March and allowed the 2nd Army to attack",
+   "src": [
+    "ja:台児荘の戦い"
+   ]
+  }
+ ],
+ "differ": [
+  "Dates: the Japanese article dates the Xuzhou operation 7 April to 7 June, and says Taierzhuang ran from March to 7 April [[ja:徐州会戦]] [[ja:台児荘の戦い]]. The English article dates Xuzhou 9 February to 21 May and Taierzhuang 22 March to 7 April [[en:Battle of Xuzhou]] [[en:Battle of Taierzhuang]].",
+  "Japanese losses at Taierzhuang: the Japanese article gives 2,369 dead and 9,615 wounded [[ja:台児荘の戦い]]. The English article lists Seya Detachment records of 411 dead and 1,319 wounded, an official newspaper claim of 636 dead, modern Western estimates of 8,000 dead and 12,000 wounded, and Frank Dorn's 16,000 dead. The Chinese claim 20,000 or more [[en:Battle of Taierzhuang]]. Ness gives a Chinese claim of all but 2,000 of 16,000 [[bk:ness-1:70]].",
+  "Chinese strength at Xuzhou: 400,000 to 500,000, rising to 600,000, in the Japanese article, against 80,000 growing to 300,000, or 450,000 to 600,000 in late April, in the English article [[ja:徐州会戦]] [[en:Battle of Xuzhou]].",
+  "Japanese strength: the English article says about 400,000 men; the Japanese article says about one third of the Chinese force [[en:Battle of Xuzhou]] [[ja:徐州会戦]].",
+  "The entry into Xuzhou: the Japanese article says the city was empty; the English article says some 30,000 Chinese soldiers and civilians were captured [[ja:徐州会戦]] [[en:Battle of Xuzhou]].",
+  "The breach: the Japanese article says the attempt at Sanliuzhai on 7 June failed, Huayuankou on 9 June looked ineffective and the flood came on 11 June. The English articles say the dikes at Huayuankou were opened on 9 June [[ja:徐州会戦]] [[en:Battle of Xuzhou]] [[en:Battle of Wuhan]].",
+  "Dead in the flood: 400,000 to 500,000 in the English Xuzhou article, which also says about 500,000 died of disease and famine up to 1943, against 500,000 to 900,000 in the English Wuhan article [[en:Battle of Xuzhou]] [[en:Battle of Wuhan]].",
+  "Size of the forces: the Chinese atlas says China concentrated 600,000 men and that Chinese troops destroyed more than 10,000 Japanese at Taierzhuang in early April [[bk:zh-atlas:74]]. The Japanese article gives 2,369 dead and 9,615 wounded to the 5th and 10th Divisions together. The atlas dates the fall of Xuzhou to 19 May, as this page does.",
+  "Hayashi calls the campaign the Suchow operation and puts it before the Canton and Wuhan campaigns, after which the Army held its offensives for a while with the Chinese Army reduced to about 900,000 [[bk:hayashi-kogun:12]].",
+  "Where the Chinese did what: the Chinese official history puts the breakout order on 15 May and says Xuzhou was abandoned on the night of 19 May [[bk:hsu-chang:230]]. The Japanese article has Li Zongren decide on 16 May and the Japanese enter on 19 May [[ja:徐州会戦]].",
+  "Linyi: the Chinese official history says the Chinese left Linyi on 17 April [[bk:hsu-chang:228]], while the Japanese article has the Kunisaki Detachment taking it on 19 April [[ja:徐州会戦]].",
+  "Taierzhuang result: the Chinese official history says the bulk of the Japanese 10th Division and part of the 5th were wiped out by 6 April, without a figure [[bk:hsu-chang:227]]. The Japanese article gives 2,369 dead and 9,615 wounded for both divisions together [[ja:台児荘の戦い]].",
+  "The flood: the Chinese official history says that when the river rose, Huayuankou was flooded and the main outflow ran into the Huai, and does not say the dike was cut by Chinese order [[bk:hsu-chang:235]]. The Japanese and English articles say Chiang approved a breach on 4 June [[ja:徐州会戦]] [[en:Battle of Xuzhou]]."
+ ],
+ "sources": [
+  "ja:徐州会戦",
+  "ja:台児荘の戦い",
+  "en:Battle of Xuzhou",
+  "en:Battle of Taierzhuang",
+  "ja:第2軍 (日本軍)",
+  "ja:武漢作戦",
+  "en:Battle of Wuhan",
+  "bk:ness-1",
+  "bk:zh-atlas",
+  "bk:hayashi-kogun",
+  "bk:hsu-chang"
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "id": "d70",
+ "name": "70th Division",
+ "ja": "第70師団",
+ "callsign": "槍 Yari (Spear)",
+ "kind": "division",
+ "cohort": "security",
+ "home": "Hiroshima",
+ "raised": "1942-02-02",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered in Zhejiang just after starting for Manchuria",
+ "tag": "Zhejiang division that fought two campaigns for Quzhou",
+ "stays": [
+  {
+   "from": "1942-02-02",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Ningbo",
+   "note": "Formed from the 20th Independent Mixed Brigade at Ningbo, under Uchida Takayuki; the 61st Brigade (independent battalions 102-105, under Nozoe Masanori) was the old Ningbo force, while the 62nd Brigade's battalions were raised in Japan and reached the front from the end of May [[bk:senshi-055:98-99; bk:guo-zhengmian:p1124]]."
+  },
+  {
+   "from": "1942-05-15",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Ningbo → Jinhua",
+   "note": "Zhejiang-Jiangxi campaign. The main body moved from Ningbo and Shaoxing to Fenghua and Xikou by 13 May and set out on the night of 14 May [[bk:hsu-chang:381; bk:guo-zhengmian:p1094]]. It came up west of Xiaoshun on 24 May, attacked Jinhua on 25 May and took it with the 22nd Division and the Kōno Brigade on 28 May, then held Jinhua and the rail line behind the army [[bk:senshi-055:152-153; bk:senshi-055:156-157; bk:senshi-055:168-169]]. The earlier reading of this stay, taking Quxian, Guangfeng and Guangxin, is kept as an uncertain note. Ness lists the 70th among the forces chosen for this campaign by an imperial headquarters order of 21 April [[bk:ness-1:49]].",
+   "at": [
+    "1942-05-15",
+    "1942-05-28"
+   ]
+  },
+  {
+   "from": "1942-09-04",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Ningbo",
+   "note": "Garrison; JA gives the station as Ningbo-Jiaxing. From early July it was ordered to hold Lishui with three battalions and Yongkang with one, later with the Nara Column attached, and at the end of August it stood in the area north of Xinchang and Fenghua [[bk:senshi-055:214-215; bk:senshi-055:208-209; bk:hsu-chang:389]]."
+  },
+  {
+   "from": "1944-06-10",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Quzhou",
+   "note": "To pin down the Chinese Third War Area while 11th Army attacked Changsha, 13th Army sent the 70th from Jinhua against Quzhou. It advanced on 10 June, took Longyou on 12 June and stormed Quzhou on 26 June, then pulled back to Jinhua from 27 June [[bk:guo-zhengmian:p1269]]. Guo calls it the division 'stationed at Hangzhou'."
+  },
+  {
+   "from": "1945-05-28",
+   "th": "CCH",
+   "army": "a6",
+   "place": "Jiaxing, Zhejiang",
+   "note": "Coastal defence; ordered to Manchuria in August and had just set out when the war ended."
+  }
+ ],
+ "regiments": [
+  "61st Infantry Brigade (Hiroshima): independent infantry battalions 102-105",
+  "62nd Infantry Brigade (Hiroshima): independent infantry battalions 121-124"
+ ],
+ "regimentNote": "Raised on 2 February 1942 from the 20th Independent Mixed Brigade with a second brigade made up of battalions raised in Japan; it had no artillery regiment [[bk:ness-1:122]].",
+ "commanders": [
+  {
+   "name": "Uchida Takayuki",
+   "ja": "内田孝行",
+   "from": "1942-04-01"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The division combined the 20th Independent Mixed Brigade with the 62nd Infantry Brigade, newly raised in the Hiroshima district. It served entirely in and around Zhejiang, fighting in the 1942 Zhejiang-Jiangxi campaign and again at Quzhou in 1944, and kept one commander throughout.",
+ "story": [
+  {
+   "date": "1942-02-02",
+   "title": "Formed for the Ningbo area",
+   "text": "The 20th Independent Mixed Brigade was joined by a second brigade raised in Hiroshima. Formation was complete in April."
+  },
+  {
+   "date": "1942-05",
+   "title": "Zhejiang-Jiangxi campaign",
+   "text": "The division went straight into the offensive, later operating around Guangde, Quzhou, Lishui and Wenzhou."
+  },
+  {
+   "date": "1944-06",
+   "title": "Quzhou taken again",
+   "text": "During Operation Ichi-Go it made a supporting attack in Zhejiang. Quzhou fell on 26 June and the division returned to Jinhua on 2 July. Over the operation it lost 170 killed and 555 wounded. Major General Yokoyama Takehiko of the 62nd Infantry Brigade had been killed on 11 June at Shizi Mountain [[en:Operation Ichi-Go]]."
+  },
+  {
+   "date": "1945-08",
+   "title": "Ordered north too late",
+   "text": "Assigned to reinforce Manchuria after the Soviet attack, the division had only just started when Japan surrendered."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:70th Division (Imperial Japanese Army)",
+  "ja:第70師団 (日本軍)",
+  "en:Operation Ichi-Go",
+  "ja:第6軍 (日本軍)",
+  "bk:ness-1",
+  "bk:senshi-055:98-99",
+  "bk:senshi-055:152-153",
+  "bk:senshi-055:156-157",
+  "bk:senshi-055:168-169",
+  "bk:senshi-055:214-215",
+  "bk:hsu-chang:381",
+  "bk:hsu-chang:383",
+  "bk:hsu-chang:389",
+  "bk:guo-zhengmian:p1094",
+  "bk:guo-zhengmian:p1095",
+  "bk:guo-zhengmian:p1096",
+  "bk:guo-zhengmian:p1124",
+  "bk:guo-zhengmian:p1269",
+  "bk:senshi-055:208-209"
+ ],
+ "uncertain": [
+  "The date of transfer to 6th Army is inferred from the setting of that army's order of battle in China (28 May 1945); 6th Army had moved to central China from January 1945.",
+  "EN and JA differ on the first location: JA infobox gives Ningbo, its text says the Shanghai area.",
+  "The loss figures of 170 killed and 555 wounded cover the whole Quzhou operation, not the day the city fell [[en:Operation Ichi-Go]].",
+  "The Jinhua stay of the earlier route is dropped: JA gives Ningbo-Jiaxing as the station and names Quzhou, Lishui and Wenzhou operations, not Jinhua [[ja:第70師団 (日本軍)]]. The Quzhou stay start (campaign start of 15 May) and the return date are approximate.",
+  "Ness names a '30th Army' (15th, 22nd, 70th and 116th Divisions) for the 1942 Zhejiang-Jiangxi operation [[bk:ness-1:49]]; the Japanese pages and this site put the 70th under 13th Army. The 70th's part in the operation is confirmed; the army name is probably Ness's slip.",
+  "Raising date: the earlier reading is 2 February 1942. Senshi says the division was formed provisionally by army order in April 1942 on the 20th Independent Mixed Brigade [[bk:senshi-055:98-99]]; the commanders all date from 1 April. The raising date is left unchanged.",
+  "Role in the Zhejiang-Jiangxi campaign: the earlier reading has the 70th taking Quxian, Guangfeng and Guangxin [[ja:第22師団 (日本軍)]]. Senshi, Hsu and Guo show it took Jinhua and then held the rear, with the 22nd Division and the 15th pushing on to Quzhou [[bk:senshi-055:152-153; bk:hsu-chang:383; bk:guo-zhengmian:p1096]]; the Jinhua reading is followed.",
+  "Dates of the Jinhua attack: Hsu dates the 70th's attack on Jinhua to 25 April and the move west of Xiaoshun to 24 April [[bk:hsu-chang:383]], inconsistent with its own 13 May assembly [[bk:hsu-chang:381]]; Senshi and Guo place both in late May [[bk:senshi-055:152-153; bk:guo-zhengmian:p1095]], which is followed.",
+  "The June 1944 diversion towards Quzhou rests on Guo alone [[bk:guo-zhengmian:p1269]]; the date of the return to its garrison is not given, so the map keeps it at Quzhou until the 1945 stay."
+ ]
+}

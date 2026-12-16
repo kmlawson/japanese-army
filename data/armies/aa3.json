@@ -1,0 +1,98 @@
+{
+ "id": "aa3",
+ "name": "3rd Area Army",
+ "ja": "第3方面軍",
+ "callsign": "強 Kyo",
+ "level": "area",
+ "theatre": "MAN",
+ "hq": "Qiqihar → Mukden",
+ "periods": [
+  {
+   "from": "1943-10-29",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1943-10-29",
+   "army": "kwantung"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Okabe Naozaburo",
+   "ja": "岡部直三郎",
+   "from": "1943-10-29"
+  },
+  {
+   "name": "Ushiroku Jun",
+   "ja": "後宮淳",
+   "from": "1944-08-25"
+  }
+ ],
+ "tag": "Covered western Manchuria and the approaches to Mukden",
+ "summary": "The 3rd Area Army was formed in October 1943, taking the place of the 2nd Area Army, which had been sent to New Guinea. It held the north and west of Manchuria with the 4th and 6th Armies and the Kwantung Defence Army. In 1945 it was given the south and west, with two newly organised armies in front of Mukden and Xinjing. When the Soviet attack came, Ushiroku did not follow the Kwantung Army's plan for a withdrawal to the mountains. He wanted a battle along the railway from Mukden, and the orders and counter-orders added to the confusion.",
+ "story": [
+  {
+   "date": "1943-10-29",
+   "title": "Formed",
+   "text": "The headquarters took over the north and west when the 2nd Area Army left for the south."
+  },
+  {
+   "date": "1944-02",
+   "title": "Divisions leave",
+   "text": "During 1944 the 14th Division went to Palau and the 28th to the Miyako islands. The 1st followed to the Philippines in the autumn, arriving in November [[bk:ness-1:58]]. The 6th Army headquarters left for China in January 1945."
+  },
+  {
+   "date": "1945-05-30",
+   "title": "Headquarters pulled back",
+   "text": "After IGHQ's order of battle of 30 May, Yamada drew the 3rd Area Army headquarters back from Qiqihar to the Mukden area and gave the northern and western fronts to the 4th Army. The 30th Army headquarters was set up to build positions in southern Manchuria, and on 5 June the Kwantung Defence Army was renamed the 44th Army and given western Manchuria [[bk:hayashi-kogun:172]]."
+  },
+  {
+   "date": "1945-08-10",
+   "title": "Ushiroku against the plan",
+   "text": "He ordered the 44th Army and other forces to gather along the Mukden railway for a counter-attack. The Kwantung Army objected, and the surrender came before any such battle was fought."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1943-12",
+   "title": "North and west",
+   "items": [
+    "4th Army: 1st, 57th Divisions",
+    "6th Army: 23rd, 119th Divisions",
+    "Kwantung Defence Army",
+    "Direct: 14th, 28th Divisions"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the Soviet invasion",
+   "items": [
+    "30th Army: 39th, 125th, 138th, 148th Divisions",
+    "44th Army: 63rd, 107th, 117th Divisions",
+    "Direct: 108th, 136th Divisions; 79th, 130th, 134th Independent Mixed Brigades; 1st Independent Tank Brigade"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第3方面軍 (日本軍)",
+  "ja:関東軍",
+  "en:Third Area Army",
+  "en:Soviet invasion of Manchuria",
+  "bk:ness-1:58",
+  "bk:hayashi-kogun:113",
+  "bk:hayashi-kogun:172",
+  "bk:hayashi-kogun:174",
+  "bk:hayashi-kogun:187",
+  "bk:hayashi-kogun:239"
+ ],
+ "uncertain": [
+  "The Qiqihar headquarters is from general knowledge, as are the destinations of some departing divisions.",
+  "The 28th Division appears in the 1943 lists of both the 1st and the 3rd Area Armies.",
+  "Kogun confirms the Qiqihar (Tsitsihar) headquarters in the 1943 order [[bk:hayashi-kogun:187]] and its move to Mukden in 1945 [[bk:hayashi-kogun:172]].",
+  "Kogun lists Iida Shojiro's 30th Army at Xinjing with the 39th, 125th, 138th and 148th Divisions, Hongo Yoshio's 44th Army at Liaoyuan with the 63rd, 107th and 117th, and the 108th and 136th directly under the area army, as in the August snapshot [[bk:hayashi-kogun:174]]. It also says the 28th Division went from Manchuria to northern Kyushu in July 1944 and was held in IGHQ reserve [[bk:hayashi-kogun:113]]; the story line sends it to the Miyako islands, which may have been a later move.",
+  "Ushiroku's command is dated August 1944 in Kogun's digest [[bk:hayashi-kogun:239]]. Kogun's chronology puts the IGHQ order creating the area army at Qiqihar in the autumn of 1943 [[bk:hayashi-kogun:187]]."
+ ]
+}

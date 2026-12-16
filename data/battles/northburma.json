@@ -1,0 +1,980 @@
+{
+ "id": "northburma",
+ "group": "burma",
+ "title": "North Burma and the Salween, 1944",
+ "ja": "フーコン作戦、ミイトキーナの戦い、拉孟・騰越の戦い",
+ "from": "1943-10-30",
+ "to": "1945-01-27",
+ "place": "Northern Burma and western Yunnan",
+ "events": [
+  "hukawng",
+  "salween"
+ ],
+ "lead": "In October 1943 Stilwell's American-trained Chinese divisions came down the Hukawng valley from India. The Japanese 18th Division held them back for months, then lost Mogaung and the Myitkyina airfield in May 1944. A mixed garrison held Myitkyina for about 80 days, and its commander, Mizukami, killed himself on 2 or 3 August. In the east, Chinese armies from Yunnan crossed the Salween on 11 May against the 56th Division. The Lameng garrison (Songshan to the Chinese) died on 7 September and the Tengchong garrison on 13 September. The Burma Road and the Ledo Road met on 27 January 1945.",
+ "why": [
+  "Burma Road traffic had stopped in 1942, and supplies reached Chongqing only over the Himalaya by air. The Americans wanted a land road from Ledo in Assam, through the Hukawng valley and Myitkyina, to join the old road at the Chinese border. Stilwell trained and equipped Chinese troops at Ramgarh in India, formed the New 1st Army, and pressed the plan on Chiang Kai-shek. Chiang agreed to send the Yunnan armies only after Roosevelt threatened to cut aid.",
+  "The Japanese held the corner of the road with two divisions. The 18th had been posted to the north since 1942 and fought in the Hukawng valley. The 56th held the east bank of the Salween from May 1942, with garrisons on the hilltops at Lameng and Tengchong. The 33rd Army was created in April 1944 to command both. Headquarters in Rangoon was busy with the Imphal offensive and told the 18th Division to hold on until Imphal was won.",
+  "Neither division had reserves. When Imphal failed, the Burma Area Army shifted its main effort to Yunnan and tried to keep the road closed in the Dan operation. The garrisons had been ordered to hold to the death, and they were not relieved."
+ ],
+ "facts": [
+  {
+   "label": "18th Division in Burma",
+   "value": "31,444 men sent to Burma and over 20,000 dead, in the Japanese division article",
+   "src": [
+    "ja:第18師団 (日本軍)"
+   ]
+  },
+  {
+   "label": "Myitkyina garrison at the start",
+   "value": "About 700 combat troops and about 1,430 rear and service men, plus 320 sick. Reinforced to about 2,000 fighting men; 1,200 left in late July",
+   "src": [
+    "ja:ミイトキーナの戦い"
+   ]
+  },
+  {
+   "label": "114th Infantry losses at Myitkyina",
+   "value": "2,979 killed or dead of illness, about 1,821 wounded and 107 captured (Japanese record, English article)",
+   "src": [
+    "en:Battle of Northern Burma and Western Yunnan",
+    "en:Siege of Myitkyina"
+   ]
+  },
+  {
+   "label": "Length of the siege",
+   "value": "From 17 May to 3 August, which the English article and this project count as 79 days; the Japanese article says 80",
+   "src": [
+    "en:Siege of Myitkyina",
+    "ja:ミイトキーナの戦い"
+   ]
+  },
+  {
+   "label": "Lameng garrison",
+   "value": "About 1,270 against about 41,000 Chinese, from 2 June to 7 September",
+   "src": [
+    "ja:ビルマの戦い",
+    "ja:拉孟・騰越の戦い"
+   ]
+  },
+  {
+   "label": "Tengchong garrison",
+   "value": "2,025 against 49,600 Chinese. Fighting from 27 June, last day 13 September",
+   "src": [
+    "ja:ビルマの戦い",
+    "ja:拉孟・騰越の戦い"
+   ]
+  },
+  {
+   "label": "Chinese Yunnan force losses",
+   "value": "About 63,000 killed or wounded of 212,500 (Japanese article). The English article's infobox says 31,443 killed and 35,948 wounded",
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "en:Battle of Northern Burma and Western Yunnan"
+   ]
+  },
+  {
+   "label": "Meeting of the roads",
+   "value": "27 January 1945, when the Yunnan and Indian forces joined on the Ledo-Burma road",
+   "src": [
+    "ja:ビルマの戦い"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "northburma",
+   "title": "North Burma and the Salween front",
+   "labels": [
+    {
+     "n": "Ledo",
+     "at": [
+      95.75,
+      27.3
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Hukawng valley",
+     "at": [
+      96.5,
+      26.55
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Shingbwiyang",
+     "at": [
+      96.2,
+      26.65
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Maingkwan",
+     "at": [
+      96.7,
+      26.3
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Kamaing",
+     "at": [
+      96.62,
+      25.5
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Mogaung",
+     "at": [
+      96.93,
+      25.3
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Myitkyina and airfield",
+     "at": [
+      97.4,
+      25.38
+     ],
+     "k": "air",
+     "side": "r"
+    },
+    {
+     "n": "Irrawaddy",
+     "at": [
+      97.55,
+      25.1
+     ],
+     "k": "sea",
+     "side": "r"
+    },
+    {
+     "n": "Mohnyin",
+     "at": [
+      96.37,
+      24.77
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Bhamo",
+     "at": [
+      97.23,
+      24.27
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Tengchong",
+     "at": [
+      98.49,
+      25.02
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Baoshan",
+     "at": [
+      99.17,
+      25.12
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Lameng (Songshan)",
+     "at": [
+      98.7,
+      24.5
+     ],
+     "k": "hill",
+     "side": "r"
+    },
+    {
+     "n": "Longling",
+     "at": [
+      98.95,
+      24.6
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Salween",
+     "at": [
+      98.7,
+      24.9
+     ],
+     "k": "sea",
+     "side": "l"
+    },
+    {
+     "n": "Wanting",
+     "at": [
+      98.07,
+      24.1
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Namhkam",
+     "at": [
+      97.7,
+      23.9
+     ],
+     "k": "town",
+     "side": "b"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      1,
+      2
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       95.75,
+       27.3
+      ],
+      [
+       96.2,
+       26.65
+      ],
+      [
+       96.7,
+       26.3
+      ],
+      [
+       96.62,
+       25.5
+      ]
+     ],
+     "label": "New 1st Army down the Hukawng valley"
+    },
+    {
+     "p": [
+      1,
+      2
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       96.3,
+       26.7
+      ],
+      [
+       96.55,
+       26.5
+      ],
+      [
+       96.7,
+       26.3
+      ]
+     ],
+     "label": "18th Division delays"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       96.62,
+       25.5
+      ],
+      [
+       96.93,
+       25.3
+      ],
+      [
+       96.37,
+       24.77
+      ]
+     ],
+     "label": "18th Division breaks out, late June"
+    },
+    {
+     "p": [
+      3,
+      4
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       97.0,
+       26.5
+      ],
+      [
+       97.2,
+       25.9
+      ],
+      [
+       97.4,
+       25.38
+      ]
+     ],
+     "label": "Galahad force to the airfield, 17 May"
+    },
+    {
+     "p": [
+      4,
+      5,
+      6
+     ],
+     "side": "jp",
+     "kind": "line",
+     "pts": [
+      [
+       97.37,
+       25.45
+      ],
+      [
+       97.43,
+       25.42
+      ],
+      [
+       97.44,
+       25.34
+      ],
+      [
+       97.38,
+       25.3
+      ]
+     ],
+     "label": "114th Infantry in Myitkyina"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       97.0,
+       24.7
+      ],
+      [
+       97.4,
+       25.3
+      ]
+     ],
+     "label": "Mizukami detachment from Yunnan"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       97.42,
+       25.35
+      ],
+      [
+       97.5,
+       25.2
+      ]
+     ],
+     "label": "Crossing the Irrawaddy, 2 to 3 Aug"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       99.05,
+       24.9
+      ],
+      [
+       98.7,
+       24.9
+      ]
+     ],
+     "label": "Y-Force across the Salween, 11 May"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       99.0,
+       24.3
+      ],
+      [
+       98.7,
+       24.5
+      ]
+     ],
+     "label": "Chinese around Lameng"
+    },
+    {
+     "p": [
+      9
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       98.9,
+       25.2
+      ],
+      [
+       98.49,
+       25.02
+      ]
+     ],
+     "label": "Chinese around Tengchong"
+    },
+    {
+     "p": [
+      10
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       98.07,
+       24.1
+      ],
+      [
+       97.7,
+       23.9
+      ]
+     ],
+     "label": "Yunnan force into Burma, Nov"
+    },
+    {
+     "p": [
+      10
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       96.6,
+       25.5
+      ],
+      [
+       97.23,
+       24.27
+      ]
+     ],
+     "label": "Indian force to Bhamo, 15 Dec"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1942-05-05",
+   "to": "1943-10-29",
+   "title": "Two quiet years on the frontier",
+   "text": "After the 1942 campaign the 18th Division garrisoned north Burma and the 56th Division held the Salween line. At Lameng, on a ridge above the Huitong bridge, the 113th Infantry built strong works and stored about 100 days of ammunition and food. The Japanese article notes that civilian traders even opened shops. The 148th Infantry held Tengchong. Stilwell's side was moving. The Ledo Road reached the Burma border in February 1943 and the New 1st Army was trained at Ramgarh. The Japanese high command had decided to attack India instead. Tanaka Shinichi took over the 18th Division in March 1943.",
+   "units": [
+    "d18",
+    "d56"
+   ],
+   "at": [
+    98.7,
+    24.5
+   ],
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "ja:ミイトキーナの戦い",
+    "ja:第18師団 (日本軍)"
+   ]
+  },
+  {
+   "from": "1943-10-30",
+   "to": "1944-01-31",
+   "title": "The Hukawng valley opens",
+   "text": "In late October 1943 the Chinese New 38th Division came out of India and met the 18th Division at Yupang Ga and Ningbyen. The Japanese article gives 24 December for the Chinese win at Yupang Ga. It says the Chinese were delighted at a first victory over the Japanese elite. The 18th had been told to hold the valley until Imphal was won, and it delayed instead of making a stand. The valley is about 200 km north to south and 30 to 70 km wide, all jungle. Supplies failed. The Japanese division article says over 3,000 died of disease and hunger in the valley. Hayashi says the newly raised Chinese First Army, of two or three divisions, pushed the 18th Division back toward Kamaing from about the middle of January 1944. The Chinese atlas says the Chinese Army in India cleared the Hukawng valley by March 1944 and took the Jambu Bum pass, which opened the way into the Mogaung valley.",
+   "units": [
+    "d18"
+   ],
+   "at": [
+    96.5,
+    26.55
+   ],
+   "src": [
+    "ja:ビルマの戦い",
+    "ja:第18師団 (日本軍)",
+    "en:Battle of Northern Burma and Western Yunnan",
+    "bk:hayashi-kogun:95",
+    "bk:zh-atlas:231"
+   ]
+  },
+  {
+   "from": "1944-02-01",
+   "to": "1944-04-27",
+   "title": "A slow advance and a new army",
+   "text": "The Chinese advance was slow. Stilwell was angry with Sun Liren's cautious pace, and again and again the Allies failed to trap the Japanese. In March the British Chindits landed by air between Mandalay and Myitkyina and set up a position at Mawlu, and the Japanese had to turn troops against them. On 15 March Stilwell ordered the Chinese 22nd Division against the Japanese-held bridges. Imphal had begun. On 7 April the 33rd Army was created, under Honda Masaki, and on 11 April it was put under the Burma Area Army. It had the 18th and 56th Divisions and Tsuji Masanobu as operations officer. Hayashi says a glider-borne force of about 5,000 men landed along the railway between Mogaung and Katha on 5 and 6 March. The Companion says the Second Chindit operation put five brigades by air into three landing sites by the evening of 11 March, with Wingate killed in an air crash during the second phase from 24 March and Lentaigne succeeding him. The atlas says two more Chinese divisions were flown from China to India in early April, raising the Chinese force in north Burma to five divisions.",
+   "units": [
+    "d18",
+    "d56"
+   ],
+   "at": [
+    96.62,
+    25.5
+   ],
+   "src": [
+    "ja:ビルマの戦い",
+    "ja:ミイトキーナの戦い",
+    "ja:第33軍 (日本軍)",
+    "en:Siege of Myitkyina",
+    "bk:hayashi-kogun:95",
+    "bk:pacific-companion:110",
+    "bk:zh-atlas:231"
+   ]
+  },
+  {
+   "from": "1944-04-28",
+   "to": "1944-05-16",
+   "title": "Galahad over the mountains",
+   "text": "Stilwell wanted Myitkyina before the rains. He sent three battalions of the American 5307th Composite Unit (Galahad) and two Chinese regiments over the Kumon mountains, with Kachin guerrillas. They started between 28 and 30 April. The Japanese 2nd Battalion met them at Ritpong on 5 May. The mountain route took half their pack animals. Brigadier Merrill had a heart attack, and Colonel Hunter took the force on. The Japanese did not know where they were. The 114th Infantry, under Colonel Maruyama Fusayasu, had scattered its companies. Only about 700 combat troops were left in the town, and a hundred airfield troops guarded the strip.",
+   "units": [
+    "x-114inf"
+   ],
+   "at": [
+    97.2,
+    25.9
+   ],
+   "src": [
+    "ja:ミイトキーナの戦い",
+    "en:Siege of Myitkyina"
+   ]
+  },
+  {
+   "from": "1944-05-17",
+   "to": "1944-06-12",
+   "title": "The airfield and the first attacks",
+   "text": "At 10 a.m. on 17 May the Chinese 150th Regiment and the Americans rushed the airfield and took it with few losses. Gliders and transports brought in about 600 more men by evening. The Chinese commander, believing only about 300 Japanese were in town, sent two battalions on at once. They went to the wrong district and were beaten by the defenders, who then drove off attacks by American and Chinese troops on 20, 21 and 25 May. Maruyama was reinforced by a battalion that had been fighting the Chindits near Mawlu and by a 56th Division battalion, and had about 2,000 men. The Allied commander, McCammon, was relieved and replaced by Boatner. Hayashi says British and American troops landed in gliders at Myitkyina on 17 May and that the 49th Division, newly arrived under Lt. Gen. Takehara Saburo, was ordered to push forward to help the 18th Division and the garrison but was whittled away on the way, its strength cut in half.",
+   "units": [
+    "x-114inf",
+    "d56"
+   ],
+   "at": [
+    97.4,
+    25.38
+   ],
+   "src": [
+    "ja:ミイトキーナの戦い",
+    "en:Siege of Myitkyina",
+    "bk:hayashi-kogun:98"
+   ]
+  },
+  {
+   "from": "1944-05-18",
+   "to": "1944-07-11",
+   "title": "Mizukami takes command, and does not leave",
+   "text": "On 18 May the 33rd Army told the 56th Division to send its main force to Myitkyina. Mizukami Genzo, who commanded the 56th Infantry Group, left Yunnan with a few troops. The division's chief of staff had sent one platoon and an artillery company, instead of two battalions, and Honda let it pass. Mizukami said he did not expect to be seen again. The 53rd Division moved by way of Mogaung to relieve the town in June and was turned back by the army 20 km short. The Allied attack of 13 June was beaten, and Boatner was replaced by Wessels. The Chindits took Mogaung in late June, and the 18th Division broke out of Kamaing. The Companion says Chindit brigades attacked toward Mogaung on 4 June, while the remnants of the other brigades moved toward Myitkyina; Calvert wrote of Mogaung that his men had been \"flogged until they could hardly stand.\"",
+   "units": [
+    "x-114inf",
+    "d56",
+    "d53",
+    "d18"
+   ],
+   "at": [
+    97.2,
+    25.1
+   ],
+   "src": [
+    "ja:ミイトキーナの戦い",
+    "en:Siege of Myitkyina",
+    "ja:第18師団 (日本軍)",
+    "bk:pacific-companion:111-112"
+   ]
+  },
+  {
+   "from": "1944-07-12",
+   "to": "1944-08-07",
+   "title": "The order to hold to the death and the breakout",
+   "text": "The 33rd Army asked how long the garrison could last. It got two answers: two months, and not long. The army then wired that Major General Mizukami was to defend Myitkyina to the death. By one staff officer's account, Tsuji drafted it and stopped a colleague from changing 'Mizukami' to 'the Mizukami force'. The 56th Division's commander was furious. By late July only 1,200 men were left. Maruyama, who had not seen the order, persuaded Mizukami to cross the Irrawaddy and go to the Mayan hills. They began on the night of 2 and 3 August. Mizukami, after ordering a breakout, killed himself. Raft and boat crossings failed in many cases. The town was taken by 7 August.",
+   "units": [
+    "x-114inf",
+    "d56"
+   ],
+   "at": [
+    97.4,
+    25.38
+   ],
+   "src": [
+    "ja:ミイトキーナの戦い",
+    "en:Siege of Myitkyina"
+   ]
+  },
+  {
+   "from": "1944-05-11",
+   "to": "1944-06-01",
+   "title": "The Chinese cross the Salween",
+   "text": "On the night of 11 May about 16 divisions of the Chinese Yunnan Expeditionary Force, under Wei Lihuang, crossed the Salween. The 56th Division was spread among Lameng, Tengchong, Pingka and Longling, and made sorties. The 113th Infantry, under Colonel Matsui Hideji, took two battalions north of Lameng to the river. When the Chinese enclosed Lameng on 2 June, Matsui was away, and he did not return. By 5 June his regiment was assembling at Tengchong. Drea says Y-Force had sixteen divisions and that the Chinese 11th Army Group joined on 1 June. Hayashi gives about 16 Chinese divisions crossing the Upper Salween at Lameng, Tengchong and Longling from mid-May. The Chinese atlas says the 20th Group Army was the attacking force, going for the Gaoligong mountains and Tengchong, while the 11th Group Army held the east bank and sent strengthened regiments across, with the US 14th Air Force in support.",
+   "units": [
+    "d56"
+   ],
+   "at": [
+    98.7,
+    24.9
+   ],
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "ja:ビルマの戦い",
+    "bk:drea-imperial:244",
+    "bk:hayashi-kogun:98",
+    "bk:zh-atlas:233"
+   ]
+  },
+  {
+   "from": "1944-06-02",
+   "to": "1944-09-07",
+   "title": "Lameng (Songshan)",
+   "text": "Major Kanemitsu Keijiro, a field artillery battalion commander, took command of the 1,280 men at Lameng. About 1,000 were fit to fight. The Japanese article gives 41,000 Chinese in one place and 48,000 in another, from a force that included the Honor 1st Division, Chiang's best. They fought for about 100 days on the hilltop above the Salween gorge. Kanemitsu's men beat off one attack after another. The Japanese relief by the 56th and the 2nd Division reached Longling in early September but not Lameng. The last fight was on 7 September. The wounded and one party sent out by Captain Manabe reached army headquarters.",
+   "units": [
+    "d56"
+   ],
+   "at": [
+    98.7,
+    24.5
+   ],
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "ja:ビルマの戦い"
+   ]
+  },
+  {
+   "from": "1944-06-27",
+   "to": "1944-09-13",
+   "title": "Tengchong",
+   "text": "Tengchong is a walled town of about 40,000 people, about 60 km north-east of Lameng, with hills around it that needed three regiments to hold. Colonel Kurashige Yasumi of the 148th Infantry had 2,025 men after the division took one battalion away. Four Chinese divisions faced them, 49,600 men in all, and the Chinese 116th Division cut the road south. From 27 July the garrison held the walled town. Kurashige was killed on 13 August and Captain Ota took over. The walls were broken in late August and the fight went into the streets. The last men died on 13 September.",
+   "units": [
+    "d56"
+   ],
+   "at": [
+    98.49,
+    25.02
+   ],
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "ja:ビルマの戦い"
+   ]
+  },
+  {
+   "from": "1944-09-14",
+   "to": "1945-01-27",
+   "title": "The Dan operation and the end of the blockade",
+   "text": "The 33rd Army's counteroffensive, the Dan operation, was planned in July and began in September, too late for Lameng and Tengchong. It relieved Longling and Pingka. The 2nd Division was sent up to help and then ordered to Saigon as the Pacific war went worse. The Chinese took Longling in early November, and the force from India took Bhamo on 15 December. The 33rd Army faced odds of about 15 to 1. On 27 January 1945 the two Chinese forces met on the road. The 18th and 56th Divisions fell back down the Burma Road, and the Chinese took Lashio in March. The atlas says the Chinese retook Songshan, Tengchong and Pingka in September and Longling in early November, took Mangshi and Zhefang, then Wanding in January 1945, and met the Chinese Army in India at Mangyou on 27 January. It says the Yunnan force killed over 10,000 Japanese at Tengchong and Longling, that the Army in India took Bhamo, Namkham and Mangyou, and that it joined the British at Kyaukme on 30 March 1945.",
+   "units": [
+    "d56",
+    "d18",
+    "d2"
+   ],
+   "at": [
+    97.23,
+    24.27
+   ],
+   "src": [
+    "ja:ビルマの戦い",
+    "bk:drea-imperial:245",
+    "ja:拉孟・騰越の戦い",
+    "bk:zh-atlas:232",
+    "bk:zh-atlas:233"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": "d18",
+   "name": "18th Division (Chrysanthemum)",
+   "role": "Delayed Stilwell down the Hukawng valley, then broke out of Kamaing and Mogaung",
+   "strength": "31,444 sent to Burma in all",
+   "commander": "Lt. Gen. Tanaka Shinichi to September 1944",
+   "fate": "Reformed on the Bhamo front; later at Meiktila",
+   "src": [
+    "ja:第18師団 (日本軍)",
+    "ja:ビルマの戦い"
+   ]
+  },
+  {
+   "unit": "x-114inf",
+   "name": "114th Infantry (Myitkyina garrison)",
+   "role": "Held Myitkyina with airfield troops and 56th Division detachments",
+   "strength": "About 700 combat men at first; about 2,000 with reinforcements",
+   "commander": "Col. Maruyama Fusayasu; Maj. Gen. Mizukami Genzo in nominal command",
+   "fate": "Broke out on 2 and 3 August; the town fell by 7 August",
+   "src": [
+    "ja:ミイトキーナの戦い",
+    "en:Siege of Myitkyina"
+   ]
+  },
+  {
+   "unit": "d56",
+   "name": "56th Division (Dragon)",
+   "role": "Held the Salween front; garrisons at Lameng, Tengchong and Longling; the Chinese atlas says the 33rd Army reinforced it with parts of the 2nd and 49th Divisions",
+   "strength": "113th, 146th and 148th Infantry",
+   "commander": "Lt. Gen. Matsuyama Yuzo",
+   "fate": "Lost two garrisons; fell back to the Thai border",
+   "src": [
+    "ja:ビルマの戦い",
+    "ja:拉孟・騰越の戦い",
+    "ja:第56師団 (日本軍)",
+    "bk:zh-atlas:233"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "113th Infantry (Lameng garrison)",
+   "role": "Held the ridge above the Huitong bridge",
+   "strength": "About 2,800 at full strength; 1,270 to 1,300 at Lameng",
+   "commander": "Col. Matsui Hideji (away); Maj. Kanemitsu Keijiro in the fight",
+   "fate": "Destroyed on 7 September",
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "ja:ビルマの戦い"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "148th Infantry (Tengchong garrison)",
+   "role": "Held the walled town of Tengchong",
+   "strength": "2,025",
+   "commander": "Col. Kurashige Yasumi",
+   "fate": "Destroyed on 13 September",
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "ja:ビルマの戦い"
+   ]
+  },
+  {
+   "unit": "d53",
+   "name": "53rd Division",
+   "role": "Sent to relieve Myitkyina in June; turned back to the Hukawng front by army order",
+   "strength": "Main body",
+   "commander": "Not given",
+   "fate": "Went on to the Mogaung and Meiktila fights",
+   "src": [
+    "ja:ミイトキーナの戦い"
+   ]
+  },
+  {
+   "unit": "d2",
+   "name": "2nd Division",
+   "role": "Sent to the Yunnan front for the Dan operation; relieved Longling in early September",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Went to Saigon from October 1944; its 4th Infantry stayed",
+   "src": [
+    "ja:ビルマの戦い"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "33rd Army",
+   "role": "Army headquarters for north Burma and Yunnan from April 1944; Hayashi says it was set up under Honda from the 18th and 56th Divisions to handle the Hukawng valley and Yunnan, so that the 15th Army could concentrate on Imphal",
+   "strength": "18th and 56th Divisions",
+   "commander": "Lt. Gen. Honda Masaki",
+   "fate": "Later took over the Meiktila battle",
+   "src": [
+    "ja:第33軍 (日本軍)",
+    "ja:ミイトキーナの戦い",
+    "bk:hayashi-kogun:96"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "Northern Combat Area Command",
+   "role": "New 1st Army (38th and 22nd Divisions) and Galahad (5307th Composite Unit) under Stilwell",
+   "strength": "Three Galahad battalions and two Chinese regiments in the first strike",
+   "commander": "Lt. Gen. Stilwell",
+   "fate": "Took Myitkyina on 3 to 7 August; Galahad lost about 80 percent as casualties",
+   "src": [
+    "ja:ミイトキーナの戦い",
+    "en:Siege of Myitkyina"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "Chinese Expeditionary Force (Y-Force)",
+   "role": "Crossed the Salween on 11 May; 16 divisions, five around Lameng",
+   "strength": "About 200,000 in the Japanese article",
+   "commander": "Gen. Wei Lihuang",
+   "fate": "Took Lameng, Tengchong and Longling; met the Ledo force in January 1945",
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "ja:ビルマの戦い"
+   ]
+  },
+  {
+   "unit": "d49",
+   "name": "49th Division",
+   "role": "Ordered forward to help the 18th Division and the Myitkyina garrison; parts joined the Yunnan front",
+   "strength": "Not given",
+   "commander": "Lt. Gen. Takehara Saburo",
+   "fate": "Whittled away piecemeal on the move; its combat strength was halved",
+   "src": [
+    "bk:hayashi-kogun:98",
+    "bk:zh-atlas:233"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "Hunger and the death order",
+   "text": [
+    "The 18th Division's loss in the Hukawng valley came from hunger and malaria as much as from fire. The Japanese division article counts over 3,000 deaths from disease and malnutrition after the division was surrounded and cut off from supply. The English article quotes Ushiyama for about 20,000 combat deaths in the whole north Burma front through the opening of the road.",
+    "At Myitkyina the army message said Mizukami was to hold the town to the death, naming him alone. The Japanese article says the message was written so that men who escaped could not be charged with disobedience. Mizukami obeyed the army's real purpose by ordering the breakout and then killed himself. Maruyama had been told only to hold the area, and he took the survivors east and south. Many drowned crossing the river on rafts made from oil drums."
+   ],
+   "src": [
+    "ja:第18師団 (日本軍)",
+    "en:Battle of Northern Burma and Western Yunnan",
+    "ja:ミイトキーナの戦い"
+   ]
+  },
+  {
+   "title": "Garrisons that were not relieved",
+   "text": [
+    "The Japanese article calls these the only garrisons on a continent that fought to the last man, as on the islands. It adds that the Chinese lost several times as many men. Chiang scolded his army on 9 September with a reverse citation for failing to move faster.",
+    "The 33rd Army, under Honda, was criticized afterward. The Japanese army article says the fault lay with the army staff in Tokyo, who gave the field army an impossible task. The Dan operation was planned in July but did not start until September, after the garrisons were already isolated."
+   ],
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "ja:第33軍 (日本軍)",
+    "ja:ビルマの戦い"
+   ]
+  },
+  {
+   "title": "Gas and prisoners",
+   "text": [
+    "At Myitkyina the Japanese left 187 prisoners, the wounded and sick and comfort women, as the Japanese article says. The English article counts 182 captured.",
+    "The English article also reports that in April 1946 a U.S. prosecutor, Thomas Morrow, collected evidence of Japanese gas use against Chinese soldiers and civilians in Burma and China."
+   ],
+   "src": [
+    "ja:ミイトキーナの戦い",
+    "en:Siege of Myitkyina",
+    "en:Battle of Northern Burma and Western Yunnan"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Mizukami Genzo",
+   "ja": "水上源蔵",
+   "who": "Major general, commander of the 56th Infantry Group. Went to Myitkyina in May 1944 and killed himself on 2 or 3 August after ordering a breakout",
+   "src": [
+    "ja:ミイトキーナの戦い",
+    "en:Siege of Myitkyina"
+   ]
+  },
+  {
+   "name": "Maruyama Fusayasu",
+   "ja": "丸山房安",
+   "who": "Colonel of the 114th Infantry. Ran the defence of Myitkyina and brought the survivors out",
+   "src": [
+    "ja:ミイトキーナの戦い"
+   ]
+  },
+  {
+   "name": "Tanaka Shinichi",
+   "ja": "田中新一",
+   "who": "Lieutenant general commanding the 18th Division from March 1943 to September 1944; later chief of staff of the Burma Area Army",
+   "src": [
+    "ja:第18師団 (日本軍)",
+    "en:Battle of Meiktila and Mandalay"
+   ]
+  },
+  {
+   "name": "Honda Masaki",
+   "ja": "本多政材",
+   "who": "Lieutenant general commanding the 33rd Army from its creation in April 1944",
+   "src": [
+    "ja:第33軍 (日本軍)",
+    "ja:ミイトキーナの戦い"
+   ]
+  },
+  {
+   "name": "Kanemitsu Keijiro",
+   "ja": "金光恵次郎",
+   "who": "Major, artillery battalion commander. Led the Lameng garrison from 2 June to its end on 7 September",
+   "src": [
+    "ja:拉孟・騰越の戦い"
+   ]
+  },
+  {
+   "name": "Kurashige Yasumi",
+   "ja": "蔵重康美",
+   "who": "Colonel of the 148th Infantry. Held Tengchong; killed on 13 August",
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "ja:ビルマの戦い"
+   ]
+  },
+  {
+   "name": "Tsuji Masanobu",
+   "ja": "辻政信",
+   "who": "Staff officer of the 33rd Army, named in a later account as the author of the death order for Mizukami",
+   "src": [
+    "ja:ミイトキーナの戦い",
+    "ja:第33軍 (日本軍)"
+   ]
+  }
+ ],
+ "differ": [
+  "Date Mizukami died: the English article says 3 August; the Japanese Burma article says 2 August; the Myitkyina article puts the crossing on the night of 2 and 3 August and his death at its start.",
+  "Length of the Myitkyina siege: this project and the English article count 79 days (17 May to 3 August); the Japanese article says 80 days.",
+  "Myitkyina deaths: the Japanese article says 2,100 died; the English article gives 2,979 killed or dead of illness for the 114th Infantry alone, from a Japanese record.",
+  "Prisoners at Myitkyina: 187 in the Japanese article, 182 in the English article.",
+  "Lameng garrison: 1,270 (Japanese Burma article), 1,280 (Lameng article) or about 1,300; Chinese besiegers 41,000 or 48,000 in the same Japanese articles.",
+  "Tengchong garrison: 2,025 in the article text; the article's infobox gives 2,800 for the garrison and 9,168 Chinese dead and 10,200 wounded.",
+  "End of Lameng and Tengchong: the Japanese Burma article says 7 September and 13 September; the Lameng article's lead gives the whole battle as ending on 14 September.",
+  "Chinese losses in Yunnan: 63,000 killed and wounded of 212,500 in the Japanese article; 31,443 killed and 35,948 wounded in the English article's infobox.",
+  "Japanese deaths in north Burma: the English article quotes Ushiyama for about 20,000 combat deaths; the 18th Division article says over 20,000 of its 31,444 died.",
+  "Who took over the 18th Division and when: the Japanese division article lists Tanaka Shinichi from 18 March 1943; the English article says Mutaguchi was promoted and replaced by Tanaka late in 1943.",
+  "The Chinese army in India: Hayashi says a newly raised Chinese First Army of two or three divisions faced the 18th Division from about mid-January 1944. The Chinese atlas says five Chinese divisions were committed in north Burma after two more were flown from China in April. This page names the New 38th and 22nd Divisions.",
+  "Chinese strength in Yunnan: Hayashi says about 16 divisions crossed the Salween, and the atlas names two group armies, the 20th as the assault force and the 11th as the holding force. An earlier passage in Hayashi says Chinese forces of no fewer than ten divisions had crossed the Upper Salween before the Japanese offensive into India began.",
+  "Japanese losses in Yunnan: the atlas says the Chinese killed more than 10,000 Japanese in the Tengchong and Longling fighting. The English article's infobox figures and the Japanese garrison counts above are lower for the garrisons alone.",
+  "Who landed at Myitkyina: Hayashi says British and American troops landed by glider on 17 May and the fight lasted two and a half months to 3 August. This page and the English article describe the airfield rush by Chinese regiments with American troops."
+ ],
+ "sources": [
+  "ja:ビルマの戦い",
+  "ja:ミイトキーナの戦い",
+  "ja:拉孟・騰越の戦い",
+  "ja:第18師団 (日本軍)",
+  "ja:第56師団 (日本軍)",
+  "ja:第33軍 (日本軍)",
+  "en:Battle of Northern Burma and Western Yunnan",
+  "en:Siege of Myitkyina",
+  "en:Battle of Meiktila and Mandalay",
+  "bk:drea-imperial:244",
+  "bk:drea-imperial:245",
+  "bk:hayashi-kogun",
+  "bk:zh-atlas",
+  "bk:pacific-companion"
+ ]
+}

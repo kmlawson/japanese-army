@@ -1,0 +1,129 @@
+{
+ "id": "d28",
+ "name": "28th Division",
+ "ja": "第28師団",
+ "callsign": "豊 Toyo (Abundance)",
+ "kind": "division",
+ "cohort": "new39",
+ "home": "Changchun, Manchuria",
+ "raised": "1940-07-10",
+ "ended": "1945-09",
+ "fate": "surrendered",
+ "fateNote": "Surrendered on Miyako-jima; its commander signed for 32nd Army.",
+ "tag": "Held the Miyako islands; signed for a dead army",
+ "stays": [
+  {
+   "from": "1940-07-10",
+   "th": "MAN",
+   "army": "kwantung",
+   "place": "Changchun, Harbin and Qiqihar",
+   "note": "Mobile reserve of the Kwantung Army."
+  },
+  {
+   "from": "1942-07",
+   "th": "MAN",
+   "army": "aa1",
+   "place": "Manchuria",
+   "note": "Listed as a directly controlled reserve of First Area Army."
+  },
+  {
+   "from": "1943-10",
+   "th": "MAN",
+   "army": "aa3",
+   "place": "Qiqihar area",
+   "note": "Placed under the new Third Area Army."
+  },
+  {
+   "from": "1944-06-26",
+   "th": "FOR",
+   "army": "a32",
+   "place": "Miyako-jima",
+   "note": "Commander also headed the Sakishima Group. Bombed and shelled but never invaded. Hayashi lists the 28th among the measures IGHQ took on 6 July 1944 for the homeland, saying it was moved from Manchuria to northern Kyushu and held in IGHQ reserve [[bk:hayashi-kogun:114]]; no other source here puts it in Kyushu."
+  },
+  {
+   "from": "1945-05",
+   "th": "FOR",
+   "army": "aa10",
+   "place": "Miyako-jima",
+   "note": "Placed directly under the 10th Area Army. Never invaded; combat duty ended on 25 August, the surrender was signed on 7 September and disarmament finished on 6 October."
+  }
+ ],
+ "regiments": [
+  "3rd Infantry (Tokyo)",
+  "30th Infantry (Takada)",
+  "36th Infantry (Sabae)"
+ ],
+ "regimentNote": "36th Infantry was sent toward Saipan in June 1944 but returned when the island fell.",
+ "commanders": [
+  {
+   "name": "Ishiguro Teizō",
+   "ja": "石黒貞蔵",
+   "from": "1940-08-01"
+  },
+  {
+   "name": "Kushibuchi Sen'ichi",
+   "ja": "櫛淵鍹一",
+   "from": "1943-03-01"
+  },
+  {
+   "name": "Nōmi Toshirō",
+   "ja": "納見敏郎",
+   "from": "1945-01-12"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "Formed at Changchun from long-established regiments, the 28th trained as the Kwantung Army's reserve for an attack on Soviet frontier defences. In mid-1944 it moved to the Sakishima islands at the southern end of the Ryukyus. The Americans bypassed it for Okinawa, and its commander was left to sign the surrender for 32nd Army.",
+ "story": [
+  {
+   "date": "1940-07-10",
+   "title": "Formed at Changchun",
+   "text": "The division came directly under the Kwantung Army and covered the capital, Harbin and Qiqihar."
+  },
+  {
+   "date": "1941-08",
+   "title": "Mobilised against the Soviets",
+   "text": "In the special manoeuvres it was brought near war strength and practised crossing marshes and assaulting pillboxes."
+  },
+  {
+   "date": "1944-06",
+   "title": "Saipan relief cancelled",
+   "text": "The 36th Infantry set out to help retake Saipan and was recalled after the garrison was lost."
+  },
+  {
+   "date": "1944-06-26",
+   "title": "Assigned to 32nd Army",
+   "text": "The main body moved to Miyako-jima and took command of the whole Sakishima group."
+  },
+  {
+   "date": "1945-09-07",
+   "title": "Signs for 32nd Army",
+   "text": "With 32nd Army's leaders dead on Okinawa, Lieutenant General Nōmi signed the surrender. He killed himself on 13 December, once repatriation was assured."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:28th Division (Imperial Japanese Army)",
+  "ja:第28師団 (日本軍)",
+  "ja:第1方面軍 (日本軍)",
+  "ja:第3方面軍 (日本軍)",
+  "ja:第32軍 (日本軍)",
+  "https://www.jacar.go.jp/glossary/term/0100-0040-0050-0010-0010-0020.html",
+  "bk:hayashi-kogun:114",
+  "bk:dunnigan-encyc:330"
+ ],
+ "uncertain": [
+  "First Area Army control is taken from that army's order of battle headed '1943'; July 1942, when 20th Army joined the area army, is used as a start. Third Area Army dates from October 1943.",
+  "26 June 1944 is the transfer date; the landing date on Miyako is not given.",
+  "EN gives 13 December 1945 as disbandment, while JA gives that day as Nōmi's suicide.",
+  "The division's main body was on Miyako-jima; Ishigaki was held by the 45th Independent Mixed Brigade under its command [[ja:沖縄戦]].",
+  "Hayashi (6 July 1944 measures): 'transferred the 28th Division from Manchuria to northern Kyushu, and held it in IGHQ Reserve' [[bk:hayashi-kogun:114]] (the page header is damaged in the scan; 114 is taken from the neighbouring pages). JA and EN have the division sent to Miyako-jima under 32nd Army from 26 June 1944 and never in Kyushu [[ja:第28師団 (日本軍); en:28th Division (Imperial Japanese Army)]]. This page follows JA; Hayashi's line may reflect an intermediate order or an error.",
+  "Dunnigan says the 28th was in Manchuria for the whole war except the 36th Infantry, which was 'detached to the Ryukyus, where it was destroyed in the spring of 1945' [[bk:dunnigan-encyc:330]]. JA and EN have the whole division on Miyako-jima from mid-1944, and the 36th Infantry returning from the Saipan relief that was cancelled [[ja:第28師団 (日本軍)]]; Miyako was never invaded. Dunnigan is not followed."
+ ],
+ "weak": [
+  [
+   "1945-04",
+   "",
+   "Cut off on Miyako. Hunger, malnutrition and malaria: some 2,400–2,600 army dead, over 90 percent from disease, among about 24,600 army troops on the island with the attached brigades (JACAR; Senaha, 先島群島作戦)"
+  ]
+ ]
+}

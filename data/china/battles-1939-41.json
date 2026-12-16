@@ -1,0 +1,3667 @@
+{
+ "group": "1939-41",
+ "units": [
+  {
+   "id": "c-ag1",
+   "name": "1st Army Group",
+   "zh": "第一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1939-04-21",
+     "to": "1939-05-09",
+     "place": "North of Nanchang",
+     "ll": [
+      115.9,
+      29.0
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d101",
+      "d106"
+     ],
+     "ev": "nanchang",
+     "note": "Listed among the four army groups in the order of strength; the page says the 1st Army Group attacked Nanchang from the north from 21 April. The page's wording is garbled ('in the 60th Army Division'), so the exact sector is approximate.",
+     "src": [
+      "en:Battle of Nanchang"
+     ]
+    },
+    {
+     "from": "1940-05-10",
+     "to": "1940-06-30",
+     "place": "Around Nanchang, Anyi and Fengxin, northern Jiangxi",
+     "ll": [
+      115.7,
+      28.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d34",
+      "d33"
+     ],
+     "ev": "yichang",
+     "note": "1st, 19th and 32nd Group Armies (eleven divisions) besieged the Japanese 34th Division at Nanchang and the 33rd at Anyi, Fengxin and Jing'an.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Nanchang"
+   ]
+  },
+  {
+   "id": "c-a49",
+   "name": "49th Army",
+   "zh": "第四十九軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1939-04-21",
+     "to": "1939-05-09",
+     "place": "Nanchang front, northern Jiangxi",
+     "ll": [
+      115.8,
+      28.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d101",
+      "d106"
+     ],
+     "ev": "nanchang",
+     "note": "The page says the '74th and 49th Army Groups' joined the counterattack; 74th is known as an army (not group), so '49th Army' is assumed. Place is the Nanchang battle area only.",
+     "src": [
+      "en:Battle of Nanchang"
+     ]
+    },
+    {
+     "from": "1940-05-10",
+     "to": "1940-06-30",
+     "place": "Nanchang battlefield, northern Jiangxi",
+     "ll": [
+      115.9,
+      28.7
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d34"
+     ],
+     "ev": "yichang",
+     "note": "Five divisions of the 49th and 70th Armies of the 32nd Group Army fought the Japanese 34th Division at Nanchang, the fiercest sector of the offensive.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "Third War Area army, under the 32nd Army Group in 1940.",
+   "src": [
+    "en:Battle of Nanchang",
+    "en:Battle of Zaoyang–Yichang"
+   ],
+   "parent": "c-ag32"
+  },
+  {
+   "id": "c-ag19",
+   "name": "19th Army Group",
+   "zh": "第十九集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1939-04-21",
+     "to": "1939-05-09",
+     "place": "Around Nanchang, northern Jiangxi",
+     "ll": [
+      115.7,
+      28.9
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d101",
+      "d106"
+     ],
+     "ev": "nanchang",
+     "note": "Listed in the strength line; the Chinese counterattack of 21 April was by forces of the Third and Ninth War Zones from north, west and south. No sector given for this group.",
+     "src": [
+      "en:Battle of Nanchang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Nanchang"
+   ]
+  },
+  {
+   "id": "c-ag30",
+   "name": "30th Army Group",
+   "zh": "第三十集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1939-03-28",
+     "to": "1939-05-09",
+     "place": "Around Nanchang, northern Jiangxi",
+     "ll": [
+      115.4,
+      28.9
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "d101",
+      "d106"
+     ],
+     "ev": "nanchang",
+     "note": "Listed in the strength line (19th, 1st, 30th and 32nd Army Groups); no sector given. Row covers the rest of the battle after the existing Xiushui row.",
+     "src": [
+      "en:Battle of Nanchang"
+     ]
+    },
+    {
+     "from": "1940-05-10",
+     "to": "1940-06-30",
+     "place": "Near Wuning, northern Jiangxi",
+     "ll": [
+      115.1,
+      29.3
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d33"
+     ],
+     "ev": "yichang",
+     "note": "The 30th Group Army also attacked the Japanese 33rd Division near Wuning (May-June 1940).",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Nanchang",
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-hhj",
+   "name": "Hunan–Hubei–Jiangxi Border Area Guerrilla Command",
+   "zh": "湘鄂贛邊區游擊總指揮部",
+   "side": "nra",
+   "level": "hq",
+   "rows": [
+    {
+     "from": "1939-03-17",
+     "to": "1939-05-09",
+     "place": "Hunan–Hubei–Jiangxi border area, around Nanchang",
+     "ll": [
+      115.0,
+      29.0
+     ],
+     "q": "approx",
+     "r": 120,
+     "ev": "nanchang",
+     "note": "Named only in the strength line; location is the border region near the Nanchang battle area.",
+     "src": [
+      "en:Battle of Nanchang"
+     ]
+    }
+   ],
+   "note": "Guerrilla command listed with the Chinese force at Nanchang.",
+   "src": [
+    "en:Battle of Nanchang"
+   ]
+  },
+  {
+   "id": "c-ag2",
+   "name": "2nd Army Group",
+   "zh": "第二集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1939-05-01",
+     "to": "1939-05-20",
+     "place": "East Henan and south Hubei front / Han River, Hubei",
+     "ll": [
+      112.7,
+      31.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "d13",
+      "d16"
+     ],
+     "ev": "suizao",
+     "note": "The page says the 2nd and 33rd Army Groups arrived, crossed the Han River eastwards and hit the western flank of the Japanese 13th and 16th Divisions; its casualty section puts the 2nd Army Group on the East Henan and South Hubei Front.",
+     "src": [
+      "en:Battle of Suixian–Zaoyang"
+     ]
+    },
+    {
+     "from": "1940-05-01",
+     "to": "1940-06-18",
+     "place": "North Hubei / south Henan, Fifth War Area",
+     "ll": [
+      112.8,
+      32.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "2nd Group Army commander Sun Lianzhong reported the 68th Army's total losses on 23 July 1940.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    },
+    {
+     "from": "1941-01-24",
+     "to": "1941-02-24",
+     "place": "Southern Henan, Fifth War Area",
+     "ll": [
+      113.0,
+      32.7
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yunan",
+     "note": "Listed in the 5th War Area order of strength (2nd, 31st and 33rd Army Groups, 2nd Army, 36th Corps).",
+     "src": [
+      "en:Battle of South Henan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Suixian–Zaoyang",
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-ag29",
+   "name": "29th Army Group",
+   "zh": "第二十九集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1939-05-01",
+     "to": "1939-05-20",
+     "place": "Han–Yi front, Hubei",
+     "ll": [
+      112.0,
+      31.6
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "suizao",
+     "note": "Casualty section lists 677 losses for the 29th Group Army on the 'Han-Yi Front'. Exact area is my reading of that name.",
+     "src": [
+      "en:Battle of Suixian–Zaoyang"
+     ]
+    },
+    {
+     "from": "1940-05-02",
+     "to": "1940-06-05",
+     "place": "North Hubei, Fifth War Area",
+     "ll": [
+      112.0,
+      31.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "29th Group Army (Wang Zuanxu) reported losses of 7,696 for 2 May to 5 June; sector not given.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Suixian–Zaoyang",
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-ag21",
+   "name": "21st Army Group",
+   "zh": "第二十一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1939-05-01",
+     "to": "1939-05-20",
+     "place": "Suixian–Zaoyang battle area, Hubei",
+     "ll": [
+      113.0,
+      32.0
+     ],
+     "q": "approx",
+     "r": 120,
+     "ev": "suizao",
+     "note": "One of the '4 other Army Groups' (31st, 21st, 2nd, 22nd) in the strength line; no sector given.",
+     "src": [
+      "en:Battle of Suixian–Zaoyang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Suixian–Zaoyang"
+   ]
+  },
+  {
+   "id": "c-a68",
+   "name": "68th Army",
+   "zh": "第六十八軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1939-05-01",
+     "to": "1939-05-31",
+     "place": "East Henan and south Hubei front",
+     "ll": [
+      113.5,
+      32.2
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "suizao",
+     "note": "Chinese records give 412 killed for the 68th Army in May 1939 on the East Henan and South Hubei Front.",
+     "src": [
+      "en:Battle of Suixian–Zaoyang"
+     ]
+    },
+    {
+     "from": "1940-05-01",
+     "to": "1940-06-18",
+     "place": "North Hubei / south Henan, Fifth War Area",
+     "ll": [
+      112.9,
+      32.2
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "68th Army (Liu Ruming) lost over 7,200 men in the whole battle; a second action at Suixian–Zaoyang–Xinyang ran 3 June to 30 July.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "Army of the 2nd Army Group; commander Liu Ruming.",
+   "src": [
+    "en:Battle of Suixian–Zaoyang",
+    "en:Battle of Zaoyang–Yichang"
+   ],
+   "parent": "c-ag2"
+  },
+  {
+   "id": "c-d173",
+   "name": "173rd Division",
+   "zh": "第一七三師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-05-01",
+     "to": "1939-05-20",
+     "place": "Suixian–Zaoyang front, Hubei",
+     "ll": [
+      113.4,
+      31.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d3"
+     ],
+     "ev": "suizao",
+     "note": "The 'History of the Anti-Japanese War' names the 173rd, 174th and 189th Divisions of the 84th Army as the main sufferers on the Suixian–Zaoyang front (about 5,800 killed or wounded together).",
+     "src": [
+      "en:Battle of Suixian–Zaoyang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Suixian–Zaoyang"
+   ],
+   "parent": "c-a84"
+  },
+  {
+   "id": "c-d174",
+   "name": "174th Division",
+   "zh": "第一七四師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-05-01",
+     "to": "1939-05-20",
+     "place": "Suixian–Zaoyang front, Hubei",
+     "ll": [
+      113.4,
+      31.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d3"
+     ],
+     "ev": "suizao",
+     "note": "The 'History of the Anti-Japanese War' names the 173rd, 174th and 189th Divisions of the 84th Army as the main sufferers on the Suixian–Zaoyang front (about 5,800 killed or wounded together).",
+     "src": [
+      "en:Battle of Suixian–Zaoyang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Suixian–Zaoyang"
+   ],
+   "parent": "c-a84"
+  },
+  {
+   "id": "c-d189",
+   "name": "189th Division",
+   "zh": "第一八九師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-05-01",
+     "to": "1939-05-20",
+     "place": "Suixian–Zaoyang front, Hubei",
+     "ll": [
+      113.4,
+      31.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d3"
+     ],
+     "ev": "suizao",
+     "note": "The 'History of the Anti-Japanese War' names the 173rd, 174th and 189th Divisions of the 84th Army as the main sufferers on the Suixian–Zaoyang front (about 5,800 killed or wounded together).",
+     "src": [
+      "en:Battle of Suixian–Zaoyang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Suixian–Zaoyang"
+   ],
+   "parent": "c-a84"
+  },
+  {
+   "id": "c-rdf",
+   "name": "River Defense Army",
+   "zh": "江防軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1939-05-01",
+     "to": "1939-05-20",
+     "place": "Hubei, Suixian–Zaoyang theatre",
+     "ll": [
+      112.7,
+      31.7
+     ],
+     "q": "approx",
+     "r": 150,
+     "ev": "suizao",
+     "note": "Named only in the strength line; the page gives no location.",
+     "src": [
+      "en:Battle of Suixian–Zaoyang"
+     ]
+    }
+   ],
+   "note": "Yangtze River defence force, listed in the Suizao strength line.",
+   "src": [
+    "en:Battle of Suixian–Zaoyang"
+   ]
+  },
+  {
+   "id": "c-a60",
+   "name": "60th Army",
+   "zh": "第六十軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1939-09-14",
+     "to": "1939-09-14",
+     "place": "North of Fengxin to Gao'an, Jiangxi",
+     "ll": [
+      115.4,
+      28.55
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d106"
+     ],
+     "ev": "changsha1",
+     "note": "The Japanese 106th Division attacked west from north of Fengxin on the night of 14 September against the 184th Division of the 60th Corps; the defenders abandoned Gao'an.",
+     "src": [
+      "en:Battle of Changsha (1939)"
+     ]
+    }
+   ],
+   "note": "Army of the Ninth War Area (en calls it 60th Corps).",
+   "src": [
+    "en:Battle of Changsha (1939)"
+   ]
+  },
+  {
+   "id": "c-d184",
+   "name": "184th Division",
+   "zh": "第一八四師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-09-14",
+     "to": "1939-09-14",
+     "place": "North of Fengxin to Gao'an, Jiangxi",
+     "ll": [
+      115.4,
+      28.55
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d106"
+     ],
+     "ev": "changsha1",
+     "note": "Division commander Wan Baobang; attacked by the Japanese 106th Division, abandoned Gao'an.",
+     "src": [
+      "en:Battle of Changsha (1939)"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Changsha (1939)"
+   ],
+   "parent": "c-a60"
+  },
+  {
+   "id": "c-a32",
+   "name": "32nd Army",
+   "zh": "第三十二軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1939-09-15",
+     "to": "1939-09-21",
+     "place": "Xianling and Xiangfuguan, northern Jiangxi",
+     "ll": [
+      115.35,
+      28.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d101"
+     ],
+     "ev": "changsha1",
+     "note": "The 32nd and 58th Corps resisted the 101st Division from 15 September and pulled back to Huifu, south of Gao'an, on 18 September.",
+     "src": [
+      "bk:hsu-chang:305"
+     ]
+    },
+    {
+     "from": "1939-09-22",
+     "to": "1939-09-22",
+     "place": "Gao'an, Jiangxi",
+     "ll": [
+      115.4,
+      28.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d106"
+     ],
+     "ev": "changsha1",
+     "note": "With the 74th Corps, the 32nd Corps (139th and 141st Divisions) retook Gao'an on 22 September.",
+     "src": [
+      "en:Battle of Changsha (1939)"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Changsha (1939)"
+   ]
+  },
+  {
+   "id": "c-d139",
+   "name": "139th Division",
+   "zh": "第一三九師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-09-22",
+     "to": "1939-09-22",
+     "place": "Gao'an, Jiangxi",
+     "ll": [
+      115.4,
+      28.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d106"
+     ],
+     "ev": "changsha1",
+     "note": "Division of the 32nd Corps that retook Gao'an on 22 September.",
+     "src": [
+      "en:Battle of Changsha (1939)"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Changsha (1939)"
+   ],
+   "parent": "c-a32"
+  },
+  {
+   "id": "c-d141",
+   "name": "141st Division",
+   "zh": "第一四一師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-09-22",
+     "to": "1939-09-22",
+     "place": "Gao'an, Jiangxi",
+     "ll": [
+      115.4,
+      28.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d106"
+     ],
+     "ev": "changsha1",
+     "note": "Division of the 32nd Corps that retook Gao'an on 22 September.",
+     "src": [
+      "en:Battle of Changsha (1939)"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Changsha (1939)"
+   ],
+   "parent": "c-a32"
+  },
+  {
+   "id": "c-d51",
+   "name": "51st Division",
+   "zh": "第五十一師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-09-19",
+     "to": "1939-09-22",
+     "place": "Gao'an, Jiangxi",
+     "ll": [
+      115.4,
+      28.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d106"
+     ],
+     "ev": "changsha1",
+     "note": "Division of Wang Yaowu's 74th Corps (51st, 57th, 58th Divisions), which recovered Cunqianjie on 19 September and retook Gao'an on 22 September.",
+     "src": [
+      "en:Battle of Changsha (1939)"
+     ]
+    },
+    {
+     "from": "1941-03-14",
+     "to": "1941-04-09",
+     "place": "Shanggao, Jiangxi",
+     "ll": [
+      114.9,
+      28.2
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "a11"
+     ],
+     "ev": "shanggao",
+     "note": "Division of the 74th Corps; its commander Li Tianxia received the Order of the Sacred Tripod for Shanggao.",
+     "src": [
+      "en:Battle of Shanggao"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Changsha (1939)",
+    "en:Battle of Shanggao"
+   ],
+   "parent": "c-a74"
+  },
+  {
+   "id": "c-d57",
+   "name": "57th Division",
+   "zh": "第五十七師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-09-19",
+     "to": "1939-09-22",
+     "place": "Gao'an, Jiangxi",
+     "ll": [
+      115.4,
+      28.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d106"
+     ],
+     "ev": "changsha1",
+     "note": "Division of Wang Yaowu's 74th Corps (51st, 57th, 58th Divisions), which recovered Cunqianjie on 19 September and retook Gao'an on 22 September.",
+     "src": [
+      "en:Battle of Changsha (1939)"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Changsha (1939)"
+   ],
+   "parent": "c-a74"
+  },
+  {
+   "id": "c-d58",
+   "name": "58th Division",
+   "zh": "第五十八師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-09-19",
+     "to": "1939-09-22",
+     "place": "Gao'an, Jiangxi",
+     "ll": [
+      115.4,
+      28.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d106"
+     ],
+     "ev": "changsha1",
+     "note": "Division of Wang Yaowu's 74th Corps (51st, 57th, 58th Divisions), which recovered Cunqianjie on 19 September and retook Gao'an on 22 September.",
+     "src": [
+      "en:Battle of Changsha (1939)"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Changsha (1939)"
+   ],
+   "parent": "c-a74"
+  },
+  {
+   "id": "c-a73",
+   "name": "73rd Army",
+   "zh": "第七十三軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1939-10-03",
+     "to": "1939-10-08",
+     "place": "Laodao River to Miluo River, northern Hunan",
+     "ll": [
+      113.1,
+      28.9
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a11"
+     ],
+     "ev": "changsha1",
+     "note": "Acting group army commander Guan Linzheng ordered the 52nd and 73rd Corps to pursue to the Miluo River; exact dates inferred from the page's early-October sequence.",
+     "src": [
+      "en:Battle of Changsha (1939)"
+     ]
+    }
+   ],
+   "note": "Army ordered to pursue the Japanese to the Miluo River.",
+   "src": [
+    "en:Battle of Changsha (1939)"
+   ]
+  },
+  {
+   "id": "c-d195",
+   "name": "195th Division",
+   "zh": "第一九五師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-10-08",
+     "to": "1939-10-08",
+     "place": "Xinqiang River, northern Hunan",
+     "ll": [
+      113.1,
+      29.05
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a11"
+     ],
+     "ev": "changsha1",
+     "note": "The 195th Division of the 52nd Corps pursued the Japanese across the Xinqiang River.",
+     "src": [
+      "en:Battle of Changsha (1939)"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Changsha (1939)"
+   ],
+   "parent": "c-a52"
+  },
+  {
+   "id": "c-d23",
+   "name": "23rd Division",
+   "zh": "第二十三師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-10-05",
+     "to": "1939-10-05",
+     "place": "Yingtian (Miluo), northern Hunan",
+     "ll": [
+      113.1,
+      28.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "changsha1",
+     "note": "Attacked the Japanese Navy port at Yingtian (now Miluo), damaging several vessels.",
+     "src": [
+      "en:Battle of Changsha (1939)"
+     ]
+    }
+   ],
+   "note": "Division named only for its attack on the Yingtian naval port.",
+   "src": [
+    "en:Battle of Changsha (1939)"
+   ]
+  },
+  {
+   "id": "c-hd1",
+   "name": "1st Honor Division",
+   "zh": "榮譽第一師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-12-18",
+     "to": "1940-01-11",
+     "place": "Kunlun Pass, Guangxi",
+     "ll": [
+      108.6,
+      23.1
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [
+      "d5"
+     ],
+     "ev": "guangxi",
+     "note": "Listed with the 200th and New 22nd Divisions in the 5th Corps order of battle; window copied from the existing Kunlun Pass rows of the other 5th Army divisions. The atlas map marks Kunlun Pass (between Bapang and Jiutang) with the 5th Army [[bk:zh-atlas:131]].",
+     "src": [
+      "en:Battle of Kunlun Pass",
+      "bk:zh-atlas:131"
+     ]
+    }
+   ],
+   "note": "Veteran-wounded 'Honor' division in the 5th Army.",
+   "src": [
+    "en:Battle of Kunlun Pass",
+    "bk:zh-atlas:131"
+   ],
+   "parent": "c-a5"
+  },
+  {
+   "id": "c-a31",
+   "name": "31st Army",
+   "zh": "第三十一軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1939-11-15",
+     "to": "1940-02-28",
+     "place": "Southern Guangxi, around Nanning",
+     "ll": [
+      108.4,
+      23.2
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "d5"
+     ],
+     "ev": "guangxi",
+     "note": "The casualty section says the 31st Corps headquarters took part 'in the whole campaign'. The atlas map shows the 31st Army assembling at Wutang, southwest of Nanning, and fighting along the Nanning-Longzhou road west of Shanxu, with an annihilation zone marked at Xichangxu [[bk:zh-atlas:131]]. The atlas Guinan map shows a Chinese assembly area at Wutang for the 31st Army, with arrows west towards Shanxu and the Long-Nanning road; unit dates not given, so the window is the whole battle (15 Nov 1939-26 Feb 1940) [[bk:zh-atlas:131]].",
+     "src": [
+      "en:Battle of South Guangxi",
+      "bk:zh-atlas:131"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Guangxi",
+    "bk:zh-atlas:131"
+   ]
+  },
+  {
+   "id": "c-d131",
+   "name": "131st Division",
+   "zh": "第一三一師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1940-03-25",
+     "to": "1940-04-05",
+     "place": "Between Suilu and Sile, southwest of Nanning",
+     "ll": [
+      107.8,
+      22.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d5"
+     ],
+     "ev": "guangxi",
+     "note": "Surrounded from late March to early April 1940 and reduced to one-third strength. Suilu/Sile positions are my approximate location.",
+     "src": [
+      "en:Battle of South Guangxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Guangxi"
+   ],
+   "parent": "c-a31"
+  },
+  {
+   "id": "c-d135",
+   "name": "135th Division",
+   "zh": "第一三五師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-11-15",
+     "to": "1940-02-26",
+     "place": "West of Nanning (Shibu - Jinji), Yongning county, Guangxi",
+     "ll": [
+      108.1,
+      22.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d5"
+     ],
+     "ev": "guangxi",
+     "note": "The atlas map labels '135, 170 Divisions' on the blocking arcs west of Yongning (Nanning) at Shibu and Jinji; the Chinese symbols are undated, so the window is the span of the three campaign phases drawn (15 Nov 1939 - 26 Feb 1940) [[bk:zh-atlas:131]]. The existing June 1940 row is a later fight on the Yong-Long highway.",
+     "src": [
+      "bk:zh-atlas:131"
+     ]
+    },
+    {
+     "from": "1940-06-01",
+     "to": "1940-06-10",
+     "place": "Yong–Long (Nanning–Longzhou) highway, Guangxi",
+     "ll": [
+      107.9,
+      22.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "guangxi",
+     "note": "Engaged the Japanese advance along the Yong-Long highway in early June 1940.",
+     "src": [
+      "en:Battle of South Guangxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Guangxi",
+    "bk:zh-atlas:131"
+   ],
+   "parent": "c-a31"
+  },
+  {
+   "id": "c-d188",
+   "name": "188th Division",
+   "zh": "第一八八師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1940-06-01",
+     "to": "1940-06-10",
+     "place": "Yong–Long (Nanning–Longzhou) highway, Guangxi",
+     "ll": [
+      107.9,
+      22.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "guangxi",
+     "note": "Engaged the Japanese advance along the Yong-Long highway in early June 1940.",
+     "src": [
+      "en:Battle of South Guangxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Guangxi"
+   ],
+   "parent": "c-a31"
+  },
+  {
+   "id": "c-d175",
+   "name": "175th Division",
+   "zh": "第一七五師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-11-15",
+     "to": "1939-11-30",
+     "place": "Kunlun Pass area, Guangxi",
+     "ll": [
+      108.6,
+      23.1
+     ],
+     "q": "disputed",
+     "r": 60,
+     "vs": [
+      "d5"
+     ],
+     "ev": "guangxi",
+     "note": "The page counts its losses 'before the fall of Kunlun Pass'; the date of that fall is not given, so the window is approximate. Contradictory evidence: the atlas campaign map (Nov 1939 - Feb 1940 phases) draws a '175' arrow from Luwu to Gantang, east of Yongchun and Nanning, not at Kunlun Pass [[bk:zh-atlas:131]]; the Kunlun Pass reading is from the en article. Both placements kept (the map arrow is the unit's only clear atlas position).",
+     "src": [
+      "en:Battle of South Guangxi",
+      "bk:zh-atlas:131"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Guangxi",
+    "bk:zh-atlas:131"
+   ]
+  },
+  {
+   "id": "c-nd33",
+   "name": "New 33rd Division",
+   "zh": "新編第三十三師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-11-15",
+     "to": "1940-02-28",
+     "place": "Southern Guangxi",
+     "ll": [
+      108.4,
+      23.0
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "guangxi",
+     "note": "Named in the casualty section as having losses over the whole campaign.",
+     "src": [
+      "en:Battle of South Guangxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Guangxi"
+   ]
+  },
+  {
+   "id": "c-d118",
+   "name": "118th Division",
+   "zh": "第一一八師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-12-15",
+     "to": "1940-01-31",
+     "place": "Binyang - Shanglin - Wuming, northeast of Nanning",
+     "ll": [
+      108.7,
+      23.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d5"
+     ],
+     "ev": "guangxi",
+     "note": "Division of the 99th Corps; Wang Yan reports 1,048 killed and 1,304 wounded in the South Guangxi battle. Window copied from the 99th Army row. The atlas map puts the 99th Army (the 118th's parent) in the Binyang-Shanglin-Wuming arc northeast of Nanning, with the 38th Army Group at Binyang; earlier reading kept: Guangxi, near Nanning at [108.6, 23.1] r 60 km [[bk:zh-atlas:131]].",
+     "src": [
+      "en:Battle of South Guangxi",
+      "bk:zh-atlas:131"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Guangxi",
+    "bk:zh-atlas:131"
+   ],
+   "parent": "c-a99"
+  },
+  {
+   "id": "c-sr1gc",
+   "name": "Southern Route 1st Guerrilla Command",
+   "zh": "南路第一游擊指揮部",
+   "side": "nra",
+   "level": "hq",
+   "rows": [
+    {
+     "from": "1940-03-13",
+     "to": "1940-03-26",
+     "place": "Lingshan, Guangxi",
+     "ll": [
+      109.3,
+      22.4
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d5"
+     ],
+     "ev": "guangxi",
+     "note": "Suffered heavy casualties in the battle of Lingshan in mid-March 1940; dates copied from the 46th and 64th Army Lingshan rows.",
+     "src": [
+      "en:Battle of South Guangxi"
+     ]
+    }
+   ],
+   "note": "Guerrilla command in southern Guangxi.",
+   "src": [
+    "en:Battle of South Guangxi"
+   ]
+  },
+  {
+   "id": "c-d12",
+   "name": "12th Division",
+   "zh": "第十二師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-12-03",
+     "to": "1939-12-11",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d37"
+     ],
+     "ev": "winter",
+     "note": "Main unit defending the Zhongtiao Mountains against the Japanese 37th Division; 680 killed, 822 wounded, 91 missing.",
+     "src": [
+      "en:1939–1940 Winter Offensive"
+     ]
+    },
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 3rd Army; its commander Cun Xingqi was killed.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "Division of the 3rd Army; en says 'from Yunnan' in the Winter Offensive page.",
+   "src": [
+    "en:1939–1940 Winter Offensive",
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a3"
+  },
+  {
+   "id": "c-d7",
+   "name": "7th Division",
+   "zh": "第七師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-12-12",
+     "to": "1940-01-20",
+     "place": "Zhongtiao Mountains area, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d37"
+     ],
+     "ev": "winter",
+     "note": "Named with the 7th, 84th, 42nd and 169th Divisions fighting guerrilla actions in the Zhongtiao area during the Winter Offensive (481 killed, 566 wounded, 17 missing together). Parent army from the 1941 order of battle.",
+     "src": [
+      "en:1939–1940 Winter Offensive"
+     ]
+    },
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 3rd Army (Tang Huaiyuan).",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:1939–1940 Winter Offensive",
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a3"
+  },
+  {
+   "id": "c-d84",
+   "name": "84th Division",
+   "zh": "第八十四師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-12-12",
+     "to": "1940-01-20",
+     "place": "Zhongtiao Mountains area, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d37"
+     ],
+     "ev": "winter",
+     "note": "Named with the 7th, 84th, 42nd and 169th Divisions fighting guerrilla actions in the Zhongtiao area during the Winter Offensive (481 killed, 566 wounded, 17 missing together). Parent army from the 1941 order of battle.",
+     "src": [
+      "en:1939–1940 Winter Offensive"
+     ]
+    },
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 17th Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:1939–1940 Winter Offensive",
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a17"
+  },
+  {
+   "id": "c-d42",
+   "name": "42nd Division",
+   "zh": "第四十二師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-12-12",
+     "to": "1940-01-20",
+     "place": "Zhongtiao Mountains area, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d37"
+     ],
+     "ev": "winter",
+     "note": "Named with the 7th, 84th, 42nd and 169th Divisions fighting guerrilla actions in the Zhongtiao area during the Winter Offensive (481 killed, 566 wounded, 17 missing together). Parent army from the 1941 order of battle.",
+     "src": [
+      "en:1939–1940 Winter Offensive"
+     ]
+    },
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 98th Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:1939–1940 Winter Offensive",
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a98"
+  },
+  {
+   "id": "c-d169",
+   "name": "169th Division",
+   "zh": "第一六九師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1939-12-12",
+     "to": "1940-01-20",
+     "place": "Zhongtiao Mountains area, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d37"
+     ],
+     "ev": "winter",
+     "note": "Named with the 7th, 84th, 42nd and 169th Divisions fighting guerrilla actions in the Zhongtiao area during the Winter Offensive (481 killed, 566 wounded, 17 missing together). Parent army from the 1941 order of battle.",
+     "src": [
+      "en:1939–1940 Winter Offensive"
+     ]
+    },
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 98th Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:1939–1940 Winter Offensive",
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a98"
+  },
+  {
+   "id": "c-d138",
+   "name": "138th Division",
+   "zh": "第一三八師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1940-01-04",
+     "to": "1940-01-04",
+     "place": "Dashu Mountain, near Hefei, Anhui",
+     "ll": [
+      117.2,
+      31.85
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "winter",
+     "note": "Ambushed a Japanese force that attacked from Hefei; the brigade commander was Long Yanwu.",
+     "src": [
+      "en:1939–1940 Winter Offensive"
+     ]
+    }
+   ],
+   "note": "Division of the Guangxi Army.",
+   "src": [
+    "en:1939–1940 Winter Offensive"
+   ]
+  },
+  {
+   "id": "c-ag35",
+   "name": "35th Army Group",
+   "zh": "第三十五集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1940-01-11",
+     "to": "1940-01-11",
+     "place": "Conghua, Guangdong",
+     "ll": [
+      113.6,
+      23.55
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a21"
+     ],
+     "ev": "winter",
+     "note": "A detachment of the 35th Army Group took Conghua on 11 January.",
+     "src": [
+      "en:1939–1940 Winter Offensive"
+     ]
+    },
+    {
+     "from": "1940-01-12",
+     "to": "1940-01-20",
+     "place": "West bank of the Bei River near Zhaoqing, Guangdong",
+     "ll": [
+      112.6,
+      23.1
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a21"
+     ],
+     "ev": "winter",
+     "note": "Main force moved along the west bank of the Bei River near Zhaoqing after Conghua; the page gives no date.",
+     "src": [
+      "en:1939–1940 Winter Offensive"
+     ]
+    }
+   ],
+   "note": "Army group of the 4th War Area in northern Guangdong.",
+   "src": [
+    "en:1939–1940 Winter Offensive"
+   ]
+  },
+  {
+   "id": "c-d14",
+   "name": "14th Division",
+   "zh": "第十四師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1940-01-11",
+     "to": "1940-01-11",
+     "place": "Pajiangkou, north Guangdong",
+     "ll": [
+      113.2,
+      23.6
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "a21"
+     ],
+     "ev": "winter",
+     "note": "The 14th Division of the 54th Corps recovered Pajiangkou on 11 January. Existing c-d14 rows are of a later date; assumed to be the same numbered division.",
+     "src": [
+      "en:1939–1940 Winter Offensive"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:1939–1940 Winter Offensive"
+   ]
+  },
+  {
+   "id": "c-a81",
+   "name": "81st Army",
+   "zh": "第八十一軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-02-01",
+     "to": "1940-03-31",
+     "place": "Wuyuan, west Suiyuan",
+     "ll": [
+      108.3,
+      41.1
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "winter",
+     "note": "Ma Hongbin's 81st Corps defended west Suiyuan, especially Wuyuan, in 1940; the Eighth War Area fighting at Wuyuan is dated February and March 1940 in the infobox.",
+     "src": [
+      "en:1939–1940 Winter Offensive"
+     ]
+    }
+   ],
+   "note": "Muslim corps under Ma Hongbin in the 8th War Area.",
+   "src": [
+    "en:1939–1940 Winter Offensive"
+   ]
+  },
+  {
+   "id": "c-ag11",
+   "name": "11th Army Group",
+   "zh": "第十一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-a44",
+   "name": "44th Army",
+   "zh": "第四十四軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-05-02",
+     "to": "1940-06-05",
+     "place": "North Hubei, Fifth War Area",
+     "ll": [
+      112.0,
+      31.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "Army of the 29th Group Army; the two armies lost 2,019 killed, 3,079 wounded and 334 missing together.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ],
+   "parent": "c-ag29"
+  },
+  {
+   "id": "c-a67",
+   "name": "67th Army",
+   "zh": "第六十七軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-05-02",
+     "to": "1940-06-05",
+     "place": "North Hubei, Fifth War Area",
+     "ll": [
+      112.0,
+      31.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "Army of the 29th Group Army; the two armies lost 2,019 killed, 3,079 wounded and 334 missing together.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ],
+   "parent": "c-ag29"
+  },
+  {
+   "id": "c-ag22",
+   "name": "22nd Army Group",
+   "zh": "第二十二集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1940-05-01",
+     "to": "1940-06-30",
+     "place": "North Hubei, Fifth War Area",
+     "ll": [
+      112.0,
+      31.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "22nd Group Army (Sun Zhen) reported the 41st Army's losses on 28 July 1940; sector not given.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-a41",
+   "name": "41st Army",
+   "zh": "第四十一軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-05-01",
+     "to": "1940-06-30",
+     "place": "North Hubei, Fifth War Area",
+     "ll": [
+      112.0,
+      31.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "3,060 killed, 3,773 wounded and 324 missing in May and June 1940.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ],
+   "parent": "c-ag22"
+  },
+  {
+   "id": "c-a30",
+   "name": "30th Army",
+   "zh": "第三十軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [],
+   "note": "Not the 30th Army Group.",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-a55",
+   "name": "55th Army",
+   "zh": "第五十五軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-05-01",
+     "to": "1940-05-31",
+     "place": "Hedong (east of the Han River), Hubei",
+     "ll": [
+      112.5,
+      31.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "The 29th and 74th Divisions fought in the battle of Hedong from 1 to 31 May.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    },
+    {
+     "from": "1940-06-03",
+     "to": "1940-07-15",
+     "place": "Jingmen–Dangyang and Yuan'an–Yicheng, Hubei",
+     "ll": [
+      111.8,
+      31.0
+     ],
+     "q": "approx",
+     "r": 70,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "Fighting near Jing-Dang and Yuan-Yi from 3 June to 15 July; the 29th Division also fought at Jingmen on 6-7 June. The row runs past the end of the battle because the page dates it so.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-d29",
+   "name": "29th Division",
+   "zh": "第二十九師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1940-05-01",
+     "to": "1940-05-31",
+     "place": "Hedong, Hubei",
+     "ll": [
+      112.5,
+      31.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "Battle of Hedong; 145 casualties by Cao Fulin's report of 14 June.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    },
+    {
+     "from": "1940-06-03",
+     "to": "1940-07-15",
+     "place": "Jingmen–Dangyang and Yuan'an–Yicheng, Hubei",
+     "ll": [
+      111.8,
+      31.0
+     ],
+     "q": "approx",
+     "r": 70,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "478 killed, 365 wounded, 332 missing near Jing-Dang and Yuan-Yi; over 500 casualties at Jingmen on 6-7 June.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "Distinct from the New 29th Division.",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ],
+   "parent": "c-a55"
+  },
+  {
+   "id": "c-d74",
+   "name": "74th Division",
+   "zh": "第七十四師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1940-05-01",
+     "to": "1940-05-31",
+     "place": "Hedong, Hubei",
+     "ll": [
+      112.5,
+      31.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "More than 2,000 casualties in the battle of Hedong.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "Distinct from the 74th Army.",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ],
+   "parent": "c-a55"
+  },
+  {
+   "id": "c-a75",
+   "name": "75th Army",
+   "zh": "第七十五軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-05-19",
+     "to": "1940-05-21",
+     "place": "West bank of the Tangbai River near Zaoyang, Hubei",
+     "ll": [
+      112.8,
+      32.2
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "Suffered very heavy casualties in the Japanese general offensive of 19 May and retreated to the west bank of the Tangbai River.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-a39",
+   "name": "39th Army",
+   "zh": "第三十九軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-05-19",
+     "to": "1940-05-21",
+     "place": "West bank of the Tangbai River near Zaoyang, Hubei",
+     "ll": [
+      112.8,
+      32.2
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "Its 56th Division suffered very heavy casualties on 19 May and retreated west of the Tangbai River.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-d56",
+   "name": "56th Division",
+   "zh": "第五十六師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1940-05-19",
+     "to": "1940-05-21",
+     "place": "West bank of the Tangbai River near Zaoyang, Hubei",
+     "ll": [
+      112.8,
+      32.2
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "Division of the 39th Army that retreated after very heavy casualties.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ],
+   "parent": "c-a39"
+  },
+  {
+   "id": "c-a85",
+   "name": "85th Army",
+   "zh": "第八十五軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-05-03",
+     "to": "1940-06-02",
+     "place": "North Hubei, Fifth War Area",
+     "ll": [
+      112.9,
+      32.1
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "Losses of 1,930 killed, 860 wounded and 169 missing are for 3 May to 2 June; sector not given.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-a94",
+   "name": "94th Army",
+   "zh": "第九十四軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-05-01",
+     "to": "1940-06-18",
+     "place": "North Hubei / south Henan, Fifth War Area",
+     "ll": [
+      112.8,
+      32.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "The page counts guerrilla fighting in May plus losses 3 June to 15 July; sector not given.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-a18",
+   "name": "18th Army",
+   "zh": "第十八軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-05-01",
+     "to": "1940-06-18",
+     "place": "North Hubei, Fifth War Area",
+     "ll": [
+      112.4,
+      31.6
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "Recorded as 2,481 killed, 4,470 wounded and 488 missing in the NRA war history for this battle; sector not given.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-d128b",
+   "name": "128th Division",
+   "zh": "第一二八師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1940-05-01",
+     "to": "1940-06-18",
+     "place": "North Hubei, Fifth War Area",
+     "ll": [
+      112.6,
+      31.8
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yichang",
+     "note": "Included in the battle order, but its strength and casualties are not recorded.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-ag27",
+   "name": "27th Army Group",
+   "zh": "第二十七集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1940-05-10",
+     "to": "1940-06-30",
+     "place": "Linxiang, Yueyang, Chongyang and Tongcheng, northern Hunan and southern Hubei",
+     "ll": [
+      113.6,
+      29.4
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d6",
+      "d40"
+     ],
+     "ev": "yichang",
+     "note": "Seven divisions and two guerrilla detachments of the 15th and 27th Group Armies besieged the Japanese 6th and 40th Divisions (Ninth War Zone summer offensive). Window copied from the existing 15th Army Group row.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-a70",
+   "name": "70th Army",
+   "zh": "第七十軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-05-10",
+     "to": "1940-06-30",
+     "place": "Nanchang battlefield, northern Jiangxi",
+     "ll": [
+      115.9,
+      28.7
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d34"
+     ],
+     "ev": "yichang",
+     "note": "Five divisions of the 49th and 70th Armies fought the Japanese 34th Division at Nanchang.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ],
+   "parent": "c-ag32"
+  },
+  {
+   "id": "c-ag12",
+   "name": "12th Army Group",
+   "zh": "第十二集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1940-05-22",
+     "to": "1940-06-12",
+     "place": "Liangkou, northeast Guangdong",
+     "ll": [
+      113.8,
+      23.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d38",
+      "d18",
+      "d104"
+     ],
+     "ev": "yichang",
+     "note": "The Guangdong 12th Group Army of the Seventh War Zone suffered 3,068 killed, 2,225 wounded and 330 missing in the Liangkou operation (Second Battle of Northern Guangdong).",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-a62",
+   "name": "62nd Army",
+   "zh": "第六十二軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-05-22",
+     "to": "1940-06-12",
+     "place": "Liangkou, northeast Guangdong",
+     "ll": [
+      113.8,
+      23.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d38",
+      "d18",
+      "d104"
+     ],
+     "ev": "yichang",
+     "note": "Four divisions of the 62nd and 65th Armies besieged the Japanese 229th Infantry Regiment (38th Division) at Liangkou from all sides.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-a65",
+   "name": "65th Army",
+   "zh": "第六十五軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-05-22",
+     "to": "1940-06-12",
+     "place": "Liangkou, northeast Guangdong",
+     "ll": [
+      113.8,
+      23.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d38",
+      "d18",
+      "d104"
+     ],
+     "ev": "yichang",
+     "note": "Besieged the Japanese regiment at Liangkou together with the 62nd Army.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-a63",
+   "name": "63rd Army",
+   "zh": "第六十三軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-05-22",
+     "to": "1940-06-12",
+     "place": "Northeast Guangdong, near Liangkou and Conghua",
+     "ll": [
+      113.7,
+      23.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d38"
+     ],
+     "ev": "yichang",
+     "note": "The 63rd Army reinforced the attack on the Japanese 38th Division when it moved towards Conghua; the exact date is not given.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-d108",
+   "name": "108th Division",
+   "zh": "第一〇八師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1940-05-01",
+     "to": "1940-12-31",
+     "place": "Xuancheng, southern Anhui",
+     "ll": [
+      118.75,
+      30.95
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d15"
+     ],
+     "ev": "yichang",
+     "note": "Harassed the positions of the Japanese 15th Division's 60th Infantry Regiment near Xuancheng from May 1940 to the end of the year.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "Third War Area division in southern Anhui.",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-d192",
+   "name": "192nd Division",
+   "zh": "第一九二師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1940-06-01",
+     "to": "1940-06-10",
+     "place": "Wuxing and Wukang, northern Zhejiang",
+     "ll": [
+      120.0,
+      30.75
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d22"
+     ],
+     "ev": "yichang",
+     "note": "With the Jiangnan 1st Advance Column attacked strongholds at Wuxing and Wukang in early June to contain the Japanese 22nd Division.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-ag23",
+   "name": "23rd Army Group",
+   "zh": "第二十三集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1940-05-01",
+     "to": "1940-06-30",
+     "place": "Pengze, Hukou and Duchang, northern Jiangxi",
+     "ll": [
+      116.3,
+      29.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "yichang",
+     "note": "Its 21st Army faced a massive Japanese attack there until a stalemate at the end of June.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ]
+  },
+  {
+   "id": "c-a21",
+   "name": "21st Army",
+   "zh": "第二十一軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-05-01",
+     "to": "1940-06-30",
+     "place": "Pengze, Hukou and Duchang, northern Jiangxi",
+     "ll": [
+      116.3,
+      29.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "yichang",
+     "note": "The Sichuanese 146th, 147th and 148th Divisions of the 21st Army with the 2nd Jiangxi Peace Preservation Regiment faced a massive attack there.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ],
+   "parent": "c-ag23"
+  },
+  {
+   "id": "c-d146",
+   "name": "146th Division",
+   "zh": "第一四六師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1940-05-01",
+     "to": "1940-06-30",
+     "place": "Pengze, Hukou and Duchang, northern Jiangxi",
+     "ll": [
+      116.3,
+      29.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "yichang",
+     "note": "Sichuanese division of the 21st Army, 23rd Group Army.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ],
+   "parent": "c-a21"
+  },
+  {
+   "id": "c-d147",
+   "name": "147th Division",
+   "zh": "第一四七師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1940-05-01",
+     "to": "1940-06-30",
+     "place": "Pengze, Hukou and Duchang, northern Jiangxi",
+     "ll": [
+      116.3,
+      29.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "yichang",
+     "note": "Sichuanese division of the 21st Army, 23rd Group Army.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ],
+   "parent": "c-a21"
+  },
+  {
+   "id": "c-d148",
+   "name": "148th Division",
+   "zh": "第一四八師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1940-05-01",
+     "to": "1940-06-30",
+     "place": "Pengze, Hukou and Duchang, northern Jiangxi",
+     "ll": [
+      116.3,
+      29.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "yichang",
+     "note": "Sichuanese division of the 21st Army, 23rd Group Army.",
+     "src": [
+      "en:Battle of Zaoyang–Yichang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Zaoyang–Yichang"
+   ],
+   "parent": "c-a21"
+  },
+  {
+   "id": "c-a93",
+   "name": "93rd Army",
+   "zh": "第九十三軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-09-11",
+     "to": "1940-09-18",
+     "place": "Southern Shanxi, First War Zone",
+     "ll": [
+      112.7,
+      35.6
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "d36",
+      "a1"
+     ],
+     "ev": "hundred",
+     "note": "Engaged the Japanese 36th Division's counterattack of 11-18 September with the 9th and 27th Armies; the page gives no place.",
+     "src": [
+      "en:Hundred Regiments Offensive"
+     ]
+    },
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Order of battle: 10th, 166th and New 8th Divisions; Liu Kan commanding.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi",
+    "en:Hundred Regiments Offensive"
+   ]
+  },
+  {
+   "id": "c-a9",
+   "name": "9th Army",
+   "zh": "第九軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-09-11",
+     "to": "1940-09-18",
+     "place": "Southern Shanxi, First War Zone",
+     "ll": [
+      112.7,
+      35.6
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "d36",
+      "a1"
+     ],
+     "ev": "hundred",
+     "note": "Engaged the Japanese 36th Division's counterattack of 11-18 September (with the 27th and 93rd Armies); the page gives no place.",
+     "src": [
+      "en:Hundred Regiments Offensive"
+     ]
+    },
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Order of battle: 47th, 54th and New 24th Divisions; Pei Changhui commanding.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi",
+    "en:Hundred Regiments Offensive"
+   ]
+  },
+  {
+   "id": "c-a27",
+   "name": "27th Army",
+   "zh": "第二十七軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-09-11",
+     "to": "1940-09-18",
+     "place": "Southern Shanxi, First War Zone",
+     "ll": [
+      112.7,
+      35.6
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "d36",
+      "a1"
+     ],
+     "ev": "hundred",
+     "note": "Engaged the Japanese 36th Division's counterattack of 11-18 September (with the 9th and 93rd Armies); the page gives no place.",
+     "src": [
+      "en:Hundred Regiments Offensive"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Hundred Regiments Offensive"
+   ]
+  },
+  {
+   "id": "c-ag33",
+   "name": "33rd Army Group",
+   "zh": "第三十三集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1941-01-24",
+     "to": "1941-02-24",
+     "place": "Southern Henan, Fifth War Area",
+     "ll": [
+      113.0,
+      32.7
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yunan",
+     "note": "Listed in the 5th War Area order of strength; no sector given.",
+     "src": [
+      "en:Battle of South Henan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Henan"
+   ]
+  },
+  {
+   "id": "c-a2",
+   "name": "2nd Army",
+   "zh": "第二軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1941-01-24",
+     "to": "1941-02-24",
+     "place": "Southern Henan, Fifth War Area",
+     "ll": [
+      113.0,
+      32.7
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yunan",
+     "note": "Listed in the 5th War Area order of strength; no sector given.",
+     "src": [
+      "en:Battle of South Henan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Henan"
+   ]
+  },
+  {
+   "id": "c-a36",
+   "name": "36th Army",
+   "zh": "第三十六軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1941-01-24",
+     "to": "1941-02-24",
+     "place": "Southern Henan, Fifth War Area",
+     "ll": [
+      113.0,
+      32.7
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a11"
+     ],
+     "ev": "yunan",
+     "note": "Listed as the 36th Corps in the 5th War Area order of strength; no sector given.",
+     "src": [
+      "en:Battle of South Henan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Henan"
+   ]
+  },
+  {
+   "id": "c-a80",
+   "name": "80th Army",
+   "zh": "第八十軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Order of battle: 165th and New 27th Divisions; the New 27th Division's commander Wang Jun was killed.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "Army of the 5th Army Group (en: 80th Corps, Kong Lingxun).",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-ag5"
+  },
+  {
+   "id": "c-a15",
+   "name": "15th Army",
+   "zh": "第十五軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Order of battle: 64th and 65th Divisions; its senior staff officer Wan Jinsheng was killed.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "Army of the 14th Army Group (en: 15th Corps, Wu Tinglin).",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-ag14"
+  },
+  {
+   "id": "c-hbpa",
+   "name": "Hebei People's Army",
+   "zh": "河北民軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Listed in the 1st War Area order of battle under Qiao Mingli.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "Nationalist-aligned irregular force under Qiao Mingli.",
+   "src": [
+    "en:Battle of South Shanxi"
+   ]
+  },
+  {
+   "id": "c-a14",
+   "name": "14th Army",
+   "zh": "第十四軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Order of battle: 85th and 94th Divisions; Chen Tie commanding.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ]
+  },
+  {
+   "id": "c-a17",
+   "name": "17th Army",
+   "zh": "第十七軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Order of battle: 84th and New 2nd Divisions; Gao Guizi commanding. Its chief of staff Jin Chongyin was captured and shot.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ]
+  },
+  {
+   "id": "c-d165",
+   "name": "165th Division",
+   "zh": "第一六五師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 80th Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a80"
+  },
+  {
+   "id": "c-d34",
+   "name": "34th Division",
+   "zh": "第三十四師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 5th Army Group; its commander Gong Bingfan was captured.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-ag5"
+  },
+  {
+   "id": "c-d64",
+   "name": "64th Division",
+   "zh": "第六十四師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 15th Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a15"
+  },
+  {
+   "id": "c-d65",
+   "name": "65th Division",
+   "zh": "第六十五師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 15th Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a15"
+  },
+  {
+   "id": "c-d47",
+   "name": "47th Division",
+   "zh": "第四十七師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 9th Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a9"
+  },
+  {
+   "id": "c-d54",
+   "name": "54th Division",
+   "zh": "第五十四師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 9th Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a9"
+  },
+  {
+   "id": "c-d70",
+   "name": "70th Division",
+   "zh": "第七十師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 43rd Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a43"
+  },
+  {
+   "id": "c-d85",
+   "name": "85th Division",
+   "zh": "第八十五師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 14th Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a14"
+  },
+  {
+   "id": "c-d94",
+   "name": "94th Division",
+   "zh": "第九十四師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 14th Army; commander Liu Mingxia was captured.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a14"
+  },
+  {
+   "id": "c-d10",
+   "name": "10th Division",
+   "zh": "第十師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 93rd Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a93"
+  },
+  {
+   "id": "c-d166",
+   "name": "166th Division",
+   "zh": "第一六六師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 93rd Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a93"
+  },
+  {
+   "id": "c-d45",
+   "name": "45th Division",
+   "zh": "第四十五師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 27th Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a27"
+  },
+  {
+   "id": "c-d46",
+   "name": "46th Division",
+   "zh": "第四十六師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 27th Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a27"
+  },
+  {
+   "id": "c-nd27",
+   "name": "New 27th Division",
+   "zh": "新編第二十七師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 80th Army; its commander Wang Jun was killed.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a80"
+  },
+  {
+   "id": "c-nd24",
+   "name": "New 24th Division",
+   "zh": "新編第二十四師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 9th Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a9"
+  },
+  {
+   "id": "c-nd2",
+   "name": "New 2nd Division",
+   "zh": "新編第二師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 17th Army; its deputy commander Zhao Kuige was captured.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a17"
+  },
+  {
+   "id": "c-td47",
+   "name": "Temporary 47th Division",
+   "zh": "暫編第四十七師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 43rd Army (formerly 2nd War Area).",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a43"
+  },
+  {
+   "id": "c-nd8",
+   "name": "New 8th Division",
+   "zh": "新編第八師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 93rd Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a93"
+  },
+  {
+   "id": "c-rd8",
+   "name": "8th Reserve Division",
+   "zh": "預備第八師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1941-05-07",
+     "to": "1941-05-27",
+     "place": "Zhongtiao Mountains, south Shanxi",
+     "ll": [
+      111.7,
+      35.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a1"
+     ],
+     "ev": "zhongtiao",
+     "note": "Division of the 27th Army.",
+     "src": [
+      "en:Battle of South Shanxi"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of South Shanxi"
+   ],
+   "parent": "c-a27"
+  },
+  {
+   "id": "c-a20a",
+   "name": "20th Army",
+   "zh": "第二十軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1939-09-22",
+     "to": "1939-10-03",
+     "place": "Tongcheng and Nanlouling, Hunan-Hubei border",
+     "ll": [
+      113.8,
+      29.0
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d33",
+      "d13"
+     ],
+     "ev": "changsha1",
+     "note": "The 20th Corps of the 27th Army Group struck the Japanese from Xianning and Chongyang, then pursued toward Changshoujie.",
+     "src": [
+      "bk:hsu-chang:307",
+      "bk:hsu-chang:308"
+     ]
+    }
+   ],
+   "parent": "c-ag27",
+   "note": "Yang Sen's own army, on the Xinqiang River line."
+  }
+ ],
+ "open": [
+  "Hainan Island Operation (Feb 1939) is cached but is not in this slice's event list; its Chinese side is only security regiments and guard battalions of Yu Hanmou's command, so no formations were recorded.",
+  "en:Battle of Nanchang garbles its counterattack sentence ('1st Army Group in the 60th Army Division as well as the 58th Army Division', '74th and 49th Army Groups'). Only the 1st Army Group, 74th Army and 49th Army were recorded; the 60th and 58th Divisions were not, because it is unclear which army they belonged to and existing c-d60 may be a different unit.",
+  "en:Battle of Suixian–Zaoyang says the 2nd and 33rd Army Groups were led by Sun Zhen and Zhang Zizhong, but en:Battle of Zaoyang–Yichang gives Sun Lianzhong as 2nd Army Group commander and Sun Zhen as 22nd. The commander is probably the 22nd Army Group's Sun Zhen; the 2nd Army Group row is kept as approx.",
+  "en:Battle of Zaoyang–Yichang names units that do not fit the levels used here: Independent 44th Brigade, the 6th District self-defence army (Bie Guanghan), the 103rd Division of the 2nd Army, Li Pinxian's Henan-Hubei-Anhui guerrilla army, the Jiangnan 1st Advance Column and the 2nd Jiangxi Peace Preservation Regiment. Not recorded.",
+  "en:1939–1940 Winter Offensive names a 'portion of the 12th Army Group' moving with the 54th Army to Hengshi, Liangkou, Lutian and Meikang (the linked Hengshi is in Jiangxi, which looks wrong), and the 9th Independent Brigade at Xitang, Fengxi and Dahuang; not recorded for lack of reliable places.",
+  "c-d128b is the 128th Division named in en:Battle of Zaoyang–Yichang (1940); another slice has c-d128 for the 1937 128th Division (New 34th Division). Whether they are the same division is not stated, so a separate id is used.",
+  "The c-d14 row (Pajiangkou, Jan 1940) assumes the 54th Corps' 14th Division is the same division as existing c-d14 (14th Division, later New 6th Army).",
+  "en:Hundred Regiments Offensive says 46 regiments came from the 115th Division, but the existing c-8ra115 row puts the 115th Division in the Yimeng mountains, Shandong for the whole period; its forces in the offensive are probably the Jin-Cha-Ji units already recorded under c-8ra115-jcj. Left unchanged. The 1st Death-Defying Column, New 10th Brigade and 386th Brigade (Guanjianao, Oct 1940) are brigades and were not recorded.",
+  "The 98th Army (Sept 1941 annihilation in Qinhe) and the 43rd Army's 70th Division (5-6 Sept 1941, Jiang County) are mentioned in en:Battle of South Shanxi's aftermath, outside this slice's windows; not recorded.",
+  "Order-of-battle sub-pages (e.g. 'Order of Battle for Battle of Changsha (1939)', 'Order of Battle: Battle of Zaoyang-Yichang') are linked but not cached, so Changsha 1939 and Yichang coverage is limited to what the main pages and casualty sections say.",
+  "No cached ja pages exist for the Nanchang, Suizao, Yichang, Nanning, Hundred Regiments, South Henan or Jinkou operations; the ja 第一次長沙作戦 and 第二次長沙作戦 pages are the 1941 operations, not in this slice.",
+  "Atlas p131 draws the 175 arrow (c-d175) at Luwu-Gantang, east of Nanning, whereas en:Battle of South Guangxi's losses text places it before Kunlun Pass fell; the row is now 'disputed'. The atlas legend does not separate Chinese and Japanese broad arrows clearly in this sector (18th Division, Konoe brigade, 5th Division and Taiwan Brigade are labelled)."
+ ]
+}

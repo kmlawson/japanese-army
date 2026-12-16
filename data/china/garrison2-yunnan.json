@@ -1,0 +1,935 @@
+{
+ "group": "Garrison 2, yunnan",
+ "units": [
+  {
+   "id": "c-ghq",
+   "name": "General Headquarters, Chinese Army (Kunming)",
+   "zh": "陸軍總司令部",
+   "side": "nra",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-12-01",
+     "to": "1945-08-31",
+     "place": "Kunming",
+     "ll": [
+      102.7,
+      25.05
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Activated at Kunming in the winter of 1944 under He Yingqin to command and train all forces of the south-western war areas: 28 corps (86 divisions) including the Expeditionary Forces, Tang Enbo's group in the Guizhou-Guangxi-Hunan border area, Zhang Fakui's in the 4th War Area and Lu Han's in the Yunnan-Indochina border area. The end date is the Japanese surrender, not a stated disbandment. [[bk:hsu-chang:448]]",
+     "src": [
+      "bk:hsu-chang:448"
+     ]
+    }
+   ],
+   "note": "Command organ set up in late 1944 over the Yunnan, Guizhou and Guangxi forces after the Ichi-go offensive.",
+   "src": [
+    "bk:hsu-chang:448"
+   ]
+  },
+  {
+   "id": "c-fa1",
+   "name": "1st Front Army (Lu Han)",
+   "zh": "第一方面軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-ghq",
+   "rows": [
+    {
+     "from": "1945-04-01",
+     "to": "1945-08-31",
+     "place": "Yunnan-Indochina border area (south-east Yunnan)",
+     "ll": [
+      103.7,
+      24.2
+     ],
+     "q": "approx",
+     "r": 120,
+     "note": "When GHQ Chinese Army was reorganised into four front armies, Lu Han's 1st Front Army took the Yunnan-Indochina border: 60th Army (182nd, 184th Divisions), 2nd Route Army (20th-22nd Provisional Divisions), 52nd Army (2nd, 25th, 195th Divisions) and the 18th Division directly. The book places the reorganisation after the winter-1944 activation of GHQ without a month; April 1945 is taken from the Y Force and front-army chronology in the Chinese Wikipedia army page, which says the 52nd Army was assigned to Lu Han's army when American-equipment plans were fixed that month. [[bk:hsu-chang:448]] [[bk:hsu-chang:449]]",
+     "src": [
+      "bk:hsu-chang:448",
+      "bk:hsu-chang:449",
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1945-09-01",
+     "to": "1945-09-30",
+     "place": "Hanoi, northern Indochina",
+     "ll": [
+      105.85,
+      21.03
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Lu Han, commander of the 1st Front Army, accepted the surrender of the Japanese 38th Army (2nd Division, part of 22nd Division, 34th Independent Mixed Brigade) at Hanoi; the Japanese commander was Tsuchihashi. [[bk:hsu-chang:566]]",
+     "src": [
+      "bk:hsu-chang:566"
+     ]
+    }
+   ],
+   "note": "Front army under Lu Han formed from the Yunnan forces in 1945 and sent into northern Indochina after the surrender.",
+   "src": [
+    "bk:hsu-chang:448",
+    "bk:hsu-chang:449",
+    "bk:hsu-chang:566"
+   ]
+  },
+  {
+   "id": "c-kdc",
+   "name": "Kunming Defence Command",
+   "zh": "昆明防守司令部",
+   "side": "nra",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1941-10-01",
+     "to": "1941-12-31",
+     "place": "Kunming",
+     "ll": [
+      102.7,
+      25.05
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "Set up in autumn and winter 1941, once Chiang and Long Yun agreed to let central armies into Yunnan, with Du Yuming (5th Army) as commander; the 5th Army moved into Yangling, Zhanyi and Qujing at the same time. The end date is when the 5th Army left for Burma, not a stated disbandment.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Garrison command for the Yunnan capital while the Burma expedition was being prepared.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-ag9",
+   "name": "9th Army Group (Guan Linzheng)",
+   "zh": "第九集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1941-01-01",
+     "to": "1941-12-31",
+     "place": "South-east Yunnan border, Wenshan area",
+     "ll": [
+      104.2,
+      23.4
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "The 54th Army, holding the Wenshan-Malipo-Maguan-Hekou line against Japanese forces in Indochina, is listed as belonging to the 9th Army Group under Guan Linzheng in 1941; in 1942 it came under the Kunming Field Headquarters. The army group's own headquarters site is not given.",
+     "src": [
+      "zh:国民革命军第五十四军"
+     ]
+    }
+   ],
+   "note": "Short-lived army group over the central armies on the Yunnan-Indochina frontier. Not the same as the 9th Army Group of the Wuhan period.",
+   "src": [
+    "zh:国民革命军第五十四军"
+   ]
+  },
+  {
+   "id": "c-ag11",
+   "name": "11th Army Group",
+   "zh": "第十一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-yf",
+   "rows": [
+    {
+     "from": "1943-08-01",
+     "to": "1944-05-10",
+     "place": "Salween east bank, western Yunnan (training and river defence)",
+     "ll": [
+      99.2,
+      25.1
+     ],
+     "q": "approx",
+     "r": 110,
+     "note": "By August 1943 the Y Force army group held the 2nd, 6th and 71st Armies and the 200th Division under Song Xilian; the 5 armies' re-equipment was nearly complete. In May 1944 it was the river-defence force on the east bank, so it presumably held the same sector before. [[bk:hsu-chang:409]]",
+     "src": [
+      "zh:中国远征军",
+      "bk:hsu-chang:409"
+     ]
+    }
+   ],
+   "note": "Left-wing army group of the Chinese Expeditionary Force.",
+   "src": [
+    "zh:中国远征军",
+    "bk:hsu-chang:409"
+   ]
+  },
+  {
+   "id": "c-ag20",
+   "name": "20th Army Group (Y Force)",
+   "zh": "第二十集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-yf",
+   "rows": [
+    {
+     "from": "1943-09-22",
+     "to": "1944-05-10",
+     "place": "Xiangyun-Baoshan area, western Yunnan (training)",
+     "ll": [
+      99.9,
+      25.3
+     ],
+     "q": "approx",
+     "r": 110,
+     "note": "Huo Kuizhang took command of the 20th Army Group in September 1943 with the 53rd and 54th Armies (four divisions); the 54th went to Xiangyun for training that month. The sector between Xiangyun and the Salween is inferred.",
+     "src": [
+      "zh:国民革命军第五十四军",
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Right-wing army group of Y Force (the same id also covers the earlier 20th Army Group).",
+   "src": [
+    "zh:中国远征军",
+    "zh:国民革命军第五十四军"
+   ]
+  },
+  {
+   "id": "c-a2",
+   "name": "2nd Army",
+   "zh": "第二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag11",
+   "rows": [
+    {
+     "from": "1943-03-01",
+     "to": "1944-05-31",
+     "place": "Western Yunnan, Y Force training area",
+     "ll": [
+      100.2,
+      25.2
+     ],
+     "q": "approx",
+     "r": 150,
+     "note": "Moved to Yunnan in March 1943, was put under the 20th Army Group and began American-equipment training; later transferred to the 11th Army Group and so did not join the early assault.",
+     "src": [
+      "zh:国民革命军第二军"
+     ]
+    }
+   ],
+   "note": "Wang Lingyun's army, one of the three armies of the 11th Army Group.",
+   "src": [
+    "zh:国民革命军第二军",
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-a53",
+   "name": "53rd Army",
+   "zh": "第五十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag20",
+   "rows": [
+    {
+     "from": "1943-04-01",
+     "to": "1944-05-19",
+     "place": "Western Yunnan (Y Force)",
+     "ll": [
+      100.0,
+      25.2
+     ],
+     "q": "approx",
+     "r": 150,
+     "note": "Moved from Hunan and western Hubei to Yunnan in spring 1943 and joined the Chinese Expeditionary Force with the 116th and 130th Divisions under Zhou Fucheng; its station is not named.",
+     "src": [
+      "zh:国民革命军第五十三军",
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Army of the 20th Army Group.",
+   "src": [
+    "zh:国民革命军第五十三军",
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-a54",
+   "name": "54th Army",
+   "zh": "第五十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag9",
+   "rows": [
+    {
+     "from": "1940-10-20",
+     "to": "1940-12-31",
+     "place": "Funing, south-east Yunnan",
+     "ll": [
+      105.6,
+      23.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Army commander Chen Lie fell ill and died at Funing in late October 1940, which places the headquarters there; the 14th Division entered Yunnan in winter 1940.",
+     "src": [
+      "zh:国民革命军第五十四军"
+     ]
+    },
+    {
+     "from": "1941-01-01",
+     "to": "1943-08-31",
+     "place": "Wenshan, Funing, Malipo, Maguan, Hekou line, south-east Yunnan",
+     "ll": [
+      104.25,
+      23.4
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Moved in January 1941 from Guangxi (Tianbao, Jingxi) to south-east Yunnan, relieving the 60th Army's 184th Division on the Malipo-Maguan-Hekou line facing the Japanese in Indochina; headquarters at Funing then Gumu near Wenshan. It faced them for about three years. The 52nd Army page says the 52nd took over the 54th's sector in 1943; the 54th page has the move to Xiangyun in September 1943. Both are followed.",
+     "src": [
+      "zh:国民革命军第五十四军",
+      "zh:国民革命军第五十二军"
+     ]
+    },
+    {
+     "from": "1943-09-01",
+     "to": "1944-05-10",
+     "place": "Xiangyun, western Yunnan",
+     "ll": [
+      100.55,
+      25.47
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Went to Xiangyun for training in September 1943 and joined the Expeditionary Force in December; its 14th and 50th Divisions were flown from Yunnanyi to India in April 1944. End date inferred from the start of the Salween offensive.",
+     "src": [
+      "zh:国民革命军第五十四军"
+     ]
+    }
+   ],
+   "note": "Central army of Guan Linzheng's group, later on the Tengchong front.",
+   "src": [
+    "zh:国民革命军第五十四军"
+   ]
+  },
+  {
+   "id": "c-a52",
+   "name": "52nd Army",
+   "zh": "第五十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-fa1",
+   "rows": [
+    {
+     "from": "1940-10-01",
+     "to": "1942-12-31",
+     "place": "Tiandong, Guangxi",
+     "ll": [
+      107.1,
+      23.6
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "After the Japanese entered northern Indochina in autumn 1940 the army trained near Tiandong, short of its 25th Division, while an Honour 2nd Division trained at Wenshan.",
+     "src": [
+      "zh:国民革命军第五十二军"
+     ]
+    },
+    {
+     "from": "1943-01-01",
+     "to": "1945-08-31",
+     "place": "Guangnan and Wenshan, south-east Yunnan border (Maguan, Malipo, Funing, Xichou)",
+     "ll": [
+      104.25,
+      23.4
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Took over the Maguan, Malipo, Funing and Xichou sector from the former 54th and 8th Armies in 1943, moving headquarters from Tiandong to Guangnan and later Wenshan; the Wikipedia list gives headquarters in Yunnan in February 1943 and at Wenshan in August 1945. It controlled the Yunnan-Vietnam road. In 1945 it was assigned to Lu Han's army.",
+     "src": [
+      "zh:国民革命军第五十二军",
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1945-09-01",
+     "to": "1945-09-30",
+     "place": "Haiphong, northern Indochina",
+     "ll": [
+      106.68,
+      20.86
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Marched out over the border after the surrender; the whole army was massed near Haiphong by the end of September, army HQ and 2nd Division at Haiphong, 25th Division at Haiyang, 195th Division at Jianjun.",
+     "src": [
+      "zh:国民革命军第五十二军"
+     ]
+    }
+   ],
+   "note": "Army of Zhao Gongwu (2nd, 25th, 195th Divisions) on the Yunnan-Indochina frontier.",
+   "src": [
+    "zh:国民革命军第五十二军"
+   ]
+  },
+  {
+   "id": "c-a60",
+   "name": "60th Army",
+   "zh": "第六十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-fa1",
+   "rows": [
+    {
+     "from": "1940-10-01",
+     "to": "1941-01-31",
+     "place": "Wenshan-Malipo-Maguan-Hekou line, south-east Yunnan",
+     "ll": [
+      104.25,
+      23.4
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Its 184th Division held the border line against Indochina until the 54th Army relieved it in January 1941. Start date not given.",
+     "src": [
+      "zh:国民革命军第五十四军"
+     ]
+    },
+    {
+     "from": "1945-09-01",
+     "to": "1945-09-30",
+     "place": "Northern Indochina (Hanoi area)",
+     "ll": [
+      105.85,
+      21.03
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Entered Vietnam for the Japanese surrender at the same time as the 93rd Army.",
+     "src": [
+      "zh:国民革命军第九十三军"
+     ]
+    }
+   ],
+   "note": "Yunnan army under Lu Han and An Enpu; part of the 1st Front Army in 1945.",
+   "src": [
+    "zh:国民革命军第五十四军",
+    "zh:国民革命军第九十三军"
+   ]
+  },
+  {
+   "id": "c-a93y",
+   "name": "93rd Army (Yunnan)",
+   "zh": "第九十三軍(滇軍)",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-fa1",
+   "rows": [
+    {
+     "from": "1945-06-01",
+     "to": "1945-08-31",
+     "place": "Kunming area, Yunnan",
+     "ll": [
+      102.7,
+      25.05
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Formed in June 1945 by merging the 1st and 2nd Route Commands of the Kunming Field Headquarters, three weak provisional divisions. Not the earlier 93rd Army of Liu Kan.",
+     "src": [
+      "zh:国民革命军第九十三军"
+     ]
+    },
+    {
+     "from": "1945-09-01",
+     "to": "1945-09-30",
+     "place": "Northern Indochina",
+     "ll": [
+      105.85,
+      21.03
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Entered Vietnam with the 60th Army to disarm the Japanese.",
+     "src": [
+      "zh:国民革命军第九十三军"
+     ]
+    }
+   ],
+   "note": "Second formation of the number 93, Yunnan troops under Lu Junquan, distinct from c-a93.",
+   "src": [
+    "zh:国民革命军第九十三军"
+   ]
+  },
+  {
+   "id": "c-a5",
+   "name": "5th Army",
+   "zh": "第五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-08-01",
+     "to": "1941-09-30",
+     "place": "Anshun-Panxian area, Guizhou",
+     "ll": [
+      105.2,
+      26.0
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "After the Japanese entered Indochina in summer-autumn 1940 Du Yuming's army (New 22nd, 96th and 200th Divisions plus mechanised troops) trained in the Yunnan-Guizhou border area near Anshun and Panxian. Central troops were kept out of Yunnan by Long Yun until autumn 1941.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1941-10-01",
+     "to": "1942-02-15",
+     "place": "Yangling, Zhanyi and Qujing, Yunnan",
+     "ll": [
+      103.8,
+      25.55
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Entered Yunnan in autumn and winter 1941 once Chiang and Long Yun agreed on the Burma plan.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Du Yuming's mechanised army, the strongest central army sent into Burma.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-a6",
+   "name": "6th Army",
+   "zh": "第六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-08-01",
+     "to": "1941-09-30",
+     "place": "Xingren-Xingyi area, Guizhou",
+     "ll": [
+      105.05,
+      25.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Gan Lichu's three divisions (49th, 93rd, Provisional 55th) trained near Xingren and Xingyi on the Guizhou-Yunnan border from summer-autumn 1940.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "6th Army before the Burma expedition.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-d49",
+   "name": "49th Division",
+   "zh": "第四十九師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a6",
+   "rows": [
+    {
+     "from": "1941-10-01",
+     "to": "1942-02-14",
+     "place": "Burma Road, western Yunnan",
+     "ll": [
+      99.5,
+      24.9
+     ],
+     "q": "approx",
+     "r": 150,
+     "note": "First division of the 6th Army to enter Yunnan, to guard the Burma Road in autumn and winter 1941.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Division of the 6th Army.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-d93",
+   "name": "93rd Division",
+   "zh": "第九十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a6",
+   "rows": [
+    {
+     "from": "1941-11-01",
+     "to": "1942-02-14",
+     "place": "Cheli and Fohai (Jinghong and Menghai), Xishuangbanna",
+     "ll": [
+      100.6,
+      22.0
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Moved in succession to Cheli and Fohai on the Sino-Lao border in autumn-winter 1941.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Division of the 6th Army.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-a71",
+   "name": "71st Army",
+   "zh": "第七十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag11",
+   "rows": [
+    {
+     "from": "1940-08-01",
+     "to": "1941-12-31",
+     "place": "Luzhou and Xuyong, Sichuan (Yunnan-Sichuan border)",
+     "ll": [
+      105.4,
+      28.55
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Zhong Bin's 87th and 88th Divisions trained near Luzhou and Xuyong in the Sichuan-Yunnan border zone in 1940-41, with the 36th Division at Xichang and Huili; in 1941 the army was directly under the Military Commission and the Kunming Field Headquarters. End date inferred.",
+     "src": [
+      "zh:中国远征军",
+      "zh:國民革命軍第七十一軍"
+     ]
+    }
+   ],
+   "note": "71st Army before its move to the Salween front (existing rows from May 1942).",
+   "src": [
+    "zh:中国远征军",
+    "zh:國民革命軍第七十一軍"
+   ]
+  },
+  {
+   "id": "c-d36",
+   "name": "36th Division",
+   "zh": "第三十六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a71",
+   "rows": [
+    {
+     "from": "1940-08-01",
+     "to": "1941-12-31",
+     "place": "Xichang and Huili, Sikang",
+     "ll": [
+      102.3,
+      27.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "The 36th Division of the 71st Army was stationed near Xichang and Huili on the Yunnan-Sikang border.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1942-06-07",
+     "to": "1942-12-31",
+     "place": "East bank of the Salween, Huitong Bridge area",
+     "ll": [
+      98.95,
+      25.0
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Withdrew to the ferry points on the east bank by 6 June 1942 and dug in facing the Japanese across the Salween.",
+     "src": [
+      "bk:hsu-chang:409"
+     ]
+    }
+   ],
+   "note": "Division later transferred to the 54th Army.",
+   "src": [
+    "zh:中国远征军",
+    "bk:hsu-chang:409"
+   ]
+  },
+  {
+   "id": "c-d88",
+   "name": "88th Division",
+   "zh": "第八十八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a71",
+   "rows": [
+    {
+     "from": "1942-06-07",
+     "to": "1942-12-31",
+     "place": "East bank of the Salween, Huitong Bridge area",
+     "ll": [
+      98.95,
+      25.0
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Withdrew to the east-bank ferry points by 6 June 1942 and dug in facing the Japanese across the Salween.",
+     "src": [
+      "bk:hsu-chang:409"
+     ]
+    }
+   ],
+   "note": "Division of the 71st Army.",
+   "src": [
+    "bk:hsu-chang:409"
+   ]
+  },
+  {
+   "id": "c-d14",
+   "name": "14th Division",
+   "zh": "第十四師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a54",
+   "rows": [
+    {
+     "from": "1940-12-01",
+     "to": "1941-02-14",
+     "place": "Guangnan, south-east Yunnan",
+     "ll": [
+      105.05,
+      24.05
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Entered Yunnan in winter 1940; division headquarters first at Guangnan town.",
+     "src": [
+      "zh:国民革命军第五十四军"
+     ]
+    },
+    {
+     "from": "1941-02-15",
+     "to": "1943-08-31",
+     "place": "Pingba (Wenshan), Bazhai (Maguan) and the railway to Zhicun near Mengzi",
+     "ll": [
+      104.3,
+      23.4
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "After the 1941 Spring Festival moved to Pingba; units garrisoned Pingba, Bazhai in Maguan and the Yunnan-Vietnam railway from Hekou to Zhicun near Mengzi.",
+     "src": [
+      "zh:国民革命军第五十四军"
+     ]
+    },
+    {
+     "from": "1943-09-01",
+     "to": "1944-04-30",
+     "place": "Xiangyun, western Yunnan",
+     "ll": [
+      100.55,
+      25.47
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Moved to Xiangyun with its army for training; flown to India from Yunnanyi in April 1944.",
+     "src": [
+      "zh:国民革命军第五十四军"
+     ]
+    }
+   ],
+   "note": "Division of the 54th Army; later formed part of the New 6th Army.",
+   "src": [
+    "zh:国民革命军第五十四军"
+   ]
+  },
+  {
+   "id": "c-d198",
+   "name": "198th Division",
+   "zh": "第一九八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a54",
+   "rows": [
+    {
+     "from": "1941-01-01",
+     "to": "1943-08-31",
+     "place": "Nanping and Xichou (Xingjie), south-east Yunnan; regiments at Malipo",
+     "ll": [
+      104.7,
+      23.4
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Division headquarters first at Nanping in Guangnan county, later at Xingjie in Xichou; the 592nd and 593rd Regiments held Malipo, the 594th Xichou old town.",
+     "src": [
+      "zh:国民革命军第五十四军"
+     ]
+    },
+    {
+     "from": "1943-09-01",
+     "to": "1944-05-10",
+     "place": "Xiangyun, western Yunnan",
+     "ll": [
+      100.55,
+      25.47
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Stationed with the 54th Army for training; position inferred.",
+     "src": [
+      "zh:国民革命军第五十四军"
+     ]
+    }
+   ],
+   "note": "Division of the 54th Army.",
+   "src": [
+    "zh:国民革命军第五十四军"
+   ]
+  },
+  {
+   "id": "c-d184",
+   "name": "184th Division",
+   "zh": "第一八四師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a60",
+   "rows": [
+    {
+     "from": "1940-10-01",
+     "to": "1941-01-31",
+     "place": "Malipo, Maguan, Hekou line, south-east Yunnan",
+     "ll": [
+      104.5,
+      23.1
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Held the frontier line facing Indochina until relieved by the 54th Army's 198th and 14th Divisions.",
+     "src": [
+      "zh:国民革命军第五十四军"
+     ]
+    }
+   ],
+   "note": "Yunnan division of the 60th Army.",
+   "src": [
+    "zh:国民革命军第五十四军"
+   ]
+  },
+  {
+   "id": "c-d195",
+   "name": "195th Division",
+   "zh": "第一九五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a52",
+   "rows": [
+    {
+     "from": "1943-01-01",
+     "to": "1945-08-31",
+     "place": "Guangnan, then Xichou (Xingjie), south-east Yunnan",
+     "ll": [
+      104.7,
+      23.45
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Headquarters first at Guangnan, later at Xingjie in Xichou; regiments rotated through the Malipo, Maguan and Xichou sectors, holding south Yunnan and controlling the Yunnan-Vietnam road.",
+     "src": [
+      "zh:国民革命军第五十二军"
+     ]
+    }
+   ],
+   "note": "Division of the 52nd Army.",
+   "src": [
+    "zh:国民革命军第五十二军"
+   ]
+  },
+  {
+   "id": "c-d25",
+   "name": "25th Division",
+   "zh": "第二十五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a52",
+   "rows": [
+    {
+     "from": "1943-01-01",
+     "to": "1945-08-31",
+     "place": "Guangnan, south-east Yunnan",
+     "ll": [
+      105.05,
+      24.05
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Headquarters near Wenshan, moved to Guangnan in 1943.",
+     "src": [
+      "zh:国民革命军第五十二军"
+     ]
+    }
+   ],
+   "note": "Division of the 52nd Army.",
+   "src": [
+    "zh:国民革命军第五十二军"
+   ]
+  },
+  {
+   "id": "c-d2",
+   "name": "2nd Division",
+   "zh": "第二師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a52",
+   "rows": [
+    {
+     "from": "1940-10-01",
+     "to": "1940-12-31",
+     "place": "Wenshan, south-east Yunnan",
+     "ll": [
+      104.25,
+      23.4
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "A division (listed as Honour 2nd Division) trained at Wenshan while the army was in Guangxi; the dates are approximate.",
+     "src": [
+      "zh:国民革命军第五十二军"
+     ]
+    }
+   ],
+   "note": "Division of the 52nd Army (Liu Yuzhang).",
+   "src": [
+    "zh:国民革命军第五十二军"
+   ]
+  }
+ ],
+ "open": [
+  "Y Force army positions between the retreat of 1942 and May 1944 (6th, 2nd, 53rd, 8th Armies): no source read gives a station beyond 'Yunnan, training'. Rows for them are wide approximate areas or absent.",
+  "The Japanese-intelligence estimate chapters of senshi-055 (Chinese dispositions in Yunnan) are too garbled in the text extraction to cite.",
+  "The 8th Army's 1941-43 sector on the Indochina border (the 52nd Army page says the 52nd took over the old 54th and 8th Army areas) has no dates in any source read; no 8th Army rows added.",
+  "Guan Linzheng's '9th Army Group' of 1941 appears only in the 54th Army page; its headquarters site is unknown and the id c-ag9 may duplicate a different unit.",
+  "Date of the four front armies (Hsu-Chang 448-449 give winter 1944 for GHQ but no month for the reorganisation): April 1945 assumed.",
+  "The 54th Army page says the 14th and 50th Divisions faced Indochina 'for three years' while the 52nd Army page has the 52nd relieve the 54th in 1943; relief month unknown."
+ ]
+}

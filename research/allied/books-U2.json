@@ -1,0 +1,430 @@
+{
+ "agent": "U2",
+ "units": [
+  {
+   "id": "us-1mardiv",
+   "name": "1st Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-09-12",
+     "to": "1942-09-14",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "vs": [
+      "x-kawaguchi",
+      "d18"
+     ],
+     "note": "Fought the Kawaguchi Force (124th Infantry, 18th Division, over 6,000 men) at Edson's Ridge.",
+     "src": [
+      "bk:rottman-usmc:280"
+     ]
+    },
+    {
+     "from": "1943-12-26",
+     "to": "1944-03-01",
+     "place": "Cape Gloucester",
+     "ll": [
+      148.43,
+      -5.45
+     ],
+     "q": "sure",
+     "vs": [
+      "d17"
+     ],
+     "note": "Cape Gloucester landing, H-Hour 0746 on 26 Dec 1943; Combat Team A landed 28 Dec. Japanese on western New Britain were the Matsuda Force, about 10,500 with elements of the 17th and 51st Divisions.",
+     "src": [
+      "bk:rottman-usmc:306",
+      "bk:rottman-usmc:308"
+     ]
+    },
+    {
+     "from": "1944-09-15",
+     "to": "",
+     "place": "Peleliu",
+     "ll": [
+      134.25,
+      7.0
+     ],
+     "q": "sure",
+     "vs": [
+      "d14"
+     ],
+     "note": "D-Day landings on Peleliu 15 Sep 1944; end of the division's stay not read.",
+     "src": [
+      "bk:rottman-usmc:345",
+      "bk:rottman-usmc:346",
+      "bk:hayashi-kogun:120"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3mardiv",
+   "name": "3rd Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-11-01",
+     "to": "1943-12-21",
+     "place": "Bougainville",
+     "ll": [
+      155.3,
+      -6.2
+     ],
+     "q": "sure",
+     "vs": [
+      "d17",
+      "d6"
+     ],
+     "note": "Landed at Empress Augusta Bay beside Cape Torokina on 1 Nov 1943; held the eastern sector until the Americal Division relieved it in late December (campaign participation 1 Nov-21 Dec 1943).",
+     "src": [
+      "bk:rottman-usmc:297",
+      "bk:rottman-usmc:299"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-37infdiv",
+   "name": "37th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-11-07",
+     "to": "",
+     "place": "Bougainville",
+     "ll": [
+      155.3,
+      -6.2
+     ],
+     "q": "sure",
+     "vs": [
+      "d17",
+      "d6"
+     ],
+     "note": "Began landing on 7 Nov 1943 and took over the western sector of the Torokina perimeter from 9 Nov; its 148th Infantry was attached to the 3rd Marine Division for a time.",
+     "src": [
+      "bk:rottman-usmc:297",
+      "bk:rottman-usmc:299"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-81infdiv",
+   "name": "81st Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-09-17",
+     "to": "",
+     "place": "Angaur",
+     "ll": [
+      134.13,
+      6.9
+     ],
+     "q": "approx",
+     "vs": [
+      "d14"
+     ],
+     "note": "Hayashi has an American infantry division landing on Angaur on 17 Sep 1944 against one Japanese infantry battalion; Rottman names the 81st Infantry Division on Angaur, with its 321st Regimental Combat Team later detached to Peleliu.",
+     "src": [
+      "bk:hayashi-kogun:120",
+      "bk:rottman-usmc:346"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-24corps",
+   "name": "XXIV Corps",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-10-20",
+     "to": "",
+     "place": "Leyte",
+     "ll": [
+      125.0,
+      11.0
+     ],
+     "q": "sure",
+     "vs": [
+      "d16",
+      "d26"
+     ],
+     "note": "Landed in Leyte Gulf from 20 Oct 1944 against 35th Army (the reinforced 16th Division); the Japanese 26th Division reached the area from Luzon in mid-Nov. The 96th Infantry Division was among its divisions.",
+     "src": [
+      "bk:rottman-usmc:348",
+      "bk:hayashi-kogun:125"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-9div",
+   "name": "9th Australian Division",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-09-22",
+     "to": "1943-10-02",
+     "place": "Finschhafen",
+     "ll": [
+      147.85,
+      -6.62
+     ],
+     "q": "sure",
+     "vs": [
+      "d20"
+     ],
+     "note": "A brigade of the division landed at Finschhafen on 22 Sep 1943 and took the town and airfield on 2 Oct; the Japanese garrison of about 4,000 fell back to Sattelberg.",
+     "src": [
+      "bk:morton-strategy:566"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-7div",
+   "name": "7th Australian Division",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-09-21",
+     "to": "1943-10-06",
+     "place": "Kaiapit-Dumpu, Markham and Ramu valleys",
+     "ll": [
+      146.25,
+      -5.95
+     ],
+     "q": "approx",
+     "vs": [
+      "d20"
+     ],
+     "note": "Elements joined the company flown in to Kaiapit on 21 Sep 1943 and drove down the Ramu valley, reaching Dumpu by 6 Oct.",
+     "src": [
+      "bk:morton-strategy:566"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-14div",
+   "name": "14th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-12",
+     "to": "1943-05",
+     "place": "Arakan, Maungdaw-Donbaik",
+     "ll": [
+      92.4,
+      20.6
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "First Arakan offensive: the division was ahead of the main body, had become an 'ineffective behemoth' of nine brigades by March 1943, and lost its commander Lloyd after a Japanese counterattack cut off 47th Indian Brigade (Irwin took over).",
+     "src": [
+      "bk:holland-burma44:ch1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-4corps",
+   "name": "IV Corps",
+   "nation": "IN",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-03",
+     "to": "",
+     "place": "Imphal",
+     "ll": [
+      93.94,
+      24.8
+     ],
+     "q": "sure",
+     "vs": [
+      "d15",
+      "d31",
+      "d33"
+     ],
+     "note": "Held Imphal with the 17th, 20th and 23rd Indian Divisions, the 254th Armoured Brigade and the 50th Indian Parachute Brigade when Fifteenth Army attacked in March 1944.",
+     "src": [
+      "bk:pacific-companion:109"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-17div",
+   "name": "17th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-02-23",
+     "to": "1942-02-23",
+     "place": "Sittang River",
+     "ll": [
+      97.2,
+      17.4
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "The Sittang bridge was blown with two brigades still on the east bank; the division was left below 40 percent strength.",
+     "src": [
+      "bk:pacific-companion:101"
+     ]
+    },
+    {
+     "from": "1944-03",
+     "to": "1944-03",
+     "place": "Imphal approaches, Tiddim road",
+     "ll": [
+      93.9,
+      24.3
+     ],
+     "q": "approx",
+     "vs": [
+      "d33"
+     ],
+     "note": "Withdrew towards Imphal with more difficulty than IV Corps expected as the 33rd Division attacked from the south (started 9 Mar).",
+     "src": [
+      "bk:pacific-companion:109"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-18div",
+   "name": "British 18th Division",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-01",
+     "to": "1942-02",
+     "place": "Singapore",
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Two of its brigades disembarked barely two weeks before Singapore fell after Churchill dropped the idea of diverting it to Rangoon.",
+     "src": [
+      "bk:pacific-companion:70"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-cai",
+   "name": "Chinese Army in India",
+   "nation": "CN",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1943-10",
+     "to": "1944-08",
+     "place": "Hukawng Valley - Mogaung - Myitkyina",
+     "ll": [
+      96.5,
+      25.8
+     ],
+     "q": "approx",
+     "vs": [
+      "d18"
+     ],
+     "note": "Opened the north Burma offensive in late Oct 1943 against the 18th Division, cleared the Hukawng valley by Mar 1944, took Mogaung in Jun and went on to Myitkyina; five Chinese divisions were committed after two more were airlifted to India in April 1944.",
+     "src": [
+      "bk:zh-atlas:231",
+      "bk:dunnigan-encyc:163",
+      "bk:hayashi-kogun:95"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-new22div",
+   "name": "New 22nd Division (Chinese)",
+   "nation": "CN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-06",
+     "to": "1944-12",
+     "place": "India, then north Burma",
+     "ll": [
+      85.5,
+      23.6
+     ],
+     "q": "approx",
+     "vs": [
+      "d18"
+     ],
+     "note": "Withdrew to India after the 1942 Burma collapse, was re-equipped by the US and fought with the Chinese Army in India; flown back to China in Dec 1944 as GHQ reserve.",
+     "src": [
+      "bk:dunnigan-encyc:163"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-14div",
+   "name": "14th Division (Chinese)",
+   "nation": "CN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-04",
+     "to": "1944-12",
+     "place": "India and north Burma",
+     "ll": [
+      96.5,
+      25.8
+     ],
+     "q": "approx",
+     "vs": [
+      "d18"
+     ],
+     "note": "Flown to India in April 1944 with little equipment; flown back to China in Dec 1944 as GHQ reserve.",
+     "src": [
+      "bk:dunnigan-encyc:163",
+      "bk:zh-atlas:231"
+     ]
+    }
+   ]
+  }
+ ]
+}

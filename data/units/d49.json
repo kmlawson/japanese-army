@@ -1,0 +1,115 @@
+{
+ "id": "d49",
+ "name": "49th Division",
+ "ja": "第49師団",
+ "callsign": "狼 Ro (Wolf)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Seoul, Korea",
+ "raised": "1944-01-06",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered on the lower Sittang, Burma, August 1945",
+ "tag": "Late reinforcement broken at Meiktila",
+ "stays": [
+  {
+   "from": "1944-01-06",
+   "th": "KOR",
+   "army": "korea",
+   "place": "Seoul",
+   "note": "Raised from the depot of the 20th Division and the 64th Independent Infantry Group."
+  },
+  {
+   "from": "1944-07",
+   "dep": "1944-06",
+   "th": "BUR",
+   "army": "burma",
+   "place": "Lower Burma, Yenangyaung and the Yunnan front",
+   "note": "Sailed from June by way of Singapore and Saigon. Regiments were parcelled out on arrival. Hayashi says the 49th, newly arrived, was ordered forward by Burma Area Army to help the 18th Division and the Myitkyina garrison (Myitkyina fell on 3 August); road destruction and glider-borne landings in central Burma slowed it, it was whittled away piecemeal and its combat strength was halved [[bk:hayashi-kogun:98]]. Dunnigan agrees it was formed from the 64th Independent Infantry Group and sent to Burma in mid-1944 [[bk:dunnigan-encyc:330]]."
+  },
+  {
+   "from": "1945-03",
+   "th": "BUR",
+   "army": "a33",
+   "place": "Meiktila → Pyawbwe",
+   "note": "Thrown into the attempt to retake Meiktila."
+  },
+  {
+   "from": "1945-05",
+   "th": "BUR",
+   "army": "burma",
+   "place": "East bank of the Sittang, Thaton",
+   "note": "Retreated south and held the river line."
+  }
+ ],
+ "regiments": [
+  "106th Infantry (Seoul)",
+  "153rd Infantry (Seoul)",
+  "168th Infantry (Seoul)"
+ ],
+ "regimentNote": "The 168th went to the Yunnan front, the 153rd to the oilfields.",
+ "commanders": [
+  {
+   "name": "Takehara Saburo",
+   "ja": "竹原三郎",
+   "from": "1944-01-07"
+  }
+ ],
+ "strengthNote": "About 1,600 men were lost when two transports were sunk on the way to Burma.",
+ "summary": "Raised in Korea at the start of 1944 and shipped to Burma that summer, the 49th fought in pieces. One regiment was nearly destroyed defending Meiktila in March 1945, and the rest of the division failed to win the town back.",
+ "story": [
+  {
+   "date": "1944-06",
+   "title": "Losses at sea",
+   "text": "Two transports were sunk on the passage south, with about 1,600 dead."
+  },
+  {
+   "date": "1944-09",
+   "title": "Yunnan front",
+   "text": "A detachment built on the 168th Infantry joined 33rd Army in the effort to keep the Burma Road closed."
+  },
+  {
+   "date": "1945-03-03",
+   "title": "Meiktila lost",
+   "text": "The 168th Infantry, rushed back to central Burma, was overwhelmed with the rear-area garrison by Indian infantry and tanks."
+  },
+  {
+   "date": "1945-03-12",
+   "title": "Failed counter-attack",
+   "text": "The rest of the division attacked the town with the 18th Division, but the two had no contact with each other and were beaten off."
+  },
+  {
+   "date": "1945-07",
+   "title": "Sittang Bend",
+   "text": "The survivors took part in attacks meant to help the 28th Army escape across the river."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:49th Division (Imperial Japanese Army)",
+  "ja:第49師団 (日本軍)",
+  "en:Battle of Meiktila and Mandalay",
+  "ja:ビルマの戦い",
+  "ja:緬甸方面軍",
+  "bk:ness-1:54",
+  "bk:hayashi-kogun:98",
+  "bk:dunnigan-encyc:330"
+ ],
+ "uncertain": [
+  "Arrival in Burma is not dated; July 1944 is an estimate from a June departure.",
+  "EN says about 2% of the men were Korean; JA says about 20% were Japanese residents of Korea.",
+  "The return to direct control of the Burma Area Army after Meiktila is inferred from the final order of battle.",
+  "EN puts headquarters in Nara, apparently confusing the infantry group it was built from. JA places Thaton in Thailand; it is in Burma.",
+  "September 1944 for the Yunnan detachment is inferred from the dates of the operation.",
+  "Ness's table dates the activation to 27 May 1944 [[bk:ness-1:54]]. JA gives the raising in Seoul as January 1944 and the assignment to Southern Army's order of battle as May [[ja:第49師団 (日本軍)]], so Ness's date may be the overseas mobilisation. The January date is used.",
+  "Faded from March 1945 at lower confidence: JA reports only the 168th Infantry fighting at Meiktila, overrun, and the rest of the division still mobilising or assembling [[ja:ビルマの戦い]]. No strength figures for the division are in the cache.",
+  "Hayashi says the division was whittled away and had lost about half its strength before the 1945 fighting [[bk:hayashi-kogun:98]]; no figures are given, so no weak period is added for 1944 beyond the existing March 1945 one."
+ ],
+ "weak": [
+  [
+   "1945-03",
+   "1945-08",
+   "The 168th Infantry was overrun at Meiktila and the counterattack failed for lack of anti-tank weapons [[ja:ビルマの戦い]]; the division was only partly assembled; lower confidence"
+  ]
+ ]
+}

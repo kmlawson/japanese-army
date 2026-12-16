@@ -1,0 +1,153 @@
+{
+ "id": "d114",
+ "name": "114th Division (first)",
+ "ja": "第114師団",
+ "callsign": null,
+ "kind": "division",
+ "cohort": "wartime37",
+ "home": "Utsunomiya, Tochigi",
+ "raised": "1937-10-12",
+ "ended": "1939-07-22",
+ "fate": "demobilised",
+ "fateNote": "Demobilised, July 1939",
+ "tag": "Hangzhou Bay, Nanjing, then Shandong garrison",
+ "stays": [
+  {
+   "from": "1937-10-12",
+   "th": "JPN",
+   "army": "district",
+   "place": "Utsunomiya",
+   "note": "Raised by the 14th Division’s depot; mobilisation day 1 was 13 October [[bk:senshi-086:388-389]]."
+  },
+  {
+   "from": "1937-11-10",
+   "th": "CCH",
+   "army": "a10",
+   "place": "Hangzhou Bay",
+   "note": "Second landing echelon of 10th Army: the plan was for it to land on 4 November behind the 18th Division, but unloading ran late and it came ashore from about 10 November west of Jinshan, reaching the Jiaxing area on 19 November [[bk:senshi-086:390-391;bk:senshi-086:402-403]]. The 10th Army was formed on 20 October with the 6th, 18th and 114th Divisions [[bk:peattie-battle:176]]. The atlas map of the Shanghai fighting shows the 114th Division, with the 18th Division and the Kunizaki Detachment, on the north shore of Hangzhou Bay near Haining [[bk:zh-atlas:076]]; the ROC account has it still assembling at Jinshan on 13 November [[bk:guo-zhengmian:p0529]]."
+  },
+  {
+   "from": "1937-11-25",
+   "th": "CCH",
+   "army": "a10",
+   "place": "Lake Tai",
+   "note": "Took Changxing on 25 November, Yixing on the 28th and Liyang on 2 December, marching west of Lake Tai against the Chinese 144th Division [[en:Battle of Nanking; bk:senshi-086:420-421;bk:senshi-086:422-423]]."
+  },
+  {
+   "from": "1937-12-10",
+   "th": "CCH",
+   "army": "a10",
+   "place": "Nanjing",
+   "note": "Assaulted the heights south of Nanjing with the 6th Division in the night attack of 10 December [[bk:peattie-battle:178]]; the 150th Infantry entered by the Yuhuamen on 13 December [[ja:第3師団 (日本軍)]]. It had reached Lishui on 4 December and Moling Pass on 7 December [[bk:senshi-086:424-425]]."
+  },
+  {
+   "from": "1937-12-26",
+   "th": "CCH",
+   "army": "a10",
+   "place": "Lake Tai",
+   "note": "Given the Huzhou area as its garrison by Tenth Army's order of 26 December [[bk:senshi-086:430-431]]."
+  },
+  {
+   "from": "1938-02-12",
+   "th": "NCH",
+   "army": "nca",
+   "place": "Baoding",
+   "note": "Removed from 10th Army by order on 10 February and attached to the North China Area Army, which told it on 12 February to wait in the Beijing-Tianjin region, north of the Baoding-Cangzhou line, for Imperial HQ's use. It left on 12 February by way of Shanghai, Dagu and Beijing and reached Baoding at the end of the month [[bk:senshi-086:484-485;bk:senshi-086:486-487]]."
+  },
+  {
+   "from": "1938-04",
+   "th": "NCH",
+   "army": "nca",
+   "place": "Shandong",
+   "note": "Moved on to Shandong and the Xuzhou campaign, then security duty. The month is an assumption from the start of the Xuzhou campaign; the official history volume reaches only February [[bk:senshi-086:486-487]]."
+  },
+  {
+   "from": "1938-11",
+   "th": "NCH",
+   "army": "a12",
+   "place": "Shandong",
+   "note": "One of the two divisions first assigned to 12th Army."
+  }
+ ],
+ "regiments": [
+  "66th Infantry (Utsunomiya)",
+  "102nd Infantry (Mito)",
+  "115th Infantry (Takasaki)",
+  "150th Infantry (Matsumoto)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Suematsu Shigeharu",
+   "ja": "末松茂治",
+   "from": "1937-10-20"
+  },
+  {
+   "name": "Numata Tokushige",
+   "ja": "沼田徳重",
+   "from": "1939-03-09"
+  }
+ ],
+ "strengthNote": "906 killed, 198 dead of illness and 2,527 wounded in China.",
+ "summary": "A reserve division from the northern Kanto that landed at Hangzhou Bay in November 1937 and fought its way to Nanjing. It moved to North China in early 1938 for the Xuzhou campaign and did garrison duty there until it was disbanded. A second 114th Division, raised in Shanxi in July 1944, is a separate unit (d114b).",
+ "story": [
+  {
+   "date": "1937-11-10",
+   "title": "Hangzhou Bay",
+   "text": "The division left Osaka on 30 October. Faulty landing craft stretched the unloading to five days."
+  },
+  {
+   "date": "1937-11",
+   "title": "South-west of Lake Tai",
+   "text": "Sichuanese troops with hidden mountain guns ambushed it in a narrow valley and caused heavy losses before withdrawing."
+  },
+  {
+   "date": "1937-12-10",
+   "title": "Nanjing",
+   "text": "With the 6th Division it stormed the heights guarding the southern gates in the night attack of 10 December [[bk:peattie-battle:178]]. On 13 December its chief of staff ordered two-storey buildings in the south-east sector burned to clear resistance during the street fighting [[bk:peattie-battle:179]]."
+  },
+  {
+   "date": "1938-02-12",
+   "title": "Sent north",
+   "text": "Transferred to the North China Area Army and held near Baoding as a reserve at first; it later fought in the Xuzhou campaign and then guarded occupied territory [[bk:senshi-086:486-487]]."
+  },
+  {
+   "date": "1939-07-22",
+   "title": "Disbanded",
+   "text": "The order came in July. Its commander, Numata, died on 12 August while the division was winding up."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:114th Division (Imperial Japanese Army)",
+  "ja:第114師団 (日本軍)",
+  "ja:第10軍 (日本軍)",
+  "ja:第12軍 (日本軍)",
+  "en:Twelfth Army (Japan)",
+  "en:Battle of Nanking",
+  "ja:第3師団 (日本軍)",
+  "bk:peattie-battle:176",
+  "bk:peattie-battle:178",
+  "bk:peattie-battle:179",
+  "bk:ness-1:88",
+  "bk:zh-atlas:076",
+  "bk:senshi-086:388-389",
+  "bk:senshi-086:402-403",
+  "bk:senshi-086:422-423",
+  "bk:senshi-086:430-431",
+  "bk:senshi-086:484-485",
+  "bk:guo-zhengmian:p0529"
+ ],
+ "uncertain": [
+  "JA gives abolition on 22 July 1939 [[ja:第114師団 (日本軍)]]; EN says the division returned to Japan in September 1939 [[en:114th Division (Imperial Japanese Army)]], so `ended` is the order date and the actual return came later.",
+  "12th Army was ordered formed on 7 November 1938 [[en:Twelfth Army (Japan)]] or 11 November [[ja:第12軍 (日本軍)]]; November is used for the start of that stay.",
+  "Shandong as its garrison area is inferred from 12th Army’s zone; the division pages say only North China.",
+  "The 114th Division raised at Linfen in Shanxi in July 1944 is a separate unit; see d114b.",
+  "The Lake Tai and Nanjing arrival dates are estimates from the end of the battle; the sources used here give only the 13 December entry.",
+  "The 10 December date for Nanjing is now firm: Peattie has the 6th and 114th Divisions attacking the southern heights that night [[bk:peattie-battle:178]]. The Lake Tai date remains an estimate.",
+  "Ness says the 114th was demobilised in August 1939 [[bk:ness-1:88]]; EN says September and JA's order is 22 July. The unit file keeps the order date.",
+  "The Chinese atlas shows the 114th Division on the north shore of Hangzhou Bay with the 18th Division and the Kunizaki Detachment [[bk:zh-atlas:076]]; this agrees with the Tenth Army landing, and the atlas map gives no date.",
+  "Landing: the earlier version of this page dated the landing to 5 November over five days; the official history has the first-wave landing (6th, 18th) on 5 November and the 114th ashore only from about 10 November after delays [[bk:senshi-086:390-391;bk:senshi-086:402-403]].",
+  "Move north: the earlier version of this page had the division in Shandong from 10 February; the official history has it at Baoding at the end of February [[bk:senshi-086:486-487]]. Its Shandong and Xuzhou stay now starts in April, an assumed month."
+ ]
+}

@@ -1,0 +1,2599 @@
+{
+ "group": "ccp",
+ "units": [
+  {
+   "id": "c-8ra-hq",
+   "name": "Eighth Route Army (18th Army Group) forward HQ",
+   "zh": "八路軍總部（第十八集團軍）",
+   "side": "ccp",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-08-25",
+     "to": "1937-09-06",
+     "place": "Yunyang, Jingyang, Shaanxi",
+     "ll": [
+      108.8,
+      34.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Designated the Eighth Route Army General Headquarters on 25 Aug 1937, before moving to Shanxi. Disagreement on the label: the Nationalist 20 Aug 1937 operational instruction already names the Eighth Route Army and confines it to parts of Hebei and Chahar in the First War Zone [[bk:peattie-battle:309]]; the united front was formally announced on 22 Sept 1937 with the Yan'an forces renamed Eighth Route Army [[bk:vandeven-war:144]]. The atlas HQ route map marks the HQ as setting out from Yunyang on 6 Sep 1937 (出发), so the row now ends on 6 Sep; it previously ended 10 Sep [[bk:zh-atlas:105]]. The Nationalist history says the National Military Council appointed Zhu De and Peng Dehuai commander and deputy commander of the 18th Army Group in Aug 1937, with three divisions under Lin Biao, He Long and Liu Bocheng, assigned to the Second War Area in northern Shanxi under Yan Xishan [[bk:hsu-chang:537]].",
+     "src": [
+      "zh:八路軍",
+      "bk:peattie-battle:309",
+      "bk:vandeven-war:144",
+      "bk:zh-atlas:105",
+      "bk:hsu-chang:537"
+     ]
+    },
+    {
+     "from": "1937-09-07",
+     "to": "1937-09-22",
+     "place": "Yunyang to Yangqu (Taiyuan) via Chengcheng, Ronghe and Houma",
+     "ll": [
+      111.3,
+      35.6
+     ],
+     "q": "approx",
+     "r": 150,
+     "ev": "taiyuan",
+     "note": "Route map gives dated stops 13 Sep Chengcheng, 14 Sep Heyang, 15 Sep Zhichuan, 16 Sep Ronghe, 20 Sep Houma, 21 Sep Yangqu (Taiyuan), 22 Sep Hebian; the centre point is the Houma stop, the row is an en-route span [[bk:zh-atlas:105]].",
+     "src": [
+      "bk:zh-atlas:105"
+     ]
+    },
+    {
+     "from": "1937-09-23",
+     "to": "1937-09-30",
+     "place": "Nanru village, Wutai County, Shanxi",
+     "ll": [
+      113.6,
+      38.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "taiyuan",
+     "note": "Zhu De, Peng Dehuai and Ren Bishi moved HQ here to direct the Pingxingguan operations. The atlas route map agrees: Nanru, Wutai on 23 Sep 1937 [[bk:zh-atlas:105]].",
+     "src": [
+      "en:Battle of Pingxingguan",
+      "bk:zh-atlas:105"
+     ]
+    },
+    {
+     "from": "1937-10-01",
+     "to": "1937-12-24",
+     "place": "Wutai - Shouyang - Yushe - Hongdong, Shanxi",
+     "ll": [
+      112.5,
+      37.0
+     ],
+     "q": "approx",
+     "r": 120,
+     "ev": "taiyuan",
+     "note": "Route map gives dated stops 26 Oct Shouyang, 7 Nov Shiguai, 13 Nov Yushe, 16 Nov Guanjun, 22 Nov Hanjiazhuang (near Hongdong), 25 Dec Gaogong: the HQ moved south down the Taiyuan-Changzhi side valleys to the Hongdong area [[bk:zh-atlas:105]]. The centre is a mid-route point.",
+     "src": [
+      "bk:zh-atlas:105"
+     ]
+    },
+    {
+     "from": "1937-12-25",
+     "to": "1938-04-19",
+     "place": "Mamu village, Hongdong, southern Shanxi",
+     "ll": [
+      111.7,
+      36.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Only local evidence was a 1938 HQ photograph captioned Mamu, Hongdong. The atlas route map now dates stops at Gaogong (25 Dec 1937), Mamu (30 Dec 1937), Gu county (21 Feb 1938) and further stops in March and April, all in the Hongdong - Anze - Gu county area; the earlier row ran 1938-01 to 1938-12 at Mamu, which the map shows was only the first stop [[bk:zh-atlas:105]].",
+     "src": [
+      "zh:八路軍",
+      "bk:zh-atlas:105"
+     ]
+    },
+    {
+     "from": "1938-04-20",
+     "to": "1939-07-14",
+     "place": "Qinxian - Wuxiang - Licheng area, southeast Shanxi",
+     "ll": [
+      112.8,
+      36.7
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Route map shows many short stops after 20 Apr 1938 (dates read: 20 Apr, 23 May, 31 Jul, 8 Aug, 12 Dec 1938) in the Qin river - Wuxiang - Licheng country before the HQ settled at Zhuanbi in July 1939 [[bk:zh-atlas:105]]. Individual villages are not given a reliable reading here.",
+     "src": [
+      "bk:zh-atlas:105",
+      "zh:八路軍"
+     ]
+    },
+    {
+     "from": "1939-07-15",
+     "to": "1939-10-10",
+     "place": "Zhuanbi (Licheng), Taihang, southeast Shanxi",
+     "ll": [
+      113.4,
+      36.8
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "The route map flags Zhuanbi as an HQ base of over 100 days and dates arrival 15 Jul 1939 (inset A); village position read off the map [[bk:zh-atlas:105]].",
+     "src": [
+      "bk:zh-atlas:105"
+     ]
+    },
+    {
+     "from": "1939-10-11",
+     "to": "1940-08-19",
+     "place": "Wangjiayu, Taihang, southeast Shanxi",
+     "ll": [
+      113.3,
+      36.85
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "Inset A of the route map dates the move to Wangjiayu on 11 Oct 1939 (a 100-day-plus HQ site) and the return to Zhuanbi on 5 Oct 1940. The earlier row ('Taihang mountains', 1939-01 to 1940-08-19) is replaced; for Jan-Jun 1939 see the previous row [[bk:zh-atlas:105]]. Old reading: front HQ stayed in Shanxi, exact village not in local sources [[zh:八路軍]].",
+     "src": [
+      "bk:zh-atlas:105",
+      "zh:八路軍",
+      "en:Eighth Route Army"
+     ]
+    },
+    {
+     "from": "1940-08-20",
+     "to": "1940-12-05",
+     "place": "Taihang mountains: Wangjiayu until 5 Oct, then Zhuanbi (to 7 Nov), Wujunsi from 8 Nov 1940",
+     "ll": [
+      113.4,
+      36.9
+     ],
+     "q": "approx",
+     "r": 40,
+     "ev": "hundred",
+     "note": "Peng Dehuai and Zuo Quan issued the orders and commanded the Hundred Regiments Offensive; Peng went to the front at Guanjianao in late Oct. Largest Communist operation of the war; the Communists lost about 20,000 casualties in two months and failed to reach their objectives, and Peng Dehuai himself judged the Japanese firepower superior [[bk:peattie-battle:320]]. Van de Ven dates it 20 Aug to 5 Dec 1940 [[bk:vandeven-war:130]]. The atlas route map dates the HQ's moves in this window: Wangjiayu to Zhuanbi on 5 Oct, stops at Shiweng (14 Oct), Xijing (15 Oct), Shuanma (22 Oct), then Qianwu, Maolingdi, Liujiazhuang and Dalinkou (4-7 Nov), reaching Wujunsi on 8 Nov 1940 [[bk:zh-atlas:105]].",
+     "src": [
+      "en:Hundred Regiments Offensive",
+      "bk:peattie-battle:320",
+      "bk:vandeven-war:130",
+      "bk:zh-atlas:105"
+     ]
+    },
+    {
+     "from": "1940-12-06",
+     "to": "1941-06-30",
+     "place": "Wujunsi, Zuoquan, Taihang, southeast Shanxi",
+     "ll": [
+      113.55,
+      37.0
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "Wujunsi is flagged on the route map as an HQ base of over 100 days after the 8 Nov 1940 arrival [[bk:zh-atlas:105]].",
+     "src": [
+      "bk:zh-atlas:105",
+      "zh:八路軍"
+     ]
+    },
+    {
+     "from": "1941-07-01",
+     "to": "1942-05-26",
+     "place": "Mati, Zuoquan, Taihang, southeast Shanxi",
+     "ll": [
+      113.55,
+      36.95
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "Route map dates the HQ's move to Mati on 1 Jul 1941 and flags it as a long-stay base [[bk:zh-atlas:105]]. Peattie's chronology gives Japanese large-scale anti-Communist mopping-up in north China from 15 Aug to 26 Oct 1941 [[bk:peattie-battle:16]]. The Japanese First Army opened its Taihang offensive against the Communist base on 15 May 1942, ending on 10 July [[bk:senshi-050:184-185]][[bk:senshi-050:186-187]].",
+     "src": [
+      "bk:zh-atlas:105",
+      "zh:八路軍",
+      "bk:peattie-battle:16",
+      "bk:senshi-050:184-185",
+      "bk:senshi-050:186-187"
+     ],
+     "vs": [
+      "a1",
+      "d36"
+     ]
+    },
+    {
+     "from": "1942-05-27",
+     "to": "1942-06-16",
+     "place": "Zhuanbi, Licheng, Taihang (temporary withdrawal)",
+     "ll": [
+      113.4,
+      36.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Inset A has two curved arrows between Mati and Zhuanbi dated 27 May and 17 Jun 1942; the render does not show clearly which way each points, read here as an out-and-back withdrawal from Mati. Chief of staff Zuo Quan was killed in this window (25 May 1942 in other accounts) after the front HQ was surprised by the Japanese [[bk:zh-atlas:105]]; the date is not on the map. The Japanese history says a raiding party of the 36th Division was sent ahead of the main force during the second phase (24 May to 7 June) to find the 18th Army Group headquarters, surprised it, and killed its chief of staff in the fight; the commander was wounded (the day printed in the Japanese text is hard to make out) [[bk:senshi-050:186-187]][[bk:senshi-050:190-191]].",
+     "src": [
+      "bk:zh-atlas:105",
+      "zh:八路軍",
+      "bk:senshi-050:186-187",
+      "bk:senshi-050:190-191"
+     ],
+     "vs": [
+      "a1",
+      "d36"
+     ]
+    },
+    {
+     "from": "1942-06-17",
+     "to": "1943-04-19",
+     "place": "Mati, Zuoquan, Taihang, southeast Shanxi",
+     "ll": [
+      113.55,
+      36.95
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "The atlas route map shows no HQ move after 17 Jun 1942 (return to Mati) [[bk:zh-atlas:105]]. The Central Military Commission still kept the army HQ on the Shanxi front; Peattie's chronology puts a Japanese attack on the Taihang bases on 21 Oct 1942 [[bk:peattie-battle:18]]. Earlier reading (kept): 'Taihang mountains, southeast Shanxi' for 1940-12 to 1945-08.",
+     "src": [
+      "zh:八路軍",
+      "bk:peattie-battle:16",
+      "bk:peattie-battle:18",
+      "bk:zh-atlas:105"
+     ]
+    },
+    {
+     "from": "1943-04-20",
+     "to": "1943-05-31",
+     "place": "Taihang military region, Zuoquan-Licheng area, southeast Shanxi",
+     "ll": [
+      113.5,
+      36.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Japanese First Army (with part of the 12th Army) attacked the Taihang base from 20 Apr to 31 May 1943, mainly to destroy the Nationalist 24th Army Group. The Japanese history places the 18th Army Group HQ and the 129th Division HQ in the Taihang military region, then under the deputy commander because Zhu De was in Yan'an. From 14 May the Japanese pushed 13 battalions after the two HQs, which slipped away about 30 km to the north-east of the town named in the text; they were not caught [[bk:senshi-050:358-359]][[bk:senshi-050:364-365]].",
+     "src": [
+      "bk:senshi-050:358-359",
+      "bk:senshi-050:362-363",
+      "bk:senshi-050:364-365"
+     ],
+     "vs": [
+      "a1",
+      "a12",
+      "d36",
+      "d37",
+      "d35",
+      "d69"
+     ]
+    },
+    {
+     "from": "1943-06-01",
+     "to": "1945-08",
+     "place": "Mati, Zuoquan, Taihang, southeast Shanxi",
+     "ll": [
+      113.55,
+      36.95
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "The atlas route map shows no HQ move after 17 Jun 1942 (return to Mati) [[bk:zh-atlas:105]]. The Central Military Commission still kept the army HQ on the Shanxi front; Peattie's chronology puts a Japanese attack on the Taihang bases on 21 Oct 1942 [[bk:peattie-battle:18]]. Earlier reading (kept): 'Taihang mountains, southeast Shanxi' for 1940-12 to 1945-08.",
+     "src": [
+      "zh:八路軍",
+      "bk:peattie-battle:16",
+      "bk:peattie-battle:18",
+      "bk:zh-atlas:105"
+     ]
+    }
+   ],
+   "note": "Front-line headquarters of the Eighth Route Army (renamed 18th Group Army, Sept 1937), under Zhu De and Peng Dehuai, in the Second War Area.",
+   "src": [
+    "zh:八路軍",
+    "en:Eighth Route Army",
+    "bk:zh-atlas:105",
+    "bk:zh-atlas:61"
+   ]
+  },
+  {
+   "id": "c-8ra-yanan",
+   "name": "Yan'an rear area / Shaan-Gan-Ning garrison",
+   "zh": "延安（陝甘寧邊區留守兵團）",
+   "side": "ccp",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-08",
+     "to": "1945-08",
+     "place": "Yan'an, Shaanxi",
+     "ll": [
+      109.5,
+      36.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Yan'an was the CCP centre and the Eighth Route Army's home base; the Left Behind Corps (Xiao Jinguang) held the border region (22,600 men in 1940). Under the 22 Sept 1937 united-front agreement Yan'an became a Special Administrative Region while the Communists kept independent command [[bk:vandeven-war:144]]. On 6 June 1943 Hu Zongnan moved the Yellow River Defense Force north to blockade the Shaan-Gan-Ning base [[bk:peattie-battle:20]]; a US observer mission came to Yan'an in summer 1944 [[bk:peattie-battle:324]]. The atlas base-area map (Aug 1937 - Dec 1940) shows the Shaan-Gan-Ning base area with the Chinese Communist Central Military Commission at Yan'an [[bk:zh-atlas:61]]; the 1941-42 map still shows it as the main solid base [[bk:zh-atlas:185]] and the 1945 map as the Shaan-Gan-Ning base [[bk:zh-atlas:251]].",
+     "src": [
+      "en:New Fourth Army",
+      "en:Eighth Route Army",
+      "bk:vandeven-war:144",
+      "bk:peattie-battle:20",
+      "bk:peattie-battle:324",
+      "bk:zh-atlas:61",
+      "bk:zh-atlas:185",
+      "bk:zh-atlas:251"
+     ]
+    }
+   ],
+   "note": "CCP centre and rear base; the Left Behind Corps of the Eighth Route Army garrisoned Shaan-Gan-Ning.",
+   "src": [
+    "en:New Fourth Army",
+    "en:Eighth Route Army",
+    "bk:zh-atlas:61",
+    "bk:zh-atlas:185",
+    "bk:zh-atlas:251"
+   ]
+  },
+  {
+   "id": "c-8ra115",
+   "name": "115th Division (Eighth Route Army)",
+   "zh": "第一一五師",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-8ra-hq",
+   "rows": [
+    {
+     "from": "1937-09-22",
+     "to": "1937-09-29",
+     "place": "Pingxingguan, Shanxi (Shangzhai - Laoyemiao ambush)",
+     "ll": [
+      113.9,
+      39.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "Lin Biao's 115th ambushed the supply column of the 5th Division's 21st Brigade on 25 Sept (the Pingxingguan ambush). Chinese and Japanese casualty claims differ widely. Two regiments carried out the ambush with the Shanxi Army cooperating; Lin Biao's own report admitted poor coordination and that the troops were not ready for this kind of fighting [[bk:vandeven-war:144]]. Peattie's chronology names the victim as the 5th Division under Itagaki [[bk:peattie-battle:8]] and describes two regiments ambushing the supply train [[bk:peattie-battle:310]].",
+     "src": [
+      "en:Battle of Pingxingguan",
+      "bk:vandeven-war:144",
+      "bk:peattie-battle:8",
+      "bk:peattie-battle:310"
+     ]
+    },
+    {
+     "from": "1937-10",
+     "to": "1937-11",
+     "place": "Wutai / Fanshi, Shanxi (Jin-Cha-Ji)",
+     "ll": [
+      113.6,
+      39.0
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "After Pingxingguan the division was ordered to occupy the Wutai area; Nie Rongzhen's detachment stayed to found Jin-Cha-Ji.",
+     "src": [
+      "en:Jin-Cha-Ji Border Region"
+     ]
+    },
+    {
+     "from": "1937-11",
+     "to": "1938-12",
+     "place": "Fen river valley and southern Shanxi",
+     "ll": [
+      111.6,
+      36.6
+     ],
+     "q": "disputed",
+     "r": 120,
+     "note": "After Taiyuan fell (Nov 1937) the main body, less Nie's detachment, shifted to the Fen valley and southern Shanxi; later movements before 1939 are not in the sources. Disagreement on where the 115th went: van de Ven says that after mid-Nov 1937 Mao ordered the 115th into the mountains of northern Shanxi and that Nie Rongzhen (said to have replaced the wounded Lin Biao) took it to north Hebei [[bk:vandeven-war:145]]; the older reading here is a Fen-valley / southern Shanxi shift of the main body with only Nie's detachment going to Wutai. Nie's detachment founding Jin-Cha-Ji is common ground.",
+     "src": [
+      "zh:八路軍",
+      "bk:vandeven-war:145"
+     ]
+    },
+    {
+     "from": "1939-01",
+     "to": "1945-08",
+     "place": "Yimeng mountains, Shandong (115th HQ and Shandong base)",
+     "ll": [
+      118.1,
+      35.7
+     ],
+     "q": "approx",
+     "r": 150,
+     "note": "Luo Ronghuan and Chen Guang took the HQ and main body into Shandong in 1939 and joined the Shandong Column. Forces ranged across western and southern Shandong; exact HQ moves not in sources. Peattie confirms the 115th was in Shandong by Feb-Mar 1939: on CCP orders it sent its Jiangsu-Shandong-Henan Column south to Lingbi (northeast Anhui) and the main force west of the Jinpu railway [[bk:peattie-battle:318]]. Van de Ven says units built a base in a mountainous region on Shandong's south coast [[bk:vandeven-war:146]]. The 1945 atlas base-area map shows a Shandong base area covering the Yimeng/Linyi and Jiaodong regions [[bk:zh-atlas:251]]; on the 1937-40 map the 115th Division's southward routes reach Shandong [[bk:zh-atlas:61]].",
+     "src": [
+      "zh:八路軍",
+      "zh:抗日根據地",
+      "bk:peattie-battle:318",
+      "bk:vandeven-war:146",
+      "bk:zh-atlas:251",
+      "bk:zh-atlas:61"
+     ]
+    }
+   ],
+   "note": "One of the three original Eighth Route Army divisions (about 15,000 men in 1937 under Lin Biao). From 1939 it was in Shandong, where the 115th HQ and Shandong Column worked together.",
+   "src": [
+    "zh:八路軍",
+    "en:Eighth Route Army",
+    "en:Battle of Pingxingguan",
+    "bk:zh-atlas:251",
+    "bk:zh-atlas:61"
+   ]
+  },
+  {
+   "id": "c-8ra-sd",
+   "name": "Shandong Column (Eighth Route Army)",
+   "zh": "山東縱隊",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-8ra115",
+   "rows": [
+    {
+     "from": "1938-01",
+     "to": "1940-07-31",
+     "place": "Shandong, Yimeng and Jiaodong",
+     "ll": [
+      118.2,
+      36.0
+     ],
+     "q": "approx",
+     "r": 180,
+     "note": "Local militia formed the Shandong Column in 1938; the 115th Division joined it in 1939. In winter 1940 it had about 51,000 men. In 1939 the Eighth Route Army in Shandong inflicted heavy casualties on Qi Zixiu's Shandong Security Forces, Qin Qirong and Shen Honglie [[bk:peattie-battle:317]]; in 1940 Mao ordered the Shandong Communists to grow to 250,000, seize local government and expand into Jiangsu and Anhui [[bk:vandeven-war:147]]. Li names the Japanese 12th Army in Shandong as facing both the Communists and Yu Xuezhong, with the Communists surviving in the Shandong mountains (dates of this phase not given, roughly 1941-42) [[bk:li-north-china:222]]. The 1945 atlas base-area map shows the Shandong base area (Yimeng, Linyi, Jiaodong, Bohai) [[bk:zh-atlas:251]].",
+     "src": [
+      "zh:抗日根據地",
+      "en:Eighth Route Army",
+      "bk:peattie-battle:317",
+      "bk:vandeven-war:147",
+      "bk:li-north-china:222",
+      "bk:zh-atlas:251"
+     ]
+    },
+    {
+     "from": "1940-08-01",
+     "to": "1940-08-31",
+     "place": "Lucun, central Shandong (seat of the Shandong provincial government)",
+     "ll": [
+      118.0,
+      36.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Nationalist history: in Aug 1940 the 18th Army Group sent forces to south Shandong to help Xu Xiangqian's Shandong Column attack Lucun, the Shandong provincial government's seat; Governor Shen Honglie withdrew and the Communists took it on 14 Aug [[bk:hsu-chang:541]][[bk:hsu-chang:542]]. The place is placed from a name only.",
+     "src": [
+      "bk:hsu-chang:541",
+      "bk:hsu-chang:542"
+     ]
+    },
+    {
+     "from": "1940-09-01",
+     "to": "1942-10-26",
+     "place": "Shandong, Yimeng and Jiaodong",
+     "ll": [
+      118.2,
+      36.0
+     ],
+     "q": "approx",
+     "r": 180,
+     "note": "Local militia formed the Shandong Column in 1938; the 115th Division joined it in 1939. In winter 1940 it had about 51,000 men. In 1939 the Eighth Route Army in Shandong inflicted heavy casualties on Qi Zixiu's Shandong Security Forces, Qin Qirong and Shen Honglie [[bk:peattie-battle:317]]; in 1940 Mao ordered the Shandong Communists to grow to 250,000, seize local government and expand into Jiangsu and Anhui [[bk:vandeven-war:147]]. Li names the Japanese 12th Army in Shandong as facing both the Communists and Yu Xuezhong, with the Communists surviving in the Shandong mountains (dates of this phase not given, roughly 1941-42) [[bk:li-north-china:222]]. The 1945 atlas base-area map shows the Shandong base area (Yimeng, Linyi, Jiaodong, Bohai) [[bk:zh-atlas:251]].",
+     "src": [
+      "zh:抗日根據地",
+      "en:Eighth Route Army",
+      "bk:peattie-battle:317",
+      "bk:vandeven-war:147",
+      "bk:li-north-china:222",
+      "bk:zh-atlas:251"
+     ]
+    },
+    {
+     "from": "1942-10-27",
+     "to": "1942-11-11",
+     "place": "Mountains north-west of Yishui, Luzhong",
+     "ll": [
+      118.3,
+      36.05
+     ],
+     "q": "approx",
+     "r": 45,
+     "note": "Japanese 12th Army autumn Luzhong operation: first phase in the mountains north-west of Yishui against the Shandong Column HQ and the 1st Brigade (Wang Jian'an), then a second phase from 2 Nov north of Yishui against Nationalist 113th and 114th Divisions and the Shandong Column's 4th Brigade [[bk:senshi-050:228-229]].",
+     "src": [
+      "bk:senshi-050:228-229"
+     ],
+     "vs": [
+      "a12"
+     ]
+    },
+    {
+     "from": "1942-11-12",
+     "to": "1943-11-09",
+     "place": "Shandong, Yimeng and Jiaodong",
+     "ll": [
+      118.2,
+      36.0
+     ],
+     "q": "approx",
+     "r": 180,
+     "note": "Local militia formed the Shandong Column in 1938; the 115th Division joined it in 1939. In winter 1940 it had about 51,000 men. In 1939 the Eighth Route Army in Shandong inflicted heavy casualties on Qi Zixiu's Shandong Security Forces, Qin Qirong and Shen Honglie [[bk:peattie-battle:317]]; in 1940 Mao ordered the Shandong Communists to grow to 250,000, seize local government and expand into Jiangsu and Anhui [[bk:vandeven-war:147]]. Li names the Japanese 12th Army in Shandong as facing both the Communists and Yu Xuezhong, with the Communists surviving in the Shandong mountains (dates of this phase not given, roughly 1941-42) [[bk:li-north-china:222]]. The 1945 atlas base-area map shows the Shandong base area (Yimeng, Linyi, Jiaodong, Bohai) [[bk:zh-atlas:251]].",
+     "src": [
+      "zh:抗日根據地",
+      "en:Eighth Route Army",
+      "bk:peattie-battle:317",
+      "bk:vandeven-war:147",
+      "bk:li-north-china:222",
+      "bk:zh-atlas:251"
+     ]
+    },
+    {
+     "from": "1943-11-10",
+     "to": "1943-12-09",
+     "place": "Mountains south of Zhangdian, Luzhong and Yimeng",
+     "ll": [
+      118.1,
+      36.2
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Japanese 12th Army autumn 1943 Luzhong operation (10 Nov to 9 Dec) with the 32nd Division (5 battalions), 59th Division (2) and 5th Independent Mixed Brigade (2) against the Shandong military region (commander Wang Jian'an), its 1st and 2nd Brigades (the old Shandong Column) and the Luzhong subregion (about 13,000); the Japanese could not catch the main force. The Chinese account says a small force held out about 20 days in the Yimeng mountains before breaking out [[bk:senshi-050:424-425]][[bk:senshi-050:426-427]].",
+     "src": [
+      "bk:senshi-050:424-425",
+      "bk:senshi-050:426-427"
+     ],
+     "vs": [
+      "d32",
+      "d59",
+      "a12"
+     ]
+    },
+    {
+     "from": "1943-12-10",
+     "to": "1945-08",
+     "place": "Shandong, Yimeng and Jiaodong",
+     "ll": [
+      118.2,
+      36.0
+     ],
+     "q": "approx",
+     "r": 180,
+     "note": "Local militia formed the Shandong Column in 1938; the 115th Division joined it in 1939. In winter 1940 it had about 51,000 men. In 1939 the Eighth Route Army in Shandong inflicted heavy casualties on Qi Zixiu's Shandong Security Forces, Qin Qirong and Shen Honglie [[bk:peattie-battle:317]]; in 1940 Mao ordered the Shandong Communists to grow to 250,000, seize local government and expand into Jiangsu and Anhui [[bk:vandeven-war:147]]. Li names the Japanese 12th Army in Shandong as facing both the Communists and Yu Xuezhong, with the Communists surviving in the Shandong mountains (dates of this phase not given, roughly 1941-42) [[bk:li-north-china:222]]. The 1945 atlas base-area map shows the Shandong base area (Yimeng, Linyi, Jiaodong, Bohai) [[bk:zh-atlas:251]].",
+     "src": [
+      "zh:抗日根據地",
+      "en:Eighth Route Army",
+      "bk:peattie-battle:317",
+      "bk:vandeven-war:147",
+      "bk:li-north-china:222",
+      "bk:zh-atlas:251"
+     ]
+    }
+   ],
+   "note": "Shandong guerrilla force built up from local militia; later the main force of the Shandong Military Region.",
+   "src": [
+    "zh:抗日根據地",
+    "en:Eighth Route Army",
+    "bk:zh-atlas:251"
+   ]
+  },
+  {
+   "id": "c-8ra115-jcj",
+   "name": "Jin-Cha-Ji Military Region (Nie Rongzhen)",
+   "zh": "晉察冀軍區",
+   "side": "ccp",
+   "level": "hq",
+   "parent": "c-8ra115",
+   "rows": [
+    {
+     "from": "1937-11",
+     "to": "1938-09-17",
+     "place": "Wutai, Shanxi",
+     "ll": [
+      113.6,
+      39.0
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Nie Rongzhen founded the first anti-Japanese base, centred on Mount Wutai, in Nov 1937. Li dates the army zone under Nie to Dec 1937 (only about 2,000 troops at first, with Yan Xishan's consent) and a 160-delegate assembly at Fuping in Jan 1938 that set up the border government [[bk:li-north-china:197]] [[bk:li-north-china:198]]; van de Ven has Nie inaugurating the Shanxi-Chahar-Hebei Border Region in Jan 1938 [[bk:vandeven-war:145]]. The Japanese history dates the Jin-Cha-Ji military region to Oct 1937 and lists its subregions as Jixi, Jizhong, Jidong and Pingbei, with the party, army and government centre in the northern mountain area (Beiyue) on the Shanxi-Hebei border [[bk:senshi-050:32-33]].",
+     "src": [
+      "zh:抗日根據地",
+      "en:Jin-Cha-Ji Border Region",
+      "bk:li-north-china:197",
+      "bk:li-north-china:198",
+      "bk:vandeven-war:145",
+      "bk:senshi-050:32-33"
+     ]
+    },
+    {
+     "from": "1938-09-18",
+     "to": "1938-12-25",
+     "place": "Wutai - Fuping, Shanxi/Hebei",
+     "ll": [
+      113.9,
+      38.9
+     ],
+     "q": "approx",
+     "r": 70,
+     "vs": [
+      "d26",
+      "d109",
+      "d110"
+     ],
+     "note": "Anti-encirclement fighting against the North Shanxi and Wuning operations. Eighth Route claims against the 26th Division (25 Sept-1 Oct), the 110th Division (late Sept-Oct) and the 109th Division (18 Sept-31 Oct, 4 Nov Wutai) come from Japanese and Chinese accounts that differ on results.",
+     "src": [
+      "en:Jin-Cha-Ji Border Region"
+     ]
+    },
+    {
+     "from": "1939-01",
+     "to": "1940-08-19",
+     "place": "Wutai - Fuping, Shanxi/Hebei",
+     "ll": [
+      114.0,
+      38.9
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Base area between rail lines; no battle specified in the sources. In spring 1940 ten of the North China Area Army's fourteen divisions were assigned to pacification [[bk:peattie-battle:320]]. A brigade commander, Abe Norihide, was killed in coordinated counter-sweeps between May 1939 and Apr 1940 [[bk:peattie-battle:313]] (place not stated in the book).",
+     "src": [
+      "zh:抗日根據地",
+      "en:Jin-Cha-Ji Border Region",
+      "bk:peattie-battle:320",
+      "bk:peattie-battle:313"
+     ]
+    },
+    {
+     "from": "1940-08-20",
+     "to": "1940-09-21",
+     "place": "Zhengtai railway east, Niangzi Pass to Jingxing",
+     "ll": [
+      114.0,
+      38.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "hundred",
+     "note": "First phase of the Hundred Regiments Offensive: seized Niangzi Pass and wrecked the Jingxing coal mine.",
+     "src": [
+      "en:Hundred Regiments Offensive"
+     ]
+    },
+    {
+     "from": "1940-09-22",
+     "to": "1940-12-05",
+     "place": "Laiyuan - Lingqiu, Hebei/Shanxi",
+     "ll": [
+      114.5,
+      39.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "hundred",
+     "note": "Second phase: Laiyuan-Lingqiu campaign and the capture of Dongtuanbao; then counter-sweeps against Japanese retaliation (Three Alls).",
+     "src": [
+      "en:Hundred Regiments Offensive"
+     ]
+    },
+    {
+     "from": "1940-12-06",
+     "to": "1941-08-14",
+     "place": "Wutai - Fuping, Shanxi/Hebei",
+     "ll": [
+      114.0,
+      38.9
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Base shrinking after the Hundred Regiments; Japanese Three Alls pacification began.",
+     "src": [
+      "zh:抗日根據地",
+      "en:Hundred Regiments Offensive"
+     ]
+    },
+    {
+     "from": "1941-08-15",
+     "to": "1941-10-26",
+     "place": "Wutai - Fuping, Shanxi/Hebei",
+     "ll": [
+      114.0,
+      38.9
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "nca"
+     ],
+     "note": "Large-scale Japanese anti-Communist mopping-up in north China, listed in the chronology without naming the base [[bk:peattie-battle:16]]; the North China Area Army under Okamura had turned to terror, relocation and plunder from mid-1941 [[bk:peattie-battle:39]]. The Japanese First Army also planned to concentrate on the Communists in the Wutai area after its Sept 1941 truce with Yan Xishan [[bk:li-north-china:222]].",
+     "src": [
+      "bk:peattie-battle:16",
+      "bk:peattie-battle:39",
+      "bk:li-north-china:222"
+     ]
+    },
+    {
+     "from": "1941-10-27",
+     "to": "1942-04-30",
+     "place": "Wutai - Fuping, Shanxi/Hebei",
+     "ll": [
+      113.9,
+      38.9
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a1"
+     ],
+     "note": "First Army effort against the Communists around Wutai after the Sept 1941 truce with Yan Xishan, later judged mistaken because the Communists proved elusive; the truce was cancelled in May 1942 [[bk:li-north-china:222]].",
+     "src": [
+      "bk:li-north-china:222"
+     ]
+    },
+    {
+     "from": "1942-05-01",
+     "to": "1942-06-30",
+     "place": "Central Hebei base area",
+     "ll": [
+      115.3,
+      38.3
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "nca",
+      "d41",
+      "d110"
+     ],
+     "note": "The 1 May 1942 mopping-up of the central Hebei base area, the most brutal of the war: Communists were pushed into a narrow triangle, one zone fell from 4,500 to 2,000 soldiers and the military district suffered 10,000 casualties [[bk:peattie-battle:322]]. By 1943 the Japanese had 1,753 strongpoints there [[bk:peattie-battle:321]]. The Japanese plan called for the 41st Division, the 9th Independent Mixed Brigade, a 110th Division detachment, the 26th Division and the 27th Division's strength to encircle the Jizhong military region (Lu Zhengcao) in two weeks; the 3-4 May main force split up and escaped, and the operation ran 1 May to 20 Jun [[bk:senshi-050:156-157]][[bk:senshi-050:158-159]][[bk:senshi-050:162-163]]. A Japanese detachment under Sakamoto fought at Songzhuang on 8-10 June; the Japanese record gives 264 Chinese dead and 36 Japanese killed, while the Chinese account claims that a Japanese commander named Sakamoto was killed in an ambush on 9 June, a point the Japanese history contradicts by saying Sakamoto survived [[bk:senshi-050:180-181]].",
+     "src": [
+      "bk:peattie-battle:321",
+      "bk:peattie-battle:322",
+      "bk:senshi-050:156-157",
+      "bk:senshi-050:158-159",
+      "bk:senshi-050:162-163",
+      "bk:senshi-050:180-181"
+     ]
+    },
+    {
+     "from": "1942-07",
+     "to": "1942-09-26",
+     "place": "Wutai - Fuping, Shanxi/Hebei",
+     "ll": [
+      114.0,
+      38.9
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Base reduced but intact; Japanese strength spread thin over blockhouses after summer 1942 (fewer than thirty men each) [[bk:peattie-battle:322]].",
+     "src": [
+      "bk:peattie-battle:322"
+     ]
+    },
+    {
+     "from": "1942-09-27",
+     "to": "1942-10",
+     "place": "Wutai - Fuping, Shanxi/Hebei",
+     "ll": [
+      114.0,
+      38.9
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "nca"
+     ],
+     "note": "Japanese autumn mopping-up operations against the Jin-Cha-Ji base began on 27 Sept 1942 [[bk:peattie-battle:18]]; end date not given.",
+     "src": [
+      "bk:peattie-battle:18"
+     ]
+    },
+    {
+     "from": "1942-11",
+     "to": "1943-04-17",
+     "place": "Wutai - Fuping, Shanxi/Hebei",
+     "ll": [
+      114.0,
+      38.9
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Between large sweeps; the base was back to its 1940 size in 1943.",
+     "src": [
+      "zh:抗日根據地"
+     ]
+    },
+    {
+     "from": "1943-04-18",
+     "to": "1943-05-11",
+     "place": "Jixi: Pingshan - Tang County - Quyang (Jin-Cha-Ji 3rd and 4th subregions)",
+     "ll": [
+      114.4,
+      38.6
+     ],
+     "q": "approx",
+     "r": 45,
+     "note": "Japanese spring 1943 western Hebei ('Ha' operation) under the 110th Division against the military region's 3rd and 4th subregions: first phase 18 to 28 Apr around the region HQ at Huikou, Pingshan (about 15,000 Communist troops estimated); second phase 29 Apr to 10 May from Quyang and Wanxian toward Junchengxian. The Communists scattered; the Japanese counted 518 dead and 316 prisoners in the first phase and 560 and 263 by 5 May in the second [[bk:senshi-050:354-355]][[bk:senshi-050:356-357]].",
+     "src": [
+      "bk:senshi-050:354-355",
+      "bk:senshi-050:356-357"
+     ],
+     "vs": [
+      "d110"
+     ]
+    },
+    {
+     "from": "1943-05-12",
+     "to": "1943-09-15",
+     "place": "Wutai - Fuping, Shanxi/Hebei",
+     "ll": [
+      114.0,
+      38.9
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Quieter spell as Japanese units were drawn off towards Ichigo from the second half of 1943 [[bk:peattie-battle:324]].",
+     "src": [
+      "bk:peattie-battle:324"
+     ]
+    },
+    {
+     "from": "1943-09-16",
+     "to": "1943-12-10",
+     "place": "Jin-Cha-Ji base: Fuping - Wutai - Lingshou, western Hebei",
+     "ll": [
+      114.0,
+      38.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Japanese autumn 1943 western Hebei ('O') operation, begun 16 Sept against the military region's 3rd and 4th subregions with the 63rd, 110th and 26th Divisions and the 3rd Independent Mixed Brigade; phase 2 from 2 Oct and phase 3 from 24 Oct, extended a month to 10 Dec. The Japanese took few prisoners in September and then more, and claim 4,300 dead and 2,600 prisoners. The Chinese account calls it a three-month sweep from 16 Sept to 15 Dec with up to 40,000 men [[bk:senshi-050:404-405]][[bk:senshi-050:406-407]][[bk:senshi-050:408-409]][[bk:peattie-battle:20]]. Japanese 26th Division commander's diary: the Communists avoided the first rush and later countered [[bk:senshi-050:420-421]].",
+     "src": [
+      "bk:senshi-050:404-405",
+      "bk:senshi-050:406-407",
+      "bk:senshi-050:408-409",
+      "bk:senshi-050:420-421",
+      "bk:peattie-battle:20"
+     ],
+     "vs": [
+      "d63",
+      "d110",
+      "d26"
+     ]
+    },
+    {
+     "from": "1943-12-11",
+     "to": "1945-08",
+     "place": "Wutai - Fuping, Shanxi/Hebei",
+     "ll": [
+      114.0,
+      38.9
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Base back at its 1940 size; early 1944 directive to concentrate and attack puppet posts [[bk:peattie-battle:324]]. The 1945 atlas base-area map labels a Jin-Cha-Ji base (west of Beiping, Wutai and Fuping area) [[bk:zh-atlas:251]]; on the 1941-42 map it is shown mostly as guerrilla zone (stippled) with only patches of solid base [[bk:zh-atlas:185]], which fits the uncertainty here.",
+     "src": [
+      "zh:抗日根據地",
+      "bk:peattie-battle:324",
+      "bk:zh-atlas:251",
+      "bk:zh-atlas:185"
+     ]
+    }
+   ],
+   "note": "Nie Rongzhen's base command behind the Japanese lines, originally detached from the 115th Division.",
+   "src": [
+    "zh:抗日根據地",
+    "en:Jin-Cha-Ji Border Region",
+    "en:Hundred Regiments Offensive",
+    "bk:peattie-battle:322",
+    "bk:li-north-china:222",
+    "bk:zh-atlas:251",
+    "bk:zh-atlas:185"
+   ]
+  },
+  {
+   "id": "c-8ra120",
+   "name": "120th Division (Eighth Route Army)",
+   "zh": "第一二〇師",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-8ra-hq",
+   "rows": [
+    {
+     "from": "1937-09-17",
+     "to": "1937-10-31",
+     "place": "Yanmen Pass, northern Shanxi",
+     "ll": [
+      112.9,
+      39.2
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "taiyuan",
+     "note": "Ordered to advance towards Yanmen Pass after crossing the Yellow River in early Sept 1937.",
+     "src": [
+      "en:Battle of Pingxingguan"
+     ]
+    },
+    {
+     "from": "1937-11",
+     "to": "1940-08-19",
+     "place": "Northwest Shanxi, north Tongpu railway",
+     "ll": [
+      112.3,
+      39.0
+     ],
+     "q": "approx",
+     "r": 120,
+     "note": "After Taiyuan fell the division stayed in northwest Shanxi along the northern Tongpu railway, using small-group guerrilla tactics. By 1940 it had five formations, 51,000 men. Van de Ven: after mid-Nov 1937 Mao ordered the 120th to northwest Shanxi [[bk:vandeven-war:145]]. By fall 1938 elements had gone north of the Peking-Suiyuan railway (Chahar base), others with Jin-Cha-Ji forces into east Hebei west of Peking, and others into the Daqing mountains [[bk:peattie-battle:310]]. The 359th Brigade over-recruited in late 1938 [[bk:peattie-battle:320]].",
+     "src": [
+      "zh:八路軍",
+      "en:Eighth Route Army",
+      "bk:vandeven-war:145",
+      "bk:peattie-battle:310",
+      "bk:peattie-battle:320"
+     ]
+    },
+    {
+     "from": "1940-08-20",
+     "to": "1940-12-05",
+     "place": "Northern Tongpu railway and Fen-Li highway, Shanxi",
+     "ll": [
+      112.3,
+      38.7
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "hundred",
+     "note": "Hundred Regiments Offensive: attacked the north Tongpu railway and the Fen-Li road to stop reinforcement of the Zhengtai line. On 28 Oct the 358th Brigade fought the 2nd Independent Mixed Brigade at Zhangjiawan.",
+     "src": [
+      "en:Hundred Regiments Offensive",
+      "en:Jin-Cha-Ji Border Region"
+     ]
+    },
+    {
+     "from": "1940-12-06",
+     "to": "1943-09-25",
+     "place": "Northwest Shanxi and Jin-Sui",
+     "ll": [
+      111.9,
+      38.9
+     ],
+     "q": "approx",
+     "r": 120,
+     "note": "Northwest Shanxi and Daqingshan merged into the Jin-Sui border region in 1942. The 1945 atlas base-area map labels a Jin-Sui base (northwest Shanxi and Suiyuan) [[bk:zh-atlas:251]]; the 1941-42 map shows the northwest-Shanxi base as solid [[bk:zh-atlas:185]].",
+     "src": [
+      "zh:抗日根據地",
+      "bk:zh-atlas:251",
+      "bk:zh-atlas:185"
+     ]
+    },
+    {
+     "from": "1943-09-26",
+     "to": "1943-11-10",
+     "place": "Xingxian - Linxian, northwest Shanxi (Jin-Sui military region)",
+     "ll": [
+      111.0,
+      38.2
+     ],
+     "q": "approx",
+     "r": 45,
+     "note": "Japanese First Army autumn operation against the northwest Shanxi (Jin-Sui) military region, which lay on the route from Yan'an to north China: the 3rd Independent Mixed Brigade from Ningwu and the 69th Division from Lishi swept the base along the Yellow river from 26 Sept to early Nov 1943; few Communists were caught [[bk:senshi-050:422-423]].",
+     "src": [
+      "bk:senshi-050:422-423",
+      "bk:senshi-050:406-407"
+     ],
+     "vs": [
+      "d69",
+      "a1"
+     ]
+    },
+    {
+     "from": "1943-11-11",
+     "to": "1945-08",
+     "place": "Northwest Shanxi and Jin-Sui",
+     "ll": [
+      111.9,
+      38.9
+     ],
+     "q": "approx",
+     "r": 120,
+     "note": "Northwest Shanxi and Daqingshan merged into the Jin-Sui border region in 1942. The 1945 atlas base-area map labels a Jin-Sui base (northwest Shanxi and Suiyuan) [[bk:zh-atlas:251]]; the 1941-42 map shows the northwest-Shanxi base as solid [[bk:zh-atlas:185]].",
+     "src": [
+      "zh:抗日根據地",
+      "bk:zh-atlas:251",
+      "bk:zh-atlas:185"
+     ]
+    }
+   ],
+   "note": "He Long's division, about 14,000 men in 1937; it held northwest Shanxi and later the Jin-Sui base.",
+   "src": [
+    "zh:八路軍",
+    "en:Eighth Route Army",
+    "en:Battle of Pingxingguan",
+    "zh:抗日根據地",
+    "bk:zh-atlas:251",
+    "bk:zh-atlas:185"
+   ]
+  },
+  {
+   "id": "c-8ra129",
+   "name": "129th Division (Eighth Route Army)",
+   "zh": "第一二九師",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-8ra-hq",
+   "rows": [
+    {
+     "from": "1937-10",
+     "to": "1937-11",
+     "place": "Heshun (Shiguai), eastern Shanxi",
+     "ll": [
+      113.4,
+      37.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "taiyuan",
+     "note": "Main bodies of the 115th and 129th moved south to Heshun before the Taiyuan battle ended, and 129th elements began building a base in southeast Shanxi. Van de Ven: the 129th deployed east of Taiyuan in Sept 1937 [[bk:vandeven-war:144]].",
+     "src": [
+      "zh:八路軍",
+      "bk:vandeven-war:144"
+     ]
+    },
+    {
+     "from": "1937-12",
+     "to": "1938-06-11",
+     "place": "Taihang mountains, southeast Shanxi / southwest Hebei",
+     "ll": [
+      113.6,
+      36.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Liu Bocheng, Xu Xiangqian and Deng Xiaoping built the Jin-Ji-Yu base. After mid-Nov 1937 Mao ordered the 129th to the Taihang mountains in southeast Shanxi to build a base [[bk:vandeven-war:145]], and the Taihang and Taiyue core was the one terrain the Japanese could not easily reach [[bk:peattie-battle:311]].",
+     "src": [
+      "zh:八路軍",
+      "zh:抗日根據地",
+      "bk:vandeven-war:145",
+      "bk:peattie-battle:311"
+     ]
+    },
+    {
+     "from": "1938-06-12",
+     "to": "1938-10-27",
+     "place": "Pinghan railway line, Hebei/Henan",
+     "ll": [
+      114.3,
+      36.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "wuhan",
+     "note": "Raided Japanese along the Beijing-Hankow railway in step with the Wuhan campaign. Peattie confirms that 129th and 115th elements moved from the Taihang to the north Henan plains flanking the Peking-Hankow railway by fall 1938 [[bk:peattie-battle:310]].",
+     "src": [
+      "zh:抗日根據地",
+      "bk:peattie-battle:310"
+     ]
+    },
+    {
+     "from": "1938-10-28",
+     "to": "1940-08-19",
+     "place": "Taihang mountains, southeast Shanxi / southwest Hebei",
+     "ll": [
+      113.6,
+      36.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Base area; 1940 strength given as 56,000 in Taihang, Taiyue and south Hebei subareas. Nationalist history: in Jan 1940 the 129th and 115th Divisions with other Communist forces attacked Sun Liangcheng's and Gao Shuxun's troops in central and southern Hebei, and in June-July 1940 pressed them back north of the Yellow River; Xu Xiangqian's units raced to Shandong after March 1939 [[bk:hsu-chang:539]][[bk:hsu-chang:540]].",
+     "src": [
+      "en:Eighth Route Army",
+      "bk:hsu-chang:539",
+      "bk:hsu-chang:540"
+     ]
+    },
+    {
+     "from": "1940-08-20",
+     "to": "1940-12-05",
+     "place": "Zhengtai railway west, Niangzi Pass to Yuci; Yushe-Liaoxian",
+     "ll": [
+      113.4,
+      37.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a1"
+     ],
+     "ev": "hundred",
+     "note": "Western Zhengtai railway section; Yushe-Liaoxian campaign in the second phase. On 1-11 Sept the Japanese First Army ran the Central Shanxi Operation against it. In late Oct the 386th Brigade fought at Guanjianao.",
+     "src": [
+      "en:Hundred Regiments Offensive"
+     ]
+    },
+    {
+     "from": "1940-12-06",
+     "to": "1942-05-14",
+     "place": "Taihang mountains, southeast Shanxi / southwest Hebei",
+     "ll": [
+      113.6,
+      36.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Three Alls sweeps devastated the Taihang and Taiyue areas from late 1940; Taihang base 1941-42 had been much reduced.",
+     "src": [
+      "en:Hundred Regiments Offensive",
+      "zh:八路軍"
+     ]
+    },
+    {
+     "from": "1942-05-15",
+     "to": "1942-07-10",
+     "place": "Taihang base around Shexian, Henan-Shanxi border",
+     "ll": [
+      113.7,
+      36.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Japanese First Army operation against the Jin-Ji-Lu-Yu border region ('C' operation) from 15 May to 10 Jul 1942: first phase along the Qin river, second phase (24 May to 7 Jun) from the north into the Shexian base area, third (8 to 19 Jun) from the south. Japanese forces were the 36th and 69th Divisions and independent mixed brigades, helped by the 110th Division's brigades; the Communists scattered, but the First Army overran the 18th Army Group HQ and seized large stocks [[bk:senshi-050:184-185]][[bk:senshi-050:186-187]][[bk:senshi-050:190-191]][[bk:senshi-050:194-195]].",
+     "src": [
+      "bk:senshi-050:184-185",
+      "bk:senshi-050:186-187",
+      "bk:senshi-050:190-191",
+      "bk:senshi-050:194-195"
+     ],
+     "vs": [
+      "a1",
+      "d36",
+      "d69",
+      "d110"
+     ]
+    },
+    {
+     "from": "1942-07-11",
+     "to": "1942-10-20",
+     "place": "Taihang mountains, southeast Shanxi / southwest Hebei",
+     "ll": [
+      113.6,
+      36.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Three Alls sweeps devastated the Taihang and Taiyue areas from late 1940; Taihang base 1941-42 had been much reduced.",
+     "src": [
+      "en:Hundred Regiments Offensive",
+      "zh:八路軍"
+     ]
+    },
+    {
+     "from": "1942-10-21",
+     "to": "1943-04-19",
+     "place": "Taihang mountains, southeast Shanxi / southwest Hebei",
+     "ll": [
+      113.6,
+      36.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Japanese attacks on the Communist bases in the Taihang mountains from 21 Oct 1942 [[bk:peattie-battle:18]]. In mid-July 1943 the Japanese 35th Division HQ with 59th Division units cleared Communist forces near the provincial border (Taihang summer operation). The 1945 atlas base-area map labels a Jin-Ji-Lu-Yu (Shanxi-Hebei-Shandong-Henan) base covering the Taihang mountains [[bk:zh-atlas:251]]; in 1941-42 it is mostly stippled guerrilla zone around a solid Taihang core [[bk:zh-atlas:185]].",
+     "src": [
+      "en:Hundred Regiments Offensive",
+      "bk:peattie-battle:18",
+      "ja:第35師団 (日本軍)",
+      "ja:第59師団 (日本軍)",
+      "bk:zh-atlas:251",
+      "bk:zh-atlas:185"
+     ]
+    },
+    {
+     "from": "1943-04-20",
+     "to": "1943-05-31",
+     "place": "Taihang military region, Shexian area, Henan-Shanxi border",
+     "ll": [
+      113.7,
+      36.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Japanese spring 1943 Taihang operation (20 Apr to 31 May). Japanese record calls the Taihang military region (commander Liu Bocheng, 129th Division) the most elite of the border-region forces; most Japanese effort went against the Nationalist 24th Army Group, and from 14 May a pursuit force chased the 18th Army Group and 129th Division HQs without catching them. The Japanese counted few Communist casualties [[bk:senshi-050:358-359]][[bk:senshi-050:364-365]].",
+     "src": [
+      "bk:senshi-050:358-359",
+      "bk:senshi-050:364-365"
+     ],
+     "vs": [
+      "a1",
+      "d36",
+      "d37",
+      "d69",
+      "d35"
+     ]
+    },
+    {
+     "from": "1943-06-01",
+     "to": "1943-08-14",
+     "place": "Taihang mountains, southeast Shanxi / southwest Hebei",
+     "ll": [
+      113.6,
+      36.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Japanese attacks on the Communist bases in the Taihang mountains from 21 Oct 1942 [[bk:peattie-battle:18]]. In mid-July 1943 the Japanese 35th Division HQ with 59th Division units cleared Communist forces near the provincial border (Taihang summer operation). The 1945 atlas base-area map labels a Jin-Ji-Lu-Yu (Shanxi-Hebei-Shandong-Henan) base covering the Taihang mountains [[bk:zh-atlas:251]]; in 1941-42 it is mostly stippled guerrilla zone around a solid Taihang core [[bk:zh-atlas:185]].",
+     "src": [
+      "en:Hundred Regiments Offensive",
+      "bk:peattie-battle:18",
+      "ja:第35師団 (日本軍)",
+      "ja:第59師団 (日本軍)",
+      "bk:zh-atlas:251",
+      "bk:zh-atlas:185"
+     ]
+    },
+    {
+     "from": "1943-08-15",
+     "to": "1943-09-02",
+     "place": "Linxian (Linzhou), northern Henan",
+     "ll": [
+      113.8,
+      36.1
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "After the Nationalist 24th Army Group collapsed, Communist units moved into northern Henan; in mid-Aug 1943 they attacked the Chinese garrisons at Linxian and a neighbouring town, which fell back, and the Japanese 35th Division counter-attacked for about two weeks from 19 Aug [[bk:senshi-050:368-369]].",
+     "src": [
+      "bk:senshi-050:368-369"
+     ],
+     "vs": [
+      "d35"
+     ]
+    },
+    {
+     "from": "1943-09-03",
+     "to": "1945-08",
+     "place": "Taihang mountains, southeast Shanxi / southwest Hebei",
+     "ll": [
+      113.6,
+      36.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Japanese attacks on the Communist bases in the Taihang mountains from 21 Oct 1942 [[bk:peattie-battle:18]]. In mid-July 1943 the Japanese 35th Division HQ with 59th Division units cleared Communist forces near the provincial border (Taihang summer operation). The 1945 atlas base-area map labels a Jin-Ji-Lu-Yu (Shanxi-Hebei-Shandong-Henan) base covering the Taihang mountains [[bk:zh-atlas:251]]; in 1941-42 it is mostly stippled guerrilla zone around a solid Taihang core [[bk:zh-atlas:185]].",
+     "src": [
+      "en:Hundred Regiments Offensive",
+      "bk:peattie-battle:18",
+      "ja:第35師団 (日本軍)",
+      "ja:第59師団 (日本軍)",
+      "bk:zh-atlas:251",
+      "bk:zh-atlas:185"
+     ]
+    }
+   ],
+   "note": "Liu Bocheng's division, about 13,000 men in 1937; it founded the Taihang base and the Jin-Ji-Lu-Yu border region.",
+   "src": [
+    "zh:八路軍",
+    "en:Eighth Route Army",
+    "zh:抗日根據地",
+    "bk:zh-atlas:251",
+    "bk:zh-atlas:185"
+   ]
+  },
+  {
+   "id": "c-n4a-hq",
+   "name": "New Fourth Army HQ",
+   "zh": "新編第四軍軍部",
+   "side": "ccp",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-12-25",
+     "to": "1938-01-05",
+     "place": "Hankou",
+     "ll": [
+      114.3,
+      30.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Army founded at Hankou on 25 Dec 1937. Peattie's chronology dates the organisation of the Communist forces south of the Yangtze into the New Fourth Army, with Ye Ting as commander, to 12 Oct 1937 [[bk:peattie-battle:8]]; the Hankou founding date is from the Wikipedia pages. The Nationalist history says the corps, of four columns and about a division in strength, was assigned to the Third War Area for guerrilla action between Nanjing and Wuhu under Gu Zhutong [[bk:hsu-chang:537]].",
+     "src": [
+      "en:New Fourth Army",
+      "bk:peattie-battle:8",
+      "bk:hsu-chang:537"
+     ]
+    },
+    {
+     "from": "1938-01-06",
+     "to": "1938-03",
+     "place": "Nanchang",
+     "ll": [
+      115.9,
+      28.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Moved to Nanchang on 6 Jan 1938 as the detachments started for the front.",
+     "src": [
+      "en:New Fourth Army",
+      "zh:新四軍"
+     ]
+    },
+    {
+     "from": "1938-04",
+     "to": "1938-06",
+     "place": "Yansi, Shexian, southern Anhui",
+     "ll": [
+      118.4,
+      29.9
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "HQ moved from Nanchang to Yansi near Shexian; date between spring 1938 and its move to Yunling is not given. By April 1939 the army had grown to twelve regiments and 10,000 men from three companies of about 300 [[bk:peattie-battle:318]].",
+     "src": [
+      "zh:新四軍",
+      "bk:peattie-battle:318"
+     ]
+    },
+    {
+     "from": "1938-07",
+     "to": "1941-01-03",
+     "place": "Yunling, Jing County, southern Anhui",
+     "ll": [
+      118.4,
+      30.4
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "HQ in Jing County is documented; dates of the move to Yunling are not in cached sources.",
+     "src": [
+      "en:New Fourth Army"
+     ]
+    },
+    {
+     "from": "1941-01-04",
+     "to": "1941-01-14",
+     "place": "Maolin, southern Anhui",
+     "ll": [
+      118.55,
+      30.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Wannan (New Fourth Army) Incident: the southern Anhui column of about 9,000 was surrounded around Maolin from 6 Jan by eight Nationalist divisions (80,000+) under Gu Zhutong and Shangguan Yunxiang. About 2,000 broke out; Ye Ting was detained and Xiang Ying killed. The Nationalists disbanded the army on 17 Jan. Casualty readings differ: Peattie puts the HQ detachment at about 9,000 with only about 1,000 escaping [[bk:peattie-battle:319]]; van de Ven says 10,000 were killed in a three-day battle after one division moved in an unexpected direction, with Ye Ting arrested and Xiang Ying killed [[bk:vandeven-war:148]]. The earlier Huangqiao clash (1-6 Oct 1940) with Han Deqin had preceded it [[bk:peattie-battle:14]]. The Nationalist history dates the clash from 5 Jan 1941, when seven Communist regiments attacked the 40th Division at Sanxi; the Third War Area acted from 6 to 14 Jan, and the corps's designation was cancelled on 17 Jan [[bk:hsu-chang:543]].",
+     "src": [
+      "zh:新四軍",
+      "en:New Fourth Army",
+      "bk:peattie-battle:319",
+      "bk:vandeven-war:148",
+      "bk:peattie-battle:14",
+      "bk:hsu-chang:543"
+     ]
+    },
+    {
+     "from": "1941-01-25",
+     "to": "1942-12",
+     "place": "Yancheng, northern Jiangsu",
+     "ll": [
+      120.15,
+      33.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "New HQ announced at Yancheng on 25 Jan 1941 under acting commander Chen Yi, built on the Central China Command set up in Nov 1940. Peattie's chronology gives 28 Jan 1941 for the re-establishment in northern Jiangsu, with 90,000 troops [[bk:peattie-battle:15]]; the 25 Jan date is from the Chinese Wikipedia page.",
+     "src": [
+      "zh:新四軍",
+      "bk:peattie-battle:15"
+     ]
+    },
+    {
+     "from": "1943-01",
+     "to": "1945-08",
+     "place": "Huainan (east of the Jinpu railway)",
+     "ll": [
+      118.6,
+      32.7
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Move of HQ to Huainan was given in the task brief; neither the date nor the town appears in the cached sources.",
+     "src": [
+      "zh:新四軍"
+     ]
+    }
+   ],
+   "note": "HQ of the Communist New Fourth Army, established Dec 1937 and reformed after the January 1941 incident.",
+   "src": [
+    "en:New Fourth Army",
+    "zh:新四軍"
+   ]
+  },
+  {
+   "id": "c-n4a-d1",
+   "name": "1st Detachment (New Fourth Army)",
+   "zh": "新四軍第一支隊",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-n4a-hq",
+   "rows": [
+    {
+     "from": "1938-04",
+     "to": "1940-09",
+     "place": "Maoshan, Jurong, southern Jiangsu",
+     "ll": [
+      119.3,
+      31.8
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Chen Yi's detachment (2,300 men) went to the front in southern Jiangsu; Maoshan was a base in spring 1938. After Zhou Enlai's visit of 23 Feb 1939, two regiments of the First Column crossed the Yangtze to Yangzhong, Daqiao and Taishan and six regiments went east into the Suzhou-Taicang-Wuxi-Jiangyin area [[bk:peattie-battle:318]]; Peattie speaks of columns, and the mapping from the 1938 detachments is not given.",
+     "src": [
+      "en:New Fourth Army",
+      "zh:新四軍",
+      "bk:peattie-battle:318"
+     ]
+    },
+    {
+     "from": "1940-10-01",
+     "to": "1940-10-10",
+     "place": "Huangqiao, east of Taixing, northern Jiangsu",
+     "ll": [
+      120.3,
+      32.2
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Huangqiao incident. Nationalist history: Chen Yi's New Fourth Army units, which had crossed the Yangtze to the north in July 1940, took Huangqiao in Aug and Jiangyan in Sept, and in early Oct joined Eighth Route Army units (including a brigade of the 115th Division under Huang Kecheng) in an enveloping attack on Han Deqin's forces; the 89th Army's commander and 5,000 men were killed [[bk:hsu-chang:542]]. Peattie and van de Ven date the Huangqiao fight 1-6 Oct (see the Subei base).",
+     "src": [
+      "bk:hsu-chang:542",
+      "bk:peattie-battle:14",
+      "bk:vandeven-war:148"
+     ]
+    }
+   ],
+   "note": "Chen Yi's detachment, one of four formed in spring 1938; operated in southern Jiangsu.",
+   "src": [
+    "en:New Fourth Army",
+    "zh:新四軍"
+   ]
+  },
+  {
+   "id": "c-n4a-d2",
+   "name": "2nd Detachment (New Fourth Army)",
+   "zh": "新四軍第二支隊",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-n4a-hq",
+   "rows": [
+    {
+     "from": "1938-04",
+     "to": "1940-09",
+     "place": "Southern Anhui (Wannan) / Jiangnan front",
+     "ll": [
+      118.3,
+      30.9
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Zhang Dingcheng's detachment (1,800 men) operated in southern Anhui and southern Jiangsu. Peattie has four regiments of a Second Column moving north from the Lake Tai region across the Yangtze to Yizheng, Liuhe and Tianchang after Feb 1939 [[bk:peattie-battle:318]]; whether this is the 2nd Detachment is not stated.",
+     "src": [
+      "en:New Fourth Army",
+      "zh:新四軍",
+      "bk:peattie-battle:318"
+     ]
+    }
+   ],
+   "note": "Zhang Dingcheng's detachment, formed spring 1938.",
+   "src": [
+    "en:New Fourth Army",
+    "zh:新四軍"
+   ]
+  },
+  {
+   "id": "c-n4a-d3",
+   "name": "3rd Detachment (New Fourth Army)",
+   "zh": "新四軍第三支隊",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-n4a-hq",
+   "rows": [
+    {
+     "from": "1938-04",
+     "to": "1941-01-03",
+     "place": "Southern Anhui (Maojiayuan area)",
+     "ll": [
+      118.2,
+      30.3
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Zhang Yunyi's detachment (2,100 men) in southern Anhui; in early Nov 1938 the New Fourth Army repulsed a Japanese attack at Maojiayuan.",
+     "src": [
+      "en:New Fourth Army",
+      "zh:新四軍"
+     ]
+    }
+   ],
+   "note": "Zhang Yunyi's detachment; in southern Anhui until the Incident.",
+   "src": [
+    "en:New Fourth Army",
+    "zh:新四軍"
+   ]
+  },
+  {
+   "id": "c-n4a-d4",
+   "name": "4th Detachment (New Fourth Army)",
+   "zh": "新四軍第四支隊",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-n4a-hq",
+   "rows": [
+    {
+     "from": "1938-04",
+     "to": "1940-12",
+     "place": "Northern and central Anhui (Hefei-Lujiang area)",
+     "ll": [
+      117.2,
+      31.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Gao Jingting's detachment (3,100 men) was sent to northern and central Anhui; later part of the Jiangbei command.",
+     "src": [
+      "en:New Fourth Army",
+      "zh:新四軍"
+     ]
+    }
+   ],
+   "note": "Gao Jingting's detachment, the one sent north of the Yangtze.",
+   "src": [
+    "en:New Fourth Army",
+    "zh:新四軍"
+   ]
+  },
+  {
+   "id": "c-n4a-d1d",
+   "name": "1st Division (New Fourth Army)",
+   "zh": "新四軍第一師",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-n4a-hq",
+   "rows": [
+    {
+     "from": "1941-01-25",
+     "to": "1944-11",
+     "place": "Central Jiangsu (Suzhong), Haian - Rugao",
+     "ll": [
+      120.6,
+      32.4
+     ],
+     "q": "approx",
+     "r": 70,
+     "vs": [
+      "d17"
+     ],
+     "note": "Su Yu's division, 12,000 men; with the Suzhong Military Region it fought the Yanfu-Suzhong campaign (20 Jul-20 Aug 1941) against Japanese 12th Independent Mixed Brigade and elements of the 17th Division, and led the anti-Clean-Countryside fighting 1 Apr 1943-Sept 1944. The 1945 atlas map labels a Central Jiangsu (Su-Zhong) base [[bk:zh-atlas:251]].",
+     "src": [
+      "zh:新四軍",
+      "en:New Fourth Army",
+      "bk:zh-atlas:251"
+     ]
+    },
+    {
+     "from": "1944-12",
+     "to": "1945-08",
+     "place": "Southern Jiangsu and northern Zhejiang (Su-Zhe Military Region)",
+     "ll": [
+      120.0,
+      31.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Main force crossed south of the Yangtze in 1944 and formed the Su-Zhe military region with local units. Van de Ven dates the Jiangsu-Zhejiang Military Region to Jan 1945, with the New Fourth Army setting up a lower-Yangtze base in autumn 1944 [[bk:vandeven-war:199]].",
+     "src": [
+      "zh:新四軍",
+      "bk:vandeven-war:199"
+     ]
+    }
+   ],
+   "note": "Su Yu's division, based in central Jiangsu.",
+   "src": [
+    "en:New Fourth Army",
+    "zh:新四軍",
+    "bk:zh-atlas:251"
+   ]
+  },
+  {
+   "id": "c-n4a-d2d",
+   "name": "2nd Division (New Fourth Army)",
+   "zh": "新四軍第二師",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-n4a-hq",
+   "rows": [
+    {
+     "from": "1941-01-25",
+     "to": "1945-08",
+     "place": "Huainan, east of Jinpu railway (Anhui/Jiangsu)",
+     "ll": [
+      118.6,
+      32.7
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Zhang Yunyi's division, 18,000 men in 1941, 40,000 by 1945 (Southern Huai River). The 1945 atlas map labels a Huainan base east of the Jinpu railway [[bk:zh-atlas:251]].",
+     "src": [
+      "en:New Fourth Army",
+      "bk:zh-atlas:251"
+     ]
+    }
+   ],
+   "note": "Huainan base division.",
+   "src": [
+    "en:New Fourth Army",
+    "bk:zh-atlas:251"
+   ]
+  },
+  {
+   "id": "c-n4a-d3d",
+   "name": "3rd Division (New Fourth Army)",
+   "zh": "新四軍第三師",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-n4a-hq",
+   "rows": [
+    {
+     "from": "1941-01-25",
+     "to": "1943-03-31",
+     "place": "Northern Jiangsu, Yancheng - Funing (Subei)",
+     "ll": [
+      120.0,
+      33.5
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Huang Kecheng's division, 20,000 men in 1941. The 1945 atlas map labels a North Jiangsu (Su-Bei) base [[bk:zh-atlas:251]].",
+     "src": [
+      "en:New Fourth Army",
+      "bk:zh-atlas:251"
+     ]
+    },
+    {
+     "from": "1943-04-01",
+     "to": "1943-07-31",
+     "place": "Huaihai area, northern Jiangsu",
+     "ll": [
+      119.3,
+      33.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "With the Huaihai subarea, fought 223 actions and took more than 40 strongpoints in the Huaihai 1943 summer campaign. One report says the Nationalist province governor Han Dequan's remnants were driven from Subei in 1943.",
+     "src": [
+      "zh:新四軍"
+     ]
+    },
+    {
+     "from": "1943-08",
+     "to": "1945-08",
+     "place": "Northern Jiangsu (Subei)",
+     "ll": [
+      120.0,
+      33.5
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "In 1944 launched the Che Qiao offensive in north Jiangsu; at the end of the war moved north towards the northeast (35,000 men).",
+     "src": [
+      "zh:新四軍",
+      "en:New Fourth Army"
+     ]
+    }
+   ],
+   "note": "Huang Kecheng's division, the Subei base division.",
+   "src": [
+    "en:New Fourth Army",
+    "zh:新四軍",
+    "bk:zh-atlas:251"
+   ]
+  },
+  {
+   "id": "c-n4a-d4d",
+   "name": "4th Division (New Fourth Army)",
+   "zh": "新四軍第四師",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-n4a-hq",
+   "rows": [
+    {
+     "from": "1941-01-25",
+     "to": "1944-07",
+     "place": "Huaibei (north of the Huai river)",
+     "ll": [
+      118.2,
+      33.4
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Peng Xuefeng's division, 15,000 men in 1941; 50,000 by 1945. The 1945 atlas map labels a Huaibei base north of the Huai river [[bk:zh-atlas:251]].",
+     "src": [
+      "en:New Fourth Army",
+      "bk:zh-atlas:251"
+     ]
+    },
+    {
+     "from": "1944-08",
+     "to": "1945-08",
+     "place": "Eastern Henan and Henan-Anhui-Jiangsu border",
+     "ll": [
+      115.5,
+      33.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "In 1944 the main force marched west to eastern Henan and restored the Yu-Wan-Su base.",
+     "src": [
+      "zh:新四軍"
+     ]
+    }
+   ],
+   "note": "Peng Xuefeng's division in Huaibei.",
+   "src": [
+    "en:New Fourth Army",
+    "zh:新四軍",
+    "bk:zh-atlas:251"
+   ]
+  },
+  {
+   "id": "c-n4a-d5d",
+   "name": "5th Division (New Fourth Army)",
+   "zh": "新四軍第五師",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-n4a-hq",
+   "rows": [
+    {
+     "from": "1941-01-25",
+     "to": "1945-08",
+     "place": "Hubei-Henan-Anhui border (Dabie mountains region)",
+     "ll": [
+      114.3,
+      31.7
+     ],
+     "q": "approx",
+     "r": 120,
+     "note": "Li Xiannian's division, 14,000 men in 1941; about 47,000 by 1945. In 1944 sent a detachment north to Henan and met the 359th Brigade moving south. In Aug 1944 an Eighth Route Army brigade of 3,000 men with 750 officials marched to Hubei and across the Yangtze into Hunan to build a Communist presence behind the Nationalist rear [[bk:vandeven-war:198]]; Peattie says a 10,000-man Eighth Route detachment was ordered south and another to western Henan [[bk:peattie-battle:325]].",
+     "src": [
+      "en:New Fourth Army",
+      "zh:新四軍",
+      "bk:vandeven-war:198",
+      "bk:peattie-battle:325"
+     ]
+    }
+   ],
+   "note": "Li Xiannian's division in the Hubei-Henan-Anhui (E-Yu-Wan) base.",
+   "src": [
+    "en:New Fourth Army",
+    "zh:新四軍"
+   ]
+  },
+  {
+   "id": "c-n4a-d6d",
+   "name": "6th Division (New Fourth Army)",
+   "zh": "新四軍第六師",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-n4a-hq",
+   "rows": [
+    {
+     "from": "1941-01-25",
+     "to": "1941-02-28",
+     "place": "Southern Jiangsu (Sunan)",
+     "ll": [
+      119.5,
+      31.6
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Tan Zhenlin's division, 8,000 men; designation revoked after heavy losses between 1941 and 1943 (dates unreferenced).",
+     "src": [
+      "en:New Fourth Army"
+     ]
+    },
+    {
+     "from": "1941-03-01",
+     "to": "1941-06-30",
+     "place": "Changshu - Jiangyin, southern Jiangsu",
+     "ll": [
+      120.6,
+      31.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "In spring 1941 the New Fourth Army's reorganised 6th Division (commander Tan Zhenlin) was stationed in the Jiangnan base, and the Communists were building a base area centred on Changshu and Jiangyin [[bk:senshi-050:604-605]].",
+     "src": [
+      "bk:senshi-050:604-605"
+     ]
+    },
+    {
+     "from": "1941-07-01",
+     "to": "1941-09-24",
+     "place": "Outside the first Clean Countryside zone, towards Changzhou and the Yangtze north bank",
+     "ll": [
+      119.9,
+      31.8
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "The Japanese-puppet Clean Countryside campaign began 1 Jul 1941 in Taicang, Changshu and Wuxian; the New Fourth Army withdrew from the zone beforehand and the 6th Division political department ordered guerrilla evasion in July. In the second phase (from early Sept) the New Fourth Army again withdrew toward Changzhou and the north bank [[bk:senshi-050:606-607]].",
+     "src": [
+      "bk:senshi-050:606-607"
+     ]
+    },
+    {
+     "from": "1941-09-25",
+     "to": "1943-12",
+     "place": "Southern Jiangsu (Sunan)",
+     "ll": [
+      119.5,
+      31.6
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Tan Zhenlin's division, 8,000 men; designation revoked after heavy losses between 1941 and 1943 (dates unreferenced). A third Clean Countryside phase began in mid-Feb 1942 around Changzhou and the Suzhou-Wuxi side [[bk:senshi-050:608-609]].",
+     "src": [
+      "en:New Fourth Army",
+      "bk:senshi-050:608-609"
+     ]
+    }
+   ],
+   "note": "Tan Zhenlin's Sunan division; short-lived.",
+   "src": [
+    "en:New Fourth Army"
+   ]
+  },
+  {
+   "id": "c-n4a-d7d",
+   "name": "7th Division (New Fourth Army)",
+   "zh": "新四軍第七師",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-n4a-hq",
+   "rows": [
+    {
+     "from": "1941-01-25",
+     "to": "1945-08",
+     "place": "Wanjiang (Wuwei - Chaoxian, Anhui)",
+     "ll": [
+      117.9,
+      31.3
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Zhang Dingcheng's division, 3,000 men in 1941; Tan Xilin by 1945 (27,000). Late 1941 it controlled grain trade from Wuwei, Chaoxian and Anqing. The 1945 atlas map labels a Central Anhui (Wan-Zhong) base [[bk:zh-atlas:251]].",
+     "src": [
+      "en:New Fourth Army",
+      "zh:新四軍",
+      "bk:zh-atlas:251"
+     ]
+    }
+   ],
+   "note": "7th Division, in the Wanjiang base.",
+   "src": [
+    "en:New Fourth Army",
+    "zh:新四軍",
+    "bk:zh-atlas:251"
+   ]
+  },
+  {
+   "id": "c-n4a-zhedong",
+   "name": "Eastern Zhejiang Guerrilla Column",
+   "zh": "浙東遊擊縱隊",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-n4a-d1d",
+   "rows": [
+    {
+     "from": "1944-12",
+     "to": "1945-08",
+     "place": "Eastern Zhejiang (Zhedong)",
+     "ll": [
+      121.0,
+      30.0
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Merged with the 1st Division's southern group and Sunan forces into the Su-Zhe military region in 1944. Van de Ven dates the Jiangsu-Zhejiang Military Region to Jan 1945 [[bk:vandeven-war:199]], a month after this row starts. The 1945 atlas map shows a small East Zhejiang base near Ningbo/Shaoxing [[bk:zh-atlas:251]].",
+     "src": [
+      "zh:新四軍",
+      "bk:vandeven-war:199",
+      "bk:zh-atlas:251"
+     ]
+    }
+   ],
+   "note": "Guerrilla force in eastern Zhejiang.",
+   "src": [
+    "zh:新四軍",
+    "bk:zh-atlas:251"
+   ]
+  },
+  {
+   "id": "c-8ra-taiyue",
+   "name": "Taiyue Military Region (Eighth Route Army)",
+   "zh": "太嶽軍區",
+   "side": "ccp",
+   "level": "hq",
+   "parent": "c-8ra129",
+   "rows": [
+    {
+     "from": "1941-08-01",
+     "to": "1941-08-31",
+     "place": "Fushan - Mapi area, southern Shanxi (east of the Fen river)",
+     "ll": [
+      111.9,
+      36.0
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Nationalist history: forces of the 18th Army Group under Chen Geng and Bo Yibo, north of the Hong-Tun highway, with other Communist troops west of the Xin river, surprised Zhao Shaochuan's unit and took Mapi in Aug 1941, then on 12 Aug attacked Lu Ruiying's corps at Fushan [[bk:hsu-chang:544]]. Place and dates are as the Nationalist account gives them.",
+     "src": [
+      "bk:hsu-chang:544",
+      "bk:hsu-chang:545"
+     ]
+    },
+    {
+     "from": "1943-10-02",
+     "to": "1943-12-10",
+     "place": "Qin river valley, Fushan - Zhangzi - Qinshui, Taiyue base",
+     "ll": [
+      112.4,
+      36.1
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Japanese First Army 'autumn Taiyue' operation against the Taiyue military region: 37th, 62nd and 69th Divisions encircled the Qin river base from 3 Oct and swept southward in four phases using the new 'roller' method; the Japanese say the Communists were quiet for a long time afterwards. They also moved three Shanxi divisions into the cleared Fushan - Qinshui - Yicheng area [[bk:senshi-050:422-423]][[bk:senshi-050:424-425]].",
+     "src": [
+      "bk:senshi-050:422-423",
+      "bk:senshi-050:424-425"
+     ],
+     "vs": [
+      "d37",
+      "d62",
+      "d69",
+      "a1"
+     ]
+    },
+    {
+     "from": "1944-03-01",
+     "to": "1944-10-31",
+     "place": "Taiyue base west of the Tongpu railway, Anze - Fushan - Jixian",
+     "ll": [
+      111.9,
+      36.2
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "After Japanese garrisons were pulled out for Ichigo and the 14th Independent Infantry Brigade took over (Mar 1944), the Taiyue Communists expanded; the Japanese pulled back their posts toward the Tongpu line while the Communists pressed west to Anze, Fushan and Jixian, threatening the railway. The brigade ran a Lingchuan operation in June and an autumn operation against the Taiyue 2nd and 3rd subregions in September; the end of the row is approximate [[bk:senshi-050:516-517]].",
+     "src": [
+      "bk:senshi-050:516-517"
+     ],
+     "vs": [
+      "a1"
+     ]
+    }
+   ],
+   "note": "Taiyue base along the Qin river in southeast Shanxi, part of the Jin-Ji-Lu-Yu border region under the 129th Division's command.",
+   "src": [
+    "bk:senshi-050:32-33",
+    "bk:senshi-050:422-423",
+    "bk:senshi-050:516-517"
+   ]
+  },
+  {
+   "id": "c-8ra-yuxi",
+   "name": "Western Henan detachments (sent south from Taiyue, 1944)",
+   "zh": "豫西抗日游擊支隊",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-8ra-taiyue",
+   "rows": [
+    {
+     "from": "1944-08-01",
+     "to": "1944-09-30",
+     "place": "Xin'an north, Henan (south of the Yellow River)",
+     "ll": [
+      112.1,
+      34.8
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "After the Japanese Ichigo advance through Henan, the Communists sent forces south from the Taiyue base into western Henan. Late July 1944 decision; early Aug a first group of several hundred armed men joined the local guerrillas near Xin'an and Mianchi; mid-Aug part of the 5th subregion came south; in Sept about 3,000 men of several regiments settled north of Xin'an and won over local guerrillas, forming a Western Henan independent guerrilla detachment and a 5th guerrilla column of the Jin-Ji-Lu-Yu border region. The end of the row is the last dated event [[bk:senshi-050:498-499]]. The Nationalist history says the Communists were establishing a Central Henan military district by 1945 [[bk:hsu-chang:285]].",
+     "src": [
+      "bk:senshi-050:498-499",
+      "bk:hsu-chang:285"
+     ]
+    }
+   ],
+   "note": "Detachments that moved from the Taiyue base into western Henan in the Japanese Ichigo advance, building a new base south of the Yellow River.",
+   "src": [
+    "bk:senshi-050:498-499",
+    "bk:hsu-chang:285"
+   ]
+  },
+  {
+   "id": "c-8ra-jidong",
+   "name": "East Hebei Military Region (Li Yunchang)",
+   "zh": "冀東軍區",
+   "side": "ccp",
+   "level": "hq",
+   "parent": "c-8ra115-jcj",
+   "rows": [
+    {
+     "from": "1942-01-01",
+     "to": "1942-02-16",
+     "place": "Tiechang area north of Fengrun - Yutian - Zunhua, East Hebei",
+     "ll": [
+      118.0,
+      40.1
+     ],
+     "q": "approx",
+     "r": 45,
+     "note": "In early Jan 1942 the East Hebei Communists (commander Li Yunchang, deputy Bao Sen, based around Tiechang north of Fengrun) attacked the new Chinese puppet security troops, ambushing about two regiments between Yutian and Zunhua; Japanese advisers died. The Japanese 27th Division (North Defence Area, Maj. Gen. Suzuki Hisashi from 24 Jan) began sweeps in early Feb [[bk:senshi-050:46-47]].",
+     "src": [
+      "bk:senshi-050:46-47"
+     ],
+     "vs": [
+      "d27"
+     ]
+    },
+    {
+     "from": "1942-02-17",
+     "to": "1942-03-31",
+     "place": "Zunhua, East Hebei (Maojia)",
+     "ll": [
+      117.9,
+      40.2
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "The Japanese confirmed that military region commander Bao Sen was killed at Maojia, Zunhua, on 17 Feb 1942; sweeps continued across the whole region in March [[bk:senshi-050:46-47]]. (The Japanese history names Bao Sen as commander; the earlier line gives him as deputy.)",
+     "src": [
+      "bk:senshi-050:46-47"
+     ],
+     "vs": [
+      "d27"
+     ]
+    },
+    {
+     "from": "1942-04-01",
+     "to": "1942-06-10",
+     "place": "Hills of Zunhua - Qianxi - Qian'an, East Hebei, withdrawing north to the Great Wall",
+     "ll": [
+      118.2,
+      40.2
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Japanese 27th Division first-phase sweep (1 Apr to 10 Jun 1942) under the North Defence Area commander in two columns: the Communists suffered heavily and from about mid-June began withdrawing north over the Great Wall into Manchukuo (Jehol). Japanese Maj. Gen. Suzuki said the Communists were hard to catch because of caves and underground passages [[bk:senshi-050:182-183]][[bk:senshi-050:184-185]].",
+     "src": [
+      "bk:senshi-050:182-183",
+      "bk:senshi-050:184-185"
+     ],
+     "vs": [
+      "d27"
+     ]
+    },
+    {
+     "from": "1942-06-11",
+     "to": "1942-08-10",
+     "place": "Zunhua - Yutian, East Hebei (re-entering from Jehol)",
+     "ll": [
+      117.9,
+      40.1
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "The Communist force that had withdrawn into Manchukuo re-entered East Hebei; in July and early Aug Japanese platoons and a company were wiped out at Zunhua. A Japanese second-phase sweep followed [[bk:senshi-050:184-185]].",
+     "src": [
+      "bk:senshi-050:184-185"
+     ],
+     "vs": [
+      "d27"
+     ]
+    },
+    {
+     "from": "1943-09-16",
+     "to": "1943-12-31",
+     "place": "Great Wall hills of East Hebei and the Manchukuo border",
+     "ll": [
+      118.2,
+      40.2
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "From 16 Sept 1943 the Japanese 8th Independent Mixed Brigade, now the mobile force in the Tangshan area, swept the Great Wall border in co-operation with the Kwantung Army, with the 63rd Division also working the Jehol border in December [[bk:senshi-050:404-405]][[bk:senshi-050:424-425]].",
+     "src": [
+      "bk:senshi-050:404-405",
+      "bk:senshi-050:424-425"
+     ],
+     "vs": [
+      "d63"
+     ]
+    },
+    {
+     "from": "1944-02-13",
+     "to": "1944-04-05",
+     "place": "Lujiayu hills and Fengrun - Yutian - Ninghe plain, East Hebei",
+     "ll": [
+      117.9,
+      39.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Japanese 8th Independent Mixed Brigade winter sweep of the East Hebei Communists' mountain base at Lujiayu (south of Zunhua) and plain guerrilla zone; county-level officials were captured, and activity fell for a time [[bk:senshi-050:424-425]][[bk:senshi-050:470-471]].",
+     "src": [
+      "bk:senshi-050:424-425",
+      "bk:senshi-050:470-471"
+     ]
+    },
+    {
+     "from": "1944-07-07",
+     "to": "1945-01-04",
+     "place": "East Hebei: Tangshan - Zunhua - Luanxian",
+     "ll": [
+      118.2,
+      40.0
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "From 7 Jul 1944 the Japanese 8th Independent Mixed Brigade was placed under the North China Special Security Force, whose HQ moved to Tangshan on 10 Jul; the second-phase campaign against the Communist organisation in East Hebei ran to 4 Jan 1945 [[bk:senshi-050:518-519]].",
+     "src": [
+      "bk:senshi-050:518-519"
+     ]
+    }
+   ],
+   "note": "The Eighth Route Army's East Hebei military region (Li Yunchang) along the Great Wall, shielding the route to Manchuria.",
+   "src": [
+    "bk:senshi-050:32-33",
+    "bk:senshi-050:46-47"
+   ]
+  },
+  {
+   "id": "c-8ra-jinan",
+   "name": "Jinan (south Hebei) Military Region",
+   "zh": "冀南軍區",
+   "side": "ccp",
+   "level": "hq",
+   "parent": "c-8ra129",
+   "rows": [
+    {
+     "from": "1942-04-29",
+     "to": "1942-05-15",
+     "place": "Wucheng and south of Weixian, Hebei-Shandong border",
+     "ll": [
+      115.7,
+      37.1
+     ],
+     "q": "approx",
+     "r": 45,
+     "note": "Second Jinan operation ('No. 12') of the Japanese 12th Army, 29 Apr to 15 May 1942: two detachments encircled the Jinan military region around Wucheng and south of Weixian and shattered its main force. Japanese claim 2,200 dead. The Communist record says the base shrank to a fraction, party members fell from about 40,000, and a subregion commander was killed [[bk:senshi-050:144-145]][[bk:senshi-050:146-147]][[bk:senshi-050:148-149]].",
+     "src": [
+      "bk:senshi-050:144-145",
+      "bk:senshi-050:146-147",
+      "bk:senshi-050:148-149"
+     ],
+     "vs": [
+      "a12"
+     ]
+    }
+   ],
+   "note": "The Eighth Route Army's south Hebei military region, tied to the Jin-Ji-Lu-Yu border region.",
+   "src": [
+    "bk:senshi-050:144-145",
+    "bk:senshi-050:32-33"
+   ]
+  },
+  {
+   "id": "c-8ra-jiluyu",
+   "name": "Ji-Lu-Yu forces in west Shandong",
+   "zh": "冀魯豫軍區",
+   "side": "ccp",
+   "level": "div",
+   "parent": "c-8ra129",
+   "rows": [
+    {
+     "from": "1943-09-20",
+     "to": "1943-10-15",
+     "place": "West Shandong, southern Caozhou circuit (Heze - Cao County)",
+     "ll": [
+      115.5,
+      35.1
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Japanese 12th Army 'Wu' operation from 20 Sept 1943 with the 32nd Division and the 4th Cavalry Brigade against the Communist 4th Training Brigade (about 4,000) and about 1,000 militia; Japanese claim 1,119 dead and 1,506 captured. The end date is not given and is approximate [[bk:senshi-050:404-405]][[bk:senshi-050:406-407]].",
+     "src": [
+      "bk:senshi-050:404-405",
+      "bk:senshi-050:406-407"
+     ],
+     "vs": [
+      "d32",
+      "a12"
+     ]
+    }
+   ],
+   "note": "Eighth Route Army forces of the Hebei-Shandong-Henan border base working in west Shandong.",
+   "src": [
+    "bk:senshi-050:406-407"
+   ]
+  },
+  {
+   "id": "c-8ra-qinghe",
+   "name": "Qinghe Military Region (north Shandong)",
+   "zh": "清河軍區",
+   "side": "ccp",
+   "level": "hq",
+   "parent": "c-8ra-sd",
+   "rows": [
+    {
+     "from": "1943-01-15",
+     "to": "1943-01-15",
+     "place": "Dawangcun, about 100 km north-east of Jinan",
+     "ll": [
+      117.8,
+      37.2
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Japanese 6th Independent Mixed Brigade, with the 59th Division, surrounded Qinghe military region troops at Dawangcun on 15 Jan 1943 and claims heavy losses [[bk:senshi-050:368-369]].",
+     "src": [
+      "bk:senshi-050:368-369"
+     ],
+     "vs": [
+      "d59"
+     ]
+    },
+    {
+     "from": "1943-11-18",
+     "to": "1943-11-30",
+     "place": "Qinghe base, lower Yellow River, north Shandong",
+     "ll": [
+      117.6,
+      37.5
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "From 18 Nov 1943 the Japanese 12th Army swept the Qinghe military region, the route from the Bohai coast to central Shandong; the end of the row is approximate [[bk:senshi-050:406-407]].",
+     "src": [
+      "bk:senshi-050:406-407"
+     ],
+     "vs": [
+      "a12"
+     ]
+    }
+   ],
+   "note": "North Shandong base along the lower Yellow River; a Japanese record says it was later merged with another region to form a Bohai region in 1944 (month unclear) [[bk:senshi-050:472-473]].",
+   "src": [
+    "bk:senshi-050:368-369",
+    "bk:senshi-050:406-407",
+    "bk:senshi-050:472-473"
+   ]
+  }
+ ],
+ "bases": [
+  {
+   "name": "Shaan-Gan-Ning",
+   "zh": "陝甘寧",
+   "from": "1937-09-22",
+   "held_by": "c-8ra-yanan",
+   "q": "sure",
+   "note": "Border region around Yan'an, the CCP centre. Yan'an became a Special Administrative Region under the united-front agreement announced 22 Sept 1937, with the Communists keeping full control [[bk:vandeven-war:144]]. Blockaded by Hu Zongnan's troops from June 1943 [[bk:peattie-battle:20]]. Nationalist proposal of 16 Jul 1940: rename the border area (18 counties) the Northern Shaanxi Administrative Area and move the 18th Army Group and New Fourth Army north of the Yellow River [[bk:hsu-chang:541]].",
+   "src": [
+    "zh:抗日根據地",
+    "en:New Fourth Army",
+    "bk:vandeven-war:144",
+    "bk:peattie-battle:20",
+    "bk:hsu-chang:541"
+   ]
+  },
+  {
+   "name": "Jin-Cha-Ji",
+   "zh": "晉察冀",
+   "from": "1937-11",
+   "held_by": "c-8ra115-jcj",
+   "q": "sure",
+   "note": "Founded Nov 1937 around Wutai, the first base. Army zone under Nie Rongzhen Dec 1937; border government assembly at Fuping in Jan 1938 [[bk:li-north-china:198]]; van de Ven has the Border Region inaugurated in Jan 1938 [[bk:vandeven-war:145]]. Shrank again in 1941-42 (autumn 1941 and the brutal 1 May 1942 central Hebei campaign [[bk:peattie-battle:322]]) and recovered by 1943. The Japanese history gives a different picture of structure: the Jin-Cha-Ji military region formed Oct 1937 and kept growing, with Jizhong, Jidong and Pingbei subregions, and the party, army and government centre in northwest Shanxi/Wutai and the Taihang range [[bk:senshi-050:32-33]]. Western Hebei (Pingshan, Tang County, Quyang) was hit by Japanese operations on 18 Apr - 11 May 1943 and again on 16 Sept - 10 Dec 1943 [[bk:senshi-050:354-355]][[bk:senshi-050:406-407]].",
+   "src": [
+    "zh:抗日根據地",
+    "en:Jin-Cha-Ji Border Region",
+    "bk:li-north-china:198",
+    "bk:vandeven-war:145",
+    "bk:peattie-battle:322",
+    "bk:senshi-050:32-33",
+    "bk:senshi-050:354-355",
+    "bk:senshi-050:406-407"
+   ]
+  },
+  {
+   "name": "Jin-Sui",
+   "zh": "晉綏",
+   "from": "1937-11",
+   "held_by": "c-8ra120",
+   "q": "approx",
+   "note": "Formed by the merger of the northwest Shanxi and Daqingshan bases in 1942, so smaller before that. Shield for Shaan-Gan-Ning. Founding date of the northwest Shanxi core is the arrival of the 120th, Nov 1937, approx. Van de Ven: Mao sent the 120th to northwest Shanxi after mid-Nov 1937 [[bk:vandeven-war:145]]; Peattie lists northwest Shanxi and west Shanxi among four strategic bases by fall 1938 [[bk:peattie-battle:310]]. The Japanese history dates the northwest Shanxi military region to Nov 1940, taking in northwest Shanxi and part of the Suiyuan area, as the link between Shaan-Gan-Ning and north China [[bk:senshi-050:32-33]]; the Japanese swept it from 26 Sept 1943 [[bk:senshi-050:422-423]].",
+   "src": [
+    "zh:抗日根據地",
+    "zh:八路軍",
+    "bk:vandeven-war:145",
+    "bk:peattie-battle:310",
+    "bk:senshi-050:32-33",
+    "bk:senshi-050:422-423"
+   ]
+  },
+  {
+   "name": "Taihang and Taiyue",
+   "zh": "太行太嶽",
+   "from": "1937-11",
+   "held_by": "c-8ra129",
+   "q": "sure",
+   "note": "Southeast Shanxi base built around the Taihang range by the 129th Division after mid-Nov 1937 [[bk:vandeven-war:145]]; Taihang and Taiyue were the core mountain bases the Japanese could not easily reach [[bk:peattie-battle:311]]. Taiyue was added later (386th Brigade in 1940, approx). Hit hard by Three Alls sweeps from late 1940 into 1942; Japanese attacked the Taihang bases again on 21 Oct 1942 [[bk:peattie-battle:18]]. The Japanese history dates the Jin-Ji-Lu-Yu military region (Taihang, Taiyue, Jinan and Ji-Lu-Yu) to Aug 1940 (the year digit is hard to read), spreading east into Shandong [[bk:senshi-050:32-33]]. Japanese operations hit Taihang on 15 May - 10 Jul 1942 and 20 Apr - 31 May 1943, and Taiyue from 2 Oct 1943 [[bk:senshi-050:184-185]][[bk:senshi-050:358-359]][[bk:senshi-050:422-423]].",
+   "src": [
+    "zh:抗日根據地",
+    "en:Eighth Route Army",
+    "en:Hundred Regiments Offensive",
+    "bk:vandeven-war:145",
+    "bk:peattie-battle:311",
+    "bk:peattie-battle:18",
+    "bk:senshi-050:32-33",
+    "bk:senshi-050:184-185",
+    "bk:senshi-050:358-359",
+    "bk:senshi-050:422-423"
+   ]
+  },
+  {
+   "name": "Ji-Lu-Yu",
+   "zh": "冀魯豫",
+   "from": "1938-06",
+   "held_by": "c-8ra129",
+   "q": "approx",
+   "note": "Hebei-Shandong-Henan border part of the Jin-Ji-Lu-Yu base; the 129th and later columns (Yang Dezhi's 2nd Column in 1940). Founding month is approximate. Peattie: by fall 1938 129th and 115th units had moved to the north Henan plains along the Peking-Hankow railway, and two tiers of base areas existed across north China [[bk:peattie-battle:310]]; Japanese massed for an autumn 1943 mopping-up of the base [[bk:peattie-battle:21]]. Nationalist history: by Dec 1938 the 18th Army Group had set up Shansi-Hopei-Shantung-Honan border area government and Southern Hopei and Central Hopei military districts without authorization [[bk:hsu-chang:539]].",
+   "src": [
+    "zh:抗日根據地",
+    "en:Eighth Route Army",
+    "bk:peattie-battle:310",
+    "bk:peattie-battle:21",
+    "bk:hsu-chang:539"
+   ]
+  },
+  {
+   "name": "Jinan",
+   "zh": "冀南",
+   "from": "1938-01",
+   "held_by": "c-8ra129",
+   "q": "approx",
+   "note": "The polygon label could be Jinan (Ji'nan, south Hebei) or the Shandong city; most likely Jinan = southern Hebei, held by the 129th's Southern Hebei subarea (Chen Zaidao, 1940). Date approximate. Peattie notes Mao's directive for guerrilla zones on the plains of Hebei and Shandong [[bk:peattie-battle:310]]. Decided: the Japanese history places the Jinan military region near Wucheng and south of Weixian, on the Hebei-Shandong border, so the south Hebei reading is kept and the earlier doubt is dropped; it was heavily damaged on 29 Apr - 15 May 1942 [[bk:senshi-050:144-145]][[bk:senshi-050:148-149]].",
+   "src": [
+    "zh:抗日根據地",
+    "en:Eighth Route Army",
+    "bk:peattie-battle:310",
+    "bk:senshi-050:144-145",
+    "bk:senshi-050:148-149"
+   ]
+  },
+  {
+   "name": "Luzhong",
+   "zh": "魯中",
+   "from": "1938-01",
+   "held_by": "c-8ra-sd",
+   "q": "approx",
+   "note": "Central Shandong, part of the Shandong base area. Specific founding date not in local sources. The Japanese history says the Shandong military region formed in spring 1941 from Lu-zhong, Lu-bei(Qinghe), Bohai and Jiaodong subregions [[bk:senshi-050:32-33]]; the Japanese attacked Luzhong from 27 Oct 1942 and 10 Nov 1943 [[bk:senshi-050:228-229]][[bk:senshi-050:424-425]].",
+   "src": [
+    "zh:抗日根據地",
+    "bk:senshi-050:32-33",
+    "bk:senshi-050:228-229",
+    "bk:senshi-050:424-425"
+   ]
+  },
+  {
+   "name": "Lunan",
+   "zh": "魯南",
+   "from": "1939-01",
+   "held_by": "c-8ra115",
+   "q": "approx",
+   "note": "Southern Shandong (Yimeng and Linyi), centre of the Shandong base with the 115th Division from 1939. The 115th was in Shandong by early 1939 [[bk:peattie-battle:318]]; a base in the mountains of Shandong's south coast is mentioned by van de Ven [[bk:vandeven-war:146]].",
+   "src": [
+    "zh:抗日根據地",
+    "zh:八路軍",
+    "bk:peattie-battle:318",
+    "bk:vandeven-war:146"
+   ]
+  },
+  {
+   "name": "Binhai",
+   "zh": "濱海",
+   "from": "1939-01",
+   "held_by": "c-8ra115",
+   "q": "approx",
+   "note": "Eastern Shandong coast near Rizhao; part of the Yimeng-based Shandong base under the 115th. Dates approximate. The 115th was in Shandong by early 1939 [[bk:peattie-battle:318]]; a base in the mountains of Shandong's south coast is mentioned by van de Ven [[bk:vandeven-war:146]].",
+   "src": [
+    "zh:抗日根據地",
+    "bk:peattie-battle:318",
+    "bk:vandeven-war:146"
+   ]
+  },
+  {
+   "name": "Qinghe",
+   "zh": "清河",
+   "from": "1938-01",
+   "held_by": "c-8ra-sd",
+   "q": "approx",
+   "note": "North Shandong area along the lower Yellow River; Shandong Column area. Dates approximate. Japanese strikes on the Qinghe region on 15 Jan 1943 and from 18 Nov 1943 [[bk:senshi-050:368-369]][[bk:senshi-050:406-407]].",
+   "src": [
+    "zh:抗日根據地",
+    "bk:senshi-050:368-369",
+    "bk:senshi-050:406-407"
+   ]
+  },
+  {
+   "name": "Jiaodong",
+   "zh": "膠東",
+   "from": "1938-01",
+   "held_by": "c-8ra-sd",
+   "q": "approx",
+   "note": "Jiaodong peninsula base of the Shandong Column. Dates approximate.",
+   "src": [
+    "zh:抗日根據地"
+   ]
+  },
+  {
+   "name": "Subei",
+   "zh": "蘇北",
+   "from": "1940-10",
+   "held_by": "c-n4a-d3d",
+   "q": "sure",
+   "note": "Northern Jiangsu base around Yancheng-Funing and Huaihai; opened after the Huangqiao battle (4 Oct 1940; clashes with Han Deqin's forces ran 1-6 Oct per Peattie [[bk:peattie-battle:14]] and van de Ven [[bk:vandeven-war:148]]), with N4A HQ at Yancheng from Jan 1941. Nationalist history: Huangqiao fell to Chen Yi's New Fourth Army in Aug-Oct 1940 and Han Deqin's forces were then hit from both sides [[bk:hsu-chang:542]].",
+   "src": [
+    "zh:新四軍",
+    "zh:抗日根據地",
+    "bk:peattie-battle:14",
+    "bk:vandeven-war:148",
+    "bk:hsu-chang:542"
+   ]
+  },
+  {
+   "name": "Suzhong",
+   "zh": "蘇中",
+   "from": "1940-10",
+   "held_by": "c-n4a-d1d",
+   "q": "approx",
+   "note": "Central Jiangsu base of the 1st Division, from Huangqiao in late 1940; Suzhong Military Region set up after 1941; anti-Clean-Countryside battles Apr 1943-Sept 1944. In spring 1939 two regiments of the First Column crossed the Yangtze to Yangzhong, Daqiao and Taishan [[bk:peattie-battle:318]].",
+   "src": [
+    "zh:新四軍",
+    "en:New Fourth Army",
+    "bk:peattie-battle:318"
+   ]
+  },
+  {
+   "name": "Sunan",
+   "zh": "蘇南",
+   "from": "1938-04",
+   "held_by": "c-n4a-d6d",
+   "q": "approx",
+   "note": "South Jiangsu (Jiangnan) base, from spring 1938 when N4A detachments reached Maoshan; held by 6th Division from 1941, which was disbanded 1941-43 after heavy losses; much weakened by Clean Countryside. The Japanese history says the New Fourth Army's 6th Division was in the Changshu-Jiangyin area in spring 1941, and withdrew in the face of the Clean Countryside campaign from 1 Jul 1941 [[bk:senshi-050:604-605]][[bk:senshi-050:606-607]].",
+   "src": [
+    "en:New Fourth Army",
+    "zh:新四軍",
+    "bk:senshi-050:604-605",
+    "bk:senshi-050:606-607"
+   ]
+  },
+  {
+   "name": "Huainan",
+   "zh": "淮南",
+   "from": "1941-01",
+   "held_by": "c-n4a-d2d",
+   "q": "approx",
+   "note": "Base east of the Jinpu railway held by the 2nd Division. Earlier northward-expansion area from 1938-39 (Jiangbei Command).",
+   "src": [
+    "en:New Fourth Army",
+    "zh:新四軍"
+   ]
+  },
+  {
+   "name": "Huaibei",
+   "zh": "淮北",
+   "from": "1941-01",
+   "held_by": "c-n4a-d4d",
+   "q": "approx",
+   "note": "North of the Huai river, 4th Division. Earlier Yu-Wan-Su (Henan-Anhui-Jiangsu) border base from 1938. In 1939 Peng Xuefeng's forces began operating in the upper Huai region west of the Jinpu railway and a Longhai Southern Advance Column was ordered to set up a northeast Anhui base [[bk:peattie-battle:318]].",
+   "src": [
+    "en:New Fourth Army",
+    "zh:新四軍",
+    "bk:peattie-battle:318"
+   ]
+  },
+  {
+   "name": "E-Yu-Wan",
+   "zh": "鄂豫皖",
+   "from": "1939-01",
+   "held_by": "c-n4a-d5d",
+   "q": "approx",
+   "note": "Hubei-Henan-Anhui base; began as the Yu-E border region in Jan 1939; 5th Division from 1941. 1944 expansion into Henan and Hunan border. Li Xiannian's units grew from a few hundred to several thousand in months in 1938-39 [[bk:peattie-battle:318]].",
+   "src": [
+    "zh:新四軍",
+    "en:New Fourth Army",
+    "bk:peattie-battle:318"
+   ]
+  },
+  {
+   "name": "Wanjiang",
+   "zh": "皖江",
+   "from": "1941-01",
+   "held_by": "c-n4a-d7d",
+   "q": "approx",
+   "note": "Anhui south of the Yangtze, 7th Division; Wanjiang military region set up after Jan 1941.",
+   "src": [
+    "zh:新四軍",
+    "en:New Fourth Army"
+   ]
+  },
+  {
+   "name": "Zhedong",
+   "zh": "浙東",
+   "from": "1944-12",
+   "held_by": "c-n4a-zhedong",
+   "q": "approx",
+   "note": "Eastern Zhejiang base, formed late in the war; by 1944-45 part of Su-Zhe military region. Van de Ven dates the Jiangsu-Zhejiang Military Region to Jan 1945 [[bk:vandeven-war:199]].",
+   "src": [
+    "zh:新四軍",
+    "bk:vandeven-war:199"
+   ]
+  },
+  {
+   "name": "East Hebei",
+   "zh": "冀東",
+   "from": "1938-09",
+   "held_by": "c-8ra115-jcj",
+   "q": "approx",
+   "note": "Base west of Peking set up by 120th Division units with Jin-Cha-Ji forces by fall 1938 [[bk:peattie-battle:310]]; hard to hold, so its regiments stayed in the hills [[bk:peattie-battle:323]]. Month approximate (book says by fall 1938). Japanese 27th Division sweeps in 1942 (1 Apr - 10 Jun, then from 11 Aug) and the 8th Independent Mixed Brigade from 1943; military region commander Bao Sen died 17 Feb 1942 [[bk:senshi-050:46-47]][[bk:senshi-050:182-183]][[bk:senshi-050:424-425]].",
+   "src": [
+    "bk:peattie-battle:310",
+    "bk:peattie-battle:323",
+    "bk:senshi-050:46-47",
+    "bk:senshi-050:182-183",
+    "bk:senshi-050:424-425"
+   ]
+  },
+  {
+   "name": "Chahar",
+   "zh": "察哈爾",
+   "from": "1938-09",
+   "held_by": "c-8ra120",
+   "q": "approx",
+   "note": "Chahar base north of the Peking-Suiyuan railway set up by 120th Division elements by fall 1938 [[bk:peattie-battle:310]]. Month approximate.",
+   "src": [
+    "bk:peattie-battle:310"
+   ]
+  }
+ ],
+ "open": [
+  "Eastern HQ moves of the Eighth Route Army front HQ are now dated by the atlas route map (bk:zh-atlas:105) from Sept 1937 to June 1942 (Houma, Yangqu, Wutai, Shouyang, Hongdong area, Zhuanbi, Wangjiayu, Wujunsi, Mati); village coordinates are read off the map (r 25 km), and the direction of the two Mati-Zhuanbi arrows of 27 May / 17 Jun 1942 is not clear in the render. Zuo Quan's death place is still not in sources.",
+  "Pingxingguan: casualty claims differ (Chinese 1,000 claimed initially; 400-500 in a postwar Chinese study; Japanese records 165 killed in the ambush). Japanese 5th Division (d5) assumed to be the 21st Brigade train.",
+  "en:Jin-Cha-Ji Border Region says the 358th Brigade of the 129th at Wutai (4 Nov 1938); the 358th belonged to the 120th Division, so source is likely garbled.",
+  "New Fourth Army HQ at Huainan: stated in the brief, not found in cached sources; date approximate (1943).",
+  "The base 'Jinan' is assumed to be Ji-Nan (southern Hebei); the atlas label could also be the Shandong city.",
+  "1st-4th detachments' rows cover 1938-40 only roughly; Huangqiao (Oct 1940) against Han Dequan's 89th Army was not placed in a unit row.",
+  "Many 1941-45 division rows are regional approximations; Japanese opponents are given only where sources say so (d17, a1, d5, d26, d109, d110, d35, d59).",
+  "Japanese units such as the 2nd and 4th Independent Mixed Brigades fought the Eighth Route Army but no matching ids exist in data/units, so they are named in notes only.",
+  "Bases 'East Hebei' and 'Chahar' dated only 'by fall 1938' in Peattie p.310; held_by ids are the nearest existing units.",
+  "Peattie p.313 names Brigade Commander Abe Norihide as killed in a counter-sweep (May 1939-Apr 1940) without place or unit; not placed on any row. No id for his 2nd Independent Mixed Brigade exists in data/units.",
+  "Van de Ven p.145 has Nie Rongzhen commanding the 115th Division (replacing wounded Lin Biao) and the 115th going to north Shanxi/Hebei; other sources have only Nie's detachment going to Wutai. 115th 1937-11 row marked disputed.",
+  "Peattie p.318 speaks of New Fourth Army 'columns' in 1939; the mapping to the four 1938 detachments is not given. Su-Zhe Military Region: Jan 1945 (van de Ven p.199) vs Dec 1944 in our rows.",
+  "Li p.222 puts Japanese 12th Army against the Shandong Communists and Yu Xuezhong, and the 1st Army against the Communists around Wutai (after the Sept 1941 truce with Yan Xishan), with no precise dates; a12 not set as vs on the Shandong row.",
+  "37th Division (d37) faced the Eighth Route Army and others in southwest Shanxi from 1939 is not used as a vs: Peattie p.330  does not say which Communist unit; its Zhongtiao fight was against Nationalist armies.",
+  "Peattie chronology dates NFA HQ re-establishment 28 Jan 1941 (p.15); our row follows 25 Jan (zh:新四軍).",
+  "Atlas p105 puts the HQ's Mati move on 1 Jul 1941 and Wujunsi from 8 Nov 1940, i.e. the earlier single row 'Taihang mountains' to 1945 was too coarse; the map ends the HQ route in June 1942 so Mati for 1942-45 is an extension (not contradicted).",
+  "The 1941-42 atlas map (p185) shows Jin-Cha-Ji and Jin-Ji-Lu-Yu mostly as stippled guerrilla zone rather than solid base area; the base-area rows keep 'approx' and wide radii for that reason.",
+  "Shandong: Lucun (Aug 1940) is placed from a name only (r 70 km). Hsu-Chang names the Shandong Column under Xu Xiangqian; other sources have Luo Ronghuan and Chen Guang leading the 115th Division and the Shandong Column in this period.",
+  "The Japanese history of the 1942 Taihang offensive is unclear on the day the 18th Army Group HQ was overrun (it prints '14th'); the atlas and other accounts place Zuo Quan's death on 25 May 1942.",
+  "A Japanese passage on the 1944 Bohai region (merger of Qinghe with another region) does not give the month; no base row added.",
+  "Western Henan force in 1944: the Japanese history does not say when the detachments left; the row ends at the last dated Japanese event (late Sept 1944).",
+  "Jinan base 'Jinan' (Ji-nan) now confirmed as south Hebei by the Japanese record of the Apr 1942 Wucheng - Weixian operation."
+ ]
+}

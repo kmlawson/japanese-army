@@ -1,0 +1,181 @@
+{
+ "id": "ib65",
+ "name": "65th Brigade",
+ "ja": "第65旅団",
+ "callsign": "夏 Natsu (Summer)",
+ "kind": "brigade",
+ "cohort": "detached",
+ "home": "Fukuyama, Hiroshima district",
+ "raised": "1941-10-08",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered at Rabaul; home by May 1946",
+ "tag": "Occupation troops thrown at Bataan, then Cape Gloucester",
+ "stays": [
+  {
+   "from": "1941-10-08",
+   "th": "JPN",
+   "army": "district",
+   "place": "Fukuyama",
+   "note": "The 65th Independent Infantry Group was set up in August 1941 [[ja:第65旅団 (日本軍)]] (Ness says early 1941 [[bk:ness-1:191]]). It became the brigade on 8 October 1941 and was ready on 8 November."
+  },
+  {
+   "from": "1942-01-01",
+   "th": "PHI",
+   "army": "a14",
+   "place": "Lingayen → Bataan",
+   "note": "Landed at Lingayen on 1 January; first Bataan offensive from 9 January, second on 3 April [[ja:第65旅団 (日本軍)]]. Morton describes it as three two-battalion regiments, which Homma meant to use only for mopping up; Homma ordered it to the Philippines about three weeks earlier than planned, and it reached Luzon on New Year's Day to take the place of the 48th Division, which Imperial Headquarters had withdrawn. Its commander called it 'absolutely unfit for combat duty' [[bk:morton-strategy:182]]. After the January fighting it had, in the commander's words, 'reached the extreme stages of exhaustion' [[bk:morton-strategy:184]]."
+  },
+  {
+   "from": "1942-04-10",
+   "th": "PHI",
+   "army": "a14",
+   "place": "Baguio",
+   "note": "Headquarters at Baguio on occupation duty until sent to Rabaul in November 1942 [[ja:第65旅団 (日本軍)]]. The month is inferred."
+  },
+  {
+   "from": "1942-11",
+   "th": "NGS",
+   "army": "aa8",
+   "place": "Rabaul",
+   "note": "Headquarters and the 141st Infantry only; the other regiments were left behind."
+  },
+  {
+   "from": "1943-05",
+   "th": "NGS",
+   "army": "aa8",
+   "place": "Cape Gloucester, New Britain",
+   "note": "Built airfields, then faced the American landing. Rottman names the western New Britain force the Matsuda Force, its headquarters made up of the staffs of the 65th Brigade and the 4th Shipping Command, reinforced by elements of the 17th and 51st Divisions to about 10,500 men; the brigade was attached to the 17th Division and had only the 141st Infantry on the island [[bk:rottman-usmc:308]]. Imamura's 1943 plan gave the brigade the western end of New Britain facing Dampier Strait [[bk:morton-strategy:552]]."
+  },
+  {
+   "from": "1944-02",
+   "th": "NGS",
+   "army": "aa8",
+   "place": "Rabaul",
+   "note": "Marched back some 700 km and dug in until the surrender."
+  }
+ ],
+ "regiments": [
+  "122nd Infantry (Matsuyama)",
+  "141st Infantry (Fukuyama)",
+  "142nd Infantry (Matsue)"
+ ],
+ "regimentNote": "From November 1942 only the 141st stayed with the brigade. The 122nd went to the Marshalls and the 142nd garrisoned the central Philippines. Rottman puts the brigade's other two regiments in the Philippines and the Marshalls [[bk:rottman-usmc:308]]; Morton says a regiment of the brigade was sent from the Philippines in 1943 towards the Gilberts but got only as far as the Marshalls [[bk:morton-strategy:447]].",
+ "commanders": [
+  {
+   "name": "Nara Akira",
+   "ja": "奈良晃",
+   "from": "1941-10-08"
+  },
+  {
+   "name": "Mano Goro",
+   "ja": "真野五郎",
+   "from": "1942-11-18"
+  },
+  {
+   "name": "Iwasa Shun",
+   "ja": "岩佐俊",
+   "from": "1943-06-14"
+  },
+  {
+   "name": "Katayama Kenshiro (acting)",
+   "ja": "片山憲四朗",
+   "from": "1943-07-26"
+  },
+  {
+   "name": "Matsuda Iwao",
+   "ja": "松田巌",
+   "from": "1943-10-29"
+  }
+ ],
+ "strengthNote": "JA gives about 7,300 men at the start [[ja:第65旅団 (日本軍)]]. Ness gives 247 officers and 6,471 enlisted [[bk:ness-1:192]] and Rottman 6,659 [[bk:rottman-conquest:36]]. JA puts losses on Bataan at two-thirds by 8 February 1942, with over 1,700 casualties between 9 and 24 January.",
+ "summary": "A lightly armed brigade of older reservists, meant for occupation duty, was given the job of taking Bataan and lost most of its strength. Its headquarters and one regiment then went to New Britain. They fought the US Marines at Cape Gloucester, survived a terrible retreat and ended the war at Rabaul.",
+ "story": [
+  {
+   "date": "1941-10-08",
+   "title": "A garrison brigade",
+   "text": "It was mobilised with two-battalion regiments, old field guns and no transport units, for policing occupied territory."
+  },
+  {
+   "date": "1942-01-09",
+   "title": "First attack on Bataan",
+   "text": "Headquarters believed the peninsula held only a beaten remnant. Nara's men met prepared lines at Abucay."
+  },
+  {
+   "date": "1942-02-08",
+   "title": "Offensive halted",
+   "text": "Homma stopped the attack after the brigade had been crippled."
+  },
+  {
+   "date": "1942-04-03",
+   "title": "Second offensive",
+   "text": "Reinforced by the 4th Division and massed artillery, the Japanese broke through and Bataan surrendered on 9 April. JA links the brigade to the Death March, and EN notes the accusation that it carried out a massacre near Mariveles."
+  },
+  {
+   "date": "1942-11",
+   "title": "Sent to Rabaul",
+   "text": "Headquarters and the 141st Infantry were moved to support the campaign for Guadalcanal."
+  },
+  {
+   "date": "1943-12-26",
+   "title": "Cape Gloucester",
+   "text": "American Marines landed in the brigade's sector. The 141st fought for the high ground south of the beachhead until mid-January."
+  },
+  {
+   "date": "1944-01-23",
+   "title": "Retreat order",
+   "text": "Short of food and ammunition, the survivors set out through the jungle towards Rabaul. Many died of hunger and disease."
+  },
+  {
+   "date": "1945-08",
+   "title": "War's end",
+   "text": "The brigade was growing its own food and building defences at Rabaul when Japan surrendered."
+  }
+ ],
+ "detached": [],
+ "splitFrom": null,
+ "mergeTo": null,
+ "sources": [
+  "ja:第65旅団 (日本軍)",
+  "ja:フィリピンの戦い (1941年-1942年)",
+  "ja:第8方面軍 (日本軍)",
+  "en:New Britain campaign",
+  "en:Battle of Bataan",
+  "en:Fourteenth Area Army",
+  "bk:ness-1:191",
+  "bk:ness-1:192",
+  "bk:rottman-conquest:36",
+  "bk:rottman-conquest:17",
+  "bk:rottman-south:11",
+  "bk:rottman-conquest:68",
+  "bk:morton-strategy:182",
+  "bk:morton-strategy:184",
+  "bk:morton-strategy:447",
+  "bk:morton-strategy:552",
+  "bk:rottman-usmc:308",
+  "bk:hayashi-kogun:30"
+ ],
+ "uncertain": [
+  "The expected arc had the brigade dissolved in 1944; JA shows it in being at Rabaul until the surrender.",
+  "The month of return to Rabaul (1944-02) is inferred from the 23 January order and the length of the march.",
+  "JA says the main body was committed to Rabaul in November 1942, the month the 8th Area Army was formed; its exact arrival date is not given.",
+  "Rottman gives December 1942 for the move of headquarters and one regiment to Rabaul [[bk:rottman-conquest:17; bk:rottman-south:11]]; JA ties it to November 1942 and the new 8th Area Army. November is used, with low confidence.",
+  "Rottman says the brigade was dissolved in late 1943 [[bk:rottman-conquest:17]]; JA shows it in being at Rabaul to the surrender [[ja:第65旅団 (日本軍)]]. JA is followed.",
+  "The Baguio stay starts in April 1942 as an estimate; the Japanese brigade page gives Baguio for the occupation duty but no date [[ja:第65旅団 (日本軍)]].",
+  "Rottman's overview says the brigade landed on Luzon in December 1941 [[bk:rottman-conquest:17]], but his Bataan account and JA both give 1 January 1942 [[bk:rottman-conquest:67; ja:第65旅団 (日本軍)]], which is used.",
+  "Hayashi's order of battle for the Southern Army lists it as the 65th Independent Mixed Brigade under 14th Army [[bk:hayashi-kogun:30]]; Morton, Rottman and JA call it the 65th Brigade. This page uses the 65th Brigade.",
+  "Which regiment went to the Marshalls is not stated by Morton or Rottman; this page's 122nd Infantry rests on JA. Morton's phrase is only 'a regiment of the 65th Brigade in the Philippines' [[bk:morton-strategy:447]]."
+ ],
+ "weak": [
+  [
+   "1942-01-26",
+   "1942-03-15",
+   "Lost about two thirds of its strength on Bataan by 8 February; replacements arrived only from mid-February to April [[ja:第65旅団 (日本軍); ja:フィリピンの戦い (1941年-1942年); bk:rottman-conquest:68]]"
+  ],
+  [
+   "1944-01-23",
+   "1944-04",
+   "Cape Gloucester retreat ordered on 23 January 1944 as food and ammunition ran out; the 700 km march to Rabaul killed many by disease and starvation [[ja:第65旅団 (日本軍)]]; end of period approximate (the brigade then lived self-sufficiently at Rabaul)"
+  ]
+ ]
+}

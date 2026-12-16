@@ -1,0 +1,2972 @@
+{
+ "group": "1938",
+ "units": [
+  {
+   "id": "c-a85",
+   "name": "85th Army",
+   "zh": "第八十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-03-16",
+     "to": "1938-03-17",
+     "place": "Tengxian-Lincheng front, southern Shandong",
+     "ll": [
+      117.2,
+      34.95
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d10"
+     ],
+     "ev": "taierzhuang",
+     "note": "Reinforced the 122nd Division the day after the 10th Division attacked on 15 March, and was forced back on 17 March.",
+     "src": [
+      "en:Battle of Taierzhuang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Taierzhuang"
+   ]
+  },
+  {
+   "id": "c-d27",
+   "name": "27th Division",
+   "zh": "第二十七師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-04-02",
+     "to": "1938-04-03",
+     "place": "Grand Canal near Taierzhuang",
+     "ll": [
+      117.7,
+      34.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "taierzhuang",
+     "note": "Pushed back to the Grand Canal by a Japanese armoured attack on 2-3 April.",
+     "src": [
+      "en:Battle of Taierzhuang"
+     ]
+    },
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-19",
+     "place": "Xuzhou area, rearguard",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "xuzhou",
+     "note": "Listed with Zhang Zizhong's 59th Army, which covered the withdrawal from Xuzhou; no place given.",
+     "src": [
+      "ja:徐州会戦"
+     ]
+    }
+   ],
+   "note": "A Chinese division named in the Taierzhuang fighting and again in the rearguard list at Xuzhou; its parent army is not given in the pages read.",
+   "src": [
+    "en:Battle of Taierzhuang",
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "id": "c-d110",
+   "name": "110th Division",
+   "zh": "第一一〇師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-03-24",
+     "to": "1938-04-07",
+     "place": "Taierzhuang front",
+     "ll": [
+      117.7,
+      34.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "taierzhuang",
+     "note": "The casualty note says the 110th Division was temporarily assigned to the 2nd Group Army (not counted with the 20th Corps).",
+     "src": [
+      "en:Battle of Taierzhuang"
+     ]
+    }
+   ],
+   "note": "Division of the 20th Corps, temporarily attached to the 2nd Group Army at Taierzhuang.",
+   "src": [
+    "en:Battle of Taierzhuang"
+   ]
+  },
+  {
+   "id": "c-d39",
+   "name": "39th Division",
+   "zh": "第三十九師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-03-03",
+     "to": "1938-03-18",
+     "place": "Taoyuan and Linyi, southern Shandong",
+     "ll": [
+      118.3,
+      35.1
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d5"
+     ],
+     "note": "Delayed the 5th Division toward Linyi for over a month; with the 59th Army it pushed the Japanese out of the Linyi region 13-18 March.",
+     "src": [
+      "en:Battle of Taierzhuang"
+     ]
+    }
+   ],
+   "note": "Northwestern Army division, the only division of Pang Bingxun's 40th Army.",
+   "src": [
+    "en:Battle of Taierzhuang"
+   ]
+  },
+  {
+   "id": "c-a40",
+   "name": "40th Army",
+   "zh": "第四十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-03-03",
+     "to": "1938-03-18",
+     "place": "Taoyuan and Linyi, southern Shandong",
+     "ll": [
+      118.3,
+      35.1
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d5"
+     ],
+     "note": "The page says Pang Bingxun's group army consisted only of the 40th Army, which consisted only of the 39th Division.",
+     "src": [
+      "en:Battle of Taierzhuang"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Taierzhuang"
+   ]
+  },
+  {
+   "id": "c-c3",
+   "name": "3rd Army Corps",
+   "zh": "第三軍團",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-03-24",
+     "to": "1938-03-29",
+     "place": "Linyi, Shandong",
+     "ll": [
+      118.3,
+      35.1
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taierzhuang",
+     "note": "Listed as fighting Sakamoto's detachment near Linyi during the Taierzhuang battle; the detachment broke off on 29 March.",
+     "src": [
+      "ja:台児荘の戦い"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:台児荘の戦い"
+   ]
+  },
+  {
+   "id": "c-a59",
+   "name": "59th Army",
+   "zh": "第五十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-03-19",
+     "to": "1938-03-23",
+     "place": "Linyi, Shandong",
+     "ll": [
+      118.35,
+      35.05
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "ev": "xuzhou",
+     "note": "After the five-day counterattack with the 3rd Army, the 59th Corps fell back to the Linyi area when the Japanese counterattacked on 23 March.",
+     "src": [
+      "bk:hsu-chang:225",
+      "bk:hsu-chang:226"
+     ]
+    },
+    {
+     "from": "1938-03-24",
+     "to": "1938-03-29",
+     "place": "Linyi, Shandong",
+     "ll": [
+      118.3,
+      35.1
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taierzhuang",
+     "note": "Listed as fighting Sakamoto's detachment near Linyi during the Taierzhuang battle; the detachment broke off on 29 March.",
+     "src": [
+      "ja:台児荘の戦い"
+     ]
+    },
+    {
+     "from": "1938-09-09",
+     "to": "1938-09-19",
+     "place": "Huang River (page says Yellow River), southeast Henan",
+     "ll": [
+      115.1,
+      32.1
+     ],
+     "q": "disputed",
+     "r": 60,
+     "vs": [
+      "d10"
+     ],
+     "ev": "wuhan",
+     "note": "en Wuhan has the 59th Army (of the 27th Corps) gathered on the 'Yellow River' and crossed by the 10th Division on 19 September; the Yellow River is far north, so the river is probably the Huang River near Huangchuan, an inference.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:台児荘の戦い",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a60",
+   "name": "60th Army",
+   "zh": "第六十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-04-16",
+     "to": "1938-05-15",
+     "place": "Yuwang Mountain, Grand Canal front north of Xuzhou",
+     "ll": [
+      117.5,
+      34.5
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d10"
+     ],
+     "ev": "xuzhou",
+     "note": "Fought the 10th Division at Yuwang Mountain for close to a month and lost over half its men before handing over on 15 May. Start date counted back from 'close to a month'. Hsu and Chang say the 46th and 60th Corps arrived at Taierzhuang from Wuhan on 20 April, which may be later than this start date [[bk:hsu-chang:229]].",
+     "src": [
+      "en:Battle of Xuzhou",
+      "en:Battle of Taierzhuang",
+      "bk:hsu-chang:229"
+     ]
+    },
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Lunan group (魯南兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "Yunnan army; held Yuwang Mountain for close to a month.",
+   "src": [
+    "en:Battle of Xuzhou",
+    "en:Battle of Taierzhuang",
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "id": "c-d140",
+   "name": "140th Division",
+   "zh": "第一四〇師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-15",
+     "to": "1938-05-15",
+     "place": "Yuwang Mountain, Grand Canal front north of Xuzhou",
+     "ll": [
+      117.5,
+      34.5
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d10"
+     ],
+     "ev": "xuzhou",
+     "note": "Took over the 60th Army's position on 15 May.",
+     "src": [
+      "en:Battle of Xuzhou"
+     ]
+    },
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Lunan group (魯南兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "Guizhou division.",
+   "src": [
+    "en:Battle of Xuzhou",
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "id": "c-a2",
+   "name": "2nd Army",
+   "zh": "第二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-04-18",
+     "to": "1938-04-30",
+     "place": "Pizhou front, north of Xuzhou",
+     "ll": [
+      117.95,
+      34.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "xuzhou",
+     "note": "One of the corps that, with Tang Enbo's 20th, resisted the Japanese advance south toward Pizhou, ending in a stalemate by end of April. The page says 'corps'.",
+     "src": [
+      "en:Battle of Xuzhou"
+     ]
+    },
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Longhai group (隴海兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Xuzhou",
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "id": "c-a22",
+   "name": "22nd Army",
+   "zh": "第二十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-04-18",
+     "to": "1938-04-30",
+     "place": "Pizhou front, north of Xuzhou",
+     "ll": [
+      117.95,
+      34.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "xuzhou",
+     "note": "One of the corps that, with Tang Enbo's 20th, resisted the Japanese advance south toward Pizhou, ending in a stalemate by end of April. The page says 'corps'.",
+     "src": [
+      "en:Battle of Xuzhou"
+     ]
+    },
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Lunan group (魯南兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Xuzhou",
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "id": "c-a46",
+   "name": "46th Army",
+   "zh": "第四十六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-04-18",
+     "to": "1938-04-30",
+     "place": "Pizhou front, north of Xuzhou",
+     "ll": [
+      117.95,
+      34.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "xuzhou",
+     "note": "One of the corps that, with Tang Enbo's 20th, resisted the Japanese advance south toward Pizhou. The page says 'corps'. Hsu and Chang say the 46th and 60th Corps arrived at Taierzhuang from Wuhan on 20 April, which may be later than this start date [[bk:hsu-chang:229]].",
+     "src": [
+      "en:Battle of Xuzhou",
+      "bk:hsu-chang:229"
+     ]
+    },
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Lunan group (魯南兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Xuzhou",
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "id": "c-a68",
+   "name": "68th Army",
+   "zh": "第六十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-01",
+     "to": "1938-05-15",
+     "place": "North of the Huai River",
+     "ll": [
+      117.2,
+      33.2
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "xuzhou",
+     "note": "With the 21st Army Group and 77th Army, counterattacked north of the Huai to support the southern flank before Xuzhou was given up. Dates are May up to the order to retreat.",
+     "src": [
+      "en:Battle of Xuzhou"
+     ]
+    },
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Longhai group (隴海兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    },
+    {
+     "from": "1938-07-24",
+     "to": "1938-08-03",
+     "place": "Taihu and Susong, Anhui",
+     "ll": [
+      116.2,
+      30.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d6"
+     ],
+     "ev": "wuhan",
+     "note": "Its line, with the 31st Army's, was breached by the 6th Division on 24 July; Taihu, Susong and Huangmei fell by 3 August.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    },
+    {
+     "from": "1938-08-27",
+     "to": "1938-09-06",
+     "place": "Huangmei and Guangji, Hubei",
+     "ll": [
+      115.7,
+      30.0
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "wuhan",
+     "note": "With the 11th Army Group it ordered to hold at Huangmei, failed in counterattacks after 30 August and fell back to Guangji, which fell on 6 September.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Xuzhou",
+    "ja:徐州会戦",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a75",
+   "name": "75th Army",
+   "zh": "第七十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-04-02",
+     "to": "1938-04-06",
+     "place": "Chahe, east of Taierzhuang",
+     "ll": [
+      117.95,
+      34.55
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taierzhuang",
+     "note": "The 75th Corps and the 139th Division of the 32nd Corps held the line east and west of Chahe and trapped the Japanese column coming to relieve Taierzhuang.",
+     "src": [
+      "bk:hsu-chang:227"
+     ]
+    },
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Lunan group (魯南兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    },
+    {
+     "from": "1938-09-01",
+     "to": "1938-10-22",
+     "place": "Yangxin-Dazhi area, Hubei-Jiangxi",
+     "ll": [
+      115.2,
+      29.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "wuhan",
+     "note": "The 2nd Corps committed it to strengthen the Jiangxi side after Madang and Fujin Mountain fell; fighting lasted to 22 October, when Yangxin and Dazhi were lost. No exact dates are given.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a92",
+   "name": "92nd Army",
+   "zh": "第九十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Longhai group (隴海兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou"
+   ]
+  },
+  {
+   "id": "c-ag24",
+   "name": "24th Army Group",
+   "zh": "第二十四集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-05",
+     "to": "1938-05-14",
+     "place": "Funing and Huaiyin, northern Jiangsu",
+     "ll": [
+      119.4,
+      33.5
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d101"
+     ],
+     "ev": "xuzhou",
+     "note": "Faced a Japanese brigade coming north from Nantong that took Yancheng and Gaoyou and pressed on Funing and Huaiyin in early May.",
+     "src": [
+      "bk:hsu-chang:229"
+     ]
+    },
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the northern Jiangsu group (蘇北兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "Han Deqin's army group in northern Jiangsu.",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou"
+   ]
+  },
+  {
+   "id": "c-ag2",
+   "name": "2nd Army Group",
+   "zh": "第二集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Lunan group (魯南兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou"
+   ]
+  },
+  {
+   "id": "c-ag22",
+   "name": "22nd Army Group",
+   "zh": "第二十二集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Lunan group (魯南兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou"
+   ]
+  },
+  {
+   "id": "c-a51",
+   "name": "51st Army",
+   "zh": "第五十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Lunan group (魯南兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    },
+    {
+     "from": "1938-08-25",
+     "to": "1938-08-28",
+     "place": "Liuan, Anhui",
+     "ll": [
+      116.5,
+      31.75
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d10"
+     ],
+     "ev": "wuhan",
+     "note": "Its line was breached by the 10th Division, which took Liuan on 28 August.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a20",
+   "name": "20th Army Corps",
+   "zh": "第二十軍團",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Longhai group (隴海兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou"
+   ]
+  },
+  {
+   "id": "c-a31",
+   "name": "31st Army",
+   "zh": "第三十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Huaibei group (淮北兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    },
+    {
+     "from": "1938-07-24",
+     "to": "1938-08-03",
+     "place": "Taihu and Susong, Anhui",
+     "ll": [
+      116.2,
+      30.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d6"
+     ],
+     "ev": "wuhan",
+     "note": "Its line, with the 68th Army's, was breached by the 6th Division on 24 July; Taihu, Susong and Huangmei fell by 3 August.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou",
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-ag26",
+   "name": "26th Army Group",
+   "zh": "第二十六集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Huainan group (淮南兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou"
+   ]
+  },
+  {
+   "id": "c-ag27",
+   "name": "27th Army Group",
+   "zh": "第二十七集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-21",
+     "place": "Xuzhou area, withdrawal",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "Assigned to the Huainan group (淮南兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou"
+   ]
+  },
+  {
+   "id": "c-d38-29",
+   "name": "38th Division",
+   "zh": "第三十八師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-16",
+     "to": "1938-05-19",
+     "place": "Xuzhou area, rearguard",
+     "ll": [
+      117.2,
+      34.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "xuzhou",
+     "note": "Listed with Zhang Zizhong's 59th Army, which covered the withdrawal from Xuzhou; no place given.",
+     "src": [
+      "ja:徐州会戦"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "id": "c-d21",
+   "name": "21st Division",
+   "zh": "第二十一師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-17",
+     "to": "1938-05-17",
+     "place": "Bawang Mountain, west-southwest of Xuzhou",
+     "ll": [
+      117.1,
+      34.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d13"
+     ],
+     "ev": "xuzhou",
+     "note": "Defended Bawang Mountain (59th Army) when the 13th Division's 65th Infantry took the summit; the coordinate is approximate.",
+     "src": [
+      "ja:徐州会戦"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "id": "c-d180",
+   "name": "180th Division",
+   "zh": "第一八〇師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-18",
+     "to": "1938-05-18",
+     "place": "Xiao County, south-west of Xuzhou",
+     "ll": [
+      116.95,
+      34.18
+     ],
+     "q": "disputed",
+     "r": 50,
+     "vs": [
+      "d9"
+     ],
+     "ev": "xuzhou",
+     "note": "ja Xuzhou says the 9th Division routed the 180th Division at Xiao County; en Xuzhou says the 139th Division was nearly wiped out defending Xiao County that day.",
+     "src": [
+      "ja:徐州会戦",
+      "en:Battle of Xuzhou"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Xuzhou"
+   ]
+  },
+  {
+   "id": "c-d139",
+   "name": "139th Division",
+   "zh": "第一三九師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-04-02",
+     "to": "1938-04-06",
+     "place": "Chahe, east of Taierzhuang",
+     "ll": [
+      117.95,
+      34.55
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taierzhuang",
+     "note": "With the 75th Corps it held the line around Chahe, then attacked the Japanese at Xiangcheng.",
+     "src": [
+      "bk:hsu-chang:227"
+     ]
+    },
+    {
+     "from": "1938-05-18",
+     "to": "1938-05-18",
+     "place": "Xiao County, south-west of Xuzhou",
+     "ll": [
+      116.95,
+      34.18
+     ],
+     "q": "disputed",
+     "r": 50,
+     "ev": "xuzhou",
+     "note": "en Xuzhou says the defending 139th Division was nearly wiped out at Xiao County on 18 May; ja Xuzhou names the 180th Division there instead.",
+     "src": [
+      "en:Battle of Xuzhou",
+      "ja:徐州会戦"
+     ]
+    },
+    {
+     "from": "1938-09-24",
+     "to": "1938-10-13",
+     "place": "Wanjialing front, west of De'an",
+     "ll": [
+      115.6,
+      29.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d106",
+      "d101",
+      "d9",
+      "d27"
+     ],
+     "ev": "wanjialing",
+     "note": "Only one brigade of the 139th Division is named in en Wanjialing's list; no sector given.",
+     "src": [
+      "en:Battle of Wanjialing"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Xuzhou",
+    "ja:徐州会戦",
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "id": "c-a27",
+   "name": "27th Army",
+   "zh": "第二十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-21",
+     "to": "1938-05-24",
+     "place": "Lanfeng, eastern Henan",
+     "ll": [
+      114.8,
+      34.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d14"
+     ],
+     "ev": "xuzhou",
+     "note": "Guo Yongqing's army held Lanfeng against the 14th Division, shelling the 59th Infantry with a French 24 cm railway gun, until it withdrew.",
+     "src": [
+      "ja:徐州会戦"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "id": "c-bt1",
+   "name": "1st Army Corps (Xue Yue)",
+   "zh": "第一兵團",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-26",
+     "to": "1938-05-31",
+     "place": "Lanfeng area, eastern Henan",
+     "ll": [
+      114.7,
+      34.7
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d14"
+     ],
+     "ev": "xuzhou",
+     "note": "ja Xuzhou lists it in Xue Yue's 1st Army Corps of the 1st War Area; the 12-division Yudong group surrounded the 14th Division at Lanfeng 26-31 May. It does not say which armies were in that group, so placing this unit at Lanfeng is an inference.",
+     "src": [
+      "ja:徐州会戦"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "id": "c-a39",
+   "name": "39th Army",
+   "zh": "第三十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-26",
+     "to": "1938-05-31",
+     "place": "Lanfeng area, eastern Henan",
+     "ll": [
+      114.7,
+      34.7
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d14"
+     ],
+     "ev": "xuzhou",
+     "note": "ja Xuzhou lists it in Xue Yue's 1st Army Corps of the 1st War Area; the 12-division Yudong group surrounded the 14th Division at Lanfeng 26-31 May. It does not say which armies were in that group, so placing this unit at Lanfeng is an inference.",
+     "src": [
+      "ja:徐州会戦"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "id": "c-a64",
+   "name": "64th Army",
+   "zh": "第六十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-26",
+     "to": "1938-05-31",
+     "place": "Lanfeng area, eastern Henan",
+     "ll": [
+      114.7,
+      34.7
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d14"
+     ],
+     "ev": "xuzhou",
+     "note": "ja Xuzhou lists it in Xue Yue's 1st Army Corps of the 1st War Area; the 12-division Yudong group surrounded the 14th Division at Lanfeng 26-31 May. It does not say which armies were in that group, so placing this unit at Lanfeng is an inference.",
+     "src": [
+      "ja:徐州会戦"
+     ]
+    },
+    {
+     "from": "1938-07-23",
+     "to": "1938-07-26",
+     "place": "Jiujiang and Kutang, Jiangxi",
+     "ll": [
+      116.0,
+      29.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d106"
+     ],
+     "ev": "wuhan",
+     "note": "The 8th, 64th and 70th Corps of the 1st Army Corps met the Japanese landing at Kutang and Jiujiang and fell back to Nanchangpu and Shaho on 26 July.",
+     "src": [
+      "bk:hsu-chang:242"
+     ]
+    },
+    {
+     "from": "1938-10-12",
+     "to": "1938-10-29",
+     "place": "Guangzhou and Daya Bay lines, Guangdong",
+     "ll": [
+      113.8,
+      23.1
+     ],
+     "q": "disputed",
+     "r": 70,
+     "vs": [
+      "a21",
+      "d18",
+      "d104",
+      "d5"
+     ],
+     "ev": "canton",
+     "note": "Listed under Yu Hanmou's 12th Army Group; the main force was in and just east of Guangzhou, with three defensive lines near Daya Bay. Hsu and Chang instead list the 64th Corps with Li Hanhun's 29th Army in Xue Yue's 1st Army Corps at Wuhan in July [[bk:hsu-chang:237]] [[bk:hsu-chang:242]], so the Guangzhou placement is doubtful.",
+     "src": [
+      "en:Canton Operation",
+      "bk:hsu-chang:237",
+      "bk:hsu-chang:242"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦",
+    "en:Canton Operation"
+   ]
+  },
+  {
+   "id": "c-a71",
+   "name": "71st Army",
+   "zh": "第七十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-26",
+     "to": "1938-05-31",
+     "place": "Lanfeng area, eastern Henan",
+     "ll": [
+      114.7,
+      34.7
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d14"
+     ],
+     "ev": "xuzhou",
+     "note": "ja Xuzhou lists it in Xue Yue's 1st Army Corps of the 1st War Area; the 12-division Yudong group surrounded the 14th Division at Lanfeng 26-31 May. It does not say which armies were in that group, so placing this unit at Lanfeng is an inference.",
+     "src": [
+      "ja:徐州会戦"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "id": "c-a74",
+   "name": "74th Army",
+   "zh": "第七十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-21",
+     "to": "1938-05-24",
+     "place": "Jinxiang, Yutai, Fengxian and Tangshan, Shandong-Jiangsu border",
+     "ll": [
+      116.45,
+      34.9
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d114"
+     ],
+     "ev": "xuzhou",
+     "note": "A part of the 74th Corps joined the 3rd Army Group in the delaying fight against the 111th and 114th Divisions on the Longhai line.",
+     "src": [
+      "bk:hsu-chang:235"
+     ]
+    },
+    {
+     "from": "1938-05-26",
+     "to": "1938-05-31",
+     "place": "Lanfeng area, eastern Henan",
+     "ll": [
+      114.7,
+      34.7
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d14"
+     ],
+     "ev": "xuzhou",
+     "note": "ja Xuzhou lists it in Xue Yue's 1st Army Corps of the 1st War Area; the 12-division Yudong group surrounded the 14th Division at Lanfeng 26-31 May. It does not say which armies were in that group, so placing this unit at Lanfeng is an inference.",
+     "src": [
+      "ja:徐州会戦"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦"
+   ]
+  },
+  {
+   "id": "c-ag20",
+   "name": "20th Army Group",
+   "zh": "第二十集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-05-26",
+     "to": "1938-05-31",
+     "place": "Lanfeng area, eastern Henan",
+     "ll": [
+      114.7,
+      34.7
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "xuzhou",
+     "note": "ja Xuzhou lists Shang Zhen's 20th Army Group in the 1st War Area beside the 1st Army Corps; the page gives no place.",
+     "src": [
+      "ja:徐州会戦"
+     ]
+    },
+    {
+     "from": "1938-06-01",
+     "to": "1938-06-07",
+     "place": "Kaifeng and Zhongmu, Henan",
+     "ll": [
+      114.2,
+      34.8
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d14"
+     ],
+     "ev": "xuzhou",
+     "note": "Shang Zhen's army group left the 32nd and 39th Corps at Kaifeng and Zhongmu when the 1st War Area pulled west.",
+     "src": [
+      "bk:hsu-chang:235"
+     ]
+    },
+    {
+     "from": "1938-09-25",
+     "to": "1938-10-10",
+     "place": "Baisui Street, west of Wanjialing",
+     "ll": [
+      115.3,
+      29.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d27"
+     ],
+     "ev": "wanjialing",
+     "note": "en Wanjialing says the 32nd Army under Shang Zhen ambushed the 27th Division at Baisui Street; ja Wuhan lists Shang Zhen's 20th Army Group under Xue Yue. That the 20th Army Group was there is inferred from the two.",
+     "src": [
+      "en:Battle of Wanjialing",
+      "ja:武漢作戦"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:徐州会戦",
+    "en:Battle of Wanjialing",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "id": "c-whg",
+   "name": "Wuhan Garrison Command",
+   "zh": "武漢衛戍總司令部",
+   "side": "nra",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-06-12",
+     "to": "1938-10-25",
+     "place": "Wuhan",
+     "ll": [
+      114.3,
+      30.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "wuhan",
+     "note": "ja Wuhan lists the garrison command (Luo Zhuoying) under the Wuhan field headquarters.",
+     "src": [
+      "ja:武漢作戦"
+     ]
+    }
+   ],
+   "note": "Luo Zhuoying's garrison command for the Wuhan tri-cities.",
+   "src": [
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "id": "c-ag29",
+   "name": "29th Army Group",
+   "zh": "第二十九集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-08-27",
+     "to": "1938-09-06",
+     "place": "Northeast of Huangmei, Hubei",
+     "ll": [
+      116.0,
+      30.2
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "wuhan",
+     "note": "Ordered with the 21st Army Group to flank the Japanese from northeast of Huangmei; could not stop the advance.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a26",
+   "name": "26th Army",
+   "zh": "第二十六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-08-27",
+     "to": "1938-09-06",
+     "place": "Huangmei to Guangji, Hubei",
+     "ll": [
+      115.8,
+      30.05
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "wuhan",
+     "note": "Moved south to flank the Japanese, then fell back to Guangji with the 55th and 86th Armies.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    },
+    {
+     "from": "1938-09-16",
+     "to": "1938-09-29",
+     "place": "Flank of Tianjiazhen, Hubei",
+     "ll": [
+      115.7,
+      30.1
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d6"
+     ],
+     "ev": "wuhan",
+     "note": "The 26th, 48th and 86th Corps attacked the Japanese flanks in response to the siege of Tianjiazhen, with local successes.",
+     "src": [
+      "bk:hsu-chang:244"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a55",
+   "name": "55th Army",
+   "zh": "第五十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-08-27",
+     "to": "1938-09-06",
+     "place": "Huangmei to Guangji, Hubei",
+     "ll": [
+      115.8,
+      30.05
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "wuhan",
+     "note": "Fell back to Guangji with the 26th, 55th and 86th Armies; Guangji fell 6 September. Dates are the page's August-September fighting.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a86",
+   "name": "86th Army",
+   "zh": "第八十六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-08-27",
+     "to": "1938-09-06",
+     "place": "Huangmei to Guangji, Hubei",
+     "ll": [
+      115.8,
+      30.05
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "wuhan",
+     "note": "Fell back to Guangji with the 26th, 55th and 86th Armies; Guangji fell 6 September. Dates are the page's August-September fighting.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    },
+    {
+     "from": "1938-09-16",
+     "to": "1938-09-29",
+     "place": "Flank of Tianjiazhen, Hubei",
+     "ll": [
+      115.7,
+      30.1
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d6"
+     ],
+     "ev": "wuhan",
+     "note": "The 26th, 48th and 86th Corps attacked the Japanese flanks in response to the siege of Tianjiazhen, with local successes.",
+     "src": [
+      "bk:hsu-chang:244"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a42",
+   "name": "42nd Army",
+   "zh": "第四十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-06-12",
+     "to": "1938-10-27",
+     "place": "North bank of the Yangtze, Fifth War Area",
+     "ll": [
+      115.5,
+      30.4
+     ],
+     "q": "approx",
+     "r": 150,
+     "ev": "wuhan",
+     "note": "Only listed in ja Wuhan under the Fifth War Area's 4th Corps (Feng Anbang); no place or date is given.",
+     "src": [
+      "ja:武漢作戦"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "id": "c-bt3",
+   "name": "3rd Army Corps (Sun Lianzhong)",
+   "zh": "第三兵團",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-06-12",
+     "to": "1938-10-27",
+     "place": "Dabie Mountains, Fifth War Area",
+     "ll": [
+      115.3,
+      31.4
+     ],
+     "q": "approx",
+     "r": 150,
+     "ev": "wuhan",
+     "note": "ja Wuhan lists it with the 2nd Army Group, 30th Army and 4th Army; no place or date is given, and the 4th Army is also placed under Xue Yue by en Wanjialing.",
+     "src": [
+      "ja:武漢作戦"
+     ]
+    }
+   ],
+   "note": "ja Wuhan's 3rd Corps of the Fifth War Area, under Sun Lianzhong.",
+   "src": [
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "id": "c-a30",
+   "name": "30th Army",
+   "zh": "第三十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-06-12",
+     "to": "1938-10-27",
+     "place": "Dabie Mountains, Fifth War Area",
+     "ll": [
+      115.3,
+      31.4
+     ],
+     "q": "approx",
+     "r": 150,
+     "ev": "wuhan",
+     "note": "Only listed in ja Wuhan under Sun Lianzhong's 3rd Corps (commander Tian Zhennan); no place or date is given.",
+     "src": [
+      "ja:武漢作戦"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "id": "c-ag32",
+   "name": "32nd Army Group",
+   "zh": "第三十二集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-08-24",
+     "to": "1938-10-22",
+     "place": "West of Ruichang, Jiangxi-Hubei",
+     "ll": [
+      114.8,
+      29.7
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "wuhan",
+     "note": "Resisted the Japanese west of Ruichang along the Yangtze after Ruichang fell on 24 August; the page does not give dates. ja Wuhan puts both under Zhang Fakui's 2nd Corps.",
+     "src": [
+      "en:Battle of Wuhan",
+      "ja:武漢作戦"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wuhan",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "id": "c-ag31",
+   "name": "31st Army Group",
+   "zh": "第三十一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-08-24",
+     "to": "1938-10-22",
+     "place": "West of Ruichang, Jiangxi-Hubei",
+     "ll": [
+      114.8,
+      29.7
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "wuhan",
+     "note": "Resisted the Japanese west of Ruichang along the Yangtze after Ruichang fell on 24 August; the page does not give dates. ja Wuhan puts both under Zhang Fakui's 2nd Corps.",
+     "src": [
+      "en:Battle of Wuhan",
+      "ja:武漢作戦"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wuhan",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "id": "c-a6",
+   "name": "6th Army",
+   "zh": "第六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-09-01",
+     "to": "1938-10-22",
+     "place": "Yangxin-Dazhi area, Hubei-Jiangxi",
+     "ll": [
+      115.2,
+      29.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "wuhan",
+     "note": "The 2nd Corps committed it to strengthen the Jiangxi side after Madang and Fujin Mountain fell; fighting lasted to 22 October, when Yangxin and Dazhi were lost. No exact dates are given.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a54",
+   "name": "54th Army",
+   "zh": "第五十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-09-01",
+     "to": "1938-10-22",
+     "place": "Yangxin-Dazhi area, Hubei-Jiangxi",
+     "ll": [
+      115.2,
+      29.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "wuhan",
+     "note": "The 2nd Corps committed it to strengthen the Jiangxi side after Madang and Fujin Mountain fell; fighting lasted to 22 October, when Yangxin and Dazhi were lost. No exact dates are given.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a98",
+   "name": "98th Army",
+   "zh": "第九十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-09-01",
+     "to": "1938-10-22",
+     "place": "Yangxin-Dazhi area, Hubei-Jiangxi",
+     "ll": [
+      115.2,
+      29.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "wuhan",
+     "note": "The 2nd Corps committed it to strengthen the Jiangxi side after Madang and Fujin Mountain fell; fighting lasted to 22 October, when Yangxin and Dazhi were lost. No exact dates are given.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a8",
+   "name": "8th Army",
+   "zh": "第八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-07-23",
+     "to": "1938-07-26",
+     "place": "Jiujiang and Kutang, Jiangxi",
+     "ll": [
+      116.0,
+      29.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d106"
+     ],
+     "ev": "wuhan",
+     "note": "The 8th, 64th and 70th Corps of the 1st Army Corps met the Japanese landing at Kutang and Jiujiang and fell back to Nanchangpu and Shaho on 26 July.",
+     "src": [
+      "bk:hsu-chang:242"
+     ]
+    },
+    {
+     "from": "1938-08-10",
+     "to": "1938-08-20",
+     "place": "Lushan and the Nanxun railway, north of De'an",
+     "ll": [
+      115.9,
+      29.55
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d106"
+     ],
+     "ev": "wuhan",
+     "note": "With the 4th Army and 29th Army it used the Lushan terrain against the 106th Division, which was set back; ended when the 101st Division crossed Poyang Lake on 20 August.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a29",
+   "name": "29th Army",
+   "zh": "第二十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-08-10",
+     "to": "1938-09-23",
+     "place": "Lushan and north of De'an, Jiangxi",
+     "ll": [
+      115.9,
+      29.5
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d106",
+      "d101"
+     ],
+     "ev": "wuhan",
+     "note": "Held the Lushan-Nanxun railway front, then was one of the four armies (4th, 29th, 66th, 74th) Xue Yue used at Madang and north of De'an. The page says '29th Corps'.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a77",
+   "name": "77th Army",
+   "zh": "第七十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-08-25",
+     "to": "1938-09-10",
+     "place": "Huoshan, Dabie Mountains",
+     "ll": [
+      116.3,
+      31.4
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d13"
+     ],
+     "ev": "wuhan",
+     "note": "The 13th Division breached its line and took Huoshan. The page gives August-September only.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a17",
+   "name": "17th Army",
+   "zh": "第十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-09-19",
+     "to": "1938-09-21",
+     "place": "Lushan (Luoshan), east of Xinyang",
+     "ll": [
+      114.5,
+      32.2
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d10"
+     ],
+     "ev": "wuhan",
+     "note": "The page says the 17th Corps, in the Xinyang region, was defeated by the 10th Division on 21 September.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-a45",
+   "name": "45th Army",
+   "zh": "第四十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-09-19",
+     "to": "1938-09-21",
+     "place": "Lushan (Luoshan), east of Xinyang",
+     "ll": [
+      114.5,
+      32.2
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d10"
+     ],
+     "ev": "wuhan",
+     "note": "Defeated with the 17th Corps by the 10th Division on 21 September.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-ag23",
+   "name": "23rd Army Group",
+   "zh": "第二十三集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa3",
+   "rows": [
+    {
+     "from": "1938-06-23",
+     "to": "1938-10-27",
+     "place": "Jiangsu-Zhejiang-Anhui border",
+     "ll": [
+      119.4,
+      30.7
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "d116"
+     ],
+     "ev": "wuhan",
+     "note": "Third War Area guerrilla operations against the 116th Division from 23 June to the end of December; the Sichuanese 23rd Army Group is named as the main opponent.",
+     "src": [
+      "en:Battle of Wuhan"
+     ]
+    }
+   ],
+   "note": "Sichuan army group in the Third War Area.",
+   "src": [
+    "en:Battle of Wuhan"
+   ]
+  },
+  {
+   "id": "c-d187",
+   "name": "187th Division",
+   "zh": "第一八七師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-09-24",
+     "to": "1938-10-13",
+     "place": "Wanjialing front, west of De'an",
+     "ll": [
+      115.6,
+      29.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d106",
+      "d101",
+      "d9",
+      "d27"
+     ],
+     "ev": "wanjialing",
+     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given.",
+     "src": [
+      "en:Battle of Wanjialing"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "id": "c-d91",
+   "name": "91st Division",
+   "zh": "第九十一師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-09-24",
+     "to": "1938-10-13",
+     "place": "Wanjialing front, west of De'an",
+     "ll": [
+      115.6,
+      29.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d106",
+      "d101",
+      "d9",
+      "d27"
+     ],
+     "ev": "wanjialing",
+     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given.",
+     "src": [
+      "en:Battle of Wanjialing"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "id": "c-nd13",
+   "name": "New 13th Division",
+   "zh": "新編第十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-09-24",
+     "to": "1938-10-13",
+     "place": "Wanjialing front, west of De'an",
+     "ll": [
+      115.6,
+      29.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d106",
+      "d101",
+      "d9",
+      "d27"
+     ],
+     "ev": "wanjialing",
+     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given.",
+     "src": [
+      "en:Battle of Wanjialing"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "id": "c-d142",
+   "name": "142nd Division",
+   "zh": "第一四二師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-09-24",
+     "to": "1938-10-13",
+     "place": "Wanjialing front, west of De'an",
+     "ll": [
+      115.6,
+      29.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d106",
+      "d101",
+      "d9",
+      "d27"
+     ],
+     "ev": "wanjialing",
+     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given.",
+     "src": [
+      "en:Battle of Wanjialing"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "id": "c-rd6",
+   "name": "Reserve 6th Division",
+   "zh": "預備第六師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-09-24",
+     "to": "1938-10-13",
+     "place": "Wanjialing front, west of De'an",
+     "ll": [
+      115.6,
+      29.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d106",
+      "d101",
+      "d9",
+      "d27"
+     ],
+     "ev": "wanjialing",
+     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given.",
+     "src": [
+      "en:Battle of Wanjialing"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "id": "c-d19",
+   "name": "19th Division",
+   "zh": "第十九師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-09-24",
+     "to": "1938-10-13",
+     "place": "Wanjialing front, west of De'an",
+     "ll": [
+      115.6,
+      29.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d106",
+      "d101",
+      "d9",
+      "d27"
+     ],
+     "ev": "wanjialing",
+     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given.",
+     "src": [
+      "en:Battle of Wanjialing"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "id": "c-nd15",
+   "name": "New 15th Division",
+   "zh": "新編第十五師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-09-24",
+     "to": "1938-10-13",
+     "place": "Wanjialing front, west of De'an",
+     "ll": [
+      115.6,
+      29.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d106",
+      "d101",
+      "d9",
+      "d27"
+     ],
+     "ev": "wanjialing",
+     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given.",
+     "src": [
+      "en:Battle of Wanjialing"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "id": "c-d60",
+   "name": "60th Division",
+   "zh": "第六十師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-09-24",
+     "to": "1938-10-13",
+     "place": "Wanjialing front, west of De'an",
+     "ll": [
+      115.6,
+      29.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d106",
+      "d101",
+      "d9",
+      "d27"
+     ],
+     "ev": "wanjialing",
+     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given.",
+     "src": [
+      "en:Battle of Wanjialing"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Wanjialing"
+   ]
+  },
+  {
+   "id": "c-a63",
+   "name": "63rd Army",
+   "zh": "第六十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag12",
+   "rows": [
+    {
+     "from": "1938-10-12",
+     "to": "1938-10-29",
+     "place": "Guangzhou and Daya Bay lines, Guangdong",
+     "ll": [
+      113.8,
+      23.1
+     ],
+     "q": "approx",
+     "r": 70,
+     "vs": [
+      "a21",
+      "d18",
+      "d104",
+      "d5"
+     ],
+     "ev": "canton",
+     "note": "Listed under Yu Hanmou's 12th Army Group; the main force was in and just east of Guangzhou, with three defensive lines near Daya Bay.",
+     "src": [
+      "en:Canton Operation"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Canton Operation"
+   ]
+  },
+  {
+   "id": "c-a65",
+   "name": "65th Army",
+   "zh": "第六十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag12",
+   "rows": [
+    {
+     "from": "1938-10-12",
+     "to": "1938-10-29",
+     "place": "Guangzhou and Daya Bay lines, Guangdong",
+     "ll": [
+      113.8,
+      23.1
+     ],
+     "q": "approx",
+     "r": 70,
+     "vs": [
+      "a21",
+      "d18",
+      "d104",
+      "d5"
+     ],
+     "ev": "canton",
+     "note": "Listed under Yu Hanmou's 12th Army Group; the main force was in and just east of Guangzhou, with three defensive lines near Daya Bay.",
+     "src": [
+      "en:Canton Operation"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Canton Operation"
+   ]
+  },
+  {
+   "id": "c-a62",
+   "name": "62nd Army",
+   "zh": "第六十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag12",
+   "rows": [
+    {
+     "from": "1938-10-12",
+     "to": "1938-10-29",
+     "place": "Guangzhou and Daya Bay lines, Guangdong",
+     "ll": [
+      113.8,
+      23.1
+     ],
+     "q": "approx",
+     "r": 70,
+     "vs": [
+      "a21",
+      "d18",
+      "d104",
+      "d5"
+     ],
+     "ev": "canton",
+     "note": "Listed under Yu Hanmou's 12th Army Group; the main force was in and just east of Guangzhou, with three defensive lines near Daya Bay.",
+     "src": [
+      "en:Canton Operation"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Canton Operation"
+   ]
+  },
+  {
+   "id": "c-d93",
+   "name": "93rd Division",
+   "zh": "第九十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag12",
+   "rows": [
+    {
+     "from": "1938-10-12",
+     "to": "1938-10-29",
+     "place": "Guangzhou area, Guangdong",
+     "ll": [
+      113.3,
+      23.1
+     ],
+     "q": "approx",
+     "r": 70,
+     "vs": [
+      "a21",
+      "d18",
+      "d104",
+      "d5"
+     ],
+     "ev": "canton",
+     "note": "The page lists it 'under the 66th Army'; other cached pages put the 66th Army at Xingzi, Jiangxi, until 10 October.",
+     "src": [
+      "en:Canton Operation"
+     ]
+    }
+   ],
+   "note": "Division listed with the Guangdong defenders.",
+   "src": [
+    "en:Canton Operation"
+   ]
+  },
+  {
+   "id": "c-humen",
+   "name": "Humen Fortress Command",
+   "zh": "虎門要塞司令部",
+   "side": "nra",
+   "level": "hq",
+   "parent": "c-ag12",
+   "rows": [
+    {
+     "from": "1938-10-12",
+     "to": "1938-10-29",
+     "place": "Humen fortress, Pearl River mouth",
+     "ll": [
+      113.65,
+      22.82
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a21"
+     ],
+     "ev": "canton",
+     "note": "The fortress overlooking the Pearl River mouth was part of the Chinese order of battle.",
+     "src": [
+      "en:Canton Operation"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Canton Operation"
+   ]
+  },
+  {
+   "id": "c-d151",
+   "name": "151st Division",
+   "zh": "第一五一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag12",
+   "rows": [
+    {
+     "from": "1938-10-12",
+     "to": "1938-12-01",
+     "place": "Guangdong, around Guangzhou",
+     "ll": [
+      113.5,
+      23.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a21"
+     ],
+     "ev": "canton",
+     "note": "Only named in a casualty note: one of its brigades or regiments fought in guerrilla actions during and after the operation.",
+     "src": [
+      "en:Canton Operation"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Canton Operation"
+   ]
+  },
+  {
+   "id": "c-d153",
+   "name": "153rd Division",
+   "zh": "第一五三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag12",
+   "rows": [
+    {
+     "from": "1938-10-12",
+     "to": "1938-12-01",
+     "place": "Guangdong, around Guangzhou",
+     "ll": [
+      113.5,
+      23.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a21"
+     ],
+     "ev": "canton",
+     "note": "Only named in a casualty note: one of its brigades or regiments fought in guerrilla actions during and after the operation.",
+     "src": [
+      "en:Canton Operation"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Canton Operation"
+   ]
+  },
+  {
+   "id": "c-d158",
+   "name": "158th Division",
+   "zh": "第一五八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag12",
+   "rows": [
+    {
+     "from": "1938-10-12",
+     "to": "1938-12-01",
+     "place": "Guangdong, around Guangzhou",
+     "ll": [
+      113.5,
+      23.3
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a21"
+     ],
+     "ev": "canton",
+     "note": "Only named in a casualty note: one of its brigades or regiments fought in guerrilla actions during and after the operation.",
+     "src": [
+      "en:Canton Operation"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Canton Operation"
+   ]
+  },
+  {
+   "id": "c-a70",
+   "name": "70th Army",
+   "zh": "第七十軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1938-07-23",
+     "to": "1938-07-26",
+     "place": "Jiujiang and Kutang, Jiangxi",
+     "ll": [
+      116.0,
+      29.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d106"
+     ],
+     "ev": "wuhan",
+     "note": "The 8th, 64th and 70th Corps of the 1st Army Corps met the Japanese landing at Kutang and Jiujiang and fell back to Nanchangpu and Shaho on 26 July.",
+     "src": [
+      "bk:hsu-chang:242"
+     ]
+    }
+   ],
+   "parent": "c-ag32",
+   "note": ""
+  },
+  {
+   "id": "c-bt4",
+   "name": "4th Army Corps (Li Pinxian)",
+   "zh": "第四兵團",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1938-07-15",
+     "to": "1938-10-24",
+     "place": "North bank of the Yangtze, Huangmei to Xishui, Hubei",
+     "ll": [
+      115.55,
+      30.2
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d6"
+     ],
+     "ev": "wuhan",
+     "note": "Assigned in mid-July to Xiaochikou and the north bank west of Huangmei; fought from Kuangji to Xishui in August and September and was broken through at Huangpi on 24 October.",
+     "src": [
+      "bk:hsu-chang:242",
+      "bk:hsu-chang:244"
+     ]
+    },
+    {
+     "from": "1938-08-03",
+     "to": "1938-09-08",
+     "place": "Guangji and Tianjiazhen, Hubei",
+     "ll": [
+      115.6,
+      29.95
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "wuhan",
+     "note": "en Wuhan puts its main force at Guangji and Tianjiazhen; Guangji fell on 6 September, was retaken 8 September, and Wuxue was lost the same day. Dates run from the fall of Huangmei.",
+     "src": [
+      "en:Battle of Wuhan",
+      "ja:武漢作戦"
+     ]
+    }
+   ],
+   "note": "Li Pinxian's army corps in the 5th War Area, north of the Yangtze, during the Wuhan campaign. Fifth War Area force defending the north bank of the Yangtze; ja Wuhan calls it the 4th Corps (第4兵団) with the 29th and 11th Army Groups and the 25th, 71st and 42nd Armies.",
+   "src": [
+    "bk:hsu-chang:242",
+    "bk:hsu-chang:244",
+    "en:Battle of Wuhan",
+    "ja:武漢作戦"
+   ]
+  },
+  {
+   "id": "c-d57",
+   "name": "57th Division",
+   "zh": "第五十七師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1938-09-16",
+     "to": "1938-09-29",
+     "place": "Tianjiazhen fortress, Guangji, Hubei",
+     "ll": [
+      115.5,
+      29.85
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6"
+     ],
+     "ev": "wuhan",
+     "note": "The 57th Division and part of the 9th Division of the 2nd Army Corps, with the fortress artillery, fought for about 20 days at Tianjiazhen until it fell on 29 September.",
+     "src": [
+      "bk:hsu-chang:244"
+     ]
+    }
+   ],
+   "parent": "c-a74",
+   "note": "Division that defended Changde."
+  },
+  {
+   "id": "c-a48",
+   "name": "48th Army",
+   "zh": "第四十八軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1938-09-16",
+     "to": "1938-09-29",
+     "place": "Flank of Tianjiazhen, Hubei",
+     "ll": [
+      115.7,
+      30.1
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d6"
+     ],
+     "ev": "wuhan",
+     "note": "The 26th, 48th and 86th Corps attacked the Japanese flanks in response to the siege of Tianjiazhen, with local successes.",
+     "src": [
+      "bk:hsu-chang:244"
+     ]
+    }
+   ],
+   "parent": "c-ag21",
+   "note": "Guangxi army in the 21st Group Army."
+  },
+  {
+   "id": "c-a69",
+   "name": "69th Army",
+   "zh": "第六十九軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1938-04-24",
+     "to": "1938-05-14",
+     "place": "Tancheng and Linyi, southern Shandong",
+     "ll": [
+      118.35,
+      34.8
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d5"
+     ],
+     "ev": "xuzhou",
+     "note": "Moved from southern Hebei east of Tancheng toward Linyi to strike the Japanese rear; on 15 May it stayed in southern Shandong for guerrilla war.",
+     "src": [
+      "bk:hsu-chang:229",
+      "bk:hsu-chang:230"
+     ]
+    }
+   ],
+   "parent": "c-ag19",
+   "note": "Yuan Chaochang's army."
+  },
+  {
+   "id": "c-ag3",
+   "name": "3rd Army Group",
+   "zh": "第三集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1938-05-21",
+     "to": "1938-05-24",
+     "place": "Jinxiang, Yutai, Fengxian and Tangshan, Shandong-Jiangsu border",
+     "ll": [
+      116.45,
+      34.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d114"
+     ],
+     "ev": "xuzhou",
+     "note": "With part of the 74th Corps it resisted the Japanese 111th and 114th Divisions advancing south from Jining; the Chinese withdrew west on 24 May.",
+     "src": [
+      "bk:hsu-chang:235"
+     ]
+    }
+   ],
+   "note": "Shandong army group under Han Fuju (zh 5th War Area page) and from 1938 under Sun Tongxuan (en Taierzhuang). The zh 5th War Area page names Yu Xuezhong as its 1938 commander, which conflicts. Peattie names Sun Tongxuan's Third Army Group as in southern Shandong after Han's fall [[bk:peattie-battle:313]], which supports the en reading over the zh Yu Xuezhong; Yu is placed in Shandong later as a guerrilla-base commander [[bk:peattie-battle:316]]."
+  }
+ ],
+ "open": [
+  "The order-of-battle pages for Taierzhuang, Xuzhou and Wuhan are not cached, so army/division membership under each army group is not given beyond what the en and ja battle pages say.",
+  "en Taierzhuang calls Pang Bingxun's command the '3rd Group Army' (only the 40th Army, only the 39th Division) and also gives Sun Tongxuan the 3rd Group Army (Jining, February). Existing c-c3 ('3rd Army Corps') and c-ag3 (3rd Army Group) may be the two halves of this; not resolved.",
+  "ja Wuhan puts the 4th Army under Sun Lianzhong's 3rd Corps of the Fifth War Area; en Wuhan/Wanjialing and existing c-a4 rows put it with Xue Yue at Wanjialing. No new 4th Army row written; c-a4 left as it is.",
+  "ja Wuhan puts the 25th Army in the Fifth War Area's 4th Corps; existing c-a25 has it at Xingzi, Jiangxi (en Wanjialing). Not changed.",
+  "ja Wuhan lists the 3rd Army Group (Sun Tongxuan) under Zhang Fakui's 2nd Corps; en Wuhan has it in the Dabie Mountains with the Fifth War Area (existing c-ag3 row follows en).",
+  "en Wuhan says the 2nd Army Group 'reinforced with the 32nd Group Army' held Ruichang; existing c-ag2 sits in the Dabie Mountains, so this is probably the 2nd Corps (Zhang Fakui). The 31st and 32nd Army Group rows west of Ruichang follow the same passage.",
+  "en Wuhan names '26th and 30th Corps' beside the 2nd Corps's four armies; it is unclear whether these are armies or army groups, so no rows were written.",
+  "The en Wuhan statement that the 59th Army gathered on the 'Yellow River' near Xinyang is probably the Huang River; row marked disputed.",
+  "Xiao County, 18 May: en Xuzhou says the 139th Division was nearly destroyed; ja Xuzhou says the 9th Division routed the 180th Division. Both rows marked disputed; ja also lists both divisions in the 59th Army's rearguard.",
+  "Lanfeng (late May): ja Xuzhou lists the 17th Corps, 39th, 64th, 27th, 71st and 74th Armies under Xue Yue's 1st Corps (1st War Area) and a 12-division Yudong group around the 14th Division, without saying which units were at Lanfeng. The rows for 39th, 64th, 71st, 74th and the 1st Corps and 20th Army Group are inferences. The 17th Corps is not written to avoid confusing it with c-a17.",
+  "Existing c-a77, c-ag21 and c-a59 rows already cover May 1938 around Xuzhou, so no withdrawal-group rows were added for them.",
+  "Canton: the 9th and 20th Independent Brigades and the 2nd Independent Regiment are named but are below division level and were not written. en Canton puts the 93rd Division under the 66th Army, while other pages place the 66th Army at Xingzi to 10 October.",
+  "Canton: en lists the 5th Division among the Japanese units; the 5th Division's own ja page does not mention Guangdong operations in 1938, so d5 is a source claim only.",
+  "The Japanese division ja pages for d5, d10, d27, d101, d106, d104 and d18 name no Chinese opponents.",
+  "February-March prelude units (12th Corps, 51st and 31st Armies, 7th Army, 21st Army Group at Huai River) are named by en Taierzhuang but fall before the event windows and were not written, except the 85th Army, 39th Division and 40th Army."
+ ]
+}

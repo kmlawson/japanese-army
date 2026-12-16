@@ -1,0 +1,95 @@
+{
+ "id": "a19",
+ "name": "19th Army",
+ "ja": "第19軍",
+ "callsign": "堅 Ken (Tough)",
+ "level": "army",
+ "theatre": "DEI",
+ "hq": "Ambon",
+ "periods": [
+  {
+   "from": "1942-12-19",
+   "to": "1945-02-28"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1943-01-07",
+   "army": "southern"
+  },
+  {
+   "from": "1943-10-30",
+   "army": "aa2"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Tominaga Nobumasa",
+   "ja": "冨永信政",
+   "from": "1942-12-22"
+  },
+  {
+   "name": "Kitano Kenzo",
+   "ja": "北野憲造",
+   "from": "1943-10-15"
+  }
+ ],
+ "tag": "Garrisoned the Moluccas and was bypassed",
+ "summary": "Created to garrison the eastern Dutch East Indies from Ambon, facing northern Australia. It held the 5th, 46th and 48th Divisions on scattered islands. The Allied advance went past to the north, so the army saw little fighting. It was dissolved in February 1945 and the 2nd Army took over most of its area.",
+ "story": [
+  {
+   "date": "1942-12",
+   "title": "IGHQ orders the army",
+   "text": "Hayashi's chronology records IGHQ ordering the establishment of the Nineteenth Army headquarters, for the area north of Australia, late in 1942 [[bk:hayashi-kogun:186]]."
+  },
+  {
+   "date": "1942-12-19",
+   "title": "Formed",
+   "text": "The army is created for the eastern Indies and joins the Southern Expeditionary Army Group on 7 January 1943."
+  },
+  {
+   "date": "1943-01",
+   "title": "Divisions assigned",
+   "text": "The 5th and 48th Divisions, veterans of Malaya, the Philippines and Java, come under the army."
+  },
+  {
+   "date": "1943-10-30",
+   "title": "Under the 2nd Area Army",
+   "text": "An area army brought from Manchuria takes over the front north of Australia. Kitano Kenzo, previously the 4th Division commander, became army commander in October 1943 with headquarters at Ambon [[bk:hayashi-kogun:228]]."
+  },
+  {
+   "date": "1945-02-28",
+   "title": "Dissolved",
+   "text": "The headquarters is closed and its area passes mainly to the 2nd Army. Hayashi: the 2nd Area Army and 19th Army headquarters were deactivated in the 1945 reshuffle, leaving the 2nd Army under Teshima at Makassar with the 5th, 32nd, 35th and 36th Divisions [[bk:hayashi-kogun:136]]."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1945-02",
+   "title": "Final order of battle",
+   "items": [
+    "5th Division",
+    "46th Division",
+    "48th Division"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第19軍 (日本軍)",
+  "en:Nineteenth Army (Japan)",
+  "ja:第48師団 (日本軍)",
+  "ja:第5師団 (日本軍)",
+  "ja:第2軍 (日本軍)",
+  "bk:hayashi-kogun:136",
+  "bk:hayashi-kogun:186",
+  "bk:hayashi-kogun:228",
+  "bk:hayashi-kogun:78"
+ ],
+ "uncertain": [
+  "Superior headquarters between 19 December 1942 and 7 January 1943 is not stated.",
+  "English mentions planning for an invasion of northern Australia; the Japanese page does not.",
+  "Hayashi's chronology groups the order creating the 19th Army with the Guadalcanal evacuation decision and the Thailand Occupation Army order, i.e. December 1942 [[bk:hayashi-kogun:186]]. Hayashi lists the 2nd Army (Teshima, with the 5th, 32nd, 35th and 36th Divisions), not the 19th, as the garrison in the area in 1945 [[bk:hayashi-kogun:136]]; this is the 'end of the 19th Army's area' line-up and does not contain the 46th or 48th Divisions named in the final order of battle here.",
+  "Hayashi lists the 2nd Area Army as built around the 2nd Army (36th Division and 3rd, later 35th) and the 19th Army under Kitano with the 5th, 46th and 48th Divisions as its core [[bk:hayashi-kogun:78]], which supports the final order of battle here. In 1945 he shows only the 2nd Army (Teshima; 5th, 32nd, 35th, 36th Divisions) remaining in the area after the 2nd Area Army and 19th Army headquarters were deactivated [[bk:hayashi-kogun:136]]."
+ ]
+}

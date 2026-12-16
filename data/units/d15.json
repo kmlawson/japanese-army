@@ -1,0 +1,260 @@
+{
+ "id": "d15",
+ "name": "15th Division",
+ "ja": "第15師団",
+ "callsign": "祭 Matsuri (Festival)",
+ "kind": "division",
+ "cohort": "new39",
+ "home": "Kyoto",
+ "raised": "1938-04-04",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "At Kanchanaburi, Thailand, at the surrender",
+ "tag": "Nanjing garrison thrown into Imphal",
+ "stays": [
+  {
+   "from": "1938-04-04",
+   "th": "JPN",
+   "army": "district",
+   "place": "Kyoto",
+   "note": "Raised as a security division for Manchuria, then diverted to China."
+  },
+  {
+   "from": "1938-08",
+   "th": "CCH",
+   "army": "ccea",
+   "place": "Nanjing",
+   "note": "Landed at Shanghai and took over the Nanjing garrison; took part in the Wuhan operation. In the Wuhan operation its 60th Infantry was attached to the Hata Detachment from 30 September, fought along the Yangtze with naval landing troops, and took Hanyang on 27 October [[bk:guo-zhengmian:p0773;bk:guo-zhengmian:p0801]]. The rest garrisoned Shanghai and Hangzhou in place of the 18th Division [[bk:guo-zhengmian:p0811]]."
+  },
+  {
+   "from": "1939-09-23",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Nanjing and southern Anhui",
+   "note": "Constant clearing operations in Anhui, Jiangsu and Zhejiang. 13th Army was set up at Shanghai to keep order between Nanjing and Shanghai [[bk:peattie-battle:217]]. Hayashi names the 15th among the divisions that supplied the 13th Army's battalions for the May 1942 Zhejiang-Jiangxi operation [[bk:hayashi-kogun:49]]. In January–February 1941 its 67th Infantry served in the Central Force in the southern Henan battle, with parts of the division also moving south from Wuyang [[bk:hsu-chang:346;bk:hsu-chang:348]]. In March 1941 elements from Hangzhou and Nanjing massed towards Changxing [[bk:hsu-chang:486]]."
+  },
+  {
+   "from": "1942-05-13",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Xiaoshan → Lanxi → Quzhou",
+   "note": "Zhejiang–Jiangxi campaign: massed at Xiaoshan by 13 May 1942, crossed the Puyang river on the night of 15 May, took Lanxi area, and then attacked Quzhou from the south of the river in June; its commander Sakai Naotsugu was killed by a bomb on 28 May [[bk:hsu-chang:381;bk:hsu-chang:383;bk:hsu-chang:384;bk:guo-zhengmian:p1094;bk:guo-zhengmian:p1098;bk:guo-zhengmian:p1123]]. It left Quzhou on 27 August and was at Jinhua–Lanxi by 30 August [[bk:guo-zhengmian:p1119]]. Its earlier stay is the garrison of Nanjing; the return to Nanjing after the campaign is assumed."
+  },
+  {
+   "from": "1943-04",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Shanghai",
+   "note": "Moved from Nanjing to Shanghai by train in April 1943 after the order to send it south; assigned to 15th Army in June [[ja:第15師団 (日本軍)]]."
+  },
+  {
+   "from": "1943-07",
+   "th": "IDC",
+   "army": "a15",
+   "place": "Saigon → Phnom Penh → northern Thailand",
+   "note": "Assigned to 15th Army in June; held back by poor railways, worry over Thailand and road building."
+  },
+  {
+   "from": "1943-12",
+   "th": "BUR",
+   "army": "a15",
+   "place": "Chindwin",
+   "note": "Released from the Thai road work in mid-December and assembled east of the Chindwin for the Imphal offensive."
+  },
+  {
+   "from": "1944-03-15",
+   "th": "BUR",
+   "army": "a15",
+   "place": "Chindwin → Imphal",
+   "note": "Crossed the Chindwin on 15 March 1944 and reached the hills north of Imphal [[ja:第15師団 (日本軍)]]. Hayashi has the 33rd Division starting on 8 March and the 15th and 31st on 15 March; the 15th was to cut the Kohima-Imphal road and then strike at Imphal from the north [[bk:hayashi-kogun:96; bk:pacific-companion:109]]."
+  },
+  {
+   "from": "1944-07-03",
+   "th": "BUR",
+   "army": "a15",
+   "place": "Chindwin → Irrawaddy",
+   "note": "Retreat ordered on 3 July; the division was back on the Irrawaddy by the end of December [[ja:第15師団 (日本軍)]]. By late June Hayashi calls the 15th Division's remnants 'on the verge of annihilation' [[bk:hayashi-kogun:97]]."
+  },
+  {
+   "from": "1945-01",
+   "th": "BUR",
+   "army": "a15",
+   "place": "Irrawaddy and Mandalay",
+   "note": "Opposed the 19th Indian Division’s crossings and defended Mandalay until 19 March."
+  },
+  {
+   "from": "1945-03-28",
+   "th": "BUR",
+   "army": "a15",
+   "place": "Shan hills",
+   "note": "Broke out of Mandalay; 15th Army fell back to the Shan plateau after 28 March [[ja:ビルマの戦い]]."
+  },
+  {
+   "from": "1945-05",
+   "th": "IDC",
+   "army": "aa18",
+   "place": "Shan States → Kanchanaburi, Thailand",
+   "note": "Ordered out of Burma through the Shan States."
+  }
+ ],
+ "regiments": [
+  "51st Infantry (Kyoto)",
+  "60th Infantry (Kyoto)",
+  "67th Infantry (Tsuruga)"
+ ],
+ "regimentNote": "Three infantry regiments from the start. For Imphal it had only six of its nine battalions.",
+ "commanders": [
+  {
+   "name": "Iwamatsu Yoshio",
+   "ja": "岩松義雄",
+   "from": "1938-07-15"
+  },
+  {
+   "name": "Watanabe Yufumi",
+   "ja": "渡辺右文",
+   "from": "1940-03-09"
+  },
+  {
+   "name": "Kumagai Keiichi",
+   "ja": "熊谷敬一",
+   "from": "1940-05-28"
+  },
+  {
+   "name": "Sakai Naotsugu",
+   "ja": "酒井直次",
+   "from": "1941-08-20"
+  },
+  {
+   "name": "Yamauchi Masafumi",
+   "ja": "山内正文",
+   "from": "1942-06-02"
+  },
+  {
+   "name": "Shibata Uichi",
+   "ja": "柴田夘一",
+   "from": "1944-06-10"
+  },
+  {
+   "name": "Yamamoto Kiyoe",
+   "ja": "山本清衛",
+   "from": "1945-03-01"
+  },
+  {
+   "name": "Watari Sakon",
+   "ja": "渡左近",
+   "from": "1945-07-25"
+  }
+ ],
+ "strengthNote": "EN puts its strength at 4,500 on the Irrawaddy in January 1945, under half of establishment, and survivors at less than half of the original 15,000. Hayashi says the Japanese force in the Imphal operation lost more than half its strength on the way to Imphal [[bk:hayashi-kogun:96]].",
+ "summary": "Raised in 1938 to guard Manchuria, the division instead spent five years holding the country around Nanjing. In 1943 it was sent to Burma, arrived late and short of guns, and formed the centre of the Imphal attack. What was left fought for Mandalay and then retreated into Thailand.",
+ "story": [
+  {
+   "date": "1938-08",
+   "title": "Garrison at Nanjing",
+   "text": "The division landed at Shanghai and was put in charge of the occupied capital."
+  },
+  {
+   "date": "1939-07",
+   "title": "Anti-tank guns for Nomonhan",
+   "text": "Its regiments gave up gun crews for a composite unit sent to the Kwantung Army. The men came back in October without their guns."
+  },
+  {
+   "date": "1941-04-12",
+   "title": "Round of local operations",
+   "text": "The Japanese chronology lists it in the eastern Zhejiang operation (12 April to 23 May 1941), the Wanjiang operation (24 August), the northern Xuan operation (11 October), a Jintan operation (20 November) and, in December, the second Changsha operation [[ja:第15師団 (日本軍)]]. Where the division stood for each is not given."
+  },
+  {
+   "date": "1942-05-28",
+   "title": "Commander killed by a mine",
+   "text": "Sakai Naotsugu died when he set off a mine during the Zhejiang-Jiangxi campaign."
+  },
+  {
+   "date": "1943-07",
+   "title": "Slow road to Burma",
+   "text": "After landing at Saigon the division was stuck at Phnom Penh for lack of trains. It was then put to building a road from Chiang Mai toward Toungoo."
+  },
+  {
+   "date": "1944-03-15",
+   "title": "Across the Chindwin",
+   "text": "It left its field guns behind and took old mountain guns on pack animals for the march on Imphal."
+  },
+  {
+   "date": "1944-04-03",
+   "title": "Cuts the Kohima road",
+   "text": "The division blocked the road at Kangpokpi and took Nunshigum, overlooking Imphal. British tanks climbed the ridge and nearly destroyed the battalion holding it."
+  },
+  {
+   "date": "1944-06-22",
+   "title": "Siege broken",
+   "text": "Starving and without supplies, the 60th Infantry could no longer hold the road. Yamauchi, gravely ill with tuberculosis, had already been relieved."
+  },
+  {
+   "date": "1944-07-03",
+   "title": "Retreat",
+   "text": "The offensive was called off and the remnants fell back over the Chindwin. They had reached the Irrawaddy by the end of the year."
+  },
+  {
+   "date": "1945-03-19",
+   "title": "Out of Mandalay",
+   "text": "Ordered to defend the city to the last man, the garrison lost Mandalay Hill and then left Fort Dufferin through the drains."
+  },
+  {
+   "date": "1945-05",
+   "title": "Into Thailand",
+   "text": "The survivors were ordered back through the Shan States and were at Kanchanaburi when the war ended."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:15th Division (Imperial Japanese Army)",
+  "ja:第15師団 (日本軍)",
+  "en:Battle of Imphal",
+  "en:Battle of Meiktila and Mandalay",
+  "en:Eighteenth Area Army",
+  "ja:第18方面軍 (日本軍)",
+  "en:Zhejiang-Jiangxi campaign",
+  "ja:ビルマの戦い",
+  "bk:peattie-battle:167",
+  "bk:peattie-battle:217",
+  "bk:hayashi-kogun:49",
+  "bk:hayashi-kogun:96",
+  "bk:hayashi-kogun:97",
+  "bk:pacific-companion:109",
+  "bk:dunnigan-encyc:329",
+  "bk:guo-zhengmian:p0773",
+  "bk:guo-zhengmian:p0801",
+  "bk:guo-zhengmian:p0811",
+  "bk:guo-zhengmian:p1094",
+  "bk:guo-zhengmian:p1098",
+  "bk:guo-zhengmian:p1119",
+  "bk:guo-zhengmian:p1123",
+  "bk:hsu-chang:346",
+  "bk:hsu-chang:348",
+  "bk:hsu-chang:381",
+  "bk:hsu-chang:383",
+  "bk:hsu-chang:384",
+  "bk:hsu-chang:486"
+ ],
+ "uncertain": [
+  "JA has the division raised jointly by three depot districts, with the 3rd Division’s depot in charge; EN says it came from the 16th Division’s reserves.",
+  "JA says the order to leave for Thailand came in May 1945; EN says the division left Burma only days before the surrender. The stay starts at the order.",
+  "The army in Thailand was called 39th Army until July 1945; aa18 is used throughout that stay.",
+  "JA dates Yamauchi’s relief to 10 June 1944; EN places the handover on 23 June. JA prints an impossible 30 February 1945 for the next change, so 1 March is used for Yamamoto.",
+  "The January 1945 start of the Irrawaddy stay follows JA; remnants were already on the river in late December.",
+  "The Chindwin stay starts in mid-December 1943 (the old stay start, moved up from Thailand); the 15 March 1944 crossing and the 3 July retreat order are from [[ja:第15師団 (日本軍)]]. The division was on the Irrawaddy only by the end of December 1944 according to the same list, so the retreat leg is spread over those months.",
+  "The 28 March date for the fall back to the Shan plateau follows [[ja:ビルマの戦い]]; Mandalay itself fell on 20 March [[en:Battle of Meiktila and Mandalay]]. The unit's exact route is not in the sources used.",
+  "Strength: JA gives more than 15,000 men at the start of Imphal and over half lost [[ja:第15師団 (日本軍)]]; EN gives about 4,500 men in January 1945 [[en:15th Division (Imperial Japanese Army)]]. The faded period runs to the May 1945 order to leave Burma.",
+  "Peattie has a 'Fifteenth Division', reinforced by a mixed brigade, attacking south from Yuanpingzhen in Shanxi on 13 October 1937 [[bk:peattie-battle:167]]. Our 15th was not raised until April 1938 [[ja:第15師団 (日本軍)]], so this cannot be it; the text is not used.",
+  "JA lists the 15th in the second Changsha operation in December 1941 [[ja:第15師団 (日本軍)]]; this fits no other source for a division garrisoning Nanjing and is not drawn.",
+  "Yamauchi's relief: Hayashi has Mutaguchi relieve 33rd Division commander Yanagida and 15th Division commander Yamauchi 'on the fifteenth of the month' for lack of fighting spirit; the passage follows the start of the rains in May and precedes 'By June', which points to 15 May 1944 [[bk:hayashi-kogun:96]]. JA gives 10 June and EN 23 June (see above). Shibata's command is kept from 10 June.",
+  "Dunnigan says the 15th was ordered to Burma in July 1943, completed the move only in January 1944 and that its remnants were destroyed in the final British offensive in May 1945 [[bk:dunnigan-encyc:329]]. The first two dates fit the stays here; the last conflicts with JA, which has the survivors ordered out through the Shan States to Thailand and surrendering at Kanchanaburi, so the stays follow JA.",
+  "The Chinese official account says Sakai Naotsugu was killed by a bomb on 28 May 1942 [[bk:guo-zhengmian:p1123]]; our commander list has Sakai to 2 June 1942 (when Yamauchi took over), the formal change of command, so no change is made. The 1942 campaign stay is new: it is built from Chinese accounts of the division's moves, and its return to Nanjing is assumed [[bk:hsu-chang:381;bk:guo-zhengmian:p1119]]."
+ ],
+ "weak": [
+  [
+   "1944-06",
+   "1945-08",
+   "Shattered at Imphal and starving: over half of 15,000 lost by July 1944 [[ja:第15師団 (日本軍)]]; about 4,500 men in January 1945 [[en:15th Division (Imperial Japanese Army)]], under 4,000 men and fewer than 10 guns at the end of January [[ja:第15師団 (日本軍)]]; the survivors were ordered out through the Shan States to Thailand in May 1945 and no recovery is recorded [[ja:第15師団 (日本軍)]]"
+  ]
+ ]
+}

@@ -1,0 +1,995 @@
+{
+ "id": "marshalls",
+ "title": "Kwajalein, Roi-Namur and Eniwetok",
+ "ja": "クェゼリンの戦いとエニウェトクの戦い",
+ "from": "1944-01-31",
+ "to": "1944-02-23",
+ "place": "Marshall Islands",
+ "events": [
+  "marshalls"
+ ],
+ "lead": "In three weeks, from 31 January to 23 February 1944, American forces took Kwajalein Atoll, Majuro and Eniwetok Atoll and destroyed the garrisons of Kwajalein, Roi-Namur and Eniwetok. Roi-Namur was held by navy air and base troops alone. On Kwajalein and Eniwetok the army's new 1st Amphibious Brigade, sent from Manchuria to counter-land, was cut up piecemeal and died with its general. The Americans landed on only a handful of atolls. Four large Japanese bases, Wotje, Maloelap, Jaluit and Mili, were bypassed and left to starve until August 1945.",
+ "why": [
+  "The Marshalls were part of the South Seas Mandate, which Japan had held since 1920. The navy ran their defense from the 6th Base Force on Kwajalein, with a few guard units on the outer atolls. Until the army units of late 1943, Ness says, the defense rested on naval ground forces. The navy had long planned to meet an American advance with a fleet battle in Marshall waters. That plan collapsed without being tried.",
+  "After Tarawa, Tokyo guessed that the next blow would come at the eastern atolls, Mili and Jaluit near the Gilberts, or Maloelap and Wotje nearest Hawaii. It sent men and supplies there first and left Kwajalein, in the center, thin. American planners knew this from decoded radio traffic. Admiral Nimitz decided to strike Kwajalein directly and skip the strongest bases, over the objection of Spruance, Turner and Holland Smith, who wanted the eastern atolls first.",
+  "For the Americans the aim was a fleet anchorage and airfields on the way to the Marianas. For Japan the Marshalls were an outer line. The army answered Tarawa by creating new kinds of units: South Seas detachments and amphibious brigades. They arrived only weeks before the attack and were spread over many atolls."
+ ],
+ "facts": [
+  {
+   "label": "Japanese garrison, mid-January 1944",
+   "value": "Kwajalein 5,210; Mili 4,640; Maloelap 3,330; Wotje 3,324; Roi-Namur 2,900; Jaluit 2,311",
+   "src": [
+    "ja:ギルバート・マーシャル諸島の戦い"
+   ]
+  },
+  {
+   "label": "Army units sent, from 16 November 1943",
+   "value": "1st Amphibious Brigade (about 2,763 on Eniwetok) and 1st South Seas Detachment, plus the 107th Infantry's detachment",
+   "src": [
+    "ja:海上機動旅団",
+    "bk:ness-1:56"
+   ]
+  },
+  {
+   "label": "Japanese dead, Roi-Namur",
+   "value": "2,540 with 11 captured (Japanese article). The English article says 3,500 and 87",
+   "src": [
+    "ja:クェゼリンの戦い",
+    "en:Battle of Kwajalein"
+   ]
+  },
+  {
+   "label": "Japanese dead, Kwajalein Island",
+   "value": "4,130 (Japanese article); 4,300 and 166 captured (English article)",
+   "src": [
+    "ja:クェゼリンの戦い",
+    "en:Battle of Kwajalein"
+   ]
+  },
+  {
+   "label": "Japanese dead, Eniwetok Atoll",
+   "value": "About 3,380 with 144 captured (English article); 3,335 or 2,677 with 48 or 64 captured (Japanese article)",
+   "src": [
+    "ja:エニウェトクの戦い",
+    "en:Battle of Eniwetok"
+   ]
+  },
+  {
+   "label": "American dead",
+   "value": "Kwajalein and Roi-Namur: 372 (Japanese article). Eniwetok: 313 killed and 77 missing (English article)",
+   "src": [
+    "ja:クェゼリンの戦い",
+    "en:Battle of Eniwetok"
+   ]
+  },
+  {
+   "label": "Carrier aircraft over the atolls, 30 January to 1 February",
+   "value": "723, of which 145 on Roi-Namur, 103 on Kwajalein and 120 on Eniwetok",
+   "src": [
+    "ja:クェゼリンの戦い"
+   ]
+  },
+  {
+   "label": "Mili garrison, peak",
+   "value": "5,756 men; about 900 killed, about 1,000 dead of illness",
+   "src": [
+    "ja:ミリ環礁"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "marshalls",
+   "title": "The Marshall Islands",
+   "labels": [
+    {
+     "n": "Kwajalein Atoll",
+     "at": [
+      167.5,
+      9.15
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Wotje",
+     "at": [
+      170.0,
+      9.45
+     ],
+     "k": "air",
+     "side": "t"
+    },
+    {
+     "n": "Maloelap",
+     "at": [
+      171.1,
+      8.7
+     ],
+     "k": "air",
+     "side": "r"
+    },
+    {
+     "n": "Majuro",
+     "at": [
+      171.3,
+      7.1
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Mili",
+     "at": [
+      171.9,
+      6.1
+     ],
+     "k": "air",
+     "side": "b"
+    },
+    {
+     "n": "Jaluit",
+     "at": [
+      169.55,
+      5.9
+     ],
+     "k": "point",
+     "side": "b"
+    },
+    {
+     "n": "Eniwetok Island",
+     "at": [
+      162.33,
+      11.35
+     ],
+     "k": "point",
+     "side": "b"
+    },
+    {
+     "n": "Engebi (airfield)",
+     "at": [
+      162.35,
+      11.67
+     ],
+     "k": "air",
+     "side": "t"
+    },
+    {
+     "n": "Parry",
+     "at": [
+      162.22,
+      11.34
+     ],
+     "k": "point",
+     "side": "l"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       165.1,
+       8.4
+      ],
+      [
+       167.55,
+       8.8
+      ]
+     ],
+     "label": "Brigade battalions from Truk"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       165.1,
+       6.9
+      ],
+      [
+       171.8,
+       6.2
+      ]
+     ],
+     "label": "1st South Seas Detachment to Mili and Jaluit"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       172.4,
+       10.4
+      ],
+      [
+       167.95,
+       9.1
+      ]
+     ],
+     "label": "5th Amphibious Force"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       172.3,
+       6.6
+      ],
+      [
+       171.6,
+       7.0
+      ]
+     ],
+     "label": "Majuro, no defenders"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       170.5,
+       10.0
+      ],
+      [
+       170.05,
+       9.5
+      ]
+     ],
+     "label": "Raids on the bypassed atolls"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       171.7,
+       9.2
+      ],
+      [
+       171.15,
+       8.75
+      ]
+     ]
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       172.3,
+       6.7
+      ],
+      [
+       171.95,
+       6.15
+      ]
+     ]
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       170.2,
+       6.5
+      ],
+      [
+       169.6,
+       5.95
+      ]
+     ]
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       162.9,
+       11.9
+      ],
+      [
+       162.38,
+       11.68
+      ]
+     ],
+     "label": "22nd Marines, Engebi"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       162.75,
+       11.2
+      ],
+      [
+       162.35,
+       11.34
+      ]
+     ],
+     "label": "106th Infantry"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       162.6,
+       11.5
+      ],
+      [
+       162.24,
+       11.36
+      ]
+     ],
+     "label": "22nd Marines, Parry"
+    }
+   ]
+  },
+  {
+   "key": "kwajalein",
+   "title": "Kwajalein Atoll: Roi-Namur in the north, Kwajalein Island in the south",
+   "labels": [
+    {
+     "n": "Roi-Namur and airfield",
+     "at": [
+      167.46,
+      9.395
+     ],
+     "k": "air",
+     "side": "r"
+    },
+    {
+     "n": "Kwajalein Island",
+     "at": [
+      167.735,
+      8.715
+     ],
+     "k": "air",
+     "side": "l"
+    },
+    {
+     "n": "Ebeye",
+     "at": [
+      167.745,
+      8.785
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Kwajalein lagoon",
+     "at": [
+      167.52,
+      9.05
+     ],
+     "k": "sea",
+     "side": "t"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      3
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       167.38,
+       9.3
+      ],
+      [
+       167.45,
+       9.388
+      ]
+     ],
+     "label": "4th Marine Division, 1 Feb"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       167.455,
+       9.395
+      ],
+      [
+       167.475,
+       9.39
+      ]
+     ],
+     "label": "Namur, next day"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "us",
+     "kind": "sea",
+     "pts": [
+      [
+       167.55,
+       8.82
+      ],
+      [
+       167.725,
+       8.735
+      ]
+     ],
+     "label": "7th Division, 1 Feb"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       167.725,
+       8.74
+      ],
+      [
+       167.745,
+       8.7
+      ]
+     ],
+     "label": "South along the airfield"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       167.745,
+       8.7
+      ],
+      [
+       167.73,
+       8.73
+      ]
+     ],
+     "label": "Night counterattack"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       167.735,
+       8.9
+      ],
+      [
+       167.745,
+       8.8
+      ]
+     ],
+     "label": "Ebeye, 3 and 4 Feb"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1941-01-15",
+   "to": "1943-10-31",
+   "title": "A navy command",
+   "text": "The 6th Base Force was activated on Kwajalein in January 1941 to run the Marshalls. In October 1941 Kwajalein received twelve twin 12.7 cm anti-aircraft guns, and in November seven more batteries went to Jaluit, Maloelap and Wotje. These crews became guard units, renumbered the 61st to 64th in April 1942. Roi and Wotje held the air flotillas that raided Wake in December 1941. After the U.S. raid on Makin in August 1942 the navy hurried the airfield on Mili and posted landing forces there. A new 66th Guard Unit was raised for Mili in June 1943. The garrisons were naval. The navy's plan was a fleet battle in Marshall waters, not a defense of every atoll.",
+   "units": [],
+   "at": [
+    167.6,
+    9.0
+   ],
+   "src": [
+    "bk:ness-1:412",
+    "bk:ness-1:413",
+    "bk:ness-1:414",
+    "bk:rottman-conquest:86",
+    "ja:ミリ環礁",
+    "ja:ギルバート・マーシャル諸島の戦い",
+    "en:Battle of Kwajalein"
+   ]
+  },
+  {
+   "from": "1943-11-16",
+   "to": "1944-01-29",
+   "title": "The army sends brigades",
+   "text": "On 16 November 1943, four days before the Tarawa landings, Imperial General Headquarters ordered six South Seas detachments and four amphibious brigades. The 1st Amphibious Brigade was formed in Manchuria from the 3rd Independent Garrison Unit and reached Truk in December. It was meant for mobile counterattack but was split among the atolls. The Japanese article puts about 670 men of its 2nd Battalion and 250 of the 3rd on Kwajalein and the main body, 2,763 men, on Eniwetok from 4 January. Ness says the 2nd Battalion went to Wotje and Maloelap. The 1st South Seas Detachment, built on the 122nd Infantry, went to Mili and Jaluit, and a battalion of the 107th Infantry also reached Mili. Admiral Koga ordered the Marshalls garrisons dispersed mainly to Maloelap, Wotje, Jaluit and Mili. In mid-January Kwajalein held 5,210 and Mili 4,640.",
+   "units": [
+    "x-amph1"
+   ],
+   "at": [
+    167.6,
+    8.8
+   ],
+   "src": [
+    "ja:海上機動旅団",
+    "ja:クェゼリンの戦い",
+    "ja:ギルバート・マーシャル諸島の戦い",
+    "bk:ness-1:224",
+    "bk:ness-1:231",
+    "ja:ミリ環礁",
+    "en:Gilbert and Marshall Islands campaign"
+   ]
+  },
+  {
+   "from": "1944-01-30",
+   "to": "1944-01-31",
+   "title": "Carriers and a surprise",
+   "text": "On 30 January Task Force 58 sent about 750 carrier aircraft against the Marshalls and shore-based planes joined in. Most Japanese aircraft died on the ground. Battleships and cruisers followed. Eniwetok was added on 31 January. The Combined Fleet had moved a carrier division's planes from Truk to Rabaul on 25 January, though intelligence had warned of an attack. Kwajalein and Roi-Namur had no heavy shore guns, so ships came in close. The Americans took the small islets around both islands on 31 January for artillery. Majuro was occupied on 31 January without a shot, and became the fleet anchorage. The Japanese had expected the blow farther east.",
+   "units": [],
+   "at": [
+    167.5,
+    9.1
+   ],
+   "src": [
+    "ja:クェゼリンの戦い",
+    "en:Battle of Kwajalein",
+    "ja:ギルバート・マーシャル諸島の戦い"
+   ]
+  },
+  {
+   "from": "1944-02-01",
+   "to": "1944-02-02",
+   "title": "Roi-Namur",
+   "text": "The 4th Marine Division landed on Roi and Namur on 1 February. The twin islands held about 2,900 men: a detachment of about 400 of the 61st Guard Unit, the 24th Air Flotilla's ground crews and construction workers. There was no army unit. The English article says about 3,000. Rear Admiral Yamada of the air flotilla commanded and was killed in the bombardment. Roi's airfield was left lightly shelled so it could be used at once. The Marines took Roi on the first day. Namur fell on the next. A satchel charge thrown into a torpedo-warhead magazine on Namur killed 20 Marines. The Japanese article counts 2,540 dead and 11 captured. The English article says 3,500 and 87.",
+   "units": [],
+   "at": [
+    167.46,
+    9.395
+   ],
+   "src": [
+    "ja:クェゼリンの戦い",
+    "en:Battle of Kwajalein",
+    "ja:ギルバート・マーシャル諸島の戦い"
+   ]
+  },
+  {
+   "from": "1944-02-01",
+   "to": "1944-02-04",
+   "title": "Kwajalein Island",
+   "text": "The 7th Infantry Division landed on the lagoon side of Kwajalein Island at 09:30 on 1 February. The island is 2.5 miles long and 880 yards wide, with no depth. The garrison was Captain Yamagata's 61st Guard Unit of about 1,500, about 670 of the brigade's 2nd Battalion under Colonel Aso, and many ground crews and workers. Rear Admiral Akiyama ordered a fight to the last man and was killed at the front that night. Aso led a night attack in heavy rain, and others followed. They were stopped by fire from the sea and the islets. On the third day the staff took their lives. On the fourth Aso led a last charge by all survivors. Ebeye, with about 800 seaplane men, fell the same day.",
+   "units": [
+    "x-amph1"
+   ],
+   "at": [
+    167.735,
+    8.715
+   ],
+   "src": [
+    "ja:クェゼリンの戦い",
+    "en:Battle of Kwajalein"
+   ]
+  },
+  {
+   "from": "1944-02-17",
+   "to": "1944-02-18",
+   "title": "Engebi",
+   "text": "The easy fight at Kwajalein led the Americans to bring forward the attack on Eniwetok, planned for May. Task Force 58 raided Truk on 17 and 18 February. The brigade's supply ship Aikoku Maru was sunk there, and only 2,586 of its men, by the English count, reached Eniwetok. On 18 February the 22nd Marines landed on Engebi, the airfield island, where Colonel Yano's 3rd Battalion held 1,276 men by the Japanese count. They had moved their guns to the lagoon side but were shelled out. After an hour the survivors made a banzai charge, and the island was secure in six hours. Papers found there showed Parry and Eniwetok strongly held, so the plan was changed. The English article gives 1,276 dead and 16 captured.",
+   "units": [
+    "x-amph1"
+   ],
+   "at": [
+    162.35,
+    11.67
+   ],
+   "src": [
+    "ja:エニウェトクの戦い",
+    "en:Battle of Eniwetok",
+    "ja:ギルバート・マーシャル諸島の戦い"
+   ]
+  },
+  {
+   "from": "1944-02-19",
+   "to": "1944-02-21",
+   "title": "Eniwetok Island",
+   "text": "The 106th Infantry, an army regiment of the 27th Division, landed on Eniwetok Island on 19 February. Lieutenant Colonel Hashida's 1st Battalion held it with about 800 men and had lost food and ammunition to the bombing. The landing craft could not climb an inland dune. A counterattack of 300 to 400 men hit the western flank. The regiment moved slowly, and one battalion of Marines had to come in to restart the attack. A last banzai charge came on the morning of 21 February. The island was declared secure that day. The English article counts 800 Japanese dead and 23 captured, and 37 Americans killed or missing.",
+   "units": [
+    "x-amph1"
+   ],
+   "at": [
+    162.33,
+    11.35
+   ],
+   "src": [
+    "ja:エニウェトクの戦い",
+    "en:Battle of Eniwetok"
+   ]
+  },
+  {
+   "from": "1944-02-22",
+   "to": "1944-02-23",
+   "title": "Parry and the end of the brigade",
+   "text": "Parry (Meriren), where General Nishida had his headquarters, was held more heavily than Eniwetok Island. The English article gives 1,115 troops and 250 others. The Americans fired more than 900 tons of shells at it and used the lessons of Eniwetok. The 22nd Marines landed on 22 February and reported the island won that evening, with cleanup the next day. Nishida was killed. The English article says 105 were captured on Parry. Rear Admiral Hill wrote to Spruance that the atoll was a hornet's nest and that it would have been far harder two months later. With Nishida dead the brigade was finished.",
+   "units": [
+    "x-amph1"
+   ],
+   "at": [
+    162.22,
+    11.34
+   ],
+   "src": [
+    "ja:エニウェトクの戦い",
+    "en:Battle of Eniwetok",
+    "ja:海上機動旅団"
+   ]
+  },
+  {
+   "from": "1944-02-01",
+   "to": "1945-08-21",
+   "title": "The bypassed atolls",
+   "text": "The Americans took a few other atolls from February to April without a major fight. They left Wotje, Maloelap, Jaluit and Mili alone. In January they held 3,324, 3,330, 2,311 and 4,640 men. After Kwajalein fell and Truk was raided on 17 and 18 February, supply and reinforcement ended. American carrier pilots used the four atolls as practice targets for the rest of the war. Tojo said it was better to think of them as bases behind the enemy's back, from which a counterattack could come. None did. A few men flew out by flying boat. The rest stayed until the surrender in August and September 1945.",
+   "units": [],
+   "at": [
+    170.5,
+    7.5
+   ],
+   "src": [
+    "ja:クェゼリンの戦い",
+    "ja:エニウェトクの戦い",
+    "ja:ギルバート・マーシャル諸島の戦い",
+    "ja:ミリ環礁"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": "x-amph1",
+   "name": "1st Amphibious Brigade",
+   "role": "Army counter-landing brigade, built from the 3rd Independent Garrison Unit in Manchuria; held the atolls instead",
+   "strength": "3,940 (English article); about 5,500 planned (Japanese article); about 2,763 reached Eniwetok",
+   "commander": "Major General Nishida Yoshimi",
+   "fate": "Destroyed on Kwajalein and Eniwetok. Nishida was killed on Parry",
+   "src": [
+    "ja:海上機動旅団",
+    "ja:クェゼリンの戦い",
+    "ja:エニウェトクの戦い",
+    "en:Battle of Eniwetok",
+    "bk:ness-1:224"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "2nd Mobile Battalion of the brigade",
+   "role": "Southern sector of Kwajalein Island, with the 61st Guard Unit",
+   "strength": "About 670 (Japanese article). Ness says the battalion went to Wotje and Maloelap",
+   "commander": "Colonel Aso",
+   "fate": "Destroyed on 4 February after the last charge",
+   "src": [
+    "ja:クェゼリンの戦い",
+    "bk:ness-1:224"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "3rd Mobile Battalion of the brigade",
+   "role": "Engebi (main body); about 250 men and the 1st Company on Kwajalein",
+   "strength": "1,276 on Engebi (Japanese article); 692 plus 54 navy men (English article)",
+   "commander": "Colonel Yano Toshio",
+   "fate": "Destroyed on 18 February",
+   "src": [
+    "ja:エニウェトクの戦い",
+    "en:Battle of Eniwetok",
+    "ja:クェゼリンの戦い"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "1st Mobile Battalion of the brigade",
+   "role": "Held Eniwetok Island",
+   "strength": "808 (Japanese article); 779 army men (English article)",
+   "commander": "Lt. Col. Hashida Masahiro",
+   "fate": "Destroyed by 21 February",
+   "src": [
+    "ja:エニウェトクの戦い",
+    "en:Battle of Eniwetok"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "1st South Seas Detachment",
+   "role": "Garrison of Mili and Jaluit, built on the 122nd Infantry and a tankette company",
+   "strength": "Two battalions; about 2,500 army men on Mili with the 107th Infantry battalion",
+   "commander": "Not given",
+   "fate": "Not attacked. Starved on the atolls and surrendered in August 1945",
+   "src": [
+    "bk:ness-1:231",
+    "bk:ness-1:233",
+    "ja:ミリ環礁"
+   ]
+  },
+  {
+   "unit": "d52",
+   "name": "Ko Detachment (107th Infantry, 52nd Division)",
+   "role": "Counter-landing force planned for the Gilberts; moved on to Kusaie, Mili and Ponape",
+   "strength": "One battalion on Mili",
+   "commander": "Not given",
+   "fate": "Held Mili without a landing",
+   "src": [
+    "ja:ミリ環礁",
+    "ja:海上機動旅団"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "6th Base Force",
+   "role": "Navy command of the Marshalls, headquartered on Kwajalein",
+   "strength": "5,210 on Kwajalein Island in mid-January, including about 1,000 army men waiting for ships",
+   "commander": "Rear Admiral Akiyama Monzo",
+   "fate": "Wiped out on Kwajalein; Akiyama was killed on the first night",
+   "src": [
+    "ja:クェゼリンの戦い",
+    "en:Battle of Kwajalein",
+    "bk:ness-1:412"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "61st Guard Unit",
+   "role": "Navy garrison of Kwajalein, with a detachment on Roi-Namur",
+   "strength": "About 1,500 on Kwajalein Island and about 400 on Roi-Namur",
+   "commander": "Captain Yamagata Seiji",
+   "fate": "Destroyed between 1 and 4 February",
+   "src": [
+    "ja:クェゼリンの戦い",
+    "bk:ness-1:415"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "24th Air Flotilla and ground crews, Roi-Namur",
+   "role": "Air base command and the bulk of the Roi-Namur garrison",
+   "strength": "About 2,500 air, construction and other men (2,525 in the Japanese infobox)",
+   "commander": "Rear Admiral Yamada Michiyuki",
+   "fate": "Destroyed on 1 and 2 February; Yamada was killed",
+   "src": [
+    "ja:クェゼリンの戦い"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "62nd, 63rd, 64th and 66th Guard Units",
+   "role": "Navy garrisons of Jaluit, Maloelap, Wotje and Mili",
+   "strength": "557 men each at the start; Mili's 66th was authorised 1,417",
+   "commander": "Captain Shiga Masanari (66th, Mili)",
+   "fate": "Bypassed and surrendered in August and September 1945",
+   "src": [
+    "bk:ness-1:416",
+    "bk:ness-1:417",
+    "ja:ミリ環礁"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "4th Marine Division (U.S.)",
+   "role": "Took Roi-Namur",
+   "strength": "About 21,000 for the Marines and support (Japanese article)",
+   "commander": "Major General Schmidt",
+   "fate": "195 killed on Roi-Namur in the Japanese article; 206 and 181 missing in the English article",
+   "side": "us",
+   "src": [
+    "ja:クェゼリンの戦い",
+    "en:Battle of Kwajalein"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "7th Infantry Division (U.S.)",
+   "role": "Took Kwajalein Island and Ebeye",
+   "strength": "About 22,000",
+   "commander": "Major General Corlett",
+   "fate": "177 killed on Kwajalein in the Japanese article; 142 and 845 wounded in the English article",
+   "side": "us",
+   "src": [
+    "ja:クェゼリンの戦い",
+    "en:Battle of Kwajalein"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "22nd Marines and 106th Infantry (U.S.)",
+   "role": "Reserve force used for Eniwetok",
+   "strength": "About 10,370 (Japanese article)",
+   "commander": "Brigadier General Watson; Rear Admiral Hill",
+   "fate": "313 killed and 77 missing at Eniwetok in the English article",
+   "side": "us",
+   "src": [
+    "ja:エニウェトクの戦い",
+    "en:Battle of Eniwetok"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "Thin defenses on coral",
+   "text": [
+    "After Tarawa, Akiyama ordered pillboxes and tank ditches inland, not only on the beach. The coral made that hard. A hole a meter deep filled with sea water. Buildings stood on the ground with no foundations, and bunkers were made of palm logs. Bombardment wrecked communications, runways and ammunition before the landings. Kwajalein Island is 880 yards wide, so there was no room to fall back. Its strongest works faced the ocean. The Americans came through the lagoon on amphibious tractors.",
+    "Wotje had 15 cm guns taken from the old battleship Mikasa and the cruiser Kasuga and damaged the destroyer Anderson. The Japanese article points out that Kwajalein and Roi-Namur had no strong shore batteries, unlike Tarawa. After these battles the Japanese gave up beach-line defense for defense in depth, as at Guam, Peleliu and Iwo Jima."
+   ],
+   "src": [
+    "ja:クェゼリンの戦い",
+    "en:Battle of Kwajalein",
+    "ja:エニウェトクの戦い"
+   ]
+  },
+  {
+   "title": "Workers, staff and prisoners",
+   "text": [
+    "Most of the men on Kwajalein were not fighters. The Japanese article lists about 5,500 people besides the combat units, among them air ground crews, navy construction troops, dock workers sent by Sanku and staff of the Bank of Japan, with little combat value. Eniwetok held 598 non-combatants, among them 301 construction men and 200 dock hands bound for Kwajalein. About 1,000 army men on Kwajalein were waiting for ships to Wotje and did not fight as a unit.",
+    "The staff of the 6th Base Force included Lieutenant Otowa Masahiko, a marquis and a son of Prince Asaka. He was killed, and Imperial headquarters announced the loss of Kwajalein and Roi on 25 February and promoted him one rank. The Japanese article counts 105 prisoners on Kwajalein and Roi. The English article counts 253 on the two islands and 144 on Eniwetok."
+   ],
+   "src": [
+    "ja:クェゼリンの戦い",
+    "ja:エニウェトクの戦い",
+    "en:Battle of Kwajalein",
+    "en:Battle of Eniwetok",
+    "ja:ギルバート・マーシャル諸島の戦い"
+   ]
+  },
+  {
+   "title": "The atolls left alone: hunger to 1945",
+   "text": [
+    "The Americans landed on seven islands and passed over many more, as the English article puts it. Mili, Jaluit, Maloelap and Wotje had been given priority, and held 2,300 to 5,300 men each. After Kwajalein fell, supply from Japan ended. Their aircraft were gone, and flying boats took out only a few men. The Japanese article says there was starvation and disease, and some died when American planes used the atolls for practice bombing.",
+    "Mili is the best recorded. About 5,328 men were there on 15 January 1944, with 92 days of staple food and 52 days of side dishes. The garrison peaked at 5,756. The Japanese article gives about 900 killed, about 1,000 dead of illness and about 2,240 survivors in one record. It also says the hospital ship Hikawa Maru took off 2,590 on 29 September 1945. These figures do not add up. Mili surrendered on 21 August 1945. NHK recorded the memories of men of the 107th Infantry in a program called 'The Island of Starvation'.",
+    "Maloelap held about 3,000 army men and 1,100 navy guard troops. The Japanese article says its garrison did not surrender and held the atoll to the end of the war. Wotje and Jaluit are barely described in the sources used here."
+   ],
+   "src": [
+    "ja:ミリ環礁",
+    "ja:ギルバート・マーシャル諸島の戦い",
+    "en:Gilbert and Marshall Islands campaign",
+    "en:Battle of Kwajalein",
+    "ja:クェゼリンの戦い"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Akiyama Monzo",
+   "ja": "秋山門造",
+   "who": "Rear admiral, commander of the 6th Base Force. He ordered every unit to hold to the last man and was killed on the night of the landing",
+   "src": [
+    "ja:クェゼリンの戦い",
+    "en:Battle of Kwajalein"
+   ]
+  },
+  {
+   "name": "Nishida Yoshimi",
+   "ja": "西田祥実",
+   "who": "Major general, commander of the 1st Amphibious Brigade. Killed on Parry",
+   "src": [
+    "ja:エニウェトクの戦い",
+    "ja:海上機動旅団",
+    "en:Battle of Eniwetok"
+   ]
+  },
+  {
+   "name": "Yamada Michiyuki",
+   "ja": "山田道行",
+   "who": "Rear admiral commanding the 24th Air Flotilla and all troops on Roi-Namur. Killed in the bombardment",
+   "src": [
+    "ja:クェゼリンの戦い"
+   ]
+  },
+  {
+   "name": "Yamagata Seiji",
+   "ja": "山形政二",
+   "who": "Captain, commander of the 61st Guard Unit and of the northern sector of Kwajalein Island",
+   "src": [
+    "ja:クェゼリンの戦い"
+   ]
+  },
+  {
+   "name": "Aso",
+   "ja": "阿蘇太郎吉",
+   "who": "Army colonel, commander of the brigade's 2nd Battalion and of the southern sector on Kwajalein. Led the last charge",
+   "src": [
+    "ja:クェゼリンの戦い"
+   ]
+  },
+  {
+   "name": "Yano Toshio",
+   "ja": "矢野年雄",
+   "who": "Army colonel, commander of the 3rd Battalion on Engebi",
+   "src": [
+    "ja:エニウェトクの戦い",
+    "en:Battle of Eniwetok"
+   ]
+  },
+  {
+   "name": "Otowa Masahiko",
+   "ja": "音羽正彦",
+   "who": "Navy lieutenant and marquis, a son of Prince Asaka, on the staff of the 6th Base Force. Killed on Kwajalein",
+   "src": [
+    "ja:クェゼリンの戦い"
+   ]
+  }
+ ],
+ "differ": [
+  "Dates: the Japanese article dates the landings 2 February and the end on Kwajalein 6 February, and the Eniwetok landings 19 to 23 February. The English article says the landings began 1 February and Kwajalein Island was secure on the fourth day, and dates Eniwetok to 17 to 23 February (Engebi 18, Eniwetok Island 19, Parry 22). The one-day difference is probably the date line. This page uses the English dates and moves the Japanese day-by-day account back a day.",
+  "Garrison of Kwajalein Island: the Japanese text says about 1,500 of the 61st Guard Unit, about 670 of the brigade and about 5,500 others, and its infobox counts 8,782 for the atoll with 6,257 on Kwajalein. The mid-January list gives 5,210. The English article says about 5,000 on Kwajalein and about 3,000 on Roi-Namur. Edgerton says 8,000 (bk:edgerton-warriors:289). This page uses 5,210 and 2,900.",
+  "Japanese dead on Roi-Namur: 2,540 and 11 captured in the Japanese article, 3,500 and 87 captured in the English article. For Kwajalein Island the Japanese article says 4,130, the English 4,300 with 166 captured. This page prints both.",
+  "American dead: for Roi-Namur the Japanese article gives 195, or 313, and the English one 206 killed and 181 missing. For Eniwetok the Japanese infobox gives 262 or 195 and the English article 313 killed, 77 missing.",
+  "Strength of the 1st Amphibious Brigade: about 5,500 planned (Japanese article), 3,940 in the English article of which 2,586 reached Eniwetok, and 2,763 on the three islands in the Japanese article. For Eniwetok casualties the Japanese article gives 3,335 or 2,677 dead and 48 or 64 captured, the English 3,380 dead and 144 captured.",
+  "Where the brigade was: the Japanese article puts the 2nd Battalion (about 670 men) and part of the 3rd on Kwajalein. Ness says the 2nd Battalion went to Wotje and Maloelap and only one company of the 3rd to Kwajalein (bk:ness-1:224). Ness also lists a 68th Guard Unit formed at Eniwetok in December 1943 (bk:ness-1:418), where the Japanese article names a 49-man detachment of the 61st.",
+  "When the base force began: January 1941 in Ness and the Japanese article, and August 1941 in the English article (bk:ness-1:412).",
+  "Mili: its garrison in January 1944 is 4,640 in one list and 5,328 in another, with a peak of 5,756. Its end is about 2,240 survivors in one record and 2,590 taken home by Hikawa Maru in another.",
+  "Which battalion held which island at Eniwetok: Rottman's Marine volume says the 1st Amphibious Brigade's 1st Battalion (692 troops, plus about 500 noncombatants, 1,337 in all) held Engebi, 808 men of the 3rd Battalion held Eniwetok Island, and the largest group, 1,276, held Parry with the 2nd and 3rd Companies of the 1st Battalion and the 9th Company of the 3rd [[bk:rottman-usmc:317-318]]. This page's force rows, from the Japanese article, put the 3rd Mobile Battalion's 1,276 on Engebi and the 1st Mobile Battalion's 808 at Eniwetok.",
+  "Brigade strength at Eniwetok: Rottman gives 2,586 troops, only five of its nine rifle companies, with some 1,300 more parceled out to Kwajalein, Wotje and Maloelap, 9 light tanks, 59 navy men of the 61st Guard Force and about 850 noncombatants [[bk:rottman-usmc:317]]. This agrees with the English article's 2,586.",
+  "Eniwetok dead by burial count, Rottman: Engebi 934 dead and 16 prisoners, Eniwetok 704 and 23, Parry 1,027 and 25, with many uncounted in fortifications and most prisoners Korean laborers and civilians [[bk:rottman-usmc:318]]. That totals 2,665 dead and 64 prisoners, below the 3,380 of the English article and close to the Japanese article's lower figure.",
+  "Roi-Namur: Rottman lists the garrison as the 61st Guard Force detachment (345), the 24th Air Flotilla's grounded personnel (2,150), 357 of the 4th Fleet Construction Department and about 700 marooned sailors, with 3,472 dead counted (hundreds more in bunkers) and 91 prisoners [[bk:rottman-usmc:315]]. The Japanese article's 2,540 dead and 11 prisoners and the English article's 3,500 and 87 bracket this.",
+  "This page: the account says the Eniwetok attack was 'planned for May'. Morton says the 1 September 1943 Joint Chiefs directive made Eniwetok, Kusaie and Wake objectives to be taken with or just after the central atolls (Kwajalein, Wotje, Maloelap), with Jaluit and Mille only neutralised, and the Marshalls date slipped from 1 January to 31 January 1944 [[bk:morton-strategy:524]] [[bk:morton-strategy:525]] [[bk:morton-strategy:527]]"
+ ],
+ "sources": [
+  "ja:クェゼリンの戦い",
+  "en:Battle of Kwajalein",
+  "ja:エニウェトクの戦い",
+  "en:Battle of Eniwetok",
+  "ja:ギルバート・マーシャル諸島の戦い",
+  "en:Gilbert and Marshall Islands campaign",
+  "ja:海上機動旅団",
+  "ja:ミリ環礁",
+  "bk:ness-1:56",
+  "bk:ness-1:224",
+  "bk:ness-1:231",
+  "bk:ness-1:233",
+  "bk:ness-1:412",
+  "bk:ness-1:413",
+  "bk:ness-1:414",
+  "bk:ness-1:415",
+  "bk:ness-1:416",
+  "bk:ness-1:417",
+  "bk:ness-1:418",
+  "bk:rottman-conquest:86",
+  "bk:edgerton-warriors:289",
+  "bk:rottman-usmc",
+  "bk:morton-strategy:524",
+  "bk:morton-strategy:525",
+  "bk:morton-strategy:527"
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "d61",
+ "name": "61st Division",
+ "ja": "第61師団",
+ "callsign": "鵄 Tobi (Kite)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Tokyo",
+ "raised": "1943-03-13",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered near Shanghai; last repatriation ship reached Sasebo in May 1946",
+ "tag": "Tokyo division that replaced the 15th at Nanjing",
+ "stays": [
+  {
+   "from": "1943-03-13",
+   "th": "JPN",
+   "army": "district",
+   "place": "Tokyo",
+   "note": "Formed around the 61st Independent Infantry Group. Its three regiments came from the 61st Independent Infantry Group, one of the home-island groups made up of regiments of the reservist divisions disbanded in 1939 [[bk:ness-1:195]]."
+  },
+  {
+   "from": "1943-06",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Nanjing → Wuhu",
+   "note": "Took over the 15th Division's sector when that division left for Burma."
+  },
+  {
+   "from": "1945-02",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Shanghai",
+   "note": "Moved to meet a possible Allied landing."
+  }
+ ],
+ "regiments": [
+  "101st Infantry (Tokyo)",
+  "149th Infantry (Kōfu)",
+  "157th Infantry (Sakura)"
+ ],
+ "regimentNote": "Formed without artillery. On 1 February 1945 it received a three-company mortar battalion of 81 mm weapons, usually helped by an attached field artillery battalion, and its engineers grew from a company to a 901-man unit [[bk:ness-1:125]].",
+ "commanders": [
+  {
+   "name": "Tanaka Tsutomu",
+   "ja": "田中勤",
+   "from": "1943-03-18"
+  }
+ ],
+ "strengthNote": "Each regiment was authorised 3,359 men, raised to 3,479 in December 1943; the transport regiment had 508 men [[bk:ness-1:125]].",
+ "summary": "Unlike most garrison divisions in China, the 61st was raised in Japan, around the 61st Independent Infantry Group, and had three regular regiments. It freed the 15th Division for Burma by taking over the Yangtze between Nanjing and Wuhu, then shifted to Shanghai in 1945.",
+ "story": [
+  {
+   "date": "1943-03-13",
+   "title": "Raised in Tokyo",
+   "text": "The division was ordered formed around the 61st Independent Infantry Group and assembled at the 1st Division's headquarters in Aoyama."
+  },
+  {
+   "date": "1943-06",
+   "title": "Relieves the 15th Division",
+   "text": "It took over security from Nanjing to Wuhu as the 15th Division departed for Burma."
+  },
+  {
+   "date": "1945-02",
+   "title": "Shifts to Shanghai",
+   "text": "A mortar unit was added, the division's first artillery, and it moved to prepare defences against a landing. Ness dates the mortar battalion to 1 February 1945 [[bk:ness-1:125]]."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:61st Division (Imperial Japanese Army)",
+  "ja:第61師団 (日本軍)",
+  "ja:第15師団 (日本軍)",
+  "bk:ness-1:125",
+  "bk:ness-1:195"
+ ],
+ "uncertain": [
+  "Arrival in China: EN ties it to the 15th Division's departure in June 1943; JA gives no month. The 15th had moved from Nanjing to Shanghai in April 1943.",
+  "JA does not date the move to Shanghai beyond 1945; February is from EN.",
+  "The higher command during formation in Tokyo is inferred.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Tanaka Tsutomu.",
+  "Cohort is 'late' on purpose. The 61st was raised in Japan with three regiments, unlike the 58th to 65th security divisions built from brigades in China [[ja:第61師団 (日本軍)]]."
+ ]
+}

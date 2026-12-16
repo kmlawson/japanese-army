@@ -1,0 +1,613 @@
+{
+ "agent": "U9",
+ "units": [
+  {
+   "id": "us-1mardiv",
+   "name": "1st Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-08-07",
+     "to": null,
+     "place": "Guadalcanal",
+     "ll": [
+      160.15,
+      -9.43
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-kawaguchi",
+      "x-ito",
+      "x-shoji"
+     ],
+     "note": "Landed for Operation Watchtower; first reinforced in October 1942, while the Ichiki and Kawaguchi forces were beaten off.",
+     "src": [
+      "bk:rottman-usmc:280",
+      "bk:rottman-usmc:281"
+     ]
+    },
+    {
+     "from": "1943-12",
+     "to": "1944-05-04",
+     "place": "Cape Gloucester, New Britain",
+     "ll": [
+      148.43,
+      -5.45
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "f-imb65"
+     ],
+     "note": "Landed on the west end of New Britain (Combat Team A landed 28 Dec 1943) against the Matsuda Force built on the 65th Brigade; mopping up until the last elements left on 4 May 1944.",
+     "src": [
+      "bk:rottman-usmc:308",
+      "bk:rottman-usmc:310"
+     ]
+    },
+    {
+     "from": "1944-09-15",
+     "to": null,
+     "place": "Peleliu",
+     "ll": [
+      134.25,
+      7.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-imb53",
+      "d14"
+     ],
+     "note": "Assault on Peleliu began 15 Sep 1944 against the reinforced 2nd Infantry Regiment with the 346th Independent Infantry Battalion of the 53rd IMB attached.",
+     "src": [
+      "bk:rottman-usmc:342",
+      "bk:rottman-usmc:347"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1raiderbn-1parabn",
+   "name": "1st Raider Battalion and 1st Parachute Battalion (combined)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-09-12",
+     "to": "1942-09-14",
+     "place": "Edson's Ridge (Bloody Ridge), Guadalcanal",
+     "ll": [
+      160.05,
+      -9.45
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-kawaguchi"
+     ],
+     "note": "About 840 men under Lt Col Merritt Edson held the ridge south of Henderson Field against the Kawaguchi attack of 13 September.",
+     "src": [
+      "bk:dunnigan-encyc",
+      "bk:rottman-usmc:280"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2raiderbn",
+   "name": "2nd Raider Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-11",
+     "to": null,
+     "place": "Guadalcanal (Long Patrol)",
+     "ll": [
+      160.1,
+      -9.4
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "x-shoji",
+      "x-ito"
+     ],
+     "note": "November patrol that harassed the 230th Infantry and a battalion of the 228th, counting 488 Japanese killed.",
+     "src": [
+      "bk:rottman-usmc:281"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-43infdiv",
+   "name": "43rd Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-02-21",
+     "to": null,
+     "place": "Russell Islands (Pavuvu, Banika)",
+     "ll": [
+      159.1,
+      -9.05
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Occupied the unopposed Russells; the Japanese did not find the force until 6 March.",
+     "src": [
+      "bk:rottman-usmc:282"
+     ]
+    },
+    {
+     "from": "1943-06-30",
+     "to": "1943-09",
+     "place": "New Georgia (Rendova, Munda)",
+     "ll": [
+      157.27,
+      -8.33
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d38"
+     ],
+     "note": "Landed on Rendova on 30 June (about 140 Japanese killed) and took Munda from the 229th Infantry reinforced by the 13th Infantry and 2nd Bn, 230th Infantry.",
+     "src": [
+      "bk:rottman-usmc:285",
+      "bk:rottman-usmc:286"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3mardiv",
+   "name": "3rd Marine Division",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-11-01",
+     "to": "1944-06",
+     "place": "Cape Torokina, Bougainville",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-ssgu4"
+     ],
+     "note": "Took the Torokina perimeter from a 270-man 23rd Infantry company; the 17th Army on the island numbered 35,000 to 44,000.",
+     "src": [
+      "bk:rottman-usmc:293",
+      "bk:rottman-usmc:299"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-37infdiv",
+   "name": "37th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-11-07",
+     "to": "1944",
+     "place": "Cape Torokina, Bougainville",
+     "ll": [
+      155.0,
+      -6.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Arrived between 7 and 19 November 1943 to defend the perimeter.",
+     "src": [
+      "bk:rottman-usmc:293"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-2corps",
+   "name": "II Australian Corps",
+   "nation": "AU",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-12-10",
+     "to": null,
+     "place": "Bougainville",
+     "ll": [
+      155.5,
+      -6.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Relieved US XIV Corps with the 3rd Division (7th, 15th and 29th Brigades) and the 11th and 23rd Independent Brigades.",
+     "src": [
+      "bk:rottman-usmc:294"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nz-3div",
+   "name": "3rd New Zealand Division",
+   "nation": "NZ",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1943-10",
+     "to": null,
+     "place": "Mono and Stirling Islands (Treasury Islands)",
+     "ll": [
+      155.6,
+      -7.4
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Landed after the September 1943 Vella Lavella operation; 213 Japanese on Mono, 205 killed. Month is approximate in the book.",
+     "src": [
+      "bk:rottman-usmc:292"
+     ]
+    },
+    {
+     "from": "1944-02",
+     "to": "1944-03",
+     "place": "Green Islands",
+     "ll": [
+      154.2,
+      -4.5
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [],
+     "note": "Seized the Green Islands in February-March 1944.",
+     "src": [
+      "bk:rottman-usmc:292"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-22marines",
+   "name": "22nd Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-02-21",
+     "to": "1944-02-23",
+     "place": "Parry Island, Eniwetok",
+     "ll": [
+      162.35,
+      11.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "x-amph1"
+     ],
+     "note": "Landed on Parry (Phase III) against most of the 1st Amphibious Brigade, 2,586 men, with only five of its nine rifle companies present.",
+     "src": [
+      "bk:rottman-usmc:317",
+      "bk:rottman-usmc:318"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-27infdiv",
+   "name": "27th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-06-16",
+     "to": null,
+     "place": "Saipan",
+     "ll": [
+      145.75,
+      15.18
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d43",
+      "x-imb47"
+     ],
+     "note": "165th RCT landed 16 June, 105th on 17 June, 106th on 20 June, against the 43rd Division and 47th IMB.",
+     "src": [
+      "bk:rottman-usmc:327"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-81infdiv",
+   "name": "81st Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-09-17",
+     "to": "1944-09-20",
+     "place": "Angaur, Palau",
+     "ll": [
+      134.15,
+      6.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d14"
+     ],
+     "note": "Assaulted Angaur; the 323rd RCT served as reserve at Peleliu and took 10 unoccupied Ulithi islands on 21-25 September.",
+     "src": [
+      "bk:rottman-usmc:342"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-77infdiv",
+   "name": "77th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-07",
+     "to": null,
+     "place": "Guam (floating reserve)",
+     "ll": [
+      144.8,
+      13.45
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d29"
+     ],
+     "note": "Floating reserve for the Guam landing; later set for the cancelled Yap assault.",
+     "src": [
+      "bk:rottman-usmc:342",
+      "bk:rottman-usmc:347"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-xxivcorps",
+   "name": "XXIV Corps",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-10-20",
+     "to": null,
+     "place": "Dulag and San Jose, Leyte",
+     "ll": [
+      125.03,
+      10.95
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d16",
+      "d26"
+     ],
+     "note": "Landed on the east coast of north-central Leyte with the 7th and 96th Infantry Divisions against the reinforced 16th Division; the 26th Division arrived in mid-November.",
+     "src": [
+      "bk:rottman-usmc:347",
+      "bk:rottman-usmc:348"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-xcorps",
+   "name": "X Corps",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-10-20",
+     "to": null,
+     "place": "Leyte (north coast)",
+     "ll": [
+      125.0,
+      11.1
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d16"
+     ],
+     "note": "Landed with the 1st Cavalry and 24th Infantry Divisions.",
+     "src": [
+      "bk:rottman-usmc:347"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3mar-xx",
+   "name": "III Amphibious Corps and XXIV Corps on Okinawa",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1945-04",
+     "to": null,
+     "place": "Okinawa",
+     "ll": [
+      127.8,
+      26.4
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d62",
+      "d24",
+      "f-imr15"
+     ],
+     "note": "Hayashi's notes name III Amphibious Corps (1st and 6th Marine Divisions) and XXIV Corps (7th and 96th Infantry Divisions); the 27th Division came in on 9 April and relieved the 96th in its western sector by 15 April.",
+     "src": [
+      "bk:hayashi-kogun:213"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-7div",
+   "name": "7th Australian Division",
+   "nation": "AU",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-08",
+     "to": "1942-09",
+     "place": "Kokoda Trail",
+     "ll": [
+      147.6,
+      -8.9
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "x-southseas"
+     ],
+     "note": "Ordered to New Guinea; the 21st Brigade (AIF) began to reach the Isurava battle area on the evening of 26 August to relieve the militia 39th Battalion.",
+     "src": [
+      "bk:pacific-companion:146"
+     ]
+    },
+    {
+     "from": "1942-11",
+     "to": null,
+     "place": "Buna-Gona",
+     "ll": [
+      148.4,
+      -8.7
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "x-southseas"
+     ],
+     "note": "Counter-offensive back over the Kokoda Trail to the north coast, joined by the US 32nd Division.",
+     "src": [
+      "bk:pacific-companion:124"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-39bn",
+   "name": "39th Australian Infantry Battalion (militia)",
+   "nation": "AU",
+   "branch": "army",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-07",
+     "to": "1942-08",
+     "place": "Kokoda",
+     "ll": [
+      147.73,
+      -8.88
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "x-southseas"
+     ],
+     "note": "Fought desperately around Kokoda until relieved by the 21st Brigade at Isurava on 26 August; about 1,800 Australians faced about 5,000 Japanese.",
+     "src": [
+      "bk:pacific-companion:146"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-milnebay",
+   "name": "Two Australian brigades at Milne Bay (one from the 7th Division, one militia)",
+   "nation": "AU",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1942-08-26",
+     "to": "1942-09-06",
+     "place": "Milne Bay",
+     "ll": [
+      150.45,
+      -10.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Drove back the Japanese naval landing troops, who evacuated by 6 September.",
+     "src": [
+      "bk:pacific-companion:146"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-32infdiv",
+   "name": "32nd Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-11",
+     "to": null,
+     "place": "Buna-Gona",
+     "ll": [
+      148.4,
+      -8.7
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "x-southseas"
+     ],
+     "note": "Joined the 7th Australian Division on the north coast; faced prepared jungle defences.",
+     "src": [
+      "bk:pacific-companion:124"
+     ]
+    }
+   ]
+  }
+ ]
+}

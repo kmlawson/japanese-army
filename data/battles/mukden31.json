@@ -1,0 +1,972 @@
+{
+ "id": "mukden31",
+ "group": "manchuria",
+ "title": "The Mukden Incident and the conquest of Manchuria",
+ "ja": "満洲事変",
+ "from": "1931-09-18",
+ "to": "1932-02-18",
+ "place": "Manchuria (Mukden, Kirin, Qiqihar, Jinzhou, Harbin)",
+ "events": [
+  "mukden31",
+  "manchukuo32"
+ ],
+ "lead": "On the night of 18 September 1931 officers of the Kwantung Army blew up a short stretch of their own railway at Mukden, blamed the Chinese and seized the city. They had perhaps 10,000 men against a Chinese army many times larger, and Tokyo had told them not to expand. They went on anyway. The Korea Army crossed the Yalu without orders on 21 September, and by February 1932 the army held Qiqihar, Jinzhou and Harbin. Manchukuo was proclaimed on 18 February. Nobody was punished, and the plotters were promoted.",
+ "why": [
+  "Japan had held the Kwantung Leased Territory and the South Manchurian Railway zone since 1905. By 1931 the Chinese government of Zhang Xueliang was building a railway to compete with the Japanese one and pressing Korean and Japanese tenants. A dispute at Wanpaoshan in July 1931 gave Japanese extremists a pretext to stir up feeling against China. The world depression made Manchuria look like an economic lifeline.",
+  "Two staff officers of the Kwantung Army, Itagaki Seishiro and Ishiwara Kanji, wanted to take Manchuria by force. Ishiwara argued that holding the northern plains would push the Soviet Union back to natural borders and that Manchuria's resources would prepare Japan for a war with the United States. The army ministry and the General Staff in Tokyo were partly in sympathy, and War Minister Minami Jiro said at the 4 August 1931 divisions conference that the Manchurian problem must be settled. The government of Wakatsuki Reijiro and Foreign Minister Shidehara Kijuro wanted to negotiate.",
+  "The Chinese side had the numbers. Ness gives Zhang Xueliang about 250,000 regulars and 80,000 irregulars. But much of his best force was south of the Great Wall with him, and he ordered his men not to resist, on Chiang Kai-shek's orders according to Drea."
+ ],
+ "facts": [
+  {
+   "label": "Kwantung Army strength, September 1931",
+   "value": "Ness: a 2nd Division of 4,350 men, a 4,000-man Independent Garrison Unit, a heavy artillery regiment of 279 men and 500 military police. The Japanese article says a little over 10,000 men",
+   "src": [
+    "bk:ness-1:27",
+    "ja:満州事変"
+   ]
+  },
+  {
+   "label": "Chinese forces in Manchuria",
+   "value": "About 250,000 regulars and 80,000 irregulars (Ness); more than 200,000 (Japanese article)",
+   "src": [
+    "bk:ness-1:27",
+    "ja:満州事変"
+   ]
+  },
+  {
+   "label": "Time of the explosion",
+   "value": "About 10:20 p.m. on 18 September 1931, near Liutiaohu on the South Manchurian Railway",
+   "src": [
+    "ja:満州事変",
+    "en:Japanese invasion of Manchuria"
+   ]
+  },
+  {
+   "label": "Killed at Mukden",
+   "value": "Japanese article: 2 Japanese and about 300 Chinese. Estimates vary widely",
+   "src": [
+    "ja:満州事変",
+    "en:Mukden incident"
+   ]
+  },
+  {
+   "label": "Korea Army crossing the Yalu",
+   "value": "13:20 on 21 September 1931, by order of General Hayashi, without orders from Tokyo",
+   "src": [
+    "ja:満州事変",
+    "bk:drea-imperial:169"
+   ]
+  },
+  {
+   "label": "Kwantung Army strength in December 1931",
+   "value": "About 60,450 after the 20th Division and mixed brigades arrived",
+   "src": [
+    "en:Japanese invasion of Manchuria"
+   ]
+  },
+  {
+   "label": "Jinzhou taken",
+   "value": "3 January 1932, after the Chinese defenders withdrew without fighting",
+   "src": [
+    "en:Japanese invasion of Manchuria",
+    "ja:満州事変"
+   ]
+  },
+  {
+   "label": "Manchukuo proclaimed",
+   "value": "18 February 1932",
+   "src": [
+    "bk:jowett-allies:2",
+    "ja:満州事変"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "mukden",
+   "title": "Mukden and the South Manchurian Railway",
+   "labels": [
+    {
+     "n": "Mukden",
+     "at": [
+      123.43,
+      41.8
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Liutiaohu",
+     "at": [
+      123.52,
+      41.88
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Beidaying barracks",
+     "at": [
+      123.46,
+      41.86
+     ],
+     "k": "point",
+     "side": "t"
+    },
+    {
+     "n": "Fushun",
+     "at": [
+      123.95,
+      41.87
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Tieling",
+     "at": [
+      123.84,
+      42.29
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Liaoyang",
+     "at": [
+      123.17,
+      41.27
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Anshan",
+     "at": [
+      122.99,
+      41.12
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Yingkou",
+     "at": [
+      122.23,
+      40.67
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Changtu",
+     "at": [
+      124.1,
+      42.78
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Siping",
+     "at": [
+      124.35,
+      43.17
+     ],
+     "k": "town",
+     "side": "r"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       123.55,
+       41.9
+      ],
+      [
+       123.46,
+       41.86
+      ]
+     ],
+     "label": "Railway guards take the barracks"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       123.2,
+       41.75
+      ],
+      [
+       123.4,
+       41.79
+      ]
+     ],
+     "label": "29th Infantry, 19 Sept"
+    },
+    {
+     "p": [
+      1,
+      2
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       123.43,
+       41.8
+      ],
+      [
+       123.84,
+       42.29
+      ],
+      [
+       124.1,
+       42.78
+      ],
+      [
+       124.35,
+       43.17
+      ]
+     ],
+     "label": "Rail line north to Changchun"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       123.43,
+       41.8
+      ],
+      [
+       123.0,
+       41.2
+      ],
+      [
+       122.23,
+       40.67
+      ]
+     ],
+     "label": "Yingkou, 19 Sept"
+    }
+   ]
+  },
+  {
+   "key": "manchuria45",
+   "title": "All Manchuria, 1931 to 1932",
+   "labels": [
+    {
+     "n": "Mukden",
+     "at": [
+      123.43,
+      41.8
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Changchun",
+     "at": [
+      125.32,
+      43.88
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Kirin (Jilin)",
+     "at": [
+      126.55,
+      43.85
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Harbin",
+     "at": [
+      126.63,
+      45.75
+     ],
+     "k": "town",
+     "side": "r"
+    },
+    {
+     "n": "Qiqihar",
+     "at": [
+      123.97,
+      47.35
+     ],
+     "k": "town",
+     "side": "t"
+    },
+    {
+     "n": "Nen River bridge",
+     "at": [
+      124.3,
+      46.75
+     ],
+     "k": "point",
+     "side": "l"
+    },
+    {
+     "n": "Taonan",
+     "at": [
+      122.78,
+      45.33
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Jinzhou",
+     "at": [
+      121.13,
+      41.12
+     ],
+     "k": "town",
+     "side": "l"
+    },
+    {
+     "n": "Sinuiju and the Yalu",
+     "at": [
+      124.4,
+      40.1
+     ],
+     "k": "point",
+     "side": "r"
+    },
+    {
+     "n": "Great Wall",
+     "at": [
+      119.5,
+      40.4
+     ],
+     "k": "hill",
+     "side": "b"
+    },
+    {
+     "n": "Liao River",
+     "at": [
+      122.5,
+      42.0
+     ],
+     "k": "sea",
+     "side": "t"
+    },
+    {
+     "n": "Port Arthur",
+     "at": [
+      121.26,
+      38.8
+     ],
+     "k": "town",
+     "side": "r"
+    }
+   ],
+   "moves": [
+    {
+     "p": [
+      2
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       123.43,
+       41.8
+      ],
+      [
+       124.3,
+       43.2
+      ],
+      [
+       126.55,
+       43.85
+      ]
+     ],
+     "label": "2nd Division to Kirin, 21 Sept"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       124.4,
+       40.1
+      ],
+      [
+       124.2,
+       41.2
+      ],
+      [
+       123.43,
+       41.8
+      ]
+     ],
+     "label": "Korea Army's 39th Mixed Brigade"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "jp",
+     "kind": "sea",
+     "pts": [
+      [
+       123.43,
+       41.8
+      ],
+      [
+       122.3,
+       41.4
+      ],
+      [
+       121.13,
+       41.12
+      ]
+     ],
+     "label": "Bombers on Jinzhou, 8 Oct"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       125.32,
+       43.88
+      ],
+      [
+       124.3,
+       45.0
+      ],
+      [
+       124.3,
+       46.75
+      ],
+      [
+       123.97,
+       47.35
+      ]
+     ],
+     "label": "To Qiqihar, 17 to 19 Nov"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       123.43,
+       41.8
+      ],
+      [
+       122.3,
+       41.4
+      ],
+      [
+       121.4,
+       41.2
+      ]
+     ],
+     "label": "Armored trains turned back, late Nov"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "move",
+     "pts": [
+      [
+       124.4,
+       40.1
+      ],
+      [
+       124.2,
+       41.2
+      ],
+      [
+       123.43,
+       41.8
+      ]
+     ],
+     "label": "20th Division and 38th Mixed Brigade, Dec"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       123.43,
+       41.8
+      ],
+      [
+       122.3,
+       41.4
+      ],
+      [
+       121.13,
+       41.12
+      ]
+     ],
+     "label": "Jinzhou, 3 Jan 1932"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "jp",
+     "kind": "attack",
+     "pts": [
+      [
+       125.32,
+       43.88
+      ],
+      [
+       126.0,
+       44.8
+      ],
+      [
+       126.63,
+       45.75
+      ]
+     ],
+     "label": "2nd Division to Harbin, early Feb"
+    }
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "from": "1931-04-01",
+   "to": "1931-09-17",
+   "title": "A small army and a large plan",
+   "text": "The 2nd Division came to Manchuria in April 1931 at peacetime strength. Ness says it was a brigade in all but name: four infantry regiments averaging 872 men, 542 gunners and a cavalry regiment of 117, 4,350 in all. Next to it stood the Independent Garrison Unit of 4,000 men in six battalions, a small heavy artillery regiment with eight 150mm howitzers, 500 military police and some armored trains. Itagaki and Ishiwara planned the seizure. Honjo Shigeru, new commander of the Kwantung Army, and Hayashi Senjuro of the Korea Army had both promised support. Heavy siege guns were slipped into Mukden for the night attack on the barracks.",
+   "units": [
+    "d2"
+   ],
+   "at": [
+    123.43,
+    41.8
+   ],
+   "src": [
+    "bk:ness-1:27",
+    "bk:drea-imperial:168",
+    "ja:満州事変"
+   ]
+  },
+  {
+   "from": "1931-09-18",
+   "to": "1931-09-19",
+   "title": "The night at Liutiaohu",
+   "text": "At about 10:20 p.m. on 18 September a charge went off beside the South Manchurian Railway near Liutiaohu, a few miles from the Chinese barracks at Beidaying. It was so small that an express train passed over the spot minutes later. The Kwantung Army said Chinese troops had done it. The Japanese article names Itagaki and Ishiwara as the planners and a platoon of the Independent Garrison Unit under Lt. Kawamoto as the men who set the charge. The railway guards attacked the barracks, where about 7,000 Chinese soldiers were quartered, and the 29th Infantry of the 2nd Division entered Mukden in the early hours of the 19th. Changchun and Yingkou fell by the next day. Zhang Xueliang, in Beiping, had ordered no resistance. The Chinese atlas gives the same hour, 22:20, places Liutiaohu 2.5 km north of Shenyang, and says the Japanese then attacked the barracks of the Northeast Army 7th Brigade. It says the 29th Regiment of the 2nd Division moved on the city in three columns at 00:50 on 19 September, the main body of the 2nd Division came from Liaoyang at 04:45, more than 9,000 Northeast Army, police and gendarmes made no effective resistance, and the city fell by 06:30.",
+   "units": [
+    "d2"
+   ],
+   "at": [
+    123.46,
+    41.86
+   ],
+   "src": [
+    "ja:満州事変",
+    "en:Japanese invasion of Manchuria",
+    "en:Mukden incident",
+    "bk:zh-atlas:11",
+    "bk:zh-atlas:12"
+   ]
+  },
+  {
+   "from": "1931-09-19",
+   "to": "1931-09-24",
+   "title": "Tokyo says no, and Kirin falls",
+   "text": "On the 19th the army told Tokyo it needed three more divisions. The cabinet adopted a policy of no expansion, and Minami and Chief of Staff Kanaya Hanzo ordered Honjo to follow it. Honjo's staff then argued through the night of the 20th. At 3:00 a.m. on the 21st they decided to send troops to Kirin, accepting the risk of punishment. The 2nd Division was ordered out at once and reported to Tokyo at 6:00. Kirin's acting governor, Xi Qia, accepted the occupation that day. On the 24th the government announced that Japan had no territorial aim and that the troops would withdraw to the railway zone once order was kept. The army did not withdraw.",
+   "units": [
+    "d2"
+   ],
+   "at": [
+    126.55,
+    43.85
+   ],
+   "src": [
+    "ja:満州事変",
+    "en:Japanese invasion of Manchuria"
+   ]
+  },
+  {
+   "from": "1931-09-19",
+   "to": "1931-09-23",
+   "title": "The Korea Army crosses without orders",
+   "text": "On 19 September General Hayashi at Seoul sent two air squadrons and prepared a mixed brigade. The General Staff held the brigade at Sinuiju and told the border guard to report any crossing. At noon on the 21st Hayashi ordered the 39th Mixed Brigade to cross anyway. It crossed the Yalu at 1:20 p.m. and came under the Kwantung Army. Minami and Kanaya were alarmed, and Kanaya went to the palace but only reported and apologized. On the 22nd the cabinet refused to approve. On the 23rd Wakatsuki agreed to pay the costs, which made the move legal after the fact. Drea says the emperor sanctioned it the next day but told his aide to curb the army.",
+   "units": [],
+   "at": [
+    124.4,
+    40.1
+   ],
+   "src": [
+    "ja:満州事変",
+    "bk:drea-imperial:169"
+   ]
+  },
+  {
+   "from": "1931-10-03",
+   "to": "1931-10-31",
+   "title": "Jinzhou bombed, the October plot, and local regimes",
+   "text": "On 3 October Kanaya ordered the Kwantung Army to leave politics to the center. The army instead issued a statement demanding that Zhang Xueliang's force be removed, and it backed the Chinese generals willing to break with Nanjing. On 8 October Ishiwara led 12 aircraft over Jinzhou, where Zhang's government had retreated, and they dropped 75 small bombs. He did not ask Honjo first. In Tokyo a coup plot of mid-October, led by Hashimoto and backed by Maj. Gen. Tatekawa of the General Staff, was called off on the 16th and its leaders arrested on the 18th. On 1 October Zhang Haipeng surrendered the Taonan area to the Japanese in return for arms.",
+   "units": [],
+   "at": [
+    121.13,
+    41.12
+   ],
+   "src": [
+    "ja:満州事変",
+    "bk:drea-imperial:169",
+    "en:Japanese invasion of Manchuria"
+   ]
+  },
+  {
+   "from": "1931-11-02",
+   "to": "1931-11-24",
+   "title": "The Nen River bridge and Qiqihar",
+   "text": "In October Zhang Haipeng's Manchukuoan force tried to go north to Qiqihar. General Ma Zhanshan's men beat his advance guard and blew up the Nen River railway bridge. On 2 November the Kwantung Army told Ma to pull back and let it repair the bridge. Fighting broke out on 4 November when an escorted repair party arrived. Ma refused an ultimatum on 15 November. On 17 November 3,500 Japanese troops under Tamon Jiro of the 2nd Division attacked in subzero weather, and Ma left Qiqihar by the 19th. The General Staff ordered the force back on the 24th. Jowett notes that Zhang Haipeng changed sides on 19 November, the day Qiqihar fell.",
+   "units": [
+    "d2",
+    "d8"
+   ],
+   "at": [
+    123.97,
+    47.35
+   ],
+   "src": [
+    "ja:満州事変",
+    "en:Japanese invasion of Manchuria",
+    "bk:jowett-allies:7"
+   ]
+  },
+  {
+   "from": "1931-11-26",
+   "to": "1931-12-11",
+   "title": "Toward Jinzhou, turned back",
+   "text": "In November Zhang Xueliang began to gather troops again at Jinzhou. Doihara Kenji's agents brought the former emperor Pu Yi from Tianjin to Port Arthur. On 26 November the Kwantung Army ordered its units toward Jinzhou, and in late November Honjo sent about 10,000 men in 13 armored trains with bomber cover. The General Staff, with imperial sanction, ordered the army back behind the Liao River on the 27th. The Japanese article says the army did not have the strength to take Jinzhou and had pulled back by the 29th. The English article says war minister Minami cancelled the move because of a League of Nations proposal. The Wakatsuki cabinet fell on 11 December.",
+   "units": [
+    "d2"
+   ],
+   "at": [
+    122.0,
+    41.3
+   ],
+   "src": [
+    "ja:満州事変",
+    "en:Japanese invasion of Manchuria"
+   ]
+  },
+  {
+   "from": "1931-12-12",
+   "to": "1932-01-03",
+   "title": "Reinforcements and the road to Jinzhou",
+   "text": "The new Inukai government on 12 December allowed troops west of the Liao River. Tokyo avoided calling up whole divisions, as Ness says, and raised mixed brigades of two infantry regiments and most of the division's guns. In early December two such brigades, a tank unit and artillery went to Manchuria, followed by the whole 20th Division and the 38th Mixed Brigade of the 19th Division from Korea. The English article adds the 8th Mixed Brigade of the 10th Division from Japan. The Kwantung Army reached about 60,450 men. On 28 December Zhang Xueliang agreed to leave Jinzhou, the Japanese article says at Prime Minister Inukai's request, and the Japanese entered on 3 January 1932 without a battle.",
+   "units": [
+    "d20",
+    "d19",
+    "d10",
+    "d2"
+   ],
+   "at": [
+    121.13,
+    41.12
+   ],
+   "src": [
+    "bk:ness-1:30",
+    "en:Japanese invasion of Manchuria",
+    "ja:満州事変"
+   ]
+  },
+  {
+   "from": "1932-01-27",
+   "to": "1932-02-18",
+   "title": "Harbin and a new state",
+   "text": "With the south secure, the army turned north. Doihara asked the Manchukuoan general Xi Qia to take Harbin, but General Ding Chao held it until the 2nd Division under Tamon came up. The Japanese article says the army moved on Harbin at the end of January and took it on 5 February. The English article says 4 February. Ma Zhanshan negotiated and joined the Manchukuo government as governor of Heilongjiang. Ding Chao offered to cease fire on 27 February. Between 16 and 18 February delegates from the provinces formed a Northeast Administrative Committee, and on 18 February Manchukuo was declared independent. Resistance by guerrillas and bandits, in Japanese terms, went on for years. The Chinese atlas says Harbin fell on the afternoon of 5 February 1932 after fierce fighting on its outskirts, and that the three provinces were taken in 4 months and 18 days. It dates the establishment of Manchukuo to 1 March 1932.",
+   "units": [
+    "d2"
+   ],
+   "at": [
+    126.63,
+    45.75
+   ],
+   "src": [
+    "ja:満州事変",
+    "en:Japanese invasion of Manchuria",
+    "bk:drea-imperial:171",
+    "bk:zh-atlas:12"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "unit": "d2",
+   "name": "2nd Division (Sendai)",
+   "role": "Mukden, Kirin, Qiqihar, Harbin; the Chinese atlas says its 29th Regiment attacked Shenyang at 00:50 on 19 September and its main body arrived from Liaoyang at 04:45",
+   "strength": "4,350 men in September 1931 on Ness's count",
+   "commander": "Tamon Jiro",
+   "fate": "Took Kirin, Qiqihar and Harbin. See the unit page for its later service",
+   "src": [
+    "bk:ness-1:27",
+    "ja:満州事変",
+    "en:Japanese invasion of Manchuria",
+    "bk:zh-atlas:12"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Independent Garrison Unit",
+   "role": "Railway guard. One platoon set the charge and its battalions attacked the barracks",
+   "strength": "About 4,000 men in six battalions with 24 companies",
+   "commander": "Not given",
+   "fate": "Not given",
+   "src": [
+    "bk:ness-1:27",
+    "ja:満州事変"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Port Arthur Heavy Artillery Regiment",
+   "role": "Siege guns used on the Mukden barracks",
+   "strength": "279 men with eight 150mm howitzers",
+   "commander": "Not given",
+   "fate": "Not given",
+   "src": [
+    "bk:ness-1:27",
+    "bk:drea-imperial:168"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "39th Mixed Brigade (Korea Army)",
+   "role": "Crossed the Yalu on its own authority on 21 September",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Came under the Kwantung Army",
+   "src": [
+    "ja:満州事変",
+    "bk:drea-imperial:169"
+   ]
+  },
+  {
+   "unit": "d20",
+   "name": "20th Division (Korea Army)",
+   "role": "Whole division sent to Manchuria in December",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Not given for these operations",
+   "src": [
+    "bk:ness-1:30",
+    "en:Japanese invasion of Manchuria"
+   ]
+  },
+  {
+   "unit": "d19",
+   "name": "38th Mixed Brigade (from the 19th Division)",
+   "role": "Sent from Korea in December",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Not given",
+   "src": [
+    "bk:ness-1:30",
+    "en:Japanese invasion of Manchuria"
+   ]
+  },
+  {
+   "unit": "d8",
+   "name": "4th Mixed Brigade (from the 8th Division)",
+   "role": "Came from Japan in November. Used at the Nen River",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Not given",
+   "src": [
+    "en:Japanese invasion of Manchuria"
+   ]
+  },
+  {
+   "unit": "d10",
+   "name": "8th Mixed Brigade (from the 10th Division)",
+   "role": "Sent from Japan in December",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Not given",
+   "src": [
+    "en:Japanese invasion of Manchuria",
+    "bk:ness-1:30"
+   ]
+  },
+  {
+   "unit": null,
+   "name": "Northeast Army (Zhang Xueliang)",
+   "role": "Garrisons at Mukden, Jilin, Heilongjiang and Jinzhou",
+   "strength": "About 250,000 regulars and 80,000 irregulars (Ness)",
+   "commander": "Zhang Xueliang; Ma Zhanshan at Qiqihar; Ding Chao at Harbin",
+   "fate": "Mostly withdrew inside the Great Wall. About 60,000 men surrendered to Japan and went into the new Manchukuoan army (Jowett)",
+   "src": [
+    "bk:ness-1:27",
+    "bk:jowett-allies:7",
+    "en:Japanese invasion of Manchuria"
+   ],
+   "side": "us"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Who gave the orders",
+   "text": [
+    "The plan was made by staff officers, not by the commanding general. Honjo Shigeru, the Kwantung Army commander, had promised support beforehand. In Tokyo the General Staff first held back and then gave way. According to Drea, Ninomiya, Araki and Sugiyama agreed that the army would bring down the government if it interfered, and the cabinet paid for the Korea Army's crossing after it happened.",
+    "The Japanese article stresses a second pattern. The staff in Mukden disobeyed orders to stop at Qiqihar and again at Jinzhou, and each time Tokyo ordered a withdrawal and the army withdrew. It then won the next round by waiting for politics at home to change. When the Wakatsuki cabinet fell on 11 December, the new Inukai cabinet allowed the advance over the Liao River at once. Nobody was punished for the plot, and Itagaki and Ishiwara rose."
+   ],
+   "src": [
+    "bk:drea-imperial:169",
+    "ja:満州事変",
+    "ja:関東軍"
+   ]
+  },
+  {
+   "title": "A border state and a long guerrilla war",
+   "text": [
+    "Japanese estimates counted 130,000 guerrillas at the start of 1932 and 200,000 by summer, as Jowett reports. The Manchukuoan army that Japan built was drawn from Zhang Xueliang's old troops. Its strength in 1932 was about 111,000, cut down from his 300,000. Many units mutinied or deserted in the first year.",
+    "Ma Zhanshan became a national hero in China for the Nen River fight. Colonel Doihara later bought him, but he changed sides again and fought on. In the autumn of 1932 a Manchukuoan law let the army kill anyone suspected of aiding bandits. Villages thought to be helping them were destroyed."
+   ],
+   "src": [
+    "bk:jowett-allies:19",
+    "bk:jowett-allies:18",
+    "bk:jowett-allies:8",
+    "bk:jowett-allies:22"
+   ]
+  },
+  {
+   "title": "The League and the Japanese public",
+   "text": [
+    "The League of Nations sent the Lytton Commission. Its report in October 1932 said Manchukuo should not be recognized, and Japan withdrew from the League. In Japan the conquest was popular. Louise Young, quoted in the English article, calls Japan in 1931 and 1932 gripped by war fever, and most papers dropped their opposition because anti-war editorials hurt sales."
+   ],
+   "src": [
+    "en:Japanese invasion of Manchuria"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "name": "Itagaki Seishiro",
+   "ja": "板垣征四郎",
+   "who": "Senior staff officer of the Kwantung Army and one of the two planners",
+   "src": [
+    "ja:満州事変",
+    "en:Mukden incident"
+   ]
+  },
+  {
+   "name": "Ishiwara Kanji",
+   "ja": "石原莞爾",
+   "who": "Operations staff officer. Led the Jinzhou raid of 8 October on his own authority",
+   "src": [
+    "ja:満州事変",
+    "bk:drea-imperial:168"
+   ]
+  },
+  {
+   "name": "Honjo Shigeru",
+   "ja": "本庄繁",
+   "who": "Commander of the Kwantung Army. Expanded operations in spite of Tokyo's policy",
+   "src": [
+    "en:Japanese invasion of Manchuria",
+    "bk:drea-imperial:168"
+   ]
+  },
+  {
+   "name": "Hayashi Senjuro",
+   "ja": "林銑十郎",
+   "who": "Commander of the Korea Army. Sent the 39th Mixed Brigade over the Yalu",
+   "src": [
+    "ja:満州事変",
+    "bk:drea-imperial:169"
+   ]
+  },
+  {
+   "name": "Tamon Jiro",
+   "ja": "多門二郎",
+   "who": "Commander of the 2nd Division at Qiqihar and Harbin",
+   "src": [
+    "en:Japanese invasion of Manchuria"
+   ]
+  },
+  {
+   "name": "Ma Zhanshan",
+   "ja": "馬占山",
+   "who": "Chinese general who held the Nen River bridge and Qiqihar",
+   "src": [
+    "en:Japanese invasion of Manchuria",
+    "bk:jowett-allies:18"
+   ]
+  },
+  {
+   "name": "Zhang Xueliang",
+   "ja": "張学良",
+   "who": "The Young Marshal. Ordered his army not to resist",
+   "src": [
+    "ja:満州事変",
+    "en:Japanese invasion of Manchuria"
+   ]
+  }
+ ],
+ "differ": [
+  "Harbin: the Japanese article dates the capture to 5 February 1932 and the English article to 4 February. Drea says only the first days of February.",
+  "Strength of the Kwantung Army: the Japanese article says a little over 10,000 men at the start. The English infobox gives 30,000 to 66,000, which fits the 60,450 it gives for December. Ness gives about 4,350 in the 2nd Division plus 4,000 in the Independent Garrison Unit.",
+  "Chinese strength: the Japanese article says more than 200,000 in the Northeast forces, and Ness says 250,000 regulars and 80,000 irregulars.",
+  "Dead at Mukden: the Japanese article says 2 Japanese and about 300 Chinese. The English infobox lists a Chinese claim of 5 officers and 144 soldiers killed, a Japanese claim of 320, and a Western claim of 340 or more.",
+  "Approval of the Yalu crossing: the Japanese article has the cabinet refuse on 22 September and agree to pay costs on the 23rd. Drea says the emperor sanctioned it on the 22nd.",
+  "Reinforcements: the English article says the 4th Mixed Brigade of the 8th Division arrived in November and speaks of three divisions from Japan, naming the 14th Mixed Brigade of the 7th. Ness says two mixed brigades went in early December. This page follows the English article for the 4th Mixed Brigade and Ness for December.",
+  "The turn back at Jinzhou in November: the English article says War Minister Minami cancelled it over the League's neutral-zone proposal. The Japanese article says the army lacked the strength and withdrew on orders of 27 November.",
+  "Founding of Manchukuo: this page gives 18 February 1932, when the Northeast Administrative Committee declared independence. The Chinese atlas dates the state's establishment to 1 March 1932, and says Japan recognized it on 15 September 1932 and that in April 1934 it was renamed an empire with Pu Yi as emperor [[bk:zh-atlas:12]].",
+  "Chinese garrison at Shenyang: the atlas says more than 9,000 Northeast Army, police and gendarmes were in the city and did not resist, and that the Japanese held it within about five and a half hours of 00:50. The Japanese article puts about 7,000 Chinese in the Beidaying barracks.",
+  "Fall of Harbin: the atlas says the afternoon of 5 February 1932, which agrees with the Japanese article and not with the English article's 4 February."
+ ],
+ "sources": [
+  "ja:満州事変",
+  "en:Mukden incident",
+  "en:Japanese invasion of Manchuria",
+  "ja:関東軍",
+  "bk:ness-1:27",
+  "bk:ness-1:30",
+  "bk:drea-imperial:168",
+  "bk:drea-imperial:169",
+  "bk:drea-imperial:171",
+  "bk:jowett-allies:2",
+  "bk:jowett-allies:7",
+  "bk:jowett-allies:18",
+  "bk:jowett-allies:19",
+  "bk:jowett-allies:8",
+  "bk:jowett-allies:22",
+  "bk:zh-atlas"
+ ]
+}

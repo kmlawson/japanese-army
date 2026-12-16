@@ -1,0 +1,73 @@
+{
+ "id": "d114b",
+ "name": "114th Division (second)",
+ "ja": "第114師団",
+ "callsign": "将 Sho (Commander)",
+ "kind": "division",
+ "cohort": "security",
+ "home": "Tokyo district (1st Depot Infantry Unit, Kawasaki)",
+ "raised": "1944-07-10",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Moving towards Tianjin when the war ended; some men stayed on in Shanxi",
+ "tag": "Shanxi railway guards; some men fought on for Yan Xishan",
+ "stays": [
+  {
+   "from": "1944-07-10",
+   "th": "NCH",
+   "army": "a1",
+   "place": "Linfen, Shanxi",
+   "note": "Took over the Linfen area along the Tongpu railway from the 69th Division."
+  }
+ ],
+ "regiments": [
+  "83rd Infantry Brigade: independent infantry battalions 199-202",
+  "84th Infantry Brigade: independent infantry battalions 381-384"
+ ],
+ "regimentNote": "JA says it had no artillery at raising and that a divisional artillery unit was attached later [[ja:第114師団 (日本軍)]]. Ness says a 583-man mountain artillery battalion was added in July (1945) [[bk:ness-1:166]]. Ness gives the 83rd Brigade (199th-202nd Independent Infantry Battalions) and the 84th (381st-384th), from the 3rd Independent Infantry Brigade [[bk:ness-1:166]].",
+ "commanders": [
+  {
+   "name": "Nakashiro Toyojiro",
+   "ja": "中代豊治郎",
+   "from": "1944-07-14"
+  },
+  {
+   "name": "Miura Saburo",
+   "ja": "三浦三郎",
+   "from": "1944-10-14"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The second 114th Division was one of four garrison divisions raised in China on 10 July 1944 to replace the 26th and 62nd Divisions, which had gone to the Philippines and Okinawa. It was built at Linfen in Shanxi from the returning 3rd Independent Infantry Brigade and men of the 69th Division. It spent the rest of the war on security duty under 1st Army. It was ordered to move towards Beijing and Tianjin after the Soviet attack and was still on the move at the surrender.",
+ "story": [
+  {
+   "date": "1944-07-10",
+   "title": "Raised at Linfen",
+   "text": "The order of 10 July created the division with two brigades of four independent infantry battalions each. It was raised alongside the 115th, 117th and 118th [[ja:第114師団 (日本軍); en:114th Division (Imperial Japanese Army)]]."
+  },
+  {
+   "date": "1945-08-09",
+   "title": "Ordered to the Tianjin area",
+   "text": "After the Soviet declaration of war the division was told to shift to the Beijing-Tianjin region. It was still preparing to move, or on the move, when Japan surrendered [[ja:第114師団 (日本軍); en:114th Division (Imperial Japanese Army)]]."
+  },
+  {
+   "date": "1945-08",
+   "title": "Men who stayed in Shanxi",
+   "text": "Some officers and men volunteered to remain in China. The Japanese article says they fought for Yan Xishan against the Communists as the Provisional Independent 10th General Unit [[ja:第114師団 (日本軍)]]."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:114th Division (Imperial Japanese Army)",
+  "ja:第114師団 (日本軍)",
+  "bk:ness-1:166"
+ ],
+ "uncertain": [
+  "Both sources say the division's infantry were independent battalions in two brigades; the nucleus is given as the 3rd Independent Infantry Brigade plus men from the 69th Division [[en:114th Division (Imperial Japanese Army)]].",
+  "The Japanese article gives Linfen as the place of formation and its text also mentions Yuncheng for the brigade; EN says the brigade was at Yuncheng. Linfen is used.",
+  "EN says the division was on the move in Tianjin on 9 August; the Japanese article says it was ordered to the Beijing-Tianjin area and was preparing to move. The Japanese wording is followed.",
+  "The 1st Army stay is inferred from the Japanese article's statement that it was assigned there on formation. No later change of army is recorded.",
+  "Commander readings (Nakashiro Toyojiro, Miura Saburo) are supplied from the kanji and not found in the cached English pages.",
+  "The first 114th Division (1937-39) is a separate unit, d114."
+ ]
+}

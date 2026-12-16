@@ -1,0 +1,103 @@
+{
+ "id": "d46",
+ "name": "46th Division",
+ "ja": "第46師団",
+ "callsign": "静 Sei (Serene)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Kumamoto, Kyushu",
+ "raised": "1943-05-14",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered at Kluang, Johor, Malaya",
+ "tag": "Split between the Lesser Sundas and Iwo Jima",
+ "stays": [
+  {
+   "from": "1943-05-14",
+   "th": "JPN",
+   "army": "district",
+   "place": "Kumamoto",
+   "note": "Raised from the depot of the 6th Division and the 66th Independent Infantry Group."
+  },
+  {
+   "from": "1943-11",
+   "th": "DEI",
+   "army": "a16",
+   "place": "Sumba and Sumbawa, Lesser Sundas",
+   "note": "Ordered south in October; the 123rd Infantry landed first."
+  },
+  {
+   "from": "1944-02",
+   "th": "DEI",
+   "army": "a19",
+   "place": "Sumbawa and Sumba",
+   "note": "The 147th Infantry arrived and headquarters was set up on Sumbawa. The 145th Infantry never came. Hayashi names the 5th, 46th and 48th Divisions as the core of the 19th Army under Second Area Army [[bk:hayashi-kogun:78]]."
+  },
+  {
+   "from": "1945-04",
+   "th": "MAL",
+   "army": "aa7",
+   "place": "Kluang, Johor",
+   "note": "Withdrawn through Singapore to strengthen the defence of Malaya."
+  }
+ ],
+ "regiments": [
+  "123rd Infantry (Kumamoto)",
+  "145th Infantry",
+  "147th Infantry (Miyakonojo)"
+ ],
+ "regimentNote": "The 145th Infantry was diverted to Iwo Jima in June 1944 and destroyed there in February-March 1945.",
+ "commanders": [
+  {
+   "name": "Kayashima Takashi",
+   "ja": "萱嶋高",
+   "from": "1943-06-10"
+  },
+  {
+   "name": "Wakamatsu Tadaichi",
+   "ja": "若松只一",
+   "from": "1943-10-15"
+  },
+  {
+   "name": "Kokubu Shinshichiro",
+   "ja": "国分新七郎",
+   "from": "1944-11-14"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "Raised for home defence, the 46th was sent within months to guard the islands east of Java. Shipping shortages left one regiment behind, and it was wiped out on Iwo Jima. The rest moved to Malaya in April 1945 and saw no major fighting.",
+ "story": [
+  {
+   "date": "1943-10",
+   "title": "Ordered south",
+   "text": "The division was assigned to the defence of the Indies; its artillery regiment stayed in Japan."
+  },
+  {
+   "date": "1944-06",
+   "title": "A regiment goes to Iwo Jima",
+   "text": "With no way to reach the division, the 145th Infantry joined the Iwo Jima garrison. It was annihilated in early 1945."
+  },
+  {
+   "date": "1945-04",
+   "title": "Moved to Malaya",
+   "text": "With 19th Army abolished, the remaining regiments shipped to Singapore and took post in Johor."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:46th Division (Imperial Japanese Army)",
+  "ja:第46師団 (日本軍)",
+  "ja:第19軍 (日本軍)",
+  "ja:第7方面軍 (日本軍)",
+  "bk:ness-1:38",
+  "bk:hayashi-kogun:78",
+  "bk:dunnigan-encyc:330"
+ ],
+ "uncertain": [
+  "EN lands the 123rd Infantry on Sumba in late November 1943; JA says Sumbawa, before or about two months ahead of the 147th.",
+  "The transfer from 16th to 19th Army is undated (\"soon\" in EN); February 1944 is a guess.",
+  "Formal transfer to the Seventh Area Army followed the end of 19th Army (28 February or 1 March 1945).",
+  "Ness's table gives 4 May 1943 for the raising [[bk:ness-1:38]]; JA and EN give 14 May, the date of the order for the 42nd, 43rd, 46th and 47th [[ja:第46師団 (日本軍); en:46th Division (Imperial Japanese Army)]]. The cause of the difference is unclear; 14 May is used.",
+  "Detached regiment: Dunnigan says the 143rd Infantry went to the Bonin Islands [[bk:dunnigan-encyc:330]], whereas EN/JA (used here) name the 145th Infantry, which went to Iwo Jima; the 145th is kept. Dunnigan also puts the move to the Lesser Sundas in early 1944, against the October-November 1943 sailing here."
+ ]
+}

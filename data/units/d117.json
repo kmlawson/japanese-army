@@ -1,0 +1,110 @@
+{
+ "id": "d117",
+ "name": "117th Division",
+ "ja": "第117師団",
+ "callsign": "弘 Hiro (Vast)",
+ "kind": "division",
+ "cohort": "security",
+ "home": "Kashiwa, Chiba (Tokyo district)",
+ "raised": "1944-07-10",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Main body disarmed by Soviet forces at Gongzhuling, Jilin",
+ "tag": "Pulled from Henan to Manchuria four months before the end",
+ "stays": [
+  {
+   "from": "1944-07-10",
+   "th": "NCH",
+   "army": "a12",
+   "place": "Xinxiang, northern Henan",
+   "note": "Formed around the 4th Independent Infantry Brigade at Xinxiang by the army order of 10 July 1944, with formation complete between 10 and 15 August; assigned to 12th Army on 17 July. The brigade had held Kaifeng and Xinxiang since 8 March 1944, and its battalions were at Kaifeng, Hui County, Huaiqing and Yangwu [[bk:senshi-050:502-503; bk:senshi-050:512-513]]. It guarded the Beijing-Hankou railway north of the Yellow River [[bk:senshi-050:498-499]]. In the March 1945 Laohekou offensive its 87th Brigade (Yoshitake Hidehito), with the 204th, 206th and 391st Independent Infantry Battalions, was used in the attack on Nanyang, which fell on 30 March, and one more battalion (the 388th) was lent to the 3rd Tank Division [[bk:guo-zhengmian:p1314; bk:guo-zhengmian:p1326; bk:guo-zhengmian:p1327; bk:hsu-chang:452]]."
+  },
+  {
+   "from": "1945-06",
+   "th": "MAN",
+   "army": "a44",
+   "place": "Taonan",
+   "note": "Transferred to the Kwantung Army and posted at Taonan. Ness dates the move to June [[bk:ness-1:167]]; EN and JA say April [[en:117th Division (Imperial Japanese Army); ja:第117師団 (日本軍)]]. Hayashi says IGHQ, at the end of May 1945, pulled the 39th, 59th, 63rd and 117th Divisions out of Central and North China for Manchuria and Korea, with orders to the China Expeditionary Army on 28 May [[bk:hayashi-kogun:148]]; his August order of battle shows the 117th in 44th Army with the 63rd and 107th [[bk:hayashi-kogun:174]]. Imperial headquarters ordered the move on 30 May 1945 [[bk:senshi-050:546-547]]."
+  },
+  {
+   "from": "1945-08-09",
+   "th": "MAN",
+   "army": "a44",
+   "place": "Taonan → Gongzhuling",
+   "note": "Fell back towards Xinjing after the Soviet attack; the main body was disarmed at Gongzhuling."
+  }
+ ],
+ "regiments": [
+  "87th Infantry Brigade: independent infantry battalions 203-206",
+  "88th Infantry Brigade: independent infantry battalions 388-391"
+ ],
+ "regimentNote": "JA says a mortar unit was added in March 1945 [[ja:第117師団 (日本軍)]]; Ness has an artillery unit added from 1 February 1945 [[bk:ness-1:166-167]]. Ness gives the 87th Brigade (203rd-206th Independent Infantry Battalions) and the 88th (388th-391st) [[bk:ness-1:167]].",
+ "commanders": [
+  {
+   "name": "Suzuki Hiraku",
+   "ja": "鈴木啓久",
+   "from": "1944-07-14"
+  }
+ ],
+ "strengthNote": "13,694 men, the figure in EN's infobox, taken from a Kwantung Army order of battle of 9 August 1945 [[en:117th Division (Imperial Japanese Army)]].",
+ "summary": "Converted in July 1944 from the 4th Independent Infantry Brigade, not from a mixed brigade like most garrison divisions, the 117th guarded the railway in northern Henan. One brigade took part in the Laohekou offensive of 1945, and the division was then sent to western Manchuria, and was caught there by the Soviet invasion.",
+ "story": [
+  {
+   "date": "1944-07-10",
+   "title": "Formed at Xinxiang",
+   "text": "The 4th Independent Infantry Brigade, formed in March 1944 to hold the Kaifeng-Xinxiang area, became a division of eight battalions, raised together with the 114th, 115th and 118th [[bk:senshi-050:502-503; bk:senshi-050:512-513]]."
+  },
+  {
+   "date": "1945-06",
+   "title": "Sent to Manchuria",
+   "text": "One brigade took part in the Nanyang attack in March; the division then moved to Taonan to join the forces defending the west of Manchuria."
+  },
+  {
+   "date": "1945-08",
+   "title": "Retreat and surrender",
+   "text": "It was falling back towards Changchun when the war ended, and most of the division was disarmed at Gongzhuling. EN says the last of its men did not return until 1963."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:117th Division (Imperial Japanese Army)",
+  "ja:第117師団 (日本軍)",
+  "ja:第44軍 (日本軍)",
+  "en:Battle of West Henan–North Hubei",
+  "bk:ness-1:166-167",
+  "https://www.jacar.go.jp/exhibition/glossary/term/0100-0040-0070-0010-0010-0020-0080-0030.html",
+  "bk:hayashi-kogun:147",
+  "bk:hayashi-kogun:148",
+  "bk:hayashi-kogun:174",
+  "bk:senshi-050:498-499",
+  "bk:senshi-050:502-503",
+  "bk:senshi-050:512-513",
+  "bk:senshi-050:516-517",
+  "bk:senshi-050:546-547",
+  "bk:senshi-050:554-555",
+  "bk:hsu-chang:452",
+  "bk:guo-zhengmian:p1314",
+  "bk:guo-zhengmian:p1326",
+  "bk:guo-zhengmian:p1327",
+  "bk:ness-1:167"
+ ],
+ "uncertain": [
+  "Both sources assign it to 44th Army in April 1945; that army was still called the Kwantung Defence Army until 30 May 1945.",
+  "JA's infobox gives Dalai (大賚) as the final position, its text Gongzhuling for the main body.",
+  "The commander's name is written 鈴木啓久 in JA, which lists him as acting commander (心得, major general) from 14 July 1944 and as lieutenant general from 30 April 1945 [[ja:第117師団 (日本軍)]]. The reading 'Hiraku' is from general knowledge and unconfirmed; 'Hirohisa' is another possible reading.",
+  "Ness says the division moved to Manchuria in June 1945 [[bk:ness-1:166-167]]; EN and JA say April 1945 [[en:117th Division (Imperial Japanese Army); ja:第117師団 (日本軍)]]. April is used.",
+  "The map follows Ness for the move to Manchuria (June 1945); EN and JA say April, but JA says only that the Laohekou plan for April was cancelled and the division then joined 44th Army, which was formed on 30 May [[ja:第44軍 (日本軍)]]. Until then it is drawn on the Henan railway. Ness says it was destroyed in the Soviet invasion; JA says it was disarmed at Gongzhuling.",
+  "Hayashi dates IGHQ's decision to pull the 117th out of China to the end of May 1945, with orders to the China Expeditionary Army on 28 May [[bk:hayashi-kogun:148]]. That agrees with Ness's June move [[bk:ness-1:167]] rather than the April date in EN and JA, and with the map following Ness. His account of the Laohekou operation does not list the 117th among the forces used [[bk:hayashi-kogun:147]].",
+  "Parent unit: Ness calls it the 4th Independent Infantry Brigade [[bk:ness-1:167]]; JA says the 14th [[ja:第117師団 (日本軍)]]. Senshi says the 117th was formed on the 4th, which held the Kaifeng-Xinxiang area from March 1944 and became the division in July [[bk:senshi-050:502-503; bk:senshi-050:512-513]], while the 14th was formed in March 1944 in Shanxi, took over from the 62nd Division and was still a brigade in April 1945 [[bk:senshi-050:516-517; bk:senshi-050:554-555]]. The 4th is followed and the JA reading is kept here as the other reading.",
+  "Laohekou: Hayashi does not list the 117th among the forces used [[bk:hayashi-kogun:147]], but Guo's order of battle gives the 87th Brigade and attached battalions of the division [[bk:guo-zhengmian:p1326]], and Hsu lists a portion of the 117th [[bk:hsu-chang:452]]. The stay is kept at Xinxiang because the brigade returned to the division.",
+  "Formation: the army order of 10 July is the raising date used; the formations were completed between 10 and 15 August [[bk:senshi-050:502-503]]. The commander at formation was an acting commander [[bk:senshi-050:502-503]]."
+ ],
+ "weak": [
+  [
+   "1945-08-09",
+   "1945-08-20",
+   "Fought the Soviets near Xikou on 13 August and left the field on 15 August; its route back to Gongzhuling, where the main body was disarmed, is not recorded",
+   "?"
+  ]
+ ]
+}

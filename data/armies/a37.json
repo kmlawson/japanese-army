@@ -1,0 +1,97 @@
+{
+ "id": "a37",
+ "name": "37th Army",
+ "ja": "第37軍",
+ "callsign": "灘 Nada (Open sea)",
+ "level": "army",
+ "theatre": "MAL",
+ "hq": "Kuching → Jesselton → Sapong, Borneo",
+ "periods": [
+  {
+   "from": "1942-04-11",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1942-04-20",
+   "army": "southern"
+  },
+  {
+   "from": "1944-03-27",
+   "army": "aa7"
+  },
+  {
+   "from": "1944-09-12",
+   "army": "southern"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Maeda Toshinari",
+   "ja": "前田利為",
+   "from": "1942-04-11"
+  },
+  {
+   "name": "Yamawaki Masataka",
+   "ja": "山脇正隆",
+   "from": "1942-09-18"
+  },
+  {
+   "name": "Baba Masao",
+   "ja": "馬場正郎",
+   "from": "1944-12-26"
+  }
+ ],
+ "tag": "Borneo garrison attacked by the Australians in 1945",
+ "summary": "Began as the Borneo Garrison Army, a small occupation force for the former British territories in the north of the island. It became the 37th Army in September 1944 when invasion looked likely. It had two mixed brigades and no division. Australian troops landed in its area in June 1945.",
+ "story": [
+  {
+   "date": "1942-04-11",
+   "title": "Borneo Garrison Army formed",
+   "text": "It took over Sarawak, Brunei and North Borneo under a recalled reserve general."
+  },
+  {
+   "date": "1942-09-05",
+   "title": "Maeda dies",
+   "text": "Maeda died in command. Yamawaki followed on 18 September."
+  },
+  {
+   "date": "1944-09-12",
+   "title": "Renamed the 37th Army",
+   "text": "The garrison became a field army and prepared for a landing. Hayashi's chronology records the Borneo Garrison Army headquarters being reorganised as the 37th Army, and in late October 1944 the army and the 2nd Area Army agreed to take command of naval units and ground defences in their areas; the army was under Baba Masao with a strength built mainly on two independent mixed brigades [[bk:hayashi-kogun:135; bk:hayashi-kogun:190]]."
+  },
+  {
+   "date": "1945-06",
+   "title": "Australian landings",
+   "text": "Australian forces land in the Brunei Bay area and the army withdraws inland."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "56th Independent Mixed Brigade",
+    "71st Independent Mixed Brigade",
+    "25th Independent Mixed Regiment"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第37軍 (日本軍)",
+  "en:Thirty-Seventh Army (Japan)",
+  "ja:第7方面軍 (日本軍)",
+  "bk:hayashi-kogun:135",
+  "bk:hayashi-kogun:190",
+  "bk:hayashi-kogun:136",
+  "bk:hayashi-kogun:38"
+ ],
+ "uncertain": [
+  "The spell under the 7th Area Army comes from that command's page; the army's own page mentions only the Southern Expeditionary Army Group.",
+  "Maeda's death, the move to Jesselton and the Brunei Bay landing are general knowledge.",
+  "Hayashi's table has the Borneo Garrison Army set up in the spring of 1942 and its reorganisation as the 37th Army in the second half of 1944 [[bk:hayashi-kogun:190]]; he calls it 'in South Borneo' [[bk:hayashi-kogun:135]], whereas the army's area was the north of the island. He dates the Australian landings to 1 May at Tarakan, 10 June at Brunei Bay and 1 July at Balikpapan [[bk:hayashi-kogun:136]].",
+  "Hayashi lists the first conquest of Borneo's north: Kuching fell on 25 December 1941 and Brunei on 31 December [[bk:hayashi-kogun:38]]."
+ ]
+}

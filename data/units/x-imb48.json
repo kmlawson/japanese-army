@@ -1,0 +1,80 @@
+{
+ "id": "x-imb48",
+ "name": "48th Independent Mixed Brigade",
+ "ja": "独立混成第48旅団",
+ "callsign": null,
+ "kind": "brigade",
+ "cohort": "detached",
+ "home": "Formed on Guam",
+ "raised": "1944-03-20",
+ "ended": "1944-08-10",
+ "fate": "destroyed",
+ "fateNote": "Destroyed on Guam, August 1944",
+ "tag": "Guarded Guam's landing beaches round Agana",
+ "stays": [
+  {
+   "from": "1944-03-20",
+   "th": "CPA",
+   "army": "a31",
+   "place": "Guam",
+   "note": "Arrived as an expeditionary unit from Manchuria and was reorganised as the brigade. Rottman has the brigade as the former 6th Expeditionary Unit, with the 319th to 322nd Independent Infantry Battalions, the 2nd Company of the 9th Tank Regiment (2 to 3 light and 10 to 11 medium tanks), and a battalion-sized artillery unit [[bk:rottman-usmc:342]]. Hayashi gives the Guam area under the 29th Division commander Takashina, with the 29th Division and the 48th Independent Mixed Brigade as its core [[bk:hayashi-kogun:106]]. The US landing was on 21 July (W-Day) and Rottman gives Guam as secured on 9 August [[bk:rottman-usmc:334]]."
+  }
+ ],
+ "regiments": [
+  "319th Independent Infantry Battalion",
+  "320th Independent Infantry Battalion",
+  "321st Independent Infantry Battalion",
+  "322nd Independent Infantry Battalion"
+ ],
+ "regimentNote": "EN says the 11th Division's three battalions became the brigade's four, and the 1st Division's became the 10th Independent Mixed Regiment [[en:Battle of Guam (1944)]]. Ness gives the reverse [[bk:ness-1:239]].",
+ "commanders": [
+  {
+   "name": "Shigematsu Kiyoshi",
+   "ja": "重松潔",
+   "from": "1944"
+  }
+ ],
+ "strengthNote": "JA gives the brigade 2,800 men [[ja:グアムの戦い (1944年)]]. The whole Guam garrison was about 18,500 with 18,377 dead in EN [[en:Battle of Guam (1944)]].",
+ "summary": "Battalions drawn from the Kwantung Army's 1st and 11th Divisions came from Manchuria to Guam and were turned into this brigade. It held the coast round Agana with the 29th Division and was broken in the counter-attack of late July.",
+ "story": [
+  {
+   "date": "1944-03-20",
+   "title": "Arrival",
+   "text": "The 6th Expeditionary Unit landed on Guam with 4,700 men drawn from the 1st and 11th Divisions [[en:Battle of Guam (1944)]]. It was then split into this brigade and the 10th Independent Mixed Regiment."
+  },
+  {
+   "date": "1944-07-21",
+   "title": "American landing",
+   "text": "The brigade's sector lay on the northern beaches, and Shigematsu tried to drive the Marines back on the first night."
+  },
+  {
+   "date": "1944-07-26",
+   "title": "Commander killed",
+   "text": "Shigematsu died when tanks overran his command post on Mount Mangan, the morning after a costly general attack."
+  },
+  {
+   "date": "1944-08-10",
+   "title": "Guam secured",
+   "text": "Organised resistance ended, though thousands of men were still in the jungle."
+  }
+ ],
+ "detached": [],
+ "splitFrom": null,
+ "mergeTo": null,
+ "sources": [
+  "en:Battle of Guam (1944)",
+  "en:29th Division (Imperial Japanese Army)",
+  "ja:第29師団 (日本軍)",
+  "en:Independent Mixed Brigades",
+  "bk:rottman-usmc:342",
+  "bk:rottman-usmc:334",
+  "bk:hayashi-kogun:106"
+ ],
+ "uncertain": [
+  "The arrival date is used as the raising date; the cache does not date the reorganisation into a brigade.",
+  "Origin in the 11th Division is noted but no split is recorded, because the battalions arrived as part of a separate expeditionary unit.",
+  "Sources disagree on where the brigade's men came from. EN says the 11th Division's battalions made the brigade and the 1st Division's made the 10th Independent Mixed Regiment [[en:Battle of Guam (1944)]]. Ness says the 48th came from 1st Division units and the 10th from the 11th [[bk:ness-1:239]]. JA says both were drawn from the two divisions without a split [[ja:グアムの戦い (1944年)]]. The text here says only that the men came from the 1st and 11th Divisions.",
+  "End date: this page uses 10 August; Rottman declares Guam secured on 9 August 1944 [[bk:rottman-usmc:334]]. The brigade's collapse came with the end of organised resistance, so the one-day difference is not significant.",
+  "Origin: Rottman names the brigade's predecessor as the 6th Expeditionary Unit [[bk:rottman-usmc:342]] and does not say which division supplied the men, so it neither supports nor settles the EN, Ness and JA disagreement noted above."
+ ]
+}

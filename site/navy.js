@@ -1,0 +1,29 @@
+'use strict';
+/* Navy ground forces: a page for each unit (#navy-ID) and a list (#navy). The data come from data/navy/*.json via data.js (forces with kind 'navy'). */
+const NK={snlf:['Special Naval Landing Forces','Special Naval Landing Force'],base:['Base forces and special base forces','Base force'],guard:['Guard units','Guard unit'],defence:['Naval defence forces','Naval defence force'],district:['Guard districts','Guard district']};
+const NAVY=()=>(D.forces||[]).filter(f=>f.kind==='navy');
+const FATE={surrendered:'Surrendered',destroyed:'Destroyed',dissolved:'Dissolved',withdrawn:'Withdrawn',merged:'Merged',converted:'Converted'};
+/* a chip for any unit or force: army units open their page, navy units theirs, other forces their place on the map */
+const chipF=id=>{const u=U[id]||(D.forces||[]).find(f=>f.id===id);if(!u)return esc(id);const href=U[id]?'#unit-'+id:u.kind==='navy'?'#navy-'+id:'#map-u-'+id;return`<a class="tag${U[id]?'':' f'}" style="--c:${col(Object.assign({force:!U[id]},u))}" href="${href}">${esc(u.name)}</a>`};
+const fdE=s=>s?(s[0]==='~'?'about '+fd(s.slice(1)):fd(s)):'';
+function viewNavy(id){const f=NAVY().find(x=>x.id===id);if(!f)return viewNavyList();const first=f.rows[0],last=f.rows[f.rows.length-1],into=f.into&&(U[f.into]||(D.forces||[]).find(x=>x.id===f.into));
+  const ev=f.events.map(e=>[e,D.events.find(x=>x.id===e)||D.hist.find(x=>x.id===e)]).filter(x=>x[1]),also=NAVY().filter(x=>x.id!==f.id&&(x.with.some(w=>f.with.includes(w))||x.events.some(e=>f.events.includes(e))));
+  main.innerHTML=`<article class="page"><p class="crumb"><a href="#lists">More forces</a> / <a href="#navy">Navy ground forces</a> / ${esc(f.name)}</p>
+  <h1>${esc(f.name)}${f.ja?`<span class="ja" lang="ja">${esc(f.ja)}</span>`:''}</h1><p class="muted">${esc((NK[f.nk]||NK.base)[1])}, Imperial Japanese Navy${f.army?' · '+esc(f.army):''}</p>
+  <p class="lead">${tx(f.summary||f.note)}</p>
+  <dl class="facts"><div><dt>First station</dt><dd>${fdE(first.est?'~'+first.d:first.d)}, ${esc(first.pl)}</dd></div><div><dt>Last station</dt><dd>${esc(last.pl)}</dd></div><div><dt>End</dt><dd>${esc(FATE[f.fate]||f.fate)}, ${fdE(f.end)}${into?` (into ${chipF(f.into)})`:''}</dd></div>${f.strength?`<div><dt>Strength</dt><dd>${tx(f.strength)}</dd></div>`:''}</dl>
+  <p class="evb"><a class="btn" href="#map-u-${f.id}">Show it on the map</a> <a class="btn alt" href="#map-${first.d}?s=u:${f.id}&fo=${f.id}">Follow it from ${esc(first.d.slice(0,4))}</a></p>
+  <section><h2>Stations</h2><ol class="steps" style="--c:var(--navy)">${f.rows.map(r=>`<li><a class="lk" href="#map-${r.d}?s=u:${f.id}"><time>${r.est?'About ':''}${fd(r.d)}</time> <b>${esc(r.pl)}</b></a>${r.ap?' <span class="muted small">(exact place not known; drawn at the nearest known one)</span>':''}${r.n?`<br><span class="small">${tx(r.n)}</span>`:''}</li>`).join('')}<li><time>${fdE(f.end)}</time> <b>${esc(FATE[f.fate]||f.fate)}</b></li></ol></section>
+  ${f.weak.length?`<section><h2>Wrecked or cut off</h2><ul>${f.weak.map(w=>`<li>${fdE(w[0])} to ${fdE(w[1])}: ${tx(w[2]||'')}</li>`).join('')}</ul></section>`:''}
+  ${f.commanders.length?`<section><h2>Commanders</h2><dl class="facts ppl">${f.commanders.map(c=>`<div><dt>${fdE(c[0])}</dt><dd>${tx(c[1])}${c[2]?` <span class="muted">${tx(c[2])}</span>`:''}</dd></div>`).join('')}</dl></section>`:''}
+  ${ev.length?`<section><h2>Campaigns</h2><p class="chips">${ev.map(([e,x])=>`<a class="btn alt" href="#map-ev-${e}">${esc(x.title)}</a>`).join(' ')}</p></section>`:''}
+  ${f.with.length?`<section><h2>Served beside</h2><p class="chips big">${f.with.map(chipF).join('')}</p></section>`:''}
+  ${also.length?`<section><h2>Other navy units in the same places or campaigns</h2><p class="chips">${also.map(x=>chipF(x.id)).join('')}</p></section>`:''}
+  ${unc(f.uncertain)}${srcs(f.src)}</article>`}
+function viewNavyList(){const L=NAVY(),G=Object.keys(NK).map(k=>[k,L.filter(f=>(f.nk||'base')===k)]).filter(g=>g[1].length);
+  main.innerHTML=`<article class="page wide"><p class="crumb"><a href="#lists">More forces</a> / Navy ground forces</p><h1>Navy ground forces<span class="ja" lang="ja">海軍陸戦隊・根拠地隊</span></h1>
+  <p class="lead">The army was not the only Japanese force ashore. Navy landing forces fought at Shanghai in 1932 and 1937, and took Wake, Rabaul and much of the East Indies. Navy base forces then governed and garrisoned Borneo, Celebes, the Moluccas, the Andamans and the island chains of the central Pacific, where the army had few troops or none. Navy troops did much of the fighting at Tarawa, Kwajalein, Manila in 1945 and Okinawa.</p>
+  <p class="col">${L.length} navy units are listed here and drawn on the map, in navy blue, with the “Navy” switch. Ships, fleets and air groups are left out. Each has its own page.</p>
+  <p class="lfil"><label>Find in this list <input type="search" id="lf" placeholder="Number, place or date"></label> <span class="muted" id="ln" role="status">${L.length} entries</span></p>
+  ${G.map(([k,fs])=>`<section class="lg"><h2>${NK[k][0]}</h2><div class="tw"><table class="ltab"><tr><th>Unit</th><th>Stations</th><th>From</th><th>End</th></tr>${fs.sort((a,b)=>a.rows[0].t-b.rows[0].t).map(f=>`<tr><td><a href="#navy-${f.id}"><b>${esc(f.name)}</b></a>${f.ja?` <span lang="ja" class="muted">${esc(f.ja)}</span>`:''}</td><td>${[...new Set(f.rows.map(r=>r.pl))].map(esc).join(' → ')}</td><td>${fd(f.rows[0].d)}</td><td>${esc(FATE[f.fate]||f.fate)}, ${fdE(f.end)}</td></tr>`).join('')}</table></div></section>`).join('')}</article>`;
+  $('#lf').oninput=e=>{const q=e.target.value.trim().toLowerCase();let c=0;main.querySelectorAll('.lg').forEach(g=>{let v=0;g.querySelectorAll('tr').forEach((r,i)=>{if(!i)return;const on=!q||r.textContent.toLowerCase().includes(q);r.hidden=!on;v+=on});g.hidden=!v;c+=v});$('#ln').textContent=c+' of '+L.length+' entries'}}

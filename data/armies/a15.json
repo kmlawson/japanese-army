@@ -1,0 +1,185 @@
+{
+ "id": "a15",
+ "name": "15th Army",
+ "ja": "第15軍",
+ "callsign": "林 Hayashi (Grove)",
+ "level": "army",
+ "theatre": "BUR",
+ "hq": "Bangkok → Rangoon → Maymyo → Shan States → Lampang, Thailand",
+ "periods": [
+  {
+   "from": "1941-11-06",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1941-11-06",
+   "army": "southern"
+  },
+  {
+   "from": "1943-03-27",
+   "army": "burma"
+  },
+  {
+   "from": "1945-07",
+   "army": "aa18"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Iida Shojiro",
+   "ja": "飯田祥二郎",
+   "from": "1941-11-05"
+  },
+  {
+   "name": "Mutaguchi Renya",
+   "ja": "牟田口廉也",
+   "from": "1943-03-18"
+  },
+  {
+   "name": "Katamura Shihachi",
+   "ja": "片村四八",
+   "from": "1944-08-30"
+  }
+ ],
+ "tag": "Conquered Burma, then was ruined at Imphal",
+ "summary": "Formed with two divisions to secure Thailand and enter Burma. After Rangoon fell it was doubled in size and cleared the whole country by the end of May 1942. Under Mutaguchi it became the spearhead of the invasion of India in 1944, with three divisions sent over the mountains on three weeks' rations. The army never recovered: it was pushed off the Irrawaddy in March 1945, retreated through the Shan States and ended the war in northern Thailand with different divisions.",
+ "story": [
+  {
+   "date": "1941-12-08",
+   "title": "Into Thailand",
+   "text": "The army enters Thailand from Indochina and by landings on the coast. Fighting stops within hours and Bangkok becomes the base for Burma."
+  },
+  {
+   "date": "1942-01-20",
+   "title": "Main force enters Burma",
+   "text": "The 55th Division crossed the border mountains on poor tracks, helped by the Burma Independence Army, and headed for Moulmein. The 33rd Division followed from Thailand later in January [[ja:第33師団 (日本軍)]]."
+  },
+  {
+   "date": "1942-03-08",
+   "title": "Rangoon taken",
+   "text": "The collapse of the Sittang position on 22 February had opened the road. The port allows the 18th and 56th Divisions to be brought in."
+  },
+  {
+   "date": "1942-05",
+   "title": "Burma overrun",
+   "text": "British forces retreat to Manipur, and most of the Chinese army to Yunnan. The army controls nearly the whole country when the rains begin."
+  },
+  {
+   "date": "1943-03",
+   "title": "Arakan counter-stroke",
+   "text": "The 55th Division crosses the coastal range and surrounds part of the 14th Indian Division, ending the first British offensive in Arakan."
+  },
+  {
+   "date": "1943-03-18",
+   "title": "Mutaguchi takes over",
+   "text": "He had led the 18th Division against the first Chindit raid and concludes that Burma can only be defended by taking Imphal. His own chief of staff, Obata Nobuyoshi, a logistics specialist, urged him to reconsider and was transferred [[bk:hayashi-kogun:99]]. Mutaguchi had in 1942 been among those who resisted a drive into India [[bk:holland-burma44:ch10]]."
+  },
+  {
+   "date": "1944-01-07",
+   "title": "Imphal plan approved",
+   "text": "Final authorisation for U-Go reached the Burma Area Army on 7 January 1944, after Southern Army and Tokyo had been persuaded; the Arakan diversion was added to draw British reserves away [[bk:holland-burma44:ch10]]."
+  },
+  {
+   "date": "1944-03-08",
+   "title": "The march on Imphal",
+   "text": "The 33rd Division moves first from the south, and the 15th and 31st cross the Chindwin a week later."
+  },
+  {
+   "date": "1944-04-05",
+   "title": "Kohima reached",
+   "text": "The 31st Division gets into Kohima and the road to Imphal is cut, but the garrison of Imphal is supplied by air and holds."
+  },
+  {
+   "date": "1944-06-01",
+   "title": "31st Division withdraws",
+   "text": "Sato Kotoku pulls his starving division back against orders, cutting wireless contact with army headquarters and wiring that the army staff's tactical ability was 'below that of cadets'. He was relieved and court-martialled; Hayashi counts three divisional commanders dismissed in turn [[bk:hayashi-kogun:97]]."
+  },
+  {
+   "date": "1944-07-03",
+   "title": "Offensive cancelled",
+   "text": "IGHQ decided to call off the offensive on 4 July and the army ordered the retreat on 8 July [[bk:hayashi-kogun:97]]. The retreat to the Chindwin costs thousands more lives to hunger and disease. Mutaguchi is dismissed on 30 August."
+  },
+  {
+   "date": "1945-03",
+   "title": "Beaten on the Irrawaddy",
+   "text": "British armour takes Meiktila behind the army. Katamura orders the withdrawal from Mandalay on his own authority and falls back to the Shan plateau."
+  },
+  {
+   "date": "1945-07",
+   "title": "Transferred to Thailand",
+   "text": "The army headquarters passes to the new 18th Area Army and finishes the war at Lampang."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1941-12",
+   "title": "Entry into Thailand and Burma",
+   "items": [
+    "33rd Division (assigned; arrived from central China in January 1942)",
+    "55th Division (less the South Seas Detachment)"
+   ]
+  },
+  {
+   "date": "1942-04",
+   "title": "Conquest of central and northern Burma",
+   "items": [
+    "18th Division",
+    "33rd Division",
+    "55th Division",
+    "56th Division"
+   ]
+  },
+  {
+   "date": "1944-03",
+   "title": "Imphal offensive",
+   "items": [
+    "15th Division",
+    "31st Division",
+    "33rd Division"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender, in Thailand",
+   "items": [
+    "4th Division",
+    "56th Division"
+   ]
+  }
+ ],
+ "strengthNote": "For Imphal the Japanese campaign article gives 92,000 Japanese and 6,000 Indian National Army troops, with 26,000 killed and over 30,000 missing. The English article gives 60,643 casualties including 13,376 dead.",
+ "sources": [
+  "ja:第15軍 (日本軍)",
+  "en:Fifteenth Army (Japan)",
+  "ja:ビルマの戦い",
+  "en:Operation U-Go",
+  "en:Battle of Meiktila and Mandalay",
+  "ja:第18方面軍 (日本軍)",
+  "ja:第33師団 (日本軍)",
+  "bk:jowett-1:21",
+  "bk:hayashi-kogun:92",
+  "bk:hayashi-kogun:93",
+  "bk:hayashi-kogun:97",
+  "bk:hayashi-kogun:99",
+  "bk:hayashi-kogun:136",
+  "bk:hayashi-kogun:225",
+  "bk:hayashi-kogun:230",
+  "bk:holland-burma44:ch10",
+  "bk:pacific-companion:109"
+ ],
+ "uncertain": [
+  "Formation is 6 November 1941 in Japanese and 9 November in English.",
+  "Imphal opens on 8 March 1944 in Japanese and 6 March in the English campaign article.",
+  "Higher command in 1945 is certain only for the end of the war; July is taken from the activation of the 18th Area Army.",
+  "English lists the 4th, 31st and 33rd Divisions at the surrender. Japanese has the 4th and 56th, with the 31st and 33rd under the Burma Area Army.",
+  "English says the army joined the Burma Area Army in 1944; Japanese sources give March 1943.",
+  "Sources disagree whether the 31st Division withdrew at the end of May or on 1 June.",
+  "Both Jowett and the Japanese pages count the 33rd Division in the army's first order of battle, but it was in the 11th Army in northern Jiangxi until January 1942 [[bk:jowett-1:21; ja:第33師団 (日本軍)]]. Its exact crossing date into Burma is not given.",
+  "Hayashi dates the creation of Burma Area Army to 17 March 1943 [[bk:hayashi-kogun:93]], ten days before the 27 March used here for the parent change; Mutaguchi's appointment is given only as 'March 1943' [[bk:hayashi-kogun:230]].",
+  "Hayashi: IGHQ decided to cancel U-Go on 4 July 1944 and the army ordered retreat on 8 July [[bk:hayashi-kogun:97]]; the entry here dated 3 July follows the Wikipedia reading.",
+  "Hayashi lists the 33d Division in Fifteenth Army's November 1941 order of battle (with 55th less one element) [[bk:hayashi-kogun:30]], supporting the existing entry, though the division was still in China.",
+  "Iida was Fifteenth Army commander from November 1941 until assigned to the General Defence Command in April 1943 [[bk:hayashi-kogun:225]]; Hayashi gives no day for Mutaguchi's takeover, so 18 March is from the Wikipedia reading."
+ ]
+}

@@ -1,0 +1,3412 @@
+{
+ "group": "nra-4345",
+ "units": [
+  {
+   "id": "c-a5",
+   "name": "5th Army",
+   "zh": "第五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-03-07",
+     "to": "1942-03-30",
+     "place": "Toungoo area, central Burma",
+     "ll": [
+      96.4,
+      18.9
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d55"
+     ],
+     "ev": "burma2",
+     "note": "Du Yuming's army could not concentrate in time; only the 200th Division held Toungoo while the New 22nd Division was blocked nearby. Atlas text: the 5th, 6th and 66th Armies were sent into Burma and the Chinese Expeditionary Force's First Route command was formally set up on 12 March 1942 under Luo Zhuoying with Stilwell as chief of staff [[bk:zh-atlas:200]]; the Pacific War Companion also has Chinese forces taking positions along the Sittang valley and the plains towards Mandalay in late March [[bk:pacific-companion:101]].",
+     "src": [
+      "zh:中国远征军",
+      "bk:zh-atlas:200",
+      "bk:pacific-companion:101"
+     ]
+    },
+    {
+     "from": "1942-05-12",
+     "to": "1942-07-25",
+     "place": "Hukawng Valley and Naga hills, retreat to Ledo",
+     "ll": [
+      96.3,
+      26.5
+     ],
+     "q": "approx",
+     "r": 120,
+     "note": "Du Yuming left the road with HQ, the New 22nd Division and others (about 15,000 men) and reached Ledo on 25 July; route is only described in general terms.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Chinese Expeditionary Force's main army in Burma 1942 (200th, New 22nd, 96th Divisions). Only its 1942 movements are covered here.",
+   "src": [
+    "zh:中国远征军",
+    "en:Japanese conquest of Burma"
+   ]
+  },
+  {
+   "id": "c-d200",
+   "name": "200th Division",
+   "zh": "第二百師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a5",
+   "rows": [
+    {
+     "from": "1942-03-07",
+     "to": "1942-03-30",
+     "place": "Toungoo",
+     "ll": [
+      96.4,
+      18.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d55"
+     ],
+     "ev": "burma2",
+     "note": "Arrived 7 March; defended Toungoo against the Japanese 55th Division from 19 March, broke out east of the town on the night of 29 March; Japanese entered 30 March. Atlas: the 200th Division fought the main Japanese force at Toungoo for about ten days in mid-March, destroying over 5,000 Japanese by Chinese count, and was cut off from communications and supplies by the end of the month and withdrew [[bk:zh-atlas:200]][[bk:zh-atlas:203]]; the atlas Burma map places the 200th at Toungoo and Pyinmana (Chinese 5th Army area) [[bk:zh-atlas:201]].",
+     "src": [
+      "zh:中国远征军",
+      "en:Japanese conquest of Burma",
+      "bk:zh-atlas:200",
+      "bk:zh-atlas:203",
+      "bk:zh-atlas:201"
+     ]
+    },
+    {
+     "from": "1942-04-23",
+     "to": "1942-04-26",
+     "place": "Taunggyi (Tangchi), Shan States",
+     "ll": [
+      97,
+      20.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "burma2",
+     "note": "Attacked Taunggyi on 23 April, took it on 25 April and abandoned it on 26 April.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1942-05-10",
+     "to": "1942-05-26",
+     "place": "Northern Burma retreat toward the Kachin hills (Maubang)",
+     "ll": [
+      97.5,
+      24.8
+     ],
+     "q": "approx",
+     "r": 120,
+     "note": "Marched north; ambushed on 18 May on the Hsipaw-Mogok road; division commander Dai Anlan died at Maubang on 26 May. Atlas: the division commander Dai Anlan was mortally wounded and died on 26 May 1942 at Maobang in northern Burma during the retreat [[bk:zh-atlas:204]][[bk:zh-atlas:200]].",
+     "src": [
+      "zh:中国远征军",
+      "bk:zh-atlas:204",
+      "bk:zh-atlas:200"
+     ]
+    },
+    {
+     "from": "1942-06-25",
+     "to": "1942-07-05",
+     "place": "Kunming",
+     "ll": [
+      102.7,
+      25
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Arrived at Kunming at the end of June with about 2,600 men left (including Fifth Army replacement units).",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1944-09-08",
+     "to": "1944-10-05",
+     "place": "Longling front, east of the Salween (Burma Road)",
+     "ll": [
+      98.8,
+      24.7
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d56",
+      "d2"
+     ],
+     "ev": "salween",
+     "note": "Japanese code-breakers found the mechanised 200th Division advancing on Longling after Lameng fell on 7 September; its arrival persuaded the Japanese Thirty-third Army to break off the Dan operation and give up the 2nd Division. Exact stations are not given. Hsu and Chang: the division came from Kunming in early September [[bk:hsu-chang:410]].",
+     "src": [
+      "bk:peattie-battle:381",
+      "bk:peattie-battle:382",
+      "bk:hsu-chang:410"
+     ]
+    }
+   ],
+   "note": "Mechanised-trained division of the 5th Army; fought the Battle of Toungoo. Peattie (Asano) shows it back on the Longling front in September 1944.",
+   "src": [
+    "zh:中国远征军",
+    "bk:peattie-battle:381",
+    "bk:peattie-battle:382"
+   ]
+  },
+  {
+   "id": "c-n22",
+   "name": "New 22nd Division",
+   "zh": "新編第二十二師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a5",
+   "rows": [
+    {
+     "from": "1942-03-19",
+     "to": "1942-03-30",
+     "place": "Around Toungoo",
+     "ll": [
+      96.5,
+      19.2
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d55"
+     ],
+     "ev": "burma2",
+     "note": "Blocked by Japanese attacks around Toungoo and unable to join the 200th Division inside the town.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1942-05-12",
+     "to": "1942-07-25",
+     "place": "Hukawng Valley, retreat to Ledo (India)",
+     "ll": [
+      96.3,
+      26.5
+     ],
+     "q": "approx",
+     "r": 120,
+     "note": "Retreated through the Hukawng Valley with the 5th Army HQ; reached Ledo in late July.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1942-08-01",
+     "to": "1943-09-30",
+     "place": "Ramgarh, Bihar (India)",
+     "ll": [
+      85.5,
+      23.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Arrived at Ramgarh in early August 1942 and trained there; part of the Chinese Army in India (X Force) from then. Atlas text: the Chinese Army in India HQ was set up at Ramgarh in June 1942 under Stilwell with Luo Zhuoying; from September Chinese soldiers were flown from Kunming, over 30,000 were trained by January 1944 and organised as the New 22nd, New 30th and New 38th Divisions, later the New 1st and New 6th Armies [[bk:zh-atlas:202]].",
+     "src": [
+      "zh:中国远征军",
+      "bk:zh-atlas:202"
+     ]
+    },
+    {
+     "from": "1943-10-25",
+     "to": "1944-03-09",
+     "place": "Hukawng Valley (Maingkwan, Walawbum)",
+     "ll": [
+      96.5,
+      26.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "ev": "hukawng",
+     "note": "Entered the Hukawng Valley late Oct 1943; took Maingkwan on 5 March 1944; tank battalion plus its 66th Regiment infantry raided the Japanese 18th Division HQ at Walawbum on 3 March. The atlas northern Burma map draws the New 22nd Division advancing down the Hukawng and Mogaung valleys to Maingkwan and Kamaing and, with British 77th Brigade, to Mogaung [[bk:zh-atlas:230]].",
+     "src": [
+      "zh:中国远征军",
+      "en:Battle of Northern Burma and Western Yunnan",
+      "bk:zh-atlas:230"
+     ]
+    },
+    {
+     "from": "1944-03-10",
+     "to": "1944-05-16",
+     "place": "Mogaung Valley, towards Kamaing",
+     "ll": [
+      96.85,
+      25.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d18"
+     ],
+     "ev": "hukawng",
+     "note": "Pushed up the Mogaung valley with the New 38th Division after Maingkwan [[bk:hsu-chang:400]][[bk:hsu-chang:401]]; the hunt for Kamaing ended on 16 June.",
+     "src": [
+      "bk:hsu-chang:400",
+      "bk:hsu-chang:401"
+     ]
+    },
+    {
+     "from": "1944-05-17",
+     "to": "1944-08-03",
+     "place": "Myitkyina",
+     "ll": [
+      97.4,
+      25.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18",
+      "d56"
+     ],
+     "ev": "hukawng",
+     "note": "Listed in the NCAC order of battle for the siege of Myitkyina.",
+     "src": [
+      "en:Siege of Myitkyina",
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1944-10-16",
+     "to": "1944-12-01",
+     "place": "North of the Irrawaddy: Shwegu, Mantha and Tangkua, Burma",
+     "ll": [
+      96.83,
+      24.2
+     ],
+     "q": "disputed",
+     "r": 40,
+     "note": "Hsu and Chang: the New 22nd Division (New 6th Army) went north of the Irrawaddy on 1 November, took Shwegu on 7 November, Mantha on 12 to 14 November, Sikaw and Tangkua on 21 November, and flew to China in December with the 14th Division [[bk:hsu-chang:403]][[bk:hsu-chang:404]]. The earlier reading, attacking Bhamo with the New 1st Army from 16 October, is from the English page and the atlas; Bhamo itself was taken by the New 38th and 30th Divisions on 15 December.",
+     "src": [
+      "zh:中国远征军",
+      "en:Battle of Northern Burma and Western Yunnan",
+      "bk:hsu-chang:403",
+      "bk:hsu-chang:404"
+     ]
+    },
+    {
+     "from": "1944-12-02",
+     "to": "1945-03-31",
+     "place": "Zhanyi, Yunnan (airfield region)",
+     "ll": [
+      103.8,
+      25.6
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Airlifted from Burma to Zhanyi to protect the south-west; exact stations between December and April are not stated. Van de Ven says two Nationalist divisions were moved from Burma to Guizhou by Wedemeyer (unnamed) [[bk:vandeven-war:189]].",
+     "src": [
+      "zh:中国远征军",
+      "en:Y Force",
+      "bk:vandeven-war:189"
+     ]
+    },
+    {
+     "from": "1945-04-25",
+     "to": "1945-06-07",
+     "place": "Zhijiang, west Hunan",
+     "ll": [
+      109.7,
+      27.4
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Part of the New 6th Army airlifted to Zhijiang for the Battle of West Hunan.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Division of the 5th Army, rebuilt at Ramgarh and then part of the New 1st and later New 6th Army.",
+   "src": [
+    "zh:中国远征军",
+    "en:Battle of Northern Burma and Western Yunnan"
+   ]
+  },
+  {
+   "id": "c-a6",
+   "name": "6th Army",
+   "zh": "第六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-02-15",
+     "to": "1942-04-24",
+     "place": "Kengtung (Shan States, eastern Burma)",
+     "ll": [
+      99.6,
+      21.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "burma2",
+     "note": "The 6th Army (49th, 93rd, Provisional 55th Divisions) held the far east of the Burma front around Kengtung against the Japanese 56th Division. Atlas text: in April the 6th Army fought at Mawchi, Loikaw, Hopong, Loilem and Taunggyi against the Japanese [[bk:zh-atlas:200]]; the atlas Burma map shows the 93rd Division at Kengtung, the 49th and 56th Divisions around Mongnai and Mong Pan, and a provisional 55th Division around Mawchi [[bk:zh-atlas:201]]. The row's Kengtung place is the 93rd Division's.",
+     "src": [
+      "zh:中国远征军",
+      "bk:zh-atlas:200",
+      "bk:zh-atlas:201"
+     ]
+    },
+    {
+     "from": "1942-04-25",
+     "to": "1942-05-11",
+     "place": "Retreat through Kunhing-Taku-Kunmeng toward the Salween",
+     "ll": [
+      99,
+      21
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "d56"
+     ],
+     "note": "Fell back after abandoning Loilem on 24 April, fighting rearguard actions.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1942-05-12",
+     "to": "1942-06-30",
+     "place": "Fohai (Menghai), Xishuangbanna, Yunnan",
+     "ll": [
+      100.4,
+      22
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Withdrew across the Salween and back into Yunnan; units dispersed between Nanzhi, Dongli and Fohai.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1944-06-14",
+     "to": "1944-12-17",
+     "place": "Lameng-Longling front, west of the Salween",
+     "ll": [
+      98.8,
+      24.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "In 1944 the 6th Army (New 39th and Reserve 2nd Divisions) belonged to the 11th Army Group; New 39th Division attacked Lameng from the north from 14 June; its deputy commander Hong Xing was killed at Longling on 17 December. Asano says the newly formed 39th and 87th Divisions beat back the Japanese 113th Regiment trying to relieve Lameng on 21 June, and the 28th Division isolated the garrison [[bk:peattie-battle:372]].",
+     "src": [
+      "ja:拉孟・騰越の戦い",
+      "zh:中国远征军",
+      "bk:peattie-battle:372"
+     ]
+    }
+   ],
+   "note": "Yunnan army (49th, 93rd, Prov. 55th Divisions) sent to Burma in 1942, rebuilt in Yunnan as part of the 11th Army Group in 1943-44.",
+   "src": [
+    "zh:中国远征军",
+    "ja:拉孟・騰越の戦い"
+   ]
+  },
+  {
+   "id": "c-a66",
+   "name": "66th Army",
+   "zh": "第六十六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-04-29",
+     "to": "1942-04-29",
+     "place": "Lashio",
+     "ll": [
+      97.7,
+      22.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "burma2",
+     "note": "Hit hard when the Japanese attacked Lashio at dawn; the town fell at midday and the army fell back to Hsenwi. The atlas Burma map shows the 66th Army at Mandalay and Lashio with the New 28th Division (Mandalay-Lashio road) and New 29th Division (Lashio) [[bk:zh-atlas:201]]; atlas text has Lashio falling at the end of April, Mandalay on 1 May, Wanding, Mangshi and Longling in early May and the Japanese reaching the Huitong bridge over the Salween [[bk:zh-atlas:200]].",
+     "src": [
+      "zh:中国远征军",
+      "bk:zh-atlas:201",
+      "bk:zh-atlas:200"
+     ]
+    },
+    {
+     "from": "1942-04-30",
+     "to": "1942-05-03",
+     "place": "Hsenwi - Wanding - Longling, Burma Road",
+     "ll": [
+      98.3,
+      24.2
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "d56"
+     ],
+     "note": "Fell back along the Burma Road, beaten at Hsenwi, Kutkai, Wanding and Longling by the 56th Division.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1942-05-04",
+     "to": "1942-05-05",
+     "place": "Huitong Bridge (Salween)",
+     "ll": [
+      98.9,
+      25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "note": "Crossed the Salween at Huitong Bridge and collected at Yongping and Xiaguan.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Army under Zhang Zhen with the New 28th and New 29th Divisions (New 38th detached) in the 1942 Burma expedition.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-d38",
+   "name": "New 38th Division",
+   "zh": "新編第三十八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a66",
+   "rows": [
+    {
+     "from": "1942-04-14",
+     "to": "1942-04-20",
+     "place": "Yenangyaung oilfield, central Burma",
+     "ll": [
+      94.9,
+      20.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "burma2",
+     "note": "Under Sun Li-jen, relieved the encircled British 1st Burma Division; the oilfield was retaken on 19 April and over 7,000 British were freed. Contradictory evidence on date and outcome. The atlas says the British force north of Yenangyaung was encircled in early April and that the New 38th Division 'rushed to the rescue', routed the main Japanese force, retook Yenangyaung and rescued over 7,000 British [[bk:zh-atlas:200]][[bk:zh-atlas:203]] (the row has 14-20 April). The Pacific War Companion instead says the British 1st Burma Division was cut off on 15-19 April, 'the Chinese attack faltered', and the division broke out in small groups, abandoning its vehicles and ceasing to exist as a formation [[bk:pacific-companion:103]]. Not reconciled; row kept.",
+     "src": [
+      "zh:中国远征军",
+      "en:Japanese conquest of Burma",
+      "bk:zh-atlas:200",
+      "bk:zh-atlas:203",
+      "bk:pacific-companion:103"
+     ]
+    },
+    {
+     "from": "1942-04-21",
+     "to": "1942-05-23",
+     "place": "Retreat west across the Chindwin",
+     "ll": [
+      94.5,
+      22.5
+     ],
+     "q": "approx",
+     "r": 150,
+     "note": "Retreated with the British rather than north-east; reached Imphal essentially intact.",
+     "src": [
+      "zh:中国远征军",
+      "en:Japanese conquest of Burma"
+     ]
+    },
+    {
+     "from": "1942-05-24",
+     "to": "1942-07-14",
+     "place": "Imphal, Manipur (India)",
+     "ll": [
+      93.9,
+      24.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Arrived at Imphal on 24 May; moved to Ramgarh on 15 July.",
+     "src": [
+      "zh:中国远征军",
+      "en:Japanese conquest of Burma"
+     ]
+    },
+    {
+     "from": "1942-07-15",
+     "to": "1943-09-30",
+     "place": "Ramgarh, Bihar (India)",
+     "ll": [
+      85.5,
+      23.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Trained and re-equipped as part of X Force under Stilwell.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1943-10-30",
+     "to": "1943-12-29",
+     "place": "Yupang, Hukawng Valley",
+     "ll": [
+      96.5,
+      26.6
+     ],
+     "q": "disputed",
+     "r": 50,
+     "vs": [
+      "d18"
+     ],
+     "ev": "hukawng",
+     "note": "Took Yupang Ga. Sources disagree on the end: zh gives 29 December 1943 for the capture, en lists the Battle of Yupang as 30 October-24 December 1943. Hsu and Chang: the 112th Regiment advanced from Tagaplung Ga through Shingbwiyang towards Taro, Yupang and Ningbyen at the end of October; the siege of Yupang lasted over a month and the 114th Regiment relieved it in the last ten days of December, the first Chinese victory [[bk:hsu-chang:399]].",
+     "src": [
+      "zh:中国远征军",
+      "en:Battle of Northern Burma and Western Yunnan",
+      "bk:hsu-chang:399"
+     ]
+    },
+    {
+     "from": "1943-12-30",
+     "to": "1944-01-31",
+     "place": "Tarung River line, Hukawng Valley",
+     "ll": [
+      96.6,
+      26.5
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d18"
+     ],
+     "ev": "hukawng",
+     "note": "The Tarung River line was cleared in early January 1944; the 65th Regiment of the New 22nd took Taro on 31 January [[bk:hsu-chang:399]].",
+     "src": [
+      "bk:hsu-chang:399"
+     ]
+    },
+    {
+     "from": "1944-02-01",
+     "to": "1944-03-02",
+     "place": "Taihpa Ga, Maingkwan and Walawbum, Hukawng Valley",
+     "ll": [
+      96.35,
+      26.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "ev": "hukawng",
+     "note": "Took Taihpa Ga on 1 February; Maingkwan fell on 5 March and the 113th Regiment took Walawbum on 9 March [[bk:hsu-chang:399]][[bk:hsu-chang:400]].",
+     "src": [
+      "bk:hsu-chang:399",
+      "bk:hsu-chang:400"
+     ]
+    },
+    {
+     "from": "1944-03-10",
+     "to": "1944-03-29",
+     "place": "Tingkawk Sakan and Shaduzup, Mogaung Valley",
+     "ll": [
+      96.85,
+      25.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "ev": "hukawng",
+     "note": "Tingkawk Sakan was taken on 15 March and Shaduzup on 29 March [[bk:hsu-chang:400]].",
+     "src": [
+      "bk:hsu-chang:400"
+     ]
+    },
+    {
+     "from": "1944-03-30",
+     "to": "1944-06-03",
+     "place": "Malakao, Hsimu and the Kamaing road, Mogaung Valley",
+     "ll": [
+      96.9,
+      25.55
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d18"
+     ],
+     "ev": "hukawng",
+     "note": "Malakao was taken by the end of April; the 112th Regiment took Hsimu on 27 May; Kamaing fell on 16 June [[bk:hsu-chang:400]][[bk:hsu-chang:401]].",
+     "src": [
+      "bk:hsu-chang:400",
+      "bk:hsu-chang:401"
+     ]
+    },
+    {
+     "from": "1944-06-04",
+     "to": "1944-06-26",
+     "place": "Mogaung",
+     "ll": [
+      96.9,
+      25.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "ev": "hukawng",
+     "note": "Awarded a Flying Tiger flag for Yupang, Mogaung, Bhamo and Lashio. Hsu and Chang have the 114th Regiment take Mogaung, which fell on 25 June; the Kamaing capture came on 16 June [[bk:hsu-chang:400]][[bk:hsu-chang:401]][[bk:hsu-chang:402]].",
+     "src": [
+      "en:Battle of Northern Burma and Western Yunnan",
+      "bk:hsu-chang:400",
+      "bk:hsu-chang:401",
+      "bk:hsu-chang:402"
+     ]
+    },
+    {
+     "from": "1944-11-17",
+     "to": "1944-12-15",
+     "place": "Bhamo",
+     "ll": [
+      97.2,
+      24.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a33"
+     ],
+     "note": "Advanced from Myitkyina to Bhamo (30th and 38th Divisions); Bhamo fell on 15 December.",
+     "src": [
+      "en:Y Force",
+      "en:Battle of Northern Burma and Western Yunnan"
+     ]
+    },
+    {
+     "from": "1945-01-16",
+     "to": "1945-03-01",
+     "place": "Muche and the road to Hsenwi, northern Shan States",
+     "ll": [
+      97.9,
+      23.95
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d56"
+     ],
+     "ev": "burma2",
+     "note": "After the Bhamo battle the division linked with the 53rd Army (Y Force) at Muche on 22 January and went on towards Lashio [[bk:hsu-chang:406]][[bk:hsu-chang:407]].",
+     "src": [
+      "bk:hsu-chang:406",
+      "bk:hsu-chang:407"
+     ]
+    },
+    {
+     "from": "1945-03-02",
+     "to": "1945-03-07",
+     "place": "Lashio",
+     "ll": [
+      97.7,
+      22.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a33"
+     ],
+     "note": "Battle of Lashio; named in the Flying Tiger flag citation. The atlas map ends at late March 1945 and draws the New 38th Division's thrust to Lashio [[bk:zh-atlas:230]].",
+     "src": [
+      "en:Battle of Northern Burma and Western Yunnan",
+      "bk:zh-atlas:230"
+     ]
+    },
+    {
+     "from": "1945-03-08",
+     "to": "1945-03-31",
+     "place": "Lashio and Hsipaw, northern Shan States",
+     "ll": [
+      97.3,
+      22.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "burma2",
+     "note": "Lashio fell on 7 or 8 March; the division linked with the 50th Division at Hsipaw on 24 March [[bk:hsu-chang:407]][[bk:hsu-chang:408]].",
+     "src": [
+      "bk:hsu-chang:407",
+      "bk:hsu-chang:408"
+     ]
+    }
+   ],
+   "note": "Sun Li-jen's division (ex-Salt Gendarmerie): the only 1942 Chinese unit to retreat into India intact, then the core of X Force and the New 1st Army.",
+   "src": [
+    "zh:中国远征军",
+    "en:Y Force",
+    "en:Battle of Northern Burma and Western Yunnan"
+   ]
+  },
+  {
+   "id": "c-d96",
+   "name": "96th Division",
+   "zh": "第九十六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a5",
+   "rows": [
+    {
+     "from": "1942-05-12",
+     "to": "1942-06-13",
+     "place": "Hukawng Valley, Mogaung - Maingkwan - Putao",
+     "ll": [
+      96.8,
+      26.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Left Du Yuming at Indaw, went by Mogaung and Maingkwan through the Hukawng Valley and the Naga hills. The atlas Burma map shows the 96th Division at Meiktila-Pyawbwe in the spring and then at Putao in the far north [[bk:zh-atlas:201]].",
+     "src": [
+      "zh:中国远征军",
+      "bk:zh-atlas:201"
+     ]
+    },
+    {
+     "from": "1942-06-14",
+     "to": "1942-07-31",
+     "place": "Putao (northern Burma)",
+     "ll": [
+      97.4,
+      27.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Made contact with the expedition HQ and was resupplied by air; left for China at the end of July and reached Jianchuan from 17 August.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    }
+   ],
+   "note": "Division of the 5th Army that retreated to China via the far north of Burma, the longest route.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-nx1",
+   "name": "New 1st Army",
+   "zh": "新編第一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-03-15",
+     "to": "1943-09-30",
+     "place": "Ramgarh, Bihar (India)",
+     "ll": [
+      85.5,
+      23.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Formed at Ramgarh in March 1943 under Zheng Dongguo (New 38th, New 22nd, later New 30th Divisions) and trained with US equipment.",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1943-10-30",
+     "to": "1944-03-09",
+     "place": "Hukawng Valley",
+     "ll": [
+      96.5,
+      26.5
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "ev": "hukawng",
+     "note": "Opened the northern Burma offensive from Ledo; Yupang, Maingkwan and Walawbum. The chronology records the Chinese Expeditionary Force re-entering the Hukawng Valley on 10 January 1944 [[bk:peattie-battle:21]]; Asano says X-Force opened the advance in November 1943 and the fighting resumed in earnest in February 1944 [[bk:peattie-battle:367]]. Atlas dates: the Chinese Army in India began the northern Burma offensive in late October 1943 and cleared the Hukawng Valley and took the Jambu Bum pass in March 1944 [[bk:zh-atlas:231]]. Contradictory timing from the Japanese side: Hayashi has the Chinese First Army (two or three divisions) attacking the 18th Division and advancing to the Kamaing district 'from about the middle of January 1944' [[bk:hayashi-kogun:95]], earlier than the Walawbum-Maingkwan fighting of Feb-March in the row; and has Chinese troops reach Kamaing in pursuit on 16 June [[bk:hayashi-kogun:97]]. Not reconciled.",
+     "src": [
+      "zh:中国远征军",
+      "en:Battle of Northern Burma and Western Yunnan",
+      "bk:peattie-battle:21",
+      "bk:peattie-battle:367",
+      "bk:zh-atlas:231",
+      "bk:hayashi-kogun:95",
+      "bk:hayashi-kogun:97"
+     ]
+    },
+    {
+     "from": "1944-05-17",
+     "to": "1944-08-03",
+     "place": "Myitkyina",
+     "ll": [
+      97.4,
+      25.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18",
+      "d56"
+     ],
+     "ev": "hukawng",
+     "note": "With Merrill's Marauders, took the airstrip on 17 May and then besieged Myitkyina until 3 August. The chronology gives 4 August for the end of the siege [[bk:peattie-battle:22]]; the ja page (3 August) is used for the window.",
+     "src": [
+      "en:Siege of Myitkyina",
+      "ja:ミイトキーナの戦い",
+      "en:Battle of Northern Burma and Western Yunnan",
+      "bk:peattie-battle:22"
+     ]
+    },
+    {
+     "from": "1944-10-22",
+     "to": "1944-12-15",
+     "place": "Bhamo",
+     "ll": [
+      97.2,
+      24.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a33"
+     ],
+     "note": "Battle of Bhamo; the town fell on 15 December. Asano also dates the X-Force offensive on Bhamo to late October; the Bhamo garrison broke out between 15 and 20 December [[bk:peattie-battle:382]] [[bk:peattie-battle:383]]. Hsu and Chang: the attack on Bhamo began on 21 October, the New 38th Division was at Tali by 27 October, Myothit fell on 29 October and Momauk on 14 November, and the siege of Bhamo ran from 30 November to 15 December [[bk:hsu-chang:404]][[bk:hsu-chang:405]].",
+     "src": [
+      "en:Battle of Northern Burma and Western Yunnan",
+      "en:Y Force",
+      "zh:中国远征军",
+      "bk:peattie-battle:382",
+      "bk:peattie-battle:383",
+      "bk:hsu-chang:404",
+      "bk:hsu-chang:405"
+     ]
+    },
+    {
+     "from": "1945-01-15",
+     "to": "1945-01-27",
+     "place": "Namhkam to Mongyu",
+     "ll": [
+      97.8,
+      24
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Took Namhkam on 15 January and linked up with the Yunnan force at Mongyu on 27 January, opening the Ledo Road. Hsu and Chang date the capture of Namhkam to 15 January 1945 (the page has a typo reading 11 December) and the link-up at Mongyu to 0700 on 27 January [[bk:hsu-chang:406]][[bk:hsu-chang:407]].",
+     "src": [
+      "zh:中国远征军",
+      "ja:断作戦",
+      "bk:hsu-chang:406",
+      "bk:hsu-chang:407"
+     ]
+    },
+    {
+     "from": "1945-03-02",
+     "to": "1945-03-07",
+     "place": "Lashio",
+     "ll": [
+      97.7,
+      22.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a33"
+     ],
+     "note": "Took Hsenwi and Lashio.",
+     "src": [
+      "zh:中国远征军",
+      "en:Battle of Northern Burma and Western Yunnan"
+     ]
+    }
+   ],
+   "note": "Main body of the Chinese Army in India (X Force), under Zheng Dongguo then Sun Li-jen (from August 1944).",
+   "src": [
+    "zh:中国远征军",
+    "en:Battle of Northern Burma and Western Yunnan"
+   ]
+  },
+  {
+   "id": "c-nx6",
+   "name": "New 6th Army",
+   "zh": "新編第六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-10-16",
+     "to": "1944-12-01",
+     "place": "North of the Irrawaddy: Shwegu, Mantha and Tangkua, Burma",
+     "ll": [
+      96.83,
+      24.2
+     ],
+     "q": "disputed",
+     "r": 40,
+     "note": "Formed in August 1944 from the New 22nd, 14th and 50th Divisions under Liao Yaoxiang; attacked Bhamo with the New 1st Army from 16 October; the core was withdrawn from 1 December. Hsu and Chang put the New 22nd Division north of the Irrawaddy from 1 November, taking Shwegu (7 November), Mantha (12 to 14 November), Sikaw and Tangkua (21 November) [[bk:hsu-chang:403]][[bk:hsu-chang:404]], so 'Bhamo front' here means the northern bank flank.",
+     "src": [
+      "zh:中国远征军",
+      "en:Battle of Northern Burma and Western Yunnan",
+      "bk:hsu-chang:403",
+      "bk:hsu-chang:404"
+     ]
+    },
+    {
+     "from": "1944-12-02",
+     "to": "1945-03-31",
+     "place": "Zhanyi, Yunnan (airfield region)",
+     "ll": [
+      103.8,
+      25.6
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "HQ, New 22nd and 14th Divisions airlifted to Zhanyi to defend the south-west; positions to April not detailed.",
+     "src": [
+      "zh:中国远征军",
+      "en:Y Force"
+     ]
+    },
+    {
+     "from": "1945-04-25",
+     "to": "1945-06-07",
+     "place": "Zhijiang, west Hunan",
+     "ll": [
+      109.7,
+      27.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Airlifted from Kunming; concentrated at Zhijiang as the Chinese centre in the Battle of West Hunan. Tohmatsu says 67 Chinese divisions (600,000 men) with 200 US aircraft faced the 50,000 men of the Japanese 20th Army on 25 April, and that five modernised and fifteen partly modernised divisions were moved from Burma and Yunnan to defend Zhijiang [[bk:peattie-battle:438]]; van de Ven confirms the Carbonado units defended Zhijiang in April 1945 [[bk:vandeven-war:197]]. The atlas map marks Zhijiang as the air-transport landing site, with the New 6th Army there and the 92nd Army to the north-west near Qianyang [[bk:zh-atlas:253]].",
+     "src": [
+      "en:Battle of West Hunan",
+      "bk:peattie-battle:438",
+      "bk:vandeven-war:197",
+      "bk:zh-atlas:253"
+     ]
+    }
+   ],
+   "note": "American-equipped army formed from the Burma veterans; went home to defend Zhijiang. Peattie (Asano) already describes X-Force in February 1944 as the \"First and Sixth Armies\", three divisions each [[bk:peattie-battle:366]] [[bk:peattie-battle:368]], earlier than the August 1944 formation date given by zh.",
+   "src": [
+    "zh:中国远征军",
+    "en:Battle of West Hunan",
+    "bk:peattie-battle:366",
+    "bk:peattie-battle:368"
+   ]
+  },
+  {
+   "id": "c-d30",
+   "name": "30th Division",
+   "zh": "第三十師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-nx1",
+   "rows": [
+    {
+     "from": "1944-05-17",
+     "to": "1944-08-03",
+     "place": "Myitkyina",
+     "ll": [
+      97.4,
+      25.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18",
+      "d56"
+     ],
+     "ev": "hukawng",
+     "note": "The 88th Regiment was part of Merrill's Marauders (K Force) in the airfield raid and siege. Hsu and Chang: the 88th Regiment of the New 30th with the 150th Regiment of the 50th and Americans left in early April and reached Myitkyina on 15 May; the attack began on 17 May and the town fell on 3 August [[bk:hsu-chang:402]][[bk:hsu-chang:403]].",
+     "src": [
+      "ja:ミイトキーナの戦い",
+      "en:Siege of Myitkyina",
+      "bk:hsu-chang:402",
+      "bk:hsu-chang:403"
+     ]
+    },
+    {
+     "from": "1944-11-17",
+     "to": "1944-12-15",
+     "place": "Bhamo",
+     "ll": [
+      97.2,
+      24.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a33"
+     ],
+     "note": "Advanced from Myitkyina to Bhamo with the 38th Division.",
+     "src": [
+      "en:Y Force",
+      "en:Battle of Northern Burma and Western Yunnan"
+     ]
+    },
+    {
+     "from": "1945-03",
+     "to": "1945-03",
+     "place": "Lashio to Mongyai, northern Shan States",
+     "ll": [
+      97.9,
+      22.5
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "The atlas northern Burma map draws the New 30th Division moving south from Lashio towards Mongyai (Mong Yai) in the last stage, which it dates only to late March 1945 [[bk:zh-atlas:230]]; no unit dates printed.",
+     "src": [
+      "bk:zh-atlas:230"
+     ]
+    }
+   ],
+   "note": "Division raised in India in 1943 and joined to the New 1st Army.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-d50",
+   "name": "50th Division",
+   "zh": "第五十師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-nx1",
+   "rows": [
+    {
+     "from": "1944-05-17",
+     "to": "1944-08-03",
+     "place": "Myitkyina (airfield and town)",
+     "ll": [
+      97.4,
+      25.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18",
+      "d56"
+     ],
+     "ev": "hukawng",
+     "note": "Its 150th Regiment attacked the town from the south on 20 May. Atlas text: two divisions (the 14th and 50th) were flown to India in early April 1944 for American equipment, raising the Chinese force in northern Burma to five divisions [[bk:zh-atlas:231]]. Hsu and Chang: the 149th Regiment arrived later; the 150th Regiment was in the first strike force [[bk:hsu-chang:402]][[bk:hsu-chang:403]].",
+     "src": [
+      "ja:ミイトキーナの戦い",
+      "en:Siege of Myitkyina",
+      "bk:zh-atlas:231",
+      "bk:hsu-chang:402",
+      "bk:hsu-chang:403"
+     ]
+    },
+    {
+     "from": "1944-10-22",
+     "to": "1945-03-16",
+     "place": "Hsenwi - Lashio - Namtu - Hsipaw, northern Shan States",
+     "ll": [
+      97.8,
+      23
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Infiltrated south between the Bhamo and Namhkam axes; fought at Hsenwi, Lashio, Namtu and Hsipaw. zh says it advanced about 600 km in three months. The atlas northern Burma map draws the 50th Division advancing from Mogaung-Myitkyina via Bhamo and Namhkam towards Lashio and Hsenwi (up to late March 1945) [[bk:zh-atlas:230]]. Hsu and Chang: the division took Wanhao on 14 January 1945 and linked with the New 38th Division at Hsipaw on 24 March [[bk:hsu-chang:406]][[bk:hsu-chang:408]].",
+     "src": [
+      "en:Battle of Northern Burma and Western Yunnan",
+      "zh:中国远征军",
+      "bk:zh-atlas:230",
+      "bk:hsu-chang:406",
+      "bk:hsu-chang:408"
+     ]
+    }
+   ],
+   "note": "Division of the 54th Army flown to India in early 1944; stayed in Burma when the New 6th Army was recalled.",
+   "src": [
+    "zh:中国远征军",
+    "en:Battle of Northern Burma and Western Yunnan"
+   ]
+  },
+  {
+   "id": "c-d14",
+   "name": "14th Division",
+   "zh": "第十四師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-nx6",
+   "rows": [
+    {
+     "from": "1944-05-17",
+     "to": "1944-08-03",
+     "place": "Myitkyina",
+     "ll": [
+      97.4,
+      25.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18",
+      "d56"
+     ],
+     "ev": "hukawng",
+     "note": "Elements (41st and 42nd Regiments) flown in; listed in the NCAC order of battle. Atlas text: with the 50th Division, flown to India in early April 1944 [[bk:zh-atlas:231]].",
+     "src": [
+      "ja:ミイトキーナの戦い",
+      "en:Siege of Myitkyina",
+      "bk:zh-atlas:231"
+     ]
+    },
+    {
+     "from": "1944-12-01",
+     "to": "1945-03-31",
+     "place": "Zhanyi - Kunming region",
+     "ll": [
+      103.8,
+      25.6
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "Flown out from Burma (Operation Grubworm) to defend the Kunming airfields. Van de Ven says two Nationalist divisions were moved from Burma to Guizhou by Wedemeyer (unnamed) [[bk:vandeven-war:189]]; Zhanyi lies on the Yunnan-Guizhou border.",
+     "src": [
+      "en:Y Force",
+      "zh:中国远征军",
+      "bk:vandeven-war:189",
+      "bk:peattie-battle:24"
+     ]
+    },
+    {
+     "from": "1945-04-25",
+     "to": "1945-06-07",
+     "place": "Zhijiang, west Hunan",
+     "ll": [
+      109.7,
+      27.4
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Division of the New 6th Army in the order of battle for West Hunan.",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Division of the 54th Army flown to India in 1944 and then to the New 6th Army.",
+   "src": [
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-yf",
+   "name": "Chinese Expeditionary Force HQ (Y Force)",
+   "zh": "中國遠征軍司令長官部",
+   "side": "nra",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-03-28",
+     "to": "1944-04-24",
+     "place": "Chuxiong, Yunnan",
+     "ll": [
+      101.5,
+      25
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "HQ of the second expeditionary force set up here under Chen Cheng, later Wei Lihuang (from 23 Nov 1943).",
+     "src": [
+      "zh:中国远征军"
+     ]
+    },
+    {
+     "from": "1944-04-25",
+     "to": "1944-09-14",
+     "place": "Baoshan, Yunnan",
+     "ll": [
+      99.2,
+      25.1
+     ],
+     "q": "disputed",
+     "r": 5,
+     "ev": "salween",
+     "note": "Wei Lihuang moved HQ forward to Baoshan in late April 1944. Disputed date: ja gives late April; Zang Yunhu says Wei Lihuang moved the operational headquarters forward to Baoshan on 4 May 1944 [[bk:peattie-battle:389]]. Zang also says Chen Cheng set up at Chuxiong after leaving Chongqing on 12 March 1943 and was replaced by Wei in October 1943 [[bk:peattie-battle:387]].",
+     "src": [
+      "ja:拉孟・騰越の戦い",
+      "bk:peattie-battle:389",
+      "bk:peattie-battle:387"
+     ]
+    }
+   ],
+   "note": "Yunnan force (Y Force) of 16 divisions in two army groups plus the 8th Army.",
+   "src": [
+    "zh:中国远征军",
+    "ja:拉孟・騰越の戦い",
+    "en:Y Force",
+    "bk:peattie-battle:387",
+    "bk:peattie-battle:389"
+   ]
+  },
+  {
+   "id": "c-ag11",
+   "name": "11th Army Group",
+   "zh": "第十一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-yf",
+   "rows": [
+    {
+     "from": "1944-06-01",
+     "to": "1944-06-30",
+     "place": "Salween crossing, Lameng - Longling front",
+     "ll": [
+      98.9,
+      24.8
+     ],
+     "q": "disputed",
+     "r": 50,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Crossed the Salween at the start of June. zh: crossed on 1 June, New 28th Division took Lameng (Lamong) on 4 June; ja 断作戦: main crossing on 10 June; ja 拉孟: attack on Lameng from the east bank on 2 June. Books also disagree: Zang says the Eleventh Army Group \"went into action\" on 1 June after the first units crossed on 11 May [[bk:peattie-battle:389]]; Asano says it crossed the Salween south of Lameng on 10 June after the Japanese had weakened the front [[bk:peattie-battle:371]]. Atlas text agrees with Zang over the early start: the atlas says the first-line attack units of both army groups crossed the Salween progressively from 11 May, with the 11th Army Group assigned to hold the east bank and send reinforced regiments from each front-line division across [[bk:zh-atlas:233]]. The atlas gives no 1 or 10 June date. Hsu and Chang: reinforced regiments (the New 39th Division from Huitong Bridge, the 76th and 88th Divisions) made small crossings from 11 May, the main crossing of the 11th Army Group (6th, 71st and 2nd Armies) followed, the 71st Army crossed on 1 June and the New 28th Division surrounded Songshan on 4 June after taking Lameng, and the 8th Army took over the assault [[bk:hsu-chang:409]][[bk:hsu-chang:410]]. This supports the 1 June reading.",
+     "src": [
+      "zh:中国远征军",
+      "ja:断作戦",
+      "ja:拉孟・騰越の戦い",
+      "bk:peattie-battle:389",
+      "bk:peattie-battle:371",
+      "bk:zh-atlas:233",
+      "bk:hsu-chang:409",
+      "bk:hsu-chang:410"
+     ]
+    },
+    {
+     "from": "1944-07-07",
+     "to": "1944-11-03",
+     "place": "Longling",
+     "ll": [
+      98.7,
+      24.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56",
+      "d2"
+     ],
+     "ev": "salween",
+     "note": "Fought the 56th Division (and from August the 2nd Division) around Longling; the decisive battle in August-September; Longling fell on 3 November. Earlier, the Chinese fought into Longling on 15 June and the Japanese lifted the siege on 17 June [[bk:peattie-battle:371]]; Zang says Song Xilian took the town but was evicted by reinforcements from Tengchong [[bk:peattie-battle:389]]. Longling fell to the Chinese on 2 November (Asano, [[bk:peattie-battle:382]]) or 3 November (Zang, [[bk:peattie-battle:390]]); the Chinese general assault began 1 November. Atlas: Longling retaken in early November 1944 [[bk:zh-atlas:233]], agreeing with the row. Hsu and Chang: Longling was entered on 3 November, Mangshi on 20 November, Chefang on 1 December; the attack on Wanting began on 27 December and it fell on 19 January 1945; Tengchong fell on 14 September [[bk:hsu-chang:409]][[bk:hsu-chang:410]][[bk:hsu-chang:411]].",
+     "src": [
+      "ja:断作戦",
+      "zh:中国远征军",
+      "bk:peattie-battle:371",
+      "bk:peattie-battle:389",
+      "bk:peattie-battle:382",
+      "bk:peattie-battle:390",
+      "bk:zh-atlas:233",
+      "bk:hsu-chang:409",
+      "bk:hsu-chang:410",
+      "bk:hsu-chang:411"
+     ]
+    },
+    {
+     "from": "1944-11-04",
+     "to": "1944-11-20",
+     "place": "Mangshi",
+     "ll": [
+      98.6,
+      24.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Attacked Mangshi from early November; it fell on 20 November. Asano says the Japanese evacuated Mangshi on 18 November after decoding the Chinese attack order for the 19th [[bk:peattie-battle:382]]; Zang says it was taken on 20 November [[bk:peattie-battle:390]].",
+     "src": [
+      "ja:断作戦",
+      "zh:中国远征军",
+      "bk:peattie-battle:382",
+      "bk:peattie-battle:390"
+     ]
+    },
+    {
+     "from": "1944-11-21",
+     "to": "1945-01-19",
+     "place": "Zhefang to Wanding",
+     "ll": [
+      98.2,
+      24.1
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Took Zhefang on 1 December and Wanding on 19 January 1945. Zang dates the attack on Wanding from 27 December and its capture to 20 January [[bk:peattie-battle:390]]; the chronology also gives 20 January [[bk:peattie-battle:24]]; zh gives 19 January. Atlas: after Mangshi and Zhefang the force took Wanding in January 1945 and met the Chinese Army in India at Mongyu on 27 January [[bk:zh-atlas:233]].",
+     "src": [
+      "zh:中国远征军",
+      "ja:断作戦",
+      "bk:peattie-battle:390",
+      "bk:peattie-battle:24",
+      "bk:zh-atlas:233"
+     ]
+    }
+   ],
+   "note": "Song Xilian's army group of the Y Force: 2nd, 6th, 71st Armies and the 200th Division.",
+   "src": [
+    "zh:中国远征军",
+    "ja:断作戦"
+   ]
+  },
+  {
+   "id": "c-ag20",
+   "name": "20th Army Group",
+   "zh": "第二十集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-yf",
+   "rows": [
+    {
+     "from": "1944-05-11",
+     "to": "1944-06-26",
+     "place": "Salween crossing toward Tengchong",
+     "ll": [
+      98.8,
+      25.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Crossed the Salween on the night of 11 May in the first offensive and drove on Tengchong. In the north the Chinese 53rd Army advanced across the Gaoligong Mountains from about 20 May but was routed by Japanese counterattacks by 6 June and driven back [[bk:peattie-battle:371]]. Atlas text: the 20th Army Group was the attack force, assembled by 10 May and crossing on 11 May 1944 with US 14th Air Force support, to attack Gaoligong Mountain and Tengchong, while the 11th Army Group was to hold the east bank [[bk:zh-atlas:233]]. Contradictory timing from Hayashi, who places a Chinese crossing of the Upper Salween by 'no less than ten divisions' pressing the 56th Division in the situation summary at the start of 1944 [[bk:hayashi-kogun:95]]; the time is not stated and is not reconciled with the 11 May crossing. Hsu and Chang: the 198th Division (at Lizhiba) and the 36th Division (at Shuanghongqiao) crossed on 11 and 12 May as small reinforced regiments; the main crossing of the 20th Army Group (53rd and 54th Armies, 2nd Reserve Division) came on 22 May [[bk:hsu-chang:409]][[bk:hsu-chang:410]].",
+     "src": [
+      "ja:断作戦",
+      "ja:拉孟・騰越の戦い",
+      "bk:peattie-battle:371",
+      "bk:zh-atlas:233",
+      "bk:hayashi-kogun:95",
+      "bk:hsu-chang:409",
+      "bk:hsu-chang:410"
+     ]
+    },
+    {
+     "from": "1944-06-27",
+     "to": "1944-09-14",
+     "place": "Tengchong",
+     "ll": [
+      98.5,
+      25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Besieged the Japanese 148th Infantry Regiment (about 2,000 men) in Tengchong; army group commander Huo Kuizhang reported the fall on 14 September. Tengchong fell 14 September per Zang (a week after Songshan, [[bk:peattie-battle:390]]) and the chronology [[bk:peattie-battle:23]]; Asano says the last 300 defenders perished in a banzai charge on 13 September [[bk:peattie-battle:380]]. Atlas text: Songshan, Tengchong and Pingga were recaptured in September 1944 [[bk:zh-atlas:233]].",
+     "src": [
+      "ja:拉孟・騰越の戦い",
+      "ja:断作戦",
+      "bk:peattie-battle:390",
+      "bk:peattie-battle:23",
+      "bk:peattie-battle:380",
+      "bk:zh-atlas:233"
+     ]
+    }
+   ],
+   "note": "Huo Kuizhang's army group (53rd and 54th Armies) in the Y Force.",
+   "src": [
+    "zh:中国远征军",
+    "ja:拉孟・騰越の戦い"
+   ]
+  },
+  {
+   "id": "c-a8",
+   "name": "8th Army",
+   "zh": "第八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-yf",
+   "rows": [
+    {
+     "from": "1944-07-01",
+     "to": "1944-09-07",
+     "place": "Songshan (Lameng)",
+     "ll": [
+      98.9,
+      24.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Took over the assault on Songshan on 1 July after the New 28th Division failed; the position fell on 7 September. ja 拉孟 puts the Honor 1st Division (Li Mi) in the attack from 20 June. Zang credits the \"Eighth Army Group\" with taking Songshan on 7 September after a two-month siege [[bk:peattie-battle:390]]; Asano says the Lameng survivors were annihilated in a banzai charge that day [[bk:peattie-battle:380]]. Hsu and Chang: the New 28th Division had surrounded Songshan on 4 June after taking Lameng, and the 8th Army took over the assault [[bk:hsu-chang:409]][[bk:hsu-chang:410]].",
+     "src": [
+      "zh:中国远征军",
+      "ja:拉孟・騰越の戦い",
+      "en:Battle of Mount Song",
+      "bk:peattie-battle:390",
+      "bk:peattie-battle:380",
+      "bk:hsu-chang:409",
+      "bk:hsu-chang:410"
+     ]
+    }
+   ],
+   "note": "Army directly under the Y Force HQ (Honor 1st, 82nd, 103rd Divisions), the main assault force at Songshan.",
+   "src": [
+    "zh:中国远征军",
+    "ja:拉孟・騰越の戦い"
+   ]
+  },
+  {
+   "id": "c-a71",
+   "name": "71st Army",
+   "zh": "第七十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag11",
+   "rows": [
+    {
+     "from": "1942-05-10",
+     "to": "1944-05-10",
+     "place": "East bank of the Salween (Baoshan region)",
+     "ll": [
+      99,
+      25
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "d56"
+     ],
+     "note": "Held the east bank for two years and faced the Japanese 56th Division across the river.",
+     "src": [
+      "en:Battle of Northern Burma and Western Yunnan"
+     ]
+    },
+    {
+     "from": "1944-06-10",
+     "to": "1944-06-28",
+     "place": "Longling, north of the town",
+     "ll": [
+      98.7,
+      24.6
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "87th and 88th Divisions attacked Longling from 12 June; Wei Lihuang forbade retreat and the army counter-attacked stubbornly; the Japanese gave up on 28 June. Asano dates the first Chinese entry into Longling to 15 June and the Japanese relief to 17 June [[bk:peattie-battle:371]]. Hsu and Chang: the 71st Army crossed the Salween on 1 June [[bk:hsu-chang:409]][[bk:hsu-chang:410]].",
+     "src": [
+      "ja:断作戦",
+      "bk:peattie-battle:371",
+      "bk:hsu-chang:409",
+      "bk:hsu-chang:410"
+     ]
+    }
+   ],
+   "note": "Army under Zhong Bin (87th, 88th, New 28th Divisions) of the 11th Army Group.",
+   "src": [
+    "zh:中国远征军",
+    "ja:断作戦"
+   ]
+  },
+  {
+   "id": "c-a54",
+   "name": "54th Army",
+   "zh": "第五十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag20",
+   "rows": [
+    {
+     "from": "1944-06-27",
+     "to": "1944-09-14",
+     "place": "Tengchong",
+     "ll": [
+      98.5,
+      25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "198th, 36th and Reserve 2nd Divisions in the siege; named for Songshan and Tengchong in the Flying Tiger citations.",
+     "src": [
+      "ja:拉孟・騰越の戦い",
+      "en:Battle of Northern Burma and Western Yunnan"
+     ]
+    }
+   ],
+   "note": "Army of the 20th Army Group; its 14th and 50th Divisions went to Burma in 1944.",
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "zh:中国远征军"
+   ]
+  },
+  {
+   "id": "c-a53",
+   "name": "53rd Army",
+   "zh": "第五十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag20",
+   "rows": [
+    {
+     "from": "1944-05-20",
+     "to": "1944-06-06",
+     "place": "Gaoligong Mountains, west of the Salween, north of Tengchong",
+     "ll": [
+      98.8,
+      25.4
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "Advanced across the Gaoligong range after the 11 May crossing; Japanese 148th Regiment and the 113th Regiment from Lameng routed it by 6 June and drove it back across the mountains. Asano lists the 36th, 116th, 198th, new 39th and 130th Divisions in this army, which differs from the zh/ja divisional assignments used elsewhere in this page.",
+     "src": [
+      "bk:peattie-battle:371"
+     ]
+    },
+    {
+     "from": "1944-06-27",
+     "to": "1944-09-14",
+     "place": "South of Tengchong, cutting the road to Longling",
+     "ll": [
+      98.5,
+      24.8
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d56"
+     ],
+     "ev": "salween",
+     "note": "116th Division cut the road south of Tengchong while the 130th Division joined the siege.",
+     "src": [
+      "ja:拉孟・騰越の戦い"
+     ]
+    },
+    {
+     "from": "1945-01-22",
+     "to": "1945-01-27",
+     "place": "Mazhe near Wanding-Mongyu",
+     "ll": [
+      98,
+      24
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "116th Division met the New 1st Army at Mazhe (木遮) on 22 January 1945. Hsu and Chang give the place as Muche and say the New 38th Division met the 53rd Army there on 22 January [[bk:hsu-chang:406]].",
+     "src": [
+      "zh:中国远征军",
+      "bk:hsu-chang:406"
+     ]
+    }
+   ],
+   "note": "Army of the 20th Army Group (116th and 130th Divisions).",
+   "src": [
+    "ja:拉孟・騰越の戦い",
+    "zh:中国远征军",
+    "bk:peattie-battle:371"
+   ]
+  },
+  {
+   "id": "c-a10",
+   "name": "10th Army",
+   "zh": "第十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-11-29",
+     "to": "1943-12-13",
+     "place": "Deshan - Changde (south)",
+     "ll": [
+      111.7,
+      29
+     ],
+     "q": "disputed",
+     "r": 1,
+     "ev": "changde",
+     "note": "First to strike in the counter-offensive: retook Deshan on 29 November and attacked Changde from the south. Hsu and Chang give 30 November for the 10th Army taking Deshan and the Changde South Station [[bk:hsu-chang:415]]; the page date of 29 November is kept as the window start.",
+     "src": [
+      "en:Battle of Changde",
+      "bk:hsu-chang:415"
+     ]
+    },
+    {
+     "from": "1944-06-01",
+     "to": "1944-06-21",
+     "place": "Hengyang",
+     "ll": [
+      112.6,
+      26.9
+     ],
+     "q": "disputed",
+     "r": 5,
+     "ev": "ichigo2",
+     "note": "Ordered on 31 May to defend Hengyang and entered the city; improved the defences. Disputed date: Wang Qisheng says the Military Affairs Commission ordered the 10th Army (printed \"Tenth Division\") to defend Hengyang to the death on 25 June, after the Japanese reached the city on 23 June, and the Ninth War Zone moved forces nearby on the 26th [[bk:peattie-battle:411]]; en gives an order on 31 May.",
+     "src": [
+      "en:Defense of Hengyang",
+      "bk:peattie-battle:411"
+     ]
+    },
+    {
+     "from": "1944-06-22",
+     "to": "1944-08-08",
+     "place": "Hengyang (besieged)",
+     "ll": [
+      112.6,
+      26.9
+     ],
+     "q": "disputed",
+     "r": 1,
+     "vs": [
+      "d68",
+      "d116",
+      "d40",
+      "d58",
+      "d13"
+     ],
+     "ev": "ichigo2",
+     "note": "Held about 47 days against the 68th and 116th Divisions, later joined by the 40th, 58th and part of the 13th; fell 8 August. Both Wang and van de Ven give 47 days; van de Ven counts 22 June to 8 August, with about 18,000 defenders, the Japanese breach of the north wall on 7 August and Fang Xianjue later turning up alive in Chongqing after surrendering [[bk:vandeven-war:186]] [[bk:vandeven-war:187]]. The chronology starts the battle on 29 June with the airfield seized on 30 June [[bk:peattie-battle:23]]. Wang notes the 10th Army alone held the city while more than thirteen armies stood on the flanks [[bk:peattie-battle:410]]. The atlas map has the 10th Army inside Hengyang, which the Japanese entered on 8 Aug 1944 [[bk:zh-atlas:239]]. Hsu and Chang count 48 days and give the fall as 8 August, after the 46th Army was committed from the 4th War Area on 7 August [[bk:hsu-chang:425]][[bk:hsu-chang:426]].",
+     "src": [
+      "en:Defense of Hengyang",
+      "ja:衡陽の戦い",
+      "ja:大陸打通作戦",
+      "bk:vandeven-war:186",
+      "bk:vandeven-war:187",
+      "bk:peattie-battle:23",
+      "bk:peattie-battle:410",
+      "bk:zh-atlas:239",
+      "bk:hsu-chang:425",
+      "bk:hsu-chang:426"
+     ]
+    }
+   ],
+   "note": "Fang Xianjue's army (3rd, 10th Reserve, 190th and 54th Divisions) that defended Hengyang.",
+   "src": [
+    "en:Defense of Hengyang",
+    "ja:衡陽の戦い",
+    "bk:peattie-battle:411",
+    "bk:vandeven-war:186"
+   ]
+  },
+  {
+   "id": "c-a62",
+   "name": "62nd Army",
+   "zh": "第六十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-07-12",
+     "to": "1944-08-08",
+     "place": "Southwest of Hengyang (Baihepu - Mt. Yumu - Oujiading)",
+     "ll": [
+      112.5,
+      26.8
+     ],
+     "q": "disputed",
+     "r": 3,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "Ordered to relieve Hengyang; the 151st Division reached Baihepu (13 July), Mt. Yumu (17 July), Oujiading (20 July) but was thrown back on 21 July; never entered the city. The atlas Changsha-Hengyang map labels the 62nd Army in an assembly area west of Hengyang on the Hunan-Guangxi railway with an arrow into the city, and the 79th Army at Yongfeng and Yanling bridge [[bk:zh-atlas:239]]. Hsu and Chang give Wenmingpu on 1 July, Baihepu on 15 July (this row says 13 July), the outskirts of Hengyang on 19 July, and a withdrawal on 22 July to south of Tiekuanpu [[bk:hsu-chang:425]][[bk:hsu-chang:426]].",
+     "src": [
+      "en:Defense of Hengyang",
+      "bk:zh-atlas:239",
+      "bk:hsu-chang:425",
+      "bk:hsu-chang:426"
+     ]
+    },
+    {
+     "from": "1944-08-09",
+     "to": "1944-08-31",
+     "place": "Near Hengyang, Hunan",
+     "ll": [
+      112.5,
+      26.9
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "After the fall of Hengyang Bai Chongxi proposed withdrawing the 46th and 62nd Armies to Guilin, but Chiang Kai-shek sided with Xu Yongchang and kept them near Hengyang, ordering counterattacks on 10 August; he halted them in late August.",
+     "src": [
+      "bk:peattie-battle:412"
+     ]
+    },
+    {
+     "from": "1944-11-10",
+     "to": "1944-11-11",
+     "place": "Luorong and Liuzhou, Guangxi",
+     "ll": [
+      109.4,
+      24.3
+     ],
+     "q": "approx",
+     "r": 40,
+     "ev": "ichigo3",
+     "note": "The atlas Guilin-Liuzhou map labels the 62nd Army on the Liuzhou side of the Guilin-Liuzhou road where the Japanese take Liuzhou on 11 Nov 1944 and Guilin the same day. Atlas dates the Guilin-Liuzhou battle early Sept-14 Dec 1944; Japanese capture dates are printed beside the places, no Chinese unit dates [[bk:zh-atlas:241]].",
+     "src": [
+      "bk:zh-atlas:241"
+     ]
+    }
+   ],
+   "note": "Relief army sent to Hengyang from the south-west.",
+   "src": [
+    "en:Defense of Hengyang",
+    "bk:peattie-battle:412",
+    "bk:zh-atlas:241"
+   ]
+  },
+  {
+   "id": "c-a79",
+   "name": "79th Army",
+   "zh": "第七十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag33",
+   "rows": [
+    {
+     "from": "1943-05-05",
+     "to": "1943-06-11",
+     "place": "West Hubei, 6th War Area",
+     "ll": [
+      111,
+      30.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "whubei",
+     "note": "Listed under the 33rd Army Group in the Chinese order of battle for West Hubei. The atlas Western Hubei map puts the 79th Army in the Cili-Shimen sector, advancing north to Yuyangguan [[bk:zh-atlas:197]].",
+     "src": [
+      "en:Battle of West Hubei",
+      "bk:zh-atlas:197"
+     ]
+    },
+    {
+     "from": "1943-11-16",
+     "to": "1943-12-13",
+     "place": "Around Changde",
+     "ll": [
+      111.7,
+      29
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "changde",
+     "note": "One of the armies that arrived to counter-encircle the Japanese at Changde.",
+     "src": [
+      "en:Battle of Changde"
+     ]
+    },
+    {
+     "from": "1944-07-14",
+     "to": "1944-08-08",
+     "place": "Xinqiao, west of Hengyang",
+     "ll": [
+      112.4,
+      27
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "194th Division fought to Xinqiao, ten miles from Hengyang, on 14 July; formed commando units to reach the city; a small force was at Mt. Gao when the city fell. The atlas map labels the 79th Army at Yongfeng and Yanling bridge west and north-west of Hengyang (Japanese 23 June at Xiangxiang, 8 Aug at Hengyang) [[bk:zh-atlas:239]]. Hsu and Chang: the 79th Army came by Yongfeng and Hengpanqiao and withdrew on 29 July [[bk:hsu-chang:425]][[bk:hsu-chang:426]].",
+     "src": [
+      "en:Defense of Hengyang",
+      "bk:zh-atlas:239",
+      "bk:hsu-chang:425",
+      "bk:hsu-chang:426"
+     ]
+    }
+   ],
+   "note": "Army that fought in West Hubei, Changde and the relief of Hengyang.",
+   "src": [
+    "en:Battle of West Hubei",
+    "en:Battle of Changde",
+    "en:Defense of Hengyang"
+   ]
+  },
+  {
+   "id": "c-a74",
+   "name": "74th Army",
+   "zh": "第七十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-05-05",
+     "to": "1943-06-11",
+     "place": "Shimen, north-west Hunan",
+     "ll": [
+      111.4,
+      29.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a11"
+     ],
+     "ev": "whubei",
+     "note": "The atlas Western Hubei map labels the 74th Army at Shimen on the Li River with an advance north from Taoyuan. The atlas dates the Western Hubei battle early May-early June 1943 and prints no unit-level dates, so the window is the whole battle as dated here [[bk:zh-atlas:197]]. Hsu and Chang: the 74th Army came from Taoyuan to the line north of Shimen with the 79th Army [[bk:hsu-chang:394]][[bk:hsu-chang:395]].",
+     "src": [
+      "bk:zh-atlas:197",
+      "bk:hsu-chang:394",
+      "bk:hsu-chang:395"
+     ]
+    },
+    {
+     "from": "1943-11-16",
+     "to": "1943-12-13",
+     "place": "Changde",
+     "ll": [
+      111.7,
+      29
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "changde",
+     "note": "57th Division held the city; the rest of the army arrived on the battlefield to counter-encircle the Japanese (arrival dates not given). The atlas Changde map labels Wang Yaowu's group (王耀武兵团) at Cili, north-west of Changde, and Li Yutang's group at Taoyuan-Changde, west and south-west [[bk:zh-atlas:199]]; atlas text names the 74th Army's 57th Division as the Changde garrison [[bk:zh-atlas:195]].",
+     "src": [
+      "en:Battle of Changde",
+      "bk:zh-atlas:199",
+      "bk:zh-atlas:195"
+     ]
+    },
+    {
+     "from": "1945-04-06",
+     "to": "1945-06-07",
+     "place": "Wugang - Longtansi, central west Hunan",
+     "ll": [
+      110.6,
+      26.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Defended the Chinese centre on a front of about fifty miles; HQ at Wugang; its 51st Division held the area east of Longtansi for over 20 days. The atlas West Hunan map (early April-early June 1945) shows the 74th Army's 51st, 57th and 58th Divisions between Jiangkou and Wugang, in a defensive line facing the Japanese 47th, 116th, 40th and 19th Divisions [[bk:zh-atlas:253]]. Hsu and Chang: the 74th Army (Wang Yaowu, 4th Front Army) had the 58th Division at Wugang and Donggou, the 51st at Fangtung and the 57th at Baimashan and Shanmen [[bk:hsu-chang:458]][[bk:hsu-chang:459]].",
+     "src": [
+      "en:Battle of West Hunan",
+      "bk:zh-atlas:253",
+      "bk:hsu-chang:458",
+      "bk:hsu-chang:459"
+     ]
+    }
+   ],
+   "note": "Elite army (51st, 57th, 58th Divisions) in the 24th Army Group.",
+   "src": [
+    "en:Battle of Changde",
+    "en:Battle of West Hunan",
+    "bk:zh-atlas:197"
+   ]
+  },
+  {
+   "id": "c-d57",
+   "name": "57th Division",
+   "zh": "第五十七師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a74",
+   "rows": [
+    {
+     "from": "1943-11-16",
+     "to": "1943-12-06",
+     "place": "Changde city",
+     "ll": [
+      111.7,
+      29
+     ],
+     "q": "disputed",
+     "r": 5,
+     "vs": [
+      "d3",
+      "d116"
+     ],
+     "ev": "changde",
+     "note": "Yu Chengwan with about 8,000 men held the city against two Japanese divisions until relieved; about 100 wounded survivors were evacuated; the city fell on 6 December. Disputed end: the chronology says the Japanese seized the city on 3 December and were dislodged on 8 December [[bk:peattie-battle:21]]; en gives 6 December for the fall and 11 December for the relief breaking in. Atlas text: the 57th Division of the 74th Army held Changde for 15 days and nights; of 8,529 men only 321 broke out; Japanese columns closed on Changde on 24 Nov, Deshan and Changde fell in early December, reinforcements counter-attacked from 4 Dec and the city was retaken on 9 Dec, with the old lines restored by the end of December [[bk:zh-atlas:195]]. Strength 8,529 versus the row's 'about 8,000'; dates broadly agree with en's 11 Dec relief rather than the chronology's 8 Dec. Hsu and Chang: Changde 'at one time fell' by 3 December, and the New 11th Division of the 58th Army entered it on 8 December [[bk:hsu-chang:415]][[bk:hsu-chang:416]].",
+     "src": [
+      "en:Battle of Changde",
+      "bk:peattie-battle:21",
+      "bk:zh-atlas:195",
+      "bk:hsu-chang:415",
+      "bk:hsu-chang:416"
+     ]
+    }
+   ],
+   "note": "Division that defended Changde.",
+   "src": [
+    "en:Battle of Changde",
+    "bk:peattie-battle:21"
+   ]
+  },
+  {
+   "id": "c-a18",
+   "name": "18th Army",
+   "zh": "第十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-05-05",
+     "to": "1943-06-11",
+     "place": "West Hubei, Yangtze river defence force",
+     "ll": [
+      111,
+      30.7
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "whubei",
+     "note": "Listed as part of the river defence force (11th and 18th Divisions) in West Hubei.",
+     "src": [
+      "en:Battle of West Hubei"
+     ]
+    },
+    {
+     "from": "1943-11-16",
+     "to": "1943-12-13",
+     "place": "Around Changde",
+     "ll": [
+      111.7,
+      29
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "changde",
+     "note": "Arrived to counter-encircle the Japanese at Changde.",
+     "src": [
+      "en:Battle of Changde"
+     ]
+    },
+    {
+     "from": "1945-04-25",
+     "to": "1945-06-07",
+     "place": "North of the Japanese advance, west Hunan",
+     "ll": [
+      110.3,
+      27.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "18th Army (Hu Lien: 11th, 18th, 118th Divisions) moved into the Japanese rear from the north. The atlas map labels the 18th Army (118th Division) between Shanmen and Tianxiangqiao, south of the Japanese 118th Division's route; the 94th Army's divisions (5th, 121st, 193rd) are drawn south-west at Wugang and Wangfuqiao [[bk:zh-atlas:253]]. Hsu and Chang: the 18th Army (11th and 118th Divisions) raced south from Changde and Taoyuan [[bk:hsu-chang:459]][[bk:hsu-chang:460]].",
+     "src": [
+      "en:Battle of West Hunan",
+      "bk:zh-atlas:253",
+      "bk:hsu-chang:459",
+      "bk:hsu-chang:460"
+     ]
+    }
+   ],
+   "note": "Army in the Yangtze defence force and later in the 4th Front Army.",
+   "src": [
+    "en:Battle of West Hubei",
+    "en:Battle of Changde",
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-a4",
+   "name": "4th Army",
+   "zh": "第四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-06-08",
+     "to": "1944-06-18",
+     "place": "Changsha",
+     "ll": [
+      113,
+      28.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d34",
+      "d58",
+      "d116",
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "Three divisions of the 4th Army held Changsha, left the city on the night of 18 June after Japanese artillery fire. Peattie (Wang Qisheng) names Zhang Deneng as commander of the 4th Army in Changsha, holding Mount Yuelu with one understrength division of about 3,000 men; Changsha was lost on 18 June [[bk:peattie-battle:409]] [[bk:peattie-battle:410]]. Van de Ven says only three understrength divisions defended it and the Chinese withdrew from Yuelu on 18 June [[bk:vandeven-war:186]]. The chronology has Changsha encircled on 8 June and stormed on 17 to 18 June [[bk:peattie-battle:22]]; the window starts at the encirclement. The atlas map labels the 4th Army at Changsha (Yuelu) with the Japanese entering on 19 June [[bk:zh-atlas:239]]; the 20th, 37th, 99th and 73rd Armies are drawn in assembly areas north and west of the city. Hsu and Chang: Changsha fell on 19 June after the defenders broke out on the night of 18 June; the 44th Army held Liuyang for nine days and left on 14 June [[bk:hsu-chang:424]][[bk:hsu-chang:425]].",
+     "src": [
+      "ja:大陸打通作戦",
+      "bk:peattie-battle:409",
+      "bk:peattie-battle:410",
+      "bk:vandeven-war:186",
+      "bk:peattie-battle:22",
+      "bk:zh-atlas:239",
+      "bk:hsu-chang:424",
+      "bk:hsu-chang:425"
+     ]
+    }
+   ],
+   "note": "Army of the 9th War Area that garrisoned Changsha in 1944.",
+   "src": [
+    "ja:大陸打通作戦",
+    "bk:peattie-battle:409",
+    "bk:peattie-battle:410",
+    "bk:vandeven-war:186"
+   ]
+  },
+  {
+   "id": "c-a94",
+   "name": "94th Army",
+   "zh": "第九十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-04-20",
+     "to": "1945-04-29",
+     "place": "South of Zhijiang, west Hunan",
+     "ll": [
+      110,
+      26.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "Moved into position to the south to strike the Japanese flank; exact stations are not given. The atlas West Hunan map labels the 94th Army at Changpuzi-Guanxia-Wugang with the 5th, 121st and 193rd Divisions in the south-west [[bk:zh-atlas:253]].",
+     "src": [
+      "en:Battle of West Hunan",
+      "bk:zh-atlas:253"
+     ]
+    },
+    {
+     "from": "1945-04-30",
+     "to": "1945-05-16",
+     "place": "Wuyang and Gaoshashi, west Hunan",
+     "ll": [
+      110.3,
+      26.7
+     ],
+     "q": "approx",
+     "r": 40,
+     "ev": "zhijiang",
+     "note": "The 94th Army attacked from 30 April; its 5th Division recovered Wuyang on 1 May, its 121st Division recovered Gaoshashi on 12 May, and by 16 May it had destroyed Japanese forces at Fengshenai and Chapuzi [[bk:hsu-chang:459]][[bk:hsu-chang:460]].",
+     "src": [
+      "bk:hsu-chang:459",
+      "bk:hsu-chang:460"
+     ]
+    },
+    {
+     "from": "1945-05-17",
+     "to": "1945-06-07",
+     "place": "Wuyang, about 70 miles southeast of Zhijiang",
+     "ll": [
+      110.3,
+      26.7
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "a20"
+     ],
+     "ev": "zhijiang",
+     "note": "5th Division (5-6 May) and 121st Division outflanked the Japanese and forced them north, pursuing to the original lines by 7 June. The Wuyang place is only given as a distance, so the point is estimated. Hsu and Chang have the Wuyang recapture on 1 May, not 5 to 6 May [[bk:hsu-chang:459]].",
+     "src": [
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "Army in the 27th Army Group (3rd Front Army) under Mu Tingfang.",
+   "src": [
+    "en:Battle of West Hunan"
+   ]
+  },
+  {
+   "id": "c-ag10",
+   "name": "10th Army Group",
+   "zh": "第十集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-05-05",
+     "to": "1943-06-11",
+     "place": "West Hubei, 6th War Area",
+     "ll": [
+      111,
+      30.6
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "d13",
+      "d3"
+     ],
+     "ev": "whubei",
+     "note": "87th and 94th Armies; the Japanese 13th Division attacked the 87th Army on 13 May; the Japanese 3rd Division advanced west to meet them. The atlas map shows the 87th Army (Yuyangguan, Gong'an) of this army group [[bk:zh-atlas:197]]; atlas text: the 6th War Area deployed 14 armies from Shipai to Nanxian [[bk:zh-atlas:194]]. Hsu and Chang: the Japanese began on 5 May; Nanxian and Anxiang fell on 8 May, Yuyangguan on 22 May and Changyang on 24 May; the 118th Division retook Yuyangguan on 29 May; the battle ended about 17 June. The 10th Army Group (Wang Jingjiu; 87th and 94th Armies) held from Gong'an to Zhijiang [[bk:hsu-chang:392]][[bk:hsu-chang:393]][[bk:hsu-chang:394]].",
+     "src": [
+      "en:Battle of West Hubei",
+      "bk:zh-atlas:197",
+      "bk:zh-atlas:194",
+      "bk:hsu-chang:392",
+      "bk:hsu-chang:393",
+      "bk:hsu-chang:394"
+     ]
+    },
+    {
+     "from": "1943-11-14",
+     "to": "1943-11-16",
+     "place": "Western Dongting Lake front, north of Changde",
+     "ll": [
+      111.8,
+      29.7
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d13"
+     ],
+     "ev": "changde",
+     "note": "Its lines were broken by the Japanese 13th Division on 14 November (along with the 29th Army Group).",
+     "src": [
+      "en:Battle of Changde"
+     ]
+    }
+   ],
+   "note": "Army group of the 6th War Area (87th and 94th Armies).",
+   "src": [
+    "en:Battle of West Hubei",
+    "en:Battle of Changde"
+   ]
+  },
+  {
+   "id": "c-ag26",
+   "name": "26th Army Group",
+   "zh": "第二十六集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-05-05",
+     "to": "1943-06-11",
+     "place": "West Hubei, 6th War Area",
+     "ll": [
+      111,
+      30.4
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [
+      "a11"
+     ],
+     "ev": "whubei",
+     "note": "75th and 66th Armies, listed with 5 divisions; en says the Japanese attacked the 26th Army Group first. Hsu and Chang: the 26th Army Group (Zhou Ai; 75th and 66th Armies) is placed in the Sanyoudong-Chuantouwan sector with the 75th, 77th and 59th Armies [[bk:hsu-chang:392]][[bk:hsu-chang:393]].",
+     "src": [
+      "en:Battle of West Hubei",
+      "bk:hsu-chang:392",
+      "bk:hsu-chang:393"
+     ]
+    }
+   ],
+   "note": "Army group of the 6th War Area.",
+   "src": [
+    "en:Battle of West Hubei"
+   ]
+  },
+  {
+   "id": "c-ag29",
+   "name": "29th Army Group",
+   "zh": "第二十九集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-05-05",
+     "to": "1943-06-11",
+     "place": "West Hubei, 6th War Area",
+     "ll": [
+      111,
+      30.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "whubei",
+     "note": "44th, 67th and 73rd Armies (9 divisions) in the 6th War Area order of battle. Hsu and Chang: the Japanese began on 5 May; Nanxian and Anxiang fell on 8 May, Yuyangguan on 22 May and Changyang on 24 May; the 118th Division retook Yuyangguan on 29 May; the battle ended about 17 June. Its 44th and 73rd Armies held the Anxiang-Gong'an line [[bk:hsu-chang:392]][[bk:hsu-chang:393]][[bk:hsu-chang:394]].",
+     "src": [
+      "en:Battle of West Hubei",
+      "bk:hsu-chang:392",
+      "bk:hsu-chang:393",
+      "bk:hsu-chang:394"
+     ]
+    },
+    {
+     "from": "1943-11-14",
+     "to": "1943-12-13",
+     "place": "Taoyuan - Shimen - Changde",
+     "ll": [
+      111.5,
+      29.3
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [
+      "d13"
+     ],
+     "ev": "changde",
+     "note": "Broken by the Japanese 13th Division on 14 November; the 73rd Army's 5th Division fought on the Taoyuan-Shimen line. The atlas Changde map labels the 29th Army Group in a defensive line from Nanxian to Gong'an and the 10th Army Group on the Songzi-Gong'an line, with Japanese 3rd, 13th, 34th, 39th, 58th, 68th and 116th Divisions and the 40th Division advancing (1 Nov 1943-5 Jan 1944) [[bk:zh-atlas:199]].",
+     "src": [
+      "en:Battle of Changde",
+      "bk:zh-atlas:199"
+     ]
+    },
+    {
+     "from": "1944-06-01",
+     "to": "1944-06-23",
+     "place": "Ningxiang and Xiangxiang, Hunan",
+     "ll": [
+      112.35,
+      27.95
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "The atlas Changsha-Hengyang map labels the 29th Army Group at Ningxiang with Japanese thrusts to Xiangxiang (6.23) The atlas dates the Changsha-Hengyang battle 27 May-8 Aug 1944 and prints no unit-level dates, so each window is bounded by the Japanese dates printed beside it [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    }
+   ],
+   "note": "Army group of the 6th War Area.",
+   "src": [
+    "en:Battle of West Hubei",
+    "en:Battle of Changde"
+   ]
+  },
+  {
+   "id": "c-ag33",
+   "name": "33rd Army Group",
+   "zh": "第三十三集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-05-05",
+     "to": "1943-06-11",
+     "place": "West Hubei, 6th War Area",
+     "ll": [
+      111,
+      30.4
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "whubei",
+     "note": "59th, 77th, 79th and 30th Armies (12 divisions) in the 6th War Area order of battle. Hsu and Chang: the 59th, 77th and 75th Armies stood at Sanyoudong-Chuantouwan; the 79th and 74th Armies took the line north of Shimen, the 74th coming from Taoyuan, and need not have been under the 33rd Army Group [[bk:hsu-chang:392]][[bk:hsu-chang:393]][[bk:hsu-chang:394]].",
+     "src": [
+      "en:Battle of West Hubei",
+      "bk:hsu-chang:392",
+      "bk:hsu-chang:393",
+      "bk:hsu-chang:394"
+     ]
+    },
+    {
+     "from": "1945-03-22",
+     "to": "1945-04-10",
+     "place": "Dongmuling to Yanzhimiao and Nanzhang, Hubei",
+     "ll": [
+      111.8,
+      31.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d39"
+     ],
+     "ev": "laohekou",
+     "note": "The Japanese 39th Division hit the 53rd Provisional Division of the 59th Army on the Dongmuling-Yanzhimiao line on 21 March; Nanzhang fell on 28 March, was retaken on 29 March by the 77th Army, fell again on 4 April and was abandoned on 10 April; Xiangyang and Fancheng fell on 29 and 30 March and were retaken by the 38th Division on 16 and 18 April [[bk:hsu-chang:453]][[bk:hsu-chang:454]][[bk:hsu-chang:455]].",
+     "src": [
+      "bk:hsu-chang:453",
+      "bk:hsu-chang:454",
+      "bk:hsu-chang:455"
+     ]
+    },
+    {
+     "from": "1945-04-11",
+     "to": "1945-05-31",
+     "place": "Yichang-Jingmen-Zhongxiang, Hubei (south of the Han)",
+     "ll": [
+      112.3,
+      31.0
+     ],
+     "q": "approx",
+     "r": 70,
+     "ev": "laohekou",
+     "note": "The atlas labels the 33rd Army Group (Provisional 53rd, 179th and 180th Divisions) between Jingmen and Yanchi south of the Han, against the Japanese 132nd Division and independent brigades The atlas dates the West Henan-North Hubei battle late Mar-late May 1945 and prints no unit-level dates [[bk:zh-atlas:252]]. The first phase is the earlier row.",
+     "src": [
+      "bk:zh-atlas:252"
+     ]
+    }
+   ],
+   "note": "Army group of the 6th War Area.",
+   "src": [
+    "en:Battle of West Hubei",
+    "bk:zh-atlas:252"
+   ]
+  },
+  {
+   "id": "c-d29n",
+   "name": "New 29th Division",
+   "zh": "新編第二十九師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-04-26",
+     "to": "1944-05-01",
+     "place": "Xuchang, Henan",
+     "ll": [
+      113.8,
+      34
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d37",
+      "a12"
+     ],
+     "ev": "ichigo1",
+     "note": "Ordered to hold Xuchang to the death; the Japanese 37th Division took the city on 1 May and division commander Lu Gongliang was killed. Date check: van de Ven says Xuchang was taken \"a week\" after the offensive began on 17 April [[bk:vandeven-war:184]], earlier than ja's 1 May.",
+     "src": [
+      "ja:大陸打通作戦",
+      "en:Operation Ichi-Go",
+      "bk:vandeven-war:184"
+     ]
+    }
+   ],
+   "note": "Division of the 1st War Area destroyed at Xuchang.",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go"
+   ]
+  },
+  {
+   "id": "c-a85",
+   "name": "85th Army",
+   "zh": "第八十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-04-19",
+     "to": "1944-04-19",
+     "place": "Mangshantou (Bawangcheng), Zhengzhou area, Henan",
+     "ll": [
+      113.4,
+      34.8
+     ],
+     "q": "disputed",
+     "r": 1,
+     "vs": [
+      "a12"
+     ],
+     "ev": "ichigo1",
+     "note": "Attacked on 20 April by the main force of the Japanese 12th Army when Operation Ichi-Go opened in Henan. Hsu and Chang say the Japanese 110th and 62nd Divisions and 9th Separate Brigade attacked the 85th Army at Mangshantou on the morning of 19 April; the date 20 April comes from the Peattie chronology [[bk:hsu-chang:419]].",
+     "src": [
+      "ja:大陸打通作戦",
+      "bk:hsu-chang:419"
+     ]
+    }
+   ],
+   "note": "Army defending the Beijing-Hankou line in Henan.",
+   "src": [
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "id": "c-ag36",
+   "name": "36th Army Group",
+   "zh": "第三十六集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-05-19",
+     "to": "1944-05-25",
+     "place": "Mianchi and Lushi (moving west), Henan",
+     "ll": [
+      112.4,
+      34.7
+     ],
+     "q": "disputed",
+     "r": 40,
+     "vs": [
+      "d63",
+      "a12"
+     ],
+     "ev": "ichigo1",
+     "note": "Retreated during the fighting for Luoyang; its commander Li Jiayu was killed. Van de Ven: the Japanese completed the encirclement of Luoyang on 14 May, Tang Enbo refused a surrender approach, the assault went in on 23 May and resistance ended on 25 May; Tang Enbo's headquarters were in Luoyang [[bk:vandeven-war:184]]. The chronology also gives 25 May [[bk:peattie-battle:22]]. Hsu and Chang instead say the 36th Army Group was near Mianchi and moved west to Lushi, while Luoyang was held by the 15th Army with the 94th Division, which broke out; the army group's death of Li Jiayu at Luoyang is not mentioned [[bk:hsu-chang:420]]. Both readings are kept.",
+     "src": [
+      "ja:大陸打通作戦",
+      "en:Operation Ichi-Go",
+      "bk:vandeven-war:184",
+      "bk:peattie-battle:22",
+      "bk:hsu-chang:420"
+     ]
+    }
+   ],
+   "note": "Army group (First War Area) around Luoyang.",
+   "src": [
+    "ja:大陸打通作戦",
+    "en:Operation Ichi-Go"
+   ]
+  },
+  {
+   "id": "c-d125",
+   "name": "125th Division",
+   "zh": "第一二五師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-03-22",
+     "to": "1945-04-08",
+     "place": "Laohekou town, Hubei",
+     "ll": [
+      111.7,
+      32.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d110",
+      "d115",
+      "d39"
+     ],
+     "ev": "laohekou",
+     "note": "Held the town against repeated assaults after the airbase fell on 27 March; the Japanese 4th Cavalry Brigade, 110th and 115th Divisions (39th Division from the south) took it on 8 April. Tohmatsu dates the whole Laohekou operation of the Japanese 12th Army to early March to early April 1945 [[bk:peattie-battle:438]]. Contradictory number: the atlas map labels a 124th Division at Gucheng-Laohekou (2nd Army Group area), where the row (en) has the 125th Division defending Laohekou [[bk:zh-atlas:252]]; the number may be a misprint in either source. Not resolved. Hsu and Chang: Laohekou fell on 8 April and the 125th Division broke out towards Caotian [[bk:hsu-chang:455]][[bk:hsu-chang:456]].",
+     "src": [
+      "en:Battle of West Henan–North Hubei",
+      "bk:peattie-battle:438",
+      "bk:zh-atlas:252",
+      "bk:hsu-chang:455",
+      "bk:hsu-chang:456"
+     ]
+    }
+   ],
+   "note": "Division defending Laohekou.",
+   "src": [
+    "en:Battle of West Henan–North Hubei"
+   ]
+  },
+  {
+   "id": "c-ag31",
+   "name": "31st Army Group",
+   "zh": "第三十一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-04-05",
+     "to": "1945-05-10",
+     "place": "North of Xixia, western Henan",
+     "ll": [
+      111.5,
+      33.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d110"
+     ],
+     "ev": "laohekou",
+     "note": "68th, 85th and 89th Armies attacked the Japanese 110th Division on 5 April about 110 km north of Xixia; the Japanese counter-attack of 29 April-10 May ended without success. The atlas map labels the 31st Army Group with the 85th, 68th, New 8th and 15th Armies at Xixia-Chongyangdian, north of Xixia [[bk:zh-atlas:252]]; the 89th Army named in the row does not appear on that map. Hsu and Chang: the 85th Army (with part of the 78th) fought at Xijiakou and Guimenguan and recovered Guimenguan on 7 April [[bk:hsu-chang:456]][[bk:hsu-chang:457]].",
+     "src": [
+      "en:Battle of West Henan–North Hubei",
+      "bk:zh-atlas:252",
+      "bk:hsu-chang:456",
+      "bk:hsu-chang:457"
+     ]
+    }
+   ],
+   "note": "Army group in the West Henan fight; do not confuse with the 1944 31st Army Group of Tang Enbo.",
+   "src": [
+    "en:Battle of West Henan–North Hubei"
+   ]
+  },
+  {
+   "id": "c-a31",
+   "name": "31st Army",
+   "zh": "第三十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-11-01",
+     "to": "1944-11-10",
+     "place": "Guilin, Guangxi",
+     "ll": [
+      110.3,
+      25.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Defended Guilin with the 131st Division (Kan Weiyong) and was wiped out; its last report was 8 November; the city fell on 10 or 11 November. Peattie says Guilin and Liuzhou fell on 10 November [[bk:peattie-battle:412]] (the chronology says 11 November, [[bk:peattie-battle:24]]). Van de Ven, however, says Guilin and Liuzhou were abandoned after scorched-earth measures rather than held to the death [[bk:vandeven-war:189]], which does not match en's account of the 131st Division being wiped out. Hsu and Chang: the 31st and 46th Armies were in Guilin in early September building works; the city was held by the 131st Division (Kan Weiyong) and the 170th Division of the 46th Army; its southern end fell on 5 November and Guilin on 11 November, when Kan Weiyong was killed [[bk:hsu-chang:429]][[bk:hsu-chang:430]][[bk:hsu-chang:431]].",
+     "src": [
+      "en:Battle of Guilin–Liuzhou",
+      "ja:大陸打通作戦",
+      "bk:peattie-battle:412",
+      "bk:peattie-battle:24",
+      "bk:vandeven-war:189",
+      "bk:hsu-chang:429",
+      "bk:hsu-chang:430",
+      "bk:hsu-chang:431"
+     ]
+    }
+   ],
+   "note": "Guangxi army that defended Guilin.",
+   "src": [
+    "en:Battle of Guilin–Liuzhou",
+    "ja:大陸打通作戦"
+   ]
+  },
+  {
+   "id": "c-jf",
+   "name": "Yangtze River Defence Army",
+   "zh": "江防軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-05-05",
+     "to": "1943-06-11",
+     "place": "Shipai fortress, Yichang-Shipai, Hubei",
+     "ll": [
+      110.95,
+      30.75
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a11"
+     ],
+     "ev": "whubei",
+     "note": "The atlas Western Hubei map labels the River Defence Army at Shipai in the Yangtze gorge, facing the Japanese thrust from Yichang and Yidu; atlas text says the Japanese attacked the Shipai fortress from 22 May [[bk:zh-atlas:194]]. The atlas dates the Western Hubei battle early May-early June 1943 and prints no unit-level dates, so the window is the whole battle as dated here [[bk:zh-atlas:197]]. Hsu and Chang: the River Defence Force (Wu Qiwei; 18th, 86th and 32nd Armies and the Pa-Yi fortress) held the Yidu-Shipai sector [[bk:hsu-chang:392]][[bk:hsu-chang:393]].",
+     "src": [
+      "bk:zh-atlas:197",
+      "bk:hsu-chang:392",
+      "bk:hsu-chang:393"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:197"
+   ]
+  },
+  {
+   "id": "c-a86",
+   "name": "86th Army",
+   "zh": "第八十六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-05-05",
+     "to": "1943-06-11",
+     "place": "Changyang, Hubei",
+     "ll": [
+      111.2,
+      30.5
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a11"
+     ],
+     "ev": "whubei",
+     "note": "The atlas Western Hubei map labels the 86th Army in a defensive line at Changyang west of Yidu. The atlas dates the Western Hubei battle early May-early June 1943 and prints no unit-level dates, so the window is the whole battle as dated here [[bk:zh-atlas:197]]. Hsu and Chang put the 86th Army in the River Defence Force of Wu Qiwei [[bk:hsu-chang:392]]. Listed in the 6th War Area order of battle (6th War Area).",
+     "src": [
+      "bk:zh-atlas:197",
+      "bk:hsu-chang:392",
+      "en:Battle of West Hubei"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:197"
+   ]
+  },
+  {
+   "id": "c-a87",
+   "name": "87th Army",
+   "zh": "第八十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag10",
+   "rows": [
+    {
+     "from": "1943-05-05",
+     "to": "1943-06-11",
+     "place": "Yuyangguan and Gong'an, Hubei-Hunan border",
+     "ll": [
+      111.8,
+      30.25
+     ],
+     "q": "approx",
+     "r": 70,
+     "vs": [
+      "a11"
+     ],
+     "ev": "whubei",
+     "note": "The atlas Western Hubei map labels the 87th Army at Yuyangguan (taken 22 May per atlas text) and again at Gong'an; it is in the 10th Army Group of the 6th War Area. The atlas dates the Western Hubei battle early May-early June 1943 and prints no unit-level dates, so the window is the whole battle as dated here [[bk:zh-atlas:197]]. Hsu and Chang: the 87th Army is in the 10th Army Group; Yuyangguan fell on 22 May [[bk:hsu-chang:392]][[bk:hsu-chang:393]]. Listed in the 6th War Area order of battle (10th Army Group).",
+     "src": [
+      "bk:zh-atlas:197",
+      "bk:hsu-chang:392",
+      "bk:hsu-chang:393",
+      "en:Battle of West Hubei"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:197"
+   ]
+  },
+  {
+   "id": "c-a73",
+   "name": "73rd Army",
+   "zh": "第七十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-05-05",
+     "to": "1943-06-11",
+     "place": "Anxiang and Nanxian, Dongting Lake, Hunan",
+     "ll": [
+      112.2,
+      29.35
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a11"
+     ],
+     "ev": "whubei",
+     "note": "The atlas Western Hubei map labels the 73rd Army in defensive lines at Anxiang-Nanxian, taken by the Japanese in May. The atlas dates the Western Hubei battle early May-early June 1943 and prints no unit-level dates, so the window is the whole battle as dated here [[bk:zh-atlas:197]]. Listed in the 6th War Area order of battle (29th Army Group).",
+     "src": [
+      "bk:zh-atlas:197",
+      "en:Battle of West Hubei"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:197",
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-ly",
+   "name": "Li Yutang group (Taoyuan-Changde)",
+   "zh": "李玉堂兵團",
+   "side": "nra",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-11-20",
+     "to": "1943-12-09",
+     "place": "Taoyuan and Changde, Hunan",
+     "ll": [
+      111.5,
+      28.95
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a11"
+     ],
+     "ev": "changde",
+     "note": "The atlas Changde map labels 'Li Yutang group' (李玉堂兵团) at Taoyuan with arrows into Changde in the counter-attack phase; atlas text has the city retaken on 9 Dec [[bk:zh-atlas:199]][[bk:zh-atlas:195]]; start date is a bound. Hsu and Chang name Li Yutang's Army as the 99th and 10th Armies; Wang Yaowu's as the 74th and 100th Armies (the 100th Army took Taoyuan on 27 November); and Ou Chen's as the 4th, 58th and 72nd Armies [[bk:hsu-chang:412]][[bk:hsu-chang:413]][[bk:hsu-chang:415]].",
+     "src": [
+      "bk:zh-atlas:199",
+      "bk:zh-atlas:195",
+      "bk:hsu-chang:412",
+      "bk:hsu-chang:413",
+      "bk:hsu-chang:415"
+     ]
+    }
+   ],
+   "note": "Group (兵團) labelled on the atlas Changde map; its army numbers are not printed, and the book does not say which army it is.",
+   "src": [
+    "bk:zh-atlas:199"
+   ]
+  },
+  {
+   "id": "c-wyw",
+   "name": "Wang Yaowu group (Cili)",
+   "zh": "王耀武兵團",
+   "side": "nra",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-11-20",
+     "to": "1943-12-09",
+     "place": "Cili, north-west Hunan",
+     "ll": [
+      111.1,
+      29.4
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a11"
+     ],
+     "ev": "changde",
+     "note": "The atlas Changde map labels 'Wang Yaowu group' (王耀武兵团) at Cili with an arrow south into Changde; the group's composition is not printed [[bk:zh-atlas:199]]; start date is a bound. Hsu and Chang: Wang Yaowu's Army was the 74th and 100th Armies; the 100th took Taoyuan on 27 November [[bk:hsu-chang:413]][[bk:hsu-chang:415]].",
+     "src": [
+      "bk:zh-atlas:199",
+      "bk:hsu-chang:413",
+      "bk:hsu-chang:415"
+     ]
+    }
+   ],
+   "note": "Group (兵團) labelled on the atlas Changde map west of Changde; the 74th Army was Wang Yaowu's army.",
+   "src": [
+    "bk:zh-atlas:199"
+   ]
+  },
+  {
+   "id": "c-a20h",
+   "name": "20th Army",
+   "zh": "第二十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-05-27",
+     "to": "1944-06-18",
+     "place": "North of Changsha, Xinqiang-Miluo",
+     "ll": [
+      113.4,
+      28.95
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "The atlas Changsha-Hengyang map labels the 20th Army in an assembly area north-east of Changsha. The atlas dates the Changsha-Hengyang battle 27 May-8 Aug 1944 and prints no unit-level dates, so each window is bounded by the Japanese dates printed beside it [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-a37",
+   "name": "37th Army",
+   "zh": "第三十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-a99",
+   "name": "99th Army",
+   "zh": "第九十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-a72",
+   "name": "72nd Army",
+   "zh": "第七十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-05-29",
+     "to": "1944-06-01",
+     "place": "Zhajin and Changshoujie, Hunan-Jiangxi border",
+     "ll": [
+      114.0,
+      28.8
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "The atlas map labels the 72nd Army at Zhajin (Japanese at Tongcheng 29 May, Changshoujie 1 June). The atlas dates the Changsha-Hengyang battle 27 May-8 Aug 1944 and prints no unit-level dates, so each window is bounded by the Japanese dates printed beside it [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-a58",
+   "name": "58th Army",
+   "zh": "第五十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-06-01",
+     "to": "1944-06-11",
+     "place": "Liuyang and Gugang, eastern Hunan",
+     "ll": [
+      113.7,
+      28.2
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "The atlas map labels the 58th Army at Liuyang (Japanese 6.9-6.11) and again near Pingxiang (Japanese 29 July). The atlas dates the Changsha-Hengyang battle 27 May-8 Aug 1944 and prints no unit-level dates, so each window is bounded by the Japanese dates printed beside it [[bk:zh-atlas:239]]. 58th Army blocking position at Liuyang (Japanese entry 11 Jun). Window and position read from the Changsha-Hengyang campaign map, whose Chinese symbols are undated [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-a44",
+   "name": "44th Army",
+   "zh": "第四十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-06-09",
+     "to": "1944-06-14",
+     "place": "Liuyang and Shiwan, eastern Hunan",
+     "ll": [
+      113.65,
+      28.0
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "The atlas map labels the 44th Army at Shiwan south-east of Liuyang (Japanese at Shiwan 11 June). The atlas dates the Changsha-Hengyang battle 27 May-8 Aug 1944 and prints no unit-level dates, so each window is bounded by the Japanese dates printed beside it [[bk:zh-atlas:239]]. 44th Army blocking symbol south of the Liuyang river near Shiwan. Window and position read from the Changsha-Hengyang campaign map, whose Chinese symbols are undated [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-ag24",
+   "name": "24th Army Group",
+   "zh": "第二十四集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-06-01",
+     "to": "1944-06-19",
+     "place": "Ningxiang, west of Changsha",
+     "ll": [
+      112.55,
+      28.25
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo2",
+     "note": "The atlas map labels the 24th Army Group at Ningxiang west of Changsha (Japanese 6.19). The atlas dates the Changsha-Hengyang battle 27 May-8 Aug 1944 and prints no unit-level dates, so each window is bounded by the Japanese dates printed beside it [[bk:zh-atlas:239]].",
+     "src": [
+      "bk:zh-atlas:239"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:239"
+   ]
+  },
+  {
+   "id": "c-a29g",
+   "name": "29th Army (1944, Guizhou)",
+   "zh": "第二十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-12-01",
+     "to": "1944-12-02",
+     "place": "Dushan and Danzhai, southern Guizhou",
+     "ll": [
+      107.55,
+      25.82
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "The atlas Guilin-Liuzhou map labels the 29th and 98th Armies where the Japanese reach Dushan and Danzhai on 2 Dec 1944 (end of the advance into Guizhou). Atlas dates the Guilin-Liuzhou battle early Sept-14 Dec 1944; Japanese capture dates are printed beside the places, no Chinese unit dates [[bk:zh-atlas:241]].",
+     "src": [
+      "bk:zh-atlas:241"
+     ]
+    }
+   ],
+   "note": "Chinese army labelled with the 98th Army at Dushan on the atlas Guilin-Liuzhou map; distinct from Song Zheyuan's 29th Army and the 29th Army at Hukou (c-a29w).",
+   "src": [
+    "bk:zh-atlas:241"
+   ]
+  },
+  {
+   "id": "c-a98",
+   "name": "98th Army",
+   "zh": "第九十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-12-01",
+     "to": "1944-12-02",
+     "place": "Dushan and Danzhai, southern Guizhou",
+     "ll": [
+      107.55,
+      25.82
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "The atlas Guilin-Liuzhou map labels the 29th and 98th Armies where the Japanese reach Dushan and Danzhai on 2 Dec 1944. Atlas dates the Guilin-Liuzhou battle early Sept-14 Dec 1944; Japanese capture dates are printed beside the places, no Chinese unit dates [[bk:zh-atlas:241]].",
+     "src": [
+      "bk:zh-atlas:241"
+     ]
+    }
+   ],
+   "note": "See nra-3942 for its 1941 Zhongtiao and Taiyue rows.",
+   "src": [
+    "bk:zh-atlas:241"
+   ]
+  },
+  {
+   "id": "c-ag4",
+   "name": "4th Army Group",
+   "zh": "第四集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-03-22",
+     "to": "1945-05-31",
+     "place": "Lingbao to Lushi, west Henan",
+     "ll": [
+      111.1,
+      34.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "ev": "laohekou",
+     "note": "The atlas labels the 4th Army Group (40th, 38th and 96th Armies) at Lingbao-Guandaokou-Lushi in the Qinling foothills against the Japanese 114th, 69th and 110th Division detachments. The atlas dates the West Henan-North Hubei battle late Mar-late May 1945 and prints no unit-level dates [[bk:zh-atlas:252]]. Hsu and Chang: the 38th Army and part of the 96th Army fought at Changshuizhen (Luoning) from 23 March to 9 April; the 4th Army Group and the 40th Army turned back the Japanese 69th and 114th Divisions at Guandaokou and Lingbao on 16 to 25 May [[bk:hsu-chang:456]][[bk:hsu-chang:457]].",
+     "src": [
+      "bk:zh-atlas:252",
+      "bk:hsu-chang:456",
+      "bk:hsu-chang:457"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:252"
+   ]
+  },
+  {
+   "id": "c-ag2",
+   "name": "2nd Army Group",
+   "zh": "第二集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-03-22",
+     "to": "1945-05-31",
+     "place": "Junxian and Guanghua, north-west Hubei",
+     "ll": [
+      111.5,
+      32.5
+     ],
+     "q": "approx",
+     "r": 70,
+     "ev": "laohekou",
+     "note": "The atlas labels the 2nd Army Group west of the Han around Junxian, with the 47th, 55th, 41st and 45th Armies and the 122nd and 124th Divisions printed between Junxian and Gucheng; they sit between the 2nd and 22nd Army Group labels, so their army-group assignment is not certain. The atlas dates the West Henan-North Hubei battle late Mar-late May 1945 and prints no unit-level dates [[bk:zh-atlas:252]]. Hsu and Chang: with the 22nd Army Group it attacked Laohekou and Dengxian in April; Laohekou fell on 8 April [[bk:hsu-chang:455]][[bk:hsu-chang:456]].",
+     "src": [
+      "bk:zh-atlas:252",
+      "bk:hsu-chang:455",
+      "bk:hsu-chang:456"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:252"
+   ]
+  },
+  {
+   "id": "c-ag22",
+   "name": "22nd Army Group",
+   "zh": "第二十二集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-03-22",
+     "to": "1945-05-31",
+     "place": "Taihongshan and Nanzhang, Hubei",
+     "ll": [
+      111.4,
+      31.7
+     ],
+     "q": "approx",
+     "r": 70,
+     "ev": "laohekou",
+     "note": "The atlas labels the 22nd Army Group in the hills at Taihongshan and Nanzhang west of Xiangyang. The atlas dates the West Henan-North Hubei battle late Mar-late May 1945 and prints no unit-level dates [[bk:zh-atlas:252]]. Hsu and Chang: with the 2nd Army Group it attacked Laohekou and Dengxian in April [[bk:hsu-chang:455]][[bk:hsu-chang:456]].",
+     "src": [
+      "bk:zh-atlas:252",
+      "bk:hsu-chang:455",
+      "bk:hsu-chang:456"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:252"
+   ]
+  },
+  {
+   "id": "c-a92",
+   "name": "92nd Army",
+   "zh": "第九十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-04-06",
+     "to": "1945-06-07",
+     "place": "Qianyang and Zhijiang, west Hunan",
+     "ll": [
+      109.9,
+      27.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "zhijiang",
+     "note": "The atlas West Hunan map labels the 92nd Army north-west of Zhijiang on the Yuan River approach (early April-early June 1945); no unit dates printed [[bk:zh-atlas:253]]. Hsu and Chang: the 92nd Army is listed with the western Hunan armies on the Yuan River approach [[bk:hsu-chang:458]]. 21st Division engaged; 142nd Division uncommitted.",
+     "src": [
+      "bk:zh-atlas:253",
+      "bk:hsu-chang:458",
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:253"
+   ]
+  },
+  {
+   "id": "c-ag27",
+   "name": "27th Army Group",
+   "zh": "第二十七集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-04-06",
+     "to": "1945-06-07",
+     "place": "Longsheng, Hunan-Guangxi border",
+     "ll": [
+      110.0,
+      25.8
+     ],
+     "q": "approx",
+     "r": 70,
+     "ev": "zhijiang",
+     "note": "The atlas West Hunan map labels the 27th Army Group (the Sichuan force of Yang Sen) on the Guangxi side near Longsheng, and the 3rd Front Army (Tang Enbo) along the Hunan-Guizhou border to its north-west, early April-early June 1945 [[bk:zh-atlas:253]]; zh:國民革命軍 has the 27th Army Group retreating to Pingle in eastern Guangxi after Changheng (1944) with under 30,000 men. Hsu and Chang: the 27th Army Group (Yang Sen; 20th, 26th and 37th Armies) held Longsheng and Chengbu in west Hunan [[bk:hsu-chang:460]][[bk:hsu-chang:461]]. Part of the 3rd Front Army under Tang Enbo; in the order of battle here under Li Yutang with the 26th, 94th and New 6th Armies; no sector given.",
+     "src": [
+      "bk:zh-atlas:253",
+      "zh:國民革命軍",
+      "bk:hsu-chang:460",
+      "bk:hsu-chang:461",
+      "en:Battle of West Hunan"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:zh-atlas:253"
+   ]
+  },
+  {
+   "id": "c-a46",
+   "name": "46th Army",
+   "zh": "第四十六軍",
+   "side": "nationalist",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-09-01",
+     "to": "1944-09-30",
+     "place": "Guilin, Guangxi",
+     "ll": [
+      110.28,
+      25.27
+     ],
+     "q": "approx",
+     "r": 30,
+     "ev": "ichigo3",
+     "note": "In the 4th War Area the army was building works at Guilin with the 31st Army [[bk:hsu-chang:429]].",
+     "src": [
+      "bk:hsu-chang:429"
+     ]
+    },
+    {
+     "from": "1944-10-01",
+     "to": "1944-10-31",
+     "place": "Pingle, Lipu and Yangshuo, Guangxi",
+     "ll": [
+      110.4,
+      24.8
+     ],
+     "q": "approx",
+     "r": 30,
+     "ev": "ichigo3",
+     "note": "Massed at Pingle, Lipu and Yangshuo in early October with the 175th and 188th Divisions [[bk:hsu-chang:430]].",
+     "src": [
+      "bk:hsu-chang:430"
+     ]
+    },
+    {
+     "from": "1945-04-20",
+     "to": "1945-04-27",
+     "place": "Du'an, Guangxi",
+     "ll": [
+      108.1,
+      23.93
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "ichigo3",
+     "note": "The 175th Division took Du'an on 27 April 1945 [[bk:hsu-chang:463]][[bk:hsu-chang:464]].",
+     "src": [
+      "bk:hsu-chang:463",
+      "bk:hsu-chang:464"
+     ]
+    }
+   ],
+   "note": "Guangxi army (Yunnan-Guangxi origins), 175th and 188th Divisions in 1944 (170th Division also at Guilin).",
+   "src": [
+    "bk:hsu-chang:429",
+    "bk:hsu-chang:431"
+   ]
+  },
+  {
+   "id": "c-a64",
+   "name": "64th Army",
+   "zh": "第六十四軍",
+   "side": "nationalist",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-05-20",
+     "to": "1945-05-27",
+     "place": "Nanning, Guangxi",
+     "ll": [
+      108.37,
+      22.82
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "ichigo3",
+     "note": "The 64th Army retook Nanning on 27 May 1945; the 156th Division took Longzhou on 6 June [[bk:hsu-chang:464]].",
+     "src": [
+      "bk:hsu-chang:464"
+     ]
+    }
+   ],
+   "note": "Guangdong army under the 35th Army Group in 1940; retook Nanning in May 1945.",
+   "src": [
+    "bk:hsu-chang:318",
+    "bk:hsu-chang:464"
+   ]
+  }
+ ],
+ "open": [
+  "Hengyang: en:Battle of Hengyang says the 10th Army failed to rescue Changde because a deputy commander delayed orders, while en:Battle of Changde says the 10th Corps was first to strike and retook Deshan; not reconciled. Books do not mention the 10th Army at Changde; Wang Qisheng and van de Ven only cover Hengyang [[bk:peattie-battle:411]] [[bk:vandeven-war:186]]. Still unresolved.",
+  "Start of the 11th Army Group crossing of the Salween: 1 June (zh; Zang [[bk:peattie-battle:389]]: units crossed 11 May and the army group \"went into action\" on 1 June) vs 2 June attack on Lameng (ja 拉孟) vs 10 June mass crossing (ja 断作戦; Asano [[bk:peattie-battle:371]]). Two books disagree; row kept as disputed.",
+  "Yupang: end date 24 December (en list) vs 29 December 1943 (zh). Peattie gives no Yupang date either; its chronology only says the force re-entered the Hukawng Valley on 10 January 1944 [[bk:peattie-battle:21]].",
+  "Division and army positions in West Hubei (1943) are only given as order of battle; no unit-level places apart from the 13th Division blocked by the 121st and 5th Divisions near Changyang and Shipai.",
+  "ja 大陸打通作戦 names a Chinese \"12th Army (Tang Enbo)\" and \"29th Army\" as destroyed relief forces at Xuchang; this may be the 12th Army Group or other formation and was not used. Books: Tang Enbo was vice commander of the First War Zone under Jiang Dingwen [[bk:peattie-battle:404]] and had his headquarters at Luoyang [[bk:vandeven-war:184]]; neither names a \"12th Army\" or \"29th Army\", so still not used.",
+  "ja 衡陽の戦い names the Chinese 27th and 30th Armies at Liling and Chaling; not used (place names unclear). Wang Qisheng names the 46th and 62nd Armies near Hengyang [[bk:peattie-battle:412]] but not the 27th or 30th; still not used.",
+  "The en:X Force page in the cache is the Marvel comic; X Force was documented only from zh and ja sources. The en Y-Force order of battle uses 1943 numbers, not exact dates.",
+  "No source gives positions of the Chinese units in Burma between the March 1944 Hukawng fights and 17 May 1944, so those windows are left blank.",
+  "Bhamo capture date: the Peattie chronology says the Chinese Expeditionary Force took Bhamo on 15 November 1944 [[bk:peattie-battle:24]], whereas en, zh and Asano (garrison broke out 15 to 20 December, [[bk:peattie-battle:383]]) point to 15 December; the rows use 15 December and treat the chronology entry as an error.",
+  "Composition of the 53rd and 54th Armies: Asano puts the 36th, 116th, 198th, new 39th and 130th Divisions in one \"53rd Army\" [[bk:peattie-battle:371]]; ja/zh spread them over the 53rd, 54th and 6th Armies. Not reconciled.",
+  "Zang says the \"Eighth Army Group\" took Songshan [[bk:peattie-battle:390]]; the rows keep the 8th Army from zh/ja. Mogaung: Asano says the Allies occupied it in late May [[bk:peattie-battle:368]], en gives late June and the chronology says the advance through the Mogaung Valley finished on 25 June [[bk:peattie-battle:23]]; the Mogaung row keeps June.",
+  "Peattie chronology and van de Ven both place the Henan fighting a few days earlier than the ja page for some towns (Zhengzhou 22 April, Xuchang \"a week\" after 17 April versus 1 May); the Xuchang row follows ja and notes the difference.",
+  "Atlas map labels used for 1944-45 Chinese rows are positions with no unit-level dates; Hayashi's account of Chinese forces on the Salween and in the Hukawng in the first months of 1944 [[bk:hayashi-kogun:95]] conflicts with the 11 May and late-Oct-1943/Feb-Mar-1944 dates; the Pacific War Companion's account of Yenangyaung [[bk:pacific-companion:103]] conflicts with the atlas and zh/en claim that the New 38th Division rescued the British.",
+  "Burma 1944-45: Hsu and Chang give Mogaung 25 June, Kamaing 16 June, Shwegu 7 November (New 22nd Division north of the Irrawaddy rather than at Bhamo), Bhamo 15 December, Namhkam 15 January, Mongyu 27 January [[bk:hsu-chang:400]][[bk:hsu-chang:404]][[bk:hsu-chang:406]].",
+  "Henan 1944: Hsu and Chang put the 36th Army Group at Mianchi and Lushi and the 15th Army with the 94th Division in Luoyang; the Li Jiayu death at Luoyang is not confirmed [[bk:hsu-chang:420]].",
+  "Hengyang: 48 days in Hsu and Chang against 47 in the earlier rows; Guilin fell 11 November [[bk:hsu-chang:425]][[bk:hsu-chang:431]]."
+ ]
+}

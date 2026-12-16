@@ -1,0 +1,91 @@
+{
+ "id": "d43",
+ "name": "43rd Division",
+ "ja": "第43師団",
+ "callsign": "誉 Homare (Honour)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Nagoya",
+ "raised": "1943-06-10",
+ "ended": "1944-07",
+ "fate": "destroyed",
+ "fateNote": "Destroyed on Saipan, July 1944",
+ "tag": "Wiped out on Saipan seven weeks after arriving",
+ "stays": [
+  {
+   "from": "1943-06-10",
+   "th": "JPN",
+   "army": "district",
+   "place": "Nagoya",
+   "note": "Raised from the depot of the 3rd Division and the 63rd Independent Infantry Group."
+  },
+  {
+   "from": "1944-05-19",
+   "th": "CPA",
+   "army": "a31",
+   "place": "Saipan",
+   "note": "Sailed from Tateyama on 14 May. A second convoy with the 118th Infantry was torpedoed in early June. Dunnigan has the division sent to Saipan in early 1944 and destroyed there in the American invasion of June [[bk:dunnigan-encyc:330]]."
+  }
+ ],
+ "regiments": [
+  "118th Infantry (Shizuoka)",
+  "135th Infantry (Nagoya)",
+  "136th Infantry (Gifu)"
+ ],
+ "regimentNote": "A battalion of the 135th was caught on Tinian by the invasion and destroyed there.",
+ "commanders": [
+  {
+   "name": "Prince Kaya Tsunenori",
+   "ja": "賀陽宮恒憲王",
+   "from": "1943-06-10"
+  },
+  {
+   "name": "Saito Yoshitsugu",
+   "ja": "斎藤義次",
+   "from": "1944-04-06"
+  }
+ ],
+ "strengthNote": "EN gives 13,039 men on 13 June 1944.",
+ "summary": "A home-defence division from Nagoya, the 43rd was converted to an island-garrison establishment in April 1944 and hurried to Saipan. The Americans landed less than a month later, and the division was destroyed in three weeks of fighting.",
+ "story": [
+  {
+   "date": "1944-04-07",
+   "title": "Mobilised for the Marianas",
+   "text": "The division was reorganised, with artillery and engineers divided among the infantry regiments, and Saito Yoshitsugu replaced Prince Kaya."
+  },
+  {
+   "date": "1944-06-04",
+   "title": "Second convoy torpedoed",
+   "text": "American submarines attacked the ships carrying the 118th Infantry. About two-thirds of the regiment was lost according to EN and JA [[en:43rd Division (Imperial Japanese Army)]]; Wood says it lost 1,400 men and all its equipment [[bk:wood-strategy:109]]. The rest landed on 9 June."
+  },
+  {
+   "date": "1944-06-15",
+   "title": "Americans land on Saipan",
+   "text": "The division was the main force of the garrison. A night counter-attack with tanks on 17 June failed."
+  },
+  {
+   "date": "1944-07-07",
+   "title": "Final charge",
+   "text": "Saito ordered a last attack and killed himself. At least 3,000 men, many already wounded, took part, and organised resistance ended."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:43rd Division (Imperial Japanese Army)",
+  "ja:第43師団 (日本軍)",
+  "en:Battle of Saipan",
+  "en:Battle of Tinian",
+  "bk:ness-1:54",
+  "bk:wood-strategy:109",
+  "bk:dunnigan-encyc:330"
+ ],
+ "uncertain": [
+  "Raising date: JA infobox 1 June 1943, text 10 June; order dated 14 May. EN 10 June.",
+  "The EN Saipan page says five of seven ships carrying the division were sunk; the division pages say the main body arrived safely and only the second convoy was hit.",
+  "Saito died on 6 July by the JA commander list; his final order was issued on 5 July (JA, EN division) or 6 July (EN battle page).",
+  "Ness's table dates the activation to 7 April 1944 [[bk:ness-1:54]]. That is the day JA gives for the order mobilising the division for the Marianas [[ja:第43師団 (日本軍)]], so it is a different event from the formation at Nagoya on 10 June 1943 used here.",
+  "The 118th Infantry's losses on convoy 3530 are about two-thirds of the regiment in EN, against 1,400 men in Wood [[bk:wood-strategy:109]]; both are given in the story.",
+  "Parent formation: this page has the 63rd Independent Infantry Group, Dunnigan names the 62nd [[bk:dunnigan-encyc:330]] (see the 42nd Division, where the reverse appears).",
+  "Dunnigan places the destruction in June 1944, whereas the stays here follow EN and JA to the final charge of 7 July and the end of organised resistance [[bk:dunnigan-encyc:330]]."
+ ]
+}

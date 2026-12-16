@@ -1,0 +1,149 @@
+{
+ "id": "a25",
+ "name": "25th Army",
+ "ja": "第25軍",
+ "callsign": "富 Tomi (Wealth)",
+ "level": "army",
+ "theatre": "MAL",
+ "hq": "Saigon → Singapore → Bukittinggi, Sumatra",
+ "periods": [
+  {
+   "from": "1941-07-05",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1941-07-05",
+   "army": "ihq"
+  },
+  {
+   "from": "1941-11-06",
+   "army": "southern"
+  },
+  {
+   "from": "1944-03-22",
+   "army": "aa7"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Iida Shojiro",
+   "ja": "飯田祥二郎",
+   "from": "1941-06-28"
+  },
+  {
+   "name": "Yamashita Tomoyuki",
+   "ja": "山下奉文",
+   "from": "1941-11-06"
+  },
+  {
+   "name": "Saito Yaheita",
+   "ja": "斎藤弥平太",
+   "from": "1942-07-01"
+  },
+  {
+   "name": "Tanabe Moritake",
+   "ja": "田辺盛武",
+   "from": "1943-04-08"
+  }
+ ],
+ "tag": "Took Malaya and Singapore in ten weeks",
+ "summary": "Formed for the occupation of southern Indochina in July 1941, then given three strong divisions under Yamashita for Malaya. It advanced the length of the peninsula and took Singapore on 15 February 1942. Its troops then murdered thousands of mainly Chinese civilians in the Sook Ching massacre. The divisions moved on, and the army became the occupation force of Sumatra.",
+ "story": [
+  {
+   "date": "1941-07-05",
+   "title": "Formed for Indochina",
+   "text": "The army is created under Imperial General Headquarters, shortly before Japanese troops enter southern Indochina."
+  },
+  {
+   "date": "1941-11-06",
+   "title": "Yamashita takes command",
+   "text": "The army joins the Southern Expeditionary Army Group with Malaya as its objective."
+  },
+  {
+   "date": "1941-12-08",
+   "title": "Landings",
+   "text": "Advance units sail from Hainan on 4 December and land at Songkhla (Singora) and Pattani in Thailand and at Kota Bharu in Malaya on the 8th; the main body begins arriving on the evening of the 9th, once naval aircraft have sunk Prince of Wales and Repulse on the 10th [[bk:morton-strategy:138; bk:hayashi-kogun:36]]."
+  },
+  {
+   "date": "1942-01-11",
+   "title": "Kuala Lumpur entered",
+   "text": "After breaking the line at Jitra and Slim River the army takes the capital unopposed."
+  },
+  {
+   "date": "1942-01-15",
+   "title": "Fighting in Johor",
+   "text": "Australian troops check the advance at Gemas, but the line is turned on the Muar River and by landings on the coast."
+  },
+  {
+   "date": "1942-02-08",
+   "title": "Attack on Singapore",
+   "text": "After a heavy bombardment the 5th and 18th Divisions cross the Johor Strait, with the Guards following."
+  },
+  {
+   "date": "1942-02-15",
+   "title": "Singapore surrenders",
+   "text": "About 80,000 troops become prisoners (Hayashi says about 100,000 British troops [[bk:hayashi-kogun:36]]). Yamashita had planned on 100 days and took the island in about two thirds of that time [[bk:pacific-companion:58]]. In the Sook Ching massacre that follows, Japanese troops kill thousands of civilians, mostly ethnic Chinese."
+  },
+  {
+   "date": "1944-03-22",
+   "title": "Under the 7th Area Army",
+   "text": "The new command in Singapore takes over Malaya and the Indies. The army is by now the garrison of Sumatra."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1941-12",
+   "title": "Invasion of Malaya",
+   "items": [
+    "Imperial Guards Division",
+    "5th Division",
+    "18th Division",
+    "56th Division (assigned, sent to Burma instead)",
+    "3rd Tank Brigade"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender, Sumatra",
+   "items": [
+    "2nd Guards Division",
+    "25th Independent Mixed Brigade",
+    "Palembang Defence Command",
+    "Pangkalan Brandan Defence Unit"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "Sumatra at the end of the war, per Hayashi",
+   "items": [
+    "Imperial Guard Division (as 2nd Guards Division)",
+    "under the 7th Area Army (Itagaki), alongside the 16th and 29th Armies"
+   ]
+  }
+ ],
+ "strengthNote": "Just over 30,000 men for the assault on Singapore, against some 85,000 defenders.",
+ "sources": [
+  "ja:第25軍 (日本軍)",
+  "en:Twenty-Fifth Army (Japan)",
+  "en:Malayan campaign",
+  "en:Fall of Singapore",
+  "ja:第56師団 (日本軍)",
+  "bk:hayashi-kogun:36",
+  "bk:hayashi-kogun:136",
+  "bk:morton-strategy:138",
+  "bk:pacific-companion:58",
+  "bk:hayashi-kogun:30",
+  "bk:hayashi-kogun:225"
+ ],
+ "uncertain": [
+  "The move to Sumatra is undated: Japanese implies 1943-44, English mid-1945.",
+  "English puts the army under the 7th Area Army from November 1941; that command dates from March 1944.",
+  "The link to the July 1941 move into southern Indochina, and Saigon as first headquarters, are general knowledge.",
+  "Death tolls for Sook Ching vary widely between sources.",
+  "Hayashi puts British captives at Singapore at about 100,000 against the 80,000 here [[bk:hayashi-kogun:36]].",
+  "Hayashi's November 1941 order of battle gives Yamashita's army as the Imperial Guard Division and the 5th and 18th Divisions, with the 21st Division attached directly to Southern Army [[bk:hayashi-kogun:30]]; the 56th Division and 3rd Tank Brigade in the first list here are not in his table.",
+  "Hayashi (summer 1945) shows the 25th Army under Tanabe with the Imperial Guard Division in the Sumatra area, within the 7th Area Army under Itagaki [[bk:hayashi-kogun:136]], confirming the surrender position."
+ ]
+}

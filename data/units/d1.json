@@ -1,0 +1,192 @@
+{
+  "id": "d1",
+  "name": "1st Division",
+  "ja": "第1師団",
+  "callsign": "玉 Tama (Jade)",
+  "kind": "division",
+  "cohort": "standing",
+  "home": "Tokyo",
+  "raised": "1888-05-14",
+  "ended": "1945-09-02",
+  "fate": "destroyed",
+  "fateNote": "Wrecked on Leyte; the remnant on Cebu ceased fighting in September 1945",
+  "tag": "Tokyo's own division, thrown away on Leyte",
+  "stays": [
+    {
+      "from": "1937-01",
+      "th": "MAN",
+      "army": "kwantung",
+      "place": "Bei'an",
+      "note": "Sent out in 1936 after the February 26 coup attempt. Clashed with Soviet troops at Kanchazu Island in June 1937. A July 1937 order-of-battle map (research/maps) places it at Bei'an in northern Manchuria (Heilongjiang)."
+    },
+    {
+      "from": "1938-07-15",
+      "th": "MAN",
+      "army": "a4",
+      "place": "Sunwu–Bei'an sector, northern Manchuria",
+      "note": "Northern border guard under the new 4th Army. Elements went to Nomonhan in 1939."
+    },
+    {
+      "from": "1944-08",
+      "th": "CCH",
+      "army": "ihq",
+      "place": "Shanghai area",
+      "note": "Held in China as a reserve on the way south. IGHQ put the division in 14th Area Army's order of battle in September 1944 [[bk:hayashi-kogun:121]]."
+    },
+    {
+      "from": "1944-10-25",
+      "th": "PHI",
+      "army": "aa14",
+      "place": "Manila, Luzon",
+      "note": "Reached Luzon in late October and was almost at once ordered to Leyte. The date is approximate [[bk:ness-1:58]]. Hayashi has it reaching Manila from Shanghai and being hurried on to Leyte about 27 October [[bk:hayashi-kogun:125]]."
+    },
+    {
+      "from": "1944-11-01",
+      "th": "PHI",
+      "army": "a35",
+      "place": "Ormoc → Limon, northern Leyte",
+      "note": "Landed at Ormoc and fought along Highway 2 and Breakneck Ridge. Hayashi: it landed at Ormoc on 1 November without two infantry battalions, began attacking towards the northern Ormoc sector on 14 November and made no progress, and was deadlocked by the end of the month [[bk:hayashi-kogun:125]]."
+    },
+    {
+      "from": "1944-12-21",
+      "th": "PHI",
+      "army": "a35",
+      "place": "Western Leyte",
+      "note": "Withdrew from Limon Pass to the west coast on 21 December; the division had reached the limit of its strength [[ja:レイテ島の戦い]]."
+    },
+    {
+      "from": "1945-01",
+      "th": "PHI",
+      "army": "a35",
+      "place": "Cebu",
+      "note": "About 800 survivors were ferried to Cebu and fought there to the end."
+    }
+  ],
+  "regiments": [
+    "1st Infantry (Tokyo)",
+    "49th Infantry (Kofu)",
+    "57th Infantry (Sakura)"
+  ],
+  "regimentNote": "3rd Infantry (Tokyo) went to the new 28th Division in August 1940, leaving three regiments.",
+  "commanders": [
+    {
+      "name": "Kawamura Kyosuke",
+      "ja": "河村恭輔",
+      "from": "1936-03"
+    },
+    {
+      "name": "Okabe Naosaburo",
+      "ja": "岡部直三郎",
+      "from": "1938-07"
+    },
+    {
+      "name": "Yokoyama Isamu",
+      "ja": "横山勇",
+      "from": "1939-09"
+    },
+    {
+      "name": "Nakazawa Mitsuo",
+      "ja": "中沢三夫",
+      "from": "1941-10"
+    },
+    {
+      "name": "Hattori Gyotaro",
+      "ja": "服部暁太郎",
+      "from": "1944-03"
+    },
+    {
+      "name": "Kataoka Tadasu",
+      "ja": "片岡董",
+      "from": "1944-08"
+    }
+  ],
+  "strengthNote": "Both language pages put the force landed on Leyte at over 10,000 (EN: 11,000) and the number taken off to Cebu in January 1945 at about 800.",
+  "summary": "Tokyo's garrison division was posted to the Manchurian frontier in 1936 after its young officers led the February 26 coup attempt. It stood guard there for eight years with only brief fighting against Soviet forces. Sent to the Philippines in 1944, it landed at Ormoc on 1 November and held the mountain road in northern Leyte for weeks. Fewer than a tenth of those landed were evacuated to Cebu.",
+  "story": [
+    {
+      "date": "1936-02-26",
+      "title": "Mutiny in Tokyo",
+      "text": "Officers of the division's regiments led the failed coup. Orders for Manchuria had been issued four days earlier, partly to move radical officers out of the capital. Hayashi puts the mutineers at about 1,400 men of a division that was due to rotate to Manchuria [[bk:hayashi-kogun:194]]."
+    },
+    {
+      "date": "1937-06",
+      "title": "Kanchazu Island",
+      "text": "Units on the Amur fought a short border clash with Soviet forces, which ended by 30 June."
+    },
+    {
+      "date": "1937-09-01",
+      "title": "101st Division raised",
+      "text": "The depot left behind in Tokyo formed the 101st Division for the war in China while the 1st stayed on the Soviet border."
+    },
+    {
+      "date": "1939",
+      "title": "Nomonhan",
+      "text": "Part of the division was drawn into the fighting on the Mongolian border."
+    },
+    {
+      "date": "1940-08",
+      "title": "Three regiments, based in Manchuria",
+      "text": "The 3rd Infantry left for the 28th Division. Manchuria became the permanent station, though recruits still came from the Tokyo area."
+    },
+    {
+      "date": "1944-02",
+      "title": "Battalions for Guam",
+      "text": "Elements joined the 11th Division's battalions in the 6th Expeditionary Unit, later the 10th Independent Mixed Regiment, which was destroyed on Guam."
+    },
+    {
+      "date": "1944-11-01",
+      "title": "Landing at Ormoc",
+      "text": "The division came ashore on the west coast of Leyte with orders to drive north to Carigara, which American troops already held."
+    },
+    {
+      "date": "1944-11-07",
+      "title": "Breakneck Ridge",
+      "text": "Dug in across Highway 2, it fought American divisions from 7 November to 12 December, cut off from most supply."
+    },
+    {
+      "date": "1945-01",
+      "title": "Remnant to Cebu",
+      "text": "About 800 men were taken across to Cebu. The artillery regiment was left behind on Leyte."
+    },
+    {
+      "date": "1945-09-02",
+      "title": "End on Cebu",
+      "text": "After further fighting around Cebu City the survivors ceased hostilities. They were repatriated between late 1945 and 1947."
+    }
+  ],
+  "detached": [],
+  "sources": [
+    "en:1st Division (Imperial Japanese Army)",
+    "ja:第1師団 (日本軍)",
+    "en:Battle of Leyte",
+    "en:Kantokuen",
+    "ja:第4軍 (日本軍)",
+    "ja:第35軍 (日本軍)",
+    "ja:レイテ島の戦い",
+    "ja:ビサヤ諸島の戦い",
+    "bk:hayashi-kogun:121",
+    "bk:hayashi-kogun:125",
+    "bk:hayashi-kogun:194",
+    "bk:hayashi-kogun:226",
+    "bk:dunnigan-encyc:328",
+    "bk:guo-zhengmian:p0315"
+  ],
+  "uncertain": [
+    "The 1944 stop in China: the JA infobox lists \"North China\" between Manchuria and the Philippines, with no dates [[ja:第1師団 (日本軍)]]. Ness has the division assigned in late September from the Kwantung Army and arriving in October [[bk:ness-1:58]], while JA's Leyte article and Ness's later sentence say it came from Shanghai [[ja:レイテ島の戦い; bk:ness-1:58]]. The Shanghai stay follows the Leyte accounts; its August start date and the IGHQ status are not sourced.",
+    "Arrival in Manila is dated to late October 1944 (about 25 October) from Ness, who says it arrived 'late the next month' after the late-September assignment [[bk:ness-1:58]]; EN says only that it was first based at Manila.",
+    "4th Army command from July 1938 is inferred from that army's formation date; its order of battle shows the division in December 1941 and 1943.",
+    "Assignment to 35th Army is operational attachment; formally the division stayed under 14th Area Army.",
+    "Ness says the 1st Division reached Leyte 'from Shanghai via Manila on 2 November' [[bk:ness-1:58]], which supports the Shanghai stay in 1944. The stay's 1 November date for the Ormoc landing differs from Ness by a day.",
+    "The Leyte force is given as over 10,000 (EN 11,000) on the division pages; the JA Leyte article's casualty table has its own participation and death figures [[ja:レイテ島の戦い]].",
+    "Commander: our list gives Kataoka Tadasu from August 1944; Hayashi's biography has him only acting commander from August 1944 and full commander (lieutenant general) from October 1944, landing at Ormoc from Shanghai in November [[bk:hayashi-kogun:226]]. The August date is kept for the start of his command. Nakazawa Mitsuo's start in October 1941 agrees with Hayashi [[bk:hayashi-kogun:231]].",
+    "Dunnigan has the division in Manchuria in December 1941, shipped to the Philippines in September 1944 and deployed to Leyte in October, with the remnant retiring to Luzon in January 1945 and destroyed there [[bk:dunnigan-encyc:328]]. This disagrees with the Shanghai stay and with the Cebu remnant used here [[bk:hayashi-kogun:125; ja:レイテ島の戦い]]; Hayashi has the division arriving at Manila from Shanghai and takes no account of Luzon or Cebu [[bk:hayashi-kogun:125]]. Dunnigan is not followed.",
+    "July 1937: the Chinese history says the Kwantung Army sent a 2nd Composite Brigade built on the 2nd Brigade of the 1st Division to Tianjin, arriving 30 July to 1 August 1937 [[bk:guo-zhengmian:p0315]]. The division's own pages show it in Manchuria throughout and say nothing of this, so the stays are left unchanged; the formation named may be a Kwantung Army composite brigade only drawing on the division."
+  ],
+  "weak": [
+    [
+      "1944-12-21",
+      "1945-09-02",
+      "Retreated from Limon on 21 December; about 800 of over 10,000 men were left by January 1945, and the Cebu remnant was a nominal division of about 1,000, mostly sick [[ja:第1師団 (日本軍); ja:レイテ島の戦い; ja:ビサヤ諸島の戦い]]"
+    ]
+  ]
+}

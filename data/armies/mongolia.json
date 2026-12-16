@@ -1,0 +1,164 @@
+{
+ "id": "mongolia",
+ "name": "Mongolia Garrison Army",
+ "ja": "駐蒙軍",
+ "callsign": "戌 Bo",
+ "level": "army",
+ "theatre": "NCH",
+ "hq": "Zhangjiakou (Kalgan)",
+ "periods": [
+  {
+   "from": "1938-01-04",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1938-01-04",
+   "army": "ihq"
+  },
+  {
+   "from": "1938-07-04",
+   "army": "nca"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Hasunuma Shigeru",
+   "ja": "蓮沼蕃",
+   "from": "1937-12-28"
+  },
+  {
+   "name": "Sugiyama Hajime",
+   "ja": "杉山元",
+   "from": "1939-08-31"
+  },
+  {
+   "name": "Okabe Naozaburo",
+   "ja": "岡部直三郎",
+   "from": "1939-09-12"
+  },
+  {
+   "name": "Yamawaki Masataka",
+   "ja": "山脇正隆",
+   "from": "1940-09-29"
+  },
+  {
+   "name": "Amakasu Jutaro",
+   "ja": "甘粕重太郎",
+   "from": "1941-01-20"
+  },
+  {
+   "name": "Shichida Ichiro",
+   "ja": "七田一郎",
+   "from": "1942-03-02"
+  },
+  {
+   "name": "Kozuki Yoshio",
+   "ja": "上月良夫",
+   "from": "1943-05-28"
+  },
+  {
+   "name": "Nemoto Hiroshi",
+   "ja": "根本博",
+   "from": "1944-11-23"
+  }
+ ],
+ "tag": "Held Inner Mongolia, then covered a civilian evacuation in August 1945",
+ "summary": "The force began as the Mongolia Garrison Corps, set up in January 1938 to hold the territory taken in the Chahar campaign and to back the Mengjiang puppet government. It became an army that July and came under the North China Area Army. With one infantry division, cavalry and a mixed brigade it watched the steppe frontier and the railway from Datong to Baotou. Its mobile units were later turned into an armoured division that left for Henan in 1944. In August 1945 it kept fighting for several days after the surrender broadcast while about 40,000 Japanese civilians were moved out of Zhangjiakou.",
+ "story": [
+  {
+   "date": "1937-12-27",
+   "title": "Corps headquarters ordered",
+   "text": "The Mongolia Garrison Corps was built because the army leaders wanted the Kwantung Army out of the Chahar campaign and an independent force between it and the North China Area Army. Its headquarters was ordered up on 27 December 1937 and finished forming on 8 January 1938 under Hamanuma; its commander had an army commander's powers and answered to the Emperor [[bk:senshi-086:450]]."
+  },
+  {
+   "date": "1938-01-04",
+   "title": "Garrison corps formed",
+   "text": "The corps was built around the 26th Division to occupy the area won by the Kwantung Army in 1937. It was raised to an army on 4 July."
+  },
+  {
+   "date": "1938-03-12",
+   "title": "Second Mixed Brigade attached",
+   "text": "The 2nd Independent Mixed Brigade, raised in February, was placed in the Mongolia Corps order of battle on 12 March [[bk:senshi-086:488]]."
+  },
+  {
+   "date": "1939-01",
+   "title": "Cavalry Group arrives",
+   "text": "The Cavalry Group joined the garrison and gave it a mobile force for operations on the steppe."
+  },
+  {
+   "date": "1942-06",
+   "title": "Cavalry into tanks",
+   "text": "The Cavalry Group was reorganised as the 3rd Tank Division, formed on 24 June 1942 [[ja:戦車第3師団 (日本軍)]]. The division fought in Henan in 1944 and did not return."
+  },
+  {
+   "date": "1945-08-20",
+   "title": "Refusal to disarm",
+   "text": "Nemoto disregarded the order to lay down arms while Soviet and Mongolian troops were closing in. His rearguard held the line outside Zhangjiakou until 21 August so that the trains could leave, then marched to Nankou, arriving on the 27th."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1938-03",
+   "title": "Corps order of battle",
+   "items": [
+    "26th Division",
+    "Cavalry Group",
+    "2nd Independent Mixed Brigade"
+   ]
+  },
+  {
+   "date": "1939-12",
+   "title": "Early garrison",
+   "items": [
+    "26th Division",
+    "Cavalry Group",
+    "2nd Independent Mixed Brigade"
+   ]
+  },
+  {
+   "date": "1942-12",
+   "title": "After the armoured conversion",
+   "items": [
+    "26th Division",
+    "3rd Tank Division",
+    "2nd Independent Mixed Brigade"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "2nd Independent Mixed Brigade",
+    "4th Independent Guard Unit"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:駐蒙軍",
+  "en:Mongolia Garrison Army",
+  "en:Japanese North China Area Army",
+  "ja:戦車第3師団 (日本軍)",
+  "bk:hayashi-kogun:9",
+  "bk:hayashi-kogun:228",
+  "bk:hayashi-kogun:234",
+  "bk:hayashi-kogun:235",
+  "bk:senshi-086:450",
+  "bk:senshi-086:488",
+  "bk:senshi-090:p0002",
+  "bk:senshi-050:342-343",
+  "bk:senshi-050:530-531"
+ ],
+ "uncertain": [
+  "The English page dates formation to 27 December 1937; the Japanese 4 January 1938 is used.",
+  "The English page prints the callsign character as 戊; the Japanese page has 戌. The reading Bo follows the pages and does not fit 戌 well.",
+  "Sugiyama held the command concurrently with that of the North China Area Army.",
+  "The 118th Division was part of the army from late 1944; sources disagree on whether it had left by August 1945.",
+  "Command dates from Kogun's digests: Sugiyama commanded the Mongolia Garrison Army concurrently from August 1939 [[bk:hayashi-kogun:235]], Shichida from March 1942 [[bk:hayashi-kogun:234]] (the list here has 2 March), and Kozuki from June 1943 [[bk:hayashi-kogun:228]], where the list has 28 May.",
+  "Kogun mentions the Inner Mongolia Army raised by the Kwantung Army and beaten by Fu Zuoyi's Chinese troops at Suiyuan in November 1936 [[bk:hayashi-kogun:9]]; the later garrison force held ground in the same region but the sources here do not link the two.",
+  "The corps order of 4 January 1938 (Army Order 39) set its boundary with the Kwantung Army along the Manchukuo frontier and with the North China Area Army along the inner Great Wall line; Hamanuma's staff chief was Ishimoto Torazo [[bk:senshi-086:450; bk:senshi-086:451]]. It was only a corps, not an army, until July 1938.",
+  "Okabe Naozaburo is shown as commander from September 1939 to September 1940 and Shichida Ichiro to 28 May 1943, when Kozuki Yoshio took over; this matches the commander list here and settles the June date given in Kogun [[bk:senshi-090:p0002; bk:senshi-050:342-343]]. Nemoto commanded in December 1944 [[bk:senshi-050:530-531]]. In April 1943 the army held the 26th Division (Saeki) and the 2nd Independent Mixed Brigade [[bk:senshi-050:342-343]]."
+ ]
+}

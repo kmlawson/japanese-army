@@ -1,0 +1,175 @@
+{
+ "id": "gd2",
+ "name": "Imperial Guards Division (2nd Guards Division from 1943)",
+ "ja": "近衛師団／近衛第2師団",
+ "callsign": "宮 Miya (Palace)",
+ "kind": "guards",
+ "cohort": "standing",
+ "home": "Tokyo (recruited nationally)",
+ "raised": "1891-12-14",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "At Medan, northern Sumatra, at the surrender",
+ "tag": "Palace guard turned invasion force: Malaya and Sumatra",
+ "stays": [
+  {
+   "from": "1937-01",
+   "th": "JPN",
+   "army": "district",
+   "place": "Tokyo",
+   "note": "Guarded the Imperial Palace; not sent to China when the war began. A mixed brigade left for South China in late 1939."
+  },
+  {
+   "from": "1940-10",
+   "th": "SCH",
+   "army": "scaa",
+   "place": "Shanghai → Hainan and Guangdong",
+   "note": "The part with the 3rd and 4th Guards Regiments moved to China during 1940, passing through Shanghai before Hainan."
+  },
+  {
+   "from": "1941-07",
+   "th": "IDC",
+   "army": "a25",
+   "place": "Southern Indochina → Thailand",
+   "note": "Joined 25th Army; crossed from Cambodia into Thailand on 8 December 1941. Hayashi's Southern Army table of November 1941 lists the division in 25th Army [[bk:hayashi-kogun:30]], but his deployment on the eve of the war has the main part of it in southern Indochina, to enter Thailand under 15th Army [[bk:hayashi-kogun:34]]; Morton also has it attached to 15th Army when elements crossed the border on 8 December [[bk:morton-strategy:138]]."
+  },
+  {
+   "from": "1942-01",
+   "th": "MAL",
+   "army": "a25",
+   "place": "Malaya → Singapore",
+   "note": "Advanced down western Malaya, fought on the Muar and crossed to Kranji in February. The Pacific War Companion says only about a third of the division had reached the front by 26 December 1941 and that it had no real battle experience since 1904-05, though it was one of the more motorised divisions [[bk:pacific-companion:49; bk:pacific-companion:52]]."
+  },
+  {
+   "from": "1942-03",
+   "th": "MAL",
+   "army": "a25",
+   "place": "Medan, Sumatra",
+   "note": "Occupation garrison for the rest of the war; renamed 2nd Guards Division on 1 June 1943."
+  }
+ ],
+ "regiments": [
+  "3rd Guards Infantry (Tokyo)",
+  "4th Guards Infantry (Kofu)",
+  "5th Guards Infantry (Sakura)"
+ ],
+ "regimentNote": "The 1st and 2nd Guards Infantry left with the Guards Mixed Brigade in 1939, later returned to Tokyo and went into the 1st Guards Division. The 5th Guards Infantry was added to make the division triangular; the date is disputed.",
+ "commanders": [
+  {
+   "name": "Kazuki Kiyoshi",
+   "ja": "香月清司",
+   "from": "1936-03-23"
+  },
+  {
+   "name": "Nishio Toshizo",
+   "ja": "西尾寿造",
+   "from": "1937-03-01"
+  },
+  {
+   "name": "Iida Sadakata",
+   "ja": "飯田貞固",
+   "from": "1937-08-26"
+  },
+  {
+   "name": "Iida Shojiro",
+   "ja": "飯田祥二郎",
+   "from": "1939-09-12"
+  },
+  {
+   "name": "Nishimura Takuma",
+   "ja": "西村琢磨",
+   "from": "1941-06-28"
+  },
+  {
+   "name": "Muto Akira",
+   "ja": "武藤章",
+   "from": "1942-04-20"
+  },
+  {
+   "name": "Kunomura Momoyo",
+   "ja": "久野村桃代",
+   "from": "1944-10-05"
+  }
+ ],
+ "strengthNote": "Dunnigan describes it in 1941 as a triangular division of about 12,500 men with fully motorised transport [[bk:dunnigan-encyc:328]]; the Pacific War Companion says only about a third had reached the front by 26 December 1941 [[bk:pacific-companion:49]].",
+ "summary": "The emperor's household division had seen no combat since 1905 and stayed in Tokyo while other divisions went to China. One brigade went to Guangxi in 1939; the rest moved to South China in 1940, then through Indochina and Thailand into Malaya with 25th Army. After Singapore it garrisoned Sumatra until the surrender, as the 2nd Guards Division from June 1943.",
+ "story": [
+  {
+   "date": "1937-08",
+   "title": "Left out of the China war",
+   "text": "Field divisions called the Guards toy soldiers because they were never sent. Their commander, Iida Sadakata, eventually told the emperor that the men wanted to go."
+  },
+  {
+   "date": "1939",
+   "title": "A mixed brigade goes to Guangxi",
+   "text": "The 1st and 2nd Guards Regiments formed the Guards Mixed Brigade under 21st Army and fought around Nanning. They never rejoined the division, and later served in Indochina under 22nd Army [[ja:近衛師団]]."
+  },
+  {
+   "date": "1941",
+   "title": "Rebuilt with three regiments",
+   "text": "The 5th Guards Infantry joined the 3rd and 4th, and the formation was again known as the Imperial Guards Division. Sources differ on when (see the uncertain list)."
+  },
+  {
+   "date": "1941-12-08",
+   "title": "Into Thailand",
+   "text": "On the first day of the Pacific War the division crossed the Cambodian border into Thailand, on the way to join 25th Army in Malaya."
+  },
+  {
+   "date": "1942-01",
+   "title": "Muar and Parit Sulong",
+   "text": "Fighting on the Muar River broke the 45th Indian Brigade. Prisoners were murdered at Parit Sulong; Nishimura was later hanged for it after an Australian trial."
+  },
+  {
+   "date": "1942-02-09",
+   "title": "Crossing at Kranji",
+   "text": "The Guards lost heavily to mortars, machine guns and burning oil, and Nishimura reportedly asked to call off the attack. Yamashita refused, and the Australian withdrawal then opened the way."
+  },
+  {
+   "date": "1942-02",
+   "title": "Sook Ching",
+   "text": "The division is among the units tied to the mass killing of Chinese residents of Singapore after the surrender. Nishimura received a life sentence from a British court."
+  },
+  {
+   "date": "1943-06-01",
+   "title": "Renamed on Sumatra",
+   "text": "While garrisoning the Medan area it became the 2nd Guards Division; the depot division in Tokyo became the 1st."
+  }
+ ],
+ "detached": [
+  "x-gdbde"
+ ],
+ "sources": [
+  "ja:近衛師団",
+  "en:2nd Guards Division (Imperial Japanese Army)",
+  "en:Imperial Guard (Japan)",
+  "en:Fall of Singapore",
+  "en:Malayan campaign",
+  "en:Fifteenth Army (Japan)",
+  "ja:南支那方面軍",
+  "ja:第25軍 (日本軍)",
+  "bk:ness-1:130",
+  "bk:rottman-conquest:17",
+  "bk:rottman-south:18-19",
+  "bk:ness-1:111-112",
+  "bk:hayashi-kogun:30",
+  "bk:hayashi-kogun:34",
+  "bk:hayashi-kogun:225",
+  "bk:hayashi-kogun:230",
+  "bk:hayashi-kogun:237",
+  "bk:morton-strategy:138",
+  "bk:pacific-companion:49",
+  "bk:pacific-companion:52",
+  "bk:dunnigan-encyc:328"
+ ],
+ "uncertain": [
+  "The 5th Guards Infantry is dated differently: Ness says it was formed in February 1940 to make the division triangular [[bk:ness-1:130]], while Rottman says the division gained it when it was rebuilt in mid-1941 [[bk:rottman-conquest:17]], and Rottman's other volume says June 1941 [[bk:rottman-south:18-19]]. No month is given in the story.",
+  "The pages give only the year 1940 for the move to China; October is a placeholder. Ness says only that the Guards were chosen for amphibious training in October 1940 [[bk:ness-1:111-112]], which is not a move date. EN says the force went to Shanghai and then Hainan; JA lists the division under the South China Area Army by its abolition in June 1941.",
+  "Move to southern Indochina is inferred from 25th Army’s formation on 5 July 1941 and the late-July occupation of the south.",
+  "Arrival in Malaya (January 1942) and on Sumatra (March 1942) rest on general knowledge; the cached pages do not date them.",
+  "The short attachment to 15th Army for the entry into Thailand (EN Fifteenth Army page) is in the note, not a separate stay.",
+  "Peacetime higher command is shown as \"district\"; the pages do not name it.",
+  "Army assignment: 25th Army (Hayashi's order of battle [[bk:hayashi-kogun:30]]) against 15th Army for the Thailand entry (Hayashi's deployment and Morton [[bk:hayashi-kogun:34; bk:morton-strategy:138]]). The stay keeps 25th Army with the 15th Army attachment in the note.",
+  "Commanders: Hayashi's biography gives Iida Shojiro the Imperial Guard Division from October 1939 [[bk:hayashi-kogun:225]], against 12 September 1939 here, and Muto Akira from April 1942, then the '2nd Imperial Guard Division' from June 1943 [[bk:hayashi-kogun:230]], which agrees. It also gives Teshima (Toyoshima) Fusataro the Imperial Guard Division from January 1942 [[bk:hayashi-kogun:237]], when this list has Nishimura Takuma (from June 1941) until Muto; Nishimura is not in Hayashi's digests. The conflict is unresolved and the list is unchanged.",
+  "Dunnigan has the division in Indochina in December 1941, in the Malaya campaign and the invasion of Sumatra, where it stayed to the end, renamed the 2nd Imperial Guards Division in June 1943 [[bk:dunnigan-encyc:328]], which agrees with the stays."
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "d36",
+ "name": "36th Division",
+ "ja": "第36師団",
+ "callsign": "雪 Yuki (Snow)",
+ "kind": "division",
+ "cohort": "new39",
+ "home": "Hirosaki, northern Honshu",
+ "raised": "1939-02-07",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered around Sarmi, Dutch New Guinea.",
+ "tag": "From the Shanxi hills to the caves of Biak",
+ "stays": [
+  {
+   "from": "1939-02-07",
+   "th": "JPN",
+   "army": "district",
+   "place": "Hirosaki",
+   "note": "Raised for occupation duty in China."
+  },
+  {
+   "from": "1939-04",
+   "th": "NCH",
+   "army": "a1",
+   "place": "South-eastern Shanxi",
+   "note": "Four and a half years of operations against Nationalist and Communist forces. Peattie lists the 36th, 37th and 41st Divisions and the 3rd, 4th and 9th Independent Mixed Brigades as 1st Army in September 1939, tasked to secure south-western Shanxi [[bk:peattie-battle:330]]. Chinese accounts place it at Jincheng in March 1941: on 6 March its main force and part of the 35th Division attacked Lingchuan to clear the flank before the Zhongtiao offensive, and on 7 May it struck south from Wenxian/Jincheng with the 37th and the 16th Independent Mixed Brigade [[bk:guo-zhengmian:p0962;bk:guo-zhengmian:p0966;bk:hsu-chang:356]]. In early 1943 (Hsu's account) it took part with the 35th Division and the 4th and 8th Independent Brigades, about 50,000 men, in the April attack on the Chinese base in the Taihang, and in a second drive from Changzhi against Gaoping and Lingchuan [[bk:hsu-chang:480;bk:hsu-chang:483;bk:hsu-chang:484]]."
+  },
+  {
+   "from": "1943-12-25",
+   "th": "NGS",
+   "army": "a2",
+   "place": "Sarmi and Biak, Dutch New Guinea",
+   "note": "Reorganised for island warfare on 5 November 1943 and shipped from Shanghai by way of Halmahera. The 222nd Infantry garrisoned Biak. Ness dates the conversion to October 1943 and the shipment to Halmahera and New Guinea to the next month [[bk:ness-1:142]]. Morton, from Japanese sources, records the 36th Division arriving on 25 December 1943 and being assigned to the Geelvink Bay area, having been 'organized and equipped for amphibious operations'; it had been in China with the 3rd Division [[bk:morton-strategy:555]].",
+   "dep": "1943-11"
+  }
+ ],
+ "regiments": [
+  "222nd Infantry (Hirosaki)",
+  "223rd Infantry (Akita)",
+  "224th Infantry (Akita)"
+ ],
+ "regimentNote": "222nd Infantry formed the Biak Detachment and was annihilated there. Hayashi says the Biak garrison was built around three infantry battalions of the 36th Division [[bk:hayashi-kogun:105]].",
+ "commanders": [
+  {
+   "name": "Mai Tsutao",
+   "ja": "舞伝男",
+   "from": "1939-03-09"
+  },
+  {
+   "name": "Iseki Mitsuru",
+   "ja": "井関仭",
+   "from": "1940-08-01"
+  },
+  {
+   "name": "Okamoto Yasuyuki",
+   "ja": "岡本保之",
+   "from": "1943-02-28"
+  },
+  {
+   "name": "Tanoue Hachirō",
+   "ja": "田上八郎",
+   "from": "1943-10-01"
+  }
+ ],
+ "strengthNote": "Biak garrison about 11,400 in all; EN counts some 4,700 killed and 200 captured, with most of the rest dying later of hunger and disease.",
+ "summary": "Recruited in the far north of Honshu, the 36th fought in the mountains of Shanxi from 1939. In late 1943 it was converted into an island-defence division and sent to Dutch New Guinea. One regiment held Biak from its caves for over a month before being destroyed. The rest, bypassed at Sarmi, faced starvation until the end.",
+ "story": [
+  {
+   "date": "1939-04",
+   "title": "Garrison in Shanxi",
+   "text": "The division joined 1st Army in one of the most contested provinces of occupied North China."
+  },
+  {
+   "date": "1939-12-19",
+   "title": "Winter offensive",
+   "text": "Over five weeks around Gaoping it fought two Chinese corps, losing 167 killed and 313 wounded by its own count."
+  },
+  {
+   "date": "1940-09-11",
+   "title": "Counter-attack during the Hundred Regiments Offensive",
+   "text": "With air support it struck Nationalist armies in the area for a week, losing 89 killed."
+  },
+  {
+   "date": "1941-05",
+   "title": "Zhongtiao Mountains",
+   "text": "The division took part in 1st Army's destruction of the Nationalist base in southern Shanxi."
+  },
+  {
+   "date": "1943-11-05",
+   "title": "Converted for the Pacific",
+   "text": "Orders to move south came in October. The regiments absorbed artillery and engineers for independent island defence."
+  },
+  {
+   "date": "1944-05-17",
+   "title": "Landing near Sarmi",
+   "text": "Part of the division (the 224th Infantry, with a battalion carrying supplies) left Sarmi on 4 May for an overland march on Hollandia and was recalled on 17 May, when American troops landed at Sarmi, having covered about half the distance [[bk:ness-1:142]]."
+  },
+  {
+   "date": "1944-05-27",
+   "title": "Battle of Biak",
+   "text": "Colonel Kuzume's 222nd Infantry let the Americans land, then held the cliffs and caves above the airfields. Kuzume killed himself and the detachment was wiped out."
+  },
+  {
+   "date": "1944-06",
+   "title": "Stalemate at Sarmi",
+   "text": "Both sides stopped major attacks. The isolated division spent its last year in minor clashes and a struggle for food."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:36th Division (Imperial Japanese Army)",
+  "ja:第36師団 (日本軍)",
+  "ja:第1軍 (日本軍)",
+  "ja:第2軍 (日本軍)",
+  "en:Battle of Biak",
+  "en:1939–1940 Winter Offensive",
+  "en:Hundred Regiments Offensive",
+  "en:Battle of South Shanxi",
+  "bk:ness-1:51",
+  "bk:peattie-battle:330",
+  "bk:peattie-battle:329",
+  "bk:ness-1:142",
+  "bk:ness-1:145",
+  "bk:hayashi-kogun:105",
+  "bk:hayashi-kogun:136",
+  "bk:morton-strategy:555",
+  "bk:dunnigan-encyc:330",
+  "bk:guo-zhengmian:p0962",
+  "bk:guo-zhengmian:p0966",
+  "bk:guo-zhengmian:p0972",
+  "bk:hsu-chang:356",
+  "bk:hsu-chang:480",
+  "bk:hsu-chang:483",
+  "bk:hsu-chang:484"
+ ],
+ "uncertain": [
+  "Arrival in Shanxi is not dated; April 1939 follows the 37th Division, raised the same day and assigned to 1st Army on 1 April 1939.",
+  "No page gives an arrival date in New Guinea. JA dates the conversion to an ocean division to 5 November 1943 [[ja:第36師団 (日本軍)]], and Ness says the 36th converted at once and then went to Halmahera and New Guinea [[bk:ness-1:51]]. December 1943 for the arrival is still an estimate. Morton now gives 25 December 1943 for the arrival, from the Japanese side [[bk:morton-strategy:555]]; that date is used for the stay.",
+  "EN says the division survived nearly unscathed apart from Biak, while JA stresses fighting at Sarmi and starvation.",
+  "JA says it had first been earmarked for Manchuria before being diverted south.",
+  "Weak from August 1944 for the Sarmi garrison's later starvation is general knowledge, not in a cached page.",
+  "Peattie's chapter on the 37th says that division replaced the 20th Division in 1st Army in May 1939 [[bk:peattie-battle:329]]; if the 36th arrived on a similar timetable, April 1939 here may be early.",
+  "Ness has the 222nd Infantry sent to Biak and 'apparently taken from division control', with the two island-defence regiments at Wakde-Sarmi [[bk:ness-1:142]]. The 224th is the regiment named for the Hollandia march.",
+  "Ness puts the 36th among the larger 18,000-man China divisions in the 1 May 1943 reorganisation, before it was reorganised again as an ocean division [[bk:ness-1:145]].",
+  "Dunnigan says the 36th was 'in northern China at the start of the war' and went to New Guinea 'in early 1943', where it was 'destroyed in the fighting for Halembera' [[bk:dunnigan-encyc:330]]. Morton has the arrival at the end of December 1943 [[bk:morton-strategy:555]], and Hayashi has the Biak garrison and the Sarmi main body surviving, with the division under 2nd Army at the end of the war [[bk:hayashi-kogun:105; bk:hayashi-kogun:136]]. Dunnigan is not followed; 'Halembera' may be a garble of Halmahera, which is not where this division fought.",
+  "Hayashi dates the American landing on Biak to 27 May 1944 and has the airfields taken one after another, the US air force using them from 22 June [[bk:hayashi-kogun:105]]; this agrees with the 27 May story entry.",
+  "The Chinese text writes the commander's name as 井關仞 (Iseki, in Guo's 1941 order of battle), which agrees with JA's 井関仭 rather than the 'Iseki Mitsuru' romanisation used in our list; the given name's reading is unconfirmed [[bk:guo-zhengmian:p0972]]. In Hsu's April 1943 account, the Taihang base operation involved the 35th and 36th Divisions with the 4th and 8th Independent Brigades, about 50,000 men; the 36th was therefore in Shanxi until at least spring 1943 [[bk:hsu-chang:483]]. Earlier 'Chinese 36th Division' entries in Hsu are of Chiang's own troops and have nothing to do with this unit."
+ ],
+ "weak": [
+  [
+   "1944-08",
+   "1945-08",
+   "Biak garrison destroyed (about 4,700 killed of some 11,400); most of the rest died later of hunger and disease; the main body at Sarmi lived through minor clashes and a struggle against starvation [[en:Battle of Biak; ja:第36師団 (日本軍)]]"
+  ]
+ ]
+}

@@ -1,0 +1,969 @@
+{
+ "group": "Garrison 2, guangxi",
+ "units": [
+  {
+   "id": "c-ag16",
+   "name": "16th Army Group (Guangxi)",
+   "zh": "第十六集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa4",
+   "rows": [
+    {
+     "from": "1939-01",
+     "to": "1939-11-14",
+     "place": "Guangxi garrison, HQ at Guixian",
+     "ll": [
+      109.6,
+      23.1
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "The Guangxi army group (Xia Wei; 31st and 46th Armies) held Guangxi before the Qinzhou landing, with its headquarters at Guixian. The Fourth War Area order of battle lists it with the 46th and 64th Armies; the Chinese Wikipedia page for the 46th Army puts the headquarters at Guixian. [[bk:hsu-chang:321]][[bk:hsu-chang:342]]",
+     "src": [
+      "bk:hsu-chang:321",
+      "bk:hsu-chang:342",
+      "zh:国民革命军第四十六军"
+     ]
+    },
+    {
+     "from": "1939-11-15",
+     "to": "1940-02-29",
+     "place": "Nanning and Kunlun Pass front, southern Guangxi",
+     "ll": [
+      108.6,
+      23.0
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Hit first by the landing, the group's 46th Army defended the Beibu Gulf coast and the 31st the banks of the river line; in December its west column (170th and 135th Divisions) was to attack from Gaofengai towards Sitang. [[bk:hsu-chang:343]][[bk:hsu-chang:344]]",
+     "src": [
+      "bk:hsu-chang:343",
+      "bk:hsu-chang:344"
+     ],
+     "ev": "guangxi"
+    },
+    {
+     "from": "1940-03-01",
+     "to": "1940-11-17",
+     "place": "Yongjiang to Longzhou, along the Nanning-Longzhou road",
+     "ll": [
+      107.6,
+      22.6
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "After the Kunlun Pass fighting the group faced the Japanese 22nd Army's holding of Nanning. In June 1940 the 131st and 135th Divisions fell back west along the Nanning-Longzhou road; in October the 31st and 46th Armies drove the Japanese out of Longzhou and cleared the road, and the Fourth War Area then ordered the group to mop up the eastern section of the road. [[bk:hsu-chang:347]][[bk:hsu-chang:348]]",
+     "src": [
+      "bk:hsu-chang:347",
+      "bk:hsu-chang:348"
+     ]
+    },
+    {
+     "from": "1940-11-18",
+     "to": "1944-08-31",
+     "place": "Central Guangxi: Guixian, Liuzhou and Yongfu area",
+     "ll": [
+      109.6,
+      24.0
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "No book gives the group's exact sector between the Nanning battles and Ichi-Go. The Fourth War Area page lists it with the 31st Army in 1940 and has its headquarters at Yongfu in 1944, so the Guangxi interior around Guixian, Liuzhou and Yongfu is shown.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    }
+   ],
+   "note": "Guangxi army group under Xia Wei, built on the New Guangxi Clique's 8th Army Corps; it held Guangxi until Ichi-Go. Existing battle rows cover September-November 1944.",
+   "src": [
+    "zh:抗日战争第四战区",
+    "zh:国民革命军第四十六军",
+    "bk:hsu-chang:321",
+    "bk:hsu-chang:342"
+   ]
+  },
+  {
+   "id": "c-ag35",
+   "name": "35th Army Group (Guangdong)",
+   "zh": "第三十五集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": "c-wa4",
+   "rows": [
+    {
+     "from": "1940-03-01",
+     "to": "1940-10-25",
+     "place": "Eastern Guangxi and western Guangdong (East Route Force, Lingshan area)",
+     "ll": [
+      109.3,
+      22.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "note": "In March 1940 the East Route Force around Lingshan consisted of the 46th Army, separate regiments, guerrillas and the 64th Army of the 35th Army Group; the group's own positions for the rest of the spring are not described. [[bk:hsu-chang:346]]",
+     "src": [
+      "bk:hsu-chang:346"
+     ]
+    },
+    {
+     "from": "1940-10-26",
+     "to": "1940-11-17",
+     "place": "Gaofengai to Nanning, Guangxi",
+     "ll": [
+      108.4,
+      22.8
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "On 29-30 October the group, moving along the Yongwu and Yongbin roads, retook Gaofengai and then Nanning; the Japanese were chased out of the Yongqin area by 17 November. [[bk:hsu-chang:348]]",
+     "src": [
+      "bk:hsu-chang:348"
+     ],
+     "ev": "guangxi"
+    },
+    {
+     "from": "1940-11-18",
+     "to": "1944-08-31",
+     "place": "West River (Xijiang) front, western Guangdong",
+     "ll": [
+      111.9,
+      23.1
+     ],
+     "q": "approx",
+     "r": 90,
+     "note": "By the 1944 account the group was the Seventh War Area force on the West River and was transferred to the Fourth War Area only in September 1944. Chinese Wikipedia says the Guangdong-Guangxi boundary left the 64th Army's southwest Guangdong zone with the Fourth War Area in August 1940; the books give no more precise HQ. [[bk:hsu-chang:459]]",
+     "src": [
+      "bk:hsu-chang:459",
+      "zh:抗日战争第四战区"
+     ]
+    },
+    {
+     "from": "1944-12-02",
+     "to": "1945-03-02",
+     "place": "Tiandong to Guode and Jingxi, western Guangxi",
+     "ll": [
+      107.1,
+      23.4
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "After the retreat from Liuzhou the 62nd and 64th Armies reached the area east of Tiandong on 1 December 1944; the 62nd went on to Jingxi to cover the right flank and the 64th stayed around Guode to watch the Japanese at Nanning. The Fourth War Area was dissolved on 3 March 1945.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    }
+   ],
+   "note": "Guangdong army group of Li Hanhun (formally) and Deng Longguang (acting, then commander), created in October 1939 around the 64th Army; it served in Guangxi in 1940 and in the West River sector in 1940-44.",
+   "src": [
+    "zh:抗日战争第四战区",
+    "bk:hsu-chang:346",
+    "bk:hsu-chang:348",
+    "bk:hsu-chang:459"
+   ]
+  },
+  {
+   "id": "c-a31",
+   "name": "31st Army",
+   "zh": "第三十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag16",
+   "rows": [
+    {
+     "from": "1939-02",
+     "to": "1939-11-14",
+     "place": "Banks of the West River (Xi River), Guangxi",
+     "ll": [
+      109.4,
+      23.2
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "Before the landing the 31st Army was assigned the defence of key points on the river banks inland of the 46th Army's coastal line. [[bk:hsu-chang:343]]",
+     "src": [
+      "bk:hsu-chang:343"
+     ]
+    },
+    {
+     "from": "1940-03-01",
+     "to": "1940-10-27",
+     "place": "Nanning-Longzhou road front, Guangxi",
+     "ll": [
+      107.4,
+      22.5
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "After the Kunlun Pass fighting its 131st, 135th and 188th Divisions held the road west of Nanning; in June 1940 the 135th and 131st Divisions fell back west to Ming River and the Long River, and in October the 188th crossed the Long River and attacked Longzhou. [[bk:hsu-chang:347]]",
+     "src": [
+      "bk:hsu-chang:347"
+     ]
+    },
+    {
+     "from": "1944-09-01",
+     "to": "1944-10-31",
+     "place": "Guilin outskirts, building defence works",
+     "ll": [
+      110.3,
+      25.3
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "During September the 31st and 46th Armies were held in readiness at Guilin to build field works, and the 135th Division was detached to Pingnan. [[bk:hsu-chang:459]]",
+     "src": [
+      "bk:hsu-chang:459"
+     ]
+    }
+   ],
+   "note": "Guangxi army (131st, 135th and 188th Divisions) that fought at Kunlun Pass and the 1944 Guilin defence; its number was cancelled in early 1945 and the remnant merged into the 46th Army.",
+   "src": [
+    "zh:抗日战争第四战区",
+    "bk:hsu-chang:343",
+    "bk:hsu-chang:347",
+    "bk:hsu-chang:459"
+   ]
+  },
+  {
+   "id": "c-a46",
+   "name": "46th Army",
+   "zh": "第四十六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag16",
+   "rows": [
+    {
+     "from": "1939-02",
+     "to": "1939-11-14",
+     "place": "Nanning and the Beibu Gulf coast (Fangcheng-Qinzhou-Hepu-Lianjiang)",
+     "ll": [
+      108.6,
+      22.2
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "The army was formed in February 1939 from the 170th and 175th Divisions and the New 19th Division, headquarters at Nanning; in November it was assigned the coast from Fangcheng through Qinxian to Hepu and Lianjiang. [[bk:hsu-chang:343]]",
+     "src": [
+      "bk:hsu-chang:343",
+      "zh:国民革命军第四十六军"
+     ]
+    },
+    {
+     "from": "1939-11-15",
+     "to": "1939-11-24",
+     "place": "Qinzhou Bay, then Nanning",
+     "ll": [
+      108.6,
+      22.0
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "The landing on 15 November broke the New 19th Division at Xiaodong and the army gave up Nanning on 24 November, moving its headquarters to Ertang (Wuxuan). [[bk:hsu-chang:343]]",
+     "src": [
+      "bk:hsu-chang:343",
+      "zh:国民革命军第四十六军"
+     ],
+     "ev": "guangxi"
+    },
+    {
+     "from": "1939-11-25",
+     "to": "1940-01-26",
+     "place": "Yongjiang line and Kunlun Pass flank, Guangxi",
+     "ll": [
+      108.8,
+      23.0
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "In the December counter-offensive the army served in the East Route Force, pressing down the Nanning-Qinzhou road to hold the Japanese there; the Chinese Wikipedia page says it was then ordered to hold the Yu River line in January 1940. [[bk:hsu-chang:344]]",
+     "src": [
+      "bk:hsu-chang:344",
+      "zh:国民革命军第四十六军"
+     ],
+     "ev": "guangxi"
+    },
+    {
+     "from": "1940-03-27",
+     "to": "1940-09-30",
+     "place": "Lingshan and the Nanning-Qinzhou road, southern Guangxi",
+     "ll": [
+      109.3,
+      22.4
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "After retaking Lingshan on 24-25 March with the 156th Division the army remained the East Route Force in the same corner of Guangxi; the spring and summer positions are not described. [[bk:hsu-chang:346]]",
+     "src": [
+      "bk:hsu-chang:346"
+     ]
+    },
+    {
+     "from": "1940-10-01",
+     "to": "1940-11-17",
+     "place": "North bank of the Zuo River and Ming River, near Longzhou",
+     "ll": [
+      106.9,
+      22.4
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "In October the 46th Army crossed the Zuo River and cleared the area north of the Ming River during the push on Longzhou. [[bk:hsu-chang:347]]",
+     "src": [
+      "bk:hsu-chang:347"
+     ]
+    },
+    {
+     "from": "1944-08-09",
+     "to": "1944-08-31",
+     "place": "Guilin, after the Hengyang relief attempt",
+     "ll": [
+      110.3,
+      25.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "After Hengyang fell on 8 August the army returned to Guangxi and Guilin. [[bk:hsu-chang:456]]",
+     "src": [
+      "bk:hsu-chang:456",
+      "zh:国民革命军第四十六军"
+     ]
+    },
+    {
+     "from": "1944-11-25",
+     "to": "1945-04-19",
+     "place": "Liuzhai, Nandan, on the Guangxi-Guizhou border",
+     "ll": [
+      107.4,
+      25.1
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Army headquarters withdrew after Guilin fell and gathered stragglers at Liuzhai in Nandan county; in April 1945 it absorbed the 31st Army's remnants.",
+     "src": [
+      "zh:国民革命军第四十六军"
+     ]
+    }
+   ],
+   "note": "Guangxi army formed in February 1939 from the 170th and 175th Divisions and the New 19th Division, under Xia Wei and then He Xuan, Zhou Zuhuang, Li Xingshu and Han Liancheng.",
+   "src": [
+    "zh:国民革命军第四十六军",
+    "bk:hsu-chang:343",
+    "bk:hsu-chang:344",
+    "bk:hsu-chang:346",
+    "bk:hsu-chang:347"
+   ]
+  },
+  {
+   "id": "c-a54",
+   "name": "54th Army",
+   "zh": "第五十四軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1940-02",
+     "to": "1940-12-31",
+     "place": "Guangxi, Binyang to the Tianbao-Jingxi border",
+     "ll": [
+      107.5,
+      23.2
+     ],
+     "q": "approx",
+     "r": 120,
+     "note": "After the northern Guangdong fighting the army went to Guangxi in February 1940, retook Binyang, and by the end of the year was on the Vietnam border at Tianbao and Jingxi.",
+     "src": [
+      "zh:国民革命军第五十四军"
+     ]
+    },
+    {
+     "from": "1941-01",
+     "to": "1943-08-31",
+     "place": "Southeast Yunnan border: Funing, Wenshan, Malipo, Hekou",
+     "ll": [
+      104.2,
+      23.4
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "In January 1941 the army moved from Tianbao, Jingxi and Sanshui to southeast Yunnan, taking over the Malipo-Maguan-Hekou line from the 60th Army's 184th Division to face Japanese troops in Indochina; Chinese Wikipedia puts it under the 9th Army Group here but under the 20th Army Group for 1939, and does not reconcile the two.",
+     "src": [
+      "zh:国民革命军第五十四军"
+     ]
+    }
+   ],
+   "note": "Central Army corps of the Whampoa group that spent 1940-43 on the Indochina border. It later fought in Yunnan and Burma.",
+   "src": [
+    "zh:国民革命军第五十四军"
+   ]
+  },
+  {
+   "id": "c-a62",
+   "name": "62nd Army",
+   "zh": "第六十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag12",
+   "rows": [
+    {
+     "from": "1938-10-30",
+     "to": "1939-12-25",
+     "place": "Northern Guangdong, Conghua-Yingde area",
+     "ll": [
+      113.5,
+      23.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "After Guangzhou fell the army fell back with the 12th Army Group to the line Qingyuan-Hengshi-Liangkou-Xinfeng. [[bk:hsu-chang:277]]",
+     "src": [
+      "bk:hsu-chang:277",
+      "zh:国民革命军第六十二军"
+     ]
+    },
+    {
+     "from": "1939-12-26",
+     "to": "1940-01-10",
+     "place": "Fogang to Conghua and Niubeiji, Guangdong",
+     "ll": [
+      113.55,
+      23.7
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "On 26 December the 12th Army Group ordered the army (Huang Tao) to swing from Fogang to Conghua and Niubeiji; it fought in the First Battle of Northern Guangdong.",
+     "src": [
+      "zh:国民革命军第六十二军"
+     ]
+    },
+    {
+     "from": "1940-01-11",
+     "to": "1940-05-21",
+     "place": "Northern Guangdong, Conghua-Yingde area",
+     "ll": [
+      113.5,
+      23.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Back on the north-of-Guangzhou line with the 12th Army Group.",
+     "src": [
+      "zh:国民革命军第六十二军"
+     ]
+    },
+    {
+     "from": "1940-06-13",
+     "to": "1944-06-30",
+     "place": "Northern Guangdong with the 12th Army Group (Conghua, Zengcheng, Huiyang)",
+     "ll": [
+      113.8,
+      23.5
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Stayed in the 12th Army Group's sector outside Guangzhou until it was sent to Hunan in mid-1944; in autumn 1943 the 154th Division was swapped for the 65th Army's 158th. [[bk:hsu-chang:455]]",
+     "src": [
+      "bk:hsu-chang:455",
+      "zh:国民革命军第六十二军"
+     ]
+    }
+   ],
+   "note": "Guangdong army of the Yu Hanmou group; other agents' battle rows cover 1938, 1940 and Hengyang 1944.",
+   "src": [
+    "zh:国民革命军第六十二军",
+    "bk:hsu-chang:277"
+   ]
+  },
+  {
+   "id": "c-a63",
+   "name": "63rd Army",
+   "zh": "第六十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag12",
+   "rows": [
+    {
+     "from": "1940-06-13",
+     "to": "1945-01-11",
+     "place": "Northern Guangdong, Conghua to Yingde and Xinfeng",
+     "ll": [
+      113.7,
+      24.0
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Stayed with the 12th Army Group north of Guangzhou; in spring 1940 the 154th Division was exchanged for the 62nd Army's 152nd, and in January 1945 it was stationed at Wengyuan and Xinfeng after the Hunan-Guangdong-Jiangxi operation.",
+     "src": [
+      "zh:国民革命军第六十三军"
+     ]
+    }
+   ],
+   "note": "Guangdong army of the Yu Hanmou group; existing garrison row covers 1938-40 and 1945.",
+   "src": [
+    "zh:国民革命军第六十三军"
+   ]
+  },
+  {
+   "id": "c-a65",
+   "name": "65th Army",
+   "zh": "第六十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag12",
+   "rows": [
+    {
+     "from": "1938-10-30",
+     "to": "1939-11-26",
+     "place": "Northern Guangdong, around Xinfeng",
+     "ll": [
+      114.2,
+      24.05
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "After Guangzhou the remnants withdrew to Xinfeng to block the Japanese going north; in April 1939 the army moved from the 12th to the 9th Army Group under Miu Peinan.",
+     "src": [
+      "zh:国民革命军第六十五军"
+     ]
+    },
+    {
+     "from": "1939-11-27",
+     "to": "1940-01-10",
+     "place": "Northern Guangdong, Winter Offensive area",
+     "ll": [
+      113.6,
+      24.2
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Took part in the First Battle of Northern Guangdong under Huang Guoliang without notable results.",
+     "src": [
+      "zh:国民革命军第六十五军"
+     ]
+    },
+    {
+     "from": "1940-01-11",
+     "to": "1940-05-21",
+     "place": "Northern Guangdong",
+     "ll": [
+      113.9,
+      24.2
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "In spring 1940 it returned to the 12th Army Group with the 158th, 160th and 187th Divisions but kept its sector in northern Guangdong.",
+     "src": [
+      "zh:国民革命军第六十五军"
+     ]
+    },
+    {
+     "from": "1940-06-13",
+     "to": "1945-01-11",
+     "place": "Northern Guangdong, Xinfeng to Qingyuan",
+     "ll": [
+      113.9,
+      24.0
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Stayed in northern Guangdong until the 1945 campaign; in autumn 1943 the 158th and 154th Divisions were swapped with the 62nd Army.",
+     "src": [
+      "zh:国民革命军第六十五军"
+     ]
+    }
+   ],
+   "note": "Guangdong army; existing rows cover the spring 1940 and January 1945 fighting.",
+   "src": [
+    "zh:国民革命军第六十五军"
+   ]
+  },
+  {
+   "id": "c-a64",
+   "name": "64th Army",
+   "zh": "第六十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag35",
+   "rows": [
+    {
+     "from": "1939-12-31",
+     "to": "1940-01-09",
+     "place": "Wengyuan to Yingde, northern Guangdong",
+     "ll": [
+      113.7,
+      24.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Counter-attacked the Japanese who had reached Wengyuan and joined the 2nd Provisional Army in retaking Qingyuan on 10 January. [[bk:hsu-chang:356]]",
+     "src": [
+      "bk:hsu-chang:356"
+     ]
+    },
+    {
+     "from": "1940-11-18",
+     "to": "1944-10-31",
+     "place": "West River (Xijiang) front, western Guangdong",
+     "ll": [
+      111.8,
+      23.2
+     ],
+     "q": "disputed",
+     "r": 90,
+     "note": "Chinese Wikipedia says the army stayed in Liuzhou on garrison duty after spring 1940, but the Fourth War Area page puts the 64th's garrison zone in southwest Guangdong and Hsu-Chang says it moved into Guangxi from the Seventh War Area only in late September 1944, with Deng leading it against the Japanese on the West River. West River is shown. [[bk:hsu-chang:459]]",
+     "src": [
+      "zh:国民革命军第六十四军",
+      "zh:抗日战争第四战区",
+      "bk:hsu-chang:459"
+     ]
+    },
+    {
+     "from": "1944-12-02",
+     "to": "1945-03-02",
+     "place": "Guode (Pingguo area), western Guangxi",
+     "ll": [
+      107.6,
+      23.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "On reaching Tiandong on 1 December the 62nd went to Jingxi and the 64th stayed at Guode to watch Nanning.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    }
+   ],
+   "note": "Guangdong army of Li Hanhun and then Deng Longguang, in the 35th Army Group from October 1939.",
+   "src": [
+    "zh:国民革命军第六十四军",
+    "zh:抗日战争第四战区",
+    "bk:hsu-chang:459"
+   ]
+  },
+  {
+   "id": "c-a93",
+   "name": "93rd Army",
+   "zh": "第九十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag16",
+   "rows": [
+    {
+     "from": "1944-08-24",
+     "to": "1944-08-31",
+     "place": "Huangshahe and Quanzhou, northeast Guangxi",
+     "ll": [
+      111.1,
+      25.9
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Moved to Guangxi in early August under the 16th Army Group and on 24 August took the outer line at the Huangsha River and Quanzhou north of Guilin; Hsu-Chang says it reached Quanzhou only on 13 September. [[bk:hsu-chang:459]]",
+     "src": [
+      "zh:国民革命军第九十三军",
+      "bk:hsu-chang:459"
+     ]
+    }
+   ],
+   "note": "Army from Guizhou sent to Guangxi in August 1944; existing row covers September-December.",
+   "src": [
+    "zh:国民革命军第九十三军",
+    "bk:hsu-chang:459"
+   ]
+  },
+  {
+   "id": "c-dn19",
+   "name": "New 19th Division",
+   "zh": "新編第十九師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a46",
+   "rows": [
+    {
+     "from": "1939-02",
+     "to": "1939-11-14",
+     "place": "Xiaodong, Qinzhou, with regiments at Fangcheng and Dadong, Guangxi",
+     "ll": [
+      108.55,
+      21.95
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Division headquarters at Xiaodong; one regiment each at Fangcheng, Qinxian and Dadong.",
+     "src": [
+      "zh:国民革命军第四十六军"
+     ]
+    },
+    {
+     "from": "1939-11-15",
+     "to": "1939-11-19",
+     "place": "Xiaodong, Qinzhou Bay",
+     "ll": [
+      108.55,
+      21.95
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Its headquarters at Xiaodong was destroyed on 19 November and the division, short of training and equipment, fell back; Hsu-Chang says to Pancheng and Shangsi. [[bk:hsu-chang:343]]",
+     "src": [
+      "zh:国民革命军第四十六军",
+      "bk:hsu-chang:343"
+     ],
+     "ev": "guangxi"
+    },
+    {
+     "from": "1944-09-01",
+     "to": "1944-11-10",
+     "place": "Guilin outer positions, Guangxi",
+     "ll": [
+      110.3,
+      25.3
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "In the 1944 battle the 175th and New 19th Divisions were placed outside Guilin city.",
+     "src": [
+      "zh:国民革命军第四十六军"
+     ]
+    }
+   ],
+   "note": "Guangxi division formed from local troops in the 46th Army.",
+   "src": [
+    "zh:国民革命军第四十六军",
+    "bk:hsu-chang:343"
+   ]
+  },
+  {
+   "id": "c-d170",
+   "name": "170th Division",
+   "zh": "第一七〇師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a46",
+   "rows": [
+    {
+     "from": "1944-09-01",
+     "to": "1944-11-11",
+     "place": "Guilin city defence command",
+     "ll": [
+      110.3,
+      25.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "The division was placed under the Guilin garrison headquarters; its deputy commander Hu Houji was killed in the breakout on 11 November. [[bk:hsu-chang:461]]",
+     "src": [
+      "zh:国民革命军第四十六军",
+      "bk:hsu-chang:461"
+     ]
+    }
+   ],
+   "note": "Guangxi division (Li Xingshu) of the 46th Army.",
+   "src": [
+    "zh:国民革命军第四十六军",
+    "bk:hsu-chang:461"
+   ]
+  },
+  {
+   "id": "c-d175",
+   "name": "175th Division",
+   "zh": "第一七五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a46",
+   "rows": [
+    {
+     "from": "1944-09-01",
+     "to": "1944-09-30",
+     "place": "Liuzhou, held in readiness",
+     "ll": [
+      109.4,
+      24.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "The division was kept at Liuzhou as the mobile reserve during the September build-up. [[bk:hsu-chang:459]]",
+     "src": [
+      "bk:hsu-chang:459"
+     ]
+    },
+    {
+     "from": "1944-10-01",
+     "to": "1944-11-10",
+     "place": "Outside Guilin city",
+     "ll": [
+      110.3,
+      25.3
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "In the Guilin battle the 175th was placed outside the city.",
+     "src": [
+      "zh:国民革命军第四十六军"
+     ]
+    }
+   ],
+   "note": "Guangxi division of the 46th Army; existing row covers Kunlun Pass.",
+   "src": [
+    "zh:国民革命军第四十六军",
+    "bk:hsu-chang:459"
+   ]
+  },
+  {
+   "id": "c-d155",
+   "name": "155th Division",
+   "zh": "第一五五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a64",
+   "rows": [
+    {
+     "from": "1944-09",
+     "to": "1944-09",
+     "place": "Lianjiang to Wuzhou, Guangdong-Guangxi border",
+     "ll": [
+      110.5,
+      22.2
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "In the Hsi River operations the division was told to follow the Japanese moving north from Lianjiang, where the 23rd Independent Mixed Brigade came out of Leizhou; Chinese Wikipedia says the division was disbanded in July 1945 after Guilin-Liuzhou. [[bk:hsu-chang:459]]",
+     "src": [
+      "bk:hsu-chang:459"
+     ]
+    }
+   ],
+   "note": "Guangdong division; in 1944 part of the 64th Army (it was in the 83rd Army at Shanghai in 1937).",
+   "src": [
+    "bk:hsu-chang:459",
+    "zh:国民革命军第六十四军"
+   ]
+  },
+  {
+   "id": "c-dr5gd",
+   "name": "5th Reserve Division (Guangdong)",
+   "zh": "預備第五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-wa4",
+   "rows": [
+    {
+     "from": "1939-06-28",
+     "to": "1939-07-31",
+     "place": "Xingning, eastern Guangdong",
+     "ll": [
+      115.7,
+      24.15
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "After the Japanese took Shantou on 21 June and Chaoan on 27 June the division massed near Xingning; later positions are not given. [[bk:hsu-chang:523]]",
+     "src": [
+      "bk:hsu-chang:523"
+     ]
+    }
+   ],
+   "note": "Guangdong local division that is distinct from the Jiangxi 5th Reserve Division.",
+   "src": [
+    "bk:hsu-chang:523"
+   ]
+  },
+  {
+   "id": "c-hnpp",
+   "name": "Hainan Peace Preservation Command (Wang Yi)",
+   "zh": "海南保安司令部",
+   "side": "nra",
+   "level": "hq",
+   "parent": "c-wa4",
+   "rows": [
+    {
+     "from": "1939-01",
+     "to": "1939-02-09",
+     "place": "Haikou, Fucheng, Xiuying Fortress and Tianwei Harbour, northern Hainan",
+     "ll": [
+      110.3,
+      20.0
+     ],
+     "q": "approx",
+     "r": 20,
+     "note": "Start date is inferred from the landing. The island was garrisoned by the 11th and 15th Peace Preservation Regiments, seven self-defence companies and a male garrison unit under Wang Yi, assigned by the Fourth War Area. [[bk:hsu-chang:522]]",
+     "src": [
+      "bk:hsu-chang:522"
+     ]
+    },
+    {
+     "from": "1939-02-10",
+     "to": "1939-05-06",
+     "place": "Haikou and the northern and southern coast, Hainan",
+     "ll": [
+      110.0,
+      19.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "After the Japanese Taiwan Composite Brigade landed on 10 February, the peace preservation units fought until all key coastal points were lost on 6 May. [[bk:hsu-chang:522]]",
+     "src": [
+      "bk:hsu-chang:522"
+     ]
+    },
+    {
+     "from": "1939-05-07",
+     "to": "1945-08-14",
+     "place": "Wuzhi (Five Finger) Mountains, interior Hainan",
+     "ll": [
+      109.7,
+      18.9
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "The survivors withdrew to the Five Finger Mountains and fought as guerrillas against the Japanese garrison until the surrender. [[bk:hsu-chang:522]]",
+     "src": [
+      "bk:hsu-chang:522"
+     ]
+    }
+   ],
+   "note": "Provincial peace preservation force on Hainan; the communist Qiongya Column also fought there but is not listed here.",
+   "src": [
+    "bk:hsu-chang:522"
+   ]
+  },
+  {
+   "id": "c-jxzh",
+   "name": "Jingxi Command Post (Indochina border)",
+   "zh": "靖西指揮所",
+   "side": "nra",
+   "level": "hq",
+   "parent": "c-wa4",
+   "rows": [
+    {
+     "from": "1940-01",
+     "to": "1940-12-31",
+     "place": "Jingxi, Guangxi, on the Vietnam border",
+     "ll": [
+      106.4,
+      23.1
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Chinese Wikipedia lists a Jingxi command post under the Fourth War Area in 1940, beside the 16th Army Group; no dates or strength are given.",
+     "src": [
+      "zh:抗日战争第四战区"
+     ]
+    }
+   ],
+   "note": "Fourth War Area border command post at Jingxi.",
+   "src": [
+    "zh:抗日战争第四战区"
+   ]
+  }
+ ],
+ "open": [
+  "46th Army: Chinese Wikipedia says it went to Hunan (Hengyang, Dongting Lake) in 1941 and returned to the Fourth War Area at Liuzhou later; no dates for the move and no book says where it stood in 1941-43, so no rows are given for that gap. The commander list (Zhou Zuhuang to Dec 1942, then Li Xingshu) conflicts with the prose (Li took over in 1941).",
+  "64th Army: Chinese Wikipedia says 'garrisoned Liuzhou' after spring 1940; Hsu-Chang and the Fourth War Area page suggest west Guangdong (West River) until September 1944. Marked disputed.",
+  "66th Army: Hsu-Chang lists it under Ye Zhao at Nanning in 1939-40; Chinese Wikipedia (62nd Army page) says it was disbanded in spring 1940 after the Guangxi battle and its 151st, 159th and 160th Divisions went to the 62nd, 64th and 65th Armies. Not added here; no army page cached.",
+  "Leizhou Peninsula: the books name only the Japanese 23rd Independent Mixed Brigade there; no Chinese regular formation on the peninsula 1940-44 is named. In July 1945 plans one corps of the 2nd Front Army was to take it. Not added.",
+  "Seventh War Area coastal and guerrilla commands (Fujian-Guangdong-Jiangxi border command, East River advance column, Haifeng-Lufeng garrison) are listed by Chinese Wikipedia without dates or commanders; not added.",
+  "12th Army Group 1938-45 is already covered by garrison-south.json; sub-army rows here are placed inside its windows. The 83rd Army (Deng Longguang, 1937-39, disbanded after Guangzhou) has no cached page.",
+  "Guangxi 31st Army: no army page cached; 1940-44 sector rests on Hsu-Chang and the Fourth War Area page only.",
+  "5th Reserve Division (Guangdong) is probably a Guangdong local formation distinct from the existing Jiangxi c-dr5; the book does not say."
+ ]
+}

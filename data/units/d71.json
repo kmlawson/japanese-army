@@ -1,0 +1,105 @@
+{
+ "id": "d71",
+ "name": "71st Division",
+ "ja": "第71師団",
+ "callsign": "命 Mikoto (Life)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Asahikawa, Hokkaido",
+ "raised": "1942-04-16",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered in southern Taiwan; repatriated in early 1946",
+ "tag": "Manchurian border division shipped to Taiwan in 1945",
+ "stays": [
+  {
+   "from": "1942-04-16",
+   "th": "MAN",
+   "army": "kwantung",
+   "place": "Hunchun, eastern Manchuria",
+   "note": "Guarded the Soviet border. A detachment left for Pagan in the Marianas in February 1944."
+  },
+  {
+   "from": "1944-07",
+   "th": "MAN",
+   "army": "kwantung",
+   "place": "Jiamusi, northern Manchuria",
+   "note": "Replaced the 10th Division, which had gone south; trained for its own transfer."
+  },
+  {
+   "from": "1945-02",
+   "th": "FOR",
+   "army": "a40",
+   "place": "Douliu, Taiwan",
+   "note": "Landed at Keelung in February 1945 and took up a line from south of Dajia towards Douliu. Prepared for a landing that did not come. Hayashi says 40th Army headquarters was set up at Kagi on 8 January 1945 under Nakazawa Mitsuo and took the 9th and 71st Divisions [[bk:hayashi-kogun:140]]; it moved to Kyushu in May 1945 [[bk:hayashi-kogun:167]]."
+  },
+  {
+   "from": "1945-05-14",
+   "th": "FOR",
+   "army": "aa10",
+   "place": "Chiayi, Taiwan",
+   "note": "Directly under the 10th Area Army after 40th Army headquarters left for Kyushu; headquarters later at Chiayi. Never fought; malaria made most of the 88th Infantry ill."
+  }
+ ],
+ "regiments": [
+  "87th Infantry (Asahikawa)",
+  "88th Infantry (Asahikawa)",
+  "140th Infantry (Asahikawa)"
+ ],
+ "regimentNote": "The third battalions of the 87th and 88th Infantry went to Pagan in 1944.",
+ "commanders": [
+  {
+   "name": "Tōyama Noboru",
+   "ja": "遠山登",
+   "from": "1942-04-17"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The 71st was formed at Hunchun from the local garrison unit and the 140th Infantry, taken from the 110th Division. It watched the Soviet border for nearly three years while losing detachments to the Pacific and the Kurils. Early in 1945 it was sent to Taiwan, where malaria was its main enemy.",
+ "story": [
+  {
+   "date": "1942-04-16",
+   "title": "Formed on the Soviet border",
+   "text": "The Hunchun garrison supplied the 87th and 88th Infantry, and the 110th Division gave up the 140th."
+  },
+  {
+   "date": "1944-03-20",
+   "title": "A detachment lands on Pagan",
+   "text": "The infantry group headquarters, two infantry battalions, a mountain artillery battalion and an engineer company went to the Marianas as the 5th Expeditionary Unit. Renamed the 9th Independent Mixed Regiment, they were never invaded but suffered from bombing and hunger."
+  },
+  {
+   "date": "1944-07",
+   "title": "Moves to Jiamusi",
+   "text": "The division replaced the 10th and trained for a move to the south. One battalion of the 140th Infantry had already gone to the Kurils."
+  },
+  {
+   "date": "1945-02",
+   "title": "Arrives in Taiwan",
+   "text": "It took up positions around Chiayi. Malaria spread through the ranks, affecting more than 80 per cent of the 88th Infantry."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:71st Division (Imperial Japanese Army)",
+  "ja:第71師団 (日本軍)",
+  "ja:第110師団 (日本軍)",
+  "ja:第1方面軍 (日本軍)",
+  "ja:第40軍 (日本軍)",
+  "https://www.jacar.go.jp/exhibition/glossary/term/0100-0040-0090-0010-0010-0050.html",
+  "bk:hayashi-kogun:140",
+  "bk:hayashi-kogun:167"
+ ],
+ "uncertain": [
+  "The 1st Area Army page lists the division under 2nd Army in 1943; its other intermediate commands in Manchuria are not dated, so Kwantung Army is used throughout.",
+  "EN says the divisional headquarters went to Pagan; JA says only the infantry group headquarters. JA followed.",
+  "EN says the infantry regiments were broken up on Taiwan; JA still lists them at the end of the war.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Tōyama Noboru."
+ ],
+ "weak": [
+  [
+   "1945-02",
+   "",
+   "Malaria: over 80 percent of the 88th Infantry fell ill, about 2 percent died (JACAR; [[ja:第71師団 (日本軍)]]). No strength figure for the division as a whole"
+  ]
+ ]
+}

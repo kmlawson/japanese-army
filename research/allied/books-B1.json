@@ -1,0 +1,1536 @@
+{
+ "agent": "B1",
+ "units": [
+  {
+   "id": "us-1mardiv",
+   "name": "1st Marine Division (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-08-07",
+     "to": "1942-12-22",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "vs": [
+      "x-ichiki",
+      "x-kawaguchi",
+      "d2"
+     ],
+     "note": "Landing force of Task Force 62.8; most of the division left in late December 1942. Rottman lists 28,672 Marines as eventually fighting on Guadalcanal and Tulagi.",
+     "src": [
+      "bk:rottman-usmc:276"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-7thmar",
+   "name": "7th Marines (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-09-18",
+     "to": "1943-01-05",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "vs": [
+      "d2"
+     ],
+     "note": "Arrived with the 1st Battalion, 11th Marines and detachments; attached to 1st Marine Division.",
+     "src": [
+      "bk:rottman-usmc:276",
+      "bk:rottman-usmc:278"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2mar",
+   "name": "2d Marines (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-08-07",
+     "to": "1943-02-08",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Attached to 1st Marine Division from 26 July 1942 to 4 January 1943, then reassigned to the Advance Echelon, 2d Marine Division.",
+     "src": [
+      "bk:rottman-usmc:277",
+      "bk:rottman-usmc:278"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-8thmar",
+   "name": "8th Marines (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-11-04",
+     "to": "1943-02-08",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "approx",
+     "vs": [],
+     "note": "Late-arriving reinforcement attached to 1st Marine Division until 4 January 1943; start date is the first listed arrival date for the group.",
+     "src": [
+      "bk:rottman-usmc:277",
+      "bk:rottman-usmc:278"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1raider",
+   "name": "1st Raider Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-08-07",
+     "to": "1942-10-16",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "vs": [
+      "x-kawaguchi"
+     ],
+     "note": "Merged with the 1st Parachute Battalion as a provisional Raider-Parachute Battalion 3 to 17 September; made the Tasimboko raid 8 September and fought Edson's Ridge 12 to 14 September.",
+     "src": [
+      "bk:rottman-usmc:276",
+      "bk:rottman-usmc:277"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1parabn",
+   "name": "1st Parachute Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-08-07",
+     "to": "1942-09-18",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "vs": [
+      "x-kawaguchi"
+     ],
+     "note": "Consolidated with the 1st Raider Battalion in September; fought at Edson's Ridge.",
+     "src": [
+      "bk:rottman-usmc:276",
+      "bk:rottman-usmc:277"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2raider",
+   "name": "2d Raider Battalion",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-11-04",
+     "to": "1942-12-17",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "approx",
+     "vs": [
+      "d38"
+     ],
+     "note": "HQ and Companies C and E arrived first; the November Long Patrol harassed the 230th Infantry and a battalion of the 228th, killing 488.",
+     "src": [
+      "bk:rottman-usmc:276",
+      "bk:rottman-usmc:281"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-americal",
+   "name": "Americal Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-10-13",
+     "to": "1943-02-08",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "vs": [
+      "d2",
+      "d38"
+     ],
+     "note": "164th Infantry arrived 13 October; the division arrived in echelons to 8 December, when its commander took command of all forces ashore (\"CACTUS Corps\"). 16,728 men on 7 January 1943; regiments 132d, 147th (separate), 164th, 182d.",
+     "src": [
+      "bk:rottman-usmc:278",
+      "bk:rottman-usmc:279"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-164inf",
+   "name": "164th Infantry Regiment",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1942-10-13",
+     "to": "1943-02-08",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "vs": [
+      "d2"
+     ],
+     "note": "First U.S. Army unit on the island; helped hold the perimeter against the 2d Division attack of 23 to 26 October.",
+     "src": [
+      "bk:rottman-usmc:279",
+      "bk:morton-strategy:345"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-25infdiv",
+   "name": "25th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1942-12-17",
+     "to": "1943-02-08",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Arrived 17 December to 4 January; 12,629 men on 7 January 1943; 27th, 35th and 161st Infantry.",
+     "src": [
+      "bk:rottman-usmc:279"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-xivcorps",
+   "name": "XIV Corps",
+   "nation": "US",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1943-01-02",
+     "to": "1943-02-08",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Redesignated from Commanding General, Guadalcanal on 2 January 1943; about 32,000 Army troops on the island at that time.",
+     "src": [
+      "bk:rottman-usmc:279"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nz-fijicommando",
+   "name": "1st Commando, Fiji Guerrillas (one platoon)",
+   "nation": "NZ",
+   "branch": "army",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1942-12-23",
+     "to": "1943-02-08",
+     "place": "Guadalcanal",
+     "ll": [
+      160.0,
+      -9.4
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Patrols attached to XIV Corps.",
+     "src": [
+      "bk:rottman-usmc:280"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-vac",
+   "name": "V Amphibious Corps",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-26",
+     "place": "Iwo Jima",
+     "ll": [
+      141.32,
+      24.78
+     ],
+     "q": "sure",
+     "vs": [
+      "d109b"
+     ],
+     "note": "Landing Force, Task Group 56.1; 71,245 troops including 65,953 Marines; secured the island 26 March 1945.",
+     "src": [
+      "bk:rottman-usmc:348"
+     ]
+    },
+    {
+     "from": "1944-06-15",
+     "to": "1944-08-10",
+     "place": "Saipan",
+     "ll": [
+      145.75,
+      15.2
+     ],
+     "q": "sure",
+     "vs": [
+      "d43",
+      "x-imb47"
+     ],
+     "note": "Northern Troops and Landing Force: 66,779 troops, 47,510 of them Marines; Saipan then Tinian (landing 24 July).",
+     "src": [
+      "bk:rottman-usmc:319"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-4mardiv",
+   "name": "4th Marine Division (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-16",
+     "place": "Iwo Jima",
+     "ll": [
+      141.32,
+      24.78
+     ],
+     "q": "sure",
+     "vs": [
+      "d109b"
+     ],
+     "note": "18,241 men before attachments; 23d, 24th and 25th Marines; landed on D-Day with the 5th.",
+     "src": [
+      "bk:rottman-usmc:350",
+      "bk:rottman-usmc:351"
+     ]
+    },
+    {
+     "from": "1944-06-15",
+     "to": "1944-08-10",
+     "place": "Saipan",
+     "ll": [
+      145.75,
+      15.2
+     ],
+     "q": "sure",
+     "vs": [
+      "d43"
+     ],
+     "note": "21,618 men; landed south of Charan Kanoa on D-Day; later Tinian.",
+     "src": [
+      "bk:rottman-usmc:323"
+     ]
+    },
+    {
+     "from": "1944-01-31",
+     "to": "1944-02-08",
+     "place": "Roi-Namur",
+     "ll": [
+      167.46,
+      9.4
+     ],
+     "q": "sure",
+     "vs": [
+      "x-amph1"
+     ],
+     "note": "Northern Troops and Landing Forces (TG 56.2); 25th Marines took five small islands on 31 January, RCT 23 took Roi and RCT 24 Namur on 1 to 2 February; campaign credit 1 to 8 February.",
+     "src": [
+      "bk:rottman-usmc:311",
+      "bk:rottman-usmc:312",
+      "bk:rottman-usmc:313"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-5mardiv",
+   "name": "5th Marine Division (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-02-19",
+     "to": "1945-03-16",
+     "place": "Iwo Jima",
+     "ll": [
+      141.32,
+      24.78
+     ],
+     "q": "sure",
+     "vs": [
+      "d109b"
+     ],
+     "note": "18,311 men before attachments; 26th Marines were the corps reserve until committed on D-Day.",
+     "src": [
+      "bk:rottman-usmc:352"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-3mardiv",
+   "name": "3d Marine Division (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1945-02-21",
+     "to": "1945-03-16",
+     "place": "Iwo Jima",
+     "ll": [
+      141.32,
+      24.78
+     ],
+     "q": "sure",
+     "vs": [
+      "d109b"
+     ],
+     "note": "Expeditionary Troops Reserve until released to VAC 23 February; the 21st Marines landed 21 February, division HQ and 9th Marines on 24 February; the 3d Marines stayed afloat until leaving for Guam 5 March.",
+     "src": [
+      "bk:rottman-usmc:356"
+     ]
+    },
+    {
+     "from": "1944-07-21",
+     "to": "1944-08-10",
+     "place": "Guam",
+     "ll": [
+      144.78,
+      13.44
+     ],
+     "q": "sure",
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "note": "20,338 men.",
+     "src": [
+      "bk:rottman-usmc:335"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-147inf",
+   "name": "147th Infantry Regiment (Separate)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1945-03-21",
+     "to": "1945-05-31",
+     "place": "Iwo Jima",
+     "ll": [
+      141.32,
+      24.78
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Remainder of the regiment arrived 21 March and took over security 26 March under the Army Garrison Force; its mop-up killed 1,602 and captured 867 by the end of May.",
+     "src": [
+      "bk:rottman-usmc:350",
+      "bk:rottman-usmc:358"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-2mardiv",
+   "name": "2d Marine Division (Reinforced)",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-06-16",
+     "to": "1944-08-10",
+     "place": "Saipan",
+     "ll": [
+      145.75,
+      15.2
+     ],
+     "q": "sure",
+     "vs": [
+      "d43"
+     ],
+     "note": "21,746 men; landed 16 June north of Charan Kanoa (6th and 8th Marines); later Tinian.",
+     "src": [
+      "bk:rottman-usmc:320",
+      "bk:rottman-usmc:323"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-27infdiv",
+   "name": "27th Infantry Division (Reinforced)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-06-16",
+     "to": "1944-07-09",
+     "place": "Saipan",
+     "ll": [
+      145.75,
+      15.2
+     ],
+     "q": "sure",
+     "vs": [
+      "d43"
+     ],
+     "note": "16,404 men; Joint Expeditionary Force reserve, ashore 16 to 20 June as Expeditionary Troops Reserve, committed 18 June.",
+     "src": [
+      "bk:rottman-usmc:319",
+      "bk:rottman-usmc:325"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-1provmarbde",
+   "name": "1st Provisional Marine Brigade",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-06-15",
+     "to": "1944-08-10",
+     "place": "Guam",
+     "ll": [
+      144.78,
+      13.44
+     ],
+     "q": "sure",
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "note": "VAC floating reserve off Saipan until released for the Guam assault on 15 June.",
+     "src": [
+      "bk:rottman-usmc:319"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-77infdiv",
+   "name": "77th Infantry Division (Reinforced)",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-07-21",
+     "to": "1944-08-10",
+     "place": "Guam",
+     "ll": [
+      144.78,
+      13.44
+     ],
+     "q": "sure",
+     "vs": [
+      "d29",
+      "x-imb48"
+     ],
+     "note": "General reserve (Task Group 51.8), later committed to Guam; a combat team went to the 1st Marine Brigade.",
+     "src": [
+      "bk:rottman-usmc:319",
+      "bk:rottman-usmc:339"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-7infdiv",
+   "name": "7th Infantry Division",
+   "nation": "US",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-01",
+     "to": "1944-02-05",
+     "place": "Kwajalein",
+     "ll": [
+      167.73,
+      8.72
+     ],
+     "q": "sure",
+     "vs": [
+      "x-amph1"
+     ],
+     "note": "Southern Troops and Landing Forces (TG 56.1), attached to V Amphibious Corps; seized Kwajalein, Ebeye and adjacent islands.",
+     "src": [
+      "bk:rottman-usmc:312"
+     ]
+    },
+    {
+     "from": "1943-05-11",
+     "to": "1943-05-30",
+     "place": "Attu",
+     "ll": [
+      173.2,
+      52.9
+     ],
+     "q": "sure",
+     "vs": [
+      "x-attu"
+     ],
+     "note": "Landed 11 or 12 May; Maj. Gen. Brown relieved 16 May by Maj. Gen. Landrum; island secured about two weeks after that. Dunnigan gives 10,000 landing.",
+     "src": [
+      "bk:morton-strategy:431",
+      "bk:dunnigan-encyc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-106inf",
+   "name": "106th Infantry Regiment (27th Infantry Division)",
+   "nation": "US",
+   "branch": "army",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-02-17",
+     "to": "1944-02-21",
+     "place": "Eniwetok",
+     "ll": [
+      162.3,
+      11.35
+     ],
+     "q": "sure",
+     "vs": [
+      "x-amph1"
+     ],
+     "note": "Took Eniwetok Island, reinforced by the 3rd Battalion, 22nd Marines; its 2nd Battalion had secured Majuro Atoll 30 January to 1 February.",
+     "src": [
+      "bk:rottman-usmc:312",
+      "bk:rottman-usmc:316"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-22mar",
+   "name": "22d Marines",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "regiment",
+   "rows": [
+    {
+     "from": "1944-02-17",
+     "to": "1944-02-23",
+     "place": "Eniwetok",
+     "ll": [
+      162.3,
+      11.35
+     ],
+     "q": "sure",
+     "vs": [
+      "x-amph1"
+     ],
+     "note": "Seized Engebi and Parry Islands; Tactical Group 1, VAC commanded the Eniwetok force (Operation Catchpole).",
+     "src": [
+      "bk:rottman-usmc:316"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-tg1vac",
+   "name": "Tactical Group 1, VAC",
+   "nation": "US",
+   "branch": "usmc",
+   "level": "task-force",
+   "rows": [
+    {
+     "from": "1944-03-07",
+     "to": "1944-04-05",
+     "place": "Lesser Marshalls",
+     "ll": [
+      171.1,
+      7.1
+     ],
+     "q": "sure",
+     "vs": [],
+     "note": "Conducted the Lesser Marshalls Operation, securing mostly unoccupied atolls (Wotho, Ujae, Lae, Namu, Ebon, Bikini, Rongelap and others).",
+     "src": [
+      "bk:rottman-usmc:316"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-xvcorps",
+   "name": "XV Indian Corps",
+   "nation": "IN",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-03-01",
+     "place": "Arakan",
+     "ll": [
+      92.4,
+      20.8
+     ],
+     "q": "sure",
+     "vs": [
+      "d55"
+     ],
+     "note": "Lt. Gen. A. F. P. Christison, who took command on 15 November 1943; ordered the January 1944 attack on Razabil and Buthidaung. 3,506 casualties in the Admin Box battle.",
+     "src": [
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:chPostscript"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-5div",
+   "name": "5th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-01-08",
+     "to": "1944-02-24",
+     "place": "Maungdaw",
+     "ll": [
+      92.37,
+      20.82
+     ],
+     "q": "sure",
+     "vs": [
+      "d55"
+     ],
+     "note": "Maj. Gen. H. R. Briggs; 9th, 123rd and 161st Indian Brigades; west of the Mayu Range; 2nd West Yorkshires (9th Brigade) occupied Maungdaw 8 January and the Admin Box; the siege was broken 22 February when the 3/7th Rajputs met the Box garrison in the Ngakyedauk Pass. Later moved to Imphal.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:chTimeline"
+     ]
+    },
+    {
+     "from": "1944-03-31",
+     "to": "1944-06-22",
+     "place": "Imphal",
+     "ll": [
+      93.94,
+      24.82
+     ],
+     "q": "sure",
+     "vs": [
+      "d33",
+      "d15",
+      "d31"
+     ],
+     "note": "Two brigades flown to Imphal to defend the Ukhrul area; in the fighting there by the end of April; its units met the Kohima relief force on 22 June.",
+     "src": [
+      "bk:pacific-companion:107",
+      "bk:pacific-companion:109"
+     ]
+    },
+    {
+     "from": "1945-03-24",
+     "to": "1945-05-06",
+     "place": "Meiktila-Rangoon road",
+     "ll": [
+      96.0,
+      19.5
+     ],
+     "q": "approx",
+     "vs": [
+      "d15",
+      "d31",
+      "d33",
+      "d53",
+      "d18",
+      "d49"
+     ],
+     "note": "Leapfrogged with the 17th Indian Division down the Meiktila-Rangoon road with air resupply.",
+     "src": [
+      "bk:pacific-companion:116"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-7div",
+   "name": "7th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-04",
+     "to": "1944-02-24",
+     "place": "Sinzweya",
+     "ll": [
+      92.4,
+      20.8
+     ],
+     "q": "sure",
+     "vs": [
+      "d55"
+     ],
+     "note": "Maj. Gen. F. W. Messervy; 33rd, 89th and 114th Indian Brigades; HQ attacked 6 February and fell back to the Admin Box; its base at Sinzweya was never overrun. Over half of XV Corps casualties.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:chPostscript"
+     ]
+    },
+    {
+     "from": "1944-04-20",
+     "to": "1944-06-22",
+     "place": "Kohima",
+     "ll": [
+      94.1,
+      25.67
+     ],
+     "q": "sure",
+     "vs": [
+      "d31",
+      "d15"
+     ],
+     "note": "Sent in after the garrison was relieved on 20 April as a second major reinforcement; pushed south with the 2nd British Division against the 31st and 15th Divisions. Holland notes Messervy and Brigadier Evans fought there after the Admin Box.",
+     "src": [
+      "bk:pacific-companion:109",
+      "bk:holland-burma44:chPostscript"
+     ]
+    },
+    {
+     "from": "1945-02-14",
+     "to": "1945-03-03",
+     "place": "Nyaungu",
+     "ll": [
+      94.9,
+      21.17
+     ],
+     "q": "sure",
+     "vs": [
+      "d15",
+      "d31",
+      "d33",
+      "d53",
+      "d18",
+      "d49"
+     ],
+     "note": "IV Corps; crossed and landed at Nyaungu on 14 February against minimal opposition.",
+     "src": [
+      "bk:pacific-companion:116"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-9bde",
+   "name": "9th Indian Infantry Brigade",
+   "nation": "IN",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-02-06",
+     "to": "1944-02-22",
+     "place": "Sinzweya",
+     "ll": [
+      92.4,
+      20.8
+     ],
+     "q": "sure",
+     "vs": [
+      "d55"
+     ],
+     "note": "Brig. G. C. Evans, ordered on 6 February to take command of the Admin Box and hold at all costs; 2nd West Yorkshires, 3/9th Jats, 3/14th Punjab.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:chTimeline"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-26div",
+   "name": "26th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-05",
+     "to": "1944-03-01",
+     "place": "Arakan",
+     "ll": [
+      92.4,
+      20.8
+     ],
+     "q": "sure",
+     "vs": [
+      "d55"
+     ],
+     "note": "Maj. Gen. C. E. N. Lomax; 4th, 36th and 71st Indian Brigades. Placed under XV Corps on 5 February; the 1st Lincolnshire (71st Brigade) made contact with the Box on 15 February.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:chTimeline"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-36div",
+   "name": "36th British Division",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-15",
+     "to": "1944-03-01",
+     "place": "Chittagong",
+     "ll": [
+      91.83,
+      22.34
+     ],
+     "q": "approx",
+     "vs": [
+      "d55"
+     ],
+     "note": "In Calcutta at the end of January, brought to Chittagong as reserve to replace the 26th Indian Division, and into action late in the Admin Box battle.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:chTimeline"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-81wadiv",
+   "name": "81st West African Division",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-01-01",
+     "to": "1944-03-01",
+     "place": "Kaladan Valley",
+     "ll": [
+      92.9,
+      20.7
+     ],
+     "q": "approx",
+     "vs": [
+      "d55"
+     ],
+     "note": "Two brigades in the Kaladan Valley, supplied entirely by air; the 81st Reconnaissance Regiment was attached to the 26th Indian Division.",
+     "src": [
+      "bk:holland-burma44:chOOB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-25div",
+   "name": "25th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-02-24",
+     "to": "1944-03-31",
+     "place": "Arakan",
+     "ll": [
+      92.4,
+      20.8
+     ],
+     "q": "approx",
+     "vs": [
+      "d55"
+     ],
+     "note": "Brought up to replace the 5th Indian Division later in February 1944.",
+     "src": [
+      "bk:holland-burma44:chOOB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-25dragoons",
+   "name": "25th Dragoons",
+   "nation": "IN",
+   "branch": "army",
+   "level": "battalion",
+   "rows": [
+    {
+     "from": "1944-02-04",
+     "to": "1944-02-22",
+     "place": "Sinzweya",
+     "ll": [
+      92.4,
+      20.8
+     ],
+     "q": "sure",
+     "vs": [
+      "d55"
+     ],
+     "note": "Tank regiment; a squadron crossed the Ngakyedauk Pass to the Admin Box on 4 February and helped clear Artillery Hill on 11 February.",
+     "src": [
+      "bk:holland-burma44:chOOB",
+      "bk:holland-burma44:chTimeline"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-14army",
+   "name": "Fourteenth Army",
+   "nation": "UK",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1943-10-01",
+     "to": "1944-03-01",
+     "place": "Comilla",
+     "ll": [
+      91.18,
+      23.46
+     ],
+     "q": "sure",
+     "vs": [
+      "d55"
+     ],
+     "note": "Newly formed, under Gen. William Slim from October 1943; Slim ordered the 26th Indian Division south on 4 and 5 February 1944 from his headquarters at Comilla.",
+     "src": [
+      "bk:holland-burma44:chTimeline",
+      "bk:holland-burma44:ch15"
+     ]
+    },
+    {
+     "from": "1944-12-01",
+     "to": "1945-05-06",
+     "place": "Central Burma",
+     "ll": [
+      95.5,
+      22.0
+     ],
+     "q": "sure",
+     "vs": [
+      "d15",
+      "d31",
+      "d33",
+      "d53",
+      "d18",
+      "d49"
+     ],
+     "note": "Gen. Slim; Operation Extended Capital drew the Burma Area Army onto the Irrawaddy while IV Corps took Meiktila; XXXIII Corps acted as the hammer.",
+     "src": [
+      "bk:pacific-companion:115",
+      "bk:pacific-companion:116"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-ivcorps",
+   "name": "IV Corps",
+   "nation": "IN",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-03-08",
+     "to": "1944-07-18",
+     "place": "Imphal",
+     "ll": [
+      93.94,
+      24.82
+     ],
+     "q": "sure",
+     "vs": [
+      "d33",
+      "d15",
+      "d31"
+     ],
+     "note": "Lt. Gen. Scoones (per the page); the Pacific War Companion lists 17th, 20th and 23rd Indian Divisions, 254th Armoured Brigade and 50th Indian Parachute Brigade; supplied by air.",
+     "src": [
+      "bk:pacific-companion:108"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-17div",
+   "name": "17th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-03-08",
+     "to": "1944-04-05",
+     "place": "Tiddim road",
+     "ll": [
+      93.7,
+      23.6
+     ],
+     "q": "sure",
+     "vs": [
+      "d33"
+     ],
+     "note": "Attacked by the 33rd Division; withdrew to Imphal by 5 April with difficulty, then covered the southern entrances to the plain.",
+     "src": [
+      "bk:pacific-companion:108",
+      "bk:pacific-companion:109"
+     ]
+    },
+    {
+     "from": "1945-02-21",
+     "to": "1945-03-24",
+     "place": "Meiktila",
+     "ll": [
+      95.86,
+      20.88
+     ],
+     "q": "sure",
+     "vs": [
+      "d15",
+      "d31",
+      "d33",
+      "d53",
+      "d18",
+      "d49"
+     ],
+     "note": "With the 255th Armoured Brigade attacked toward Meiktila on 21 February, seized it 3 March, held it by air supply; relieved 22 to 24 March. Later leapfrogged with the 5th Indian Division toward Rangoon.",
+     "src": [
+      "bk:pacific-companion:116"
+     ]
+    },
+    {
+     "from": "1942-02-23",
+     "to": "1942-02-23",
+     "place": "Sittang River",
+     "ll": [
+      97.0,
+      17.3
+     ],
+     "q": "sure",
+     "vs": [
+      "d33"
+     ],
+     "note": "Temporarily erased as a fighting force at the Sittang River east of Rangoon, two-thirds of its personnel trapped when the bridge was demolished; this fatally weakened the defence of Rangoon.",
+     "src": [
+      "bk:pacific-companion:72"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-20div",
+   "name": "20th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-03-08",
+     "to": "1944-06-22",
+     "place": "Imphal",
+     "ll": [
+      93.94,
+      24.82
+     ],
+     "q": "sure",
+     "vs": [
+      "d33",
+      "d15"
+     ],
+     "note": "Withdrew to Imphal by 5 April, inflicting heavy damage on the Japanese, then held the north and northeast of the plain.",
+     "src": [
+      "bk:pacific-companion:108",
+      "bk:pacific-companion:109"
+     ]
+    },
+    {
+     "from": "1944-12-01",
+     "to": "1945-02-12",
+     "place": "Shwebo",
+     "ll": [
+      95.7,
+      22.57
+     ],
+     "q": "approx",
+     "vs": [
+      "d15",
+      "d31",
+      "d33",
+      "d53",
+      "d18",
+      "d49"
+     ],
+     "note": "Crossed the Chindwin early December across the Shwebo Plain, then the Irrawaddy south of Mandalay on 12 February 1945.",
+     "src": [
+      "bk:pacific-companion:115",
+      "bk:pacific-companion:116"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-23div",
+   "name": "23rd Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-04-01",
+     "to": "1944-06-22",
+     "place": "Shenam",
+     "ll": [
+      94.2,
+      24.3
+     ],
+     "q": "sure",
+     "vs": [
+      "d33"
+     ],
+     "note": "Moved into the Shenam region southeast of the plain.",
+     "src": [
+      "bk:pacific-companion:109"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-50parabde",
+   "name": "50th Indian Parachute Brigade",
+   "nation": "IN",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-03-21",
+     "to": "1944-03-28",
+     "place": "Sangshak",
+     "ll": [
+      94.4,
+      25.1
+     ],
+     "q": "sure",
+     "vs": [
+      "d31",
+      "d15"
+     ],
+     "note": "Staunch defense at Sangshak that held up the Japanese advance toward Kohima and Imphal.",
+     "src": [
+      "bk:pacific-companion:108"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-161bde",
+   "name": "161st Indian Infantry Brigade",
+   "nation": "IN",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1944-03-31",
+     "to": "1944-04-20",
+     "place": "Kohima",
+     "ll": [
+      94.1,
+      25.67
+     ],
+     "q": "sure",
+     "vs": [
+      "d31"
+     ],
+     "note": "Flown from the 5th Indian Division in the Arakan to Kohima at the end of March; fought an attritional battle there until the garrison was relieved on 20 April.",
+     "src": [
+      "bk:pacific-companion:109",
+      "bk:holland-burma44:chOOB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-2div",
+   "name": "2nd British Division",
+   "nation": "UK",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-04-20",
+     "to": "1944-06-22",
+     "place": "Kohima",
+     "ll": [
+      94.1,
+      25.67
+     ],
+     "q": "sure",
+     "vs": [
+      "d31"
+     ],
+     "note": "Sent from India via Dimapur under the new XXXIII Corps to relieve Kohima.",
+     "src": [
+      "bk:pacific-companion:109"
+     ]
+    },
+    {
+     "from": "1945-02-24",
+     "to": "1945-03-21",
+     "place": "Irrawaddy south of Mandalay",
+     "ll": [
+      96.0,
+      21.8
+     ],
+     "q": "approx",
+     "vs": [
+      "d15",
+      "d31",
+      "d33",
+      "d53",
+      "d18",
+      "d49"
+     ],
+     "note": "Crossed the Irrawaddy south of Mandalay on 24 February 1945.",
+     "src": [
+      "bk:pacific-companion:116"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk-xxxiiicorps",
+   "name": "XXXIII Corps",
+   "nation": "UK",
+   "branch": "army",
+   "level": "corps",
+   "rows": [
+    {
+     "from": "1944-04-01",
+     "to": "1944-06-22",
+     "place": "Dimapur",
+     "ll": [
+      93.73,
+      25.9
+     ],
+     "q": "approx",
+     "vs": [
+      "d31"
+     ],
+     "note": "Activated to relieve pressure on Kohima.",
+     "src": [
+      "bk:pacific-companion:109"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-1army-hukawng",
+   "name": "Chinese First Army (Hukawng Valley)",
+   "nation": "CN",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1944-01-15",
+     "to": "1944-06-16",
+     "place": "Kamaing",
+     "ll": [
+      96.7,
+      25.5
+     ],
+     "q": "sure",
+     "vs": [
+      "d18"
+     ],
+     "note": "Two or three divisions attacking the 18th Division from the Hukawng Valley south to the Kamaing district from mid-January 1944; Chinese troops pushed to Kamaing on 16 June.",
+     "src": [
+      "bk:hayashi-kogun:95",
+      "bk:hayashi-kogun:97"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-yunnan-force",
+   "name": "Chinese forces on the Upper Salween (Yunnan)",
+   "nation": "CN",
+   "branch": "army",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1944-05-01",
+     "to": "1944-12-31",
+     "place": "Lungling",
+     "ll": [
+      98.7,
+      24.6
+     ],
+     "q": "approx",
+     "vs": [
+      "d56"
+     ],
+     "note": "Hayashi counts no fewer than ten divisions crossing the Upper Salween in early 1944 and about 16 by May, at Lameng, Tengchung and Lungling, against the 56th Division.",
+     "src": [
+      "bk:hayashi-kogun:95",
+      "bk:hayashi-kogun:98"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-19div",
+   "name": "19th Indian Division",
+   "nation": "IN",
+   "branch": "army",
+   "level": "division",
+   "rows": [
+    {
+     "from": "1944-12-01",
+     "to": "1945-03-21",
+     "place": "Mandalay",
+     "ll": [
+      96.08,
+      21.97
+     ],
+     "q": "sure",
+     "vs": [
+      "d15"
+     ],
+     "note": "Crossed the Chindwin early December 1944, then crossed the Irrawaddy north of Mandalay on 7 and 11 January 1945 and drove on Mandalay (Fort Dufferin).",
+     "src": [
+      "bk:pacific-companion:115",
+      "bk:pacific-companion:116"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-255armdbde",
+   "name": "255th Indian Armoured Brigade",
+   "nation": "IN",
+   "branch": "army",
+   "level": "brigade",
+   "rows": [
+    {
+     "from": "1945-02-14",
+     "to": "1945-03-24",
+     "place": "Meiktila",
+     "ll": [
+      95.86,
+      20.88
+     ],
+     "q": "sure",
+     "vs": [
+      "d15",
+      "d31",
+      "d33",
+      "d53",
+      "d18",
+      "d49"
+     ],
+     "note": "Reinforced the Nyaungu bridgehead, then attacked Meiktila with the 17th Indian Division.",
+     "src": [
+      "bk:pacific-companion:116"
+     ]
+    }
+   ]
+  }
+ ]
+}

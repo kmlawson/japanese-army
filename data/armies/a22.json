@@ -1,0 +1,76 @@
+{
+ "id": "a22",
+ "name": "22nd Army",
+ "ja": "第22軍",
+ "callsign": "和 Wa",
+ "level": "army",
+ "theatre": "SCH",
+ "hq": "Nanning → Hainan Island (from late 1940)",
+ "periods": [
+  {
+   "from": "1940-02-09",
+   "to": "1940-11-19"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1940-02-09",
+   "army": "scaa"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Kuno Seiichi",
+   "ja": "久納誠一",
+   "from": "1940-02-10"
+  }
+ ],
+ "tag": "Held Nanning and forced its way into French Indochina",
+ "summary": "The 22nd Army was formed at Nanning in February 1940 to hold southern Guangxi. It kept the road from Indochina closed and raided Chinese supply lines near the border. In September 1940 its 5th Division crossed into Tonkin hours after an agreement with the French had been signed and fought the garrison at Lang Son. The attack went against instructions, and commanders were removed for it. With troops now based in Indochina, Nanning was abandoned and the army was abolished in November.",
+ "story": [
+  {
+   "date": "1940-02-09",
+   "title": "Formed at Nanning",
+   "text": "The headquarters took over the troops that had survived the Kunlun Pass battle, under the new South China Area Army."
+  },
+  {
+   "date": "1940-09-22",
+   "title": "Attack at Lang Son",
+   "text": "The 5th Division crossed the frontier at Dong Dang without waiting for the agreed entry by sea. The French garrison at Lang Son surrendered on the 25th."
+  },
+  {
+   "date": "1940-11-19",
+   "title": "Abolished",
+   "text": "Nanning was evacuated around the end of October and the army was dissolved."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1940-02",
+   "title": "On formation",
+   "items": [
+    "5th Division",
+    "Guards Mixed Brigade",
+    "Taiwan Mixed Brigade"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第22軍 (日本軍)",
+  "ja:第5師団 (日本軍)",
+  "ja:南支那方面軍",
+  "en:Twenty-Second Army (Japan)",
+  "en:Japanese invasion of French Indochina",
+  "bk:zh-atlas:128",
+  "bk:senshi-090:88",
+  "bk:senshi-090:291"
+ ],
+ "uncertain": [
+  "The end date is given as 9 or 19 November 1940; the English page conflicts with both.",
+  "The callsign comes from the English page only.",
+  "Japanese losses in the border fighting are given as 67 to 71 killed and 205 to 230 wounded.",
+  "The Chinese atlas says that after the Japanese seized Longzhou in July 1940 and moved into Tonkin in September, Chinese troops retook Longzhou and Nanning and by the end of November 1940 had driven the Japanese out of southern Guangxi entirely [[bk:zh-atlas:128]]; the Japanese pages give the evacuation of Nanning as late October and the army's dissolution on 19 November.",
+  "The 22nd Army's order of battle was issued on 9 February 1940 and its headquarters finished forming on 14 February, with the 5th Division and the Guards and Taiwan Mixed Brigades [[bk:senshi-090:88]]. On 12 October the 5th Division was taken out of its order of battle and sent to Shanghai; the main body left Nanning by mid-November, the headquarters and the Taiwan brigade moved to Hainan, the Guards division to Zhongshan, and the dissolution was ordered on 19 November [[bk:senshi-090:291]]."
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "id": "d24",
+ "name": "24th Division",
+ "ja": "第24師団",
+ "callsign": "山 Yama (Mountain)",
+ "kind": "division",
+ "cohort": "new39",
+ "home": "Harbin, Manchuria",
+ "raised": "1939-10-06",
+ "ended": "1945-06-30",
+ "fate": "destroyed",
+ "fateNote": "Organised resistance ended at Makabe, southern Okinawa, June 1945.",
+ "tag": "Border guard from Manchuria lost on Okinawa",
+ "stays": [
+  {
+   "from": "1939-10-06",
+   "th": "MAN",
+   "army": "a5",
+   "place": "Harbin and the eastern Manchurian border",
+   "note": "Formed from two regiments already in Manchuria and one from Japan; border defence under 5th Army."
+  },
+  {
+   "from": "1944-07",
+   "th": "FOR",
+   "army": "a32",
+   "place": "Okinawa (landed), then southern Okinawa",
+   "note": "Landed in July and dug in on the island. It took over the 9th Division's sector after that division left for Formosa in November and December. Army reserve until 23 April 1945; the 22nd Infantry's 2nd and 3rd Battalions were sent to reinforce the 62nd Division soon after 1 April. Hayashi has the 24th as the second wave of the 32nd Army's counter-attack that began on the night of 8 April 1945, behind the 62nd Division and until it was called off on 13 April [[bk:hayashi-kogun:142]]; this conflicts with the army-reserve reading above. Marston calls it the one Okinawa formation whose parts had a record of working together, though diluted by improvised units added to it [[bk:pacific-companion:221]]."
+  }
+ ],
+ "regiments": [
+  "22nd Infantry (Matsuyama)",
+  "32nd Infantry (Yamagata)",
+  "89th Infantry (Asahikawa)"
+ ],
+ "regimentNote": "Battalions sent to Woleai, Saipan and Yap in early 1944 never returned; they were replaced with men called up on Okinawa.",
+ "commanders": [
+  {
+   "name": "Kuroiwa Yoshikatsu",
+   "ja": "黒岩義勝",
+   "from": "1939-10-02"
+  },
+  {
+   "name": "Nemoto Hiroshi",
+   "ja": "根本博",
+   "from": "1941-03-01"
+  },
+  {
+   "name": "Amamiya Tatsumi",
+   "ja": "雨宮巽",
+   "from": "1944-02-07"
+  }
+ ],
+ "strengthNote": "By early June 1945 fewer than 3,000 trained men of the original division remained, out of about 12,000 under its command with attached units (JA). Rottman's Okinawa order of battle lists the 24th Division at 14,360 men, with its three infantry regiments and the 2nd Specially Established Brigade and 5th/6th Specially Established Regiments listed under it, against 11,623 for the 62nd Division [[bk:rottman-usmc:374]]; units formed from the 11th Shipping Group and attached in March 1945 are not counted in the division total [[bk:rottman-usmc:375]]. After the second offensive of early May Hayashi has each division on Okinawa down to about 20 or 25% of its original strength, with artillery halved [[bk:hayashi-kogun:142]].",
+ "summary": "The 24th was raised in Manchuria to watch the Soviet border and saw no fighting there. In 1944 several battalions were stripped out for the central Pacific and the rest went to Okinawa. Committed in late April 1945, it led the failed counter-offensive of 4 May and was destroyed in the south of the island.",
+ "story": [
+  {
+   "date": "1939-10-06",
+   "title": "Formed at Harbin",
+   "text": "The division joined 5th Army on the eastern frontier."
+  },
+  {
+   "date": "1944-02",
+   "title": "Detachments for the Pacific",
+   "text": "Battalions and artillery were taken to form expeditionary units for Woleai, Saipan and Yap. The Saipan men died there; on Woleai about three-quarters of the garrison perished, mostly from hunger."
+  },
+  {
+   "date": "1944-07",
+   "title": "Moves to Okinawa",
+   "text": "The main body landed on Okinawa in July. After the 9th Division left in November and December it took over that division's positions across the south of the island."
+  },
+  {
+   "date": "1945-05-04",
+   "title": "Counter-offensive",
+   "text": "The division attacked with 32nd Army. One battalion of the 32nd Infantry seized the Tanabaru heights, but the attack failed everywhere else."
+  },
+  {
+   "date": "1945-06-20",
+   "title": "Last orders",
+   "text": "General Amamiya told his units to fight on independently. He and his chief of staff killed themselves at the end of the month."
+  },
+  {
+   "date": "1945-08",
+   "title": "Holdouts surrender",
+   "text": "Two battalions of the 32nd Infantry kept together until after the war and gave themselves up in late August and early September."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:24th Division (Imperial Japanese Army)",
+  "ja:第24師団 (日本軍)",
+  "ja:第32軍 (日本軍)",
+  "ja:第5軍 (日本軍)",
+  "ja:第9師団 (日本軍)",
+  "bk:hayashi-kogun:142",
+  "bk:rottman-usmc:374",
+  "bk:rottman-usmc:375",
+  "bk:pacific-companion:221",
+  "bk:dunnigan-encyc:329"
+ ],
+ "uncertain": [
+  "EN says over 12,000 were lost by early June with about 3,000 left; JA says 12,000 remained including attached units, of whom under 3,000 were original trained men. JA followed.",
+  "JA places the division under 5th Army after formation; the exact transfer date is not given.",
+  "The 9th Division's departure: JA and EN say the 24th took over the 9th's sector when the 9th went to Formosa [[ja:第24師団 (日本軍); en:24th Division (Imperial Japanese Army)]], but both place the landing in July. The 9th Division page has the 9th ordered off Okinawa on 17 November and gone by December [[ja:第9師団 (日本軍)]]. So the takeover is dated here to November-December, and July is the landing.",
+  "EN says the 22nd Infantry's 2nd and 3rd Battalions reinforced the 62nd Division soon after 1 April 1945 [[en:24th Division (Imperial Japanese Army)]]; the JA page is silent on this.",
+  "April 1945: Hayashi names the 24th Division as the second wave of the 32nd Army counter-attack launched on the night of 8 April and suspended on 13 April, behind Fujioka's 62nd Division [[bk:hayashi-kogun:142]]. JA and EN have the 24th in army reserve until 23 April and first committed in the line afterwards [[ja:第24師団 (日本軍); en:24th Division (Imperial Japanese Army)]]. The stay keeps the JA reading; both are recorded.",
+  "Second offensive: Hayashi dates it 3 May [[bk:hayashi-kogun:142]]; the story entry uses 4 May, the date the attack went in after dark on the 3rd and ran into the 4th [[ja:第24師団 (日本軍)]]. Hayashi adds that each division was cut to about 20-25% of its strength by it.",
+  "Strength: Rottman gives 14,360 for the 24th Division including its attached specially established units [[bk:rottman-usmc:374]]; JA gives about 12,000 under its command in early June and fewer than 3,000 trained original men [[ja:第24師団 (日本軍)]]. The first is a figure for the spring order of battle and the second a count after the fighting, so they do not necessarily conflict.",
+  "Dunnigan says the 24th was 'destroyed in the fighting there in the spring of 1945' and was in Manchuria 'on occupation duty at the start of the war' [[bk:dunnigan-encyc:329]]; consistent with the stays here but gives no dates."
+ ],
+ "weak": [
+  [
+   "1945-05-04",
+   "1945-05-27",
+   "After the 3-4 May counter-offensive each division on Okinawa was down to about 20-25% of its original strength [[bk:hayashi-kogun:142]]"
+  ],
+  [
+   "1945-05-27",
+   "1945-06-30",
+   "Fell back from Shuri to the south with 32nd Army; by early June fewer than 3,000 trained men were left of a command of about 12,000, with one rifle to three men and about a fifth of the machine guns [[ja:第24師団 (日本軍)]]."
+  ]
+ ]
+}

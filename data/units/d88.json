@@ -1,0 +1,85 @@
+{
+ "id": "d88",
+ "name": "88th Division",
+ "ja": "第88師団",
+ "callsign": "要 Kaname (Essential)",
+ "kind": "division",
+ "cohort": "final",
+ "home": "Asahikawa district; Karafuto",
+ "raised": "1945-02-28",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Ceasefire 22 August 1945; men taken to Soviet labour camps",
+ "tag": "Fought the Soviets on Sakhalin after the surrender",
+ "stays": [
+  {
+   "from": "1945-02-28",
+   "th": "NOR",
+   "army": "aa5",
+   "place": "Toyohara (Yuzhno-Sakhalinsk), Karafuto",
+   "note": "Converted from the Karafuto Mixed Brigade. The 125th Infantry held the northern border; the main body was in the south."
+  }
+ ],
+ "regiments": [
+  "25th Infantry (Sapporo)",
+  "125th Infantry (Sapporo)",
+  "306th Infantry (Asahikawa)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Mineki Jūichirō",
+   "ja": "峯木十一郎",
+   "from": "1945-03-19"
+  }
+ ],
+ "strengthNote": "20,388 men on formation (JA). EN gives 568 Japanese killed in the border fighting.",
+ "summary": "The 88th was the Karafuto Mixed Brigade, which the Japanese page dates to 1939 as a guard force for southern Sakhalin [[ja:第88師団 (日本軍)]] (Ness says July 1941 [[bk:ness-1:191]]), enlarged to a division for the final defence of Japan. It was to face an American landing as well as a Soviet attack. The Soviets came across the border in August 1945, and fighting went on for a week after Japan's surrender broadcast.",
+ "story": [
+  {
+   "date": "1945-02-28",
+   "title": "A brigade becomes a division",
+   "text": "The Karafuto Mixed Brigade absorbed the 30th Garrison Unit as its 306th Infantry and gained a mortar battalion. Its commander stayed on to lead the division."
+  },
+  {
+   "date": "1945-08-03",
+   "title": "Late orders",
+   "text": "The division had asked for months to turn its defences towards the Soviet border. Permission to fight if attacked arrived six days before the war."
+  },
+  {
+   "date": "1945-08-11",
+   "title": "Battle at the border",
+   "text": "After shelling on 9 August, Soviet forces crossed the 50th parallel. The 125th Infantry held its positions until 15 August."
+  },
+  {
+   "date": "1945-08-20",
+   "title": "Landing at Maoka",
+   "text": "Soviet troops came ashore at Maoka (Kholmsk). The Japanese sources count more than 100 soldiers and over 500 civilians killed there, and say envoys sent to arrange a truce were shot."
+  },
+  {
+   "date": "1945-08-22",
+   "title": "Ceasefire",
+   "text": "A truce was agreed at last. EN counts 18,320 prisoners from the division and the border fortified zone, most of them sent to labour camps."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:88th Division (Imperial Japanese Army)",
+  "ja:第88師団 (日本軍)",
+  "en:Soviet invasion of South Sakhalin",
+  "ja:第5方面軍 (日本軍)",
+  "bk:hayashi-kogun:57",
+  "bk:hayashi-kogun:163",
+  "bk:hayashi-kogun:175"
+ ],
+ "uncertain": [
+  "EN says over 500 soldiers were killed trying to surrender; JA gives over 100 soldiers and over 500 civilians. JA followed.",
+  "JA gives both 20 August and a general period for the killing of envoys; the number of envoys is not clear.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: first given as Mineki Tōichirō, corrected to Jūichirō (see below).",
+  "Ness's Table 1.5 gives 15 February 1945 for the raising of the 88th [[bk:ness-1:62]]. EN gives 28 February [[en:88th Division (Imperial Japanese Army)]] and JA the same date in its infobox [[ja:第88師団 (日本軍)]], which this page follows.",
+  "Ness dates the Karafuto Mixed Brigade to July 1941, with the 125th Infantry added in May 1943 [[bk:ness-1:191]]. The Japanese page dates the guard force to 1939 [[ja:第88師団 (日本軍)]].",
+  "Ness's table of the division sums to about 20,000 men [[bk:ness-1:180]]; JA gives 20,388 on formation.",
+  "Commander's given name: this page first read 峯木十一郎 as 'Tōichirō' from general knowledge. The reading is Jūichirō; Hayashi romanises the same family name as 'Juichiro Mineki' for the major general who commanded the Hokkai Garrison Unit in the Aleutians [[bk:hayashi-kogun:57]], and JA gives 峯木十一郎 both as Hokkai Garrison commander at Kiska and as 88th Division commander from 19 March 1945 [[ja:キスカ島撤退作戦; ja:第88師団 (日本軍)]]. The site's earlier note about the unverified romanisation referred to 'Tōichirō'.",
+  "Hayashi's list of the Fifth Area Army at the end of the war has the 88th at Toyohara, Sakhalin, with the 42nd, 91st, 89th and 7th Divisions, and says the Soviets invaded southern Sakhalin as well as Manchuria, North Korea and the Kurils [[bk:hayashi-kogun:163; bk:hayashi-kogun:175]]; no figures for the fighting there."
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "a2",
+ "name": "2nd Army",
+ "ja": "第2軍",
+ "callsign": "勢 Ikioi",
+ "level": "army",
+ "theatre": "NGS",
+ "hq": "North China → Wuhan front; from 1942 Manchuria (Yenchi) → western New Guinea → Seram → Celebes",
+ "periods": [
+  {
+   "from": "1937-08-31",
+   "to": "1938-12-15"
+  },
+  {
+   "from": "1942-07-04",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1937-08-31",
+   "army": "nca"
+  },
+  {
+   "from": "1938-07-04",
+   "army": "ccea"
+  },
+  {
+   "from": "1942-07-04",
+   "army": "aa1"
+  },
+  {
+   "from": "1943-10-30",
+   "army": "aa2"
+  },
+  {
+   "from": "1945-06-30",
+   "army": "southern"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Nishio Toshizo",
+   "ja": "西尾寿造",
+   "from": "1937-08-26"
+  },
+  {
+   "name": "Higashikuni Naruhiko (Prince)",
+   "ja": "東久邇宮稔彦王",
+   "from": "1938-04-30"
+  },
+  {
+   "name": "Kozuki Yoshio",
+   "ja": "上月良夫",
+   "from": "1942-07-01"
+  },
+  {
+   "name": "Shichida Ichiro",
+   "ja": "七田一郎",
+   "from": "1943-05-28"
+  },
+  {
+   "name": "Teshima Fusataro",
+   "ja": "豊嶋房太郎",
+   "from": "1943-10-29"
+  }
+ ],
+ "tag": "Fought in China 1937-38; re-raised 1942, cut off in New Guinea and Celebes",
+ "summary": "Two formations carried this number. The first advanced down the Tianjin-Pukou railway into Shandong in 1937, was checked at Taierzhuang, helped to take Xuzhou and marched on Wuhan from the north. It was disbanded at the end of 1938, and the second was raised in Manchuria in July 1942 and sent late in 1943 to western New Guinea. Its convoys were sunk on the way, and American landings in 1944 left its garrisons cut off and short of food. It finished the war in Celebes, having taken over the sectors of the 19th Army and the 2nd Area Army.",
+ "story": [
+  {
+   "date": "1937-08-31",
+   "title": "Into Shandong",
+   "text": "The army advanced down the Tianjin-Pukou railway with the 10th, 16th and 108th Divisions."
+  },
+  {
+   "date": "1938-04",
+   "title": "Taierzhuang",
+   "text": "Detachments of the 5th and 10th Divisions were surrounded and forced to retreat with heavy loss. Xuzhou fell in May, after which the army counted 3,171 killed and 10,937 wounded."
+  },
+  {
+   "date": "1938-08-28",
+   "title": "Wuhan from the north",
+   "text": "Under Prince Higashikuni the army took Lu'an and fought across the Dabie mountains, reaching Xinyang on 12 October. It was disbanded in December."
+  },
+  {
+   "date": "1942-07-04",
+   "title": "Re-raised in Manchuria",
+   "text": "IGHQ activated the second 2nd Army on 4 July 1942 under Kozuki Yoshio with headquarters at Yenchi (Yanji), with the First and Second Area Armies and a Mechanized Army [[bk:hayashi-kogun:46]]."
+  },
+  {
+   "date": "1943-10-30",
+   "title": "From Manchuria to New Guinea",
+   "text": "The re-raised army was transferred to the 2nd Area Army to hold western New Guinea and the islands to its west. Hayashi: IGHQ ordered the 2nd Area Army and the 2nd Army, then at Yenchi under Teshima Fusataro, to move from Manchuria to the area north of Australia on 22 October 1943 [[bk:hayashi-kogun:77]]; the 14th Division, sent from Manchuria on 10 February 1944 to join it, was diverted to Palau on 20 March [[bk:hayashi-kogun:78]]."
+  },
+  {
+   "date": "1944-05-27",
+   "title": "Hollandia and Biak",
+   "text": "American forces took Hollandia in April and landed on Biak in May. The 36th Division was split between Biak and Sarmi, and the 32nd and 35th Divisions had lost much of their strength at sea."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1937-08",
+   "title": "North China",
+   "items": [
+    "10th, 16th, 108th Divisions"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "Western New Guinea and the Moluccas",
+   "items": [
+    "5th, 32nd, 35th, 36th Divisions",
+    "57th, 128th Independent Mixed Brigades",
+    "2nd Sea Mobile Brigade"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第2軍 (日本軍)",
+  "ja:第19軍 (日本軍)",
+  "ja:第2方面軍 (日本軍)",
+  "en:Second Army (Japan)",
+  "en:Battle of Taierzhuang",
+  "en:Battle of Wuhan",
+  "en:Battle of Biak",
+  "en:Battle of Hollandia",
+  "bk:hayashi-kogun:46",
+  "bk:hayashi-kogun:77",
+  "bk:hayashi-kogun:78",
+  "bk:hayashi-kogun:136"
+ ],
+ "uncertain": [
+  "The theatre code can hold only one value: NGS stands for the second formation; the first served in north and central China.",
+  "The English page has Prince Higashikuni in command until the end of 1939, which cannot be right, as the army was disbanded in December 1938.",
+  "Headquarters sites in Manchuria and western New Guinea are not named in the cached pages.",
+  "Hayashi gives 22 October 1943 for IGHQ's order sending the 2nd Area Army and the 2nd Army to the south [[bk:hayashi-kogun:77]]; the 30 October date here marks the transfer between commands. He puts the army's headquarters at Yenchi in Manchuria, which the cached pages did not name [[bk:hayashi-kogun:46]].",
+  "Hayashi's summer 1945 list shows the 2nd Army (Teshima, headquarters near Makassar; 5th, 32nd, 35th, 36th Divisions) as the garrison of the area after the 2nd Area Army and 19th Army were deactivated [[bk:hayashi-kogun:136]]."
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "id": "x-kawaguchi",
+ "name": "Kawaguchi Detachment (35th Infantry Brigade)",
+ "ja": "川口支隊",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "Fukuoka, Kyushu (124th Infantry)",
+ "raised": "1941-11",
+ "ended": "1943-03-22",
+ "fate": "merged",
+ "fateNote": "Became part of the 31st Division, March 1943",
+ "tag": "Borneo's oilfields, then Bloody Ridge",
+ "stays": [
+  {
+   "from": "1941-11",
+   "th": "IDC",
+   "army": "southern",
+   "place": "Cam Ranh Bay",
+   "note": "Taken from the 18th Division to prepare the Borneo landings."
+  },
+  {
+   "from": "1941-12-16",
+   "th": "MAL",
+   "army": "southern",
+   "place": "Miri → Kuching, Borneo",
+   "note": "Seized the oilfields and airfields of Sarawak: Miri on 16 December, Kuching on the 25th and Brunei on the 31st, with about three infantry battalions [[bk:hayashi-kogun:38]]; then Ledo in Dutch Borneo."
+  },
+  {
+   "from": "1942-04-10",
+   "th": "PHI",
+   "army": "a14",
+   "place": "Cebu → Cotabato, Mindanao",
+   "note": "Helped clear the central and southern Philippines."
+  },
+  {
+   "from": "1942-06",
+   "th": "CPA",
+   "army": "a17",
+   "place": "Palau",
+   "note": "Held in reserve for the 17th Army's New Guinea plans."
+  },
+  {
+   "from": "1942-08-31",
+   "th": "NGS",
+   "army": "a17",
+   "place": "Guadalcanal",
+   "note": "Landed by destroyer between 27 August and 4 September, over 6,000 men [[bk:rottman-usmc:280]]; beaten at Edson's Ridge in September; survivors left in February 1943."
+  },
+  {
+   "from": "1943-02",
+   "th": "NGS",
+   "army": "a17",
+   "place": "Bougainville",
+   "note": "Survivors left Guadalcanal and were pulled back north, probably to the Shortland and Buin area, before the unit passed to the 31st Division."
+  }
+ ],
+ "regiments": [
+  "124th Infantry (Fukuoka)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Kawaguchi Kiyotake",
+   "ja": "川口清健",
+   "from": "1941-11"
+  },
+  {
+   "name": "Shoji Toshinari",
+   "ja": "東海林俊成",
+   "from": "1942-10-23"
+  }
+ ],
+ "strengthNote": "9,208 men served under the detachment on Guadalcanal, counting attached units. By 20 November 1942 there were 4,944, of whom 2,900 were fit. At Edson's Ridge the EN infobox gives 700-800 Japanese dead or missing, while the same article's text says about 830 were lost [[en:Battle of Edson's Ridge]]. Other counts of the Edson's Ridge force: Rottman has over 6,000 men built round the 124th Infantry [[bk:rottman-usmc:280]]; Hayashi has the bulk landed by 4 September, including three battalions of the Aoba Detachment, and about five infantry battalions in the attack of the 13th [[bk:hayashi-kogun:59]]; Dunnigan says only about 1,700 attacked on time because half the assault force lost its way, and that the Japanese lost about half their force against 840 Marines [[bk:dunnigan-encyc]], entry Bloody Ridge, Battle of.",
+ "summary": "This brigade group never returned to the 18th Division. It took the oilfields of British Borneo and helped finish the Philippines campaign. Its defeat at Edson's Ridge forced Japan to treat Guadalcanal as a major battle, and its regiment was later rebuilt in the 31st Division.",
+ "story": [
+  {
+   "date": "1941-11",
+   "title": "Detached",
+   "text": "The 35th Infantry Brigade headquarters and the 124th Infantry left the 18th Division."
+  },
+  {
+   "date": "1941-12-16",
+   "title": "Miri",
+   "text": "The detachment landed in Sarawak with oil engineers to restart the wells, which had been wrecked."
+  },
+  {
+   "date": "1941-12-25",
+   "title": "Kuching airfield",
+   "text": "The airfield fell after Dutch submarines and aircraft had damaged the invasion shipping."
+  },
+  {
+   "date": "1942-04-10",
+   "title": "Cebu",
+   "text": "The brigade landed on Cebu and on 29 April at Cotabato on Mindanao."
+  },
+  {
+   "date": "1942-08-31",
+   "title": "Guadalcanal",
+   "text": "Kawaguchi landed at Taivu Point. Much of one battalion, sent by barge, was scattered by American aircraft."
+  },
+  {
+   "date": "1942-09-12",
+   "title": "Edson's Ridge",
+   "text": "Two nights of attacks on the ridge south of Henderson Field failed. EN gives 700 to 800 Japanese killed or missing in its infobox and about 830 lost in its text [[en:Battle of Edson's Ridge]]. Rottman dates the fighting 12 to 14 September and says the force was destroyed as a fighting force [[bk:rottman-usmc:280]]; Hayashi and Dunnigan name the night of 13 September [[bk:hayashi-kogun:59]]. Dunnigan counts 12 separate attacks that night."
+  },
+  {
+   "date": "1942-10-23",
+   "title": "Kawaguchi dismissed",
+   "text": "He was relieved before the October offensive after arguing over the plan of attack. Colonel Shoji Toshinari, commanding the 230th Infantry, replaced him [[en:Battle for Henderson Field]]. Hayashi's biography has him on the Eastern District Army staff by November 1942 and on the reserve list in April 1943 [[bk:hayashi-kogun:227]]."
+  },
+  {
+   "date": "1943-03-22",
+   "title": "Into the 31st Division",
+   "text": "The brigade headquarters and the 124th Infantry became part of a new division formed at Bangkok."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d18",
+  "date": "1941-11"
+ },
+ "mergeTo": {
+  "unit": "d31",
+  "date": "1943-03-22"
+ },
+ "sources": [
+  "en:Kawaguchi Detachment",
+  "ja:第18師団 (日本軍)",
+  "ja:第31師団 (日本軍)",
+  "ja:フィリピンの戦い (1941年-1942年)",
+  "en:Battle of Edson's Ridge",
+  "en:Battle of Borneo (1941–1942)",
+  "en:Guadalcanal campaign",
+  "en:Battle for Henderson Field",
+  "bk:hayashi-kogun:35",
+  "bk:hayashi-kogun:38",
+  "bk:hayashi-kogun:59",
+  "bk:hayashi-kogun:227",
+  "bk:rottman-usmc:280",
+  "bk:rottman-usmc:281",
+  "bk:dunnigan-encyc"
+ ],
+ "uncertain": [
+  "The journey from the Solomons between the February 1943 evacuation and the 31st Division's formation is not described in the cache.",
+  "'June 1942' for Palau follows EN's 'by June'.",
+  "The Sarawak fighting is coded MAL (north Borneo) although the detachment also entered Dutch Borneo in January 1942.",
+  "Kawaguchi was relieved on 23 October 1942 and replaced by Colonel Shoji [[en:Battle for Henderson Field]]. EN names Shoji as his replacement for the attack; it does not say he took over the whole brigade group, so the later command is uncertain.",
+  "The Bougainville stay from February 1943 is inferred: the cache says only that survivors left Guadalcanal that month. Bougainville is chosen to match the Ichiki survivors' destination, general knowledge, not a cited page.",
+  "Before the war: Hayashi's dispositions table puts the Kawaguchi Detachment \"in South China\" at the opening of the war [[bk:hayashi-kogun:35]]; the cached pages give Cam Ranh Bay in Indochina from November. The two are not reconciled; the stay is kept as it was.",
+  "The barge group: this page says much of one battalion was scattered by aircraft. Hayashi says the rest of the Ichiki Detachment and part of the Kawaguchi Detachment were attacked by American aircraft on 28 August and \"never heard from again\" [[bk:hayashi-kogun:59]], which is a harsher account; the scale of the loss is unsettled.",
+  "Landing dates on Guadalcanal: this page uses 31 August; Rottman gives arrivals from 27 August to 4 September [[bk:rottman-usmc:280]], and Hayashi has the bulk landed by 4 September [[bk:hayashi-kogun:59]].",
+  "Kawaguchi commanded the 35th Infantry Brigade from December 1940 according to Hayashi's digest [[bk:hayashi-kogun:227]], earlier than the November 1941 start of the detachment used here. He was recalled in March 1945 to command the Tsushima Fortress.",
+  "Rottman counts the Ichiki and Kawaguchi forces as defeated remnants that were not reinforced until October [[bk:rottman-usmc:281]]; the 9,208 figure above includes later attachments."
+ ],
+ "weak": [
+  [
+   "1943-02",
+   "1943-03-22",
+   "Survivors of the Guadalcanal fighting, pulled out in February 1943 [[en:Guadalcanal campaign]]"
+  ]
+ ]
+}

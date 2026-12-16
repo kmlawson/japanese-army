@@ -1,0 +1,74 @@
+{
+ "id": "x-imb47",
+ "name": "47th Independent Mixed Brigade",
+ "ja": "独立混成第47旅団",
+ "callsign": null,
+ "kind": "brigade",
+ "cohort": "detached",
+ "home": "Formed on Saipan",
+ "raised": "1944-05",
+ "ended": "1944-07-09",
+ "fate": "destroyed",
+ "fateNote": "Wiped out on Saipan, July 1944",
+ "tag": "Assembled from stranded detachments on Saipan",
+ "stays": [
+  {
+   "from": "1944-05",
+   "th": "CPA",
+   "army": "a31",
+   "place": "Saipan",
+   "note": "Built from the 1st Expeditionary Unit and survivors of other convoys. Rottman has the brigade as the former 1st Expeditionary Unit, with the 316th, 317th and 318th Independent Infantry Battalions and a brigade artillery unit, in the 31st Army's Northern Marianas group under the 43rd Division [[bk:rottman-usmc:327]]. Hayashi gives the Saipan and Tinian area under the 43rd Division commander Saito, with the 43rd Division and 47th Independent Mixed Brigade as its core [[bk:hayashi-kogun:106]]. The US 27th Division landed on 16 June (165th RCT) and Saipan was declared secure on 9 July [[bk:rottman-usmc:327; bk:rottman-usmc:319]]."
+  }
+ ],
+ "regiments": [
+  "315th-318th Independent Infantry Battalions"
+ ],
+ "regimentNote": "Ness lists Independent Infantry Battalions 315 to 318 [[bk:ness-1:204]]. JA names the 315th (formerly the 3rd Battalion, 40th Infantry) and the 316th in action [[ja:サイパンの戦い]].",
+ "commanders": [
+  {
+   "name": "Oka Yoshiro",
+   "ja": "岡芳郎",
+   "from": "1944-05"
+  }
+ ],
+ "strengthNote": "JA gives 1,470 men [[ja:サイパンの戦い]].",
+ "summary": "The brigade was put together on Saipan from battalions sent out of Manchuria, some of them survivors of sunken ships bound for Yap. With the 43rd Division it formed the island's main defence and was destroyed with it.",
+ "story": [
+  {
+   "date": "1944-05",
+   "title": "Formed on the island",
+   "text": "The 1st Expeditionary Unit, which included a battalion of the 89th Infantry, was reorganised as the brigade. Men of the 9th Unit were added."
+  },
+  {
+   "date": "1944-06-15",
+   "title": "American landing",
+   "text": "The brigade and the 43rd Division met the invasion. Colonel Oka took his command post forward to the Hinashisu hills and was killed there by naval gunfire about 15 June [[ja:サイパンの戦い]]."
+  },
+  {
+   "date": "1944-07-09",
+   "title": "Saipan falls",
+   "text": "The battle ended after a mass charge two days earlier."
+  }
+ ],
+ "detached": [],
+ "splitFrom": null,
+ "mergeTo": null,
+ "sources": [
+  "ja:第24師団 (日本軍)",
+  "en:24th Division (Imperial Japanese Army)",
+  "ja:第43師団 (日本軍)",
+  "en:Battle of Saipan",
+  "en:Independent Mixed Brigades",
+  "bk:rottman-usmc:327",
+  "bk:rottman-usmc:319",
+  "bk:hayashi-kogun:106"
+ ],
+ "uncertain": [
+  "The month of formation is inferred; the cache only places it between spring 1944 and the June landing.",
+  "EN gives the commander as 'Yoshira Oka'; the characters and reading used here are from general knowledge, not the cache.",
+  "Ness says the Central Pacific brigades were created in an April 1944 reorganisation [[bk:ness-1:204]]; May is kept for the raising date.",
+  "JA says Oka was killed about 15 June [[ja:サイパンの戦い]]. It does not say who then commanded the brigade. A passage hidden in the JA page's markup names Major General Kajima Saburo as brigade commander during an escape attempt on 6 July, which conflicts with Oka's earlier death. Nothing is settled, so no successor is listed.",
+  "Battalion numbers: Rottman lists three battalions, the 316th, 317th and 318th [[bk:rottman-usmc:327]]; this page lists the 315th to 318th. The 315th is not confirmed by Rottman.",
+  "Rottman's total for the 31st Army in the Marianas is 25,469 men [[bk:rottman-usmc:327]]; no separate figure for the brigade is given."
+ ]
+}

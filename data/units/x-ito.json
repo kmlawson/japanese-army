@@ -1,0 +1,114 @@
+{
+ "id": "x-ito",
+ "name": "Ito Detachment (Eastern Detachment)",
+ "ja": "東方支隊（伊東支隊）",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "Nagoya (228th Infantry)",
+ "raised": "1942-01-12",
+ "ended": "1942-11",
+ "fate": "merged",
+ "fateNote": "Back with the 38th Division on Guadalcanal, November 1942",
+ "tag": "Ambon and Timor, then Guadalcanal",
+ "stays": [
+  {
+   "from": "1942-01-12",
+   "th": "DEI",
+   "army": "a16",
+   "place": "Ambon",
+   "note": "Sailed from Hong Kong; landed on 31 January. Hayashi dates the Ambon landing 31 January and credits it to the Sixteenth Army generally [[bk:hayashi-kogun:38]]; Morton agrees on about 31 January [[bk:morton-strategy:175]]."
+  },
+  {
+   "from": "1942-02-20",
+   "th": "DEI",
+   "army": "a16",
+   "place": "Kupang and Dili, Timor",
+   "note": "Occupied both halves of the island and hunted Allied commandos. Hayashi and Morton both date the Timor landings 20 February [[bk:hayashi-kogun:39]]; [[bk:morton-strategy:176]]."
+  },
+  {
+   "from": "1942-09",
+   "th": "NGS",
+   "army": "a17",
+   "place": "Rabaul",
+   "note": "Relieved on Timor by the 48th Division and sent towards Guadalcanal."
+  },
+  {
+   "from": "1942-11-05",
+   "th": "NGS",
+   "army": "a17",
+   "place": "Guadalcanal",
+   "note": "Landed by destroyer and went into line near Point Cruz and the Matanikau [[en:Guadalcanal campaign]]."
+  }
+ ],
+ "regiments": [
+  "228th Infantry (Nagoya)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Ito Takeo",
+   "ja": "伊東武夫",
+   "from": "1942-01-12"
+  }
+ ],
+ "strengthNote": "About 5,300 men. JA gives 67 dead and 56 wounded at Kupang, and 7 casualties at Dili [[ja:蘭印作戦]]. Hayashi describes the Eastern Detachment as three infantry battalions under Major General Ito Takeo [[bk:hayashi-kogun:39]], the same group as the 228th Infantry above.",
+ "summary": "After Hong Kong the 38th Division was split three ways. This part, under its infantry commander, took Ambon and then both Dutch and Portuguese Timor. It stayed on Timor until September 1942, when the fight for Guadalcanal called it east.",
+ "story": [
+  {
+   "date": "1942-01-12",
+   "title": "Leaves Hong Kong",
+   "text": "The 38th Division sailed for the Indies and the 228th Infantry became the Eastern Detachment."
+  },
+  {
+   "date": "1942-01-31",
+   "title": "Ambon",
+   "text": "It landed with a naval force against about 3,000 Dutch and Australian defenders and took the island in a few days. Many prisoners were massacred by Japanese forces afterwards."
+  },
+  {
+   "date": "1942-02-20",
+   "title": "Timor",
+   "text": "Landings near Kupang and at Dili overran the garrisons. Dili was in neutral Portugal's colony, already occupied by Allied troops."
+  },
+  {
+   "date": "1942-09-05",
+   "title": "Relieved",
+   "text": "The first troops of the 48th Division landed at Dili to take over."
+  },
+  {
+   "date": "1942-11-05",
+   "title": "Guadalcanal",
+   "text": "Destroyers began landing most of the 228th Infantry, which went into line near Point Cruz and the Matanikau."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d38",
+  "date": "1942-01-12"
+ },
+ "mergeTo": {
+  "unit": "d38",
+  "date": "1942-11"
+ },
+ "sources": [
+  "ja:蘭印作戦",
+  "ja:第48師団 (日本軍)",
+  "ja:第38師団 (日本軍)",
+  "en:38th Division (Imperial Japanese Army)",
+  "en:Battle of Ambon",
+  "en:Battle of Timor",
+  "en:Guadalcanal campaign",
+  "bk:hayashi-kogun:38",
+  "bk:hayashi-kogun:39",
+  "bk:morton-strategy:175",
+  "bk:morton-strategy:176",
+  "bk:rottman-usmc:281"
+ ],
+ "uncertain": [
+  "The cache does not give the date of arrival at Rabaul or of formal return to the division; November is when the regiment and the rest of the 38th Division were landing on Guadalcanal.",
+  "JA calls it the 東方支隊 (Eastern Detachment).",
+  "Hayashi names the force \"Eastern Detachment\" and gives the Timor landing as 20 February [[bk:hayashi-kogun:39]]; he lists Ambon among tasks of \"other elements of the Sixteenth Army\" without naming the detachment [[bk:hayashi-kogun:38]]. This page keeps the cached pages' reading that the Eastern Detachment took Ambon.",
+  "Guadalcanal arrival: Rottman says the 38th Division arrived with the 228th and 229th Infantry between 26 October and 2 November [[bk:rottman-usmc:281]], earlier than the 5 November landing used here from EN. Rottman adds that references conflict on unit designations on Guadalcanal [[bk:rottman-usmc:281]]. The 5 November date is kept, but it may be the date the last of the regiment landed.",
+  "Rottman records a November patrol by the 2nd Raider Battalion that fought the 230th Infantry and a battalion of the 228th Infantry and counted 488 Japanese killed [[bk:rottman-usmc:281]]."
+ ]
+}

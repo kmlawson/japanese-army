@@ -1,0 +1,82 @@
+{
+ "id": "d86",
+ "name": "86th Division",
+ "ja": "第86師団",
+ "callsign": "積 Seki (Pile)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Kurume, Kyushu",
+ "raised": "1944-04-04",
+ "ended": "1945-08",
+ "fate": "demobilised",
+ "fateNote": "Surrendered in place at Shibushi Bay without seeing combat",
+ "tag": "Counter-attack force for the beaches of Shibushi Bay",
+ "stays": [
+  {
+   "from": "1944-04-04",
+   "th": "JPN",
+   "army": "district",
+   "place": "Kurume → Miyakonojō, Kyushu",
+   "note": "Formed from the depot of the 56th Division under Western District Army."
+  },
+  {
+   "from": "1945-04-08",
+   "th": "JPN",
+   "army": "a57",
+   "place": "Shibushi Bay, Kagoshima",
+   "note": "Meant to strike at a landing held up by the coastal divisions. Hayashi lists it at Ariake Bay in the 57th Army, next to the 154th, 156th and 212th Divisions on the Miyazaki front [[bk:hayashi-kogun:165]]. The Pacific War Companion shows it reinforced by the 98th Independent Mixed Brigade, a separate infantry regiment, three separate infantry battalions and the 6th Tank Brigade (less a regiment), against the planned American landing of XI Corps at Ariake Bay [[bk:pacific-companion:236]]."
+  }
+ ],
+ "regiments": [
+  "187th Infantry (Fukuoka)",
+  "188th Infantry (Ōmura)",
+  "189th Infantry (Kurume)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Isa Kazuo",
+   "ja": "伊佐一男",
+   "from": "1944-04-06"
+  },
+  {
+   "name": "Yoshinaka Watarō",
+   "ja": "芳仲和太郎",
+   "from": "1945-05-03"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "Raised from the 56th Division's depot while that division fought in Burma and Yunnan, the 86th never left Kyushu. It was assigned to Shibushi Bay, one of the places where the Americans did in fact plan to land.",
+ "story": [
+  {
+   "date": "1944-04-04",
+   "title": "Raised at Kurume",
+   "text": "It was formed on the same day as the 44th, 72nd and 81st Divisions."
+  },
+  {
+   "date": "1945-04-08",
+   "title": "Assigned to 57th Army",
+   "text": "It became a mobile division behind Shibushi Bay, to attack while coastal units held the beaches."
+  },
+  {
+   "date": "1945-08",
+   "title": "Surrender at Shibushi Bay",
+   "text": "The division surrendered in place at the end of the war without seeing combat."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:86th Division (Imperial Japanese Army)",
+  "ja:第86師団 (日本軍)",
+  "ja:第57軍 (日本軍)",
+  "bk:hayashi-kogun:165",
+  "bk:pacific-companion:236"
+ ],
+ "uncertain": [
+  "The garrison at Miyakonojō before April 1945 is from EN only.",
+  "That Shibushi Bay (Ariake) was an American landing beach in Operation Olympic is general knowledge.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Isa Kazuo, Yoshinaka Watarō.",
+  "Ness's Table 1.4 gives 6 July 1944 for the activation of the 86th, against 4 April 1944 on this page, which follows the Japanese and English division pages [[bk:ness-1:54]]. Ness also says the division commanded the 765th to 767th Independent Infantry Battalions and had the 364th Infantry attached [[bk:ness-1:230]].",
+  "The Companion's reinforcements (98th Independent Mixed Brigade, a separate infantry regiment, three separate battalions, 6th Tank Brigade) overlap with, but are not the same list as, Ness's 765th-767th Independent Battalions and attached 364th Infantry [[bk:pacific-companion:236; bk:ness-1:230]]; both are kept as stated."
+ ]
+}

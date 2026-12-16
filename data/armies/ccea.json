@@ -1,0 +1,96 @@
+{
+ "id": "ccea",
+ "name": "Central China Expeditionary Army",
+ "ja": "中支那派遣軍",
+ "callsign": null,
+ "level": "area",
+ "theatre": "CCH",
+ "hq": "Nanjing",
+ "periods": [
+  {
+   "from": "1938-02-14",
+   "to": "1939-09-23"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1938-02-14",
+   "army": "ihq"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Hata Shunroku",
+   "ja": "畑俊六",
+   "from": "1938-02-14"
+  },
+  {
+   "name": "Yamada Otozo",
+   "ja": "山田乙三",
+   "from": "1938-12-15"
+  }
+ ],
+ "tag": "Took Wuhan in 1938 and was merged into the single China command",
+ "summary": "This command replaced the Central China Area Army after the fall of Nanjing and the recall of Matsui. It sent forces north for the Xuzhou campaign in the spring of 1938. In the summer and autumn it ran the largest operation of the war so far, the advance up the Yangtze to Wuhan, using poison gas repeatedly. Afterwards it held the river cities while the 11th Army fought limited offensives from Hankou. In September 1939 it was absorbed into the new China Expeditionary Army.",
+ "story": [
+  {
+   "date": "1938-05",
+   "title": "Xuzhou",
+   "text": "Divisions from the Yangtze advanced north to meet the North China Area Army. The city was taken on 19 May, but most of the Chinese troops got away. Kogun's digest has Yamada Otozo at the Central China Expeditionary Army from December 1938 [[bk:hayashi-kogun:239]]."
+  },
+  {
+   "date": "1938-07-04",
+   "title": "Order for Wuhan",
+   "text": "The new 11th Army and the 2nd Army, moved from the north, were placed under the command. The 11th advanced along the river and the 2nd went north of the Dabie mountains."
+  },
+  {
+   "date": "1938-10",
+   "title": "Wuhan taken",
+   "text": "The cities fell in the last week of October. The two armies lost about 9,600 killed and 26,500 wounded in battle, and Japanese records show hundreds of uses of gas."
+  },
+  {
+   "date": "1939-03",
+   "title": "Nanchang",
+   "text": "The 11th Army crossed the Xiu River and captured Nanchang at the end of March, cutting a supply route into eastern China."
+  },
+  {
+   "date": "1939-09-23",
+   "title": "Merged",
+   "text": "The command was closed and its troops passed to the China Expeditionary Army, with the 13th Army formed for the lower Yangtze."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1938-07",
+   "title": "Wuhan operation",
+   "items": [
+    "2nd Army",
+    "11th Army",
+    "Divisions held for the lower Yangtze garrison"
+   ]
+  },
+  {
+   "date": "1939-09",
+   "title": "At the merger",
+   "items": [
+    "Direct: 15th, 17th, 22nd, 116th Divisions",
+    "11th Army: 3rd, 6th, 13th, 33rd, 34th, 39th, 101st, 106th Divisions"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:中支那派遣軍",
+  "ja:第11軍 (日本軍)",
+  "en:Central China Expeditionary Army",
+  "en:Battle of Wuhan",
+  "en:Battle of Xuzhou",
+  "en:Battle of Nanchang",
+  "bk:hayashi-kogun:239"
+ ],
+ "uncertain": [
+  "The Japanese list prints 15 February 1938 for Yamada's appointment, which must be a slip for 15 December.",
+  "The English page gives different formation dates (late 1937) and is flagged as disputed; the Japanese dates are used.",
+  "Yamada's appointment is dated December 1938 in Kogun's digest [[bk:hayashi-kogun:239]], supporting 15 December and the reading of the Japanese 15 February as a slip."
+ ]
+}

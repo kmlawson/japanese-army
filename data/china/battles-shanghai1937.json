@@ -1,0 +1,3613 @@
+{
+ "group": "shanghai1937",
+ "units": [
+  {
+   "id": "c-ag15-37",
+   "name": "15th Army Group (1937, Shanghai)",
+   "zh": "第十五集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-09-24",
+     "place": "Shanghai siege area (Wusong-Shanghai), urban front",
+     "ll": [
+      121.5,
+      31.3
+     ],
+     "q": "disputed",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Hsu and Chang say the 15th Army Group under Chen Cheng (11th, 14th and 98th Divisions) came in on 22 to 24 August and counterattacked from 24 August on the Wusong-Baoshan-Luodian line [[bk:hsu-chang:206]]. The English order of battle puts the group's reserve corps (74th Army and 6th Division) behind the front [[en:Order of battle of the Battle of Shanghai]]. Luo Zhuoying commanded it from the late-September reorganization [[bk:hsu-chang:208]].",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "bk:hsu-chang:206",
+      "bk:hsu-chang:208"
+     ]
+    },
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "shanghai",
+     "note": "Luo Zhuoying's group army in Chen Cheng's Left Wing Force with the 16th Corps (18th, 54th, 74th, 39th, 4th, 73rd Armies), 15th Corps, 44th, 8th and 77th Divisions.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    },
+    {
+     "from": "1937-11-20",
+     "to": "1937-11-30",
+     "place": "Anji to Xuancheng, southwest of Lake Tai",
+     "ll": [
+      119.2,
+      30.75
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "nanjing",
+     "note": "Ordered with the 21st Army Group on the night of 19 November to move to the Anji, Xiaofeng, Ningguo and Xuancheng area.",
+     "src": [
+      "bk:hsu-chang:211"
+     ]
+    }
+   ],
+   "note": "Luo Zhuoying's group army; the name 15th Army Group is reused elsewhere in 1939-41, hence the separate id.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-ag23",
+   "name": "23rd Army Group",
+   "zh": "第二十三集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-11-25",
+     "to": "1937-11-30",
+     "place": "Guangde, south of Lake Tai",
+     "ll": [
+      119.4,
+      30.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18",
+      "d114"
+     ],
+     "ev": "nanjing",
+     "note": "Five Sichuanese divisions of Liu Xiang's army held the southern end of Lake Tai and were forced back on 30 November.",
+     "src": [
+      "en:Battle of Nanking"
+     ]
+    }
+   ],
+   "note": "Sichuan provincial army group (Liu Xiang) sent to the Nanjing approaches; five divisions at Guangde.",
+   "src": [
+    "en:Battle of Nanking"
+   ]
+  },
+  {
+   "id": "c-a2",
+   "name": "2nd Army",
+   "zh": "第二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag19",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 19th Group Army (Left Wing Force), with the 9th and 105th Divisions; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    },
+    {
+     "from": "1937-12-02",
+     "to": "1937-12-13",
+     "place": "Nanjing, reinforcing the garrison",
+     "ll": [
+      118.78,
+      32.05
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "nanjing",
+     "note": "The 2nd Army (41st and 48th Divisions) was one of the units ordered in after 26 November to reinforce Nanjing; the book gives no exact dates or sector.",
+     "src": [
+      "bk:hsu-chang:212",
+      "bk:hsu-chang:213"
+     ]
+    }
+   ],
+   "note": "Li Yannian's army in Xue Yue's 19th Group Army. Not the 'Army' of Xu Yuanquan defending Nanjing in December (c-a2xu).",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-a4",
+   "name": "4th Army",
+   "zh": "第四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag15-37",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 16th Corps of the 15th Group Army, with the 59th and 90th Divisions; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-a7",
+   "name": "7th Army",
+   "zh": "第七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag21",
+   "rows": [
+    {
+     "from": "1937-10-14",
+     "to": "1937-10-28",
+     "place": "Central force, Dachang-Zhabei urban front",
+     "ll": [
+      121.42,
+      31.3
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Guangxi Army (21st Group Army) units arrived 14 October and counterattacked around Dachang on 21 October; the order of battle lists three divisions (170th-172nd) for the 7th Army, the narrative says four Guangxi divisions in total.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Guangxi 7th Army in the 21st Group Army (Liao Lei).",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-a20y",
+   "name": "20th Army",
+   "zh": "第二十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag19",
+   "rows": [
+    {
+     "from": "1937-10-14",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Yang Sen's Sichuan 20th Army (133rd and 134th Divisions) arrived in the Shanghai battlefield on 14 October; sector not stated.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Sichuan army of Yang Sen in the Left Wing Force. Id suffix because c-a20 is the 20th Army Corps of 1938.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-a25",
+   "name": "25th Army",
+   "zh": "第二十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag19",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 19th Group Army (Left Wing Force), with the 13th Division; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-a28-37",
+   "name": "28th Army",
+   "zh": "第二十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag8",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-04",
+     "place": "North shore of Hangzhou Bay (Jinshanwei-Songjiang sector)",
+     "ll": [
+      121.3,
+      30.85
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 8th Group Army (Right Wing Force), with the 62nd and 63rd Divisions; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Tao Guang's army; separate id as the 1940-42 28th Army may be another lineage.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-a39",
+   "name": "39th Army",
+   "zh": "第三十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag15-37",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 16th Corps of the 15th Group Army, with the 56th Division and 34th Separate Brigade; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Liu Heting's army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-a43-37",
+   "name": "43rd Army",
+   "zh": "第四十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-10-17",
+     "to": "1937-10-23",
+     "place": "North of Dachang, Shanghai",
+     "ll": [
+      121.4,
+      31.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "shanghai",
+     "note": "Only the 26th Division; fought north of Dachang until reduced to about a hundred combat soldiers, then handed its position to the 18th Division.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    },
+    {
+     "from": "1937-10-24",
+     "to": "1937-11-05",
+     "place": "Qingpu (rest and refit)",
+     "ll": [
+      121.1,
+      31.15
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "shanghai",
+     "note": "Withdrew to Qingpu for rest.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    },
+    {
+     "from": "1937-11-06",
+     "to": "1937-11-09",
+     "place": "Songjiang",
+     "ll": [
+      121.23,
+      31.03
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6"
+     ],
+     "ev": "hangzhoubay",
+     "note": "Ordered with the 67th Army to hold Songjiang for three days to cover the general retreat; seven companies went under the 107th Division.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Sichuan Army formation of one division (26th); arrived 14 October. Separate id since the 1941 43rd Army may be a different lineage.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-a48",
+   "name": "48th Army",
+   "zh": "第四十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag21",
+   "rows": [
+    {
+     "from": "1937-10-14",
+     "to": "1937-10-28",
+     "place": "Central force, Dachang-Zhabei urban front",
+     "ll": [
+      121.42,
+      31.3
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Guangxi 48th Army (173rd, 174th, 176th Divisions) took part in the 21 October counterattack around Dachang; lost 4,101 killed, 3,030 wounded and 2,600 missing.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Guangxi army in the 21st Group Army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-a57",
+   "name": "57th Army",
+   "zh": "第五十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag15-37",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-09-24",
+     "place": "Yangtze left-bank sector (north bank opposite Shanghai)",
+     "ll": [
+      121.6,
+      31.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Miao Chengliu's army held the Yangtze left-bank sector (111th and 112th Divisions).",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937"
+     ]
+    },
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 15th Group Army, 111th and 112th Divisions; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Northeastern Army formation; its 112th Division later fought at Jiangyin and Nanjing.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-a67",
+   "name": "67th Army",
+   "zh": "第六十七軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag8",
+   "rows": [
+    {
+     "from": "1937-11-06",
+     "to": "1937-11-09",
+     "place": "Songjiang",
+     "ll": [
+      121.23,
+      31.03
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6"
+     ],
+     "ev": "hangzhoubay",
+     "note": "Northeastern Army; reached Songjiang on the night of 6 November from north China, lost its commander Wu Keren, 70-80 percent casualties, broken by the Kunizaki detachment and 6th Division.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Northeastern Army (107th and 108th Divisions) hastily sent south; it had fought in north China until October.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-a69",
+   "name": "69th Army",
+   "zh": "第六十九軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag19",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 19th Group Army (Left Wing Force), with the 57th Division; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Yuan Chaochang's army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-a72",
+   "name": "72nd Army",
+   "zh": "第七十二軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag9-37",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Central force, Dachang-Zhabei urban front",
+     "ll": [
+      121.42,
+      31.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 9th Group Army (Central Force), with the 88th Division; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    },
+    {
+     "from": "1937-12-09",
+     "to": "1937-12-13",
+     "place": "Yuhuatai and Zhonghua Gate, Nanjing",
+     "ll": [
+      118.77,
+      31.98
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6"
+     ],
+     "ev": "nanjing",
+     "note": "Sun Yuanliang commanded the 72nd Corps and the 88th Division which held Yuhuatai against the 6th Division.",
+     "src": [
+      "en:Battle of Nanking"
+     ]
+    }
+   ],
+   "note": "Sun Yuanliang's army (88th Division).",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Nanking"
+   ]
+  },
+  {
+   "id": "c-a73",
+   "name": "73rd Army",
+   "zh": "第七十三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag15-37",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 16th Corps of the 15th Group Army, with the 15th Division; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Wang Dongyuan's army (Hunan); its 15th Division lost over three-quarters at Liujiahang.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-a75",
+   "name": "75th Army",
+   "zh": "第七十五軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag19",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "In the early order of battle the 6th Division was in the 15th Group Army reserve; the later order of battle puts the 75th Army (6th Division) in the 19th Group Army, Left Wing Force.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Chao Ai's army (Chinese 6th Division).",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-a78",
+   "name": "78th Army",
+   "zh": "第七十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag9-37",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Central force, Dachang-Zhabei urban front",
+     "ll": [
+      121.42,
+      31.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 9th Group Army (Central Force), with the 36th Division; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    },
+    {
+     "from": "1937-12-10",
+     "to": "1937-12-13",
+     "place": "Xiaguan docks, Nanjing",
+     "ll": [
+      118.73,
+      32.09
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "nanjing",
+     "note": "The 78th Corps (36th Division and a supplementary brigade) had 11,967 men at Nanjing and was posted at Xiaguan; 6,673 missing.",
+     "src": [
+      "en:Battle of Nanking",
+      "ja:南京戦"
+     ]
+    }
+   ],
+   "note": "Song Xilian's army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Nanking"
+   ]
+  },
+  {
+   "id": "c-a71",
+   "name": "71st Army",
+   "zh": "第七十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-12-09",
+     "to": "1937-12-13",
+     "place": "Guanghua Gate, Nanjing",
+     "ll": [
+      118.83,
+      32.05
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "nanjing",
+     "note": "Ja source names the 87th Division as belonging to the 71st Army at Nanjing; en puts the 87th at Guanghua Gate.",
+     "src": [
+      "ja:南京戦",
+      "en:Battle of Nanking"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "ja:南京戦"
+   ]
+  },
+  {
+   "id": "c-a54",
+   "name": "54th Army",
+   "zh": "第五十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag15-37",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-09-24",
+     "place": "Yangtze right-bank sector, Wusong-Baoshan coast",
+     "ll": [
+      121.45,
+      31.45
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "shanghai",
+     "note": "Huo Kuizhang's army (11th, 14th, 67th, 98th Divisions) held the Yangtze right-bank sector.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937"
+     ]
+    },
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 16th Corps of the 15th Group Army, with the 14th and 98th Divisions; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-a8-37",
+   "name": "8th Army",
+   "zh": "第八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag9-37",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Central force, Dachang-Zhabei urban front",
+     "ll": [
+      121.42,
+      31.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 9th Group Army (Central Force), with the 61st Division and the Salt Gabelle (Tax Police) Division; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Huang Jie's army. Separate id since later 8th Army may be a different lineage.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-a18",
+   "name": "18th Army",
+   "zh": "第十八軍",
+   "side": "nra",
+   "level": "army",
+   "parent": "c-ag15-37",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 16th Corps of the 15th Group Army, with the 60th, 11th and 67th Divisions; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-a66",
+   "name": "66th Army",
+   "zh": "第六十六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-10-01",
+     "to": "1937-10-28",
+     "place": "Guangfu, north of Shanghai",
+     "ll": [
+      121.3,
+      31.37
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d13",
+      "d9"
+     ],
+     "ev": "shanghai",
+     "note": "About one division or four regiments of the 66th Army took part in the Guangfu fighting; it formed an assault team on 21 October.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-ag19",
+   "name": "19th Army Group",
+   "zh": "第十九集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-10-01",
+     "to": "1937-10-28",
+     "place": "Guangfu, north of Shanghai",
+     "ll": [
+      121.3,
+      31.37
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d13",
+      "d9"
+     ],
+     "ev": "shanghai",
+     "note": "The 19th Group Army committed the 13th and 98th Divisions, part of the 66th Army and parts of the 9th, 57th and 90th Divisions at Guangfu.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-a74",
+   "name": "74th Army",
+   "zh": "第七十四軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-11-11",
+     "to": "1937-11-12",
+     "place": "Qingpu, then retreat to Kunshan",
+     "ll": [
+      121.1,
+      31.15
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6"
+     ],
+     "ev": "shanghai",
+     "note": "51st and 58th Divisions fought the 6th Division at Qingpu on 11 November and retreated to Kunshan on the 12th; 51st lost over 2,800.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-d1",
+   "name": "1st Division",
+   "zh": "第一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a1",
+   "rows": [
+    {
+     "from": "1937-09-12",
+     "to": "1937-09-20",
+     "place": "Chenzhai-Xisheng Bridge, Liujiahang",
+     "ll": [
+      121.36,
+      31.38
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3"
+     ],
+     "ev": "shanghai",
+     "note": "Held the Chenzhai-Wangzhai-Xisheng Bridge line against the 18th Infantry Regiment; withdrawn after heavy losses.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Central Army division of the 1st Army (Hu Zongnan).",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d32",
+   "name": "32nd Division",
+   "zh": "第三十二師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a1",
+   "rows": [
+    {
+     "from": "1937-09-13",
+     "to": "1937-09-15",
+     "place": "Xiaozhuzhai and Huoshachang, Liujiahang",
+     "ll": [
+      121.36,
+      31.39
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3"
+     ],
+     "ev": "shanghai",
+     "note": "Northwestern Army division; its positions were breached on 13 September and Xiaozhuzhai taken on the 15th.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Northwestern Army division, listed in the 1st Army.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d78",
+   "name": "78th Division",
+   "zh": "第七十八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a1",
+   "rows": [
+    {
+     "from": "1937-09-12",
+     "to": "1937-09-20",
+     "place": "Gushifang and Qinjiatang, Liujiahang",
+     "ll": [
+      121.35,
+      31.38
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3"
+     ],
+     "ev": "shanghai",
+     "note": "First met the 3rd Division near Gushifang on 12 September; 464th Regiment lost Qinjiatang and retook it; 468th Regiment counterattacked on 19 September.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Division of the 1st Army.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d15",
+   "name": "15th Division",
+   "zh": "第十五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a73",
+   "rows": [
+    {
+     "from": "1937-09-13",
+     "to": "1937-09-25",
+     "place": "Qinjiatang, Liujiahang",
+     "ll": [
+      121.36,
+      31.38
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3"
+     ],
+     "ev": "shanghai",
+     "note": "Hunan Army division (73rd Army); its 86th Regiment attacked the 18th Infantry Regiment on 13 September; lost over three-quarters of its men and was reduced to nine companies.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Hunan Army division in the 73rd Army (Wang Dongyuan).",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d16",
+   "name": "16th Division",
+   "zh": "第十六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag10",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-09-10",
+     "place": "East Zhejiang coast sector, Hangzhou Bay",
+     "ll": [
+      121.2,
+      30.4
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Named in the early order of battle (20 August) in the East Zhejiang sector (10th Group Army); exact positions in the battle are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937"
+     ]
+    },
+    {
+     "from": "1937-09-16",
+     "to": "1937-09-16",
+     "place": "Yangjiayan, Liujiahang",
+     "ll": [
+      121.35,
+      31.39
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3"
+     ],
+     "ev": "shanghai",
+     "note": "The 95th Regiment counterattacked the 18th Infantry Regiment to stabilise the Yangjiayan line.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    },
+    {
+     "from": "1937-09-26",
+     "to": "1937-10-12",
+     "place": "Tangqiao-Lujiaqiao-Chenjiahang line",
+     "ll": [
+      121.3,
+      31.35
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d9"
+     ],
+     "ev": "shanghai",
+     "note": "With the 8th Division and part of the Tax Police Corps it formed the defence belt against the 9th Division for about a week after Liujiahang fell; dates inferred.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Listed in 10th Group Army (early) and 21st Group Army (later); positions in between not given. Not to be confused with the Japanese 16th Division.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-d8",
+   "name": "8th Division",
+   "zh": "第八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag15-37",
+   "rows": [
+    {
+     "from": "1937-09-26",
+     "to": "1937-10-12",
+     "place": "Tangqiao-Lujiaqiao-Chenjiahang line",
+     "ll": [
+      121.3,
+      31.35
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d9"
+     ],
+     "ev": "shanghai",
+     "note": "Moved to the Tangqiao line after Liujiahang; with the 16th Division and part of the Tax Police Corps it held the 9th Division for about a week; dates inferred.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Listed in the 15th Group Army (Left Wing Force).",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-d77",
+   "name": "77th Division",
+   "zh": "第七十七師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag15-37",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-09-25",
+     "place": "Liujiahang line",
+     "ll": [
+      121.35,
+      31.38
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3"
+     ],
+     "ev": "shanghai",
+     "note": "Its 461st Regiment was attacked while holding its original position on 25 September and retreated; the division was withdrawn after Liujiahang.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Listed in the 15th Group Army (Left Wing Force).",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-d159",
+   "name": "159th Division",
+   "zh": "第一五九師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a66",
+   "rows": [
+    {
+     "from": "1937-09-18",
+     "to": "1937-09-25",
+     "place": "Liujiahang, north of Shanghai",
+     "ll": [
+      121.33,
+      31.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3"
+     ],
+     "ev": "shanghai",
+     "note": "With the 160th Division suffered 7,113 casualties at Liujiahang; later a regiment joined the 66th Army assault team at Guangfu.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    },
+    {
+     "from": "1937-12-09",
+     "to": "1937-12-13",
+     "place": "Taiping Gate breakout, Nanjing",
+     "ll": [
+      118.82,
+      32.06
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "nanjing",
+     "note": "66th Corps (159th and 160th Divisions) broke out through the east of Nanjing; still about 7,800 men after the breakout.",
+     "src": [
+      "en:Battle of Nanking"
+     ]
+    }
+   ],
+   "note": "Guangdong division of the 66th Army (Ye Zhao).",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Battle of Nanking"
+   ]
+  },
+  {
+   "id": "c-d160",
+   "name": "160th Division",
+   "zh": "第一六〇師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a66",
+   "rows": [
+    {
+     "from": "1937-09-18",
+     "to": "1937-09-25",
+     "place": "Liujiahang, north of Shanghai",
+     "ll": [
+      121.33,
+      31.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3"
+     ],
+     "ev": "shanghai",
+     "note": "Fought at Liujiahang with the 159th Division.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    },
+    {
+     "from": "1937-10-21",
+     "to": "1937-10-23",
+     "place": "Sanjiacun, Guangfu",
+     "ll": [
+      121.3,
+      31.36
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d13"
+     ],
+     "ev": "shanghai",
+     "note": "Part of the division lost Sanjiacun to the 104th Infantry Regiment on 23 October; the 66th Army assault team was drawn from it.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    },
+    {
+     "from": "1937-12-09",
+     "to": "1937-12-13",
+     "place": "Taiping Gate breakout, Nanjing",
+     "ll": [
+      118.82,
+      32.06
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "nanjing",
+     "note": "Broke out with the 66th Corps.",
+     "src": [
+      "en:Battle of Nanking"
+     ]
+    }
+   ],
+   "note": "Guangdong division (commander Ye Zhao) of the 66th Army.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Battle of Nanking"
+   ]
+  },
+  {
+   "id": "c-d13",
+   "name": "13th Division",
+   "zh": "第十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a25",
+   "rows": [
+    {
+     "from": "1937-10-01",
+     "to": "1937-10-28",
+     "place": "Laoluzhai and Zhubeizhai, Guangfu",
+     "ll": [
+      121.3,
+      31.37
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d13",
+      "d9"
+     ],
+     "ev": "shanghai",
+     "note": "Hunanese division (25th Army) held the Guangfu positions; 1,983 killed and 2,155 wounded from 2 to 22 October.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Hunan Army division of Wan Yaohuang's 25th Army. Not the Japanese 13th Division.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d98",
+   "name": "98th Division",
+   "zh": "第九十八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a54",
+   "rows": [
+    {
+     "from": "1937-08-23",
+     "to": "1937-09-12",
+     "place": "Yuepu and Baoshan",
+     "ll": [
+      121.43,
+      31.42
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "shanghai",
+     "note": "Fought at Yuepu and Baoshan before 12 September and then recovered; window inferred from the fall of those towns.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    },
+    {
+     "from": "1937-10-21",
+     "to": "1937-10-28",
+     "place": "Guangfu, north of Shanghai",
+     "ll": [
+      121.3,
+      31.37
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d13"
+     ],
+     "ev": "shanghai",
+     "note": "Its 292nd Brigade counterattacked the 58th Infantry Regiment near Xinmuqiao on the night of 21 October.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Division of the 54th Army.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d14",
+   "name": "14th Division",
+   "zh": "第十四師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a54",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-08",
+     "place": "Yangtze right-bank sector, Wusong-Baoshan coast",
+     "ll": [
+      121.45,
+      31.45
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "German-trained division of Huo Kuizhang's 54th Army: right-bank sector in the early order of battle, 16th Corps in the later one.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d67",
+   "name": "67th Division",
+   "zh": "第六十七師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a18",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-01",
+     "place": "Yangtze right-bank sector, Wusong-Baoshan coast",
+     "ll": [
+      121.45,
+      31.45
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Huang Wei's reorganized division, in the 54th Army (early) or 18th Army (later); sector not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    },
+    {
+     "from": "1937-11-02",
+     "to": "1937-11-06",
+     "place": "Qujiaqiao, west of Suzhou Creek",
+     "ll": [
+      121.38,
+      31.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d9"
+     ],
+     "ev": "shanghai",
+     "note": "Ordered to the west defence line on 2 November, suffered heavy losses and handed Qujiaqiao to the Training Division.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Not the 67th Army (Northeastern Army), which was a different formation.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-d60-37",
+   "name": "60th Division",
+   "zh": "第六十師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a18",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 18th Army, 16th Corps; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Chen Pei's division. Separate id from c-d60 (1938).",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d57-37",
+   "name": "57th Division",
+   "zh": "第五十七師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a69",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-09-16",
+     "place": "North shore of Hangzhou Bay (Jinshanwei-Songjiang sector)",
+     "ll": [
+      121.3,
+      30.85
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Named in the early order of battle (20 August) in the Hangzhou Bay left-bank sector (8th Group Army), also in the Nanking-Shanghai garrison list; exact positions in the battle are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937"
+     ]
+    },
+    {
+     "from": "1937-09-17",
+     "to": "1937-09-20",
+     "place": "Wangzhai, Liujiahang",
+     "ll": [
+      121.36,
+      31.38
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3"
+     ],
+     "ev": "shanghai",
+     "note": "337th Regiment retook Wangzhai on 17 September; 169th Brigade took over the 1st Division's line on the 20th.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    },
+    {
+     "from": "1937-10-24",
+     "to": "1937-10-28",
+     "place": "Mengjiazhai and Xinluzhai, Guangfu",
+     "ll": [
+      121.3,
+      31.36
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d13"
+     ],
+     "ev": "shanghai",
+     "note": "Its positions were destroyed by the 116th Infantry Regiment; commander Ruan Zhaochang was lost.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Division of the 69th Army (Yuan Chaochang); separate id since the 1943 57th Division is another lineage.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d90",
+   "name": "90th Division",
+   "zh": "第九十師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a4",
+   "rows": [
+    {
+     "from": "1937-10-01",
+     "to": "1937-10-28",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d9",
+      "d13"
+     ],
+     "ev": "shanghai",
+     "note": "Part of the division was among the 19th Group Army units at Guangfu; otherwise listed in the 4th Army only.",
+     "src": [
+      "en:Battle of Shanghai",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division of the 4th Army.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d59",
+   "name": "59th Division",
+   "zh": "第五十九師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a4",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 4th Army, 16th Corps; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division of the 4th Army (Han Hanying).",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d56",
+   "name": "56th Division",
+   "zh": "第五十六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a39",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-08",
+     "place": "Central force, Dachang-Zhabei urban front",
+     "ll": [
+      121.42,
+      31.3
+     ],
+     "q": "approx",
+     "r": 70,
+     "ev": "shanghai",
+     "note": "Liu Heting's division: in the Shanghai siege area in the early order of battle, in the 39th Army (16th Corps) in the later one.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division of the 39th Army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d6",
+   "name": "6th Division",
+   "zh": "第六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a75",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "German-trained Chinese 6th Division (Chao Ai): early reserve with the 15th Group Army, later in the 75th Army.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Chinese 6th Division, not the Japanese 6th Division.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d9",
+   "name": "9th Division",
+   "zh": "第九師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a2",
+   "rows": [
+    {
+     "from": "1937-10-01",
+     "to": "1937-10-28",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d9"
+     ],
+     "ev": "shanghai",
+     "note": "Part of the division was among the 19th Group Army units at Guangfu; otherwise listed in the 2nd Army, Left Wing Force.",
+     "src": [
+      "en:Battle of Shanghai",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "German-trained division of Li Yannian's 2nd Army. Chinese 9th Division, not the Japanese 9th Division.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d105",
+   "name": "105th Division",
+   "zh": "第一〇五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a2",
+   "rows": [
+    {
+     "from": "1937-11-05",
+     "to": "1937-11-08",
+     "place": "West of Suzhou Creek (Bazi and Qujia Bridge area)",
+     "ll": [
+      121.38,
+      31.26
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d9"
+     ],
+     "ev": "shanghai",
+     "note": "Northeastern Army division deployed with the Training Division to block the 9th Division; regimental commander of the 626th Regiment killed.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Northeastern Army division in the 2nd Army.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d61",
+   "name": "61st Division",
+   "zh": "第六十一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a8-37",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-09-24",
+     "place": "North shore of Hangzhou Bay (Jinshanwei-Songjiang sector)",
+     "ll": [
+      121.3,
+      30.85
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Named in the early order of battle (20 August) in the Hangzhou Bay left-bank sector (8th Group Army); exact positions in the battle are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937"
+     ]
+    },
+    {
+     "from": "1937-11-01",
+     "to": "1937-11-05",
+     "place": "West of Suzhou Creek, Shanghai",
+     "ll": [
+      121.38,
+      31.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d9"
+     ],
+     "ev": "shanghai",
+     "note": "Resisted the 9th Division's landing on the west side of Suzhou Creek; over 3,000 casualties in days.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Zhong Song's division in the 8th Army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-d46",
+   "name": "46th Division",
+   "zh": "第四十六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag9-37",
+   "rows": [
+    {
+     "from": "1937-11-02",
+     "to": "1937-11-05",
+     "place": "West of Suzhou Creek, Shanghai",
+     "ll": [
+      121.38,
+      31.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d9"
+     ],
+     "ev": "shanghai",
+     "note": "Newly arrived; two regiments lost over 50 percent; replaced by the 154th Division on 5 November.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Division in the Central Force.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d154",
+   "name": "154th Division",
+   "zh": "第一五四師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag19",
+   "rows": [
+    {
+     "from": "1937-11-05",
+     "to": "1937-11-08",
+     "place": "West of Suzhou Creek, Shanghai",
+     "ll": [
+      121.38,
+      31.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d9"
+     ],
+     "ev": "shanghai",
+     "note": "Replaced the 46th Division on 5 November.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Division in the Left Wing Force.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-taxpol",
+   "name": "Tax Police Corps (Salt Gabelle Division)",
+   "zh": "稅警總團",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a8-37",
+   "rows": [
+    {
+     "from": "1937-10-06",
+     "to": "1937-10-12",
+     "place": "Tangqiaozhan, Wusong Creek line",
+     "ll": [
+      121.3,
+      31.35
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d9"
+     ],
+     "ev": "shanghai",
+     "note": "Lost the Tangqiaozhan bridge to the 9th Division after two days of fighting; date inferred from the October offensive.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    },
+    {
+     "from": "1937-10-31",
+     "to": "1937-11-05",
+     "place": "East of Suzhou Creek, Shanghai",
+     "ll": [
+      121.5,
+      31.27
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3"
+     ],
+     "ev": "shanghai",
+     "note": "With the 88th Division and part of the 36th blocked the 3rd Division's landing; Sun Li-jen of the 2nd Task Force was badly wounded.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "German-trained Ministry of Finance force of T.V. Soong; the order of battle lists it as the Salt Gabelle Division under the 8th Army. The en page says it later became the New 38th Division.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d3",
+   "name": "3rd Division",
+   "zh": "第三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag9-37",
+   "rows": [
+    {
+     "from": "1937-10-23",
+     "to": "1937-10-26",
+     "place": "Dachang, Shanghai",
+     "ll": [
+      121.4,
+      31.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "shanghai",
+     "note": "Remnants held Dachang after retreating from Wenzaobin; Dachang fell on 26 October.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "German-trained Chinese 3rd Division (Li Yutang), Central Force. Not the Japanese 3rd Division.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d18",
+   "name": "18th Division",
+   "zh": "第十八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag9-37",
+   "rows": [
+    {
+     "from": "1937-10-23",
+     "to": "1937-10-26",
+     "place": "Dachang, Shanghai",
+     "ll": [
+      121.4,
+      31.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "shanghai",
+     "note": "Took over the defence of Dachang from the 43rd Army; commander Zhu Yaohua tried to kill himself after its loss.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Central Army division of the Central Force. Not the Japanese 18th Division.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d26",
+   "name": "26th Division",
+   "zh": "第二十六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a43-37",
+   "rows": [
+    {
+     "from": "1937-10-17",
+     "to": "1937-10-23",
+     "place": "North of Dachang, Shanghai",
+     "ll": [
+      121.4,
+      31.35
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "shanghai",
+     "note": "Sole division of the 43rd Army; reduced to about a hundred combat soldiers.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    },
+    {
+     "from": "1937-11-06",
+     "to": "1937-11-09",
+     "place": "Songjiang",
+     "ll": [
+      121.23,
+      31.03
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d6"
+     ],
+     "ev": "hangzhoubay",
+     "note": "Part of the 43rd Army ordered to hold Songjiang.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Sichuan division of Liu Yuqing in the 43rd Army.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d107",
+   "name": "107th Division",
+   "zh": "第一〇七師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a67",
+   "rows": [
+    {
+     "from": "1937-11-06",
+     "to": "1937-11-09",
+     "place": "Songjiang",
+     "ll": [
+      121.23,
+      31.03
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6"
+     ],
+     "ev": "hangzhoubay",
+     "note": "Northeastern Army division of the 67th Army; chief of staff Deng Yuzhou and two brigade commanders killed.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Division of the 67th Army.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d108",
+   "name": "108th Division",
+   "zh": "第一〇八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a67",
+   "rows": [
+    {
+     "from": "1937-11-06",
+     "to": "1937-11-09",
+     "place": "Songjiang",
+     "ll": [
+      121.23,
+      31.03
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d6"
+     ],
+     "ev": "hangzhoubay",
+     "note": "Listed with the 107th Division in the 67th Army, which held Songjiang; the 108th is not named in the fighting itself.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Division of the 67th Army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-d63",
+   "name": "63rd Division",
+   "zh": "第六十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a28-37",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-04",
+     "place": "East Zhejiang coast sector, Hangzhou Bay",
+     "ll": [
+      121.2,
+      30.4
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Listed in the 10th Group Army (early) and the 28th Army (later), on the Hangzhou Bay coast.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    },
+    {
+     "from": "1937-11-05",
+     "to": "1937-11-05",
+     "place": "Jinshanwei",
+     "ll": [
+      121.34,
+      30.73
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a10"
+     ],
+     "ev": "hangzhoubay",
+     "note": "Only two companies defended Jinshanwei when the 10th Army landed on 5 November.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Division of the 28th Army (Chen Kuangchung); placed in the 10th Group Army in the early list and the 28th Army in the later one.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-d62",
+   "name": "62nd Division",
+   "zh": "第六十二師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a28-37",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-04",
+     "place": "North shore of Hangzhou Bay (Jinshanwei-Songjiang sector)",
+     "ll": [
+      121.3,
+      30.85
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "shanghai",
+     "note": "Tao Liu's division on the Hangzhou Bay shore (8th Group Army; 28th Army in the later list).",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division of the 28th Army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d55",
+   "name": "55th Division",
+   "zh": "第五十五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag8",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-04",
+     "place": "North shore of Hangzhou Bay (Jinshanwei-Songjiang sector)",
+     "ll": [
+      121.3,
+      30.85
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "shanghai",
+     "note": "Li Songshan's division: Nanking-Shanghai garrison list and Hangzhou Bay left-bank sector, 8th Group Army.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    },
+    {
+     "from": "1937-11-08",
+     "to": "1937-11-11",
+     "place": "Nanshi (Shanghai south city)",
+     "ll": [
+      121.5,
+      31.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "shanghai",
+     "note": "One regiment with the police force and Peace Preservation Corps defended Nanshi; about 3,000 men retreated into the French Concession and were interned.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Division of the 8th Group Army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-d79",
+   "name": "79th Division",
+   "zh": "第七十九師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag8",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-04",
+     "place": "North shore of Hangzhou Bay (Jinshanwei-Songjiang sector)",
+     "ll": [
+      121.3,
+      30.85
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 8th Group Army (Right Wing Force); exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division of the 8th Group Army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d45",
+   "name": "45th Division",
+   "zh": "第四十五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag10",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-04",
+     "place": "East Zhejiang coast sector, Hangzhou Bay",
+     "ll": [
+      121.2,
+      30.4
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Listed in the 8th Group Army (early) and the 10th Group Army (later); both are on the Hangzhou Bay coast.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division of Dai Minquan; the two lists disagree on its group army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d52",
+   "name": "52nd Division",
+   "zh": "第五十二師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag10",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-04",
+     "place": "East Zhejiang coast sector, Hangzhou Bay",
+     "ll": [
+      121.2,
+      30.4
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "East Zhejiang garrison sector, 10th Group Army.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division of the 10th Group Army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d19",
+   "name": "19th Division",
+   "zh": "第十九師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag10",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-08",
+     "place": "East Zhejiang coast sector, Hangzhou Bay",
+     "ll": [
+      121.2,
+      30.4
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "East Zhejiang sector (10th Group Army) in the early list, 21st Group Army in the later list; position in between not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division of Li Jue.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-dr11",
+   "name": "11th Reserve Division",
+   "zh": "第十一預備師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag10",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-04",
+     "place": "East Zhejiang coast sector, Hangzhou Bay",
+     "ll": [
+      121.2,
+      30.4
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 10th Group Army (Right Wing Force); exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division of the 10th Group Army; named only in the order of battle.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d128",
+   "name": "128th Division (New 34th Division)",
+   "zh": "第一二八師（新編第三十四師）",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag10",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-04",
+     "place": "East Zhejiang coast sector, Hangzhou Bay",
+     "ll": [
+      121.2,
+      30.4
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "East Zhejiang garrison sector, 10th Group Army (listed as New 34th Division).",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    },
+    {
+     "from": "1937-11-13",
+     "to": "1937-11-19",
+     "place": "Jiashan, Zhejiang",
+     "ll": [
+      120.92,
+      30.85
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "shanghai",
+     "note": "Four regiments and two brigades fought a week to defend Jiashan; the dates are inferred from the Japanese advance after 12 November.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Hunanese (western Hunan, Tujia and Miao) division of the 10th Group Army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-d111",
+   "name": "111th Division",
+   "zh": "第一一一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a57",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-08",
+     "place": "Yangtze left-bank sector (north bank opposite Shanghai)",
+     "ll": [
+      121.6,
+      31.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Yangtze left-bank sector (57th Army) in the early list; 15th Group Army in the later one.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division of the 57th Army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d112",
+   "name": "112th Division",
+   "zh": "第一一二師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a57",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-08",
+     "place": "Yangtze left-bank sector (north bank opposite Shanghai)",
+     "ll": [
+      121.6,
+      31.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Yangtze left-bank sector (57th Army) in the early list; 15th Group Army in the later one.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    },
+    {
+     "from": "1937-11-27",
+     "to": "1937-12-01",
+     "place": "Jiangyin",
+     "ll": [
+      120.27,
+      31.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d13"
+     ],
+     "ev": "nanjing",
+     "note": "With the 103rd Division held the Jiangyin fortress against the 13th Division; left too early on 1 December.",
+     "src": [
+      "en:Battle of Nanking"
+     ]
+    },
+    {
+     "from": "1937-12-02",
+     "to": "1937-12-13",
+     "place": "Nanjing",
+     "ll": [
+      118.78,
+      32.05
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "nanjing",
+     "note": "Withdrew to Nanjing; only about 60 men crossed the Yangtze afterwards.",
+     "src": [
+      "en:Battle of Nanking"
+     ]
+    }
+   ],
+   "note": "Northeastern Army division of the 57th Army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Nanking"
+   ]
+  },
+  {
+   "id": "c-d103",
+   "name": "103rd Division",
+   "zh": "第一〇三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag15-37",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 15th Corps (15th Group Army); exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    },
+    {
+     "from": "1937-11-27",
+     "to": "1937-12-01",
+     "place": "Jiangyin",
+     "ll": [
+      120.27,
+      31.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d13"
+     ],
+     "ev": "nanjing",
+     "note": "Guizhou division (with the 112th) held Jiangyin; 1,000-2,000 men returned to Nanjing.",
+     "src": [
+      "en:Battle of Nanking"
+     ]
+    },
+    {
+     "from": "1937-12-02",
+     "to": "1937-12-13",
+     "place": "Nanjing",
+     "ll": [
+      118.78,
+      32.05
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "nanjing",
+     "note": "Part of the Nanjing garrison; about 500 men broke out.",
+     "src": [
+      "en:Battle of Nanking"
+     ]
+    }
+   ],
+   "note": "Former Guizhou Army division.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Nanking"
+   ]
+  },
+  {
+   "id": "c-d102",
+   "name": "102nd Division",
+   "zh": "第一〇二師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag15-37",
+   "rows": [
+    {
+     "from": "1937-11-05",
+     "to": "1937-11-06",
+     "place": "East of Suzhou Creek, Shanghai",
+     "ll": [
+      121.47,
+      31.26
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d3"
+     ],
+     "ev": "shanghai",
+     "note": "Only its 612th Regiment (Guizhou) is named: placed under the 36th Division facing the 3rd Division.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Guizhou division in the 15th Corps.",
+   "src": [
+    "en:Battle of Shanghai",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d53-37",
+   "name": "53rd Division",
+   "zh": "第五十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag15-37",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 15th Corps (15th Group Army); exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Li Yunheng's division; separate id from c-d53 (1938).",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d23",
+   "name": "23rd Division",
+   "zh": "第二十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag15-37",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 15th Corps (15th Group Army); exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Li Pifan's division.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d44",
+   "name": "44th Division",
+   "zh": "第四十四師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag15-37",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 15th Group Army; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Chen Yong's division.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d133",
+   "name": "133rd Division",
+   "zh": "第一三三師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a20y",
+   "rows": [
+    {
+     "from": "1937-10-14",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Sichuan division of the 20th Army, arrived 14 October.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Yang Hanyu's division.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-d134",
+   "name": "134th Division",
+   "zh": "第一三四師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a20y",
+   "rows": [
+    {
+     "from": "1937-10-14",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Sichuan division of the 20th Army, arrived 14 October.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Yang Hanzhong's division.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-d109",
+   "name": "109th Division",
+   "zh": "第一〇九師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the Left Wing Force; exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division listed directly under the Left Wing Force.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d135",
+   "name": "135th Division",
+   "zh": "第一三五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag9-37",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Central force, Dachang-Zhabei urban front",
+     "ll": [
+      121.42,
+      31.3
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 9th Group Army (Central Force); exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division of the Central Force.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d156",
+   "name": "156th Division",
+   "zh": "第一五六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag9-37",
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-08",
+     "place": "Central force, Dachang-Zhabei urban front",
+     "ll": [
+      121.42,
+      31.3
+     ],
+     "q": "approx",
+     "r": 80,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the 9th Group Army (Central Force); exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    },
+    {
+     "from": "1937-12-04",
+     "to": "1937-12-08",
+     "place": "Outer positions at Banqiao, Shunhua, Tangshan and Longtan, east of Nanjing",
+     "ll": [
+      118.95,
+      32.0
+     ],
+     "q": "approx",
+     "r": 25,
+     "ev": "nanjing",
+     "note": "Division of the 83rd Corps (155th and 156th Divisions), which held the outer positions with the 74th Corps.",
+     "src": [
+      "bk:hsu-chang:213"
+     ]
+    }
+   ],
+   "note": "Division of the Central Force.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d40",
+   "name": "40th Division",
+   "zh": "第四十師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-12",
+     "place": "Yangtze River defence (Jiangyin-Zhenjiang)",
+     "ll": [
+      120.4,
+      31.9
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the River Defence Forces (11th Corps); exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division of Liu Peixu, river defence.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d33",
+   "name": "33rd Division",
+   "zh": "第三十三師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-12",
+     "place": "Yangtze River defence (Jiangyin-Zhenjiang)",
+     "ll": [
+      120.4,
+      31.9
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the River Defence Forces (11th Corps); exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division of Ma Xingyuan, river defence.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d76",
+   "name": "76th Division",
+   "zh": "第七十六師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-09-25",
+     "to": "1937-11-12",
+     "place": "Yangtze River defence (Jiangyin-Zhenjiang)",
+     "ll": [
+      120.4,
+      31.9
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Named in the later order of battle (after late September) under the River Defence Forces (12th Corps); exact positions are not given.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    }
+   ],
+   "note": "Division of Wang Lingyun, river defence.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ]
+  },
+  {
+   "id": "c-d51",
+   "name": "51st Division",
+   "zh": "第五十一師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a74",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Wang Yaowu's division in the 74th Army, reserve of the 15th Group Army.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    },
+    {
+     "from": "1937-11-11",
+     "to": "1937-11-12",
+     "place": "Qingpu, then retreat to Kunshan",
+     "ll": [
+      121.1,
+      31.15
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6"
+     ],
+     "ev": "shanghai",
+     "note": "Fought the 6th Division at Qingpu with the 58th Division; over 2,800 casualties.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    },
+    {
+     "from": "1937-12-05",
+     "to": "1937-12-07",
+     "place": "Chunhua, southeast of Nanjing",
+     "ll": [
+      118.88,
+      31.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d9"
+     ],
+     "ev": "nanjing",
+     "note": "Held Chunhua with preplanned kill zones until a Japanese breakthrough on 7 December; 4,070 killed in the Nanjing battle by its own report.",
+     "src": [
+      "en:Battle of Nanking"
+     ]
+    }
+   ],
+   "note": "Division of the 74th Army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai",
+    "en:Battle of Nanking"
+   ]
+  },
+  {
+   "id": "c-d58",
+   "name": "58th Division",
+   "zh": "第五十八師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-a74",
+   "rows": [
+    {
+     "from": "1937-08-20",
+     "to": "1937-11-08",
+     "place": "Left wing, Luodian-Liujiahang-Guangfu front north of Shanghai",
+     "ll": [
+      121.33,
+      31.38
+     ],
+     "q": "approx",
+     "r": 100,
+     "ev": "shanghai",
+     "note": "Yu Jishi's division in the 74th Army, reserve of the 15th Group Army.",
+     "src": [
+      "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+      "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+     ]
+    },
+    {
+     "from": "1937-11-11",
+     "to": "1937-11-12",
+     "place": "Qingpu, then retreat to Kunshan",
+     "ll": [
+      121.1,
+      31.15
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d6"
+     ],
+     "ev": "shanghai",
+     "note": "Fought the 6th Division at Qingpu; the commander of its 147th Brigade was killed.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    },
+    {
+     "from": "1937-12-06",
+     "to": "1937-12-09",
+     "place": "Jiangjun Shan and Niushou Shan, south of Nanjing",
+     "ll": [
+      118.8,
+      31.93
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a10"
+     ],
+     "ev": "nanjing",
+     "note": "Held the hills against the 10th Army's armour until overwhelmed on 9 December.",
+     "src": [
+      "en:Battle of Nanking"
+     ]
+    }
+   ],
+   "note": "Division of the 74th Army.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "en:Battle of Shanghai",
+    "en:Battle of Nanking"
+   ]
+  },
+  {
+   "id": "c-ppc",
+   "name": "Shanghai Peace Preservation Corps and Police",
+   "zh": "上海保安團及警察",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-08-13",
+     "to": "1937-08-13",
+     "place": "Zhabei, Wusong and Jiangwan, Shanghai",
+     "ll": [
+      121.47,
+      31.3
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "shanghai",
+     "note": "Exchanged fire with Japanese marines on the morning of 13 August.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    },
+    {
+     "from": "1937-11-08",
+     "to": "1937-11-11",
+     "place": "Nanshi (Shanghai south city)",
+     "ll": [
+      121.5,
+      31.2
+     ],
+     "q": "sure",
+     "r": 0,
+     "ev": "shanghai",
+     "note": "With a regiment of the 55th Division defended Nanshi until interned in the French Concession.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "Wusong-Shanghai Garrison Units under Chi Chang-chien plus city police; not a regular division.",
+   "src": [
+    "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-gend",
+   "name": "Nanjing Gendarmerie",
+   "zh": "南京憲兵",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-12-09",
+     "to": "1937-12-13",
+     "place": "Guanghua Gate and Nanjing city",
+     "ll": [
+      118.83,
+      32.05
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "nanjing",
+     "note": "Military Police reinforced Guanghua Gate on 9 December; about 2,400 of the Gendarmerie crossed the Yangtze.",
+     "src": [
+      "en:Battle of Nanking"
+     ]
+    }
+   ],
+   "note": "Military police part of the Nanjing garrison.",
+   "src": [
+    "en:Battle of Nanking"
+   ]
+  },
+  {
+   "id": "c-d144",
+   "name": "144th Division",
+   "zh": "第一四四師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag23",
+   "rows": [
+    {
+     "from": "1937-11-25",
+     "to": "1937-11-30",
+     "place": "Guangde, southwest of Lake Tai",
+     "ll": [
+      119.4,
+      30.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d114"
+     ],
+     "ev": "nanjing",
+     "note": "Dug in at a narrow road funnel and ambushed the 114th Division; retreated when threatened with loss of its guns.",
+     "src": [
+      "en:Battle of Nanking"
+     ]
+    }
+   ],
+   "note": "Sichuan division of the 23rd Army Group.",
+   "src": [
+    "en:Battle of Nanking"
+   ]
+  },
+  {
+   "id": "c-d145",
+   "name": "145th Division",
+   "zh": "第一四五師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag23",
+   "rows": [
+    {
+     "from": "1937-11-25",
+     "to": "1937-11-30",
+     "place": "Sian town near Guangde",
+     "ll": [
+      119.4,
+      30.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "ev": "nanjing",
+     "note": "Overwhelmed by the 18th Division on 25 November and fell back.",
+     "src": [
+      "en:Battle of Nanking"
+     ]
+    }
+   ],
+   "note": "Sichuan division of the 23rd Army Group.",
+   "src": [
+    "en:Battle of Nanking"
+   ]
+  },
+  {
+   "id": "c-d146",
+   "name": "146th Division",
+   "zh": "第一四六師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag23",
+   "rows": [
+    {
+     "from": "1937-11-25",
+     "to": "1937-11-30",
+     "place": "Sian town near Guangde",
+     "ll": [
+      119.4,
+      30.9
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d18"
+     ],
+     "ev": "nanjing",
+     "note": "Counterattacked the 18th Division at Sian on 25 November and was repelled.",
+     "src": [
+      "en:Battle of Nanking"
+     ]
+    }
+   ],
+   "note": "Sichuan division of the 23rd Army Group.",
+   "src": [
+    "en:Battle of Nanking"
+   ]
+  },
+  {
+   "id": "c-d87",
+   "name": "87th Division",
+   "zh": "第八十七師",
+   "side": "nra",
+   "level": "div",
+   "parent": "c-ag9-37",
+   "rows": [
+    {
+     "from": "1937-10-23",
+     "to": "1937-10-25",
+     "place": "Dachang, Shanghai",
+     "ll": [
+      121.4,
+      31.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "shanghai",
+     "note": "Remnants held Dachang with the 3rd, 18th and 36th (106th Brigade) before it fell on 26 October.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-d36",
+   "name": "36th Division",
+   "zh": "第三十六師",
+   "side": "nra",
+   "level": "div",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-10-23",
+     "to": "1937-10-25",
+     "place": "Dachang, Shanghai",
+     "ll": [
+      121.4,
+      31.3
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "shanghai",
+     "note": "Its 106th Brigade held Dachang with the remnants of the 3rd and 87th Divisions.",
+     "src": [
+      "en:Battle of Shanghai"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "en:Battle of Shanghai"
+   ]
+  },
+  {
+   "id": "c-ag21",
+   "name": "21st Army Group",
+   "zh": "第二十一集團軍",
+   "side": "nra",
+   "level": "agroup",
+   "rows": [
+    {
+     "from": "1937-11-20",
+     "to": "1937-11-30",
+     "place": "Anji to Xuancheng, southwest of Lake Tai",
+     "ll": [
+      119.2,
+      30.75
+     ],
+     "q": "approx",
+     "r": 60,
+     "ev": "nanjing",
+     "note": "After the Wufu line fell, the 15th and 21st Army Groups were ordered to move toward Anji, Xiaofeng, Ningguo and Xuancheng.",
+     "src": [
+      "bk:hsu-chang:211"
+     ]
+    }
+   ],
+   "note": "Guangxi army group of Liao Lei sent from the 3rd War Area to the 5th War Area."
+  },
+  {
+   "id": "c-d41",
+   "name": "41st Division",
+   "zh": "第四十一師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1937-12-02",
+     "to": "1937-12-13",
+     "place": "Nanjing, reinforcing the garrison",
+     "ll": [
+      118.78,
+      32.05
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "nanjing",
+     "note": "Division of the 2nd Army, named among the reinforcements ordered to Nanjing; dates and sector are inferred.",
+     "src": [
+      "bk:hsu-chang:212",
+      "bk:hsu-chang:213"
+     ]
+    }
+   ],
+   "parent": "c-a26",
+   "note": "Listed in the 26th Army (27th Army Group)."
+  },
+  {
+   "id": "c-d48",
+   "name": "48th Division",
+   "zh": "第四十八師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1937-12-02",
+     "to": "1937-12-13",
+     "place": "Nanjing, reinforcing the garrison",
+     "ll": [
+      118.78,
+      32.05
+     ],
+     "q": "approx",
+     "r": 50,
+     "ev": "nanjing",
+     "note": "Division of the 2nd Army, named among the reinforcements ordered to Nanjing; dates and sector are inferred.",
+     "src": [
+      "bk:hsu-chang:212",
+      "bk:hsu-chang:213"
+     ]
+    }
+   ],
+   "note": "Division of the 2nd Army sent to reinforce Nanjing in December 1937.",
+   "parent": "c-a2",
+   "src": [
+    "bk:hsu-chang:212",
+    "bk:hsu-chang:213"
+   ]
+  },
+  {
+   "id": "c-a83",
+   "name": "83rd Army",
+   "zh": "第八十三軍",
+   "side": "nra",
+   "level": "army",
+   "rows": [
+    {
+     "from": "1937-12-04",
+     "to": "1937-12-08",
+     "place": "Outer positions at Banqiao, Shunhua, Tangshan and Longtan, east of Nanjing",
+     "ll": [
+      118.95,
+      32.0
+     ],
+     "q": "approx",
+     "r": 25,
+     "ev": "nanjing",
+     "note": "With the 74th Army it held the prepared outer positions east and southeast of Nanjing; Mo-ling-kuan, Shunhua and Tangshan fell on 8 December.",
+     "src": [
+      "bk:hsu-chang:213"
+     ]
+    }
+   ],
+   "note": "Guangdong army in Nanjing garrison."
+  },
+  {
+   "id": "c-d155",
+   "name": "155th Division",
+   "zh": "第一五五師",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1937-12-04",
+     "to": "1937-12-08",
+     "place": "Outer positions at Banqiao, Shunhua, Tangshan and Longtan, east of Nanjing",
+     "ll": [
+      118.95,
+      32.0
+     ],
+     "q": "approx",
+     "r": 25,
+     "ev": "nanjing",
+     "note": "Division of the 83rd Corps (155th and 156th Divisions), which held the outer positions with the 74th Corps.",
+     "src": [
+      "bk:hsu-chang:213"
+     ]
+    }
+   ],
+   "note": "Division of the 83rd Army (Corps) at Nanjing.",
+   "parent": "c-a83",
+   "src": [
+    "bk:hsu-chang:213"
+   ]
+  },
+  {
+   "id": "c-b20s",
+   "name": "20th Separate Brigade",
+   "zh": "獨立第二十旅",
+   "side": "nra",
+   "level": "div",
+   "rows": [
+    {
+     "from": "1937-08-13",
+     "to": "1937-08-19",
+     "place": "Shanghai siege area (Pudong and the city front)",
+     "ll": [
+      121.5,
+      31.25
+     ],
+     "q": "approx",
+     "r": 25,
+     "ev": "shanghai",
+     "note": "Ordered toward Pudong and the Shanghai area on 11 to 13 August, and listed in the siege-area force on 20 August.",
+     "src": [
+      "bk:hsu-chang:203",
+      "bk:hsu-chang:204"
+     ]
+    }
+   ],
+   "note": "Brigade under Chen Mianwu in the 9th Army Group, listed in the Wusong-Shanghai siege force from 11 to 13 August 1937.",
+   "parent": "c-ag9-37",
+   "src": [
+    "bk:hsu-chang:203",
+    "bk:hsu-chang:204"
+   ]
+  }
+ ],
+ "open": [
+  "Lineage of several 1937 formations versus later same-numbered ones is unknown, so they got separate ids: c-a43-37, c-a28-37, c-a8-37, c-d53-37, c-d57-37, c-d60-37. If they are the same units as c-a43/c-a28/c-a8/c-d53/c-d57/c-d60 elsewhere, merge by renaming.",
+  "The early (20 Aug) and later (late September) orders of battle on en disagree on parent groups for several divisions (45th, 16th, 19th, 63rd, 57th, 55th): early list puts them in the 8th or 10th Group Army on the Hangzhou Bay/East Zhejiang coast, the later list in other groups. The 16th, 19th and 57th Divisions are placed at Liujiahang by the narrative in September, so their coast rows are approximate.",
+  "The order of battle lists 6 Guangxi divisions (170th-176th) in the 21st Group Army (7th and 48th Armies) but the narrative says four Guangxi divisions took part; only army-level rows were written, and the 21st Group Army's own row (c-ag21) was left as it was.",
+  "Brigades, 11th/12th/15th/16th Corps headquarters, River Defence Forces command, Shanghai Garrison Command (Yang Hu), artillery regiments and air units are named only in lists and were not written as units; divisions under them were written with their group/army as parent where known.",
+  "The Tax Police Corps (Salt Gabelle Division) is written as c-taxpol; en says it later became the New 38th Division but that is not cited here, so it was not merged into c-d38.",
+  "Dates for the 128th Division at Jiashan (13-19 Nov), the 8th/16th Divisions at the Tangqiao line, and Tax Police at Tangqiaozhan are inferred from the surrounding narrative, not stated.",
+  "Units in the Wufu Line fighting (Suzhou, Changshu, Kunshan, 13-26 November) are not named by the cached pages, so nothing was written for 12-30 November except the Sichuan divisions at Guangde and the 103rd/112th at Jiangyin.",
+  "The 2nd Army (Li Yannian, 9th and 105th Divisions) in the Shanghai order of battle is written as c-a2; the Nanjing 'Second Army' of Xu Yuanquan is the existing c-a2xu. en Nanking calls it both 2nd Army and 2nd Army Group; they are probably different formations but this is not certain.",
+  "The ja pages (第二次上海事変, 南京戦, and the nine Japanese division pages) name very few Chinese units (only 第36/87/88師, 第15/118師, 教導総隊 and the Nanjing garrison list); the 第118師 and 第15師 reinforcement on 15-17 August is not placed since no sector is given."
+ ]
+}

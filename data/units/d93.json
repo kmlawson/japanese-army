@@ -1,0 +1,78 @@
+{
+ "id": "d93",
+ "name": "93rd Division",
+ "ja": "第93師団",
+ "callsign": "決 Ketsu (Resolve)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Kanazawa and Toyama",
+ "raised": "1944-07-06",
+ "ended": "1945-08",
+ "fate": "demobilised",
+ "fateNote": "Surrendered in northern Chiba without seeing combat",
+ "tag": "Tokyo's reserve against a landing in Chiba",
+ "stays": [
+  {
+   "from": "1944-07-06",
+   "th": "JPN",
+   "army": "a36",
+   "place": "Kanazawa → Gotemba → northern Chiba",
+   "note": "Main body first at Gotemba, with regiments in Chiba and Matsumoto; later all concentrated around Matsudo. Hayashi's end-of-war list has it near Chiba in the 36th Army (headquarters Urawa) of the Twelfth Area Army, with the 201st, 202nd, 209th, 81st and 214th Divisions and the 1st and 4th Tank Divisions [[bk:hayashi-kogun:164]]."
+  }
+ ],
+ "regiments": [
+  "202nd Infantry (Toyama)",
+  "203rd Infantry (Kanazawa)",
+  "204th Infantry (Toyama)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Suefuji Tomofumi",
+   "ja": "末藤知文",
+   "from": "1944-07-08"
+  },
+  {
+   "name": "Yamamoto Mitsuo",
+   "ja": "山本三男",
+   "from": "1945-03-01"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The 93rd was built from the 52nd Division's depot and the demonstration units of the army's infantry, artillery and engineer schools. It belonged to 36th Army, the mobile reserve for the defence of Tokyo, and ended the war in Chiba waiting for a landing at Kujūkuri beach.",
+ "story": [
+  {
+   "date": "1944-07-06",
+   "title": "Formed from depot and school troops",
+   "text": "Men and horses of the infantry, field artillery and engineer schools were added to the 52nd Division's depot at Kanazawa."
+  },
+  {
+   "date": "1945",
+   "title": "Concentrated in Chiba",
+   "text": "The main body moved from Gotemba to northern Chiba to join its 203rd Infantry and prepare for an American landing at Kujūkuri."
+  },
+  {
+   "date": "1944-10",
+   "title": "Part of 36th Army",
+   "text": "Ness lists the 93rd with the 44th and 81st Divisions and the 4th Armored Division under 36th Army for the defence of the Kanto Plain, and counts the 81st and 93rd as elite units raised from school troops [[bk:ness-1:59-60]]."
+  },
+  {
+   "date": "1945-08",
+   "title": "Surrender in Chiba",
+   "text": "The division ended the war in northern Chiba without having fought."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:93rd Division (Imperial Japanese Army)",
+  "ja:第93師団 (日本軍)",
+  "ja:本土決戦",
+  "ja:第12方面軍 (日本軍)",
+  "bk:hayashi-kogun:164"
+ ],
+ "uncertain": [
+  "Neither source dates the move from Gotemba to Chiba, so it is kept within one stay; the year 1945 is inferred.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Suefuji Tomofumi.",
+  "Ness dates the raising to 6 July 1943 and says it stayed in Japan to the end [[bk:ness-1:130]]. The site follows the Japanese and English division pages for 6 July 1944 [[ja:第93師団 (日本軍)]]; Ness's Table 1.4 gives 10 July 1944 in another place [[bk:ness-1:160-161]]. Ness gives it 18,628 men [[bk:ness-1:130]]."
+ ]
+}

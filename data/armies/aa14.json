@@ -1,0 +1,170 @@
+{
+ "id": "aa14",
+ "name": "14th Area Army",
+ "ja": "第14方面軍",
+ "callsign": "尚武 Shobu",
+ "level": "area",
+ "theatre": "PHI",
+ "hq": "Manila → Baguio → mountains of northern Luzon",
+ "periods": [
+  {
+   "from": "1944-07-28",
+   "to": "1945-09"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1944-07-28",
+   "army": "southern"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Kuroda Shigenori",
+   "ja": "黒田重徳",
+   "from": "1944-07-28"
+  },
+  {
+   "name": "Yamashita Tomoyuki",
+   "ja": "山下奉文",
+   "from": "1944-09-26"
+  }
+ ],
+ "tag": "Lost Leyte, then held out in the Luzon mountains",
+ "summary": "The enlarged 14th Army, with Yamashita brought in weeks before the American landing. It was ordered to fight a decisive battle on Leyte against the earlier plan to fight on Luzon, and lost several divisions there. On Luzon it avoided the plains and split into three groups in the hills, tying down American troops until August 1945. Troops under its command carried out the Palawan massacre, and the battle of Manila brought mass killings of civilians. Yamashita was hanged in 1946.",
+ "story": [
+  {
+   "date": "1944-07-28",
+   "title": "Formed from the 14th Army",
+   "text": "The Philippine garrison becomes an area army in expectation of invasion. Kogun says the promotion came in August 1944 and that the area army became operational on 9 August, with the 35th Army under Suzuki Sosaku being organised beneath it [[bk:hayashi-kogun:121]]; its war diary lists the raising among the August entries [[bk:hayashi-kogun:189]]."
+  },
+  {
+   "date": "1944-08-04",
+   "title": "35th Army created",
+   "text": "Defence of Mindanao and the Visayas is handed to a new army. The 2nd Tank, 8th and 10th Divisions are assigned to the area army in the same month."
+  },
+  {
+   "date": "1944-09-26",
+   "title": "Yamashita appointed",
+   "text": "The conqueror of Malaya is recalled from Manchuria to replace Kuroda. He takes up the command in early October. Kogun says Yamashita was appointed on 29 September and reached Manila on 6 October, and that his chief of staff Muto arrived only on 20 October, the day of the American landing; many staff officers reached their posts at about the same time, so the Leyte battle came before they understood the situation [[bk:hayashi-kogun:121-122]]."
+  },
+  {
+   "date": "1944-10-20",
+   "title": "Thirty-fifth Army dispositions",
+   "text": "Kogun lists about 100,000 men in the 35th Army with the 16th Division on Leyte, the 102nd in the Visayas, the 100th at Davao, the 30th at Cagayan, the 54th Independent Mixed Brigade at Zamboanga and the 55th on Jolo; its command post was on Cebu [[bk:hayashi-kogun:122]]."
+  },
+  {
+   "date": "1944-10-22",
+   "title": "Ordered to fight on Leyte",
+   "text": "Two days after the American landing Yamashita tells the 35th Army to seek a decisive battle. The 1st and 26th Divisions and other units are shipped in through Ormoc. Kogun puts it as an order from Terauchi at Southern Army to Yamashita on 22 October to annihilate the American force on Leyte, which Yamashita first opposed because he lacked the forces and had not prepared the supplies [[bk:hayashi-kogun:124]]. It also says IGHQ was clearly responsible for the bad start of the decisive battle through the change of plan [[bk:hayashi-kogun:127]]."
+  },
+  {
+   "date": "1944-12-14",
+   "title": "Palawan massacre",
+   "text": "Troops of the area army murder American prisoners of war on Palawan."
+  },
+  {
+   "date": "1944-12-22",
+   "title": "Leyte written off",
+   "text": "The 35th Army is told to fight on and feed itself with no further help. The 19th and 23rd Divisions have meanwhile come to Luzon."
+  },
+  {
+   "date": "1945-01-09",
+   "title": "Americans land on Luzon",
+   "text": "The landing comes at Lingayen Gulf, as Yamashita expected. He holds the mountains with the Shobu, Kembu and Shimbu groups and gives up the central plain. Kogun puts the Kembu Group, under the commander of the 1st Raiding Group Tsukada Rikichi, west of Clark Field with the raiding group and a regiment of the 10th Division, and the Shimbu Group under the 8th Division commander Yokoyama Shizuo. The Shobu Group in the north had the 23rd Division and 58th Independent Mixed Brigade at Lingayen, the 10th Division and the 2nd Tank Division near San Jose, the 103rd Division at Aparri and the 19th Division at San Fernando [[bk:hayashi-kogun:129-130]]."
+  },
+  {
+   "date": "1945-02-03",
+   "title": "Battle of Manila",
+   "text": "Yamashita had ordered the city evacuated, but naval troops and some army units stay and fight for a month. Japanese forces murder civilians on a large scale."
+  },
+  {
+   "date": "1945-03-19",
+   "title": "41st Army formed",
+   "text": "The Shimbu group east of Manila, built around the 8th Division, is given army status."
+  },
+  {
+   "date": "1945-09-02",
+   "title": "Yamashita comes down",
+   "text": "After radio contact is restored and the order to cease fighting arrives, he leaves the mountains to surrender."
+  },
+  {
+   "date": "1946-02-23",
+   "title": "Yamashita executed",
+   "text": "An American military commission had condemned him in December 1945 for crimes committed by forces under his command."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1944-08",
+   "title": "After the first reinforcements",
+   "items": [
+    "35th Army: 16th, 30th, 100th, 102nd Divisions",
+    "8th Division",
+    "10th Division",
+    "26th Division",
+    "103rd Division",
+    "105th Division",
+    "2nd Tank Division"
+   ]
+  },
+  {
+   "date": "1945-01",
+   "title": "Luzon groups",
+   "items": [
+    "Shobu Group (north): about 152,000",
+    "Shimbu Group (east of Manila): about 80,000",
+    "Kembu Group (hills west of the central plain): about 30,000"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "Final order of battle (nominal)",
+   "items": [
+    "35th Army: 16th, 30th, 100th, 102nd Divisions; 54th Independent Mixed Brigade",
+    "41st Army: 8th Division",
+    "1st, 10th, 19th, 23rd and 26th Divisions",
+    "103rd and 105th Divisions",
+    "2nd Tank Division",
+    "1st Raiding Group (airborne; mostly absorbed into the Kembu Group)",
+    "4th Air Division",
+    "68th Brigade; 55th and 58th Independent Mixed Brigades"
+   ]
+  }
+ ],
+ "strengthNote": "English articles give 432,000 Japanese soldiers in the Philippines in October 1944; the area army page claims over 350,000 casualties without a source, and the Luzon page about 217,000 dead there.",
+ "sources": [
+  "ja:第14方面軍 (日本軍)",
+  "en:Fourteenth Area Army",
+  "en:Battle of Leyte",
+  "en:Battle of Luzon",
+  "en:Battle of Manila (1945)",
+  "ja:第35軍 (日本軍)",
+  "ja:第41軍 (日本軍)",
+  "bk:ness-1:382-383",
+  "bk:hayashi-kogun:121",
+  "bk:hayashi-kogun:121-122",
+  "bk:hayashi-kogun:122",
+  "bk:hayashi-kogun:124",
+  "bk:hayashi-kogun:125",
+  "bk:hayashi-kogun:127",
+  "bk:hayashi-kogun:128",
+  "bk:hayashi-kogun:129-130",
+  "bk:hayashi-kogun:130",
+  "bk:hayashi-kogun:132",
+  "bk:hayashi-kogun:189",
+  "bk:hayashi-kogun:229"
+ ],
+ "uncertain": [
+  "Yamashita was appointed on 26 September 1944; the English text says he assumed command on 10 October. That he came from Manchuria is general knowledge, not on the area army page.",
+  "The 41st Army is dated 6 March 1945 on the 14th Area Army page and 19 March on its own page, used here.",
+  "The order for a decisive battle on Leyte is 22 October on the Japanese page and 21 October in the English Leyte article.",
+  "Placing the 26th Division in the August 1944 snapshot, and the Kembu Group west of the central plain, rests on general knowledge; the Manila article puts that group north of the city.",
+  "The final order of battle is nominal: the 16th, 1st and 26th Divisions had been destroyed on Leyte.",
+  "Ness says the 1st Parachute Brigade went to Japan in February 1945 and only the 2nd stayed, merged into the Kembu Group [[bk:ness-1:382-383]]. The 1st Raiding Group line is therefore nominal.",
+  "Formation date: 9 August 1944 on Kogun's text [[bk:hayashi-kogun:121]] and in its war diary [[bk:hayashi-kogun:189]], 28 July on the Japanese page (used). Kogun also says the 14th Army returned to Southern Army's order of battle on 17 March 1944 [[bk:hayashi-kogun:128]]. Contradictory evidence on the formation date.",
+  "Yamashita's appointment: 26 September (Japanese page, used), 29 September (Kogun [[bk:hayashi-kogun:121-122]]); arrival in Manila 6 October in Kogun, 10 October in the English text. Kuroda's tenure is July-September 1944 in Kogun's digest [[bk:hayashi-kogun:229]].",
+  "The 10th, 23rd and 19th Divisions: Kogun says IGHQ transferred them to the area army after the Leyte landing [[bk:hayashi-kogun:125]] and that the 23rd landed in late November, the 19th on 19 December (a third staying behind on Formosa) and the 10th on 23 December after losing a third of its strength at sea [[bk:hayashi-kogun:130]]. The August 1944 snapshot has the 10th already assigned; its arrival on Luzon was later. Contradictory evidence on when the 10th came under the area army.",
+  "Kogun says the area army did not adopt 'death but no surrender' tactics on Luzon and instead fought to kill ten for one to confine the Americans to the island [[bk:hayashi-kogun:132]]."
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "t1",
+ "name": "1st Tank Division",
+ "ja": "戦車第1師団",
+ "callsign": "拓 Taku (Pioneer)",
+ "kind": "tank",
+ "cohort": "late",
+ "home": "Fukuoka and Kurume",
+ "raised": "1942-06-24",
+ "ended": "1945-08",
+ "fate": "demobilised",
+ "fateNote": "Demobilised in Tochigi, September 1945, without having fought as a division",
+ "tag": "Tanks kept back for the battle of Tokyo",
+ "stays": [
+  {
+   "from": "1942-06-24",
+   "th": "MAN",
+   "army": "kwantung",
+   "place": "Ning'an, eastern Manchuria",
+   "note": "Formed from the 1st Tank Group under the Mechanised Army, for which there is no army code. Lost two of its four tank regiments to other fronts in 1944."
+  },
+  {
+   "from": "1943-11",
+   "th": "MAN",
+   "army": "a3",
+   "place": "Ning'an, eastern Manchuria",
+   "note": "The Mechanised Army was disbanded and the division reassigned to 3rd Army [[bk:ness-1:297]]."
+  },
+  {
+   "from": "1945-03",
+   "th": "JPN",
+   "army": "a36",
+   "place": "Sano and Tochigi, Tochigi",
+   "note": "Counter-attack reserve against a landing near Tokyo. Hayashi dates the order bringing the division home from Manchuria to 16 January 1945 [[bk:hayashi-kogun:171]] and lists it near Tochigi in the 36th Army of the Twelfth Area Army in the decisive-battle order [[bk:hayashi-kogun:164]]."
+  }
+ ],
+ "regiments": [
+  "1st Tank Regiment",
+  "5th Tank Regiment",
+  "3rd Tank Regiment (to China, 1944)",
+  "9th Tank Regiment (to the Marianas, 1944)",
+  "1st Mobile Infantry Regiment"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Hoshino Toshimoto",
+   "ja": "星野利元",
+   "from": "1942-09-01"
+  },
+  {
+   "name": "Hosomi Nobuo",
+   "ja": "細見惟雄",
+   "from": "1945-06-15"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "The 1st Tank Division trained in eastern Manchuria for a war with the Soviet Union that its own tanks never fought. It was stripped in 1944 to feed other fronts, and its detached regiments saw the combat: at Saipan and Guam, in Hunan and on Iwo Jima. What remained returned to Japan in March 1945 to defend Tokyo.",
+ "story": [
+  {
+   "date": "1942-06-24",
+   "title": "Formed in Manchuria",
+   "text": "The 1st Tank Group at Ning'an became a division with four tank regiments, motorised infantry and artillery, under the new Mechanised Army [[bk:ness-1:297]]."
+  },
+  {
+   "date": "1944-04",
+   "title": "A regiment lost in the Marianas",
+   "text": "The 9th Tank Regiment joined 31st Army. On Saipan it lost 29 of its 30 tanks, and only two dozen men survived. Ness dates its removal from the division to February 1944 [[bk:ness-1:297]]."
+  },
+  {
+   "date": "1944-05",
+   "title": "Operation Ichi-Go",
+   "text": "The 3rd Tank Regiment and the anti-aircraft unit went to China for the offensive. The regiment stayed with 11th Army to the end of the war. The month is approximate (see the uncertain list)."
+  },
+  {
+   "date": "1944-06",
+   "title": "Tanks for Iwo Jima",
+   "text": "The reconnaissance unit, converted into the 26th Tank Regiment, was assigned to the 109th Division and destroyed on Iwo Jima in 1945."
+  },
+  {
+   "date": "1945-03",
+   "title": "Home to defend Tokyo",
+   "text": "The division moved to Tochigi under 36th Army. It prepared night moves and covered positions from Mount Tsukuba to the Tama River to meet a landing at Kujūkuri or Sagami Bay."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:1st Tank Division (Imperial Japanese Army)",
+  "ja:戦車第1師団 (日本軍)",
+  "ja:大陸打通作戦",
+  "en:Battle of Saipan",
+  "ja:第109師団 (日本軍)",
+  "bk:ness-1:297",
+  "bk:ness-1:298",
+  "bk:hayashi-kogun:171",
+  "bk:hayashi-kogun:164",
+  "bk:hayashi-kogun:156",
+  "bk:dunnigan-encyc:332"
+ ],
+ "uncertain": [
+  "There is no code for the Mechanised Army (Kikōgun), the division's first parent, so Kwantung Army is used for the first stay. Ness says it was disbanded in November 1943 and the division went to 3rd Army [[bk:ness-1:297]]; that stay is added from Ness.",
+  "The 9th Regiment's transfer is dated April 1944 by JA [[ja:戦車第1師団 (日本軍)]], March by EN [[en:1st Tank Division (Imperial Japanese Army)]] and February 1944 by Ness [[bk:ness-1:297]]. April is used.",
+  "EN says three regiments took part in Ichi-Go and that the 1st Tank Regiment came from the 3rd Tank Division; JA has only the 3rd Regiment in China and the 1st Regiment in this division from the start. JA followed.",
+  "The 3rd Regiment's move to China is dated April 1944 by Ness [[bk:ness-1:298]]; the story uses May. The month of the 26th Tank Regiment's departure is approximate; JA gives only 1944.",
+  "Hayashi gives two dates for the order to bring the 1st Tank Division home from Manchuria: 16 January 1945, together with the 11th, 25th and 57th Divisions [[bk:hayashi-kogun:171]], and March 1945 [[bk:hayashi-kogun:156]]. The stay starts in March 1945 as before; the arrival date itself is not given by either passage.",
+  "Dunnigan and Nofi say the division was activated in August 1942 from the 1st Tank Group and the 1st Cavalry Brigade Group [[bk:dunnigan-encyc:332]]; this page keeps 24 June 1942 and the 1st Tank Group alone. The two books also differ on its fate: Dunnigan has it disbanded at the end of the war, this page has it demobilised at Tochigi."
+ ]
+}

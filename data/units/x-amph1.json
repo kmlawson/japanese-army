@@ -1,0 +1,83 @@
+{
+ "id": "x-amph1",
+ "name": "1st Amphibious Brigade",
+ "ja": "海上機動第1旅団",
+ "callsign": "駆 (unit code 3139)",
+ "kind": "brigade",
+ "cohort": "detached",
+ "home": "Zhalantun, Manchuria",
+ "raised": "1943-11-16",
+ "ended": "1944-02-23",
+ "fate": "destroyed",
+ "fateNote": "Destroyed at Kwajalein and Eniwetok, February 1944",
+ "tag": "Trained to counter-land, lost defending atolls",
+ "stays": [
+  {
+   "from": "1943-11-16",
+   "th": "MAN",
+   "army": "kwantung",
+   "place": "Zhalantun",
+   "note": "Converted from the 3rd Independent Garrison Unit."
+  },
+  {
+   "from": "1944-01",
+   "th": "CPA",
+   "army": "a31",
+   "place": "Kwajalein and Eniwetok, Marshalls",
+   "note": "Spread over the atolls just before the American invasion. Rottman says the brigade was assigned to the Inner South Seas Force at Truk. About 2,586 men reached Eniwetok, with some 1,300 more parcelled out to Kwajalein, Wotje and Maloelap, and only five of its nine rifle companies were at Eniwetok [[bk:rottman-usmc:317; bk:rottman-usmc:318]]. The brigade had the 1st to 3rd Mobile Battalions and company-sized tank, machine-cannon, engineer and other units; most of the Eniwetok troops were on Parry Island (1,276), with 808 on Eniwetok Island, alongside about 850 construction workers and stranded personnel [[bk:rottman-usmc:318]]. US forces were the 22nd Marines and the 106th Infantry of the 27th Division, 17 to 25 February [[bk:rottman-usmc:316; bk:rottman-usmc:317]]."
+  }
+ ],
+ "regiments": [
+  "1st Mobile Battalion",
+  "2nd Mobile Battalion",
+  "3rd Mobile Battalion"
+ ],
+ "regimentNote": "The brigade's shipping unit got no further than the Palaus and fought beside the 14th Division at Peleliu.",
+ "commanders": [
+  {
+   "name": "Nishida Yoshimi",
+   "ja": "西田祥実",
+   "from": "1943-11"
+  }
+ ],
+ "strengthNote": "Planned strength about 5,500 [[ja:海上機動旅団]]. EN says 3,940 men, of whom only 2,586 reached Eniwetok after the brigade's supply ship Aikoku Maru was lost at Truk [[en:Battle of Eniwetok]]. JA gives 2,763 men on the three Eniwetok islands [[ja:エニウェトクの戦い]]. About 670 men of the 2nd Mobile Battalion and 250 of the 3rd were at Kwajalein [[ja:クェゼリンの戦い]].",
+ "summary": "After Attu the army created brigades that could land on an island under attack. The first was sent from Manchuria to the Marshalls, where it had to defend low coral islets instead. Most of it was dead within weeks.",
+ "story": [
+  {
+   "date": "1943-11-16",
+   "title": "Created",
+   "text": "Four amphibious brigades were ordered formed; this one was built from garrison troops in Manchuria."
+  },
+  {
+   "date": "1944-01-30",
+   "title": "Kwajalein",
+   "text": "The 2nd Mobile Battalion, about 670 men, and about 250 men of the 3rd Battalion were lost with the atoll [[ja:クェゼリンの戦い]]."
+  },
+  {
+   "date": "1944-02-18",
+   "title": "Eniwetok",
+   "text": "The rest of the brigade and its commander were killed in the fighting of 18-23 February [[ja:エニウェトクの戦い]]. A few men survived on islands that were not attacked."
+  }
+ ],
+ "detached": [],
+ "splitFrom": null,
+ "mergeTo": null,
+ "sources": [
+  "ja:海上機動旅団",
+  "en:Battle of Eniwetok",
+  "ja:エニウェトクの戦い",
+  "ja:クェゼリンの戦い",
+  "bk:rottman-usmc:316",
+  "bk:rottman-usmc:317",
+  "bk:rottman-usmc:318",
+  "bk:dunnigan-encyc:332"
+ ],
+ "uncertain": [
+  "JA lists the 31st Army as its final higher command, although that army was only then being formed; the brigade's status in January 1944 is unclear.",
+  "'Early 1944' in JA is entered as 1944-01.",
+  "Nishida's appointment date and the reading of his given name are assumed.",
+  "Numbers on Eniwetok differ: 2,586 arrived in EN [[en:Battle of Eniwetok]], 2,763 were counted on the three islands in JA [[ja:エニウェトクの戦い]].",
+  "Brigade size: Rottman counts 2,586 on Eniwetok plus about 1,300 detached to Kwajalein, Wotje and Maloelap [[bk:rottman-usmc:317; bk:rottman-usmc:318]], about 3,900 in all, which matches EN's 3,940 beyond the 2,586 at Eniwetok. Dunnigan and Nofi give a generic 'amphibious brigade' as 3,200 men in three battalions of 1,035 [[bk:dunnigan-encyc:332]]; JA's planned 5,500 is not supported by either.",
+  "Which battalion held Engebi: the story follows the English article in putting the 3rd Battalion's 1,276 men there, but Rottman's company-by-company list gives Engebi 692 troops of the 1st Battalion (1,337 with the guard detachment and noncombatants), Parry 1,276 (2nd and 3rd Companies of the 1st Battalion and the 9th Company of the 3rd) and Eniwetok Island 808 of the 3rd Battalion; his burial count on Engebi is 934 dead and 16 prisoners [[bk:rottman-usmc:317; bk:rottman-usmc:318]]."
+ ]
+}

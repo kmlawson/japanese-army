@@ -1,0 +1,160 @@
+{
+ "id": "a1",
+ "name": "1st Army",
+ "ja": "第1軍",
+ "callsign": "乙 Otsu",
+ "level": "army",
+ "theatre": "NCH",
+ "hq": "Tianjin → Taiyuan",
+ "periods": [
+  {
+   "from": "1937-08-31",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1937-08-31",
+   "army": "nca"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Katsuki Kiyoshi",
+   "ja": "香月清司",
+   "from": "1937-08-26"
+  },
+  {
+   "name": "Umezu Yoshijiro",
+   "ja": "梅津美治郎",
+   "from": "1938-05-30"
+  },
+  {
+   "name": "Shinozuka Yoshio",
+   "ja": "篠塚義男",
+   "from": "1939-09-07"
+  },
+  {
+   "name": "Iwamatsu Yoshio",
+   "ja": "岩松義雄",
+   "from": "1941-06-20"
+  },
+  {
+   "name": "Yoshimoto Teiichi",
+   "ja": "吉本貞一",
+   "from": "1942-08-01"
+  },
+  {
+   "name": "Sumita Raishiro",
+   "ja": "澄田𧶛四郎",
+   "from": "1944-11-22"
+  }
+ ],
+ "tag": "Occupied Shanxi for almost the whole war",
+ "summary": "The 1st Army was made out of the China Garrison Army when the North China Area Army was formed. It advanced down the Beiping-Hankou railway in the autumn of 1937 and then turned west into Shanxi. From 1938 it was the occupation army of that mountainous province, opposed by Nationalist armies in the south, Yan Xishan's forces in the west and Communist base areas on its edges. It broke the Nationalist position in the Zhongtiao mountains in May 1941 but never controlled the countryside. By 1945 its regular divisions had been replaced by garrison units.",
+ "story": [
+  {
+   "date": "1937-08-31",
+   "title": "Formed from the garrison army",
+   "text": "Katsuki kept command and received the 6th, 14th and 20th Divisions for an offensive along the Beiping-Hankou railway."
+  },
+  {
+   "date": "1937-11",
+   "title": "Into Shanxi",
+   "text": "The 20th Division broke through Niangziguan from the east while the 5th attacked from the north. Taiyuan fell on 8-9 November."
+  },
+  {
+   "date": "1938-02",
+   "title": "Settling in Shanxi",
+   "text": "The army pushed south from Taiyuan and turned to occupation. From then on it guarded railways and mines against Nationalist and Communist forces."
+  },
+  {
+   "date": "1940-04",
+   "title": "South Shanxi offensive",
+   "text": "The army attacked Nationalist forces around Jincheng."
+  },
+  {
+   "date": "1940-08-20",
+   "title": "Hundred Regiments",
+   "text": "Communist troops attacked railways, mines and posts across its area, above all the line from Taiyuan to Shijiazhuang. The Japanese reprisals that followed fell heavily on villagers."
+  },
+  {
+   "date": "1941-05-07",
+   "title": "Zhongtiao mountains",
+   "text": "The army and divisions lent to it surrounded the Nationalist armies north of the Yellow River in about three weeks, broke their position and inflicted tens of thousands of casualties [[en:Battle of South Shanxi]]."
+  },
+  {
+   "date": "1944-07",
+   "title": "Divisions drawn away",
+   "text": "The 41st Division had gone to New Guinea in 1943, and the 37th left for Ichi-Go and went on as far as Indochina. The 114th Division (second formation), raised from garrison troops in July 1944, took their place."
+  },
+  {
+   "date": "1945-08",
+   "title": "Surrender at Taiyuan",
+   "text": "The army surrendered to Yan Xishan. Several thousand men stayed in his service and fought the Communists in the civil war."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1937-08",
+   "title": "On formation",
+   "items": [
+    "6th, 14th, 20th Divisions",
+    "1st Heavy Field Artillery Brigade"
+   ]
+  },
+  {
+   "date": "1939-12",
+   "title": "Shanxi garrison at the unification of the China command",
+   "items": [
+    "36th, 37th, 41st Divisions",
+    "3rd, 4th, 9th, 16th Independent Mixed Brigades"
+   ]
+  },
+  {
+   "date": "1941-12",
+   "title": "Occupation of Shanxi",
+   "items": [
+    "36th, 37th, 41st Divisions",
+    "3rd, 4th, 9th, 16th Independent Mixed Brigades"
+   ]
+  },
+  {
+   "date": "1943-04",
+   "title": "Shanxi garrison under Yoshimoto",
+   "items": [
+    "36th, 37th, 69th Divisions",
+    "3rd, 4th Independent Mixed Brigades"
+   ]
+  },
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "114th Division",
+    "3rd Independent Mixed Brigade",
+    "10th, 14th Independent Infantry Brigades",
+    "5th Independent Guard Unit"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第1軍 (日本軍)",
+  "ja:第114師団 (日本軍)",
+  "ja:北支那方面軍",
+  "en:First Army (Japan)",
+  "en:Battle of Taiyuan",
+  "en:Battle of South Shanxi",
+  "en:Hundred Regiments Offensive",
+  "bk:senshi-086:290",
+  "bk:senshi-090:7",
+  "bk:senshi-050:342-343"
+ ],
+ "uncertain": [
+  "The date of the southward push in early 1938 is approximate and from general knowledge.",
+  "The English page dates the formation 26 August 1937, which is the date of the commander's appointment.",
+  "The number of men who stayed in Shanxi after the surrender is not in the army pages; \"several thousand\" is from general knowledge.",
+  "The formation order for the area army and the 1st and 2nd Armies is dated 31 August 1937; the 1st Army began with the 6th, 14th and 20th Divisions under Katsuki [[bk:senshi-086:290]]. In November 1939 the 20th and 108th Divisions were ordered home and the 41st Division and 16th Independent Mixed Brigade arrived [[bk:senshi-090:7]]. In April 1943 the list gives the 36th, 37th and 69th Divisions and Independent Mixed Brigades 3 and 4, with the new 62nd Division joining on 30 June 1943 [[bk:senshi-050:342-343]]."
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "d65",
+ "name": "65th Division",
+ "ja": "第65師団",
+ "callsign": "専 Sen (Expert)",
+ "kind": "division",
+ "cohort": "security",
+ "home": "Nagoya",
+ "raised": "1943-05-01",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered at Xuzhou, Jiangsu",
+ "tag": "Held Xuzhou after the 17th Division left for Rabaul",
+ "stays": [
+  {
+   "from": "1943-05-01",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Hefei (Luzhou) and Lu'an, Anhui",
+   "note": "Formed from the 13th Independent Mixed Brigade."
+  },
+  {
+   "from": "1943-09",
+   "th": "NCH",
+   "army": "a13",
+   "place": "Xuzhou",
+   "note": "Took over Xuzhou from the 17th Division while keeping responsibility for the Hefei area."
+  }
+ ],
+ "regiments": [
+  "71st Infantry Brigade (Nagoya): independent infantry battalions 56-59",
+  "72nd Infantry Brigade (Nagoya): independent infantry battalions 60, 134-136"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Ōta Yoneo",
+   "ja": "太田米雄",
+   "from": "1943-06-10"
+  },
+  {
+   "name": "Sakaguchi Shizuo",
+   "ja": "坂口静夫",
+   "from": "1944-08-22"
+  },
+  {
+   "name": "Mori Shigeki",
+   "ja": "森茂樹",
+   "from": "1945-03-01"
+  }
+ ],
+ "strengthNote": "Authorised strength was 11,604 on 1 May 1943, 12,312 in December 1943, 12,445 in February 1945 and 13,028 in July 1945, when a mountain artillery battalion was added; it was one of the two security divisions of this group left in China [[bk:ness-1:127]].",
+ "summary": "Converted from the 13th Independent Mixed Brigade in Anhui in May 1943, the division's main significance was as a replacement. It stretched north to cover Xuzhou when the 17th Division left for the South Pacific, and stayed until the surrender.",
+ "story": [
+  {
+   "date": "1943-05-01",
+   "title": "Formed in Anhui",
+   "text": "The 13th Independent Mixed Brigade and units from the Nagoya district became a garrison division under 13th Army."
+  },
+  {
+   "date": "1943-09",
+   "title": "Takes over Xuzhou",
+   "text": "With the 17th Division leaving for the south, the 65th added the important rail junction to its existing zone."
+  },
+  {
+   "date": "1944-08-22",
+   "title": "New commander",
+   "text": "Sakaguchi Shizuo took over from Ōta Yoneo, who had led the division since its first months."
+  },
+  {
+   "date": "1945-03-01",
+   "title": "Last commander",
+   "text": "Mori Shigeki took command and held it to the surrender at Xuzhou."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:65th Division (Imperial Japanese Army)",
+  "ja:第65師団 (日本軍)",
+  "en:17th Division (Imperial Japanese Army)",
+  "bk:ness-1",
+  "bk:hayashi-kogun:233"
+ ],
+ "uncertain": [
+  "JA gives the first garrison as Luzhou (now Hefei), EN as Lu'an; both lie in the same part of Anhui.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Ōta Yoneo, Mori Shigeki.",
+  "Ness's table dates the third strength figure 1 February 1943, which is evidently a misprint for 1945 [[bk:ness-1:127]].",
+  "Hayashi's biographical digest of Sakaguchi Shizuo has him commanding the 65th Division from August 1944, attached to Western District Army Command in March 1945 and moved to the reserve in April 1945 [[bk:hayashi-kogun:233]]; this matches this page's dates for his successor Mori Shigeki from 1 March 1945."
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "d60",
+ "name": "60th Division",
+ "ja": "第60師団",
+ "callsign": "矛 Hoko (Pike)",
+ "kind": "division",
+ "cohort": "security",
+ "home": "Sakura, Chiba",
+ "raised": "1942-02-02",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered at Suzhou; repatriation finished by June 1946",
+ "tag": "Three and a half years guarding Shanghai and Suzhou",
+ "stays": [
+  {
+   "from": "1942-02-02",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Shanghai → Suzhou, Jiangsu",
+   "note": "Garrison of the lower Yangtze delta; fortified against an Allied landing in 1945. Eight independent infantry battalions (46th-50th, 112th-114th) [[bk:ness-1:122]]."
+  }
+ ],
+ "regiments": [
+  "55th Infantry Brigade (Sakura): independent infantry battalions 46-49",
+  "56th Infantry Brigade (Sakura): independent infantry battalions 50, 112-114"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Kobayashi Nobuo",
+   "ja": "小林信男",
+   "from": "1942-04-01"
+  },
+  {
+   "name": "Ochiai Matsujirō",
+   "ja": "落合松二郎",
+   "from": "1945-06-01"
+  }
+ ],
+ "strengthNote": "Authorised strength about 11,459, with no artillery at first; a 577-man mortar battalion (three companies of six 81 mm mortars) was added in February 1945 [[bk:ness-1:123]]; [[bk:ness-1:124]].",
+ "summary": "Converted in February 1942 from the 11th Independent Mixed Brigade, the division never left the lower Yangtze. It policed the corridor between Shanghai and Suzhou and spent 1945 preparing for an American landing that did not come.",
+ "story": [
+  {
+   "date": "1942-02-02",
+   "title": "From brigade to division",
+   "text": "The 11th Independent Mixed Brigade, already guarding the area south of the Yangtze, was expanded into a security division under 13th Army."
+  },
+  {
+   "date": "1944-08-10",
+   "title": "Gives up troops for a new brigade",
+   "text": "Elements were used to form the 89th Independent Mixed Brigade at Jinhua, Zhejiang."
+  },
+  {
+   "date": "1945",
+   "title": "Waiting for an invasion",
+   "text": "The division built defences around Shanghai while keeping up its security duties, and was still doing so at the surrender."
+  },
+  {
+   "date": "1945-02",
+   "title": "Mortar battalion added",
+   "text": "The division received a mortar battalion for fire support, its only addition of that kind [[bk:ness-1:124]]."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:60th Division (Imperial Japanese Army)",
+  "ja:第60師団 (日本軍)",
+  "bk:ness-1:122",
+  "bk:ness-1:123",
+  "bk:ness-1:124"
+ ],
+ "uncertain": [
+  "EN says it was formed in Shanghai; JA says only central China.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Kobayashi Nobuo, Ochiai Matsujirō.",
+  "Ness lists the 60th with the divisions that got a mortar battalion in February 1945, by elimination from his statement that the 58th, 59th and 68th had mountain artillery [[bk:ness-1:124]]."
+ ]
+}

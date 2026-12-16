@@ -1,0 +1,82 @@
+{
+ "id": "d84",
+ "name": "84th Division",
+ "ja": "第84師団",
+ "callsign": "突 Totsu (Thrust)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Himeji",
+ "raised": "1944-07-06",
+ "ended": "1945-08",
+ "fate": "demobilised",
+ "fateNote": "Demobilised 25 September 1945 without seeing combat",
+ "tag": "The division that was nearly sent to Okinawa",
+ "stays": [
+  {
+   "from": "1944-07-06",
+   "th": "JPN",
+   "army": "district",
+   "place": "Himeji",
+   "note": "Formed from part of the 54th Division's depot under Central District Army."
+  },
+  {
+   "from": "1945-04",
+   "th": "JPN",
+   "army": "a53",
+   "place": "Odawara → Numazu",
+   "note": "Coastal defence of Sagami Bay and eastern Izu. Hayashi's end-of-war list has the 84th at Matsuda, near Odawara, in the 53rd Army with the 140th (Fujisawa) and 316th Divisions [[bk:hayashi-kogun:164]]."
+  }
+ ],
+ "regiments": [
+  "199th Infantry (Himeji)",
+  "200th Infantry (Himeji)",
+  "201st Infantry (Himeji)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Ogura Tatsuji",
+   "ja": "小倉達次",
+   "from": "1944-07-08"
+  },
+  {
+   "name": "Sakuma Tamehito",
+   "ja": "佐久間為人",
+   "from": "1945-02-20"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "Raised at Himeji in July 1944, the 84th was considered as a replacement for the 9th Division on Okinawa, but Imperial Headquarters kept it at home. It spent the last months of the war fortifying Sagami Bay, a likely landing place for an attack on Tokyo.",
+ "story": [
+  {
+   "date": "1944-07-06",
+   "title": "Raised at Himeji",
+   "text": "Part of the 54th Division's depot supplied the core."
+  },
+  {
+   "date": "1944-12",
+   "title": "Okinawa plan dropped",
+   "text": "With the 9th Division leaving Okinawa for Taiwan, the 84th was proposed to replace it. Imperial Headquarters gave priority to the home islands and cancelled the move. Hayashi adds that the transfer had been privately reported to the Emperor, but the First Bureau chief, Miyazaki, argued that homeland preparations mattered more than an isolated island, and the move was suspended [[bk:hayashi-kogun:140]]."
+  },
+  {
+   "date": "1945-04",
+   "title": "To Sagami Bay",
+   "text": "Under 53rd Army it spread along the coast from Odawara to Numazu. Its commander was now Sakuma Tamehito, who had led the 68th Division until July 1944, when it was at Hengyang."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:84th Division (Imperial Japanese Army)",
+  "ja:第84師団 (日本軍)",
+  "ja:第9師団 (日本軍)",
+  "bk:hayashi-kogun:140",
+  "bk:hayashi-kogun:164"
+ ],
+ "uncertain": [
+  "EN says the 62nd Division was chosen for Okinawa instead of the 84th, but the 62nd had landed there in August 1944; JA's account is followed.",
+  "JA dates the Okinawa proposal only to late 1944.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Ogura Tatsuji, Sakuma Tamehito.",
+  "Ness's Table 1.4 gives 6 July 1944 for the activation of the 84th, the same day as this page's date [[bk:ness-1:54]]. The fate note gives the 25 September demobilisation; `ended` follows the surrender month.",
+  "Hayashi's account puts the Okinawa proposal after the creation of the Fortieth Army on 8 January 1945 and the move of the 9th Division to Formosa, and does not give a date for the decision; the story keeps December 1944 from JA [[bk:hayashi-kogun:140; ja:第84師団 (日本軍)]]."
+ ]
+}

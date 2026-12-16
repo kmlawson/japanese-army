@@ -1,0 +1,102 @@
+{
+ "id": "x-kono",
+ "name": "Kono Composite Brigade",
+ "ja": "河野混成旅団",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "Xianning, Hubei (40th Division)",
+ "raised": "1942-04-18",
+ "ended": "1942-09-30",
+ "fate": "merged",
+ "fateNote": "Returned to the 40th Division, 30 September 1942",
+ "tag": "40th Division's column in the Zhejiang-Jiangxi campaign",
+ "stays": [
+  {
+   "from": "1942-04-18",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Hangzhou",
+   "note": "Placed under 13th Army and assembled at Hangzhou for the Zhejiang-Jiangxi campaign."
+  },
+  {
+   "from": "1942-05-15",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Shaoxing → Quzhou",
+   "note": "Left Shaoxing on 15 May, massed near Quzhou on 27 May and stormed the city on 7 June.",
+   "at": [
+    "1942-05-15",
+    "1942-06-07"
+   ]
+  },
+  {
+   "from": "1942-06-12",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Jiangshan",
+   "note": "Advanced to the east of Jiangshan on 12 June, then guarded the Zhejiang-Jiangxi railway carrying captured stores until 19 August."
+  },
+  {
+   "from": "1942-08-19",
+   "th": "CCH",
+   "army": "a13",
+   "place": "Nanjing",
+   "note": "Returned by way of Nanjing and rejoined the division on 30 September."
+  }
+ ],
+ "regiments": [
+  "234th Infantry, 3rd Battalion",
+  "235th Infantry, 2nd Battalion",
+  "40th Mountain Artillery, 1st Battalion"
+ ],
+ "regimentNote": "Also part of the cavalry unit, a battalion of the 3rd Division's 34th Infantry and an engineer company.",
+ "commanders": [
+  {
+   "name": "Kono Tsuyoshi",
+   "ja": "河野毅",
+   "from": "1942-04"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "Only part of the 40th Division took part in the 1942 retaliation sweep after the Doolittle Raid. This composite brigade, led by the commander of the 40th Infantry Group, was lent to the 13th Army and marched west from Hangzhou to take Quzhou. It then guarded the railway until it returned to the division [[ja:第40師団 (日本軍)]].",
+ "story": [
+  {
+   "date": "1942-04-18",
+   "title": "Lent to 13th Army",
+   "text": "After the Doolittle Raid the Zhejiang-Jiangxi campaign was ordered and the brigade was attached to 13th Army at Hangzhou [[ja:第40師団 (日本軍)]]."
+  },
+  {
+   "date": "1942-06-07",
+   "title": "Quzhou taken",
+   "text": "The engineers repaired a bridge over the Wuxi river and the brigade entered the walled city of Quzhou [[ja:第40師団 (日本軍)]]."
+  },
+  {
+   "date": "1942-09-30",
+   "title": "Back with the division",
+   "text": "After railway guard duty to 19 August it returned through Nanjing to the 40th Division [[ja:第40師団 (日本軍)]]."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d40",
+  "date": "1942-04"
+ },
+ "mergeTo": {
+  "unit": "d40",
+  "date": "1942-09"
+ },
+ "sources": [
+  "ja:第40師団 (日本軍)",
+  "en:Zhejiang-Jiangxi campaign",
+  "bk:hayashi-kogun:49",
+  "bk:hayashi-kogun:50"
+ ],
+ "uncertain": [
+  "The Hangzhou start date is the date of the campaign order (18 April), not of the brigade's arrival.",
+  "Only the JA 40th Division chronology describes the brigade; the Imai Detachment (236th Infantry) that went east from Nanchang under 11th Army is not drawn.",
+  "Hayashi dates IGHQ's order for the Zhejiang-Jiangxi operation 21 April 1942, three days after the 18 April date used here [[bk:hayashi-kogun:49]]. He puts the 13th Army attack on 15 May, the same day this brigade left Shaoxing, and says the 13th and 11th Armies joined hands on 1 July [[bk:hayashi-kogun:50]].",
+  "Hayashi does not mention a Kono Composite Brigade or the 40th Division. He says the 13th Army's 34 infantry battalions came from the 15th, 22nd, 70th and 116th Divisions, with the bulk of the 13th Division and part of the 11th also taking part [[bk:hayashi-kogun:49]]. This is a contradiction with JA, not a reconciliation: either the 40th Division's brigade was a late addition not named in Hayashi, or Hayashi's division numbers are loose. The JA reading is kept.",
+  "Hayashi says the 11th Army, with 26 battalions from the 3rd and 34th Divisions, began its own offensive on 31 May and took Chinhsien on 2 June [[bk:hayashi-kogun:50]], the western jaw of the pincer that the Kono Brigade was part of."
+ ]
+}

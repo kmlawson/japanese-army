@@ -1,0 +1,111 @@
+{
+ "id": "d102",
+ "name": "102nd Division",
+ "ja": "第102師団",
+ "callsign": "抜 Batsu (Uproot)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Kumamoto, Kyushu",
+ "raised": "1944-06-15",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Commander signed the surrender on Cebu, 24 August 1945",
+ "tag": "Island garrison drawn into Leyte and scattered",
+ "stays": [
+  {
+   "from": "1944-06-15",
+   "th": "PHI",
+   "army": "a14",
+   "place": "Visayan Islands",
+   "note": "Formed from the 31st Independent Mixed Brigade; complete on 10 July."
+  },
+  {
+   "from": "1944-08-04",
+   "th": "PHI",
+   "army": "a35",
+   "place": "Cebu and Panay",
+   "note": "Headquarters on Cebu (the 77th Brigade, about 4,000 men by EN's count, was on Negros), with battalions spread over the Visayas and Palawan. Two battalions, then the commander with more troops, crossed to Leyte from 26 October (drawn as the Leyte detachment); the headquarters returned to Cebu in January 1945 and scattered garrisons fought on until the surrender [[ja:第102師団 (日本軍)]]. Hayashi's October 1944 list gives the 102nd the Visayas, under the 35th Army whose headquarters was on Cebu [[bk:hayashi-kogun:122]]; he says General Suzuki dispatched two battalions each from the 30th and 102nd Divisions to Leyte promptly after the 20 October landing, and went there himself on 2 November [[bk:hayashi-kogun:125]]."
+  }
+ ],
+ "regiments": [
+  "77th Infantry Brigade (Kumamoto): independent infantry battalions 170-172, 354",
+  "78th Infantry Brigade (Kumamoto): independent infantry battalions 169, 173, 174, 355"
+ ],
+ "regimentNote": "Independent battalions in place of regiments, so that each could garrison an island.",
+ "commanders": [
+  {
+   "name": "Fukuei Shinpei",
+   "ja": "福栄真平",
+   "from": "1944-06-21"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "Formed from the 31st Independent Mixed Brigade in June 1944, the 102nd was designed to be scattered: eight self-contained battalions spread across the central Philippines, with extra engineers to build airfields. Part of it was pulled into the battle for Leyte, and its commander was suspended for leaving that island without orders. The remaining garrisons were overrun or driven into the hills one by one in 1945.",
+ "story": [
+  {
+   "date": "1944-06-15",
+   "title": "Formed in the Visayas",
+   "text": "The 31st Independent Mixed Brigade was still fighting guerrillas when it was turned into a division. Its engineer unit had ten companies so that it could build airfields quickly."
+  },
+  {
+   "date": "1944-07-29",
+   "title": "Losses at sea",
+   "text": "Some of the division's men were lost when the transport Yoshino Maru was sunk by an American submarine. Other reinforcements got only as far as Luzon and fought there."
+  },
+  {
+   "date": "1944-10",
+   "title": "Sent to Leyte",
+   "text": "Two battalions were rushed over after the American landing and were beaten back by superior firepower. The commander followed with the troops he had to hand and covered the 1st Division's flank near Limon. Hayashi lists two battalions of the division, under Lt Gen Fukuei, among the units arriving on Leyte by about 1 November, and has the 102nd inching forward on the 1st Division's right flank from 18 November [[bk:hayashi-kogun:125]]."
+  },
+  {
+   "date": "1945-01",
+   "title": "An unauthorised withdrawal",
+   "text": "Lieutenant General Fukuei took his staff and some troops back to Cebu without approval from 35th Army. The army commander suspended him and his chief of staff, then restored them after a retroactive 30-day punishment."
+  },
+  {
+   "date": "1945-03-26",
+   "title": "Americans land on Cebu",
+   "text": "Garrisons on Palawan, Panay, Negros and Cebu were attacked in turn. The survivors held out in the mountains, where many died of wounds and disease."
+  },
+  {
+   "date": "1945-08-24",
+   "title": "Surrender on Cebu",
+   "text": "Fukuei signed the surrender document at Barangbarang on Cebu."
+  }
+ ],
+ "detached": [
+  "x-102leyte"
+ ],
+ "sources": [
+  "en:102nd Division (Imperial Japanese Army)",
+  "ja:第102師団 (日本軍)",
+  "en:Battle of Visayas",
+  "ja:第35軍 (日本軍)",
+  "en:Battle of Leyte",
+  "ja:ビサヤ諸島の戦い",
+  "ja:レイテ島の戦い",
+  "bk:hayashi-kogun:122",
+  "bk:hayashi-kogun:125",
+  "bk:dunnigan-encyc:331"
+ ],
+ "uncertain": [
+  "Command by 14th Army before 35th Army was formed on 4 August 1944 is inferred.",
+  "26 October 1944 is EN's date for the division assembling at Ormoc; JA gives no exact date for the commander's crossing.",
+  "Only part of the division went to Leyte; the stay follows the headquarters.",
+  "The surrender site 'Barangbarang' is transliterated from JA's katakana (バランバラン); the local spelling was not confirmed.",
+  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Fukuei Shinpei.",
+  "The Leyte force is drawn as the detachment x-102leyte: two battalions and then the commander with part of his reserve, while the rest of the division stayed on other islands [[ja:第102師団 (日本軍)]]. The Japanese Leyte article's casualty table lists only 'part of the 102nd Division' with 3,142 men taking part and 2,822 dead [[ja:レイテ島の戦い]].",
+  "The first two battalions went to Leyte earlier than 26 October (JA: before the first Tago convoy failed); 26 October is EN's date for the division assembling at Ormoc, so the start of the Leyte detachment is approximate [[ja:第102師団 (日本軍); ja:レイテ島の戦い; en:102nd Division (Imperial Japanese Army)]].",
+  "Ness's table lists its fate as 'destroyed Leyte 12/44' [[bk:ness-1:54]]; only part of the division went to Leyte and the rest fought on until the surrender, which this page follows [[ja:第102師団 (日本軍); en:102nd Division (Imperial Japanese Army)]].",
+  "Island garrison sizes differ: EN has two battalions on Palawan and one company on Panay; JA's Visayas article has two companies on Palawan and one battalion on Panay [[en:102nd Division (Imperial Japanese Army); ja:ビサヤ諸島の戦い]]. EN puts about 4,000 men of the 77th Brigade on Negros, which the single stay place does not show.",
+  "Start of the Leyte detachment: Hayashi has the first two battalions sent 'promptly' after the landing of 20 October and listed among arrivals by about 1 November [[bk:hayashi-kogun:125]], which is consistent with JA's early crossing and earlier than EN's 26 October assembly at Ormoc [[en:102nd Division (Imperial Japanese Army)]]; the stay's date of 26 October is kept as approximate.",
+  "Dunnigan says the division was activated from the 31st Independent Mixed Brigade in mid-1944 and 'destroyed there by US and Philippines troops in early 1945' [[bk:dunnigan-encyc:331]]; as with Ness's 'destroyed Leyte 12/44' this is a loose summary, and this page follows JA and EN for scattered garrisons holding out until the surrender and Fukuei's signature on Cebu on 24 August [[ja:第102師団 (日本軍); en:102nd Division (Imperial Japanese Army)]]."
+ ],
+ "weak": [
+  [
+   "1945-03-26",
+   "1945-08",
+   "Low confidence: from the American landing on Cebu on 26 March, after those on Palawan and Panay, the battalions were scattered, self-supporting, with many deaths from disease [[ja:第102師団 (日本軍); ja:ビサヤ諸島の戦い]]"
+  ]
+ ]
+}

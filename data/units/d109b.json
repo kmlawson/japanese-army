@@ -1,0 +1,120 @@
+{
+  "id": "d109b",
+  "name": "109th Division (second formation)",
+  "ja": "第109師団（第二次）",
+  "callsign": "膽 Tan (Courage)",
+  "kind": "division",
+  "cohort": "late",
+  "home": "Kōfu",
+  "raised": "1944-05-22",
+  "ended": "1945-08",
+  "fate": "surrendered",
+  "fateNote": "Iwo Jima force destroyed March 1945; Chichijima force surrendered",
+  "tag": "Kuribayashi's division on Iwo Jima",
+  "stays": [
+    {
+      "from": "1944-05-22",
+      "th": "CPA",
+      "army": "a31",
+      "place": "Chichijima and Iwo Jima",
+      "note": "Formed from the Chichijima Fortress garrison and island troops. Kuribayashi was appointed on 27 May and set up his command on Iwo Jima in June. Hayashi lists the Ogasawara Group under the 109th Division commander, with the 109th Division as its nucleus [[bk:hayashi-kogun:106]]; his digest dates Kuribayashi's command of the division to May 1944 [[bk:hayashi-kogun:229]]."
+    },
+    {
+      "from": "1944-07",
+      "th": "CPA",
+      "army": "ihq",
+      "place": "Iwo Jima (headquarters) and Chichijima",
+      "note": "Core of the Ogasawara Group, directly under Imperial Headquarters. The Iwo Jima force was destroyed by 26 March 1945."
+    },
+    {
+      "from": "1945-03-26",
+      "th": "CPA",
+      "army": "ihq",
+      "place": "Chichijima and Hahajima",
+      "note": "Rebuilt around the 1st Mixed Brigade under Tachibana; bombed but never invaded. The Iwo Jima force did not move here: it died on Iwo Jima, and the division was rebuilt from the troops already on Chichijima.",
+      "rebuilt": true
+    }
+  ],
+  "regiments": [
+    "1st Mixed Brigade, Chichijima: independent infantry battalions 303-308",
+    "2nd Mixed Brigade, Iwo Jima: independent infantry battalions 309-314",
+    "145th Infantry (Kagoshima), attached from the 46th Division",
+    "26th Tank Regiment, attached"
+  ],
+  "regimentNote": "Built from independent battalions in two mixed brigades; most of the heavy weapons on Iwo Jima belonged to attached units. Rottman's list of the Iwo Jima garrison names the 2nd Mixed Brigade with the 309th-312th and 314th Independent Infantry Battalions and the 313th, the 145th Infantry, the 26th Tank Regiment, a brigade artillery group and mortar, antitank and machine-gun battalions [[bk:rottman-usmc:357]].",
+  "commanders": [
+    {
+      "name": "Kuribayashi Tadamichi",
+      "ja": "栗林忠道",
+      "from": "1944-05-27"
+    },
+    {
+      "name": "Tachibana Yoshio",
+      "ja": "立花芳夫",
+      "from": "1945-03-23"
+    }
+  ],
+  "strengthNote": "About 21,000 Japanese on Iwo Jima, army and navy together. Estimates of the Japanese dead in the main battle run from 17,845 to 18,375. Hayashi gives the army garrison as 17,500 (nine infantry battalions, a tank regiment with 23 tanks, two artillery battalions, five antitank and five mortar battalions) plus about 5,500 naval [[bk:hayashi-kogun:137]]. Rottman gives about 21,000 in all and notes two postwar tallies, 17,500 army and 5,500 navy, or 13,586 army and 7,347 navy, the second thought more accurate; it counts 19 tanks, since many of the original 28 were lost at sea and replacements were also hit [[bk:rottman-usmc:357]]. The 2nd Mixed Brigade is shown with 5,200 men and the 145th Infantry with 2,300 [[bk:rottman-usmc:357]].",
+  "summary": "This second 109th Division shared only its number with the one that fought in Shanxi in 1937-39. It was formed in May 1944 to hold the Bonin and Volcano Islands, with one brigade on Chichijima and another on Iwo Jima. Lieutenant General Kuribayashi went to Iwo Jima himself and made its garrison fight from tunnels for five weeks. After its destruction the division was rebuilt on Chichijima and lasted until the surrender.",
+  "story": [
+    {
+      "date": "1944-05-22",
+      "title": "A division for the Bonins",
+      "text": "The Chichijima Fortress garrison and other island troops were combined. The 1st Mixed Brigade held Chichijima and the 2nd Iwo Jima."
+    },
+    {
+      "date": "1944-06",
+      "title": "Kuribayashi goes to Iwo Jima",
+      "text": "He gave up the usual defence at the water's edge in favour of a deep system of bunkers joined by tunnels. The 145th Infantry, unable to reach its own division, was added to the garrison."
+    },
+    {
+      "date": "1944-12-30",
+      "title": "Officers replaced",
+      "text": "Kuribayashi met resistance to his methods and, according to EN, dismissed 18 officers. Colonel Takaishi Tadashi replaced Colonel Hori as chief of staff."
+    },
+    {
+      "date": "1945-02-19",
+      "title": "The landing",
+      "text": "About 21,000 Japanese soldiers and sailors faced some 110,000 Americans. The defenders held their fire, then fought from underground with dug-in tanks, mortars and artillery."
+    },
+    {
+      "date": "1945-03-26",
+      "title": "The garrison destroyed",
+      "text": "Organised resistance ended after a final attack in which Kuribayashi is generally thought to have died. Only 216 prisoners were taken in the main battle and 867 later; some men hid in the tunnels for years. Hayashi says Kuribayashi planned a last general offensive for midnight on 17 March and then cut his radio contact with headquarters [[bk:hayashi-kogun:138]]; his digest gives the death as 22 March [[bk:hayashi-kogun:229]]. Rottman says only 216 prisoners were taken by the end of March and that mopping-up had killed 1,602 and captured 867 by the end of May [[bk:rottman-usmc:357; bk:rottman-usmc:358]]."
+    },
+    {
+      "date": "1945-03",
+      "title": "Rebuilt on Chichijima",
+      "text": "Tachibana, who had led the 1st Mixed Brigade, was named commander on 23 March, three days before the Iwo Jima garrison was destroyed. He took over a division reassembled from the troops on Chichijima and the neighbouring islands. They endured air raids until the surrender [[ja:第109師団 (日本軍)]]."
+    }
+  ],
+  "detached": [],
+  "sources": [
+    "en:109th Division (Imperial Japanese Army)",
+    "ja:第109師団 (日本軍)",
+    "en:Battle of Iwo Jima",
+    "ja:第46師団 (日本軍)",
+    "en:1st Independent Mixed Brigade",
+    "bk:hayashi-kogun:106",
+    "bk:hayashi-kogun:137",
+    "bk:hayashi-kogun:138",
+    "bk:hayashi-kogun:229",
+    "bk:rottman-usmc:357",
+    "bk:rottman-usmc:358",
+    "bk:dunnigan-encyc:293",
+    "bk:dunnigan-encyc:332",
+    "bk:dunnigan-encyc:359"
+  ],
+  "uncertain": [
+    "JA says the division was placed under the Ogasawara Group, directly under Imperial Headquarters, when it was formed in May 1944 [[ja:第109師団 (日本軍)]]; EN says it was assigned to 31st Army [[en:109th Division (Imperial Japanese Army)]]. Both are shown in sequence, so the stay changes to Imperial Headquarters in July 1944; that date, around the loss of Saipan, is from general knowledge and not in the cached pages.",
+    "EN says it was formed from the 1st Independent Mixed Brigade and links that brigade to the 1937 experimental formation; JA says the Chichijima Fortress garrison and calls the units 1st and 2nd Mixed Brigades. JA followed.",
+    "JA gives Kuribayashi's death as 17 March (26 March in brackets).",
+    "JA dates Tachibana's appointment to 23 March 1945 [[ja:第109師団 (日本軍)]]; the start of the third stay uses the fall of Iwo Jima on 26 March.",
+    "The JA infobox gives 1st Army as final higher command, which looks like a slip carried over from the first 109th Division.",
+    "General knowledge, not in the cached pages: Tachibana was hanged after the war for the murder of American airmen on Chichijima.",
+    "Dates for Kuribayashi's death disagree: JA says 17 March (26 March in brackets), Hayashi's digest says 22 March 1945 [[bk:hayashi-kogun:229]], and Dunnigan says he was apparently killed in action late in February [[bk:dunnigan-encyc:359]]. Hayashi's narrative has him planning the final charge for 17 March [[bk:hayashi-kogun:138]]. No date is firm; 26 March remains the date for the end of organised resistance.",
+    "Dunnigan says the division was activated on Iwo Jima 'in late 1944' [[bk:dunnigan-encyc:332; bk:dunnigan-encyc:293]]; JA, EN and Hayashi's digest place its raising in May 1944 [[bk:hayashi-kogun:229]], which is kept.",
+    "Rottman puts the Iwo Jima force under 31st Army headquarters, on Truk, with the 109th Division doubling as the Bonin District Group [[bk:rottman-usmc:357]]. That conflicts with the Imperial Headquarters stay from July 1944; Hayashi shows the Ogasawara District Group as a separate district group headed by the 109th Division commander [[bk:hayashi-kogun:106]]. The 31st Army reading is kept in the first stay only.",
+    "Hayashi's garrison figure (17,500 army, 5,500 navy) [[bk:hayashi-kogun:137]] and Rottman's alternative (13,586 army, 7,347 navy) [[bk:rottman-usmc:357]] differ; see the strength note."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "d94",
+ "name": "94th Division",
+ "ja": "第94師団",
+ "callsign": "威烈 Iretsu (Intense)",
+ "kind": "division",
+ "cohort": "late",
+ "home": "Osaka",
+ "raised": "1944-10-14",
+ "ended": "1945-08",
+ "fate": "surrendered",
+ "fateNote": "Surrendered at Sungai Petani, Kedah, 8 October 1945",
+ "tag": "Built from Malayan garrison units to face a British landing",
+ "stays": [
+  {
+   "from": "1944-10-14",
+   "th": "MAL",
+   "army": "a29",
+   "place": "Northern Malaya and southern Thailand",
+   "note": "Formed from the 12th and 18th Independent Garrison Units; prepared for a British landing. Hayashi names it in the 29th Army (Lt Gen Ishiguro Teizo) on the Malay Peninsula, under the Seventh Area Army at Singapore [[bk:hayashi-kogun:136]]."
+  }
+ ],
+ "regiments": [
+  "256th Infantry (Osaka)",
+  "257th Infantry (Osaka)",
+  "258th Infantry (Osaka)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Shidei Tsunamasa",
+   "ja": "四手井綱正",
+   "from": "1944-10-16"
+  },
+  {
+   "name": "Inoue Yoshisa",
+   "ja": "井上芳佐",
+   "from": "1945-05-23"
+  }
+ ],
+ "strengthNote": null,
+ "summary": "After the failure at Imphal exposed Malaya to a British return, garrison units already there were combined into the 94th Division in October 1944. It covered northern Malaya and the neighbouring south of Thailand, and surrendered to Indian troops without having fought.",
+ "story": [
+  {
+   "date": "1944-10-14",
+   "title": "Formed in Malaya",
+   "text": "The 12th and 18th Independent Garrison Units supplied the core of the division, which joined 29th Army."
+  },
+  {
+   "date": "1945-01-02",
+   "title": "Colours presented",
+   "text": "Its three new infantry regiments received their colours at the palace in Tokyo."
+  },
+  {
+   "date": "1945-10-08",
+   "title": "Surrender at Sungai Petani",
+   "text": "The division capitulated to the 25th Indian Division. Its engineers and transport troops were later sent to work on Rempang island and reached Japan in May 1946."
+  }
+ ],
+ "detached": [],
+ "sources": [
+  "en:94th Division (Imperial Japanese Army)",
+  "ja:第94師団 (日本軍)",
+  "ja:第29軍 (日本軍)",
+  "bk:hayashi-kogun:136"
+ ],
+ "uncertain": [
+  "EN says the division was formed at Taiping; JA says the units used were at Kuala Lumpur.",
+  "The formal surrender (8 October) falls after the period covered, so the unit is closed at August 1945.",
+  "Ness gives 14 October 1943 for the raising of the 94th [[bk:ness-1:130]], a year before this page's 14 October 1944 from the Japanese and English division pages [[ja:第94師団 (日本軍)]]. Ness calls its parent garrison units essentially static infantry regiments [[bk:ness-1:201]]."
+ ]
+}

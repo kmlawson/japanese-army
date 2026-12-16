@@ -1,0 +1,72 @@
+{
+ "id": "x-nagayoshi",
+ "name": "Nagayoshi Detachment (39th Infantry)",
+ "ja": "永吉支隊（歩兵第39連隊）",
+ "callsign": null,
+ "kind": "detachment",
+ "cohort": "detached",
+ "home": "Himeji (39th Infantry)",
+ "raised": "1945-01",
+ "ended": "1945-09",
+ "fate": "surrendered",
+ "fateNote": "About 280 men surrendered in early September 1945",
+ "tag": "A regiment left behind on Bataan",
+ "stays": [
+  {
+   "from": "1945-01",
+   "th": "PHI",
+   "army": "aa14",
+   "place": "Bataan",
+   "note": "Part of the Kembu Group; two battalions held Bataan against the American landing [[ja:ルソン島の戦い]]. Hayashi says the 10th Division detached one infantry regiment to Bataan before the Lingayen landing and counts it, with the 1st Raiding Group, in the Kembu Group west of Clark Field [[bk:hayashi-kogun:130]]."
+  }
+ ],
+ "regiments": [
+  "39th Infantry (Himeji)"
+ ],
+ "regimentNote": null,
+ "commanders": [
+  {
+   "name": "Nagayoshi",
+   "ja": "永吉実展",
+   "from": "1945-01"
+  }
+ ],
+ "strengthNote": "About 3,500 men in two battalions at the end of January; about 1,500 left by March with the Corregidor remnants, and about 280 at the surrender [[ja:ルソン島の戦い]].",
+ "summary": "While the rest of the 10th Division fought on Route 5, its 39th Infantry was attached to the Kembu Group and sent to Bataan. It was attacked by two American divisions from 30 January and was ground down over the spring.",
+ "story": [
+  {
+   "date": "1945-01-30",
+   "title": "American landing near Bataan",
+   "text": "The American 38th Division and a regiment of the 24th attacked the detachment's positions after landing at San Antonio [[ja:ルソン島の戦い]]."
+  },
+  {
+   "date": "1945-09",
+   "title": "Surrender",
+   "text": "About 280 men were left at the end of the war [[ja:ルソン島の戦い]]."
+  }
+ ],
+ "detached": [],
+ "splitFrom": {
+  "unit": "d10",
+  "date": "1945-01"
+ },
+ "mergeTo": null,
+ "sources": [
+  "ja:ルソン島の戦い",
+  "ja:第10師団 (日本軍)",
+  "bk:hayashi-kogun:130",
+  "bk:hayashi-kogun:131"
+ ],
+ "uncertain": [
+  "The detachment's own month of arrival on Bataan is not given; January 1945 is used. The cache page for the 10th Division says only that the 39th Infantry fought as part of the Kembu Group [[ja:第10師団 (日本軍)]].",
+  "Hayashi: the 10th Division landed on Luzon on 23 December 1944, losing about a third of its strength at sea, and \"detached one infantry regiment to the Bataan Peninsula\" [[bk:hayashi-kogun:130]]. This supports the January date as the latest possible and suggests the regiment was on Bataan by the time of the 9 January Lingayen landing; no book gives the move date. Hayashi names the Kembu Group commander as Lieutenant General Tsukada Rikichi [[bk:hayashi-kogun:130]].",
+  "Hayashi dates the American landing on the tip of Bataan 15 February 1945 and the Subic Bay landing 29 January [[bk:hayashi-kogun:131]]; this page's strength entries (about 3,500 at the end of January) come from JA only."
+ ],
+ "weak": [
+  [
+   "1945-03",
+   "1945-09",
+   "About 3,500 men became 1,500 by March and about 280 at the surrender [[ja:ルソン島の戦い]]"
+  ]
+ ]
+}

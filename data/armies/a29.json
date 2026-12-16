@@ -1,0 +1,76 @@
+{
+ "id": "a29",
+ "name": "29th Army",
+ "ja": "第29軍",
+ "callsign": "定 Tei",
+ "level": "army",
+ "theatre": "MAL",
+ "hq": "Taiping, Perak",
+ "periods": [
+  {
+   "from": "1944-01-06",
+   "to": "1945-09"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1944-01-15",
+   "army": "southern"
+  },
+  {
+   "from": "1944-03-27",
+   "army": "aa7"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Ishiguro Teizo",
+   "ja": "石黒貞蔵",
+   "from": "1944-01-07"
+  }
+ ],
+ "tag": "Malaya garrison that never fought",
+ "summary": "Raised to defend the Malay Peninsula when an Allied return became possible. From Taiping it controlled the 94th Division and brigades that also held the Andaman and Nicobar Islands. The planned British landing was overtaken by Japan's surrender.",
+ "story": [
+  {
+   "date": "1944-01-06",
+   "title": "Formed",
+   "text": "The army joins the Southern Expeditionary Army Group on 15 January and sets up at Taiping."
+  },
+  {
+   "date": "1944-03-27",
+   "title": "Under the 7th Area Army",
+   "text": "Malaya comes under the new joint command in Singapore."
+  },
+  {
+   "date": "1945-09-13",
+   "title": "Surrender at Kuala Lumpur",
+   "text": "Ishiguro surrenders to the 34th Indian Corps at the Victoria Institution."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "94th Division",
+    "35th Independent Mixed Brigade (Andamans)",
+    "36th Independent Mixed Brigade (Nicobars)",
+    "37th Independent Mixed Brigade",
+    "70th Independent Mixed Brigade",
+    "15th Tank Regiment (Car Nicobar)"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第29軍 (日本軍)",
+  "en:Twenty-Ninth Army (Japan)",
+  "ja:第94師団 (日本軍)",
+  "ja:ビルマの戦い",
+  "bk:hayashi-kogun:136"
+ ],
+ "uncertain": [
+  "Hayashi's summary of the end-of-war deployment has the 29th Army under Ishiguro Teizo with the 94th Division on the Malay Peninsula, subordinate to the 7th Area Army at Singapore [[bk:hayashi-kogun:136]]."
+ ]
+}
