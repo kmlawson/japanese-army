@@ -459,3 +459,7 @@ h2.hnow{margin-bottom:18px!important}
 /* phones: menu above the map toolbar; no keyboard-shortcut link */
 @media (max-width:760px){.top{z-index:100}.mapv .tbar .tbx.mkeyb,.tbar:not(.fold) .tbx.mkeyb{display:none!important}}
 @media (pointer:coarse){.mapv .tbar .tbx.mkeyb,.tbar:not(.fold) .tbx.mkeyb{display:none!important}}
+
+/* each box in the divisions panel is one division: hover names it, click selects it */
+.mdc .dcb i[data-u]{cursor:pointer}
+.mdc .dcb i[data-u]:hover{outline:1.5px solid var(--ink,#222);outline-offset:0}

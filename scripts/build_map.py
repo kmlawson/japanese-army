@@ -110,6 +110,13 @@ for k in ("japan korea taiwan manchuria jehol chahar suiyuan mengjiang siam siam
 for k in "sikkim goa pondicherry".split(): P[k] = simp(get(k), 0.2, 0.02)
 # Mengjiang: the area really held (clip-meng-held) apart from the western part it only claimed (the Hetao and Ordos)
 P["mengjiang"] = simp(atoms["mengjiang_held"], *MID)
+# New Guinea: the source map masks the Moluccas province (which includes Dutch New Guinea) with clip-ng-unoccupied, the
+# whole canvas minus the south and interior that Japan never held. Keep that hole so the site can mask the same way.
+for e in main.iter():
+    if e.get("id") == "clip-ng-unoccupied":
+        d = next(x.get("d") for x in e.iter() if x.get("d"))
+        P["ngfree"] = "".join("M" + "L".join(f"{round(x*10)} {round(y*10)}" for x, y in r) + "Z"
+                              for r in rings(d) if not (min(x for x, _ in r) <= 0 and max(x for x, _ in r) >= 2900))
 P["mengjiang_claim"] = simp(atoms["mengjiang_claim"], *MID)
 P["dei"] = simp(get("dei"), 0.5, 2)
 for k in ("karafuto chishima ryukyu ogasawara nanyo kwantung hongkong weihaiwei guangzhouwan andaman solomons_br solomons_gc "
