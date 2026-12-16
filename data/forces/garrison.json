@@ -1672,6 +1672,277 @@
     "Ness names Tokyo only for June 1945; Tokyo is also used for the February formation. [[bk:ness-1:247]]",
     "The Japanese name is a rendering of Ness's English title."
    ]
+  },
+  {
+   "id": "f-fort-rajin",
+   "name": "Rajin Fortress",
+   "ja": "羅津要塞",
+   "sh": "Rajin F",
+   "kind": "garrison",
+   "army": "korea",
+   "rows": [
+    [
+     "1937",
+     "Rajin",
+     130.28,
+     42.26,
+     "Fortress headquarters at Rajin, the port linking Manchuria and Japan; a fortified zone was declared there in 1932 [[ja:羅津要塞]]"
+    ],
+    [
+     "1941-07-16",
+     "Rajin",
+     130.28,
+     42.26,
+     "Its heavy artillery regiment was ordered raised; the first two batteries were finished in August 1941 and the works completed in March 1943, with a temporary fortress added at Unggi [[ja:羅津要塞]]"
+    ],
+    [
+     "1944-07",
+     "Rajin",
+     130.28,
+     42.26,
+     "The main body of the heavy artillery regiment left to defend the Kujukuri coast in Japan; the companies left behind became the Rajin Fortress Artillery Unit [[ja:羅津要塞]]"
+    ],
+    [
+     "1945-08-09",
+     "Rajin",
+     130.28,
+     42.26,
+     "Fought the Soviet attack; a ceasefire order came on 18 August [[ja:羅津要塞]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [
+    [
+     "1944-07",
+     "1945-08",
+     "Most of its artillery regiment had been sent to Japan [[ja:羅津要塞]]"
+    ]
+   ],
+   "note": "Coastal fortress at the north-east tip of Korea.",
+   "src": [
+    "ja:羅津要塞",
+    "bk:ness-1:249"
+   ],
+   "uncertain": []
+  },
+  {
+   "id": "f-fort-eiko",
+   "name": "Yonghung Bay Fortress",
+   "ja": "永興湾要塞",
+   "sh": "Yonghung F",
+   "kind": "garrison",
+   "army": "korea",
+   "rows": [
+    [
+     "1937",
+     "Wonsan",
+     127.44,
+     39.15,
+     "Fortress headquarters at Wonsan since 1905, guarding Yonghung Bay; its batteries had been cut back after 1920 [[ja:永興湾要塞]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Small coastal fortress on the east coast of Korea.",
+   "src": [
+    "ja:永興湾要塞",
+    "bk:ness-1:249",
+    "bk:ness-1:340-341"
+   ],
+   "uncertain": [
+    "Its commanders are listed to August 1943; Ness lists its artillery in mid-1945 with strength unknown [[ja:永興湾要塞]]; [[bk:ness-1:340-341]]."
+   ]
+  },
+  {
+   "id": "f-fort-pusan",
+   "name": "Pusan Fortress",
+   "ja": "釜山要塞",
+   "sh": "Pusan F",
+   "kind": "garrison",
+   "army": "korea",
+   "rows": [
+    [
+     "1937",
+     "Jinhae",
+     128.66,
+     35.15,
+     "Chinhae Bay Fortress, guarding the naval anchorage and the Korea Strait, with batteries at Busan, Jinhae and on Geoje island built between 1924 and 1939 [[ja:釜山要塞]]",
+     true
+    ],
+    [
+     "1942-06",
+     "Busan",
+     129.03,
+     35.1,
+     "Renamed Pusan Fortress; its heavy artillery regiment took the fortress's name on 1 July 1942. One battery mounted a turret from the unfinished battleship Tosa [[ja:釜山要塞]]"
+    ],
+    [
+     "1945-02",
+     "Busan",
+     129.03,
+     35.1,
+     "Under the 17th Area Army, commanded by Major General Ishikawa Takuma [[ja:第17方面軍 (日本軍)]]; its artillery regiment had 999 men in mid-1945 [[bk:ness-1:340-341]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "The main fortress on the Korea Strait.",
+   "src": [
+    "ja:釜山要塞",
+    "ja:第17方面軍 (日本軍)",
+    "bk:ness-1:340-341"
+   ],
+   "uncertain": [
+    "Where the fortress headquarters stood before 1942 is not given; the point is drawn at Jinhae and marked approximate [[ja:釜山要塞]]."
+   ]
+  },
+  {
+   "id": "f-fort-reisui",
+   "name": "Yeosu Fortress",
+   "ja": "麗水臨時要塞",
+   "sh": "Yeosu F",
+   "kind": "garrison",
+   "army": "korea",
+   "rows": [
+    [
+     "1940-10",
+     "Yeosu",
+     127.66,
+     34.76,
+     "Temporary fortress headquarters set up to cover the sea route along Korea's west coast; two 10 cm guns [[ja:麗水臨時要塞]]"
+    ],
+    [
+     "1945-02",
+     "Yeosu",
+     127.66,
+     34.76,
+     "Under the 17th Area Army with its own heavy artillery regiment [[ja:第17方面軍 (日本軍)]], 317 men in mid-1945 [[bk:ness-1:340-341]]"
+    ]
+   ],
+   "end": "1945-08",
+   "fate": "surrendered",
+   "into": null,
+   "weak": [],
+   "note": "Small temporary fortress on the south coast.",
+   "src": [
+    "ja:麗水臨時要塞",
+    "ja:第17方面軍 (日本軍)",
+    "bk:ness-1:340-341"
+   ],
+   "uncertain": [
+    "The MacArthur reports' surrender map marks the 320th Division at the Yeosu fortress; Hayashi puts the 320th near Jeonju [[bk:macarthur-2b:462-463]]; [[bk:hayashi-kogun:172]]."
+   ]
+  },
+  {
+   "id": "f-fort-keelung",
+   "name": "Keelung Fortress",
+   "ja": "基隆要塞",
+   "sh": "Keelung F",
+   "kind": "garrison",
+   "army": "taiwan",
+   "rows": [
+    [
+     "1937",
+     "Keelung",
+     121.74,
+     25.13,
+     "Fortress headquarters at Keelung since 1903 [[ja:基隆要塞]]"
+    ],
+    [
+     "1941-09-15",
+     "Keelung",
+     121.74,
+     25.13,
+     "Fortress units mobilised and the heavy artillery regiment renamed for the fortress; war footing from 8 November 1941. Air raids during the Formosa air battle of October 1944 caused heavy losses [[ja:基隆要塞]]"
+    ]
+   ],
+   "end": "1945-01",
+   "fate": "converted",
+   "into": "f-imb76",
+   "weak": [],
+   "note": "Coastal fortress at Taiwan's main northern port.",
+   "src": [
+    "ja:基隆要塞",
+    "bk:ness-1:255"
+   ],
+   "uncertain": []
+  },
+  {
+   "id": "f-fort-takao",
+   "name": "Takao Fortress",
+   "ja": "高雄要塞",
+   "sh": "Takao F",
+   "kind": "garrison",
+   "army": "taiwan",
+   "rows": [
+    [
+     "1937-08-14",
+     "Kaohsiung",
+     120.31,
+     22.62,
+     "Fortress headquarters set up and works begun [[ja:高雄要塞]]"
+    ],
+    [
+     "1941-09",
+     "Kaohsiung",
+     120.31,
+     22.62,
+     "Put on a war footing, full readiness in November 1941; damaged in the air raids of October 1944 and January 1945 [[ja:高雄要塞]]"
+    ]
+   ],
+   "end": "1945-02",
+   "fate": "converted",
+   "into": "f-imb100",
+   "weak": [],
+   "note": "Coastal fortress at Kaohsiung.",
+   "src": [
+    "ja:高雄要塞",
+    "bk:ness-1:216",
+    "bk:ness-1:255"
+   ],
+   "uncertain": [
+    "The change to a field brigade was ordered in February 1945 and the headquarters renamed in March [[ja:高雄要塞]]."
+   ]
+  },
+  {
+   "id": "f-fort-boko",
+   "name": "Pescadores Fortress",
+   "ja": "澎湖島要塞",
+   "sh": "Pescadores F",
+   "kind": "garrison",
+   "army": "taiwan",
+   "rows": [
+    [
+     "1937",
+     "Magong (Pescadores)",
+     119.59,
+     23.57,
+     "Fortress headquarters at Magong since 1903 [[ja:澎湖島要塞]]"
+    ],
+    [
+     "1941-09",
+     "Magong (Pescadores)",
+     119.59,
+     23.57,
+     "Heavy artillery regiment raised; full war footing in November 1941 [[ja:澎湖島要塞]]"
+    ]
+   ],
+   "end": "1945-01",
+   "fate": "converted",
+   "into": "f-imb75",
+   "weak": [],
+   "note": "Coastal fortress on the Pescadores.",
+   "src": [
+    "ja:澎湖島要塞",
+    "bk:ness-1:255"
+   ],
+   "uncertain": []
   }
  ]
 }

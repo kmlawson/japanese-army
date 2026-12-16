@@ -1,0 +1,1543 @@
+{
+ "agent": "SU-NC",
+ "units": [
+  {
+   "id": "su-39rc",
+   "name": "39th Rifle Corps",
+   "sh": "39 RC",
+   "nation": "SU",
+   "branch": "army",
+   "level": "corps",
+   "note": "Soviet corps that took over the fight at Lake Khasan (Changkufeng) from the border guards. Its 40th and 32nd Rifle Divisions made the main attack from 6 August 1938 against the Japanese 19th Division. G. M. Shtern took the corps from Sergeev on 3 August, according to Coox, and Senshi 27 says Shtern replaced Blyukher as commander during the fighting. [[bk:coox-nomonhan:135]] [[bk:senshi-027:396]]",
+   "src": [
+    "bk:coox-nomonhan:135",
+    "bk:senshi-027:396",
+    "bk:senshi-027:368",
+    "bk:senshi-027:376",
+    "bk:senshi-027:370",
+    "bk:coox-nomonhan:136"
+   ],
+   "rows": [
+    {
+     "from": "1938-07-31",
+     "to": "1938-08-02",
+     "place": "Changkufeng / Lake Khasan front",
+     "ll": [
+      130.7,
+      42.43
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d19"
+     ],
+     "note": "The place is set from the Tumen River point in the gazetteer because Khasan itself is not listed, so it is approximate. The corps took up the counterattack after the Japanese night attack of 30-31 July. Under Sergeev it massed about 3,000 men with tanks and guns northeast of the hill by the evening of 1 August. [[bk:senshi-027:368]] [[bk:coox-nomonhan:135]]",
+     "src": [
+      "bk:senshi-027:368",
+      "bk:coox-nomonhan:135"
+     ]
+    },
+    {
+     "from": "1938-08-03",
+     "to": "1938-08-05",
+     "place": "Changkufeng / Lake Khasan front",
+     "ll": [
+      130.7,
+      42.43
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d19"
+     ],
+     "note": "The place is set from the Tumen River point in the gazetteer because Khasan itself is not listed, so it is approximate. Shtern took over the corps on 3 August (Coox). Senshi 27 puts the Soviet strength on 3 August at about 10 battalions, 40 guns and 80 tanks, and shows the Soviets massing near Zaozernaya. [[bk:coox-nomonhan:135]] [[bk:senshi-027:376]]",
+     "src": [
+      "bk:coox-nomonhan:135",
+      "bk:senshi-027:376"
+     ]
+    },
+    {
+     "from": "1938-08-06",
+     "to": "1938-08-11",
+     "place": "Changkufeng / Lake Khasan front",
+     "ll": [
+      130.7,
+      42.43
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d19"
+     ],
+     "note": "The place is set from the Tumen River point in the gazetteer because Khasan itself is not listed, so it is approximate. The main attack, by the 40th and 32nd Rifle Divisions, began on 6 August. On 6 August the Japanese counted 22 Soviet battalions, 85 guns, 200 tanks and 150 aircraft; on 7 August 25 battalions and 100 guns. The ceasefire took effect on 11 August. [[bk:senshi-027:396]] [[bk:senshi-027:370]] [[bk:coox-nomonhan:136]]",
+     "src": [
+      "bk:senshi-027:396",
+      "bk:senshi-027:370",
+      "bk:coox-nomonhan:136"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-40rd",
+   "name": "40th Rifle Division",
+   "sh": "40 RD",
+   "nation": "SU",
+   "branch": "army",
+   "level": "division",
+   "note": "Soviet rifle division of the 39th Rifle Corps at Lake Khasan in 1938. Senshi 27, drawing on the Soviet Great Encyclopedia, shows it attacking Changkufeng from the southeast, and the Japanese saw it in action from 2 August. [[bk:senshi-027:398]] [[bk:senshi-027:371]]",
+   "src": [
+    "bk:senshi-027:371",
+    "bk:senshi-027:398",
+    "bk:coox-nomonhan:135"
+   ],
+   "rows": [
+    {
+     "from": "1938-08-01",
+     "to": "1938-08-11",
+     "place": "Southeast of Changkufeng, Lake Khasan front",
+     "ll": [
+      130.685,
+      42.405
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d19"
+     ],
+     "note": "The place is set from the Tumen River point in the gazetteer because Khasan itself is not listed, so it is approximate. Placed on the southeast side of the hill, where the Soviet sketch map in Senshi 27 puts it (near Podgornaya). The Japanese identified it attacking from the east on the night of 2 August and in the main attack of 6-10 August. [[bk:senshi-027:398]] [[bk:senshi-027:371]] [[bk:coox-nomonhan:135]]",
+     "src": [
+      "bk:senshi-027:398",
+      "bk:senshi-027:371",
+      "bk:coox-nomonhan:135"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-32rd",
+   "name": "32nd Rifle Division",
+   "sh": "32 RD",
+   "nation": "SU",
+   "branch": "army",
+   "level": "division",
+   "note": "Soviet rifle division of the 39th Rifle Corps at Lake Khasan in 1938. Senshi 27 shows it coming from the northeast and attacking the hill from 31 July to 6 August, and Coox lists it with the 40th as a front-line division. [[bk:senshi-027:398]] [[bk:coox-nomonhan:135]]",
+   "src": [
+    "bk:coox-nomonhan:135",
+    "bk:senshi-027:398",
+    "bk:senshi-027:369"
+   ],
+   "rows": [
+    {
+     "from": "1938-07-31",
+     "to": "1938-08-11",
+     "place": "Northeast of Changkufeng, Lake Khasan front",
+     "ll": [
+      130.685,
+      42.465
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d19"
+     ],
+     "note": "The place is set from the Tumen River point in the gazetteer because Khasan itself is not listed, so it is approximate. Placed on the northeast side, as the Soviet sketch map in Senshi 27 draws it. The Japanese estimated about 11 Soviet battalions, 150 tanks and 60 guns on 2 August. [[bk:senshi-027:398]] [[bk:senshi-027:369]] [[bk:coox-nomonhan:135]]",
+     "src": [
+      "bk:senshi-027:398",
+      "bk:senshi-027:369",
+      "bk:coox-nomonhan:135"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-2mb",
+   "name": "2nd Mechanized Brigade",
+   "sh": "2 MB",
+   "nation": "SU",
+   "branch": "army",
+   "level": "brigade",
+   "note": "Soviet tank brigade that gave the Soviet side 150 to 200 tanks at Lake Khasan in August 1938. Coox names its commander as Col. A. P. Panfilov from Soviet sources; Senshi 27 says Japanese intelligence also saw the brigade. [[bk:coox-nomonhan:135]] [[bk:senshi-027:396]]",
+   "src": [
+    "bk:coox-nomonhan:135",
+    "bk:senshi-027:396",
+    "bk:senshi-027:370"
+   ],
+   "rows": [
+    {
+     "from": "1938-08-01",
+     "to": "1938-08-11",
+     "place": "Lake Khasan front",
+     "ll": [
+      130.71,
+      42.42
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d19"
+     ],
+     "note": "The place is set from the Tumen River point in the gazetteer because Khasan itself is not listed, so it is approximate. The Japanese counted about 150 Soviet tanks on 1 August and 200 by 6 August, none opposed by Japanese tanks. [[bk:senshi-027:370]] [[bk:coox-nomonhan:135]]",
+     "src": [
+      "bk:senshi-027:370",
+      "bk:coox-nomonhan:135"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-59bd",
+   "name": "59th Khasan Border Detachment",
+   "sh": "59 BD",
+   "nation": "SU",
+   "branch": "army",
+   "level": "regiment",
+   "note": "Soviet border guard detachment that held the Khasan sector and the high ground west of the lake before the army moved in. Soviet troops, at first about a dozen men, dug in on Changkufeng from 9 July 1938. The Japanese took the hill from the garrison on 31 July, which Coox puts at about 300 men and ten tanks. [[bk:coox-nomonhan:122]] [[bk:coox-nomonhan:128]] [[bk:coox-nomonhan:133]]",
+   "src": [
+    "bk:coox-nomonhan:122",
+    "bk:coox-nomonhan:128",
+    "bk:coox-nomonhan:133"
+   ],
+   "rows": [
+    {
+     "from": "1938-07-09",
+     "to": "1938-07-31",
+     "place": "Changkufeng, west shore of Lake Khasan",
+     "ll": [
+      130.627,
+      42.436
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d19"
+     ],
+     "note": "The place is set from the Tumen River point in the gazetteer because Khasan itself is not listed, so it is approximate. The post grew from about 12 to 40 men with 30 horses by mid-July, and by 20 July the Japanese put the force on the hill at 250 men with heavy weapons. The Japanese 75th Infantry cleared the hill on 31 July. The Soviets admitted 13 killed and 55 wounded. [[bk:coox-nomonhan:122]] [[bk:coox-nomonhan:128]] [[bk:coox-nomonhan:133]]",
+     "src": [
+      "bk:coox-nomonhan:122",
+      "bk:coox-nomonhan:128",
+      "bk:coox-nomonhan:133"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-fgrp",
+   "name": "Front Group (Shtern)",
+   "sh": "FrGrp",
+   "nation": "SU",
+   "branch": "army",
+   "level": "front",
+   "note": "Command created on 5 July 1939 over all Soviet forces in Siberia and the Far East, including the 57th Corps in Mongolia. Voroshilov put G. M. Shtern in charge at Chita. On 19 July Voroshilov redesignated the 57th Corps as the First Army Group under Zhukov, apparently bypassing Shtern. [[bk:coox-nomonhan:489]]",
+   "src": [
+    "bk:coox-nomonhan:489"
+   ],
+   "rows": [
+    {
+     "from": "1939-07-05",
+     "to": "1939-09-16",
+     "place": "Chita",
+     "ll": [
+      113.492,
+      52.043
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Headquarters of the Front Group at Chita, per documents published in 1979. Shaposhnikov supervised it. [[bk:coox-nomonhan:489]]",
+     "src": [
+      "bk:coox-nomonhan:489"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-57sc",
+   "name": "57th Special Corps",
+   "sh": "57 SC",
+   "nation": "SU",
+   "branch": "army",
+   "level": "corps",
+   "note": "Soviet corps formed in early 1938 around the 36th Rifle Division and gradually moved to the Ulan Bator area. N. V. Feklenko commanded it when the Nomonhan fighting began, and Zhukov replaced him in June 1939. On 19 July 1939 it became the First Army Group. [[bk:coox-nomonhan:166]] [[bk:coox-nomonhan:252]] [[bk:coox-nomonhan:489]]",
+   "src": [
+    "bk:coox-nomonhan:166",
+    "bk:coox-nomonhan:252",
+    "bk:coox-nomonhan:489",
+    "bk:coox-nomonhan:184",
+    "bk:coox-nomonhan:246",
+    "bk:coox-nomonhan:251"
+   ],
+   "rows": [
+    {
+     "from": "1939-05-11",
+     "to": "1939-05-31",
+     "place": "Ulan Bator",
+     "ll": [
+      106.883,
+      47.908
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d23"
+     ],
+     "note": "Corps headquarters was at Ulan Bator in May and issued the order of 18 May that sent the Bykov detachment to the Halha. [[bk:coox-nomonhan:184]] [[bk:coox-nomonhan:246]]",
+     "src": [
+      "bk:coox-nomonhan:184",
+      "bk:coox-nomonhan:246"
+     ]
+    },
+    {
+     "from": "1939-06-01",
+     "to": "1939-07-18",
+     "place": "Tamsag Bulag",
+     "ll": [
+      117.3,
+      47.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d23"
+     ],
+     "note": "Zhukov reached the corps headquarters at Tamsag on 5 June and found it 120 km behind the front and poorly informed. Feklenko said he lacked telephone lines. Voroshilov agreed to Zhukov's plan and put him in command. Coox does not date the move from Ulan Bator, so the start date of this row is approximate. [[bk:coox-nomonhan:251]] [[bk:coox-nomonhan:252]]",
+     "src": [
+      "bk:coox-nomonhan:251",
+      "bk:coox-nomonhan:252"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-1ag",
+   "name": "First Army Group",
+   "sh": "1 AG",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Army-level command under G. K. Zhukov made from the 57th Corps. Coox uses the name for 3 July, following Zhukov and Shishkin, but also cites documents that date the redesignation to 19 July 1939. It planned and led the offensive of 20 August with about 35 infantry battalions and nearly 500 tanks by Soviet count, and it encircled the Japanese 23rd Division. [[bk:coox-nomonhan:305]] [[bk:coox-nomonhan:489]] [[bk:coox-nomonhan:579]]",
+   "src": [
+    "bk:coox-nomonhan:305",
+    "bk:coox-nomonhan:489",
+    "bk:coox-nomonhan:579",
+    "bk:coox-nomonhan:574",
+    "bk:coox-nomonhan:580",
+    "bk:coox-nomonhan:589"
+   ],
+   "rows": [
+    {
+     "from": "1939-07-19",
+     "to": "1939-08-19",
+     "place": "Tamsag Bulag",
+     "ll": [
+      117.3,
+      47.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d23"
+     ],
+     "note": "Planning of the offensive was done at Tamsag Bulag by Zhukov, a political chief, the chief of staff and a few others. Supplies of 55,000 tons came by truck from the railhead, about 700 km away. [[bk:coox-nomonhan:574]] [[bk:coox-nomonhan:579]] [[bk:coox-nomonhan:580]]",
+     "src": [
+      "bk:coox-nomonhan:574",
+      "bk:coox-nomonhan:579",
+      "bk:coox-nomonhan:580"
+     ]
+    },
+    {
+     "from": "1939-08-20",
+     "to": "1939-09-16",
+     "place": "Hamardaba range, west bank of the Khalkhin Gol",
+     "ll": [
+      118.15,
+      47.38
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23",
+      "d7",
+      "d2"
+     ],
+     "note": "Zhukov's command post stood in the Hamardaba range, on the west bank below the confluence behind the 82nd Division. The Soviet count on 20 August was 35 infantry battalions to 25, 498 tanks and 346 armored cars. [[bk:coox-nomonhan:589]] [[bk:coox-nomonhan:579]]",
+     "src": [
+      "bk:coox-nomonhan:589",
+      "bk:coox-nomonhan:579"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-36md",
+   "name": "36th Motorized Rifle Division",
+   "sh": "36 MD",
+   "nation": "SU",
+   "branch": "army",
+   "level": "division",
+   "note": "Old Chita rifle division at the core of the 57th Corps, motorized in late 1938. It was at Sain Shanda in spring 1939. Its 149th Regiment came to the Halha on 28 May, its 24th and 149th Regiments held the east-bank bridgehead from July, and both attacked east on 20 August as part of Zhukov's Central Force. [[bk:coox-nomonhan:166]] [[bk:coox-nomonhan:248]] [[bk:coox-nomonhan:589]]",
+   "src": [
+    "bk:coox-nomonhan:166",
+    "bk:coox-nomonhan:248",
+    "bk:coox-nomonhan:589",
+    "bk:coox-nomonhan:184",
+    "bk:coox-nomonhan:252",
+    "bk:coox-nomonhan:288",
+    "bk:coox-nomonhan:324",
+    "bk:coox-nomonhan:451",
+    "bk:coox-nomonhan:505",
+    "bk:coox-nomonhan:588",
+    "bk:senshi-027:718"
+   ],
+   "rows": [
+    {
+     "from": "1939-04-01",
+     "to": "1939-05-27",
+     "place": "Sain Shanda",
+     "ll": [
+      110.116,
+      44.882
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Japanese intelligence of spring 1939 placed the motorized division at Sain Shanda in south Mongolia, with the corps headquarters at Ulan Bator. [[bk:coox-nomonhan:166]] [[bk:coox-nomonhan:184]]",
+     "src": [
+      "bk:coox-nomonhan:166",
+      "bk:coox-nomonhan:184"
+     ]
+    },
+    {
+     "from": "1939-05-28",
+     "to": "1939-05-31",
+     "place": "Halha-Holsten confluence",
+     "ll": [
+      118.42,
+      47.52
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23"
+     ],
+     "note": "Only the 149th Regiment of the division was here. Maj. I. M. Remizov brought it by truck from Tamsag on the evening of 28 May and counterattacked on 29 May with two artillery battalions, pushing the Japanese back 2 km. [[bk:coox-nomonhan:248]]",
+     "src": [
+      "bk:coox-nomonhan:248"
+     ]
+    },
+    {
+     "from": "1939-06-01",
+     "to": "1939-07-01",
+     "place": "Tamsag Bulag",
+     "ll": [
+      117.3,
+      47.25
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [],
+     "note": "In June the division, less one regiment, was sent to Tamsag at Zhukov's request, together with the tank and armored brigades. [[bk:coox-nomonhan:252]]",
+     "src": [
+      "bk:coox-nomonhan:252"
+     ]
+    },
+    {
+     "from": "1939-07-02",
+     "to": "1939-08-19",
+     "place": "Heights 733 (Remizov), east bank of the Halha",
+     "ll": [
+      118.55,
+      47.52
+     ],
+     "q": "approx",
+     "r": 6,
+     "vs": [
+      "d23",
+      "x-yasuoka",
+      "d7"
+     ],
+     "note": "The 24th Regiment (Fedyuninsky) and the 149th held the east bank near Namu and Heights 733, 5 to 6 km deep. Remizov was killed on 8 July and the height was named for him. On 23-25 July both regiments sat on the left bank near Kawamata and held against the Japanese artillery attack. [[bk:coox-nomonhan:288]] [[bk:coox-nomonhan:324]] [[bk:coox-nomonhan:451]] [[bk:coox-nomonhan:505]]",
+     "src": [
+      "bk:coox-nomonhan:288",
+      "bk:coox-nomonhan:324",
+      "bk:coox-nomonhan:451",
+      "bk:coox-nomonhan:505"
+     ]
+    },
+    {
+     "from": "1939-08-20",
+     "to": "1939-08-31",
+     "place": "Balshagal sector, Heights 733",
+     "ll": [
+      118.58,
+      47.52
+     ],
+     "q": "approx",
+     "r": 6,
+     "vs": [
+      "d23"
+     ],
+     "note": "With the 5th Machine Gun Brigade the division formed the left part of Petrov's Central Force. It faced east 2 to 3 km from the river and pinned the Japanese north of the Holsten while the flanks closed. The 24th and 149th Regiments pushed east toward Barunishi. [[bk:coox-nomonhan:589]] [[bk:coox-nomonhan:588]]",
+     "src": [
+      "bk:coox-nomonhan:589",
+      "bk:coox-nomonhan:588"
+     ]
+    },
+    {
+     "from": "1939-09-01",
+     "to": "1939-09-16",
+     "place": "East of the Halha, along the Soviet-claimed border",
+     "ll": [
+      118.75,
+      47.55
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [
+      "d23",
+      "d7",
+      "d2"
+     ],
+     "note": "Senshi 27 draws the Soviet and Mongolian units in an arc along the line they claimed as the border, but does not name the divisions in that sketch. The place is the arc as a whole. [[bk:senshi-027:718]]",
+     "src": [
+      "bk:senshi-027:718"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-57rd",
+   "name": "57th Rifle Division",
+   "sh": "57 RD",
+   "nation": "SU",
+   "branch": "army",
+   "level": "division",
+   "note": "Rifle division from Nerchinsk in the Transbaikal, sent to Zhukov before the August offensive. Its three regiments (80th, 127th, 293rd) were the infantry of Potapov's Southern Force and struck the Japanese left flank south of the Holsten from 20 August. [[bk:coox-nomonhan:184]] [[bk:coox-nomonhan:579]] [[bk:coox-nomonhan:587]] [[bk:coox-nomonhan:588]]",
+   "src": [
+    "bk:coox-nomonhan:184",
+    "bk:coox-nomonhan:579",
+    "bk:coox-nomonhan:587",
+    "bk:coox-nomonhan:588",
+    "bk:coox-nomonhan:589",
+    "bk:coox-nomonhan:583",
+    "bk:senshi-027:648"
+   ],
+   "rows": [
+    {
+     "from": "1939-08-20",
+     "to": "1939-08-21",
+     "place": "Moko / Nagayama, south of the Holsten",
+     "ll": [
+      118.55,
+      47.3
+     ],
+     "q": "approx",
+     "r": 10,
+     "vs": [
+      "d23"
+     ],
+     "note": "The division crossed the Halha at its own ford and attacked northeast from Moko and Yoyo. Its own field and howitzer regiments and an antitank battalion supported it. [[bk:coox-nomonhan:588]] [[bk:coox-nomonhan:589]] [[bk:coox-nomonhan:583]]",
+     "src": [
+      "bk:coox-nomonhan:588",
+      "bk:coox-nomonhan:589",
+      "bk:coox-nomonhan:583"
+     ]
+    },
+    {
+     "from": "1939-08-22",
+     "to": "1939-08-31",
+     "place": "Heights southeast of Noro, near Nigesorimot",
+     "ll": [
+      118.85,
+      47.42
+     ],
+     "q": "approx",
+     "r": 10,
+     "vs": [
+      "d23",
+      "d7"
+     ],
+     "note": "A regiment with the 6th Tank and 8th Armored Brigades held the high ground east of the Japanese left by 21-22 August, and Senshi 27 says it was wired in by the 24th. The 57th Division hit the Japanese 71st Regiment at Sankaku Hill from the southwest on 21-24 August. [[bk:senshi-027:648]] [[bk:coox-nomonhan:588]]",
+     "src": [
+      "bk:senshi-027:648",
+      "bk:coox-nomonhan:588"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-82rd",
+   "name": "82nd Rifle Division",
+   "sh": "82 RD",
+   "nation": "SU",
+   "branch": "army",
+   "level": "division",
+   "note": "Rifle division brought from the interior for Zhukov. Its 602nd and 603rd Regiments formed the right of the Central Force south of the Holsten, and its 601st Regiment went with the Northern Force. Coox's sketch map puts two of its regiments at Kui and Bosa facing the Japanese 71st in late July, earlier than his text says it arrived. [[bk:coox-nomonhan:579]] [[bk:coox-nomonhan:589]] [[bk:coox-nomonhan:505]]",
+   "src": [
+    "bk:coox-nomonhan:505",
+    "bk:coox-nomonhan:579",
+    "bk:coox-nomonhan:589",
+    "bk:coox-nomonhan:660",
+    "bk:coox-nomonhan:588",
+    "bk:senshi-027:685"
+   ],
+   "rows": [
+    {
+     "from": "1939-07-23",
+     "to": "1939-08-19",
+     "place": "Kui and Bosa, south of the Holsten near the Halha",
+     "ll": [
+      118.52,
+      47.42
+     ],
+     "q": "disputed",
+     "r": 10,
+     "vs": [
+      "d23"
+     ],
+     "note": "Coox's map of 23-25 July shows the 602nd at Kui and the 603rd at Bosa facing the Japanese 71st at Noro, and a note puts the 82nd in the bridgehead by August. The text lists it among reinforcements sent in before 20 August, so the arrival date is uncertain. [[bk:coox-nomonhan:505]] [[bk:coox-nomonhan:579]] [[bk:coox-nomonhan:660]]",
+     "src": [
+      "bk:coox-nomonhan:505",
+      "bk:coox-nomonhan:579",
+      "bk:coox-nomonhan:660"
+     ]
+    },
+    {
+     "from": "1939-08-20",
+     "to": "1939-08-31",
+     "place": "South of the Holsten, facing northeast",
+     "ll": [
+      118.62,
+      47.42
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23"
+     ],
+     "note": "The 602nd and 603rd Regiments pinned the Japanese south of the river, with the 57th Division on their right. The 601st Regiment went north with the Northern Force. The Japanese Search Regiment at Fui met a rifle regiment of the 82nd. [[bk:coox-nomonhan:589]] [[bk:coox-nomonhan:588]] [[bk:senshi-027:685]]",
+     "src": [
+      "bk:coox-nomonhan:589",
+      "bk:coox-nomonhan:588",
+      "bk:senshi-027:685"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-11tb",
+   "name": "11th Tank Brigade",
+   "sh": "11 TB",
+   "nation": "SU",
+   "branch": "army",
+   "level": "brigade",
+   "note": "Tank brigade from Undurhan under Maj. Gen. M. P. Yakovlev, with a mechanized rifle battalion under Maj. A. E. Bykov. Bykov's detachment held the Halha in May, and the brigade attacked the Japanese bridgehead at Bain Tsagan on 3 July. Yakovlev died in the counterattacks at Remizov Hill on 11-12 July. [[bk:coox-nomonhan:173]] [[bk:coox-nomonhan:246]] [[bk:coox-nomonhan:303]] [[bk:coox-nomonhan:488]]",
+   "src": [
+    "bk:coox-nomonhan:173",
+    "bk:coox-nomonhan:246",
+    "bk:coox-nomonhan:303",
+    "bk:coox-nomonhan:488",
+    "bk:coox-nomonhan:184",
+    "bk:coox-nomonhan:247",
+    "bk:coox-nomonhan:205",
+    "bk:coox-nomonhan:252",
+    "bk:coox-nomonhan:305",
+    "bk:coox-nomonhan:324",
+    "bk:coox-nomonhan:505",
+    "bk:coox-nomonhan:589",
+    "bk:coox-nomonhan:587",
+    "bk:coox-nomonhan:588",
+    "bk:senshi-027:685"
+   ],
+   "rows": [
+    {
+     "from": "1939-03-01",
+     "to": "1939-05-17",
+     "place": "Undurhan",
+     "ll": [
+      110.656,
+      47.319
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Brigade base. On 1 March Bykov was sent from here with a mixed detachment to Tamsag to cover the 7th Mongolian Border Guards. [[bk:coox-nomonhan:173]] [[bk:coox-nomonhan:184]]",
+     "src": [
+      "bk:coox-nomonhan:173",
+      "bk:coox-nomonhan:184"
+     ]
+    },
+    {
+     "from": "1939-05-18",
+     "to": "1939-05-31",
+     "place": "Halha-Holsten confluence",
+     "ll": [
+      118.42,
+      47.52
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23"
+     ],
+     "note": "Bykov's detachment of 1,200 men (his rifle battalion, an armored car company, four 76-mm guns, engineers) was ordered out of Tamsag on 18 May, reached the Halha on 24 May and had its command post on the east bank by 27 May. The brigade proper stayed behind the river at Komatsu Heights. [[bk:coox-nomonhan:246]] [[bk:coox-nomonhan:247]] [[bk:coox-nomonhan:205]]",
+     "src": [
+      "bk:coox-nomonhan:246",
+      "bk:coox-nomonhan:247",
+      "bk:coox-nomonhan:205"
+     ]
+    },
+    {
+     "from": "1939-06-01",
+     "to": "1939-06-30",
+     "place": "Tamsag Bulag",
+     "ll": [
+      117.3,
+      47.25
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [],
+     "note": "Sent to Tamsag in June at Zhukov's request. [[bk:coox-nomonhan:252]]",
+     "src": [
+      "bk:coox-nomonhan:252"
+     ]
+    },
+    {
+     "from": "1939-07-01",
+     "to": "1939-07-04",
+     "place": "Bain Tsagan and Hara Heights, west bank",
+     "ll": [
+      118.42,
+      47.68
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23"
+     ],
+     "note": "Attacked from the north on 3 July with up to 150 tanks, the 1st Battalion encircling Hara Heights and the 2nd with MPRA 6th Cavalry elements. It withdrew at midnight. The Japanese 71st and 72nd Regiments and the 26th Infantry were driven back across the river. [[bk:coox-nomonhan:303]] [[bk:coox-nomonhan:305]] [[bk:coox-nomonhan:324]]",
+     "src": [
+      "bk:coox-nomonhan:303",
+      "bk:coox-nomonhan:305",
+      "bk:coox-nomonhan:324"
+     ]
+    },
+    {
+     "from": "1939-07-05",
+     "to": "1939-07-12",
+     "place": "Remizov Hill, Heights 733",
+     "ll": [
+      118.52,
+      47.5
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23"
+     ],
+     "note": "Yakovlev died in the counterattacks around Remizov Hill on 11-12 July and became a Hero of the Soviet Union. [[bk:coox-nomonhan:488]]",
+     "src": [
+      "bk:coox-nomonhan:488"
+     ]
+    },
+    {
+     "from": "1939-07-13",
+     "to": "1939-08-19",
+     "place": "Left bank near Kawamata",
+     "ll": [
+      118.36,
+      47.5
+     ],
+     "q": "approx",
+     "r": 10,
+     "vs": [
+      "d23"
+     ],
+     "note": "In Coox's map of 23-25 July the brigade stands on the west bank with the 24th and 149th Regiments, near the confluence. [[bk:coox-nomonhan:505]]",
+     "src": [
+      "bk:coox-nomonhan:505"
+     ]
+    },
+    {
+     "from": "1939-08-20",
+     "to": "1939-08-24",
+     "place": "Fui Heights approach and Higashi-watashi",
+     "ll": [
+      118.52,
+      47.72
+     ],
+     "q": "approx",
+     "r": 12,
+     "vs": [
+      "d23"
+     ],
+     "note": "The brigade was split. Two battalions went north with Shevnikov's Northern Force toward Fui Heights, and the rest (less two battalions in the south) crossed at Higashi-watashi. The Japanese Search Regiment at Fui was encircled by it and the 7th Armored Brigade. [[bk:coox-nomonhan:589]] [[bk:coox-nomonhan:587]] [[bk:coox-nomonhan:588]]",
+     "src": [
+      "bk:coox-nomonhan:589",
+      "bk:coox-nomonhan:587",
+      "bk:coox-nomonhan:588"
+     ]
+    },
+    {
+     "from": "1939-08-25",
+     "to": "1939-08-31",
+     "place": "Jiangjunmiao and the ring around Barshagar",
+     "ll": [
+      118.65,
+      47.58
+     ],
+     "q": "approx",
+     "r": 12,
+     "vs": [
+      "d23"
+     ],
+     "note": "After the break-out of the Search Regiment on 25 August the brigade, less a battalion, with the armored car brigade and an MPRA cavalry division, followed it to Jiangjunmiao. [[bk:senshi-027:685]]",
+     "src": [
+      "bk:senshi-027:685"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-6tb",
+   "name": "6th Tank Brigade",
+   "sh": "6 TB",
+   "nation": "SU",
+   "branch": "army",
+   "level": "brigade",
+   "note": "Tank brigade from the Transbaikal that was among the interior reinforcements sent to Zhukov before 20 August. Rain and high water diverted it to the 57th Division's ford, so its crossing finished only at the end of the first day. It struck the Japanese left from the southeast. One battalion stayed in Zhukov's reserve. [[bk:coox-nomonhan:579]] [[bk:coox-nomonhan:583]] [[bk:coox-nomonhan:589]]",
+   "src": [
+    "bk:coox-nomonhan:579",
+    "bk:coox-nomonhan:583",
+    "bk:coox-nomonhan:589",
+    "bk:coox-nomonhan:184",
+    "bk:coox-nomonhan:587",
+    "bk:coox-nomonhan:588",
+    "bk:senshi-027:648"
+   ],
+   "rows": [
+    {
+     "from": "1939-05-11",
+     "to": "1939-05-31",
+     "place": "Borzya",
+     "ll": [
+      116.534,
+      50.391
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [],
+     "note": "Coox's map of Soviet forces in May 1939 shows the 6th Tank Brigade near Borzya with the 22nd Cavalry Division. [[bk:coox-nomonhan:184]]",
+     "src": [
+      "bk:coox-nomonhan:184"
+     ]
+    },
+    {
+     "from": "1939-08-19",
+     "to": "1939-08-24",
+     "place": "Halha crossing, then south of the Holsten",
+     "ll": [
+      118.6,
+      47.28
+     ],
+     "q": "approx",
+     "r": 10,
+     "vs": [
+      "d23"
+     ],
+     "note": "Crossed at the 57th Division's ford on 19-20 August and drove northwest on the Japanese 71st at Sankaku Hill from the southeast. It belonged to the Southern Force, less one battalion. [[bk:coox-nomonhan:583]] [[bk:coox-nomonhan:587]] [[bk:coox-nomonhan:588]]",
+     "src": [
+      "bk:coox-nomonhan:583",
+      "bk:coox-nomonhan:587",
+      "bk:coox-nomonhan:588"
+     ]
+    },
+    {
+     "from": "1939-08-25",
+     "to": "1939-08-31",
+     "place": "High ground east of Noro",
+     "ll": [
+      118.85,
+      47.4
+     ],
+     "q": "approx",
+     "r": 10,
+     "vs": [
+      "d23"
+     ],
+     "note": "Held the hills southeast of Noro with the 57th Division and the 8th Armored Brigade as the pincers closed. [[bk:senshi-027:648]]",
+     "src": [
+      "bk:senshi-027:648"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-7ab",
+   "name": "7th Armored Brigade",
+   "sh": "7 AB",
+   "nation": "SU",
+   "branch": "army",
+   "level": "brigade",
+   "note": "Armored brigade under Col. A. L. Lesovoi, shown by Coox with 154 vehicles on 3 July 1939. It hit the Japanese bridgehead at Hara Heights from the south on 3 July and formed the core of Zhukov's Northern Force on 20 August. Senshi 27 calls it an armored car brigade. [[bk:coox-nomonhan:305]] [[bk:coox-nomonhan:589]] [[bk:senshi-027:516]]",
+   "src": [
+    "bk:coox-nomonhan:305",
+    "bk:coox-nomonhan:589",
+    "bk:senshi-027:516",
+    "bk:coox-nomonhan:184",
+    "bk:coox-nomonhan:252",
+    "bk:coox-nomonhan:304",
+    "bk:coox-nomonhan:306",
+    "bk:senshi-027:517",
+    "bk:coox-nomonhan:324",
+    "bk:coox-nomonhan:588"
+   ],
+   "rows": [
+    {
+     "from": "1939-05-11",
+     "to": "1939-06-30",
+     "place": "Tamsag Bulag",
+     "ll": [
+      117.3,
+      47.25
+     ],
+     "q": "approx",
+     "r": 25,
+     "vs": [],
+     "note": "Coox's May map has the brigade south of Tamsag on the border, and the June reinforcements were sent to Tamsag. [[bk:coox-nomonhan:184]] [[bk:coox-nomonhan:252]]",
+     "src": [
+      "bk:coox-nomonhan:184",
+      "bk:coox-nomonhan:252"
+     ]
+    },
+    {
+     "from": "1939-07-01",
+     "to": "1939-07-09",
+     "place": "Hara Heights, west of the Halha",
+     "ll": [
+      118.4,
+      47.62
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23",
+      "d7"
+     ],
+     "note": "Attacked Hara Heights from the southwest and reached the field about 1500 on 3 July. The 7th and 11th Brigades had over 300 armored vehicles to the Japanese none across the river. [[bk:coox-nomonhan:304]] [[bk:coox-nomonhan:306]] [[bk:senshi-027:517]]",
+     "src": [
+      "bk:coox-nomonhan:304",
+      "bk:coox-nomonhan:306",
+      "bk:senshi-027:517"
+     ]
+    },
+    {
+     "from": "1939-07-10",
+     "to": "1939-08-19",
+     "place": "West bank near Komatsu Heights",
+     "ll": [
+      118.3,
+      47.5
+     ],
+     "q": "approx",
+     "r": 10,
+     "vs": [
+      "d23"
+     ],
+     "note": "Coox's map of 3-14 July places the brigade west of the river near Komatsu. [[bk:coox-nomonhan:324]]",
+     "src": [
+      "bk:coox-nomonhan:324"
+     ]
+    },
+    {
+     "from": "1939-08-20",
+     "to": "1939-08-24",
+     "place": "Approach to Fui Heights from the northwest",
+     "ll": [
+      118.45,
+      47.8
+     ],
+     "q": "approx",
+     "r": 12,
+     "vs": [
+      "d23"
+     ],
+     "note": "Led the Northern Force around the Japanese north flank toward Fui Heights, where it met the Search Regiment. [[bk:coox-nomonhan:589]] [[bk:coox-nomonhan:588]]",
+     "src": [
+      "bk:coox-nomonhan:589",
+      "bk:coox-nomonhan:588"
+     ]
+    },
+    {
+     "from": "1939-08-25",
+     "to": "1939-08-31",
+     "place": "North of the Holsten near Nomonhan",
+     "ll": [
+      118.68,
+      47.62
+     ],
+     "q": "approx",
+     "r": 12,
+     "vs": [
+      "d23"
+     ],
+     "note": "Moved southwest toward the hills above Nomonhan to link with the Southern and Central Forces and close the ring. [[bk:coox-nomonhan:589]]",
+     "src": [
+      "bk:coox-nomonhan:589"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-8ab",
+   "name": "8th Armored Brigade",
+   "sh": "8 AB",
+   "nation": "SU",
+   "branch": "army",
+   "level": "brigade",
+   "note": "Armored brigade at Tamsag in May 1939 and one of the brigades sent there in June. On 20 August it was part of Potapov's Southern Force and drove north on the far southeast end of the line to meet the northern pincer. [[bk:coox-nomonhan:184]] [[bk:coox-nomonhan:252]] [[bk:coox-nomonhan:587]]",
+   "src": [
+    "bk:coox-nomonhan:184",
+    "bk:coox-nomonhan:252",
+    "bk:coox-nomonhan:587",
+    "bk:coox-nomonhan:588",
+    "bk:senshi-027:648"
+   ],
+   "rows": [
+    {
+     "from": "1939-05-11",
+     "to": "1939-06-30",
+     "place": "Tamsag Bulag",
+     "ll": [
+      117.3,
+      47.25
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Coox's May map shows the brigade at Tamsag. [[bk:coox-nomonhan:184]]",
+     "src": [
+      "bk:coox-nomonhan:184"
+     ]
+    },
+    {
+     "from": "1939-08-20",
+     "to": "1939-08-31",
+     "place": "Far southeast flank, then east of Noro",
+     "ll": [
+      118.95,
+      47.32
+     ],
+     "q": "approx",
+     "r": 12,
+     "vs": [
+      "d23"
+     ],
+     "note": "Advanced north along the 21-23 August arrows to meet the other pincer at the 24 August line. Senshi 27 also puts it, with the 57th Division, on the heights east of the Japanese left by 21-22 August. [[bk:coox-nomonhan:588]] [[bk:senshi-027:648]]",
+     "src": [
+      "bk:coox-nomonhan:588",
+      "bk:senshi-027:648"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-9ab",
+   "name": "9th Armored Brigade",
+   "sh": "9 AB",
+   "nation": "SU",
+   "branch": "army",
+   "level": "brigade",
+   "note": "Armored brigade that Coox's May map puts at Ulan Bator with the corps headquarters. It held the left of the east-bank bridgehead in early July and was one of Zhukov's mobile reserves in the Hamardaba range on 20 August. Senshi 27 calls it an armored car brigade. [[bk:coox-nomonhan:184]] [[bk:coox-nomonhan:437]] [[bk:coox-nomonhan:589]] [[bk:senshi-027:516]]",
+   "src": [
+    "bk:coox-nomonhan:184",
+    "bk:coox-nomonhan:437",
+    "bk:coox-nomonhan:589",
+    "bk:senshi-027:516",
+    "bk:coox-nomonhan:252",
+    "bk:coox-nomonhan:395",
+    "bk:coox-nomonhan:288",
+    "bk:coox-nomonhan:324",
+    "bk:coox-nomonhan:588"
+   ],
+   "rows": [
+    {
+     "from": "1939-05-11",
+     "to": "1939-06-30",
+     "place": "Ulan Bator, then Tamsag Bulag",
+     "ll": [
+      106.883,
+      47.908
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [],
+     "note": "Coox's May map has it at Ulan Bator, and the June reinforcements were sent to Tamsag. The row is placed at the May location. [[bk:coox-nomonhan:184]] [[bk:coox-nomonhan:252]]",
+     "src": [
+      "bk:coox-nomonhan:184",
+      "bk:coox-nomonhan:252"
+     ]
+    },
+    {
+     "from": "1939-07-01",
+     "to": "1939-07-05",
+     "place": "East-bank bridgehead at Nafu",
+     "ll": [
+      118.42,
+      47.56
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23",
+      "x-yasuoka"
+     ],
+     "note": "Held the left wing of the bridgehead facing Yoshimaru's 3rd Tank Regiment. Its defense was pierced on 2 July but held. [[bk:coox-nomonhan:437]] [[bk:coox-nomonhan:395]] [[bk:coox-nomonhan:288]]",
+     "src": [
+      "bk:coox-nomonhan:437",
+      "bk:coox-nomonhan:395",
+      "bk:coox-nomonhan:288"
+     ]
+    },
+    {
+     "from": "1939-07-06",
+     "to": "1939-08-19",
+     "place": "Sambur Obo and Hamardaba, west of the Halha",
+     "ll": [
+      118.15,
+      47.3
+     ],
+     "q": "approx",
+     "r": 12,
+     "vs": [
+      "d23"
+     ],
+     "note": "Coox's map of 3-14 July puts it far south at Sambur Obo and Hamardaba. [[bk:coox-nomonhan:324]]",
+     "src": [
+      "bk:coox-nomonhan:324"
+     ]
+    },
+    {
+     "from": "1939-08-20",
+     "to": "1939-08-24",
+     "place": "Hamardaba range, then northern sector",
+     "ll": [
+      118.25,
+      47.42
+     ],
+     "q": "disputed",
+     "r": 12,
+     "vs": [
+      "d23"
+     ],
+     "note": "Coox's text has it in the reserve southwest of Zhukov's command post. His Map 7 draws it with the northern reserves at Heights 739 and Nami, advancing southeast toward Lake Holstei. [[bk:coox-nomonhan:589]] [[bk:coox-nomonhan:588]]",
+     "src": [
+      "bk:coox-nomonhan:589",
+      "bk:coox-nomonhan:588"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-149rr",
+   "name": "149th Rifle Regiment",
+   "sh": "149 RR",
+   "nation": "SU",
+   "branch": "army",
+   "level": "regiment",
+   "note": "Regiment of the 36th Motorized Rifle Division, under Maj. I. M. Remizov. It came by truck from Tamsag on 28 May 1939 and held the right of the east-bank bridgehead. Remizov was killed on 8 July. The regiment attacked east in the Central Force on 20 August. [[bk:coox-nomonhan:248]] [[bk:coox-nomonhan:437]] [[bk:coox-nomonhan:451]]",
+   "src": [
+    "bk:coox-nomonhan:248",
+    "bk:coox-nomonhan:437",
+    "bk:coox-nomonhan:451",
+    "bk:coox-nomonhan:205",
+    "bk:coox-nomonhan:426",
+    "bk:coox-nomonhan:505",
+    "bk:coox-nomonhan:588",
+    "bk:coox-nomonhan:589"
+   ],
+   "rows": [
+    {
+     "from": "1939-05-28",
+     "to": "1939-05-31",
+     "place": "Halha-Holsten confluence",
+     "ll": [
+      118.42,
+      47.52
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d23"
+     ],
+     "note": "Arrived the evening of 28 May and counterattacked on 29 May. [[bk:coox-nomonhan:248]] [[bk:coox-nomonhan:205]]",
+     "src": [
+      "bk:coox-nomonhan:248",
+      "bk:coox-nomonhan:205"
+     ]
+    },
+    {
+     "from": "1939-07-02",
+     "to": "1939-07-08",
+     "place": "Right bank near Nami and Heights 733",
+     "ll": [
+      118.52,
+      47.52
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23",
+      "x-yasuoka"
+     ],
+     "note": "Held the bridgehead with the 9th Armored Brigade, less one battalion, facing Tamada's 4th Tank Regiment. The Japanese estimated its infantry at 400-500 on 3 July, 700-800 on 4 July and 1,200-1,300 on 6 July. Remizov was killed on 8 July. [[bk:coox-nomonhan:437]] [[bk:coox-nomonhan:426]] [[bk:coox-nomonhan:451]]",
+     "src": [
+      "bk:coox-nomonhan:437",
+      "bk:coox-nomonhan:426",
+      "bk:coox-nomonhan:451"
+     ]
+    },
+    {
+     "from": "1939-07-09",
+     "to": "1939-08-19",
+     "place": "Remizov Heights, Heights 733",
+     "ll": [
+      118.56,
+      47.52
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23"
+     ],
+     "note": "The regiment's command post site became Remizov Heights. In the 23-25 July map it stands on the left bank near the confluence. [[bk:coox-nomonhan:451]] [[bk:coox-nomonhan:505]]",
+     "src": [
+      "bk:coox-nomonhan:451",
+      "bk:coox-nomonhan:505"
+     ]
+    },
+    {
+     "from": "1939-08-20",
+     "to": "1939-08-31",
+     "place": "Balshagal sector, toward Barunishi",
+     "ll": [
+      118.62,
+      47.53
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23"
+     ],
+     "note": "Attacked east toward Barunishi and Mitsubosa against the Japanese 64th Infantry. [[bk:coox-nomonhan:588]] [[bk:coox-nomonhan:589]]",
+     "src": [
+      "bk:coox-nomonhan:588",
+      "bk:coox-nomonhan:589"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-5rmgb",
+   "name": "5th Rifle-Machine Gun Brigade",
+   "sh": "5 RMGB",
+   "nation": "SU",
+   "branch": "army",
+   "level": "brigade",
+   "note": "Mixed machine gun brigade. Coox says it was thrown into the bridgehead after the Japanese pulled back on 12 July, and his map shows it between the Holsten and Heights 733. It formed the north-bank half of the Central Force on 20 August with the 36th Division. [[bk:coox-nomonhan:522]] [[bk:coox-nomonhan:324]] [[bk:coox-nomonhan:589]]",
+   "src": [
+    "bk:coox-nomonhan:324",
+    "bk:coox-nomonhan:522",
+    "bk:coox-nomonhan:589"
+   ],
+   "rows": [
+    {
+     "from": "1939-07-12",
+     "to": "1939-08-19",
+     "place": "East bank between the Holsten and Heights 733",
+     "ll": [
+      118.5,
+      47.5
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23"
+     ],
+     "note": "Reserves including this brigade and Fedyuninsky's 24th Regiment filled the gaps of 1-2 km in the Soviet line. Coox's map draws the brigade there from 3 July, earlier than his text. [[bk:coox-nomonhan:522]] [[bk:coox-nomonhan:324]]",
+     "src": [
+      "bk:coox-nomonhan:522",
+      "bk:coox-nomonhan:324"
+     ]
+    },
+    {
+     "from": "1939-08-20",
+     "to": "1939-08-31",
+     "place": "Remizov sector of Balshagal",
+     "ll": [
+      118.57,
+      47.5
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23"
+     ],
+     "note": "Deployed 2 to 3 km from the Halha facing east, with a field regiment of its own. [[bk:coox-nomonhan:589]]",
+     "src": [
+      "bk:coox-nomonhan:589"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-212ab",
+   "name": "212th Airborne Brigade",
+   "sh": "212 AB",
+   "nation": "SU",
+   "branch": "army",
+   "level": "brigade",
+   "note": "Airborne brigade sent from the interior before the offensive. Zhukov kept it in reserve in the Hamardaba range and used it as infantry. [[bk:coox-nomonhan:579]] [[bk:coox-nomonhan:589]]",
+   "src": [
+    "bk:coox-nomonhan:579",
+    "bk:coox-nomonhan:589",
+    "bk:coox-nomonhan:588"
+   ],
+   "rows": [
+    {
+     "from": "1939-08-18",
+     "to": "1939-08-21",
+     "place": "Hamardaba range",
+     "ll": [
+      118.15,
+      47.38
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23"
+     ],
+     "note": "Reserve southwest of Zhukov's command post with the 9th Armored Brigade and a battalion of the 6th Tank Brigade. [[bk:coox-nomonhan:589]]",
+     "src": [
+      "bk:coox-nomonhan:589"
+     ]
+    },
+    {
+     "from": "1939-08-22",
+     "to": "1939-08-31",
+     "place": "Heights 739 and Nami, north of the Holsten",
+     "ll": [
+      118.5,
+      47.62
+     ],
+     "q": "approx",
+     "r": 10,
+     "vs": [
+      "d23"
+     ],
+     "note": "Coox's Map 7 shows the northern reserves, the airborne brigade, a 6th Tank Brigade battalion and the 9th Armored Brigade, moving southeast on 22-24 August toward Lake Holstei and Futago. [[bk:coox-nomonhan:588]]",
+     "src": [
+      "bk:coox-nomonhan:588"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mn-6cd",
+   "name": "6th Cavalry Division (MPRA)",
+   "sh": "6 MN Cav",
+   "nation": "MN",
+   "branch": "army",
+   "level": "division",
+   "note": "Mongolian People's Revolutionary Army cavalry division on the Halha. Its 15th and 17th Regiments held the center of the line on 27-28 May 1939 and the division covered the Soviet bridgehead in July. It formed the outer north wing of the Northern Force on 20 August. [[bk:coox-nomonhan:247]] [[bk:coox-nomonhan:296]] [[bk:coox-nomonhan:589]]",
+   "src": [
+    "bk:coox-nomonhan:247",
+    "bk:coox-nomonhan:296",
+    "bk:coox-nomonhan:589",
+    "bk:coox-nomonhan:198",
+    "bk:coox-nomonhan:190",
+    "bk:coox-nomonhan:184",
+    "bk:coox-nomonhan:248",
+    "bk:coox-nomonhan:292",
+    "bk:coox-nomonhan:301",
+    "bk:coox-nomonhan:588"
+   ],
+   "rows": [
+    {
+     "from": "1939-05-11",
+     "to": "1939-05-26",
+     "place": "Tamsag Bulag",
+     "ll": [
+      117.3,
+      47.25
+     ],
+     "q": "approx",
+     "r": 25,
+     "vs": [
+      "d23"
+     ],
+     "note": "Its commander left Tamsag on 14 May to inspect the clash, and Coox's May map puts the division at Lake Buir Nor. The division only heard of the 11 May fight on the night of 14-15 May. [[bk:coox-nomonhan:198]] [[bk:coox-nomonhan:190]] [[bk:coox-nomonhan:184]]",
+     "src": [
+      "bk:coox-nomonhan:198",
+      "bk:coox-nomonhan:190",
+      "bk:coox-nomonhan:184"
+     ]
+    },
+    {
+     "from": "1939-05-27",
+     "to": "1939-05-31",
+     "place": "Halha-Holsten confluence, east bank",
+     "ll": [
+      118.45,
+      47.58
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "d23"
+     ],
+     "note": "The 15th and 17th Cavalry Regiments held the center beside Bykov's rifle companies and were pushed back by the Japanese attack of 28 May, in part hit by Soviet guns that took them for Japanese. [[bk:coox-nomonhan:247]] [[bk:coox-nomonhan:248]]",
+     "src": [
+      "bk:coox-nomonhan:247",
+      "bk:coox-nomonhan:248"
+     ]
+    },
+    {
+     "from": "1939-07-01",
+     "to": "1939-07-09",
+     "place": "Northwest of Hara Heights, west bank",
+     "ll": [
+      118.3,
+      47.75
+     ],
+     "q": "approx",
+     "r": 10,
+     "vs": [
+      "d23"
+     ],
+     "note": "Before dawn on 3 July Col. Afonin, the senior Soviet adviser, walked into the Japanese crossing at Bain Tsagan and the division was driven northwest of the heights. The 15th Cavalry Regiment on the east bank covered the 9th Armored Brigade. [[bk:coox-nomonhan:292]] [[bk:coox-nomonhan:296]] [[bk:coox-nomonhan:301]]",
+     "src": [
+      "bk:coox-nomonhan:292",
+      "bk:coox-nomonhan:296",
+      "bk:coox-nomonhan:301"
+     ]
+    },
+    {
+     "from": "1939-08-20",
+     "to": "1939-08-31",
+     "place": "North wing, northwest of Fui Heights",
+     "ll": [
+      118.3,
+      47.88
+     ],
+     "q": "approx",
+     "r": 10,
+     "vs": [
+      "d23"
+     ],
+     "note": "Covered the outermost north sector, on the far northwest flank beyond the Northern Force. [[bk:coox-nomonhan:589]] [[bk:coox-nomonhan:588]]",
+     "src": [
+      "bk:coox-nomonhan:589",
+      "bk:coox-nomonhan:588"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mn-8cd",
+   "name": "8th Cavalry Division (MPRA)",
+   "sh": "8 MN Cav",
+   "nation": "MN",
+   "branch": "army",
+   "level": "division",
+   "note": "Mongolian cavalry division that Coox's May map places at Ude on the Inner Mongolia border. In June it came to Tamsag at Zhukov's request, and on 20 August it screened the southeast end of the Southern Force. Coox's map of 23-25 July shows it at Moko, facing the Manchukuoan cavalry. [[bk:coox-nomonhan:184]] [[bk:coox-nomonhan:252]] [[bk:coox-nomonhan:587]] [[bk:coox-nomonhan:505]]",
+   "src": [
+    "bk:coox-nomonhan:184",
+    "bk:coox-nomonhan:252",
+    "bk:coox-nomonhan:505",
+    "bk:coox-nomonhan:587",
+    "bk:coox-nomonhan:285",
+    "bk:coox-nomonhan:292",
+    "bk:coox-nomonhan:324",
+    "bk:coox-nomonhan:576",
+    "bk:coox-nomonhan:588"
+   ],
+   "rows": [
+    {
+     "from": "1939-05-11",
+     "to": "1939-05-31",
+     "place": "Ude (Zamyn-Uud), Inner Mongolia border",
+     "ll": [
+      111.905,
+      43.718
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [],
+     "note": "Position from Coox's May map. The gazetteer has no Ude, so the place is the nearest listed village on the border, Borhoyn Tal. [[bk:coox-nomonhan:184]]",
+     "src": [
+      "bk:coox-nomonhan:184"
+     ]
+    },
+    {
+     "from": "1939-06-01",
+     "to": "1939-06-30",
+     "place": "Tamsag Bulag",
+     "ll": [
+      117.3,
+      47.25
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [],
+     "note": "Sent to Tamsag in June. A trooper of the division was captured near the Halha on 28 June. [[bk:coox-nomonhan:252]] [[bk:coox-nomonhan:285]]",
+     "src": [
+      "bk:coox-nomonhan:252",
+      "bk:coox-nomonhan:285"
+     ]
+    },
+    {
+     "from": "1939-07-01",
+     "to": "1939-08-19",
+     "place": "South flank, Moko and Higashi-watashi",
+     "ll": [
+      118.62,
+      47.3
+     ],
+     "q": "approx",
+     "r": 10,
+     "vs": [
+      "d23"
+     ],
+     "note": "Screened the west shore near Sambur Obo on 3 July, held Higashi-watashi on Coox's map of 3-14 July, and stood at Moko facing the Manchukuoan cavalry on 23-25 July. Its 22nd and 23rd Cavalry Regiments were attacked by the Japanese 71st near Nigesorimot on 12-13 August. [[bk:coox-nomonhan:292]] [[bk:coox-nomonhan:324]] [[bk:coox-nomonhan:505]] [[bk:coox-nomonhan:576]]",
+     "src": [
+      "bk:coox-nomonhan:292",
+      "bk:coox-nomonhan:324",
+      "bk:coox-nomonhan:505",
+      "bk:coox-nomonhan:576"
+     ]
+    },
+    {
+     "from": "1939-08-20",
+     "to": "1939-08-31",
+     "place": "Far southeast flank",
+     "ll": [
+      118.95,
+      47.3
+     ],
+     "q": "approx",
+     "r": 12,
+     "vs": [
+      "d23"
+     ],
+     "note": "Screened the right (southeast) flank of the Southern Force as it drove north. [[bk:coox-nomonhan:587]] [[bk:coox-nomonhan:588]]",
+     "src": [
+      "bk:coox-nomonhan:587",
+      "bk:coox-nomonhan:588"
+     ]
+    }
+   ]
+  }
+ ]
+}

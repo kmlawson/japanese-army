@@ -1,0 +1,2094 @@
+{
+ "agent": "SU-E",
+ "units": [
+  {
+   "id": "su-1fef",
+   "name": "1st Far Eastern Front",
+   "sh": "1 FEF",
+   "nation": "SU",
+   "branch": "army",
+   "level": "front",
+   "note": "Marshal K.A. Meretskov's front attacked eastern Manchuria from Primorye with the 1st Red Banner, 5th, 25th and 35th Armies and the 10th Mechanized Corps. Its main blow went along the Suifenhe-Mudanjiang axis. By 16 August it had taken Mudanjiang and Wangqing, and its armies then turned toward Harbin, Jilin and the Korean border. [[bk:glantz-august-storm:1]][[bk:glantz-august-storm:122]][[bk:senshi-073:512]]",
+   "src": [
+    "bk:glantz-august-storm:1",
+    "bk:glantz-august-storm:122",
+    "bk:senshi-073:512"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-18",
+     "place": "Jalikovo, Voroshilov-Ussuriysk area",
+     "ll": [
+      131.957,
+      43.805
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [],
+     "note": "Front headquarters in the Voroshilov-Ussuriysk region. The name Jalikovo is not in the gazetteer, so the dot sits on Ussuriysk. Meretskov was at Beloborodov's command post when the 1st Red Banner Army attacked at 0100 on 9 August. At 2400 on 16 August he reported the fall of Mudanjiang and ordered the 1st Red Banner Army on Harbin and the 5th Army through Ning'an to Kirin and Changchun. [[bk:senshi-073:512]][[bk:glantz-august-storm:50]][[bk:glantz-august-storm:121]][[bk:glantz-august-storm:122]]",
+     "src": [
+      "bk:senshi-073:512",
+      "bk:glantz-august-storm:50",
+      "bk:glantz-august-storm:121",
+      "bk:glantz-august-storm:122"
+     ]
+    },
+    {
+     "from": "1945-08-19",
+     "to": "1945-08-19",
+     "place": "Jalikovo, Voroshilov-Ussuriysk area",
+     "ll": [
+      131.957,
+      43.805
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [],
+     "note": "Kwantung Army chief of staff Hata met Vasilevsky, Malinovsky and Meretskov here on 19 August. The talks set the terms for disarming the Kwantung Army. [[bk:senshi-073:466]]",
+     "src": [
+      "bk:senshi-073:466"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-2fef",
+   "name": "2nd Far Eastern Front",
+   "sh": "2 FEF",
+   "nation": "SU",
+   "branch": "army",
+   "level": "front",
+   "note": "General M.A. Purkaev's front made the secondary attacks in north Manchuria and also ran the Sakhalin and Kuril operations. The 15th Army and the Amur Flotilla went up the Sungari to Jiamusi, the 5th Separate Rifle Corps came from Bikin, and the 2nd Red Banner Army hit Sunwu and Aihui. Its 16th Army and the Kamchatka Defensive Region took southern Sakhalin and the Kurils. [[bk:glantz-august-storm:207]][[bk:glantz-august-storm:236]][[bk:glantz-august-storm:271]]",
+   "src": [
+    "bk:glantz-august-storm:207",
+    "bk:glantz-august-storm:236",
+    "bk:glantz-august-storm:271"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-17",
+     "place": "Khabarovsk area",
+     "ll": [
+      135.097,
+      48.462
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [],
+     "note": "Front headquarters. Senshi gives the headquarters as Lazarevo, a name the gazetteer does not have, so the dot sits on Khabarovsk with a wide radius. On 17 August Purkaev reported to Vasilevsky that his forces had cleared Jiamusi and its airfield by 1000 and were pushing on toward Sansing (Yilan). [[bk:senshi-073:508]][[bk:glantz-august-storm:225]]",
+     "src": [
+      "bk:senshi-073:508",
+      "bk:glantz-august-storm:225"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-5a",
+   "name": "5th Army",
+   "sh": "5 A",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Col. Gen. N.I. Krylov's 5th Army, with 12 rifle divisions and 692 tanks and self-propelled guns, made the 1st Far Eastern Front's main attack north of Grodekovo. It broke the Suifenhe fortified region in about 60 hours, crossed Taipingling and Muleng, and with the 1st Red Banner Army took Mudanjiang on 16 August. Meretskov then turned it south through Ning'an toward Jilin and Changchun. [[bk:glantz-august-storm:13]][[bk:glantz-august-storm:15]][[bk:glantz-august-storm:33]][[bk:glantz-august-storm:119]]",
+   "src": [
+    "bk:glantz-august-storm:13",
+    "bk:glantz-august-storm:15",
+    "bk:glantz-august-storm:33",
+    "bk:glantz-august-storm:119"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-08",
+     "place": "Jumping-off positions north of Grodekovo",
+     "ll": [
+      131.378,
+      44.41
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [
+      "f-d124"
+     ],
+     "note": "The army sat in positions 15 to 25 km from the border on a 12 km front north of Grodekovo, with the 65th, 72nd and 17th Rifle Corps in line and the 45th Rifle Corps in second echelon. It had come by rail from East Prussia by July. [[bk:glantz-august-storm:9]][[bk:glantz-august-storm:15]][[bk:glantz-august-storm:18]]",
+     "src": [
+      "bk:glantz-august-storm:9",
+      "bk:glantz-august-storm:15",
+      "bk:glantz-august-storm:18"
+     ]
+    },
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-09",
+     "place": "Suifenhe border fortified region",
+     "ll": [
+      131.148,
+      44.4
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d124"
+     ],
+     "note": "Advanced battalions with tanks crossed at 0100 in heavy rain with no artillery preparation. The 187th Division and the 20th Assault Engineer-Sapper Brigade took the rail tunnels east of Suifenhe by 0600. By nightfall the army was 16 to 22 km deep on a 35 km front against the 124th Division. [[bk:glantz-august-storm:24]][[bk:glantz-august-storm:25]][[bk:glantz-august-storm:30]]",
+     "src": [
+      "bk:glantz-august-storm:24",
+      "bk:glantz-august-storm:25",
+      "bk:glantz-august-storm:30"
+     ]
+    },
+    {
+     "from": "1945-08-10",
+     "to": "1945-08-10",
+     "place": "Suiyang and Taipingling",
+     "ll": [
+      130.881,
+      44.422
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d124"
+     ],
+     "note": "The 65th Rifle Corps crossed Taipingling and the 72nd went through Suiyang. By evening the border defenses were broken on a 75 km front, 18 to 30 km deep. The 17th Rifle Corps turned south to meet the 25th Army and cut off Dongning. [[bk:glantz-august-storm:33]]",
+     "src": [
+      "bk:glantz-august-storm:33"
+     ]
+    },
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-12",
+     "place": "Muleng",
+     "ll": [
+      130.517,
+      44.916
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d124",
+      "f-d126"
+     ],
+     "note": "The Soviet command announced the Border Fortified Region cleared on the evening of 11 August. Forward detachments were across the Muleng River that morning, and Muleng fell on the night of 11 to 12 August. The 124th Division had lost three maneuver battalions in the border fighting. [[bk:glantz-august-storm:33]][[bk:glantz-august-storm:96]]",
+     "src": [
+      "bk:glantz-august-storm:33",
+      "bk:glantz-august-storm:96"
+     ]
+    },
+    {
+     "from": "1945-08-13",
+     "to": "1945-08-15",
+     "place": "East of Mudanjiang, Hill 371 and Ssutaoling",
+     "ll": [
+      129.626,
+      44.548
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "f-d124",
+      "f-d126",
+      "f-d135"
+     ],
+     "note": "On 13 August the 144th and 63rd Rifle Divisions with the 218th and 210th Tank Brigades led along the Muleng-Mudanjiang road. On 14 August they took Hill 371 and Ssutaoling. On 15 August Meretskov ordered the army to wheel south through Ning'an toward Kirin, with the 210th and 218th Tank Brigades leading. [[bk:glantz-august-storm:103]][[bk:glantz-august-storm:112]][[bk:glantz-august-storm:115]]",
+     "src": [
+      "bk:glantz-august-storm:103",
+      "bk:glantz-august-storm:112",
+      "bk:glantz-august-storm:115"
+     ]
+    },
+    {
+     "from": "1945-08-16",
+     "to": "1945-08-16",
+     "place": "Mudanjiang",
+     "ll": [
+      129.626,
+      44.548
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d126",
+      "f-d135"
+     ],
+     "note": "Mudanjiang fell on 16 August to the 1st Red Banner and 5th Armies from the northeast and east. The 65th Rifle Corps destroyed the 278th Infantry. The 5th Army reported about 20,000 Japanese combat casualties of about 60,000 in the three divisions. [[bk:glantz-august-storm:119]][[bk:glantz-august-storm:121]][[bk:glantz-august-storm:122]]",
+     "src": [
+      "bk:glantz-august-storm:119",
+      "bk:glantz-august-storm:121",
+      "bk:glantz-august-storm:122"
+     ]
+    },
+    {
+     "from": "1945-08-17",
+     "to": "1945-08-19",
+     "place": "Hengdaohezi and the Ning'an road",
+     "ll": [
+      129.474,
+      44.338
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "f-d126",
+      "f-d135",
+      "a5"
+     ],
+     "note": "Meretskov's orders sent the army through Ning'an toward Jilin and Changchun, with the 84th Cavalry Division raiding down the Tashihtou valley. The Japanese 5th Army assembled at Hengdaohezi by evening of 17 August and the ceasefire reached it that day, after which the Soviets began disarming it. The sources give no date for the army reaching Jilin. [[bk:glantz-august-storm:115]][[bk:glantz-august-storm:122]][[bk:senshi-073:474]]",
+     "src": [
+      "bk:glantz-august-storm:115",
+      "bk:glantz-august-storm:122",
+      "bk:senshi-073:474"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-1rba",
+   "name": "1st Red Banner Army",
+   "sh": "1 RB A",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Col. Gen. A.P. Beloborodov's army attacked west across the roadless Pogranichnaia Mountains with no artillery preparation. It took Pamientung on 11 August, Linkou on 13 August, and with the 5th Army took Mudanjiang on 16 August. Meretskov then sent it toward Harbin, where Beloborodov was on 22 August. [[bk:glantz-august-storm:39]][[bk:glantz-august-storm:43]][[bk:glantz-august-storm:56]][[bk:glantz-august-storm:204]]",
+   "src": [
+    "bk:glantz-august-storm:39",
+    "bk:glantz-august-storm:43",
+    "bk:glantz-august-storm:56",
+    "bk:glantz-august-storm:204"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-08",
+     "place": "Voroshilov-Ussuriysk region, west of Lake Khanka",
+     "ll": [
+      131.957,
+      43.805
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "f-d126"
+     ],
+     "note": "The army had six rifle divisions, three tank brigades and two fortified regions. Its main attack on a 16 km sector was made by the 26th and 59th Rifle Corps. The exact jumping-off point is not named, so the dot sits on Ussuriysk with a wide radius. [[bk:glantz-august-storm:39]][[bk:glantz-august-storm:43]][[bk:glantz-august-storm:46]]",
+     "src": [
+      "bk:glantz-august-storm:39",
+      "bk:glantz-august-storm:43",
+      "bk:glantz-august-storm:46"
+     ]
+    },
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-10",
+     "place": "Pogranichnaia Mountains, toward Pamientung",
+     "ll": [
+      130.526,
+      44.92
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "f-d126"
+     ],
+     "note": "At 0100 on 9 August columns each led by a rifle battalion and five T-34s crossed into the forest. Tanks felled trees and sappers laid corduroy road. On 10 August the 22nd, 39th and 231st Rifle Divisions overran Chingkulingmiao, Hsiaolutai and Pingyangchen, and the 257th Tank Brigade became the 26th Corps' forward detachment. [[bk:glantz-august-storm:50]][[bk:glantz-august-storm:54]]",
+     "src": [
+      "bk:glantz-august-storm:50",
+      "bk:glantz-august-storm:54"
+     ]
+    },
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-11",
+     "place": "Pamientung (Bamiantong)",
+     "ll": [
+      130.526,
+      44.92
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d126"
+     ],
+     "note": "Pamientung was cleared by noon on 11 August. The 126th Division lost about 700 men, 500 of them dead. Beloborodov then sent the 257th Tank Brigade west toward Tzuhsingtun. [[bk:glantz-august-storm:56]]",
+     "src": [
+      "bk:glantz-august-storm:56"
+     ]
+    },
+    {
+     "from": "1945-08-12",
+     "to": "1945-08-13",
+     "place": "Linkou, via Mashan Pass",
+     "ll": [
+      130.273,
+      45.276
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "f-d135",
+      "f-d126"
+     ],
+     "note": "The 75th Tank Brigade, leading the 59th Rifle Corps with the 39th Rifle Division, took Lishuchen late on 11 August and Mashan on 12 August. It entered Linkou at 0700 on 13 August. The 257th Tank Brigade took Hsientung on 12 August and reached Hualin at 0500 on 13 August. [[bk:glantz-august-storm:87]][[bk:glantz-august-storm:88]]",
+     "src": [
+      "bk:glantz-august-storm:87",
+      "bk:glantz-august-storm:88"
+     ]
+    },
+    {
+     "from": "1945-08-14",
+     "to": "1945-08-15",
+     "place": "Hualin, northeast of Mudanjiang",
+     "ll": [
+      129.675,
+      44.683
+     ],
+     "q": "approx",
+     "r": 8,
+     "vs": [
+      "f-d135"
+     ],
+     "note": "Beloborodov had only a reinforced tank brigade at Hualin on 13 and 14 August and could not take it quickly. On the evening of 13 August the brigade destroyed trains bringing the 135th Division's commander and the 370th Infantry. More rifle regiments arrived on 15 August. [[bk:glantz-august-storm:94]][[bk:glantz-august-storm:123]]",
+     "src": [
+      "bk:glantz-august-storm:94",
+      "bk:glantz-august-storm:123"
+     ]
+    },
+    {
+     "from": "1945-08-16",
+     "to": "1945-08-16",
+     "place": "Mudanjiang",
+     "ll": [
+      129.626,
+      44.548
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d135",
+      "f-d126"
+     ],
+     "note": "The 22nd Rifle Division entered the northwest suburbs and station at 0900. The 300th Rifle Division took Yehe station at 0900, crossed the Mutan River at 1100 and cleared the city by 1300. The army then moved on Harbin. [[bk:glantz-august-storm:119]][[bk:glantz-august-storm:122]]",
+     "src": [
+      "bk:glantz-august-storm:119",
+      "bk:glantz-august-storm:122"
+     ]
+    },
+    {
+     "from": "1945-08-17",
+     "to": "1945-08-21",
+     "place": "Mudanjiang-Harbin railway axis",
+     "ll": [
+      128.1,
+      45.15
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [],
+     "note": "At 2000 on 16 August Meretskov reported the 1st Red Banner Army developing the offensive toward Harbin. The dot is a midpoint between Mudanjiang and Harbin on that axis, not a reported position. [[bk:glantz-august-storm:122]]",
+     "src": [
+      "bk:glantz-august-storm:122"
+     ]
+    },
+    {
+     "from": "1945-08-22",
+     "to": "1945-08-22",
+     "place": "Harbin",
+     "ll": [
+      126.65,
+      45.75
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Gen. Luchinsky's 36th Army headquarters reached Harbin on the evening of 22 August and met Beloborodov of the 1st Red Banner Army there. [[bk:glantz-august-storm:204]]",
+     "src": [
+      "bk:glantz-august-storm:204"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-25a",
+   "name": "25th Army",
+   "sh": "25 A",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Col. Gen. I.M. Chistiakov's 25th Army attacked Dongning and the Tumen River area on the 1st Far Eastern Front's southern wing, and was to push into north Korea. On 11 August it received the 5th Army's 17th Rifle Corps and the 10th Mechanized Corps. Parts of it joined the Chongjin landing, and Chistiakov took the surrender of the Japanese 3rd Army on 18 to 19 August. [[bk:senshi-073:513]][[bk:senshi-073:430]][[bk:senshi-073:474]]",
+   "src": [
+    "bk:senshi-073:513",
+    "bk:senshi-073:430",
+    "bk:senshi-073:474"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-12",
+     "place": "Dongning (Tungning) fortified position",
+     "ll": [
+      131.118,
+      44.084
+     ],
+     "q": "approx",
+     "r": 25,
+     "vs": [
+      "f-imb132",
+      "a3"
+     ],
+     "note": "On 9 August part of the army enclosed the Dongning position and the main body went 10 to 12 km into the Manchurian side. On 11 August Meretskov added the 5th Army's 17th Rifle Corps. The 786th Independent Infantry Battalion of the 132nd Brigade was wiped out, and the 783rd held until late August. The Senshi text for this stage is badly garbled, so the position is approximate. [[bk:senshi-073:513]][[bk:senshi-073:430]][[bk:senshi-073:481]]",
+     "src": [
+      "bk:senshi-073:513",
+      "bk:senshi-073:430",
+      "bk:senshi-073:481"
+     ]
+    },
+    {
+     "from": "1945-08-13",
+     "to": "1945-08-14",
+     "place": "Luozigou",
+     "ll": [
+      130.34,
+      43.729
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "f-d128"
+     ],
+     "note": "Japanese records show the 128th Division at Luozigou taking heavy blows on 13 and 14 August from a Soviet force including the 25th Army's right-flank units. The 284th Infantry and 128th Artillery each lost about a third. [[bk:senshi-073:430]]",
+     "src": [
+      "bk:senshi-073:430"
+     ]
+    },
+    {
+     "from": "1945-08-15",
+     "to": "1945-08-15",
+     "place": "Hunchun",
+     "ll": [
+      130.357,
+      42.867
+     ],
+     "q": "approx",
+     "r": 25,
+     "vs": [
+      "a3"
+     ],
+     "note": "A map of the Third Army sector shows Soviet arrows reaching Hunchun and Mijiang on 15 August, opposite the Japanese 3rd Army (79th, 112th and 127th Divisions). The position is read from a small map. [[bk:senshi-073:430]]",
+     "src": [
+      "bk:senshi-073:430"
+     ]
+    },
+    {
+     "from": "1945-08-16",
+     "to": "1945-08-16",
+     "place": "Wangqing",
+     "ll": [
+      129.763,
+      43.311
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "a3"
+     ],
+     "note": "Glantz says Meretskov's front had taken Wangqing by 16 August. The Senshi map also shows an arrow to Yanji dated 16 August. [[bk:glantz-august-storm:1]][[bk:senshi-073:430]]",
+     "src": [
+      "bk:glantz-august-storm:1",
+      "bk:senshi-073:430"
+     ]
+    },
+    {
+     "from": "1945-08-17",
+     "to": "1945-08-19",
+     "place": "Yanji (Jiandao)",
+     "ll": [
+      129.502,
+      42.888
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a3",
+      "d79",
+      "f-d112",
+      "f-d127"
+     ],
+     "note": "On 18 August Chistiakov talked with the Japanese 3rd Army's chief of staff, and the army's disarming was finished by noon on 19 August. The meeting place is not stated, so the dot sits on Yanji, where the 3rd Army had its headquarters. The Senshi text gives no date for the army reaching Jilin, Pyongyang or Hamhung. [[bk:senshi-073:474]][[bk:senshi-073:420]]",
+     "src": [
+      "bk:senshi-073:474",
+      "bk:senshi-073:420"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-35a",
+   "name": "35th Army",
+   "sh": "35 A",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Lt. Gen. N.D. Zakhvataev's 35th Army covered the 1st Far Eastern Front's right wing north of Lake Khanka. It crossed the Ussuri and Sungacha, took Hutou town on 10 August, Mishan on 12 August and Tungan on 13 August, then drove toward Poli. The Hutou fortress held out until 22 August. [[bk:glantz-august-storm:60]][[bk:glantz-august-storm:73]][[bk:glantz-august-storm:76]]",
+   "src": [
+    "bk:glantz-august-storm:60",
+    "bk:glantz-august-storm:73",
+    "bk:glantz-august-storm:76"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-08",
+     "place": "Lake Khanka to the Ussuri, near Lesozavodsk and Iman",
+     "ll": [
+      133.398,
+      45.472
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "f-bg15",
+      "f-d135"
+     ],
+     "note": "The army had three rifle divisions (264th, 66th, 363rd), the 109th and 8th Field Fortified Regions and two tank brigades, with 205 tanks and self-propelled guns and 955 guns and mortars. The main attack was to cross the Sungacha, with the 264th Division and 109th Fortified Region against Hutou across the Ussuri west of Iman. [[bk:glantz-august-storm:65]][[bk:glantz-august-storm:66]]",
+     "src": [
+      "bk:glantz-august-storm:65",
+      "bk:glantz-august-storm:66"
+     ]
+    },
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-10",
+     "place": "Hutou fortified region and the Ussuri crossing",
+     "ll": [
+      133.656,
+      45.991
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-bg15"
+     ],
+     "note": "Border guards crossed the Sungacha and Ussuri at 0100 on 9 August and the 264th Division began the Hutou assault. Hutou town fell on the evening of 10 August. The fortress north and northwest of the town held on against the 109th Fortified Region. [[bk:glantz-august-storm:70]][[bk:glantz-august-storm:73]]",
+     "src": [
+      "bk:glantz-august-storm:70",
+      "bk:glantz-august-storm:73"
+     ]
+    },
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-11",
+     "place": "Tachiao and Peilingtsi, on the Hulin-Mishan road",
+     "ll": [
+      132.96,
+      45.765
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "f-d135"
+     ],
+     "note": "A forward detachment of the 125th Tank Brigade's 3rd Tank Battalion with self-propelled guns and a rifle battalion was formed on 10 August to cut the Hulin-Mishan road. It took Peilingtsi at 1100 on 11 August and halted for fuel. The 363rd Division took Paishihshen on 10 August. The dot is the nearest findable town to the road. [[bk:glantz-august-storm:74]][[bk:glantz-august-storm:76]]",
+     "src": [
+      "bk:glantz-august-storm:74",
+      "bk:glantz-august-storm:76"
+     ]
+    },
+    {
+     "from": "1945-08-12",
+     "to": "1945-08-14",
+     "place": "Mishan (Dong'an)",
+     "ll": [
+      131.883,
+      45.55
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d135"
+     ],
+     "note": "The forward detachment of four tanks and six self-propelled guns took Mishan town at 1300 on 12 August. On 13 August the 66th Division took Tungan, and on 14 August with the 363rd it took the largely abandoned Mishan Fortified Region. [[bk:glantz-august-storm:76]]",
+     "src": [
+      "bk:glantz-august-storm:76"
+     ]
+    },
+    {
+     "from": "1945-08-15",
+     "to": "1945-08-17",
+     "place": "Advance toward Poli",
+     "ll": [
+      130.585,
+      45.753
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "f-d135"
+     ],
+     "note": "After 12 August there was almost no Japanese resistance and the army advanced 30 to 35 km a day toward Poli and Linkou. [[bk:glantz-august-storm:76]][[bk:senshi-073:512]]",
+     "src": [
+      "bk:glantz-august-storm:76",
+      "bk:senshi-073:512"
+     ]
+    },
+    {
+     "from": "1945-08-18",
+     "to": "1945-08-18",
+     "place": "Poli (Boli)",
+     "ll": [
+      130.585,
+      45.753
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [
+      "f-d135"
+     ],
+     "note": "A Soviet message of about 18 August reports Poli taken with more than 2,000 prisoners. The date is read from the message's place among the 18 August documents. The Hutou fortress centers were declared taken on 22 August. [[bk:glantz-august-storm:146]][[bk:glantz-august-storm:143]]",
+     "src": [
+      "bk:glantz-august-storm:146",
+      "bk:glantz-august-storm:143"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-10mc",
+   "name": "10th Mechanized Corps",
+   "sh": "10 MC",
+   "nation": "SU",
+   "branch": "army",
+   "level": "corps",
+   "note": "Lt. Gen. I.D. Vasil'ev's 10th Mechanized Corps was the 1st Far Eastern Front's mobile group, planned to exploit the 5th Army's breakthrough toward Kirin. On 11 August, with the 5th Army stalled, Meretskov shifted it south into the 25th Army's sector, where it began moving on 12 August. A Japanese source says parts of it joined the Chongjin landing. [[bk:glantz-august-storm:23]][[bk:glantz-august-storm:103]][[bk:glantz-august-storm:122]][[bk:senshi-073:513]]",
+   "src": [
+    "bk:glantz-august-storm:23",
+    "bk:glantz-august-storm:103",
+    "bk:glantz-august-storm:122",
+    "bk:senshi-073:513"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-11",
+     "place": "Front reserve behind the 5th Army",
+     "ll": [
+      131.378,
+      44.41
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [],
+     "note": "The corps was to follow the penetration in the 5th Army's sector. Glantz counts 249 or 371 tanks and self-propelled guns in it, depending on the source. The sources do not name its assembly area, so the dot is only the general zone behind the 5th Army. [[bk:glantz-august-storm:23]][[bk:glantz-august-storm:54]]",
+     "src": [
+      "bk:glantz-august-storm:23",
+      "bk:glantz-august-storm:54"
+     ]
+    },
+    {
+     "from": "1945-08-12",
+     "to": "1945-08-14",
+     "place": "25th Army sector, south of Suifenhe",
+     "ll": [
+      131.118,
+      44.084
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "a3"
+     ],
+     "note": "After the 5th Army's slow progress at Mudanjiang, Meretskov sent the corps to the 25th Army to cut the Korea-Manchuria communications and press on toward Jilin. Senshi dates its action from 12 August. [[bk:glantz-august-storm:103]][[bk:senshi-073:513]]",
+     "src": [
+      "bk:glantz-august-storm:103",
+      "bk:senshi-073:513"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-2rba",
+   "name": "2nd Red Banner Army",
+   "sh": "2 RB A",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "The 2nd Red Banner Army had about 1,270 guns and mortars and took the second stage of the 2nd Far Eastern Front's attack, across the Amur at Sunwu, Aihui and Heihe. It began at dawn on 11 August, after the 15th Army had crossed. It was meant to ease the Trans-Baikal Front's attack by advancing on Tsitsihar. [[bk:glantz-august-storm:210]][[bk:senshi-073:443]][[bk:senshi-073:445]]",
+   "src": [
+    "bk:glantz-august-storm:210",
+    "bk:senshi-073:443",
+    "bk:senshi-073:445"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-10",
+     "place": "Blagoveshchensk region, opposite Aihui and Sunwu",
+     "ll": [
+      127.526,
+      50.276
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "f-d123",
+      "f-imb135"
+     ],
+     "note": "The army faced the Japanese 123rd Division at Sunwu and the 135th Independent Mixed Brigade, which had been raised from the Sunwu, Aihun and Heihe border garrisons. The sources do not give the army headquarters. [[bk:glantz-august-storm:210]][[bk:senshi-073:440]]",
+     "src": [
+      "bk:glantz-august-storm:210",
+      "bk:senshi-073:440"
+     ]
+    },
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-14",
+     "place": "Amur crossings at Sunwu, Aihui and Heihe",
+     "ll": [
+      127.329,
+      49.423
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "f-d123",
+      "f-imb135"
+     ],
+     "note": "The army attacked at dawn on 11 August with tank-brigade spearheads and Amur Flotilla help. The Japanese judged three rifle divisions and two tank brigades against them. On 14 August the Sunwu position lost a corner but counterattacked, and Aihun was encircled by 14 to 15 August. [[bk:senshi-073:443]][[bk:senshi-073:445]]",
+     "src": [
+      "bk:senshi-073:443",
+      "bk:senshi-073:445"
+     ]
+    },
+    {
+     "from": "1945-08-15",
+     "to": "1945-08-21",
+     "place": "Sunwu",
+     "ll": [
+      127.329,
+      49.423
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "f-d123",
+      "f-imb135",
+      "a4"
+     ],
+     "note": "The Japanese 123rd Division negotiated on 16 August and was disarmed by noon on 17 August, with about 500 dead. The 135th Independent Mixed Brigade fought on until the stop order of 20 August and had 1,600 men disarmed near Sunwu on 21 August. [[bk:senshi-073:475]]",
+     "src": [
+      "bk:senshi-073:475"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-15a",
+   "name": "15th Army",
+   "sh": "15 A",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Lt. Gen. S.K. Mamonov's 15th Army, with 34th, 361st and 388th Rifle Divisions and three tank brigades, crossed the Amur at the Sungari mouth with the Amur Flotilla. It took Fuchin on 11 to 13 August and Jiamusi on 16 to 17 August, then pursued the Japanese 134th Division up the Sungari to Yilan. It advanced 210 km in seven days. [[bk:glantz-august-storm:210]][[bk:glantz-august-storm:221]][[bk:glantz-august-storm:225]][[bk:glantz-august-storm:228]]",
+   "src": [
+    "bk:glantz-august-storm:210",
+    "bk:glantz-august-storm:221",
+    "bk:glantz-august-storm:225",
+    "bk:glantz-august-storm:228"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-08",
+     "place": "Amur bank, Khabarovsk to Leninskoe",
+     "ll": [
+      132.619,
+      47.943
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d134"
+     ],
+     "note": "The army held the Amur bank from Khabarovsk to Leninskoe. It had 164 tanks and self-propelled guns, 1,433 guns and mortars, and 45 percent of the 10th Air Army's aircraft. [[bk:glantz-august-storm:210]][[bk:glantz-august-storm:211]][[bk:glantz-august-storm:213]]",
+     "src": [
+      "bk:glantz-august-storm:210",
+      "bk:glantz-august-storm:211",
+      "bk:glantz-august-storm:213"
+     ]
+    },
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-10",
+     "place": "Sungari mouth: Tartar Island, Santun and Tungchiang",
+     "ll": [
+      132.502,
+      47.646
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d134"
+     ],
+     "note": "Shock groups started across the Amur at 0100 on 9 August. A battalion of the 394th Rifle Regiment took Tartar Island by 0800, and the 361st Division took Santun by nightfall. On the night of 9 to 10 August the flotilla ferried the main body of the 361st Division and two regiments of the 388th to Santun and Tungchiang. [[bk:glantz-august-storm:215]][[bk:glantz-august-storm:216]]",
+     "src": [
+      "bk:glantz-august-storm:215",
+      "bk:glantz-august-storm:216"
+     ]
+    },
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-13",
+     "place": "Fuchin (Fujin)",
+     "ll": [
+      132.03,
+      47.247
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d134"
+     ],
+     "note": "The flotilla shelled Fuchin at 0700 on 11 August and landings began at 0830. The 455th Rifle Regiment held the center by 1200. The 361st Division's main body and the 171st Tank Brigade arrived on 13 August and resistance collapsed by nightfall. [[bk:glantz-august-storm:220]][[bk:glantz-august-storm:221]]",
+     "src": [
+      "bk:glantz-august-storm:220",
+      "bk:glantz-august-storm:221"
+     ]
+    },
+    {
+     "from": "1945-08-14",
+     "to": "1945-08-15",
+     "place": "Huachuan on the Sungari",
+     "ll": [
+      130.711,
+      47.022
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d134"
+     ],
+     "note": "On 14 August the flotilla's 1st Brigade landed two battalions of the 349th Regiment and a detachment of the 83rd (34th Division) at Sustun (Huachuan), 40 km from Jiamusi. The 34th Division and 203rd Tank Brigade, coming from the north, took Lienchiangkou across the river from Jiamusi on 13 to 14 August. Purkaev decided on 15 August to use the flotilla for a direct assault on Jiamusi. [[bk:glantz-august-storm:223]][[bk:glantz-august-storm:224]][[bk:glantz-august-storm:221]]",
+     "src": [
+      "bk:glantz-august-storm:223",
+      "bk:glantz-august-storm:224",
+      "bk:glantz-august-storm:221"
+     ]
+    },
+    {
+     "from": "1945-08-16",
+     "to": "1945-08-17",
+     "place": "Jiamusi (Chiamussu)",
+     "ll": [
+      130.311,
+      46.797
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d134",
+      "f-bg14"
+     ],
+     "note": "Sailors landed on the docks at 0630 on 16 August and the 632nd Rifle Regiment cleared the burning town. The Manchukuoan 7th Infantry Brigade, 3,500 men at Myngali, surrendered at 1100. The 361st Division and 171st Tank Brigade were in the city by nightfall, and Purkaev reported the city and airfield cleared at 1000 on 17 August. [[bk:glantz-august-storm:225]]",
+     "src": [
+      "bk:glantz-august-storm:225"
+     ]
+    },
+    {
+     "from": "1945-08-18",
+     "to": "1945-08-19",
+     "place": "Yilan (Sansing)",
+     "ll": [
+      129.561,
+      46.322
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d134"
+     ],
+     "note": "The flotilla and the 632nd Regiment took Yilan on 18 August, capturing a reported 3,900 Japanese. The army linked up with the 5th Separate Rifle Corps coming west from Poli. On 19 August a staff officer of the 134th Division flew to Tunhua and brought back the ceasefire order for Fangcheng. [[bk:glantz-august-storm:227]][[bk:glantz-august-storm:228]]",
+     "src": [
+      "bk:glantz-august-storm:227",
+      "bk:glantz-august-storm:228"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-5src",
+   "name": "5th Separate Rifle Corps",
+   "sh": "5 SRC",
+   "nation": "SU",
+   "branch": "army",
+   "level": "corps",
+   "note": "The 5th Separate Rifle Corps of the 2nd Far Eastern Front advanced west from Bikin toward Poli, about 180 km in six days, to help the 15th Army's advance on Harbin. It linked up with the 15th Army near Yilan and passed under its command on 19 August. [[bk:senshi-073:443]][[bk:glantz-august-storm:228]]",
+   "src": [
+    "bk:senshi-073:443",
+    "bk:glantz-august-storm:228"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-09",
+     "place": "Bikin, on the Ussuri",
+     "ll": [
+      134.25,
+      46.813
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [],
+     "note": "Senshi has the corps starting across the Amur and Ussuri with the 15th Army on 9 August at 1000. It names Bikin as the start of the advance, but not its exact crossing point. [[bk:senshi-073:443]]",
+     "src": [
+      "bk:senshi-073:443"
+     ]
+    },
+    {
+     "from": "1945-08-10",
+     "to": "1945-08-17",
+     "place": "Advance west from Bikin toward Poli",
+     "ll": [
+      132.4,
+      46.3
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [],
+     "note": "The corps took six days to cover about 180 km. The dot is a midpoint between Bikin and Poli, not a reported position. [[bk:senshi-073:443]]",
+     "src": [
+      "bk:senshi-073:443"
+     ]
+    },
+    {
+     "from": "1945-08-18",
+     "to": "1945-08-19",
+     "place": "Near Yilan, link-up with the 15th Army",
+     "ll": [
+      129.561,
+      46.322
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [],
+     "note": "Glantz says the 15th Army's Sungarian offensive ended as it linked up with the 5th Separate Rifle Corps coming west from Poli. Senshi says the corps came under the 15th Army on 19 August. [[bk:glantz-august-storm:228]][[bk:senshi-073:443]]",
+     "src": [
+      "bk:glantz-august-storm:228",
+      "bk:senshi-073:443"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-amurfl",
+   "name": "Amur Flotilla",
+   "sh": "Amur Fl",
+   "nation": "SU",
+   "branch": "navy",
+   "level": "fleet",
+   "note": "Rear Adm. N.V. Antonov's Red Banner Amur Flotilla, headquartered at Khabarovsk, worked as the 15th Army's river advance guard. Its monitors and armored cutters took Fuyuan, shelled Fuchin and landed troops up the Sungari at Huachuan and Jiamusi. In nine days it ferried 91,000 men, 150 tanks and self-propelled guns and 413 guns across the Amur. [[bk:glantz-august-storm:213]][[bk:glantz-august-storm:228]]",
+   "src": [
+    "bk:glantz-august-storm:213",
+    "bk:glantz-august-storm:228"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-08",
+     "place": "Leninskoe and Nizhne-Spasskoe, Amur",
+     "ll": [
+      132.619,
+      47.943
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [],
+     "note": "The 1st Brigade of River Ships (monitors Lenin, Krasnyi Vostok, Sun Yat Sen) moved to Leninskoe and the 2nd Brigade (monitors Sverdlov and Dal'nevostochnyi Komsomolets) to Nizhne-Spasskoe, which the text puts 65 km west of Khabarovsk. The dot sits on Leninskoe. [[bk:glantz-august-storm:213]][[bk:glantz-august-storm:214]]",
+     "src": [
+      "bk:glantz-august-storm:213",
+      "bk:glantz-august-storm:214"
+     ]
+    },
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-10",
+     "place": "Fuyuan and the Sungari mouth",
+     "ll": [
+      134.298,
+      48.363
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [
+      "f-d134"
+     ],
+     "note": "The 2nd Brigade and the 630th Rifle Regiment took Fuyuan by 0800 on 9 August and Kaintsi on 10 August, clearing 200 km of the south bank. The 1st Brigade carried the 361st Division across at the Sungari mouth. The dot sits on Fuyuan with a radius covering both. [[bk:glantz-august-storm:222]][[bk:glantz-august-storm:216]]",
+     "src": [
+      "bk:glantz-august-storm:222",
+      "bk:glantz-august-storm:216"
+     ]
+    },
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-13",
+     "place": "Fuchin (Fujin)",
+     "ll": [
+      132.03,
+      47.247
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d134"
+     ],
+     "note": "The reconnaissance detachment, with monitor Sun Yat Sen and armored cutters, reached Tutsykou 37 km north of Fuchin at 2200 on 10 August. It shelled Fuchin from 0700 on 11 August and landed parties from 0830. [[bk:glantz-august-storm:220]]",
+     "src": [
+      "bk:glantz-august-storm:220"
+     ]
+    },
+    {
+     "from": "1945-08-14",
+     "to": "1945-08-15",
+     "place": "Huachuan (Sustun)",
+     "ll": [
+      130.711,
+      47.022
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d134"
+     ],
+     "note": "The 1st Brigade found Kuhomo Ho and Sansinchen abandoned and landed at Sustun, 40 km from Jiamusi, on 14 August. [[bk:glantz-august-storm:223]][[bk:glantz-august-storm:224]]",
+     "src": [
+      "bk:glantz-august-storm:223",
+      "bk:glantz-august-storm:224"
+     ]
+    },
+    {
+     "from": "1945-08-16",
+     "to": "1945-08-17",
+     "place": "Jiamusi",
+     "ll": [
+      130.311,
+      46.797
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d134"
+     ],
+     "note": "Monitor Lenin and the armored cutters landed Capt. Kuznetsov's sailors on the Jiamusi docks at 0630 on 16 August. [[bk:glantz-august-storm:225]]",
+     "src": [
+      "bk:glantz-august-storm:225"
+     ]
+    },
+    {
+     "from": "1945-08-18",
+     "to": "1945-08-18",
+     "place": "Yilan",
+     "ll": [
+      129.561,
+      46.322
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d134"
+     ],
+     "note": "The flotilla and the 632nd Regiment captured Yilan after several landings north of the town against stiff resistance. [[bk:glantz-august-storm:227]]",
+     "src": [
+      "bk:glantz-august-storm:227"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-16a",
+   "name": "16th Army",
+   "sh": "16 A",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Lt. Gen. L.G. Cheremisov's 16th Army of the 2nd Far Eastern Front held north Sakhalin and attacked southern Sakhalin with the 56th Rifle Corps from 11 August. Vasilevsky ordered the island taken by 22 August. The army broke the Koton Fortified Region by 18 August, landed at Toro, Maoka and Otomari, and reached Toyohara on 25 August. [[bk:glantz-august-storm:236]][[bk:glantz-august-storm:237]][[bk:glantz-august-storm:255]]",
+   "src": [
+    "bk:glantz-august-storm:236",
+    "bk:glantz-august-storm:237",
+    "bk:glantz-august-storm:255"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-10",
+     "place": "Northern Sakhalin, south of Okha",
+     "ll": [
+      142.663,
+      50.848
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "d88"
+     ],
+     "note": "The army held north Sakhalin with the 56th Rifle Corps and the 2nd Separate Rifle Brigade, and the Sovetskaya Gavan area with the 113th Separate Rifle Brigade. The sources do not give its headquarters, so the dot is a point in the northern half of the island. [[bk:glantz-august-storm:236]][[bk:glantz-august-storm:237]]",
+     "src": [
+      "bk:glantz-august-storm:236",
+      "bk:glantz-august-storm:237"
+     ]
+    },
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-18",
+     "place": "Honda-Muika-Koton, 50th parallel to the Poronai valley",
+     "ll": [
+      142.834,
+      49.746
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d88"
+     ],
+     "note": "The 56th Rifle Corps attacked at 0745 on 11 August. The 179th Regiment took Muika on 11 August and Koton Station on 15 August, Koton on 16 August, and on 18 August Colonel Kobayashi surrendered 3,000 men of the 125th Regiment. The dot is the nearest findable town, not the fortified region itself. [[bk:glantz-august-storm:247]][[bk:glantz-august-storm:249]][[bk:glantz-august-storm:251]][[bk:glantz-august-storm:254]][[bk:glantz-august-storm:255]]",
+     "src": [
+      "bk:glantz-august-storm:247",
+      "bk:glantz-august-storm:249",
+      "bk:glantz-august-storm:251",
+      "bk:glantz-august-storm:254",
+      "bk:glantz-august-storm:255"
+     ]
+    },
+    {
+     "from": "1945-08-19",
+     "to": "1945-08-24",
+     "place": "South down the Poronai valley",
+     "ll": [
+      143.091,
+      49.22
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d88"
+     ],
+     "note": "Baturov formed a mobile forward detachment pushing south. On 23 August Cheremisov received the 88th Division's chief of staff, Colonel Suzuki, and demanded surrender of arms by 1500 on 25 August. The sources do not place the army headquarters on these days. [[bk:glantz-august-storm:255]][[bk:glantz-august-storm:308]]",
+     "src": [
+      "bk:glantz-august-storm:255",
+      "bk:glantz-august-storm:308"
+     ]
+    },
+    {
+     "from": "1945-08-25",
+     "to": "1945-08-30",
+     "place": "Toyohara",
+     "ll": [
+      142.736,
+      46.954
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d88"
+     ],
+     "note": "The 79th Division reached Toyohara on 25 August. By 26 August the 16th Army command post was in Toyohara and the 87th Rifle Corps was relieving the southern units. The 88th Division had 18,320 men captured by 25 to 26 August. By 30 August the forces on Sakhalin were dispersing to their stations. [[bk:glantz-august-storm:255]][[bk:glantz-august-storm:260]][[bk:glantz-august-storm:309]][[bk:glantz-august-storm:319]]",
+     "src": [
+      "bk:glantz-august-storm:255",
+      "bk:glantz-august-storm:260",
+      "bk:glantz-august-storm:309",
+      "bk:glantz-august-storm:319"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-56rc",
+   "name": "56th Rifle Corps",
+   "sh": "56 RC",
+   "nation": "SU",
+   "branch": "army",
+   "level": "corps",
+   "note": "Maj. Gen. A.A. D'iakonov's 56th Rifle Corps (79th Rifle Division, 2nd and 5th Separate Rifle Brigades, 214th Tank Brigade) had about 20,000 men and 95 tanks. It attacked the Japanese 88th Division at Honda and the Koton Fortified Region from 11 August, finished the fortified region by 18 August, and took Toyohara on 25 August, three days behind schedule. [[bk:glantz-august-storm:239]][[bk:glantz-august-storm:240]][[bk:glantz-august-storm:255]]",
+   "src": [
+    "bk:glantz-august-storm:239",
+    "bk:glantz-august-storm:240",
+    "bk:glantz-august-storm:255"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-10",
+     "place": "Border at the 50th parallel, Sakhalin",
+     "ll": [
+      142.834,
+      49.746
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d88"
+     ],
+     "note": "The 79th Division had sat on the border since 1944 and rehearsed attacks on Koton. It occupied its jumping-off positions in 36 hours. The 5th Separate Rifle Brigade guarded the Okha and Aleksandrovsk refineries. The dot is the nearest findable town to the border. [[bk:glantz-august-storm:239]][[bk:glantz-august-storm:240]][[bk:glantz-august-storm:243]]",
+     "src": [
+      "bk:glantz-august-storm:239",
+      "bk:glantz-august-storm:240",
+      "bk:glantz-august-storm:243"
+     ]
+    },
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-15",
+     "place": "Honda, Muika and the approach to Koton",
+     "ll": [
+      142.834,
+      49.746
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d88"
+     ],
+     "note": "The assault opened at 0745 on 11 August. The 165th Regiment's forward detachment enveloped the Honda strong point and Hill 274 fell that day. The 179th Regiment took Muika and the Poronai railway bridge at 1400. On 15 August it took Koton Station after a night march through swamp. [[bk:glantz-august-storm:247]][[bk:glantz-august-storm:249]][[bk:glantz-august-storm:251]]",
+     "src": [
+      "bk:glantz-august-storm:247",
+      "bk:glantz-august-storm:249",
+      "bk:glantz-august-storm:251"
+     ]
+    },
+    {
+     "from": "1945-08-16",
+     "to": "1945-08-18",
+     "place": "Koton Fortified Region (Haramitog)",
+     "ll": [
+      142.834,
+      49.746
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d88"
+     ],
+     "note": "The 179th Regiment took Koton on 16 August and D'iakonov reported the 125th Regiment smashed with 66 permanent works destroyed. Haramitog Pass fell on 17 August and Colonel Kobayashi surrendered about 3,000 men on 18 August. Against the 5,400 Japanese in the region the Soviets had about 20,000. [[bk:glantz-august-storm:254]][[bk:glantz-august-storm:255]][[bk:glantz-august-storm:240]]",
+     "src": [
+      "bk:glantz-august-storm:254",
+      "bk:glantz-august-storm:255",
+      "bk:glantz-august-storm:240"
+     ]
+    },
+    {
+     "from": "1945-08-19",
+     "to": "1945-08-24",
+     "place": "Pursuit south down the Poronai valley",
+     "ll": [
+      143.091,
+      49.22
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d88"
+     ],
+     "note": "Baturov's mobile forward detachment drove south, helped by two small forces air-landed north of Toyohara on 24 August. The corps finished three days late by Vasilevsky's schedule. [[bk:glantz-august-storm:255]]",
+     "src": [
+      "bk:glantz-august-storm:255"
+     ]
+    },
+    {
+     "from": "1945-08-25",
+     "to": "1945-08-30",
+     "place": "Toyohara",
+     "ll": [
+      142.736,
+      46.954
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "d88"
+     ],
+     "note": "The 79th Division reached Toyohara on 25 August and the 157th Regiment was there on 26 August, part of the 214th Tank Brigade at Otomari and the 2nd Separate Rifle Brigade at Nairo and Shikuka. By 30 August forces on Sakhalin were dispersing to their permanent stations. [[bk:glantz-august-storm:255]][[bk:glantz-august-storm:309]][[bk:glantz-august-storm:319]]",
+     "src": [
+      "bk:glantz-august-storm:255",
+      "bk:glantz-august-storm:309",
+      "bk:glantz-august-storm:319"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-79rd",
+   "name": "79th Rifle Division",
+   "sh": "79 RD",
+   "nation": "SU",
+   "branch": "army",
+   "level": "division",
+   "note": "Maj. Gen. I.P. Baturov's 79th Rifle Division (157th, 165th and 179th Regiments) was the 56th Rifle Corps' main force. It struck at Honda on 11 August, took Koton and broke the Koton Fortified Region by 18 August, and reached Toyohara on 25 August. [[bk:glantz-august-storm:239]][[bk:glantz-august-storm:240]][[bk:glantz-august-storm:255]]",
+   "src": [
+    "bk:glantz-august-storm:239",
+    "bk:glantz-august-storm:240",
+    "bk:glantz-august-storm:255"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-10",
+     "place": "Border at the 50th parallel, Sakhalin",
+     "ll": [
+      142.834,
+      49.746
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d88"
+     ],
+     "note": "The division had held the border since 1944 and took up its jumping-off positions in 36 hours. [[bk:glantz-august-storm:243]]",
+     "src": [
+      "bk:glantz-august-storm:243"
+     ]
+    },
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-14",
+     "place": "Honda strong point and Muika",
+     "ll": [
+      142.834,
+      49.746
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d88"
+     ],
+     "note": "The 165th Regiment attacked the Honda strong point and the 179th took Muika on 11 August. A Japanese prisoner taken on 14 August gave the staff the picture it needed for a new attack plan from the west. [[bk:glantz-august-storm:247]][[bk:glantz-august-storm:249]][[bk:glantz-august-storm:252]]",
+     "src": [
+      "bk:glantz-august-storm:247",
+      "bk:glantz-august-storm:249",
+      "bk:glantz-august-storm:252"
+     ]
+    },
+    {
+     "from": "1945-08-15",
+     "to": "1945-08-18",
+     "place": "Koton and Haramitog Pass",
+     "ll": [
+      142.834,
+      49.746
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d88"
+     ],
+     "note": "Koton Station fell on 15 August and Koton on 16 August. Haramitog Pass fell on 17 August, and on 18 August the Japanese regimental commander surrendered about 3,000 men. [[bk:glantz-august-storm:251]][[bk:glantz-august-storm:254]][[bk:glantz-august-storm:255]]",
+     "src": [
+      "bk:glantz-august-storm:251",
+      "bk:glantz-august-storm:254",
+      "bk:glantz-august-storm:255"
+     ]
+    },
+    {
+     "from": "1945-08-19",
+     "to": "1945-08-24",
+     "place": "Pursuit toward Toyohara",
+     "ll": [
+      143.091,
+      49.22
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d88"
+     ],
+     "note": "A mobile forward detachment pushed south. [[bk:glantz-august-storm:255]]",
+     "src": [
+      "bk:glantz-august-storm:255"
+     ]
+    },
+    {
+     "from": "1945-08-25",
+     "to": "1945-08-26",
+     "place": "Toyohara",
+     "ll": [
+      142.736,
+      46.954
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d88"
+     ],
+     "note": "The division reached Toyohara on 25 August. Its train derailed at 1530 that day, killing 2 and wounding 10. [[bk:glantz-august-storm:255]][[bk:glantz-august-storm:309]]",
+     "src": [
+      "bk:glantz-august-storm:255",
+      "bk:glantz-august-storm:309"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-113rb",
+   "name": "113th Separate Rifle Brigade",
+   "sh": "113 RB",
+   "nation": "SU",
+   "branch": "army",
+   "level": "brigade",
+   "note": "Col. S.E. Zakharov's 113th Separate Rifle Brigade held the Sovetskaya Gavan area, then supplied the landing forces on Sakhalin. Its 2nd Battalion landed at Toro on 16 August, and the brigade landed at Maoka on 20 August and took Otomari by 25 August. It then went on to Kunashiri and Shikotan. [[bk:glantz-august-storm:236]][[bk:glantz-august-storm:246]][[bk:glantz-august-storm:259]][[bk:glantz-august-storm:289]]",
+   "src": [
+    "bk:glantz-august-storm:236",
+    "bk:glantz-august-storm:246",
+    "bk:glantz-august-storm:259",
+    "bk:glantz-august-storm:289"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-18",
+     "place": "Sovetskaya Gavan",
+     "ll": [
+      140.289,
+      48.972
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "The brigade held the Sovetskaya Gavan area. Its 2nd Battalion landed at Toro at 1850 on 16 August with the 365th Naval Infantry Battalion, and took Esutoru on 17 August. [[bk:glantz-august-storm:236]][[bk:glantz-august-storm:256]][[bk:glantz-august-storm:258]]",
+     "src": [
+      "bk:glantz-august-storm:236",
+      "bk:glantz-august-storm:256",
+      "bk:glantz-august-storm:258"
+     ]
+    },
+    {
+     "from": "1945-08-20",
+     "to": "1945-08-20",
+     "place": "Maoka (Kholmsk)",
+     "ll": [
+      142.049,
+      47.046
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d88"
+     ],
+     "note": "The convoy left Sovetskaya Gavan at 0650 on 19 August in storm and fog and reached Maoka at 0733 on 20 August, three hours late. The center was cleared by noon. The Soviet account counts over 300 killed and 600 captured of up to two Japanese battalions. [[bk:glantz-august-storm:259]]",
+     "src": [
+      "bk:glantz-august-storm:259"
+     ]
+    },
+    {
+     "from": "1945-08-21",
+     "to": "1945-08-23",
+     "place": "Maoka-Toyohara railway: Tomamai, Otakai, Futomata",
+     "ll": [
+      142.049,
+      47.046
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d88"
+     ],
+     "note": "The brigade advanced east along the railway taking Tomamai and Otakai, and met about two Japanese battalions at Futomata at 1630 on 20 August. Futomata fell on the night of 22 to 23 August after a small force was air-landed at Konotoro airfield. The dot is the Maoka end of the line. [[bk:glantz-august-storm:259]]",
+     "src": [
+      "bk:glantz-august-storm:259"
+     ]
+    },
+    {
+     "from": "1945-08-24",
+     "to": "1945-08-25",
+     "place": "Otomari (Korsakov)",
+     "ll": [
+      142.783,
+      46.634
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [
+      "d88"
+     ],
+     "note": "The Odomari garrison commander surrendered 3,600 men at 1000 as the 113th reached the eastern outskirts. Glantz's chapter puts the naval landing on 24 August and Purkaev's report puts it on 25 August. [[bk:glantz-august-storm:260]][[bk:glantz-august-storm:307]]",
+     "src": [
+      "bk:glantz-august-storm:260",
+      "bk:glantz-august-storm:307"
+     ]
+    },
+    {
+     "from": "1945-08-26",
+     "to": "1945-08-31",
+     "place": "Otomari region",
+     "ll": [
+      142.783,
+      46.634
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [],
+     "note": "On 26 August the brigade's battalions were at Osaka, Toyohara, Rudaka and Otomari. Meretskov ordered it assembled at Otomari on 30 August and loaded for Kunashiri and Shikotan. [[bk:glantz-august-storm:309]][[bk:glantz-august-storm:318]]",
+     "src": [
+      "bk:glantz-august-storm:309",
+      "bk:glantz-august-storm:318"
+     ]
+    },
+    {
+     "from": "1945-09-01",
+     "to": "1945-09-02",
+     "place": "Kunashiri (Furefu bay)",
+     "ll": [
+      145.861,
+      44.027
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [],
+     "note": "Sailors landed at 0600 on 1 September with no resistance, followed by a reinforced automatic weapons battalion of the brigade. The dot is Yuzhno-Kurilsk, the nearest findable town to the bay. [[bk:glantz-august-storm:289]][[bk:glantz-august-storm:321]]",
+     "src": [
+      "bk:glantz-august-storm:289",
+      "bk:glantz-august-storm:321"
+     ]
+    },
+    {
+     "from": "1945-09-03",
+     "to": "1945-09-05",
+     "place": "Shikotan and the Habomai islands",
+     "ll": [
+      146.722,
+      43.799
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [],
+     "note": "Brigade men landed on Shikotan on 1 September, and the lesser Kurils (Suisio, Iuri, Akiiuri, Taraku, Sibetsu, Harakura) were occupied on 3 to 5 September. [[bk:glantz-august-storm:289]]",
+     "src": [
+      "bk:glantz-august-storm:289"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-npf",
+   "name": "Northern Pacific Flotilla",
+   "sh": "NP Fl",
+   "nation": "SU",
+   "branch": "navy",
+   "level": "fleet",
+   "note": "Vice Adm. V.A. Andreev's Northern Pacific Flotilla carried the 2nd Far Eastern Front's landings on Sakhalin and the southern Kurils. It put 1,500 men ashore at Toro on 16 August, landed at Maoka on 20 August and took Otomari on 24 to 25 August. Capt. A.I. Leonov's detachment then took the surrender of Etorofu and landed on Kunashiri. [[bk:glantz-august-storm:244]][[bk:glantz-august-storm:256]][[bk:glantz-august-storm:259]][[bk:glantz-august-storm:289]]",
+   "src": [
+    "bk:glantz-august-storm:244",
+    "bk:glantz-august-storm:256",
+    "bk:glantz-august-storm:259",
+    "bk:glantz-august-storm:289"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-14",
+     "to": "1945-08-15",
+     "place": "Sovetskaya Gavan",
+     "ll": [
+      140.289,
+      48.972
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "On 14 August Andreev decided to land first at Toro on 16 August with the 365th Naval Infantry Battalion and the 2nd Battalion of the 113th Brigade. On 15 August Purkaev ordered the Maoka landing prepared. [[bk:glantz-august-storm:244]][[bk:glantz-august-storm:246]]",
+     "src": [
+      "bk:glantz-august-storm:244",
+      "bk:glantz-august-storm:246"
+     ]
+    },
+    {
+     "from": "1945-08-16",
+     "to": "1945-08-16",
+     "place": "Toro (Shakhtyorsk)",
+     "ll": [
+      142.116,
+      49.168
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d88"
+     ],
+     "note": "A 140-man reconnaissance detachment landed about 0510 against Japanese reservists, the 365th Battalion at 1010 and the 2nd Battalion of the 113th at 1850, about 1,500 men in all. Toro, Nissi-Onura and Neiu-Haku fell that day. [[bk:glantz-august-storm:256]]",
+     "src": [
+      "bk:glantz-august-storm:256"
+     ]
+    },
+    {
+     "from": "1945-08-17",
+     "to": "1945-08-18",
+     "place": "Esutoru (Uglegorsk)",
+     "ll": [
+      142.069,
+      49.08
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d88"
+     ],
+     "note": "Iama-Sigai fell at 0930 on 17 August with an estimated 136 Japanese killed. Esutoru was cleared by 1030 with help from the 22nd Separate Machine-gun Company landed from the sea. [[bk:glantz-august-storm:258]]",
+     "src": [
+      "bk:glantz-august-storm:258"
+     ]
+    },
+    {
+     "from": "1945-08-20",
+     "to": "1945-08-22",
+     "place": "Maoka (Kholmsk)",
+     "ll": [
+      142.049,
+      47.046
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d88"
+     ],
+     "note": "The ships reached Maoka harbor at 0733 on 20 August. On 22 August Andreev assembled 1,600 men in three naval infantry battalions there. [[bk:glantz-august-storm:259]][[bk:glantz-august-storm:260]]",
+     "src": [
+      "bk:glantz-august-storm:259",
+      "bk:glantz-august-storm:260"
+     ]
+    },
+    {
+     "from": "1945-08-24",
+     "to": "1945-08-25",
+     "place": "Otomari (Korsakov)",
+     "ll": [
+      142.783,
+      46.634
+     ],
+     "q": "disputed",
+     "r": 15,
+     "vs": [
+      "d88"
+     ],
+     "note": "The force sailed at 0530 on 23 August, sheltered at Honto where the small garrison surrendered, and reached Otomari at 0625 on 24 August. Glantz's chapter says 24 August, and Purkaev's 0500 report of 25 August puts the naval landing at 0600 on 25 August. [[bk:glantz-august-storm:260]][[bk:glantz-august-storm:307]]",
+     "src": [
+      "bk:glantz-august-storm:260",
+      "bk:glantz-august-storm:307"
+     ]
+    },
+    {
+     "from": "1945-08-28",
+     "to": "1945-08-31",
+     "place": "Rubetsu Bay, Etorofu",
+     "ll": [
+      147.695,
+      45.105
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "f-d89"
+     ],
+     "note": "Leonov's detachment of three naval infantry battalions, 1,600 men, reached Rubetsu Bay at 0315 on 28 August. The garrison surrendered at 1430 on 30 August. Sources give 13,500, over 10,000 under a lieutenant general, and 3,600. [[bk:glantz-august-storm:289]][[bk:glantz-august-storm:319]][[bk:glantz-august-storm:320]]",
+     "src": [
+      "bk:glantz-august-storm:289",
+      "bk:glantz-august-storm:319",
+      "bk:glantz-august-storm:320"
+     ]
+    },
+    {
+     "from": "1945-09-01",
+     "to": "1945-09-02",
+     "place": "Kunashiri",
+     "ll": [
+      145.861,
+      44.027
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [
+      "f-d89"
+     ],
+     "note": "Leonov's company took the surrender at Furefu bay on Kunashiri at 0600 to 0630 on 1 September. The dot is Yuzhno-Kurilsk, the nearest findable town. [[bk:glantz-august-storm:289]][[bk:glantz-august-storm:321]]",
+     "src": [
+      "bk:glantz-august-storm:289",
+      "bk:glantz-august-storm:321"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-kdr",
+   "name": "Kamchatka Defensive Region (101st Rifle Division)",
+   "sh": "Kam DR",
+   "nation": "SU",
+   "branch": "army",
+   "level": "division",
+   "note": "Maj. Gen. A.R. Gnechko's Kamchatka Defensive Region, with Maj. Gen. D.G. D'iakov's 101st Rifle Division, landed on Shumshu at about 0420 on 18 August, 8,824 men against about 8,480 Japanese. It broke the 91st Division's counterattack on Hill 170.7, took the surrender of Shumshu and Paramushir, and then occupied the islands down to Simushir by 30 August. [[bk:glantz-august-storm:271]][[bk:glantz-august-storm:272]][[bk:glantz-august-storm:277]][[bk:glantz-august-storm:289]]",
+   "src": [
+    "bk:glantz-august-storm:271",
+    "bk:glantz-august-storm:272",
+    "bk:glantz-august-storm:277",
+    "bk:glantz-august-storm:289"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-17",
+     "place": "Petropavlovsk and Avchinsk Bay",
+     "ll": [
+      158.628,
+      53.064
+     ],
+     "q": "approx",
+     "r": 25,
+     "vs": [
+      "d91"
+     ],
+     "note": "At 0740 on 15 August Purkaev ordered Gnechko and Capt. Ponomarev of the Petropavlovsk Naval Base to take Shumshu, Paramushir and Onnekotan with two regiments of the 101st Rifle Division and the 128th Aviation Division. The force left Avchinsk Bay at 0400 on 17 August, four hours late, in fog. [[bk:glantz-august-storm:271]][[bk:glantz-august-storm:279]]",
+     "src": [
+      "bk:glantz-august-storm:271",
+      "bk:glantz-august-storm:279"
+     ]
+    },
+    {
+     "from": "1945-08-18",
+     "to": "1945-08-19",
+     "place": "Cape Kotomari-Saki, northeast Shumshu",
+     "ll": [
+      156.3,
+      50.7
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "d91"
+     ],
+     "note": "The forward detachment landed unseen at 0422 to 0500 on 18 August. A counterattack by 20 tanks pushed it back 300 m. At 1400 two battalions of the 73rd Brigade with 18 light tanks attacked from Hill 170.7 and 17 of 18 tanks were destroyed. At 0900 on 19 August Tsutsumi's envoy brought a declaration to cease combat at 1600. The dot is the island, not a surveyed position. [[bk:glantz-august-storm:280]][[bk:glantz-august-storm:283]][[bk:glantz-august-storm:287]]",
+     "src": [
+      "bk:glantz-august-storm:280",
+      "bk:glantz-august-storm:283",
+      "bk:glantz-august-storm:287"
+     ]
+    },
+    {
+     "from": "1945-08-20",
+     "to": "1945-08-22",
+     "place": "Kataoka, Shumshu",
+     "ll": [
+      156.3,
+      50.7
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "d91"
+     ],
+     "note": "Purkaev ordered the 101st's headquarters at Kataoka and the disarming of Shumshu, Paramushir and Onnekotan by 2000 on 20 August. Four Japanese batteries fired on 20 August and Tsutsumi accepted terms at 2140 on 21 August. On 22 and 23 August 14,800 Japanese on Shumshu were disarmed. [[bk:glantz-august-storm:288]][[bk:glantz-august-storm:312]]",
+     "src": [
+      "bk:glantz-august-storm:288",
+      "bk:glantz-august-storm:312"
+     ]
+    },
+    {
+     "from": "1945-08-23",
+     "to": "1945-08-24",
+     "place": "Kashiwabara, Paramushir (Severo-Kurilsk)",
+     "ll": [
+      156.124,
+      50.673
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [
+      "d91"
+     ],
+     "note": "Kataoka and Kashiwabara were taken by 1700 on 23 August. Gnechko met Tsutsumi at 1500 that day. [[bk:glantz-august-storm:288]][[bk:glantz-august-storm:314]]",
+     "src": [
+      "bk:glantz-august-storm:288",
+      "bk:glantz-august-storm:314"
+     ]
+    },
+    {
+     "from": "1945-08-25",
+     "to": "1945-08-30",
+     "place": "Onnekotan, Matau, Simushir and Urup",
+     "ll": [
+      152.0,
+      47.0
+     ],
+     "q": "approx",
+     "r": 350,
+     "vs": [
+      "d91"
+     ],
+     "note": "A forward detachment took the surrender of Onnekotan at 1200 on 25 August, Matau on 26 August, Simushir on 27 August and Urup on 28 or 29 August. Appendix 2 says the Urup, Simushir and Ketoi landings were completed on 30 August. The dot is a mid-chain point from the site gazetteer, not a reported position. [[bk:glantz-august-storm:289]][[bk:glantz-august-storm:318]]",
+     "src": [
+      "bk:glantz-august-storm:289",
+      "bk:glantz-august-storm:318"
+     ]
+    },
+    {
+     "from": "1945-09-05",
+     "to": "1945-09-10",
+     "place": "Kashiwabara, Paramushir and the northern Kurils",
+     "ll": [
+      156.124,
+      50.673
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [],
+     "note": "On 5 September the 101st's headquarters was at Kashiwabara, with the 373rd Regiment in southwest Paramushir, the 968th in northeast Paramushir, the 302nd on Matau and the 133rd Regiment and 32nd Tank Brigade on Shumshu. Gnechko's forces had taken 30,442 prisoners by the end of the operation. [[bk:glantz-august-storm:321]][[bk:glantz-august-storm:290]]",
+     "src": [
+      "bk:glantz-august-storm:321",
+      "bk:glantz-august-storm:290"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-87rc",
+   "name": "87th Rifle Corps",
+   "sh": "87 RC",
+   "nation": "SU",
+   "branch": "army",
+   "level": "corps",
+   "note": "Maj. Gen. F.Z. Borisov's 87th Rifle Corps came from the 1st Far Eastern Front to take over southern Sakhalin and the southern Kurils. It arrived at Maoka from Vladivostok on 22 to 26 August, and the last regiment of the 264th Rifle Division landed on 1 September. [[bk:glantz-august-storm:260]][[bk:glantz-august-storm:308]][[bk:glantz-august-storm:309]]",
+   "src": [
+    "bk:glantz-august-storm:260",
+    "bk:glantz-august-storm:308",
+    "bk:glantz-august-storm:309"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-21",
+     "place": "Primorye (Vladivostok and Olga Bay)",
+     "ll": [
+      131.957,
+      43.805
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [],
+     "note": "The corps was in the 1st Far Eastern Front's Primorye sector and shipped out from Vladivostok and Olga Bay. The 264th Division's loading was held up because the Pacific Fleet found a transfer through La Perouse Strait impossible for a time. The dot is the Ussuriysk area, not a port. [[bk:glantz-august-storm:260]][[bk:glantz-august-storm:317]]",
+     "src": [
+      "bk:glantz-august-storm:260",
+      "bk:glantz-august-storm:317"
+     ]
+    },
+    {
+     "from": "1945-08-22",
+     "to": "1945-08-26",
+     "place": "Maoka (Kholmsk)",
+     "ll": [
+      142.049,
+      47.046
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [],
+     "note": "The corps' three divisions arrived at Maoka 22 to 26 August. [[bk:glantz-august-storm:260]]",
+     "src": [
+      "bk:glantz-august-storm:260"
+     ]
+    },
+    {
+     "from": "1945-08-27",
+     "to": "1945-09-01",
+     "place": "Southern Sakhalin, Nedo-Saka-Ehama line",
+     "ll": [
+      142.736,
+      46.954
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [],
+     "note": "The corps began relieving the 56th Rifle Corps' southern units on the Nedo-Saka-Ehama line on 26 August, which put one Sakhalin oblast under two fronts. The last regiment of the 264th Division landed at 1900 on 1 September, completing the transfer. [[bk:glantz-august-storm:309]][[bk:glantz-august-storm:310]]",
+     "src": [
+      "bk:glantz-august-storm:309",
+      "bk:glantz-august-storm:310"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-355rd",
+   "name": "355th Rifle Division",
+   "sh": "355 RD",
+   "nation": "SU",
+   "branch": "army",
+   "level": "division",
+   "note": "The 355th Rifle Division of the 87th Rifle Corps was sent to occupy the southern Kurils. Meretskov's orders of 28 and 29 August put two of its regiments with the headquarters on Etorofu and one regiment on Urup. [[bk:glantz-august-storm:317]][[bk:glantz-august-storm:318]][[bk:glantz-august-storm:289]]",
+   "src": [
+    "bk:glantz-august-storm:317",
+    "bk:glantz-august-storm:318",
+    "bk:glantz-august-storm:289"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-28",
+     "to": "1945-08-31",
+     "place": "Maoka (Kholmsk) region",
+     "ll": [
+      142.049,
+      47.046
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [],
+     "note": "The division was to march on foot from the Maoka region to Otomari and be there on 1 September. [[bk:glantz-august-storm:317]][[bk:glantz-august-storm:318]]",
+     "src": [
+      "bk:glantz-august-storm:317",
+      "bk:glantz-august-storm:318"
+     ]
+    },
+    {
+     "from": "1945-09-01",
+     "to": "1945-09-02",
+     "place": "Otomari (Korsakov)",
+     "ll": [
+      142.783,
+      46.634
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [],
+     "note": "It was to load on transports on the night of 2 September for Etorofu and Urup. [[bk:glantz-august-storm:318]]",
+     "src": [
+      "bk:glantz-august-storm:318"
+     ]
+    },
+    {
+     "from": "1945-09-03",
+     "to": "1945-09-05",
+     "place": "Etorofu and Urup",
+     "ll": [
+      147.695,
+      45.105
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "f-d89"
+     ],
+     "note": "Glantz says the division landed on Etorofu and Urup shortly after 1 September. The exact days are not given, so the rows follow the order's schedule. [[bk:glantz-august-storm:289]][[bk:glantz-august-storm:318]]",
+     "src": [
+      "bk:glantz-august-storm:289",
+      "bk:glantz-august-storm:318"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-pf",
+   "name": "Pacific Fleet (north Korea operations)",
+   "sh": "Pac Flt",
+   "nation": "SU",
+   "branch": "navy",
+   "level": "fleet",
+   "note": "The Pacific Fleet under Adm. Iumashev began operations against north Korea after midnight on 8 August, with aircraft and torpedo boats. It attacked Unggi and Rajin on 11 to 12 August and landed at Chongjin from 13 to 16 August, using parts of the 25th Army and the 10th Mechanized Corps. Senshi also records a Wonsan landing on 21 August, taken from a Soviet author. [[bk:senshi-073:514]][[bk:senshi-073:448]][[bk:glantz-august-storm:313]]",
+   "src": [
+    "bk:senshi-073:514",
+    "bk:senshi-073:448",
+    "bk:glantz-august-storm:313"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-10",
+     "place": "Sea of Japan off the north Korean coast",
+     "ll": [
+      130.411,
+      42.342
+     ],
+     "q": "approx",
+     "r": 80,
+     "vs": [],
+     "note": "Naval air and torpedo-boat operations against north Korea began after midnight on 8 August. The dot is only the coast off Unggi. [[bk:senshi-073:514]]",
+     "src": [
+      "bk:senshi-073:514"
+     ]
+    },
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-12",
+     "place": "Unggi (Yuki) and Rajin (Rashin)",
+     "ll": [
+      130.411,
+      42.342
+     ],
+     "q": "approx",
+     "r": 15,
+     "vs": [],
+     "note": "The fleet attacked Unggi and Rajin on 11 and 12 August. The sources give no landing details for these ports. [[bk:senshi-073:514]]",
+     "src": [
+      "bk:senshi-073:514"
+     ]
+    },
+    {
+     "from": "1945-08-13",
+     "to": "1945-08-16",
+     "place": "Chongjin (Seishin)",
+     "ll": [
+      129.776,
+      41.796
+     ],
+     "q": "disputed",
+     "r": 0,
+     "vs": [],
+     "note": "Japanese sources say about 600 Soviet troops landed at noon on 13 August and the Japanese Ranan district units pushed them back into the town by dusk on 14 August. Soviet sources give 16 August, which the Senshi author reads as the end of the landing. The Japanese judged the force a rifle division and a mechanized brigade, and an armored brigade appeared at Doryo Pass on 14 August. [[bk:senshi-073:448]][[bk:senshi-073:476]]",
+     "src": [
+      "bk:senshi-073:448",
+      "bk:senshi-073:476"
+     ]
+    },
+    {
+     "from": "1945-08-21",
+     "to": "1945-08-21",
+     "place": "Wonsan",
+     "ll": [
+      127.444,
+      39.153
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [],
+     "note": "Senshi's map shows a Wonsan landing on 21 August, but the author notes it rests on one Soviet author (Unotchenko). The Japanese 34th Army at Hamhung never met Soviet troops before the stop order. [[bk:senshi-073:514]][[bk:senshi-073:446]][[bk:senshi-073:476]]",
+     "src": [
+      "bk:senshi-073:514",
+      "bk:senshi-073:446",
+      "bk:senshi-073:476"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-126mrc",
+   "name": "126th Mountain Rifle Corps",
+   "sh": "126 MRC",
+   "nation": "SU",
+   "branch": "army",
+   "level": "corps",
+   "note": "The 126th Mountain Rifle Corps was a reinforcement arriving in the Far East after the war began. On 23 August Vasilevsky planned to send it to the Chuguevka region in the 1st Far Eastern Front's Coastal Region, and the 3rd Mechanized Corps to Voroshilov. [[bk:glantz-august-storm:316]]",
+   "src": [
+    "bk:glantz-august-storm:316"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-23",
+     "to": "1945-09-10",
+     "place": "Chuguevka region, Primorye",
+     "ll": [
+      133.866,
+      44.163
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [],
+     "note": "Vasilevsky's 23 August plan said the corps was being sent here. The source gives no date of arrival. [[bk:glantz-august-storm:316]]",
+     "src": [
+      "bk:glantz-august-storm:316"
+     ]
+    }
+   ]
+  }
+ ]
+}

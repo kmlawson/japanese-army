@@ -178,6 +178,42 @@
      ],
      "k": "point",
      "side": "l"
+    },
+    {
+     "n": "Tamsag Bulag (just off the map edge, 117.30E)",
+     "at": [
+      117.43,
+      47.27
+     ],
+     "k": "town",
+     "side": "b"
+    },
+    {
+     "n": "Hamardaba range (Zhukov's HQ)",
+     "at": [
+      118.15,
+      47.38
+     ],
+     "k": "hill",
+     "side": "l"
+    },
+    {
+     "n": "Remizov Hill (Heights 733)",
+     "at": [
+      118.56,
+      47.52
+     ],
+     "k": "hill",
+     "side": "t"
+    },
+    {
+     "n": "Noro Heights",
+     "at": [
+      118.62,
+      47.4
+     ],
+     "k": "hill",
+     "side": "b"
     }
    ],
    "moves": [
@@ -432,6 +468,266 @@
       ]
      ],
      "label": "16th Infantry night attack, 7 Sept"
+    },
+    {
+     "p": [
+      1
+     ],
+     "side": "us",
+     "kind": "move",
+     "pts": [
+      [
+       118.2,
+       47.55
+      ],
+      [
+       118.38,
+       47.58
+      ],
+      [
+       118.5,
+       47.6
+      ]
+     ],
+     "label": "Mongolian 6th Cavalry returns, 12-15 May"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "us",
+     "kind": "move",
+     "pts": [
+      [
+       117.43,
+       47.27
+      ],
+      [
+       117.9,
+       47.45
+      ],
+      [
+       118.4,
+       47.55
+      ],
+      [
+       118.48,
+       47.57
+      ]
+     ],
+     "label": "Bykov detachment and 149th Regiment from Tamsag, 24-28 May"
+    },
+    {
+     "p": [
+      2
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       118.4,
+       47.52
+      ],
+      [
+       118.5,
+       47.57
+      ]
+     ],
+     "label": "Remizov's 149th Regiment counterattacks, 29 May"
+    },
+    {
+     "p": [
+      3
+     ],
+     "side": "us",
+     "kind": "move",
+     "pts": [
+      [
+       117.43,
+       47.27
+      ],
+      [
+       117.9,
+       47.4
+      ],
+      [
+       118.2,
+       47.5
+      ]
+     ],
+     "label": "Reinforcements from Tamsag Bulag, June"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       118.2,
+       47.4
+      ],
+      [
+       118.32,
+       47.55
+      ],
+      [
+       118.4,
+       47.65
+      ]
+     ],
+     "label": "7th Armored Brigade from the south, 3 July"
+    },
+    {
+     "p": [
+      4
+     ],
+     "side": "us",
+     "kind": "line",
+     "pts": [
+      [
+       118.45,
+       47.62
+      ],
+      [
+       118.5,
+       47.55
+      ],
+      [
+       118.5,
+       47.48
+      ]
+     ],
+     "label": "Soviet bridgehead (9th Armored, 149th Regiment), 2-5 July"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "us",
+     "kind": "line",
+     "pts": [
+      [
+       118.5,
+       47.72
+      ],
+      [
+       118.52,
+       47.6
+      ],
+      [
+       118.5,
+       47.5
+      ]
+     ],
+     "label": "Soviet east-bank line, 23-25 July"
+    },
+    {
+     "p": [
+      5
+     ],
+     "side": "us",
+     "kind": "line",
+     "pts": [
+      [
+       118.45,
+       47.4
+      ],
+      [
+       118.62,
+       47.4
+      ]
+     ],
+     "label": "82nd Division at Kui and Bosa, July"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       118.4,
+       47.5
+      ],
+      [
+       118.55,
+       47.52
+      ],
+      [
+       118.6,
+       47.5
+      ]
+     ],
+     "label": "Central Force pins the front, 20 Aug"
+    },
+    {
+     "p": [
+      6
+     ],
+     "side": "us",
+     "kind": "move",
+     "pts": [
+      [
+       118.1,
+       47.35
+      ],
+      [
+       118.3,
+       47.45
+      ],
+      [
+       118.5,
+       47.5
+      ]
+     ],
+     "label": "Reserves (9th Armored, 212th Airborne) from Hamardaba, 20-22 Aug"
+    },
+    {
+     "p": [
+      7
+     ],
+     "side": "us",
+     "kind": "attack",
+     "pts": [
+      [
+       118.75,
+       47.8
+      ],
+      [
+       118.78,
+       47.62
+      ],
+      [
+       118.75,
+       47.45
+      ]
+     ],
+     "label": "Pincers meet, 24 Aug"
+    },
+    {
+     "p": [
+      8
+     ],
+     "side": "us",
+     "kind": "line",
+     "pts": [
+      [
+       118.9,
+       47.75
+      ],
+      [
+       118.95,
+       47.55
+      ],
+      [
+       118.95,
+       47.38
+      ]
+     ],
+     "label": "Soviet-Mongolian line along the claimed border, early Sept"
     }
    ]
   }
@@ -716,31 +1012,105 @@
   },
   {
    "unit": null,
-   "name": "Soviet 57th Special Corps and the First Army Group",
-   "role": "Zhukov's force: rifle divisions, tank and armored car brigades, aircraft",
-   "strength": "About 50,000 men on 20 August (English article); Hayashi: three infantry divisions, five mechanized brigades with 430 tanks and 430 armored cars",
-   "commander": "Georgy Zhukov",
-   "fate": "Won. Soviet dead put at 7,974 and then 9,703",
+   "side": "us",
+   "name": "First Army Group (57th Special Corps until 19 July)",
+   "role": "Zhukov's command. Fed from Tamsag Bulag, 650 to 750 km from the Soviet railhead. Planned the 20 August offensive in three groups (Southern under Potapov, Northern under Shevnikov, Central under Petrov) with mobile reserves",
+   "strength": "Soviet claim on 20 August: 35 infantry battalions to the Japanese 25, 498 tanks, 346 armored cars, 216 to 266 guns of 76 mm or more. About 55,000 tons of supplies hauled by truck. About 50,000 men on 20 August (English article); Hayashi: three infantry divisions and five mechanized brigades with 430 tanks and 430 armored cars",
+   "commander": "N. V. Feklenko, then Georgy Zhukov (from June); Front Group over it under G. M. Shtern from 5 July",
+   "fate": "Won. Encircled and destroyed the Japanese 23rd Division and held the ground at the ceasefire. Soviet dead put at 7,974, later 9,703",
    "src": [
+    "bk:coox-nomonhan:251",
+    "bk:coox-nomonhan:489",
+    "bk:coox-nomonhan:579",
+    "bk:coox-nomonhan:580",
+    "bk:coox-nomonhan:589",
+    "bk:senshi-027:429",
     "en:Battles of Khalkhin Gol",
     "ja:ノモンハン事件",
     "bk:hayashi-kogun:14"
-   ],
-   "side": "us"
+   ]
   },
   {
    "unit": null,
-   "name": "Mongolian army",
-   "role": "Two cavalry divisions and others under Choibalsan's command; Hayashi counts two cavalry divisions",
-   "strength": "8,575 men (Japanese article)",
-   "commander": "Choibalsan and Lhagvasuren",
-   "fate": "280 killed and 710 wounded",
+   "side": "us",
+   "name": "Rifle divisions: 36th Motorized, 57th and 82nd",
+   "role": "36th Motorized (24th and 149th Regiments) held the east-bank bridgehead from July and formed the left Central Force. 82nd (601st to 603rd Regiments) held the right Central Force and sent one regiment north. 57th (80th, 127th, 293rd Regiments) was the infantry of the Southern Force",
+   "strength": "Not given for the divisions. The 149th Regiment counted 400 to 500 infantry on 3 July and 1,200 to 1,300 on 6 July (Japanese estimates)",
+   "commander": "Maj. I. M. Remizov (149th Regiment, killed 8 July); Lt. Col. I. I. Fedyuninsky (24th Regiment)",
+   "fate": "Held the Halha line, then pinned and encircled the Japanese north and south of the Holsten",
    "src": [
+    "bk:coox-nomonhan:248",
+    "bk:coox-nomonhan:426",
+    "bk:coox-nomonhan:451",
+    "bk:coox-nomonhan:522",
+    "bk:coox-nomonhan:588",
+    "bk:coox-nomonhan:589"
+   ]
+  },
+  {
+   "unit": null,
+   "side": "us",
+   "name": "Tank and armored brigades: 11th, 6th, 7th, 8th and 9th",
+   "role": "11th Tank Brigade and 7th Armored Brigade broke the Japanese crossing at Bain Tsagan on 3 July. In August the 6th, 8th and 11th (less) made the Southern Force's armor, the 7th and 11th (two battalions) the Northern Force, and the 9th was in reserve",
+   "strength": "The 11th had up to 150 tanks and the 7th 154 vehicles on 3 July. Senshi 27 quotes Shishkin's 186 tanks and 266 armored cars on 3 July. Over 300 armored vehicles in the two brigades on Zhukov's count",
+   "commander": "M. P. Yakovlev (11th, died 11-12 July); A. L. Lesovoi (7th)",
+   "fate": "Closed the ring around Barshagar by 24-31 August",
+   "src": [
+    "bk:coox-nomonhan:305",
+    "bk:coox-nomonhan:306",
+    "bk:coox-nomonhan:583",
+    "bk:coox-nomonhan:587",
+    "bk:coox-nomonhan:589",
+    "bk:senshi-027:517"
+   ]
+  },
+  {
+   "unit": null,
+   "side": "us",
+   "name": "5th Rifle-Machine Gun Brigade and 212th Airborne Brigade",
+   "role": "The machine gun brigade filled the bridgehead after 12 July and fought in the Central Force. The airborne brigade was a reserve used as infantry",
+   "strength": "Not given",
+   "commander": "Not given",
+   "fate": "Held the center, then moved on the Japanese pocket",
+   "src": [
+    "bk:coox-nomonhan:522",
+    "bk:coox-nomonhan:579",
+    "bk:coox-nomonhan:589"
+   ]
+  },
+  {
+   "unit": null,
+   "side": "us",
+   "name": "Mongolian People's Army: 6th and 8th Cavalry Divisions",
+   "role": "6th covered the north (15th and 17th Regiments at the confluence on 28 May; outer north wing on 20 August). 8th screened the south and the Southern Force's right flank",
+   "strength": "Coox: 250 cavalry in May. 8,575 men for the whole Mongolian force (Japanese article)",
+   "commander": "Choibalsan and Lhagvasuren",
+   "fate": "Broke up on 28 May and 3 July but fought to the end; two regiments of the 8th were attacked by the 71st on 12-13 August. Losses 280 killed and 710 wounded (Japanese article)",
+   "src": [
+    "bk:coox-nomonhan:198",
+    "bk:coox-nomonhan:247",
+    "bk:coox-nomonhan:292",
+    "bk:coox-nomonhan:576",
+    "bk:coox-nomonhan:587",
+    "bk:coox-nomonhan:589",
     "ja:ノモンハン事件",
-    "en:Battles of Khalkhin Gol",
     "bk:hayashi-kogun:14"
-   ],
-   "side": "us"
+   ]
+  },
+  {
+   "unit": null,
+   "side": "us",
+   "name": "Soviet air force and artillery",
+   "role": "Smushkevich's pilots and heavy guns on the west bank. Fighter, bomber and heavy bomber regiments, plus 16 antiaircraft batteries around Zhukov's headquarters",
+   "strength": "Soviet claim: 376 fighters, 181 light and 23 heavy bombers on 20 August. Artillery barrage planned for 2 hours 45 minutes. Japanese count in July: 76 guns on the west-bank plateau",
+   "commander": "Y. I. Smushkevich (air)",
+   "fate": "Won the air battle in the last stage",
+   "src": [
+    "bk:coox-nomonhan:253",
+    "bk:coox-nomonhan:590",
+    "bk:coox-nomonhan:660",
+    "bk:senshi-027:561"
+   ]
   }
  ],
  "sections": [
@@ -861,7 +1231,16 @@
   "Hill numbers: the Japanese article calls the hill taken by the 16th Infantry on 7 September 997 in one passage and 977 in another. This page uses 997.",
   "Japanese losses: Hayashi says 11,124 of the 15,140 men of the Komatsubara Force were killed or wounded, and that casualties were no less than 73 percent of the force engaged from 1 July to 16 September, most of them in the Soviet August offensive. The Japanese article gives 7,696 to 8,109 killed and 8,647 wounded, and up to 78 percent in some units. Hayashi compares his 73 percent with 17, 17 and 28 percent at Liaoyang, the Sha-ho and Mukden in 1904 and 1905.",
   "Start of the fighting: the Japanese article has a Mongolian cavalry unit of 70 to 90 men entering the area on 11 May. Hayashi has some 700 Outer Mongolian horsemen crossing the Halha River on 12 May.",
-  "Soviet strength before the August offensive: Hayashi says three infantry divisions and five mechanized brigades with 430 tanks and the same number of armored cars. The Japanese article gives 438 tanks and 385 armored cars for 20 August."
+  "Soviet strength before the August offensive: Hayashi says three infantry divisions and five mechanized brigades with 430 tanks and the same number of armored cars. The Japanese article gives 438 tanks and 385 armored cars for 20 August.",
+  "Soviet strength before 20 August: Coox (p.579) quotes the Soviet claim of 35 infantry battalions to the Japanese 25, 498 tanks and 346 armored cars. Senshi 27 (fold-out map 5) says Imperial HQ estimated on 13 August 30 rifle battalions, five mechanized brigades, about 130 field guns and 50 heavy guns and two Mongolian cavalry divisions, which it calls close to the true figure and says the Kwantung Army never saw.",
+  "Soviet guns: Coox's notes give 216 guns of 76 mm or larger on Shishkin's count and 266 on Kuzmin's, with nearly 300 antitank and battalion guns besides. Senshi 27 (p.561 and plate 4) counts only 74 to 76 guns on the west-bank plateau in July, from Japanese reconnaissance.",
+  "Soviet armor on 3 July: Senshi 27 (p.517) quotes Shishkin for 186 tanks and 266 armored cars. Coox (pp.305-306) gives Zhukov's figure of over 300 armored vehicles in the 11th and 7th Brigades and up to 150 tanks in the 11th alone. Senshi 27 calls the 7th and 9th brigades armored car brigades, and Coox calls them armored or mechanized.",
+  "Who held the bridgehead on 28 May: Coox (pp.247-248) has Bykov's rifle companies and the Mongolian 15th and 17th Cavalry, with the 149th Regiment arriving from Tamsag that evening. Senshi 27 (p.465) adds the 11th Tank Brigade's rifle-machine gun battalion and armored cars. Coox's Table 15.2 gives the Soviet-Mongolian force as 928 men, but he also quotes 1,450 elsewhere (p.206).",
+  "When the First Army Group began: Coox uses the name on 3 July (p.305), following Zhukov and Shishkin, but also cites documents showing that Voroshilov redesignated the 57th Corps on 19 July (p.489). Senshi 27 uses the name only for 20 August.",
+  "When the 82nd Division came: Coox's text (p.579) lists it among reinforcements sent in before the August offensive, but his map of 23-25 July (p.505) already shows its 602nd and 603rd Regiments at Kui and Bosa. Senshi 27 (p.576) says the Soviets brought in two or three more rifle regiments during the ten days after the July artillery attack.",
+  "Zhukov's reserves: Coox's text (p.589) puts the 9th Armored Brigade, a 6th Tank battalion and the 212th Airborne in the Hamardaba range southwest of his command post, while his Map 7 (p.588) draws them as northern reserves at Heights 739 and Nami.",
+  "South of the Holsten, 21 to 24 August: Senshi 27 (p.648) says a regiment of the 57th with the 6th Tank and 8th Armored Brigades already held the hills east of the Japanese left by 21-22 August. Coox (p.583) says the 6th Tank Brigade was diverted to the 57th Division's ford and finished crossing only at the end of the first day.",
+  "Soviet losses: the Japanese division headquarters claimed on 28 July about 3,000 Soviet dead and some 500 tanks and armored vehicles destroyed (Senshi 27, p.574). Coox (p.403) says Soviet sources claim only about 30 Japanese tanks lost in early July, and thinks the Japanese tank claims of 32 tanks and 35 armored cars are inflated."
  ],
  "sources": [
   "ja:ノモンハン事件",

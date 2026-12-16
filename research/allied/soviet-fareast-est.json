@@ -1,0 +1,1277 @@
+{
+ "agent": "SU-FE",
+ "units": [
+  {
+   "id": "su-fe-east",
+   "name": "Soviet forces, Maritime sector (estimate)",
+   "sh": "FE E",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Standing marker for the Soviet forces facing the Kwantung Army from the Maritime Province (Ussuri, Vladivostok), 1932 to 8 August 1945; placed at the Voroshilov (Ussuriysk) area. Commander of the Far East forces: Blyukher to 1938 [[bk:senshi-027:44]]. These are estimates, chiefly Japanese: Japanese General Staff and Imperial HQ estimates as printed in Senshi Sosho volumes 27 and 73, Coox's Table 7.1 (Japanese Army General Staff estimates), Drea, and Hayashi, with Soviet-side figures from Glantz only for mid-1945. Rows give what the sources say for this sector at each date; where only Far East totals exist, the totals are quoted and no split is invented. The 1938 Changkufeng fight is covered by battle units; the 9 August 1945 offensive formations (1st Far East Front) take over after 8 August.",
+   "src": [
+    "bk:senshi-027:44",
+    "bk:senshi-027:194-195",
+    "bk:coox-nomonhan:84",
+    "bk:senshi-073:363",
+    "bk:glantz-august-storm:15"
+   ],
+   "rows": [
+    {
+     "from": "1932-01-01",
+     "to": "1932-08-31",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff estimate of September 1931): 6 rifle divisions east of Krasnoyarsk, 2 cavalry brigades, perhaps 150 aircraft, a few tanks, 50,000 to 60,000 men. The November 1931 war plan assumed 8 divisions in Siberia, with 7 more in 40 to 50 days. [[bk:coox-nomonhan:75]][[bk:coox-nomonhan:84]][[bk:senshi-027:97-99]]",
+     "src": [
+      "bk:coox-nomonhan:75",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:97-99"
+     ]
+    },
+    {
+     "from": "1932-09-01",
+     "to": "1933-10-31",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "Maritime Province: at the end of 1932, 5 of the 8 to 9 rifle divisions (Japanese General Staff). Japan's war plan was to destroy the eastern front first. [[bk:senshi-027:188-189]] Far East total (Japanese General Staff, September 1932): 8 rifle divisions, 200 aircraft, 250 tanks. By early 1933 the estimate was 8 to 9 rifle divisions, a full cavalry division plus a brigade, 200 aircraft and 250 armored vehicles. Soviet fortification began in 1932. [[bk:senshi-027:194-195]][[bk:coox-nomonhan:84]][[bk:coox-nomonhan:75]][[bk:senshi-027:188-189]]",
+     "src": [
+      "bk:senshi-027:188-189",
+      "bk:senshi-027:194-195",
+      "bk:coox-nomonhan:84",
+      "bk:coox-nomonhan:75"
+     ]
+    },
+    {
+     "from": "1933-11-01",
+     "to": "1934-05-31",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "Autumn 1933: 5 of the 8 or 9 rifle divisions were in the Maritime Province. [[bk:coox-nomonhan:75]] Far East total (Japanese General Staff, autumn and December 1933): 8 rifle divisions, 2 cavalry divisions, 300 to 350 tanks, 350 aircraft. [[bk:coox-nomonhan:75]][[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]]",
+     "src": [
+      "bk:coox-nomonhan:75",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195"
+     ]
+    },
+    {
+     "from": "1934-06-01",
+     "to": "1935-11-30",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "By summer 1934 the General Staff believed 7 rifle divisions, 1 cavalry brigade and 1 mechanized brigade were in the Maritime Province, with half of the Far East's 500 aircraft. About 170 TB-5 heavy bombers were in the southern Maritime Province, and Vladivostok had 14 submarines. [[bk:senshi-027:236-237]][[bk:coox-nomonhan:77]] Far East total (Japanese General Staff, June 1934): 11 rifle divisions, 500 aircraft, 650 tanks, about 230,000 men. [[bk:coox-nomonhan:84]][[bk:coox-nomonhan:77]][[bk:senshi-027:194-195]]",
+     "src": [
+      "bk:senshi-027:236-237",
+      "bk:coox-nomonhan:77",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195"
+     ]
+    },
+    {
+     "from": "1935-12-01",
+     "to": "1936-11-30",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "Early 1936: East front 8 rifle divisions and 2 cavalry divisions. [[bk:senshi-027:254-255]] Far East total (Japanese General Staff, end 1935): 14 rifle divisions (10 regular), 3 cavalry divisions, about 950 aircraft, 850 tanks, about 240,000 men. Drea notes this was three times the Kwantung Army's infantry divisions and five times its aircraft. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]][[bk:senshi-027:254-255]][[bk:drea-imperial:182]]",
+     "src": [
+      "bk:senshi-027:254-255",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195",
+      "bk:drea-imperial:182"
+     ]
+    },
+    {
+     "from": "1936-12-01",
+     "to": "1937-11-30",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "1937 estimate: East front rifle divisions given as 10 + 2, 600 tanks, 700 aircraft, with bases in the Dauby (Spassk) valley. [[bk:senshi-027:260-261]] Far East total (Japanese General Staff, end 1936): 16 rifle divisions (four of them mechanized), 3 cavalry divisions, 1,200 aircraft, 1,200 tanks, about 300,000 men, 30 submarines. A 1937 estimate put peacetime strength at 290,000 men and expected 50 rifle divisions in war. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]][[bk:senshi-027:260-261]]",
+     "src": [
+      "bk:senshi-027:260-261",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195"
+     ]
+    },
+    {
+     "from": "1937-12-01",
+     "to": "1938-11-30",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "The Changkufeng fight of July-August 1938 involved the 39th Rifle Corps (32nd, 39th and 40th Rifle Divisions) and the 2nd Mechanized Brigade, with 150 to 200 tanks, in Japanese intelligence. [[bk:coox-nomonhan:135]][[bk:senshi-027:396-397]] Far East total (Japanese General Staff, end 1937): 20 rifle divisions, 3 cavalry divisions, 1,560 aircraft (including naval), 1,500 tanks, about 370,000 men. Coox notes the US military attache in Moscow thought the division and manpower figures excessive. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]]",
+     "src": [
+      "bk:coox-nomonhan:135",
+      "bk:senshi-027:396-397",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195"
+     ]
+    },
+    {
+     "from": "1938-12-01",
+     "to": "1939-11-30",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "Before Nomonhan the General Staff counted, in the Maritime Province, the Special Red Banner 1st Army with 5 rifle corps, 10 rifle divisions (2 doubtful), 2 cavalry divisions and 1 mechanized and 1 armored-car brigade. Coox's map of May 1939 shows the Ussuri area with 11 rifle divisions, 2 cavalry divisions, 3 tank brigades and 6 to 8 air brigades. Fortified areas covered Vladivostok, Posyet-Slavyanka and the Voroshilov area. [[bk:senshi-027:190-191]][[bk:coox-nomonhan:184-185]][[bk:senshi-027:211]] Far East total (Japanese General Staff, end 1938): 24 rifle divisions, 2 to 3 cavalry divisions, 2,000 aircraft, 1,900 tanks, about 450,000 men. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]][[bk:drea-imperial:201]]",
+     "src": [
+      "bk:senshi-027:190-191",
+      "bk:coox-nomonhan:184-185",
+      "bk:senshi-027:211",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195",
+      "bk:drea-imperial:201"
+     ]
+    },
+    {
+     "from": "1939-12-01",
+     "to": "1940-11-30",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff, end 1939): 30 rifle divisions, 2 to 3 cavalry divisions, 2,500 aircraft, 2,200 tanks, about 570,000 men. From about 1940 Japanese appraisals held that most units stood at 70 to 85 percent of war establishment, and air, armor and fortress troops at nearly 100 percent. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]][[bk:senshi-027:73]]",
+     "src": [
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195",
+      "bk:senshi-027:73"
+     ]
+    },
+    {
+     "from": "1940-12-01",
+     "to": "1941-06-21",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "January 1941, Japanese General Staff: the 1st Red Banner Army (2 rifle corps, 11 rifle divisions, 2 cavalry divisions, 5 tank brigades, about 930 tanks, 350 armored cars). [[bk:senshi-073:41]] Far East total (Japanese General Staff): end 1940, 30 rifle divisions, 2,800 aircraft, 2,700 tanks; the January 1941 estimate gave 617,000 Red Army and Navy air men, 15,000 in 5 rifle brigades and 63,000 NKVD troops, with only 28 rifle divisions certain and 2 probable. The Soviets began moving Far East troops west in secret from February-March 1941. [[bk:senshi-027:194-195]][[bk:senshi-073:41]][[bk:senshi-073:19]][[bk:senshi-073:61]]",
+     "src": [
+      "bk:senshi-073:41",
+      "bk:senshi-027:194-195",
+      "bk:senshi-073:19",
+      "bk:senshi-073:61"
+     ]
+    },
+    {
+     "from": "1941-06-22",
+     "to": "1941-09-30",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "The transfers west that spring and summer came from Transbaikal first and then the Maritime Province. [[bk:senshi-073:61]] Far East total after the German attack of 22 June 1941 (Japanese estimates): before the attack about 30 rifle divisions, 2,700 tanks and 2,800 aircraft. Transfers west reported by 28 June were about 3 rifle divisions, a mechanized corps and a dozen air companies; by 12 July about 5 rifle divisions (17 percent), a mechanized corps and 3 tank brigades. Kwantung Army reported on 14 July about 20 air companies and 150 tanks sent, with the gaps filled. The General Staff counted about 2,600 aircraft in the Far East plus about 400 in Transbaikal, with no large drop by end of August. Drea says the 1941 plan was dropped by 5 August because 20 Soviet divisions stayed. [[bk:senshi-073:19]][[bk:senshi-073:62]][[bk:senshi-073:58]][[bk:drea-service:31-32]]",
+     "src": [
+      "bk:senshi-073:61",
+      "bk:senshi-073:19",
+      "bk:senshi-073:62",
+      "bk:senshi-073:58",
+      "bk:drea-service:31-32"
+     ]
+    },
+    {
+     "from": "1941-10-01",
+     "to": "1941-11-30",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "Tanaka's memo of 24 October 1941 counted 548 aircraft on the east front. [[bk:senshi-073:69]] Far East total after the autumn 1941 transfers (Japanese estimates): the General Staff 5th section judged 9 to 11 rifle divisions, at least 1,000 tanks and over 1,200 aircraft had gone west; Imperial HQ put the Far East at about 20 rifle divisions, 1,200 to 1,400 tanks and 1,500 aircraft. A postwar Japanese estimate was about 10 rifle divisions, 1,700 tanks and 1,800 aircraft taken for the Moscow counter-offensive. [[bk:senshi-073:69]][[bk:senshi-073:78]]",
+     "src": [
+      "bk:senshi-073:69",
+      "bk:senshi-073:78"
+     ]
+    },
+    {
+     "from": "1941-12-01",
+     "to": "1942-04-30",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "Japanese estimate, December 1941: south of Khabarovsk 10 rifle divisions, 3 brigades, 1 cavalry division and 1 tank division. In January 1942, 75 percent of Far East air strength was on the east front, including 300 of 450 fighters. [[bk:senshi-073:86]][[bk:senshi-073:88]] Far East total (Japanese estimate, December 1941 to January 1942): 19 rifle divisions. Imperial HQ's pre-Pacific-war figure was about 800,000 men, 23 divisions, 1,000 aircraft and 1,000 tanks. [[bk:senshi-073:86]][[bk:hayashi-kogun:169]]",
+     "src": [
+      "bk:senshi-073:86",
+      "bk:senshi-073:88",
+      "bk:hayashi-kogun:169"
+     ]
+    },
+    {
+     "from": "1942-05-01",
+     "to": "1943-01-31",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "Japanese dispositions, 1 May 1942: the 25th Army (Voroshilov) and 1st Army, with the 59th, 22nd, 105th and 126th divisions and the 8th Cavalry Division near Khanka and Grodekovo, and the 39th Rifle Corps (40th and 92nd Divisions) at the Tumen mouth facing Hunchun. [[bk:senshi-073:130]][[bk:senshi-073:146]][[bk:senshi-073:153]] Far East total (Kwantung Army and Imperial HQ, May 1942): about 21 rifle divisions, 5 rifle brigades, 1 tank division, 7 tank brigades, 3 mechanized brigades, 3 cavalry divisions, about 800,000 men, about 1,000 tanks and 1,000 aircraft (1,080 front-line aircraft in January 1942). Another page of the same book puts the rifle divisions at about 19. The fold-out map says rifle divisions had fallen to about one third and tanks and aircraft to about one half of the pre-German-war level. Hayashi says at least six divisions went west between July and the end of 1942. [[bk:senshi-073:128]][[bk:senshi-073:111]][[bk:senshi-073:146]][[bk:hayashi-kogun:169]]",
+     "src": [
+      "bk:senshi-073:130",
+      "bk:senshi-073:146",
+      "bk:senshi-073:153",
+      "bk:senshi-073:128",
+      "bk:senshi-073:111",
+      "bk:hayashi-kogun:169"
+     ]
+    },
+    {
+     "from": "1943-02-01",
+     "to": "1944-09-17",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "The February 1943 war-game map shows the Soviet east with 14 rifle divisions in all; no sector split. [[bk:senshi-073:172]] Far East total (Japanese estimates): in the February 1943 war game 14 rifle divisions, 3 rifle brigades, 1 tank division and brigade, 1 cavalry division, 7 flying divisions and 2 airborne brigades; Imperial HQ put the early-1943 strength at about 750,000 men. In July 1943 Kwantung Army expected about 10 more rifle divisions, 1,000 to 1,500 aircraft and 300 to 500 tanks before a war, which would bring about 30 divisions, 2,500 aircraft and 1,300 tanks. At Tehran in November 1943 Stalin said the Far East army would be tripled before the USSR attacked. We found no separate figure for early 1944. [[bk:senshi-073:172]][[bk:senshi-073:224-225]][[bk:senshi-073:236-237]][[bk:senshi-073:216-217]]",
+     "src": [
+      "bk:senshi-073:172",
+      "bk:senshi-073:224-225",
+      "bk:senshi-073:236-237",
+      "bk:senshi-073:216-217"
+     ]
+    },
+    {
+     "from": "1944-09-18",
+     "to": "1945-01-31",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "Japanese listing, December 1944: the 25th Army (south Primorye) and the 1st Army (Primorye). [[bk:senshi-073:363]] Far East total (Japanese estimates): in September 1944 about 19 rifle divisions, 15 to 20 brigades, 1 cavalry division, tank and mechanized brigades, about 550,000 men, about 1,000 tanks and 1,500 aircraft. In December 1944 about 19 rifle divisions and 13 brigades, 1 cavalry division, 13 tank and armored brigades, 15 fortified-region garrisons and 19 air divisions (digits doubtful). The General Staff table of April 1945 gave end-1944 as about 700,000 men, 1,300 tanks and 1,500 aircraft. [[bk:senshi-073:345]][[bk:senshi-073:363]][[bk:senshi-073:384]]",
+     "src": [
+      "bk:senshi-073:363",
+      "bk:senshi-073:345",
+      "bk:senshi-073:384"
+     ]
+    },
+    {
+     "from": "1945-02-01",
+     "to": "1945-04-30",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff): the Soviets began moving troops east from the end of February 1945, and on 5 April gave notice on the neutrality pact. The April 1945 table put the end-April strength at about 850,000 men, about 2,000 tanks and about 3,500 aircraft (digits only partly legible). [[bk:hayashi-kogun:148]][[bk:hayashi-kogun:169]][[bk:senshi-073:384]]",
+     "src": [
+      "bk:hayashi-kogun:148",
+      "bk:hayashi-kogun:169",
+      "bk:senshi-073:384"
+     ]
+    },
+    {
+     "from": "1945-05-01",
+     "to": "1945-06-30",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese estimates, end of May and June 1945): end May about 1.05 to 1.5 million men and 2,000 to 2,700 tanks (digits doubtful). End June, Imperial HQ said about 1.3 million men, 5,400 aircraft and 3,000 tanks, while another passage of the same book says about 1.6 million men, 5,600 aircraft and 3,000 tanks. Imperial HQ counted about 555,000 men, 3,700 aircraft and 2,000 tanks brought from Europe between February and June. After Germany's surrender IGHQ expected the Far East army to reach about 40 divisions by July-August. [[bk:senshi-073:384]][[bk:senshi-073:326-327]][[bk:senshi-073:384-385]][[bk:hayashi-kogun:170]]",
+     "src": [
+      "bk:senshi-073:384",
+      "bk:senshi-073:326-327",
+      "bk:senshi-073:384-385",
+      "bk:hayashi-kogun:170"
+     ]
+    },
+    {
+     "from": "1945-07-01",
+     "to": "1945-08-08",
+     "place": "Voroshilov (Ussuriysk), Maritime Province",
+     "ll": [
+      131.96,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "Imperial HQ's attack-estimate map had 4 divisions plus 15 divisions coming from the Ussuri area, and 7 (uncertain) by sea. Soviet side, per Glantz: Stavka's 28 June directive gave Meretskov's main attack to the 1st Red Banner Army (6 rifle divisions) and the 5th Army (12 rifle divisions), with a mechanized corps and a cavalry division. The 5th Army came by rail from East Prussia by July and moved to assembly areas from 22 July. The 1st Red Banner Army was to attack with four divisions forward. [[bk:senshi-073:386]][[bk:glantz-august-storm:9]][[bk:glantz-august-storm:15]][[bk:glantz-august-storm:45]] Far East total (Japanese estimates, July and early August 1945): the 1 July world-situation estimate expected an attack by 40 to 50 rifle divisions, 6,000 to 7,000 aircraft and about 4,000 tanks, most likely in August or September. Imperial HQ's attack-estimate map totaled about 58 rifle divisions. Immediately before the war the count was given as 45 rifle divisions, 2 cavalry divisions, 4,500 tanks and 6,500 aircraft (low-confidence reading). The Soviet order of battle actually used from 9 August was 70 rifle divisions and 4 rifle brigades in 3 fronts, about 1.58 million men, about 5,556 tanks and self-propelled guns and 3,446 aircraft, per the book's table; Glantz says over a million men in ten armies. [[bk:senshi-073:326-327]][[bk:senshi-073:386]][[bk:senshi-073:384-385]][[bk:senshi-073:388-389]][[bk:glantz-august-storm:1]]",
+     "src": [
+      "bk:senshi-073:386",
+      "bk:glantz-august-storm:9",
+      "bk:glantz-august-storm:15",
+      "bk:glantz-august-storm:45",
+      "bk:senshi-073:326-327",
+      "bk:senshi-073:384-385",
+      "bk:senshi-073:388-389",
+      "bk:glantz-august-storm:1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-fe-north",
+   "name": "Soviet forces, Amur sector (estimate)",
+   "sh": "FE N",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Standing marker for the Soviet forces facing the Kwantung Army along the Amur and Ussuri north of Lake Khanka, from the Khabarovsk and Blagoveshchensk areas, 1932 to 8 August 1945; placed at Khabarovsk. These are estimates, chiefly Japanese: Japanese General Staff and Imperial HQ estimates as printed in Senshi Sosho volumes 27 and 73, Coox's Table 7.1 (Japanese Army General Staff estimates), Drea, and Hayashi, with Soviet-side figures from Glantz only for mid-1945. Rows give what the sources say for this sector at each date; where only Far East totals exist, the totals are quoted and no split is invented. The 2nd Far East Front formations take over after 8 August.",
+   "src": [
+    "bk:senshi-027:188-189",
+    "bk:senshi-073:41",
+    "bk:senshi-073:363",
+    "bk:coox-nomonhan:84",
+    "bk:glantz-august-storm:211-213"
+   ],
+   "rows": [
+    {
+     "from": "1932-01-01",
+     "to": "1932-08-31",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff estimate of September 1931): 6 rifle divisions east of Krasnoyarsk, 2 cavalry brigades, perhaps 150 aircraft, a few tanks, 50,000 to 60,000 men. The November 1931 war plan assumed 8 divisions in Siberia, with 7 more in 40 to 50 days. [[bk:coox-nomonhan:75]][[bk:coox-nomonhan:84]][[bk:senshi-027:97-99]]",
+     "src": [
+      "bk:coox-nomonhan:75",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:97-99"
+     ]
+    },
+    {
+     "from": "1932-09-01",
+     "to": "1933-10-31",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Amur: 2 rifle divisions at the end of 1932. [[bk:senshi-027:188-189]] Far East total (Japanese General Staff, September 1932): 8 rifle divisions, 200 aircraft, 250 tanks. By early 1933 the estimate was 8 to 9 rifle divisions, a full cavalry division plus a brigade, 200 aircraft and 250 armored vehicles. Soviet fortification began in 1932. [[bk:senshi-027:194-195]][[bk:coox-nomonhan:84]][[bk:coox-nomonhan:75]][[bk:senshi-027:188-189]]",
+     "src": [
+      "bk:senshi-027:188-189",
+      "bk:senshi-027:194-195",
+      "bk:coox-nomonhan:84",
+      "bk:coox-nomonhan:75"
+     ]
+    },
+    {
+     "from": "1933-11-01",
+     "to": "1934-05-31",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff, autumn and December 1933): 8 rifle divisions, 2 cavalry divisions, 300 to 350 tanks, 350 aircraft. [[bk:coox-nomonhan:75]][[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]]",
+     "src": [
+      "bk:coox-nomonhan:75",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195"
+     ]
+    },
+    {
+     "from": "1934-06-01",
+     "to": "1935-11-30",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff, June 1934): 11 rifle divisions, 500 aircraft, 650 tanks, about 230,000 men. [[bk:coox-nomonhan:84]][[bk:coox-nomonhan:77]][[bk:senshi-027:194-195]]",
+     "src": [
+      "bk:coox-nomonhan:84",
+      "bk:coox-nomonhan:77",
+      "bk:senshi-027:194-195"
+     ]
+    },
+    {
+     "from": "1935-12-01",
+     "to": "1936-11-30",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Early 1936: North front 2 to 3 rifle divisions. [[bk:senshi-027:254-255]] Far East total (Japanese General Staff, end 1935): 14 rifle divisions (10 regular), 3 cavalry divisions, about 950 aircraft, 850 tanks, about 240,000 men. Drea notes this was three times the Kwantung Army's infantry divisions and five times its aircraft. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]][[bk:senshi-027:254-255]][[bk:drea-imperial:182]]",
+     "src": [
+      "bk:senshi-027:254-255",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195",
+      "bk:drea-imperial:182"
+     ]
+    },
+    {
+     "from": "1936-12-01",
+     "to": "1937-11-30",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff, end 1936): 16 rifle divisions (four of them mechanized), 3 cavalry divisions, 1,200 aircraft, 1,200 tanks, about 300,000 men, 30 submarines. A 1937 estimate put peacetime strength at 290,000 men and expected 50 rifle divisions in war. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]][[bk:senshi-027:260-261]]",
+     "src": [
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195",
+      "bk:senshi-027:260-261"
+     ]
+    },
+    {
+     "from": "1937-12-01",
+     "to": "1938-11-30",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff, end 1937): 20 rifle divisions, 3 cavalry divisions, 1,560 aircraft (including naval), 1,500 tanks, about 370,000 men. Coox notes the US military attache in Moscow thought the division and manpower figures excessive. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]]",
+     "src": [
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195"
+     ]
+    },
+    {
+     "from": "1938-12-01",
+     "to": "1939-11-30",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Before Nomonhan the General Staff counted the 2nd Army at Khabarovsk with 3 rifle corps, 6 rifle divisions (2 doubtful) and a mechanized brigade. Coox's map of May 1939 shows the Amur area with 8 rifle divisions, 2 tank brigades and 3 to 4 air brigades. Mobilization of the whole Far East was reported in mid-July 1939. [[bk:senshi-027:190-191]][[bk:coox-nomonhan:184-185]][[bk:senshi-027:577]] Far East total (Japanese General Staff, end 1938): 24 rifle divisions, 2 to 3 cavalry divisions, 2,000 aircraft, 1,900 tanks, about 450,000 men. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]][[bk:drea-imperial:201]]",
+     "src": [
+      "bk:senshi-027:190-191",
+      "bk:coox-nomonhan:184-185",
+      "bk:senshi-027:577",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195",
+      "bk:drea-imperial:201"
+     ]
+    },
+    {
+     "from": "1939-12-01",
+     "to": "1940-11-30",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff, end 1939): 30 rifle divisions, 2 to 3 cavalry divisions, 2,500 aircraft, 2,200 tanks, about 570,000 men. From about 1940 Japanese appraisals held that most units stood at 70 to 85 percent of war establishment, and air, armor and fortress troops at nearly 100 percent. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]][[bk:senshi-027:73]]",
+     "src": [
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195",
+      "bk:senshi-027:73"
+     ]
+    },
+    {
+     "from": "1940-12-01",
+     "to": "1941-06-21",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "January 1941, Japanese General Staff: the 15th Army at Birobidzhan (3 divisions, about 325 tanks), the 2nd Red Banner Army at Kuibyshevka (3 divisions, about 270 tanks) and a Special Rifle Corps at Nikolaevsk (2 divisions). [[bk:senshi-073:41]] Far East total (Japanese General Staff): end 1940, 30 rifle divisions, 2,800 aircraft, 2,700 tanks; the January 1941 estimate gave 617,000 Red Army and Navy air men, 15,000 in 5 rifle brigades and 63,000 NKVD troops, with only 28 rifle divisions certain and 2 probable. The Soviets began moving Far East troops west in secret from February-March 1941. [[bk:senshi-027:194-195]][[bk:senshi-073:41]][[bk:senshi-073:19]][[bk:senshi-073:61]]",
+     "src": [
+      "bk:senshi-073:41",
+      "bk:senshi-027:194-195",
+      "bk:senshi-073:19",
+      "bk:senshi-073:61"
+     ]
+    },
+    {
+     "from": "1941-06-22",
+     "to": "1941-09-30",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total after the German attack of 22 June 1941 (Japanese estimates): before the attack about 30 rifle divisions, 2,700 tanks and 2,800 aircraft. Transfers west reported by 28 June were about 3 rifle divisions, a mechanized corps and a dozen air companies; by 12 July about 5 rifle divisions (17 percent), a mechanized corps and 3 tank brigades. Kwantung Army reported on 14 July about 20 air companies and 150 tanks sent, with the gaps filled. The General Staff counted about 2,600 aircraft in the Far East plus about 400 in Transbaikal, with no large drop by end of August. Drea says the 1941 plan was dropped by 5 August because 20 Soviet divisions stayed. [[bk:senshi-073:19]][[bk:senshi-073:62]][[bk:senshi-073:58]][[bk:drea-service:31-32]]",
+     "src": [
+      "bk:senshi-073:19",
+      "bk:senshi-073:62",
+      "bk:senshi-073:58",
+      "bk:drea-service:31-32"
+     ]
+    },
+    {
+     "from": "1941-10-01",
+     "to": "1941-11-30",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "The same memo counted 160 aircraft on the north-east front and 185 on the north front. [[bk:senshi-073:69]] Far East total after the autumn 1941 transfers (Japanese estimates): the General Staff 5th section judged 9 to 11 rifle divisions, at least 1,000 tanks and over 1,200 aircraft had gone west; Imperial HQ put the Far East at about 20 rifle divisions, 1,200 to 1,400 tanks and 1,500 aircraft. A postwar Japanese estimate was about 10 rifle divisions, 1,700 tanks and 1,800 aircraft taken for the Moscow counter-offensive. [[bk:senshi-073:69]][[bk:senshi-073:78]]",
+     "src": [
+      "bk:senshi-073:69",
+      "bk:senshi-073:78"
+     ]
+    },
+    {
+     "from": "1941-12-01",
+     "to": "1942-04-30",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Japanese estimate, December 1941: the other fronts together had 9 rifle divisions, 1 brigade, 2 to 3 tank brigades and 1 cavalry division, plus fortified positions (not split by sector). [[bk:senshi-073:86]] Far East total (Japanese estimate, December 1941 to January 1942): 19 rifle divisions. Imperial HQ's pre-Pacific-war figure was about 800,000 men, 23 divisions, 1,000 aircraft and 1,000 tanks. [[bk:senshi-073:86]][[bk:hayashi-kogun:169]]",
+     "src": [
+      "bk:senshi-073:86",
+      "bk:hayashi-kogun:169"
+     ]
+    },
+    {
+     "from": "1942-05-01",
+     "to": "1943-01-31",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Japanese dispositions, May 1942: the 35th Army opposite Hutou (Iman), the 15th Army at Birobidzhan, the 2nd Army at Blagoveshchensk and a Special Rifle Corps at Nikolaevsk. [[bk:senshi-073:130]] Far East total (Kwantung Army and Imperial HQ, May 1942): about 21 rifle divisions, 5 rifle brigades, 1 tank division, 7 tank brigades, 3 mechanized brigades, 3 cavalry divisions, about 800,000 men, about 1,000 tanks and 1,000 aircraft (1,080 front-line aircraft in January 1942). Another page of the same book puts the rifle divisions at about 19. The fold-out map says rifle divisions had fallen to about one third and tanks and aircraft to about one half of the pre-German-war level. Hayashi says at least six divisions went west between July and the end of 1942. [[bk:senshi-073:128]][[bk:senshi-073:111]][[bk:senshi-073:146]][[bk:hayashi-kogun:169]]",
+     "src": [
+      "bk:senshi-073:130",
+      "bk:senshi-073:128",
+      "bk:senshi-073:111",
+      "bk:senshi-073:146",
+      "bk:hayashi-kogun:169"
+     ]
+    },
+    {
+     "from": "1943-02-01",
+     "to": "1944-09-17",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese estimates): in the February 1943 war game 14 rifle divisions, 3 rifle brigades, 1 tank division and brigade, 1 cavalry division, 7 flying divisions and 2 airborne brigades; Imperial HQ put the early-1943 strength at about 750,000 men. In July 1943 Kwantung Army expected about 10 more rifle divisions, 1,000 to 1,500 aircraft and 300 to 500 tanks before a war, which would bring about 30 divisions, 2,500 aircraft and 1,300 tanks. At Tehran in November 1943 Stalin said the Far East army would be tripled before the USSR attacked. We found no separate figure for early 1944. [[bk:senshi-073:172]][[bk:senshi-073:224-225]][[bk:senshi-073:236-237]][[bk:senshi-073:216-217]]",
+     "src": [
+      "bk:senshi-073:172",
+      "bk:senshi-073:224-225",
+      "bk:senshi-073:236-237",
+      "bk:senshi-073:216-217"
+     ]
+    },
+    {
+     "from": "1944-09-18",
+     "to": "1945-01-31",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Japanese listing, December 1944: the 35th Army (Iman-Khabarovsk-Birobidzhan), 15th Army and 2nd Army (Amur, Blagoveshchensk). [[bk:senshi-073:363]] Far East total (Japanese estimates): in September 1944 about 19 rifle divisions, 15 to 20 brigades, 1 cavalry division, tank and mechanized brigades, about 550,000 men, about 1,000 tanks and 1,500 aircraft. In December 1944 about 19 rifle divisions and 13 brigades, 1 cavalry division, 13 tank and armored brigades, 15 fortified-region garrisons and 19 air divisions (digits doubtful). The General Staff table of April 1945 gave end-1944 as about 700,000 men, 1,300 tanks and 1,500 aircraft. [[bk:senshi-073:345]][[bk:senshi-073:363]][[bk:senshi-073:384]]",
+     "src": [
+      "bk:senshi-073:363",
+      "bk:senshi-073:345",
+      "bk:senshi-073:384"
+     ]
+    },
+    {
+     "from": "1945-02-01",
+     "to": "1945-04-30",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff): the Soviets began moving troops east from the end of February 1945, and on 5 April gave notice on the neutrality pact. The April 1945 table put the end-April strength at about 850,000 men, about 2,000 tanks and about 3,500 aircraft (digits only partly legible). [[bk:hayashi-kogun:148]][[bk:hayashi-kogun:169]][[bk:senshi-073:384]]",
+     "src": [
+      "bk:hayashi-kogun:148",
+      "bk:hayashi-kogun:169",
+      "bk:senshi-073:384"
+     ]
+    },
+    {
+     "from": "1945-05-01",
+     "to": "1945-06-30",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese estimates, end of May and June 1945): end May about 1.05 to 1.5 million men and 2,000 to 2,700 tanks (digits doubtful). End June, Imperial HQ said about 1.3 million men, 5,400 aircraft and 3,000 tanks, while another passage of the same book says about 1.6 million men, 5,600 aircraft and 3,000 tanks. Imperial HQ counted about 555,000 men, 3,700 aircraft and 2,000 tanks brought from Europe between February and June. After Germany's surrender IGHQ expected the Far East army to reach about 40 divisions by July-August. [[bk:senshi-073:384]][[bk:senshi-073:326-327]][[bk:senshi-073:384-385]][[bk:hayashi-kogun:170]]",
+     "src": [
+      "bk:senshi-073:384",
+      "bk:senshi-073:326-327",
+      "bk:senshi-073:384-385",
+      "bk:hayashi-kogun:170"
+     ]
+    },
+    {
+     "from": "1945-07-01",
+     "to": "1945-08-08",
+     "place": "Khabarovsk",
+     "ll": [
+      135.1,
+      48.46
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Imperial HQ's attack-estimate map had three northern thrusts of 4 divisions each (Heihe-Blagoveshchensk, Sunwu, Khabarovsk-Fuyuan). Soviet side, per Glantz: the 15th Army had little armor (3 tank brigades, 4 self-propelled artillery battalions) but a strong artillery group, and 45 percent of the 10th Air Army's aircraft supported it. Engineers built 266 km of corduroy road and repaired 1,417 km. The 2nd Red Banner Army and 5th Independent Rifle Corps were also in this sector. [[bk:senshi-073:386]][[bk:glantz-august-storm:211-213]][[bk:senshi-073:442-443]] Far East total (Japanese estimates, July and early August 1945): the 1 July world-situation estimate expected an attack by 40 to 50 rifle divisions, 6,000 to 7,000 aircraft and about 4,000 tanks, most likely in August or September. Imperial HQ's attack-estimate map totaled about 58 rifle divisions. Immediately before the war the count was given as 45 rifle divisions, 2 cavalry divisions, 4,500 tanks and 6,500 aircraft (low-confidence reading). The Soviet order of battle actually used from 9 August was 70 rifle divisions and 4 rifle brigades in 3 fronts, about 1.58 million men, about 5,556 tanks and self-propelled guns and 3,446 aircraft, per the book's table; Glantz says over a million men in ten armies. [[bk:senshi-073:326-327]][[bk:senshi-073:386]][[bk:senshi-073:384-385]][[bk:senshi-073:388-389]][[bk:glantz-august-storm:1]]",
+     "src": [
+      "bk:senshi-073:386",
+      "bk:glantz-august-storm:211-213",
+      "bk:senshi-073:442-443",
+      "bk:senshi-073:326-327",
+      "bk:senshi-073:384-385",
+      "bk:senshi-073:388-389",
+      "bk:glantz-august-storm:1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-fe-west",
+   "name": "Soviet forces, Transbaikal sector (estimate)",
+   "sh": "FE W",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Standing marker for the Soviet forces facing the Kwantung Army from the Transbaikal district, 1932 to 8 August 1945; placed at Chita. These are estimates, chiefly Japanese: Japanese General Staff and Imperial HQ estimates as printed in Senshi Sosho volumes 27 and 73, Coox's Table 7.1 (Japanese Army General Staff estimates), Drea, and Hayashi, with Soviet-side figures from Glantz only for mid-1945. Rows give what the sources say for this sector at each date; where only Far East totals exist, the totals are quoted and no split is invented. The Transbaikal Front formations take over after 8 August.",
+   "src": [
+    "bk:senshi-027:188-189",
+    "bk:senshi-073:41",
+    "bk:senshi-073:363",
+    "bk:coox-nomonhan:84",
+    "bk:glantz-august-storm:190-191"
+   ],
+   "rows": [
+    {
+     "from": "1932-01-01",
+     "to": "1932-08-31",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff estimate of September 1931): 6 rifle divisions east of Krasnoyarsk, 2 cavalry brigades, perhaps 150 aircraft, a few tanks, 50,000 to 60,000 men. The November 1931 war plan assumed 8 divisions in Siberia, with 7 more in 40 to 50 days. [[bk:coox-nomonhan:75]][[bk:coox-nomonhan:84]][[bk:senshi-027:97-99]]",
+     "src": [
+      "bk:coox-nomonhan:75",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:97-99"
+     ]
+    },
+    {
+     "from": "1932-09-01",
+     "to": "1933-10-31",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Transbaikal: 2 rifle divisions at the end of 1932, plus 1 cavalry division for the Far East. [[bk:senshi-027:188-189]] Far East total (Japanese General Staff, September 1932): 8 rifle divisions, 200 aircraft, 250 tanks. By early 1933 the estimate was 8 to 9 rifle divisions, a full cavalry division plus a brigade, 200 aircraft and 250 armored vehicles. Soviet fortification began in 1932. [[bk:senshi-027:194-195]][[bk:coox-nomonhan:84]][[bk:coox-nomonhan:75]][[bk:senshi-027:188-189]]",
+     "src": [
+      "bk:senshi-027:188-189",
+      "bk:senshi-027:194-195",
+      "bk:coox-nomonhan:84",
+      "bk:coox-nomonhan:75"
+     ]
+    },
+    {
+     "from": "1933-11-01",
+     "to": "1934-05-31",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff, autumn and December 1933): 8 rifle divisions, 2 cavalry divisions, 300 to 350 tanks, 350 aircraft. [[bk:coox-nomonhan:75]][[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]]",
+     "src": [
+      "bk:coox-nomonhan:75",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195"
+     ]
+    },
+    {
+     "from": "1934-06-01",
+     "to": "1935-11-30",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff, June 1934): 11 rifle divisions, 500 aircraft, 650 tanks, about 230,000 men. [[bk:coox-nomonhan:84]][[bk:coox-nomonhan:77]][[bk:senshi-027:194-195]]",
+     "src": [
+      "bk:coox-nomonhan:84",
+      "bk:coox-nomonhan:77",
+      "bk:senshi-027:194-195"
+     ]
+    },
+    {
+     "from": "1935-12-01",
+     "to": "1936-11-30",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Early 1936: West front 3 to 4 rifle divisions plus cavalry. [[bk:senshi-027:254-255]] Far East total (Japanese General Staff, end 1935): 14 rifle divisions (10 regular), 3 cavalry divisions, about 950 aircraft, 850 tanks, about 240,000 men. Drea notes this was three times the Kwantung Army's infantry divisions and five times its aircraft. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]][[bk:senshi-027:254-255]][[bk:drea-imperial:182]]",
+     "src": [
+      "bk:senshi-027:254-255",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195",
+      "bk:drea-imperial:182"
+     ]
+    },
+    {
+     "from": "1936-12-01",
+     "to": "1937-11-30",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff, end 1936): 16 rifle divisions (four of them mechanized), 3 cavalry divisions, 1,200 aircraft, 1,200 tanks, about 300,000 men, 30 submarines. A 1937 estimate put peacetime strength at 290,000 men and expected 50 rifle divisions in war. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]][[bk:senshi-027:260-261]]",
+     "src": [
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195",
+      "bk:senshi-027:260-261"
+     ]
+    },
+    {
+     "from": "1937-12-01",
+     "to": "1938-11-30",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff, end 1937): 20 rifle divisions, 3 cavalry divisions, 1,560 aircraft (including naval), 1,500 tanks, about 370,000 men. Coox notes the US military attache in Moscow thought the division and manpower figures excessive. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]]",
+     "src": [
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195"
+     ]
+    },
+    {
+     "from": "1938-12-01",
+     "to": "1939-11-30",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Before Nomonhan the General Staff counted in the Transbaikal district at Chita 2 doubtful rifle divisions, 2 cavalry divisions, a mechanized corps headquarters with 1 mechanized and 1 tank brigade, and 4 air brigades. Coox's map of May 1939 shows the 93rd and 57th Rifle Divisions at Chita and Nerchinsk, air brigades near Chita, and the 1st Armored (tank corps) at Irkutsk. [[bk:senshi-027:190-191]][[bk:coox-nomonhan:184-185]] Far East total (Japanese General Staff, end 1938): 24 rifle divisions, 2 to 3 cavalry divisions, 2,000 aircraft, 1,900 tanks, about 450,000 men. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]][[bk:drea-imperial:201]]",
+     "src": [
+      "bk:senshi-027:190-191",
+      "bk:coox-nomonhan:184-185",
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195",
+      "bk:drea-imperial:201"
+     ]
+    },
+    {
+     "from": "1939-12-01",
+     "to": "1940-11-30",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff, end 1939): 30 rifle divisions, 2 to 3 cavalry divisions, 2,500 aircraft, 2,200 tanks, about 570,000 men. From about 1940 Japanese appraisals held that most units stood at 70 to 85 percent of war establishment, and air, armor and fortress troops at nearly 100 percent. [[bk:coox-nomonhan:84]][[bk:senshi-027:194-195]][[bk:senshi-027:73]]",
+     "src": [
+      "bk:coox-nomonhan:84",
+      "bk:senshi-027:194-195",
+      "bk:senshi-027:73"
+     ]
+    },
+    {
+     "from": "1940-12-01",
+     "to": "1941-06-21",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "January 1941, Japanese General Staff: the 16th Army at Chita (5 divisions, 2 cavalry divisions, 2 tank brigades) plus district troops (3 divisions). Transbaikal had about 400 aircraft before June 1941. Troop transfers west began here first, in February-March 1941. [[bk:senshi-073:41]][[bk:senshi-073:58]][[bk:senshi-073:61]] Far East total (Japanese General Staff): end 1940, 30 rifle divisions, 2,800 aircraft, 2,700 tanks; the January 1941 estimate gave 617,000 Red Army and Navy air men, 15,000 in 5 rifle brigades and 63,000 NKVD troops, with only 28 rifle divisions certain and 2 probable. The Soviets began moving Far East troops west in secret from February-March 1941. [[bk:senshi-027:194-195]][[bk:senshi-073:41]][[bk:senshi-073:19]][[bk:senshi-073:61]]",
+     "src": [
+      "bk:senshi-073:41",
+      "bk:senshi-073:58",
+      "bk:senshi-073:61",
+      "bk:senshi-027:194-195",
+      "bk:senshi-073:19"
+     ]
+    },
+    {
+     "from": "1941-06-22",
+     "to": "1941-09-30",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Transfers west came from Transbaikal first; Japanese reports listed these among the departures but gave no split by sector. [[bk:senshi-073:61]] Far East total after the German attack of 22 June 1941 (Japanese estimates): before the attack about 30 rifle divisions, 2,700 tanks and 2,800 aircraft. Transfers west reported by 28 June were about 3 rifle divisions, a mechanized corps and a dozen air companies; by 12 July about 5 rifle divisions (17 percent), a mechanized corps and 3 tank brigades. Kwantung Army reported on 14 July about 20 air companies and 150 tanks sent, with the gaps filled. The General Staff counted about 2,600 aircraft in the Far East plus about 400 in Transbaikal, with no large drop by end of August. Drea says the 1941 plan was dropped by 5 August because 20 Soviet divisions stayed. [[bk:senshi-073:19]][[bk:senshi-073:62]][[bk:senshi-073:58]][[bk:drea-service:31-32]]",
+     "src": [
+      "bk:senshi-073:61",
+      "bk:senshi-073:19",
+      "bk:senshi-073:62",
+      "bk:senshi-073:58",
+      "bk:drea-service:31-32"
+     ]
+    },
+    {
+     "from": "1941-10-01",
+     "to": "1941-11-30",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "The same memo counted 167 aircraft on the west front. [[bk:senshi-073:69]] Far East total after the autumn 1941 transfers (Japanese estimates): the General Staff 5th section judged 9 to 11 rifle divisions, at least 1,000 tanks and over 1,200 aircraft had gone west; Imperial HQ put the Far East at about 20 rifle divisions, 1,200 to 1,400 tanks and 1,500 aircraft. A postwar Japanese estimate was about 10 rifle divisions, 1,700 tanks and 1,800 aircraft taken for the Moscow counter-offensive. [[bk:senshi-073:69]][[bk:senshi-073:78]]",
+     "src": [
+      "bk:senshi-073:69",
+      "bk:senshi-073:78"
+     ]
+    },
+    {
+     "from": "1941-12-01",
+     "to": "1942-04-30",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Included in the 9 divisions held on the other fronts (see the Amur row); no separate Transbaikal figure. [[bk:senshi-073:86]] Far East total (Japanese estimate, December 1941 to January 1942): 19 rifle divisions. Imperial HQ's pre-Pacific-war figure was about 800,000 men, 23 divisions, 1,000 aircraft and 1,000 tanks. [[bk:senshi-073:86]][[bk:hayashi-kogun:169]]",
+     "src": [
+      "bk:senshi-073:86",
+      "bk:hayashi-kogun:169"
+     ]
+    },
+    {
+     "from": "1942-05-01",
+     "to": "1943-01-31",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Japanese dispositions, May 1942: the Zabaikal Front with the 36th Army at Borzya. The 94th Rifle Division faced Manzhouli, with about 200 pillboxes and 340 machine-gun emplacements begun in 1939. [[bk:senshi-073:130]][[bk:senshi-073:146]] Far East total (Kwantung Army and Imperial HQ, May 1942): about 21 rifle divisions, 5 rifle brigades, 1 tank division, 7 tank brigades, 3 mechanized brigades, 3 cavalry divisions, about 800,000 men, about 1,000 tanks and 1,000 aircraft (1,080 front-line aircraft in January 1942). Another page of the same book puts the rifle divisions at about 19. The fold-out map says rifle divisions had fallen to about one third and tanks and aircraft to about one half of the pre-German-war level. Hayashi says at least six divisions went west between July and the end of 1942. [[bk:senshi-073:128]][[bk:senshi-073:111]][[bk:senshi-073:146]][[bk:hayashi-kogun:169]]",
+     "src": [
+      "bk:senshi-073:130",
+      "bk:senshi-073:146",
+      "bk:senshi-073:128",
+      "bk:senshi-073:111",
+      "bk:hayashi-kogun:169"
+     ]
+    },
+    {
+     "from": "1943-02-01",
+     "to": "1944-09-17",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese estimates): in the February 1943 war game 14 rifle divisions, 3 rifle brigades, 1 tank division and brigade, 1 cavalry division, 7 flying divisions and 2 airborne brigades; Imperial HQ put the early-1943 strength at about 750,000 men. In July 1943 Kwantung Army expected about 10 more rifle divisions, 1,000 to 1,500 aircraft and 300 to 500 tanks before a war, which would bring about 30 divisions, 2,500 aircraft and 1,300 tanks. At Tehran in November 1943 Stalin said the Far East army would be tripled before the USSR attacked. We found no separate figure for early 1944. [[bk:senshi-073:172]][[bk:senshi-073:224-225]][[bk:senshi-073:236-237]][[bk:senshi-073:216-217]]",
+     "src": [
+      "bk:senshi-073:172",
+      "bk:senshi-073:224-225",
+      "bk:senshi-073:236-237",
+      "bk:senshi-073:216-217"
+     ]
+    },
+    {
+     "from": "1944-09-18",
+     "to": "1945-01-31",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Japanese listing, December 1944: the Transbaikal command at Chita with the 36th Army. [[bk:senshi-073:363]] Far East total (Japanese estimates): in September 1944 about 19 rifle divisions, 15 to 20 brigades, 1 cavalry division, tank and mechanized brigades, about 550,000 men, about 1,000 tanks and 1,500 aircraft. In December 1944 about 19 rifle divisions and 13 brigades, 1 cavalry division, 13 tank and armored brigades, 15 fortified-region garrisons and 19 air divisions (digits doubtful). The General Staff table of April 1945 gave end-1944 as about 700,000 men, 1,300 tanks and 1,500 aircraft. [[bk:senshi-073:345]][[bk:senshi-073:363]][[bk:senshi-073:384]]",
+     "src": [
+      "bk:senshi-073:363",
+      "bk:senshi-073:345",
+      "bk:senshi-073:384"
+     ]
+    },
+    {
+     "from": "1945-02-01",
+     "to": "1945-04-30",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese General Staff): the Soviets began moving troops east from the end of February 1945, and on 5 April gave notice on the neutrality pact. The April 1945 table put the end-April strength at about 850,000 men, about 2,000 tanks and about 3,500 aircraft (digits only partly legible). [[bk:hayashi-kogun:148]][[bk:hayashi-kogun:169]][[bk:senshi-073:384]]",
+     "src": [
+      "bk:hayashi-kogun:148",
+      "bk:hayashi-kogun:169",
+      "bk:senshi-073:384"
+     ]
+    },
+    {
+     "from": "1945-05-01",
+     "to": "1945-06-30",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "No separate figure for this sector at this date in our sources.  Far East total (Japanese estimates, end of May and June 1945): end May about 1.05 to 1.5 million men and 2,000 to 2,700 tanks (digits doubtful). End June, Imperial HQ said about 1.3 million men, 5,400 aircraft and 3,000 tanks, while another passage of the same book says about 1.6 million men, 5,600 aircraft and 3,000 tanks. Imperial HQ counted about 555,000 men, 3,700 aircraft and 2,000 tanks brought from Europe between February and June. After Germany's surrender IGHQ expected the Far East army to reach about 40 divisions by July-August. [[bk:senshi-073:384]][[bk:senshi-073:326-327]][[bk:senshi-073:384-385]][[bk:hayashi-kogun:170]]",
+     "src": [
+      "bk:senshi-073:384",
+      "bk:senshi-073:326-327",
+      "bk:senshi-073:384-385",
+      "bk:hayashi-kogun:170"
+     ]
+    },
+    {
+     "from": "1945-07-01",
+     "to": "1945-08-08",
+     "place": "Chita",
+     "ll": [
+      113.49,
+      52.04
+     ],
+     "q": "approx",
+     "r": 250,
+     "vs": [],
+     "note": "Imperial HQ's attack-estimate map had 23 divisions as the main blow from the west. Soviet side, per Glantz: the Transbaikal Front (Malinovsky) had three combined-arms armies, a tank army and a cavalry-mechanized group. The 36th Army (Luchinsky) planned 5 or more rifle divisions of the 2nd and 86th Rifle Corps plus a tank brigade against Hailar. The 39th, 17th and 6th Guards Tank Armies were the first echelon and the 53rd Army the second. A 44th Army staff officer wrote that no large concentration was detected in the west. [[bk:senshi-073:386]][[bk:glantz-august-storm:1]][[bk:glantz-august-storm:190-191]][[bk:glantz-august-storm:157]] Far East total (Japanese estimates, July and early August 1945): the 1 July world-situation estimate expected an attack by 40 to 50 rifle divisions, 6,000 to 7,000 aircraft and about 4,000 tanks, most likely in August or September. Imperial HQ's attack-estimate map totaled about 58 rifle divisions. Immediately before the war the count was given as 45 rifle divisions, 2 cavalry divisions, 4,500 tanks and 6,500 aircraft (low-confidence reading). The Soviet order of battle actually used from 9 August was 70 rifle divisions and 4 rifle brigades in 3 fronts, about 1.58 million men, about 5,556 tanks and self-propelled guns and 3,446 aircraft, per the book's table; Glantz says over a million men in ten armies. [[bk:senshi-073:326-327]][[bk:senshi-073:386]][[bk:senshi-073:384-385]][[bk:senshi-073:388-389]][[bk:glantz-august-storm:1]]",
+     "src": [
+      "bk:senshi-073:386",
+      "bk:glantz-august-storm:1",
+      "bk:glantz-august-storm:190-191",
+      "bk:glantz-august-storm:157",
+      "bk:senshi-073:326-327",
+      "bk:senshi-073:384-385",
+      "bk:senshi-073:388-389"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-fe-mongolia",
+   "name": "Soviet forces, Outer Mongolia (estimate)",
+   "sh": "MPR",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Standing marker for Soviet troops in the Mongolian People's Republic from September 1937 to 8 August 1945; placed at Ulan Bator (approximate, since the Japanese estimates name the 57th Corps and later the 17th Army without a fixed headquarters). These are estimates, chiefly Japanese: Japanese General Staff and Imperial HQ estimates as printed in Senshi Sosho volumes 27 and 73, Coox's Table 7.1 (Japanese Army General Staff estimates), Drea, and Hayashi, with Soviet-side figures from Glantz only for mid-1945. Rows give what the sources say for this sector at each date; where only Far East totals exist, the totals are quoted and no split is invented. The Nomonhan fighting (11 May to mid-September 1939) is covered by battle units, and we found no Mongolia-only figure from then to the end of 1940, so the marker has no row for that time. Before 9 August the Transbaikal Front formations (39th, 17th, 6th Guards Tank, 53rd Armies) take over.",
+   "src": [
+    "bk:coox-nomonhan:163",
+    "bk:coox-nomonhan:166-167",
+    "bk:senshi-073:41",
+    "bk:senshi-073:363",
+    "bk:glantz-august-storm:157"
+   ],
+   "rows": [
+    {
+     "from": "1937-09-01",
+     "to": "1938-05-31",
+     "place": "Ulan Bator, Mongolia",
+     "ll": [
+      106.88,
+      47.91
+     ],
+     "q": "approx",
+     "r": 300,
+     "vs": [],
+     "note": "Soviet troops entered the Mongolian People's Republic in early September 1937 under the 1936 protocol. Coox gives no strength for this period. We found no Japanese figure for this period. [[bk:coox-nomonhan:163]]",
+     "src": [
+      "bk:coox-nomonhan:163"
+     ]
+    },
+    {
+     "from": "1938-06-01",
+     "to": "1939-03-31",
+     "place": "Ulan Bator, Mongolia",
+     "ll": [
+      106.88,
+      47.91
+     ],
+     "q": "approx",
+     "r": 300,
+     "vs": [],
+     "note": "Japanese press in mid-1938 reported 2 or 3 Soviet infantry divisions and 2 or 3 mechanized brigades in Outer Mongolia. Japanese intelligence recollections say the 57th Special Corps, formed in early 1938 around the 36th Rifle Division, was brought gradually into the Ulan Bator region and motorized in late 1938. [[bk:coox-nomonhan:165-166]][[bk:coox-nomonhan:166]]",
+     "src": [
+      "bk:coox-nomonhan:165-166",
+      "bk:coox-nomonhan:166"
+     ]
+    },
+    {
+     "from": "1939-04-01",
+     "to": "1939-05-10",
+     "place": "Ulan Bator, Mongolia",
+     "ll": [
+      106.88,
+      47.91
+     ],
+     "q": "approx",
+     "r": 300,
+     "vs": [],
+     "note": "Japanese intelligence, spring 1939: a motorized 36th Rifle Division at Sain Shanda, armor and parts of the corps at Ulan Bator, an armored-car brigade, and air units at Madat and Tamsag. In total, apart from the 57th Corps headquarters, one motorized division, one cavalry division, a mechanized brigade, an air brigade and three armored-car brigades, with 200 to 300 aircraft, 200 to 300 tanks and armored cars, and 30,000 to 40,000 Soviet troops. The General Staff saw the Mongolian army as about 11 cavalry divisions, a mechanized brigade and 3 air brigades. [[bk:coox-nomonhan:166-167]][[bk:senshi-027:192-193]]",
+     "src": [
+      "bk:coox-nomonhan:166-167",
+      "bk:senshi-027:192-193"
+     ]
+    },
+    {
+     "from": "1941-01-01",
+     "to": "1941-06-21",
+     "place": "Ulan Bator, Mongolia",
+     "ll": [
+      106.88,
+      47.91
+     ],
+     "q": "approx",
+     "r": 300,
+     "vs": [],
+     "note": "January 1941, Japanese General Staff: the 17th Army in Outer Mongolia with 3 divisions, 525 tanks and 420 armored cars. [[bk:senshi-073:41]] Far East total (Japanese General Staff): end 1940, 30 rifle divisions, 2,800 aircraft, 2,700 tanks; the January 1941 estimate gave 617,000 Red Army and Navy air men, 15,000 in 5 rifle brigades and 63,000 NKVD troops, with only 28 rifle divisions certain and 2 probable. The Soviets began moving Far East troops west in secret from February-March 1941. [[bk:senshi-027:194-195]][[bk:senshi-073:41]][[bk:senshi-073:19]][[bk:senshi-073:61]]",
+     "src": [
+      "bk:senshi-073:41",
+      "bk:senshi-027:194-195",
+      "bk:senshi-073:19",
+      "bk:senshi-073:61"
+     ]
+    },
+    {
+     "from": "1942-05-01",
+     "to": "1943-01-31",
+     "place": "Ulan Bator, Mongolia",
+     "ll": [
+      106.88,
+      47.91
+     ],
+     "q": "approx",
+     "r": 300,
+     "vs": [],
+     "note": "Japanese dispositions, May 1942: the 17th Army at Choibalsan under the Zabaikal Front; no strength given. [[bk:senshi-073:130]] Far East total (Kwantung Army and Imperial HQ, May 1942): about 21 rifle divisions, 5 rifle brigades, 1 tank division, 7 tank brigades, 3 mechanized brigades, 3 cavalry divisions, about 800,000 men, about 1,000 tanks and 1,000 aircraft (1,080 front-line aircraft in January 1942). Another page of the same book puts the rifle divisions at about 19. The fold-out map says rifle divisions had fallen to about one third and tanks and aircraft to about one half of the pre-German-war level. Hayashi says at least six divisions went west between July and the end of 1942. [[bk:senshi-073:128]][[bk:senshi-073:111]][[bk:senshi-073:146]][[bk:hayashi-kogun:169]]",
+     "src": [
+      "bk:senshi-073:130",
+      "bk:senshi-073:128",
+      "bk:senshi-073:111",
+      "bk:senshi-073:146",
+      "bk:hayashi-kogun:169"
+     ]
+    },
+    {
+     "from": "1944-09-18",
+     "to": "1945-01-31",
+     "place": "Ulan Bator, Mongolia",
+     "ll": [
+      106.88,
+      47.91
+     ],
+     "q": "approx",
+     "r": 300,
+     "vs": [],
+     "note": "Japanese listing, December 1944: the 17th Army in Mongolia. [[bk:senshi-073:363]] Far East total (Japanese estimates): in September 1944 about 19 rifle divisions, 15 to 20 brigades, 1 cavalry division, tank and mechanized brigades, about 550,000 men, about 1,000 tanks and 1,500 aircraft. In December 1944 about 19 rifle divisions and 13 brigades, 1 cavalry division, 13 tank and armored brigades, 15 fortified-region garrisons and 19 air divisions (digits doubtful). The General Staff table of April 1945 gave end-1944 as about 700,000 men, 1,300 tanks and 1,500 aircraft. [[bk:senshi-073:345]][[bk:senshi-073:363]][[bk:senshi-073:384]]",
+     "src": [
+      "bk:senshi-073:363",
+      "bk:senshi-073:345",
+      "bk:senshi-073:384"
+     ]
+    },
+    {
+     "from": "1945-07-01",
+     "to": "1945-08-08",
+     "place": "Ulan Bator, Mongolia",
+     "ll": [
+      106.88,
+      47.91
+     ],
+     "q": "approx",
+     "r": 300,
+     "vs": [],
+     "note": "Soviet side, per Glantz: Vasilevsky's directive of 5 July gave the Transbaikal Front's main attack to the 39th, 17th and 6th Guards Tank Armies, which assembled from Mongolia. Senshi 73 lists the 17th Army with 3 divisions for the Linxi-Chifeng axis and a Soviet-Mongolian cavalry-mechanized group; the 53rd Army waited in second echelon. [[bk:glantz-august-storm:157]][[bk:senshi-073:509]][[bk:senshi-073:146]] Far East total (Japanese estimates, July and early August 1945): the 1 July world-situation estimate expected an attack by 40 to 50 rifle divisions, 6,000 to 7,000 aircraft and about 4,000 tanks, most likely in August or September. Imperial HQ's attack-estimate map totaled about 58 rifle divisions. Immediately before the war the count was given as 45 rifle divisions, 2 cavalry divisions, 4,500 tanks and 6,500 aircraft (low-confidence reading). The Soviet order of battle actually used from 9 August was 70 rifle divisions and 4 rifle brigades in 3 fronts, about 1.58 million men, about 5,556 tanks and self-propelled guns and 3,446 aircraft, per the book's table; Glantz says over a million men in ten armies. [[bk:senshi-073:326-327]][[bk:senshi-073:386]][[bk:senshi-073:384-385]][[bk:senshi-073:388-389]][[bk:glantz-august-storm:1]]",
+     "src": [
+      "bk:glantz-august-storm:157",
+      "bk:senshi-073:509",
+      "bk:senshi-073:146",
+      "bk:senshi-073:326-327",
+      "bk:senshi-073:386",
+      "bk:senshi-073:384-385",
+      "bk:senshi-073:388-389",
+      "bk:glantz-august-storm:1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "a58",
+ "name": "58th Army",
+ "ja": "第58軍",
+ "callsign": "砦 Toride (Fort)",
+ "level": "army",
+ "theatre": "KOR",
+ "hq": "Jeju",
+ "periods": [
+  {
+   "from": "1945-04-08",
+   "to": "1945-08"
+  }
+ ],
+ "parents": [
+  {
+   "from": "1945-04-08",
+   "army": "aa17"
+  }
+ ],
+ "commanders": [
+  {
+   "name": "Nagatsu Sahishige",
+   "ja": "永津佐比重",
+   "from": "1945-04-07"
+  }
+ ],
+ "tag": "Held Jeju against an American landing that never came",
+ "summary": "The 58th Army was formed in April 1945 under the 17th Area Army to hold Jeju island, which lay on the likely route from Okinawa towards Korea and Kyushu. Its headquarters were at Jeju town. By August it commanded three divisions, a brigade and an artillery command on the island. The Americans never landed, and it surrendered without fighting [[ja:第58軍 (日本軍)]]; [[bk:hayashi-kogun:172]].",
+ "story": [
+  {
+   "date": "1945-04-08",
+   "title": "Formed for Jeju",
+   "text": "The army headquarters was completed on 8 April 1945 and placed under the 17th Area Army [[ja:第58軍 (日本軍)]]. Hata dates its commander's appointment to 7 April [[bk:hata-jiten:361]]."
+  },
+  {
+   "date": "1945-08",
+   "title": "Garrison at the surrender",
+   "text": "Hayashi lists the 96th, 111th and 121st Divisions under Nagatsu on Jeju at the surrender [[bk:hayashi-kogun:172]]."
+  }
+ ],
+ "orbat": [
+  {
+   "date": "1945-08",
+   "title": "At the surrender",
+   "items": [
+    "96th Division",
+    "111th Division",
+    "121st Division",
+    "108th Independent Mixed Brigade",
+    "12th Artillery Command"
+   ]
+  }
+ ],
+ "strengthNote": null,
+ "sources": [
+  "ja:第58軍 (日本軍)",
+  "ja:第17方面軍 (日本軍)",
+  "bk:hayashi-kogun:172",
+  "bk:hata-jiten:361"
+ ],
+ "uncertain": [
+  "Hayashi's chronology lists the 58th among six army headquarters activated in the homeland on 15 April 1945, while his text and the Japanese article place it on Jeju from 8 April [[bk:hayashi-kogun:172]]; [[ja:第58軍 (日本軍)]]."
+ ]
+}

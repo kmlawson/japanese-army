@@ -26,7 +26,7 @@ NAME = {'us-tf58':'Fast Carrier Task Force (TF 58 / TF 38)','us-1phcorps':'Phili
  'us-6army':'Sixth Army (Alamo Force)','us-luzonforce':'Luzon Force (Bataan)','au-2corps':'II Australian Corps','nz-fiji-guerrillas':'Fiji Guerrillas (commandos)',
  'us-2mardiv':'2nd Marine Division','us-tfa':'Task Force A (Third Fleet Landing Force)','us-5amphcorps':'V Amphibious Corps','us-24corps':'XXIV Corps','us-14corps':'XIV Corps',
  'us-10corps':'X Corps','us-3amphcorps':'III Amphibious Corps','us-1amphcorps':'I Marine Amphibious Corps','us-11airdiv':'11th Airborne Division'}
-NAT = {'US':'American','UK':'British','IN':'Indian','AU':'Australian','NZ':'New Zealand','NL':'Dutch','PH':'Filipino','WA':'West African','EA':'East African','FJ':'Fijian'}
+NAT = {'US':'American','UK':'British','IN':'Indian','AU':'Australian','NZ':'New Zealand','NL':'Dutch','PH':'Filipino','WA':'West African','EA':'East African','FJ':'Fijian','SU':'Soviet','MN':'Mongolian'}
 QR = {'sure':0,'approx':1,'disputed':2}
 def fix_src(L):
     # a row that cites one of our own battle files cites that page's main articles instead
@@ -100,6 +100,7 @@ for f in sorted(glob.glob(os.path.join(R, 'research/allied/*.json'))):
         if u.get('nation') == 'CN' or u['id'] in DROP or not u['rows']: continue
         cid = ALIAS.get(u['id'], u['id'])
         g = G.setdefault(cid, {'names': [], 'nation': u['nation'], 'level': u['level'], 'branch': u['branch'], 'rows': [], 'src': [], 'note': []})
+        if u.get('sh'): SH.setdefault(cid, u['sh'])
         g['names'].append(u['name']); g['src'] += fix_src(u.get('src', []))
         if u.get('note'): g['note'].append(clean(u['note']))
         if u['id'] == cid: g['level'] = u['level']; g['nation'] = u['nation']

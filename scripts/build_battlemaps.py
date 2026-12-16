@@ -22,7 +22,7 @@ BOX = {"guadalcanal": [159.5, -9.0, 160.55, -9.75], "lunga": [159.84, -9.37, 160
        "changsha": [111.6, 29.9, 114.2, 27.2], "ichigo": [105.5, 36.0, 117.0, 21.5],
        "mukden": [121.5, 43.2, 125.5, 40.5], "nomonhan": [117.4, 48.4, 119.4, 47.1], "manchuria45": [113.0, 54.0, 136.0, 37.5],
        "burma42": [92.0, 27.5, 101.5, 13.5], "arakan": [91.9, 21.6, 93.6, 19.6], "northburma": [95.5, 27.6, 99.3, 23.6],
-       "meiktila": [94.3, 22.6, 97.0, 19.8]}
+       "meiktila": [94.3, 22.6, 97.0, 19.8], "changkufeng": [130.3, 42.62, 130.9, 42.28]}
 INLAND = {"shanghai", "xuzhou", "wuhan", "changsha", "ichigo", "mukden", "nomonhan", "manchuria45", "burma42", "arakan", "northburma", "meiktila", "imphal"}
 TOK = re.compile(r"[A-Za-z]|-?\d*\.?\d+")
 

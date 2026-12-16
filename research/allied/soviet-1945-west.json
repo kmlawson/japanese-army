@@ -1,0 +1,1428 @@
+{
+ "agent": "SU-W",
+ "units": [
+  {
+   "id": "su-tbf",
+   "name": "Transbaikal Front",
+   "sh": "TBF",
+   "nation": "SU",
+   "branch": "army",
+   "level": "front",
+   "note": "Marshal R.Ia. Malinovsky commanded the front that made the main Soviet attack on Manchuria from the west. It had the 36th, 39th, 53rd and 17th Armies, the 6th Guards Tank Army, the Soviet-Mongolian Cavalry-Mechanized Group and the 12th Air Army. Its armies crossed the Greater Khingan and reached Changchun in about ten days. [[bk:glantz-august-storm:157]] [[bk:senshi-073:508]] [[bk:senshi-073:509]]",
+   "src": [
+    "bk:glantz-august-storm:157",
+    "bk:senshi-073:508",
+    "bk:senshi-073:509"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-09",
+     "place": "Tamsag-Bulag, eastern Mongolia",
+     "ll": [
+      117.3,
+      47.25
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [],
+     "note": "Front headquarters stood at Tamsag at the opening of the offensive. Vasilevsky's directive of 5 July sent three combined-arms armies and a tank army toward Changchun, with a first line at Tapanshang-Lupei-Solun by day 15 and a second at Chihfeng-Mukden-Changchun-Chalantun. [[bk:glantz-august-storm:157]] [[bk:senshi-073:508]]",
+     "src": [
+      "bk:glantz-august-storm:157",
+      "bk:senshi-073:508"
+     ]
+    },
+    {
+     "from": "1945-08-19",
+     "to": "1945-08-19",
+     "place": "Voroshilov (Jalikovo), Ussuri region",
+     "ll": [
+      131.957,
+      43.805
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [],
+     "note": "Malinovsky sat with Vasilevsky and Meretskov when Kwantung Army chief of staff Hata came to arrange the armistice at the 1st Far Eastern Front headquarters at Jalikovo. The same day a Transbaikal Front operations chief and Gen Kavalerov flew into Changchun. [[bk:senshi-073:466]]",
+     "src": [
+      "bk:senshi-073:466"
+     ]
+    },
+    {
+     "from": "1945-08-20",
+     "to": "1945-08-21",
+     "place": "Changchun (Hsinking)",
+     "ll": [
+      125.323,
+      43.88
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "aa3"
+     ],
+     "note": "Front armour had reached Changchun on 19 and 20 August (arrival dates read from the Japanese appendix map). Kavalerov met Kwantung Army commander Yamada and Hata on 20 August, and on that day the Third Area Army generals at Mukden were flown out to Chita. The front headquarters' own location is not stated in the sources. [[bk:senshi-073:466]] [[bk:senshi-073:469]] [[bk:senshi-073:146]]",
+     "src": [
+      "bk:senshi-073:466",
+      "bk:senshi-073:469",
+      "bk:senshi-073:146"
+     ]
+    },
+    {
+     "from": "1945-08-22",
+     "to": "1945-08-22",
+     "place": "Dalian (Dairen) and Port Arthur",
+     "ll": [
+      121.602,
+      38.912
+     ],
+     "q": "disputed",
+     "r": 60,
+     "vs": [],
+     "note": "A Japanese map dates an arrow of the front's advance at Dalian 22 August, and a Chinese atlas says the Soviets entered Dalian that day. Neither source names the formation. The atlas also shows parachute drops at Port Arthur and Dalian, so the first arrivals may have been airborne troops. [[bk:senshi-073:146]] [[bk:zh-atlas:207]]",
+     "src": [
+      "bk:senshi-073:146",
+      "bk:zh-atlas:207"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-17a",
+   "name": "17th Army",
+   "sh": "17 A",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Lt Gen A.I. Danilov's 17th Army (three rifle divisions) was given the Linxi-Chifeng axis on the right of the front's main attack. Glantz counts it in the first echelon with the 39th Army and the 6th Guards Tank Army. Japanese sources find weak resistance and a shortage of drinking water. [[bk:glantz-august-storm:157]] [[bk:senshi-073:511]]",
+   "src": [
+    "bk:glantz-august-storm:157",
+    "bk:senshi-073:511"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-10",
+     "place": "Mongolian border toward Linxi",
+     "ll": [
+      117.867,
+      45.798
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [],
+     "note": "The advance began on 9 August in two columns, each with a strong armored vanguard that covered 50 to 55 km that day. The exact crossing point is not given, so this is the area of the Linxi road. [[bk:senshi-073:511]]",
+     "src": [
+      "bk:senshi-073:511"
+     ]
+    },
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-13",
+     "place": "West foot of the Jehol mountains, near Linxi",
+     "ll": [
+      118.033,
+      43.517
+     ],
+     "q": "approx",
+     "r": 70,
+     "vs": [],
+     "note": "Japanese and Manchukuoan resistance was weak but water ran short. By the evening of 11 August the army was at the west foot of the Jehol mountains. [[bk:senshi-073:511]]",
+     "src": [
+      "bk:senshi-073:511"
+     ]
+    },
+    {
+     "from": "1945-08-14",
+     "to": "1945-08-14",
+     "place": "Tapanshang (Daban)",
+     "ll": [
+      118.667,
+      43.533
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [],
+     "note": "The army's head reached Tapanshang on 14 August, on the front's first objective line (Tapanshang-Lupei-Solun). [[bk:senshi-073:511]] [[bk:glantz-august-storm:157]]",
+     "src": [
+      "bk:senshi-073:511",
+      "bk:glantz-august-storm:157"
+     ]
+    },
+    {
+     "from": "1945-08-15",
+     "to": "1945-09-10",
+     "place": "Linxi-Chifeng area",
+     "ll": [
+      118.5,
+      42.9
+     ],
+     "q": "approx",
+     "r": 90,
+     "vs": [],
+     "note": "A Japanese map dates arrows at Lubei and Linxi 17 August. The sources do not say when or whether the army entered Chifeng, which was on the front's second line. [[bk:senshi-073:146]] [[bk:glantz-august-storm:157]]",
+     "src": [
+      "bk:senshi-073:146",
+      "bk:glantz-august-storm:157"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-39a",
+   "name": "39th Army",
+   "sh": "39 A",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Col Gen I.I. Liudnikov's army (5th Guards, 94th and 113th Rifle Corps, 61st Tank Division, 502 tanks and self-propelled guns) was the front's main attack toward Solun. It bypassed the Halung-Arshaan fortified region, crossed the Greater Khingan south of Wuchakou in five days and took Solun and Wangyemiao by 15 August. The Japanese 107th Division surrendered to its 221st Rifle Division on 30 August. [[bk:glantz-august-storm:158]] [[bk:glantz-august-storm:181]]",
+   "src": [
+    "bk:glantz-august-storm:158",
+    "bk:glantz-august-storm:181"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-08",
+     "place": "Tamsag-Bulag salient, eastern Mongolia",
+     "ll": [
+      117.3,
+      47.25
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "d107"
+     ],
+     "note": "The corps closed up in the salient between 3 and 6 August. Zero hour was 0005 on 9 August (Trans-Baikal time), with reconnaissance crossing then and the main body at 0430. [[bk:glantz-august-storm:165]]",
+     "src": [
+      "bk:glantz-august-storm:165"
+     ]
+    },
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-09",
+     "place": "Western foothills of the Greater Khingan",
+     "ll": [
+      119.6,
+      46.5
+     ],
+     "q": "approx",
+     "r": 70,
+     "vs": [
+      "a44",
+      "d107"
+     ],
+     "note": "The army crossed the border at 0005 on a front of over 400 km with no artillery or air preparation. The 61st Tank Division ran 100 km to the Urgen Gol at Boto Nela, and the 113th and 5th Guards Corps reached the western foothills against negligible opposition. [[bk:glantz-august-storm:166]] [[bk:glantz-august-storm:167]] [[bk:glantz-august-storm:169]]",
+     "src": [
+      "bk:glantz-august-storm:166",
+      "bk:glantz-august-storm:167",
+      "bk:glantz-august-storm:169"
+     ]
+    },
+    {
+     "from": "1945-08-10",
+     "to": "1945-08-11",
+     "place": "Greater Khingan crossing, south of Wuchakou",
+     "ll": [
+      120.4,
+      46.5
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d107"
+     ],
+     "note": "The army crossed the mountains from 10 to 14 August with minimal resistance. The Urgen Gol needed six bridges, and the 192nd Rifle Division lost two days in blind valleys. [[bk:glantz-august-storm:173]]",
+     "src": [
+      "bk:glantz-august-storm:173"
+     ]
+    },
+    {
+     "from": "1945-08-12",
+     "to": "1945-08-13",
+     "place": "Solun",
+     "ll": [
+      121.283,
+      46.6
+     ],
+     "q": "sure",
+     "r": 15,
+     "vs": [
+      "d107"
+     ],
+     "note": "The 5th Guards Corps took most of Solun on the evening of 12 August and the railway station at 1000 on 13 August. By 12 August the 113th and 5th Guards Corps were in the rear of the 107th Division. The defenders were probably its 178th Infantry and the Manchukuoan 2nd Cavalry Division. [[bk:glantz-august-storm:174]] [[bk:glantz-august-storm:178]] [[bk:glantz-august-storm:179]]",
+     "src": [
+      "bk:glantz-august-storm:174",
+      "bk:glantz-august-storm:178",
+      "bk:glantz-august-storm:179"
+     ]
+    },
+    {
+     "from": "1945-08-14",
+     "to": "1945-08-15",
+     "place": "Wangyemiao (Ulanhot)",
+     "ll": [
+      122.086,
+      46.106
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d107"
+     ],
+     "note": "By 15 August the army had taken Solun and Wangyemiao and opened the roads to Taonan and Changchun, in about one third of the time Far East Command expected. The 90th and 177th Infantry Regiments of the 107th Division withdrew north into the mountains that day. [[bk:glantz-august-storm:179]] [[bk:glantz-august-storm:181]]",
+     "src": [
+      "bk:glantz-august-storm:179",
+      "bk:glantz-august-storm:181"
+     ]
+    },
+    {
+     "from": "1945-08-16",
+     "to": "1945-08-30",
+     "place": "Wangyemiao-Solun area",
+     "ll": [
+      121.7,
+      46.4
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "d107"
+     ],
+     "note": "Glantz does not place the army headquarters after 15 August. The 107th Division surrendered to the 221st Rifle Division on 30 August at Chalai, which Glantz calls the end of the offensive. A Japanese source gives 27 August at Yinduer for the disarming of the 107th. [[bk:glantz-august-storm:181]] [[bk:senshi-073:472]]",
+     "src": [
+      "bk:glantz-august-storm:181",
+      "bk:senshi-073:472"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-53a",
+   "name": "53rd Army",
+   "sh": "53 A",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Gen I.M. Managarov's 53rd Army was the second-echelon army of the main attack, with two rifle corps. It followed the 6th Guards Tank Army to widen its gains. The sources say little about it after the first days. [[bk:glantz-august-storm:157]] [[bk:senshi-073:511]]",
+   "src": [
+    "bk:glantz-august-storm:157",
+    "bk:senshi-073:511"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-08",
+     "place": "Tamsag-Bulag area",
+     "ll": [
+      117.3,
+      47.25
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [],
+     "note": "The army first assembled near Tamsag. Glantz puts it in the front's second echelon. [[bk:senshi-073:511]] [[bk:glantz-august-storm:157]]",
+     "src": [
+      "bk:senshi-073:511",
+      "bk:glantz-august-storm:157"
+     ]
+    },
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-09",
+     "place": "Mongolian-Inner Mongolian border",
+     "ll": [
+      118.0,
+      46.8
+     ],
+     "q": "approx",
+     "r": 100,
+     "vs": [],
+     "note": "It moved up to the border line on 9 August and prepared to advance. [[bk:senshi-073:511]]",
+     "src": [
+      "bk:senshi-073:511"
+     ]
+    },
+    {
+     "from": "1945-08-10",
+     "to": "1945-08-14",
+     "place": "Behind the 6th Guards Tank Army, Tuquan axis",
+     "ll": [
+      119.8,
+      46.2
+     ],
+     "q": "approx",
+     "r": 150,
+     "vs": [],
+     "note": "From 10 August it moved out behind the 9th Mechanized Corps of the tank army. Its exact route is not given in the sources. [[bk:senshi-073:511]]",
+     "src": [
+      "bk:senshi-073:511"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-36a",
+   "name": "36th Army",
+   "sh": "36 A",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Lt Gen A.A. Luchinsky's 36th Army attacked on the far left of the front, from the Argun River toward Hailar and Yakoshih, then over the Khingan toward Qiqihar. Its 205th Tank Brigade made a 100 km forward-detachment raid on Hailar on 9 August. The army broke the Hailar garrison by 18 August and counted 77,897 Japanese surrendered. [[bk:glantz-august-storm:191]] [[bk:glantz-august-storm:204]] [[bk:glantz-august-storm:205]]",
+   "src": [
+    "bk:glantz-august-storm:191",
+    "bk:glantz-august-storm:204",
+    "bk:glantz-august-storm:205"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-08",
+     "place": "Argun River at Staro-Tsurukhaitui",
+     "ll": [
+      119.095,
+      50.365
+     ],
+     "q": "sure",
+     "r": 15,
+     "vs": [],
+     "note": "The 86th Corps stood between Duroy and Belaia Glinka and the 2nd Corps between Staro-Tsurukhaitui and Belaia Glinka. The 205th Tank Brigade waited at Pad Klimechi and Fomenko's group faced Chalainor and Manchouli. [[bk:glantz-august-storm:196]]",
+     "src": [
+      "bk:glantz-august-storm:196"
+     ]
+    },
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-09",
+     "place": "Argun crossing near Staro-Tsurukhaitui",
+     "ll": [
+      119.095,
+      50.365
+     ],
+     "q": "sure",
+     "r": 15,
+     "vs": [
+      "f-imb80",
+      "a4"
+     ],
+     "note": "Border guards crossed at 0020. A pontoon bridge was up by 0300, amphibious vehicles took two regiments over in 25 minutes, and both rifle corps were across in 13 hours. Fomenko's group fired a ten-minute preparation on the Chalainor-Manchouli region. [[bk:glantz-august-storm:197]]",
+     "src": [
+      "bk:glantz-august-storm:197"
+     ]
+    },
+    {
+     "from": "1945-08-10",
+     "to": "1945-08-17",
+     "place": "Hailar",
+     "ll": [
+      119.7,
+      49.2
+     ],
+     "q": "sure",
+     "r": 25,
+     "vs": [
+      "f-imb80",
+      "a4"
+     ],
+     "note": "The 80th Independent Mixed Brigade held out. The 94th Rifle Division attacked at 1200 on 11 August and was stopped, and by 15 August the 94th and 293rd Divisions and two machine-gun artillery brigades were massed there. Fomenko's group cleared Manchouli and Chalainor on 11 and 12 August. The 119th Division had already left by rail on 9 August. [[bk:glantz-august-storm:200]] [[bk:glantz-august-storm:201]] [[bk:glantz-august-storm:202]] [[bk:glantz-august-storm:203]]",
+     "src": [
+      "bk:glantz-august-storm:200",
+      "bk:glantz-august-storm:201",
+      "bk:glantz-august-storm:202",
+      "bk:glantz-august-storm:203"
+     ]
+    },
+    {
+     "from": "1945-08-18",
+     "to": "1945-08-18",
+     "place": "Pokotu (Boketu)",
+     "ll": [
+      121.91,
+      48.757
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "f-imb80"
+     ],
+     "note": "Luchinsky's headquarters reached Pokotu by 18 August and learned of the surrender order. Resistance at Hailar was broken by 18 August, and about 20,000 Japanese laid down arms at Pokotu station. [[bk:glantz-august-storm:203]] [[bk:glantz-august-storm:204]]",
+     "src": [
+      "bk:glantz-august-storm:203",
+      "bk:glantz-august-storm:204"
+     ]
+    },
+    {
+     "from": "1945-08-19",
+     "to": "1945-08-21",
+     "place": "Qiqihar (Tsitsihar)",
+     "ll": [
+      123.962,
+      47.339
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "a4",
+      "f-imb80"
+     ],
+     "note": "A truck-borne rifle regiment led, and forward units reached Qiqihar, the Japanese 4th Army headquarters, on 19 August. The 86th Corps took the surrender of the 80th Independent Mixed Brigade at Hailar (3,800 men with its commander, General Nomura). [[bk:glantz-august-storm:204]]",
+     "src": [
+      "bk:glantz-august-storm:204"
+     ]
+    },
+    {
+     "from": "1945-08-22",
+     "to": "1945-08-22",
+     "place": "Harbin",
+     "ll": [
+      126.65,
+      45.75
+     ],
+     "q": "sure",
+     "r": 20,
+     "vs": [],
+     "note": "The headquarters and a battalion of the 310th Rifle Division left Qiqihar by train on 22 August and reached Harbin that evening, where they met the 1st Red Banner Army. [[bk:glantz-august-storm:204]]",
+     "src": [
+      "bk:glantz-august-storm:204"
+     ]
+    },
+    {
+     "from": "1945-08-23",
+     "to": "1945-09-10",
+     "place": "Changchun",
+     "ll": [
+      125.323,
+      43.88
+     ],
+     "q": "sure",
+     "r": 20,
+     "vs": [],
+     "note": "The headquarters reached Changchun the next day, following Malinovsky's order of 20 August to send one corps to Ssuping, Hsifeng and Huaite and the army headquarters to Changchun. The army's count of Japanese surrendered was 77,897. [[bk:glantz-august-storm:204]] [[bk:glantz-august-storm:205]]",
+     "src": [
+      "bk:glantz-august-storm:204",
+      "bk:glantz-august-storm:205"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-6gta",
+   "name": "6th Guards Tank Army",
+   "sh": "6 GTA",
+   "nation": "SU",
+   "branch": "army",
+   "level": "army",
+   "note": "Col Gen A.G. Kravchenko's 6th Guards Tank Army was the spearhead of the front's main attack: 5th Guards Tank Corps, 7th and 9th Guards Mechanized Corps. It had to force the Greater Khingan by day 10 and drive on Changchun and Mukden. Glantz says it advanced against negligible opposition; fuel and mud were its main problems. [[bk:glantz-august-storm:157]] [[bk:glantz-august-storm:5]] [[bk:senshi-073:510]]",
+   "src": [
+    "bk:glantz-august-storm:157",
+    "bk:glantz-august-storm:5",
+    "bk:senshi-073:510"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-08",
+     "place": "Tamsag-Bulag salient, eastern Mongolia",
+     "ll": [
+      117.3,
+      47.25
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [],
+     "note": "The army was to spearhead the attack from the salient east of Tamsag-Bulag. [[bk:glantz-august-storm:158]]",
+     "src": [
+      "bk:glantz-august-storm:158"
+     ]
+    },
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-10",
+     "place": "Inner Mongolia, about 150 km past the border",
+     "ll": [
+      119.2,
+      46.6
+     ],
+     "q": "approx",
+     "r": 90,
+     "vs": [],
+     "note": "The 7th Mechanized Corps (left) and the 9th (right), with the 5th Tank Corps behind, covered about 150 km on 9 August. Rain left the roads in mud, and the 9th Corps ran out of fuel and resumed on the 11th. Transport aircraft carried fuel. Japanese reports that day counted about 1,000 tanks and vehicles on the East Uchumuchin-Lichuan road. [[bk:senshi-073:510]] [[bk:glantz-august-storm:170]]",
+     "src": [
+      "bk:senshi-073:510",
+      "bk:glantz-august-storm:170"
+     ]
+    },
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-12",
+     "place": "Lichuan (Tuquan), west of Taonan",
+     "ll": [
+      121.605,
+      45.403
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a44",
+      "d117"
+     ],
+     "note": "The forward detachment of the 7th Mechanized Corps attacked Lichuan on 11 August and burned the prefectural office. The Japanese 44th Army ordered a withdrawal instead of a counterattack by the 117th Division. On 12 August the army was ordered to drive on Changchun and Mukden. [[bk:glantz-august-storm:174]] [[bk:glantz-august-storm:175]] [[bk:senshi-073:510]]",
+     "src": [
+      "bk:glantz-august-storm:174",
+      "bk:glantz-august-storm:175",
+      "bk:senshi-073:510"
+     ]
+    },
+    {
+     "from": "1945-08-13",
+     "to": "1945-08-14",
+     "place": "Taonan",
+     "ll": [
+      122.785,
+      45.333
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d117"
+     ],
+     "note": "The 7th Corps' advance mechanized brigade reached Taonan on the evening of 14 August, at the end of a 390 km advance. [[bk:senshi-073:510]]",
+     "src": [
+      "bk:senshi-073:510"
+     ]
+    },
+    {
+     "from": "1945-08-15",
+     "to": "1945-08-18",
+     "place": "Taonan-Baicheng",
+     "ll": [
+      122.833,
+      45.618
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d117"
+     ],
+     "note": "A Japanese map shows the army at Tao'an and Baicheng on 16 August, with the Japanese 117th Division at Baicheng the same day. Low-confidence reading of the map. [[bk:senshi-073:146]]",
+     "src": [
+      "bk:senshi-073:146"
+     ]
+    },
+    {
+     "from": "1945-08-19",
+     "to": "1945-08-21",
+     "place": "Changchun (Fanjiatun)",
+     "ll": [
+      125.323,
+      43.88
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d39"
+     ],
+     "note": "A Japanese map dates the western armored axis at Changchun 19 and 20 August. On 19 August a Soviet tank spearhead met the Japanese 231st Infantry (39th Division) at Fanjiatun, 30 km south of Changchun, and disarmed it. The sources do not name the tank formation, so the link to this army is an inference. [[bk:senshi-073:146]] [[bk:senshi-073:471]]",
+     "src": [
+      "bk:senshi-073:146",
+      "bk:senshi-073:471"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-pliev",
+   "name": "Soviet-Mongolian Cavalry-Mechanized Group",
+   "sh": "Pliev",
+   "nation": "SU",
+   "branch": "army",
+   "level": "corps",
+   "note": "Col Gen I.A. Pliev's group (about 42,000 men, 400 tanks, 610 guns, Soviet mechanized and tank units plus Mongolian cavalry) crossed the Gobi on the right of the front. It had two tasks, Duolun to Jehol and Zhangbei to Zhangjiakou (Kalgan). It reached Duolun on 14 August and the Zhangbei front from the 15th to the 19th, depending on the source. [[bk:senshi-073:511]] [[bk:senshi-050:563]] [[bk:jowett-allies:37]]",
+   "src": [
+    "bk:senshi-073:511",
+    "bk:senshi-050:563",
+    "bk:jowett-allies:37"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-11",
+     "place": "Gobi, Mongolian-Inner Mongolian border",
+     "ll": [
+      113.7,
+      43.8
+     ],
+     "q": "approx",
+     "r": 200,
+     "vs": [],
+     "note": "The group advanced in two columns, each led by a strong armored vanguard. Resistance on 10 and 11 August was weak. The crossing point is not given in the sources, so this is a rough area of the desert. [[bk:senshi-073:511]]",
+     "src": [
+      "bk:senshi-073:511"
+     ]
+    },
+    {
+     "from": "1945-08-12",
+     "to": "1945-08-13",
+     "place": "Inner Mongolian desert",
+     "ll": [
+      115.5,
+      43.0
+     ],
+     "q": "approx",
+     "r": 110,
+     "vs": [],
+     "note": "The force advanced across the desert at 90 to 100 km a day and swept aside local Inner Mongolian cavalry. [[bk:jowett-allies:37]]",
+     "src": [
+      "bk:jowett-allies:37"
+     ]
+    },
+    {
+     "from": "1945-08-14",
+     "to": "1945-08-14",
+     "place": "Duolun (Dolonnor)",
+     "ll": [
+      116.489,
+      42.187
+     ],
+     "q": "sure",
+     "r": 15,
+     "vs": [],
+     "note": "The left-hand column defeated a small Manchukuoan cavalry force and entered Duolun on 14 August. [[bk:jowett-allies:37]] [[bk:senshi-073:511]]",
+     "src": [
+      "bk:jowett-allies:37",
+      "bk:senshi-073:511"
+     ]
+    },
+    {
+     "from": "1945-08-15",
+     "to": "1945-08-18",
+     "place": "Kangbao-Zhangbei front",
+     "ll": [
+      114.591,
+      41.85
+     ],
+     "q": "disputed",
+     "r": 40,
+     "vs": [
+      "mongolia"
+     ],
+     "note": "Jowett has two days of heavy fighting at Kanbao from 15 August against three Inner Mongolian cavalry divisions, ending with 1,635 prisoners. Senshi 73 puts Soviet leading elements 30 km north of Zhangbei on 15 August. Senshi 50 says the attack on Zhangbei began only on 19 August. [[bk:jowett-allies:89]] [[bk:senshi-073:451]] [[bk:senshi-050:563]]",
+     "src": [
+      "bk:jowett-allies:89",
+      "bk:senshi-073:451",
+      "bk:senshi-050:563"
+     ]
+    },
+    {
+     "from": "1945-08-19",
+     "to": "1945-08-21",
+     "place": "Zhangbei",
+     "ll": [
+      114.705,
+      41.163
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "mongolia",
+      "f-imb3",
+      "f-d118"
+     ],
+     "note": "Zhangbei was attacked from 19 August. The Japanese 3rd Independent Mixed Brigade fought, and the Mongolia Garrison Army put the 118th Division south of Zhangjiakou and negotiated from 20 August. The Soviets demanded full disarmament, so the Japanese pulled back from the night of 21 August. [[bk:senshi-050:563]]",
+     "src": [
+      "bk:senshi-050:563"
+     ]
+    },
+    {
+     "from": "1945-08-22",
+     "to": "1945-08-28",
+     "place": "Zhangbei-Zhangjiakou (Kalgan)",
+     "ll": [
+      114.8,
+      40.97
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "mongolia"
+     ],
+     "note": "The Soviets disarmed some units and held a Japanese negotiating staff officer. They showed signs of pushing further south, but withdrew on the night of 28 August. The sources do not say they entered Zhangjiakou itself. A separate Soviet vanguard that entered Jehol (a tank brigade, a mechanized brigade and a tank regiment, numbered 43rd, 25th and 269th in the book) disarmed part of the Japanese 8th Independent Mixed Brigade at Gubeikou on 21 August. Chengde is not placed in the sources. [[bk:senshi-050:563]]",
+     "src": [
+      "bk:senshi-050:563"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-mn",
+   "name": "Mongolian People's Revolutionary Army group",
+   "sh": "MPRA",
+   "nation": "MN",
+   "branch": "army",
+   "level": "corps",
+   "note": "The Mongolian People's Army contributed four cavalry divisions and an armored car brigade to the Soviet-Mongolian Cavalry-Mechanized Group, according to the Japanese official history. Its lead elements on the Zhangbei road were the 27th Mechanized Regiment and a 30th Regiment. Japanese reports on 9 August also saw a Mongolian cavalry division on the Linxi road. [[bk:senshi-050:563]] [[bk:glantz-august-storm:170]]",
+   "src": [
+    "bk:senshi-050:563",
+    "bk:glantz-august-storm:170"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-09",
+     "place": "West Ujimqin to Linxi road, Inner Mongolia",
+     "ll": [
+      117.6,
+      44.6
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "a44"
+     ],
+     "note": "The Japanese 44th Army learned that about one division of Outer Mongolian cavalry was advancing on the West Uchumuchin-Linhsi road. [[bk:glantz-august-storm:170]]",
+     "src": [
+      "bk:glantz-august-storm:170"
+     ]
+    },
+    {
+     "from": "1945-08-19",
+     "to": "1945-08-21",
+     "place": "Zhangbei",
+     "ll": [
+      114.705,
+      41.163
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "mongolia",
+      "f-imb3"
+     ],
+     "note": "The lead elements on the Zhangbei front were the 27th Mechanized Regiment (Outer Mongolian army), a Soviet 7th Armored Car Brigade and the 30th Regiment. Jowett names the spearhead as a 27th Motorized Rifle Brigade. [[bk:senshi-050:563]] [[bk:jowett-allies:89]]",
+     "src": [
+      "bk:senshi-050:563",
+      "bk:jowett-allies:89"
+     ]
+    },
+    {
+     "from": "1945-08-22",
+     "to": "1945-08-28",
+     "place": "Zhangbei-Zhangjiakou (Kalgan)",
+     "ll": [
+      114.8,
+      40.97
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "mongolia"
+     ],
+     "note": "The group stayed in front of Zhangjiakou until it withdrew on the night of 28 August. [[bk:senshi-050:563]]",
+     "src": [
+      "bk:senshi-050:563"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-5grc",
+   "name": "5th Guards Rifle Corps",
+   "sh": "5 GRC",
+   "nation": "SU",
+   "branch": "army",
+   "level": "corps",
+   "note": "Lt Gen I.S. Bezuglyi's corps (17th, 19th and 91st Guards Rifle Divisions, 44th Tank Brigade) was the southern prong of the 39th Army. It crossed the Khingan south of Wuchakou and took Solun on 12 and 13 August. [[bk:glantz-august-storm:158]] [[bk:glantz-august-storm:178]]",
+   "src": [
+    "bk:glantz-august-storm:158",
+    "bk:glantz-august-storm:178"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-06",
+     "to": "1945-08-08",
+     "place": "Tamsag-Bulag salient",
+     "ll": [
+      117.3,
+      47.25
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [],
+     "note": "The corps reached its jumping-off area by 0600 on 6 August. [[bk:glantz-august-storm:165]]",
+     "src": [
+      "bk:glantz-august-storm:165"
+     ]
+    },
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-09",
+     "place": "Western foothills of the Greater Khingan",
+     "ll": [
+      119.6,
+      46.5
+     ],
+     "q": "approx",
+     "r": 70,
+     "vs": [
+      "d107"
+     ],
+     "note": "Led by the 44th Tank Brigade, which ran 75 km, the corps reached the western foothills by the end of the first day. [[bk:glantz-august-storm:167]] [[bk:glantz-august-storm:169]]",
+     "src": [
+      "bk:glantz-august-storm:167",
+      "bk:glantz-august-storm:169"
+     ]
+    },
+    {
+     "from": "1945-08-10",
+     "to": "1945-08-11",
+     "place": "Greater Khingan crossing",
+     "ll": [
+      120.4,
+      46.5
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d107"
+     ],
+     "note": "The corps crossed the mountains south of Wuchakou against minimal resistance. [[bk:glantz-august-storm:173]]",
+     "src": [
+      "bk:glantz-august-storm:173"
+     ]
+    },
+    {
+     "from": "1945-08-12",
+     "to": "1945-08-12",
+     "place": "Hailahai-Wulan Ho, southwest of Solun",
+     "ll": [
+      121.7,
+      46.35
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d107"
+     ],
+     "note": "Its forward detachment seized Hailahai station and destroyed a train carrying a Japanese battalion south from Solun. [[bk:glantz-august-storm:178]]",
+     "src": [
+      "bk:glantz-august-storm:178"
+     ]
+    },
+    {
+     "from": "1945-08-13",
+     "to": "1945-08-14",
+     "place": "Solun",
+     "ll": [
+      121.283,
+      46.6
+     ],
+     "q": "sure",
+     "r": 15,
+     "vs": [
+      "d107",
+      "a44"
+     ],
+     "note": "The 44th Tank Brigade and 17th Guards Division took Solun station at 1000 on 13 August. The 19th Guards Division pushed west to Chinyinkou. On 14 August the corps beat off a counterattack 6 km northwest of Solun. A forward detachment of the 735th Self-propelled Artillery Regiment captured fuel at Tepossi. [[bk:glantz-august-storm:178]] [[bk:glantz-august-storm:179]]",
+     "src": [
+      "bk:glantz-august-storm:178",
+      "bk:glantz-august-storm:179"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-113rc",
+   "name": "113th Rifle Corps",
+   "sh": "113 RC",
+   "nation": "SU",
+   "branch": "army",
+   "level": "corps",
+   "note": "Lt Gen N.N. Oleshev's corps (192nd, 262nd and 338th Rifle Divisions, 206th Tank Brigade) marched with the 61st Tank Division on the 39th Army's main axis. It crossed the Khingan south of Wuchakou and went on toward Wangyemiao. [[bk:glantz-august-storm:158]] [[bk:glantz-august-storm:165]]",
+   "src": [
+    "bk:glantz-august-storm:158",
+    "bk:glantz-august-storm:165"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-04",
+     "to": "1945-08-08",
+     "place": "Ara Bulagin Obot, Tamsag-Bulag salient",
+     "ll": [
+      117.5,
+      47.0
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [],
+     "note": "The corps reached its jumping-off positions at 0800 on 4 August. [[bk:glantz-august-storm:165]]",
+     "src": [
+      "bk:glantz-august-storm:165"
+     ]
+    },
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-09",
+     "place": "Western foothills of the Greater Khingan",
+     "ll": [
+      119.6,
+      46.5
+     ],
+     "q": "approx",
+     "r": 70,
+     "vs": [
+      "d107"
+     ],
+     "note": "The 206th Tank Brigade reached the Sel'dzin Gol and the west bank of the Urgen Gol on the first day. [[bk:glantz-august-storm:167]] [[bk:glantz-august-storm:169]]",
+     "src": [
+      "bk:glantz-august-storm:167",
+      "bk:glantz-august-storm:169"
+     ]
+    },
+    {
+     "from": "1945-08-10",
+     "to": "1945-08-12",
+     "place": "Greater Khingan crossing south of Wuchakou",
+     "ll": [
+      120.4,
+      46.5
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "d107"
+     ],
+     "note": "By 12 August the corps was on the left flank and rear of the 107th Division. The 192nd Division lost its way in blind valleys for two days. [[bk:glantz-august-storm:173]] [[bk:glantz-august-storm:174]]",
+     "src": [
+      "bk:glantz-august-storm:173",
+      "bk:glantz-august-storm:174"
+     ]
+    },
+    {
+     "from": "1945-08-13",
+     "to": "1945-08-15",
+     "place": "Wangyemiao (Ulanhot)",
+     "ll": [
+      122.086,
+      46.106
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d107"
+     ],
+     "note": "A Soviet map places the corps with the 61st Tank Division at Wangyemiao by 13 August. Glantz says Wangyemiao was taken by 15 August. The map is of low resolution. [[bk:glantz-august-storm:175]] [[bk:glantz-august-storm:181]]",
+     "src": [
+      "bk:glantz-august-storm:175",
+      "bk:glantz-august-storm:181"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-94rc",
+   "name": "94th Rifle Corps",
+   "sh": "94 RC",
+   "nation": "SU",
+   "branch": "army",
+   "level": "corps",
+   "note": "Maj Gen I.I. Popov's corps (124th, 221st and 358th Rifle Divisions) had the 39th Army's secondary tasks. Its shock group went northeast toward Hailar past the old Khalkhin Gol battlefield, and the 124th Division attacked the Halung-Arshaan fortified region. Its 221st Division took the surrender of the Japanese 107th Division. [[bk:glantz-august-storm:158]] [[bk:glantz-august-storm:169]] [[bk:glantz-august-storm:181]]",
+   "src": [
+    "bk:glantz-august-storm:158",
+    "bk:glantz-august-storm:169",
+    "bk:glantz-august-storm:181"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-03",
+     "to": "1945-08-08",
+     "place": "Herimpt Nur, north face of the salient",
+     "ll": [
+      117.3,
+      47.5
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [],
+     "note": "The corps (less the 124th Division) was in position by 0600 on 3 August. [[bk:glantz-august-storm:165]]",
+     "src": [
+      "bk:glantz-august-storm:165"
+     ]
+    },
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-09",
+     "place": "Hui Gol, 100 km southwest of Hailar",
+     "ll": [
+      118.5,
+      48.4
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "f-imb80"
+     ],
+     "note": "The 221st and 358th Divisions advanced 40 km past the Khalkhin Gol battlefield and crossed the Hui Gol, brushing aside machine gunners and Manchukuoan cavalry. [[bk:glantz-august-storm:169]] [[bk:glantz-august-storm:170]]",
+     "src": [
+      "bk:glantz-august-storm:169",
+      "bk:glantz-august-storm:170"
+     ]
+    },
+    {
+     "from": "1945-08-10",
+     "to": "1945-08-11",
+     "place": "Bualuto, halfway to Hailar",
+     "ll": [
+      119.0,
+      48.7
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [
+      "f-imb80"
+     ],
+     "note": "Lt Gen Kozlov, the army's deputy commander, led the shock group to Bualuto by the evening of 11 August. Its forward detachment reached the south edge of Hailar, already surrounded by the 36th Army. [[bk:glantz-august-storm:176]]",
+     "src": [
+      "bk:glantz-august-storm:176"
+     ]
+    },
+    {
+     "from": "1945-08-12",
+     "to": "1945-08-13",
+     "place": "South of Hailar",
+     "ll": [
+      119.7,
+      48.9
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [],
+     "note": "Manchukuoan cavalry slipping out of Hailar ran into the corps and surrendered. The commander of the Manchukuoan 10th Military District offered to surrender all his forces on 12 August. [[bk:glantz-august-storm:180]] [[bk:glantz-august-storm:203]]",
+     "src": [
+      "bk:glantz-august-storm:180",
+      "bk:glantz-august-storm:203"
+     ]
+    },
+    {
+     "from": "1945-08-14",
+     "to": "1945-08-29",
+     "place": "Greater Khingan and Cholo Ho valley",
+     "ll": [
+      121.0,
+      47.8
+     ],
+     "q": "approx",
+     "r": 120,
+     "vs": [
+      "d107"
+     ],
+     "note": "The 221st Division crossed the Khingan by the Tagan-Tabe Pass, turned south down the Cholo Ho and after 15 August cut the 107th Division's withdrawal routes. The 358th Division went back to help finish Halung-Arshaan on 14 August. [[bk:glantz-august-storm:176]] [[bk:glantz-august-storm:180]] [[bk:glantz-august-storm:181]]",
+     "src": [
+      "bk:glantz-august-storm:176",
+      "bk:glantz-august-storm:180",
+      "bk:glantz-august-storm:181"
+     ]
+    },
+    {
+     "from": "1945-08-30",
+     "to": "1945-08-30",
+     "place": "Chalai (Zhalaite), southwest of Qiqihar",
+     "ll": [
+      122.9,
+      46.723
+     ],
+     "q": "disputed",
+     "r": 40,
+     "vs": [
+      "d107"
+     ],
+     "note": "Lt Gen Abe surrendered the 107th Division to Kushnarenko's 221st Division on 30 August at Chalai, 50 km southwest of Qiqihar. Senshi 73 has the 107th disarmed at Yinduer on 27 August. [[bk:glantz-august-storm:181]] [[bk:senshi-073:472]]",
+     "src": [
+      "bk:glantz-august-storm:181",
+      "bk:senshi-073:472"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-124rd",
+   "name": "124th Rifle Division",
+   "sh": "124 RD",
+   "nation": "SU",
+   "branch": "army",
+   "level": "division",
+   "note": "Maj Gen M.D. Papchenko's 124th Rifle Division was the only division the 39th Army used against the Halung-Arshaan fortified region. It attacked the northern sector and then went through to Hsikou, taking the Japanese 107th Division in the rear. [[bk:glantz-august-storm:158]] [[bk:glantz-august-storm:181]]",
+   "src": [
+    "bk:glantz-august-storm:158",
+    "bk:glantz-august-storm:181"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-05",
+     "to": "1945-08-09",
+     "place": "Derkin Tsagan Obo, across the border from Handagai",
+     "ll": [
+      119.2,
+      47.2
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d107"
+     ],
+     "note": "The division took its jumping-off positions south of the Khalkhin Gol by 0600 on 5 August. Its reconnaissance crossed the border on 9 August and engaged outposts west of Arshaan and Wuchakou. [[bk:glantz-august-storm:165]] [[bk:glantz-august-storm:170]]",
+     "src": [
+      "bk:glantz-august-storm:165",
+      "bk:glantz-august-storm:170"
+     ]
+    },
+    {
+     "from": "1945-08-10",
+     "to": "1945-08-11",
+     "place": "Handagai-Iruse, Halung-Arshaan region",
+     "ll": [
+      119.7,
+      47.2
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d107"
+     ],
+     "note": "The assault on the northern sector of the fortified region began on 10 August against the 90th Infantry Regiment. [[bk:glantz-august-storm:170]] [[bk:glantz-august-storm:171]]",
+     "src": [
+      "bk:glantz-august-storm:170",
+      "bk:glantz-august-storm:171"
+     ]
+    },
+    {
+     "from": "1945-08-12",
+     "to": "1945-08-13",
+     "place": "East of Wuchakou to Hsikou",
+     "ll": [
+      120.683,
+      46.7
+     ],
+     "q": "approx",
+     "r": 25,
+     "vs": [
+      "d107"
+     ],
+     "note": "The division went through east of Wuchakou to Hsikou on the railway, trapping the 107th Division between itself and the 19th Guards Division. [[bk:glantz-august-storm:179]]",
+     "src": [
+      "bk:glantz-august-storm:179"
+     ]
+    },
+    {
+     "from": "1945-08-14",
+     "to": "1945-08-15",
+     "place": "Halung-Arshaan fortified region",
+     "ll": [
+      119.948,
+      47.176
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "d107"
+     ],
+     "note": "The 358th Division joined on 14 August to finish the last strong points. The remnants of the 90th and 177th Infantry went north into the mountains on 15 August. [[bk:glantz-august-storm:180]] [[bk:glantz-august-storm:179]]",
+     "src": [
+      "bk:glantz-august-storm:180",
+      "bk:glantz-august-storm:179"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-205tb",
+   "name": "205th Tank Brigade (36th Army forward detachment)",
+   "sh": "205 TB",
+   "nation": "SU",
+   "branch": "army",
+   "level": "brigade",
+   "note": "Maj Gen V.A. Burmasov's forward detachment was built on Lt Col N.A. Kurnosov's 205th Tank Brigade with a truck-borne rifle regiment and artillery. It raced 100 km to Hailar on 9 August, then led the 2nd Rifle Corps east toward Yakoshih. Glantz calls it the deepest independent raid by a unit of its size in the campaign. [[bk:glantz-august-storm:193]] [[bk:glantz-august-storm:194]] [[bk:glantz-august-storm:205]]",
+   "src": [
+    "bk:glantz-august-storm:193",
+    "bk:glantz-august-storm:194",
+    "bk:glantz-august-storm:205"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-08",
+     "place": "Pad Klimechi, Argun River",
+     "ll": [
+      119.095,
+      50.365
+     ],
+     "q": "approx",
+     "r": 25,
+     "vs": [],
+     "note": "The brigade was concentrating there on the evening of 8 August. [[bk:glantz-august-storm:196]]",
+     "src": [
+      "bk:glantz-august-storm:196"
+     ]
+    },
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-10",
+     "place": "Hailar",
+     "ll": [
+      119.7,
+      49.2
+     ],
+     "q": "sure",
+     "r": 15,
+     "vs": [
+      "f-imb80"
+     ],
+     "note": "It left at 0600, finished crossing the Argun at 1500, took the Hailar Ho railway bridge at 2130 and captured the station at 2300, a raid of 100 km in under 12 hours. Fire from the Oboto hills stopped it, and the 152nd Rifle Regiment arrived late on 10 August. The brigade was pulled out at 2400 on 10 August. [[bk:glantz-august-storm:198]] [[bk:glantz-august-storm:199]] [[bk:glantz-august-storm:200]]",
+     "src": [
+      "bk:glantz-august-storm:198",
+      "bk:glantz-august-storm:199",
+      "bk:glantz-august-storm:200"
+     ]
+    },
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-11",
+     "place": "Hako station, between Hailar and Yakoshih",
+     "ll": [
+      120.2,
+      49.25
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [],
+     "note": "The brigade went back to lead the 2nd Rifle Corps east into the Khingans. [[bk:glantz-august-storm:200]] [[bk:glantz-august-storm:203]]",
+     "src": [
+      "bk:glantz-august-storm:200",
+      "bk:glantz-august-storm:203"
+     ]
+    },
+    {
+     "from": "1945-08-12",
+     "to": "1945-08-13",
+     "place": "Yakoshih (Yakeshi)",
+     "ll": [
+      120.733,
+      49.283
+     ],
+     "q": "sure",
+     "r": 15,
+     "vs": [
+      "f-d119"
+     ],
+     "note": "With the 2nd Corps and the 275th Division it caught the 119th Division's rear guard and White Russian Cossacks, and on 13 August the Japanese were smashed and pushed south toward Wunuerh. [[bk:glantz-august-storm:203]]",
+     "src": [
+      "bk:glantz-august-storm:203"
+     ]
+    },
+    {
+     "from": "1945-08-14",
+     "to": "1945-08-18",
+     "place": "Khingan pass toward Pokotu (Boketu)",
+     "ll": [
+      121.91,
+      48.757
+     ],
+     "q": "disputed",
+     "r": 60,
+     "vs": [
+      "f-d119"
+     ],
+     "note": "Glantz says the 119th Division's retreat delayed the army's passage of the pass by four days. Senshi 73 says the mobile units took Boketu on 13 and 14 August. [[bk:glantz-august-storm:205]] [[bk:senshi-073:509]]",
+     "src": [
+      "bk:glantz-august-storm:205",
+      "bk:senshi-073:509"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "su-2rc",
+   "name": "2nd Rifle Corps",
+   "sh": "2 RC",
+   "nation": "SU",
+   "branch": "army",
+   "level": "corps",
+   "note": "Lt Gen A.I. Lopatin's corps (103rd, 275th and 292nd Rifle Divisions) formed the 36th Army's southern wing. It went east from the Argun to Sanho and Nazhikbulak and then struck the Japanese 119th Division at Yakoshih. [[bk:glantz-august-storm:193]] [[bk:glantz-august-storm:200]] [[bk:glantz-august-storm:203]]",
+   "src": [
+    "bk:glantz-august-storm:193",
+    "bk:glantz-august-storm:200",
+    "bk:glantz-august-storm:203"
+   ],
+   "rows": [
+    {
+     "from": "1945-08-08",
+     "to": "1945-08-08",
+     "place": "Argun River, Staro-Tsurukhaitui to Belaia Glinka",
+     "ll": [
+      119.095,
+      50.365
+     ],
+     "q": "sure",
+     "r": 20,
+     "vs": [],
+     "note": "The 103rd and 292nd Divisions stood in the jumping-off positions with the 275th in reserve. [[bk:glantz-august-storm:196]]",
+     "src": [
+      "bk:glantz-august-storm:196"
+     ]
+    },
+    {
+     "from": "1945-08-09",
+     "to": "1945-08-10",
+     "place": "East of the Argun, Sanho (Dragotsenka)",
+     "ll": [
+      119.8,
+      50.1
+     ],
+     "q": "approx",
+     "r": 60,
+     "vs": [
+      "f-imb80"
+     ],
+     "note": "The corps went 60 km east from the river and cleared the post at Sanho by 10 August. The exact place is not given. [[bk:glantz-august-storm:200]]",
+     "src": [
+      "bk:glantz-august-storm:200"
+     ]
+    },
+    {
+     "from": "1945-08-11",
+     "to": "1945-08-11",
+     "place": "Nazhikbulak, toward Yakoshih",
+     "ll": [
+      120.2,
+      49.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "vs": [],
+     "note": "The corps moved south via Nazhikbulak toward Yakoshih. [[bk:glantz-august-storm:200]]",
+     "src": [
+      "bk:glantz-august-storm:200"
+     ]
+    },
+    {
+     "from": "1945-08-12",
+     "to": "1945-08-13",
+     "place": "Yakoshih (Yakeshi)",
+     "ll": [
+      120.733,
+      49.283
+     ],
+     "q": "sure",
+     "r": 15,
+     "vs": [
+      "f-d119"
+     ],
+     "note": "Led by the 205th Tank Brigade, it caught the rear guard of the Japanese 119th Division and the Cossacks. The 275th Division joined, and the Japanese were smashed on 13 August. [[bk:glantz-august-storm:203]]",
+     "src": [
+      "bk:glantz-august-storm:203"
+     ]
+    }
+   ]
+  }
+ ]
+}

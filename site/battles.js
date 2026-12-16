@@ -33,7 +33,7 @@ const BGRP=[['islands','Island battles','Guadalcanal to Okinawa: the garrisons o
  ['philippines','The Philippines','The conquest of 1941-42 and the defence of Leyte and Luzon in 1944-45.',['philippines']],
  ['burma','Burma and Malaya','From the drive on Singapore and the conquest of Burma to Imphal, the Irrawaddy and the retreat to the Sittang.',['malaya','burma42','arakan','imphal','northburma','meiktila']],
  ['china','China','The war of 1937-45 in China: Shanghai and Nanjing, Xuzhou and Wuhan, the Changsha battles and Ichi-Go.',['shanghai37','xuzhou','wuhan','changsha','ichigo']],
- ['manchuria','Manchuria and Mongolia','The Kwantung Army from the Mukden Incident to Nomonhan and the Soviet invasion of August 1945.',['mukden31','nomonhan','manchuria45']]];
+ ['manchuria','Manchuria and Mongolia','The Kwantung Army from the Mukden Incident to Nomonhan and the Soviet invasion of August 1945.',['mukden31','changkufeng','nomonhan','manchuria45']]];
 const bgOf=b=>b.group||(BGRP.find(g=>g[3].includes(b.id))||['islands'])[0];
 function bcard(b){const u=[...new Set(b.forces.map(f=>f.unit).filter(i=>i&&U[i]))];return`<div class="it ev"><a class="ct" href="#battle-${b.id}"><b>${esc(b.title)}</b></a><span class="ja" lang="ja">${esc(b.ja)}</span><small>${fd(b.from)} – ${fd(b.to)}, ${esc(b.place)}</small><p>${tx(b.lead)}</p><span class="chips">${u.map(i=>chipL(U[i],day(b.to),'unit')).join('')}</span></div>`}
 function viewBattles(g){const G=BGRP.find(x=>x[0]===g),L=[...X.battles].sort((a,b)=>a.from<b.from?-1:1);
