@@ -20,7 +20,7 @@ os.makedirs(os.path.join(OUT, 'dossiers'), exist_ok=True)
 # ---- source ranks (fixed for everyone; see research/survey/RULES.md)
 RANK = {}
 for b in ('senshi-001', 'senshi-027', 'senshi-050', 'senshi-055', 'senshi-073', 'senshi-084', 'senshi-086', 'senshi-089', 'senshi-090',
-          'macarthur-2a', 'macarthur-2b', 'he-8years'):
+          'macarthur-2a', 'macarthur-2b', 'he-8years', 'senshi-004', 'senshi-005', 'senshi-015', 'senshi-016', 'senshi-025', 'senshi-030'):
     RANK[b] = 'A'
 for b in ('hata-jiten', 'ness-1', 'ness-2', 'rottman-usmc', 'zh-atlas', 'hsu-chang'):
     RANK[b] = 'B'
@@ -29,8 +29,14 @@ for b in ('coox-nomonhan', 'glantz-august-storm', 'drea-imperial', 'drea-service
           'guo-zhengmian', 'tm1942', 'tm1944', 'scott-emblems', 'pacificwar-4143'):
     RANK[b] = 'C'
 for b in ('dunnigan-encyc', 'pacific-companion', 'edgerton-warriors', 'jowett-1', 'jowett-allies', 'warner1', 'warner2',
-          'rottman-conquest', 'rottman-south'):
+          'rottman-conquest', 'rottman-south', 'hartendorp-1', 'hartendorp-2', 'lapham-raiders', 'hunt-behind', 'terraced-hell', 'owens-eyedeep'):
     RANK[b] = 'D'
+for b in ('ness-kangzhan', 'qi-nra-yange'):
+    RANK[b] = 'B'
+# US Army official histories: C for the Japanese side (rank A for US forces); scholarly works on the Philippines and China
+for b in ('smith-triumph', 'romanus-mission', 'romanus-command', 'romanus-cbi', 'dorn-sino', 'tarling-rampage', 'villanueva-awaiting',
+          'lu-xinbian-2', 'liu-kangri-lunji'):
+    RANK[b] = 'C'
 # books whose text layer is known to be poor (digit slips): a note read from text is "text-poor"
 POOR = {'hata-jiten', 'coox-nomonhan', 'senshi-086', 'senshi-089', 'senshi-090', 'senshi-050', 'senshi-055', 'senshi-084', 'he-8years', 'guo-zhengmian'}
 

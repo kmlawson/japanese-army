@@ -24,7 +24,8 @@
       "bk:hsu-chang:291",
       "bk:hsu-chang:312",
       "zh:国民革命军第四十六军"
-     ]
+     ],
+     "hq": true
     },
     {
      "from": "1939-11-15",
@@ -730,6 +731,22 @@
    "src": [
     "zh:国民革命军第四十六军",
     "bk:hsu-chang:343"
+   ],
+   "parents": [
+    {
+     "id": "c-a84",
+     "from": "1938-06",
+     "src": [
+      "bk:qi-nra-yange:473"
+     ]
+    },
+    {
+     "id": "c-a46",
+     "from": "1939-02",
+     "src": [
+      "bk:qi-nra-yange:539"
+     ]
+    }
    ]
   },
   {
@@ -761,6 +778,15 @@
    "src": [
     "zh:国民革命军第四十六军",
     "bk:hsu-chang:431"
+   ],
+   "parents": [
+    {
+     "id": "c-a46",
+     "from": "1939-02",
+     "src": [
+      "bk:qi-nra-yange:539"
+     ]
+    }
    ]
   },
   {

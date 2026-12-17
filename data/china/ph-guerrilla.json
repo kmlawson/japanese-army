@@ -1,0 +1,839 @@
+{
+ "group": "ph-guerrilla",
+ "units": [
+  {
+   "id": "pg-thorp",
+   "name": "Thorp's command (first Luzon guerrilla headquarters)",
+   "short": "Thorp",
+   "zh": "",
+   "side": "pgu",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-03-06",
+     "to": "1942-08-28",
+     "place": "Mount Pinatubo foothills (Camp Sanchez, then Timbo), near Porac, Pampanga",
+     "ll": [
+      120.542,
+      15.071
+     ],
+     "q": "approx",
+     "r": 25,
+     "cmd": "Claude Thorp",
+     "note": "Claude Thorp commissioned Mario Pamintuan near Porac on 6 March 1942 and set up his headquarters at Camp Four, also called Camp Sanchez, on a plateau of Mount Pinatubo overlooking Clark Field [[bk:lapham-raiders:18]][[bk:lapham-raiders:19]]. The camp was an observation post that radioed the departure of Japanese aircraft from Clark Field until Bataan fell on 9 April [[bk:lapham-raiders:19]]. His headquarters was later at Timbo, which Japanese raiders hit on the night of 28 August 1942, catching only servants [[bk:lapham-raiders:48]]. The map marker is at Porac; neither camp is in the gazetteer, so it covers the Pinatubo foothills.",
+     "src": [
+      "bk:lapham-raiders:18",
+      "bk:lapham-raiders:19",
+      "bk:lapham-raiders:48"
+     ]
+    },
+    {
+     "from": "1942-08-29",
+     "to": "1942-10-29",
+     "place": "Santa Juliana, Capas, Tarlac",
+     "ll": [
+      120.429,
+      15.328
+     ],
+     "q": "approx",
+     "r": 10,
+     "cmd": "Claude Thorp",
+     "note": "Thorp moved to Santa Juliana in Tarlac, where Marcos Laxamana betrayed him and Japanese raiders captured him on 29 October 1942; he was later executed [[bk:lapham-raiders:48]][[bk:lapham-raiders:49]]. Hunt dates his capture to fall 1942 [[bk:hunt-behind:77]].",
+     "src": [
+      "bk:hunt-behind:77",
+      "bk:lapham-raiders:48",
+      "bk:lapham-raiders:49"
+     ]
+    }
+   ],
+   "note": "Major (later Colonel) Claude Thorp, provost marshal at Fort Stotsenberg, held MacArthur's authority to organize guerrillas behind the Japanese lines and was for a time the only authorized guerrilla commander on Luzon [[bk:villanueva-awaiting:27]]. His command split among his officers after his capture in October 1942 [[bk:villanueva-awaiting:27]].",
+   "src": [
+    "bk:hunt-behind:77",
+    "bk:lapham-raiders:18",
+    "bk:lapham-raiders:19",
+    "bk:lapham-raiders:48",
+    "bk:lapham-raiders:49",
+    "bk:villanueva-awaiting:27"
+   ]
+  },
+  {
+   "id": "pg-lgaf",
+   "name": "Luzon Guerrilla Armed Forces (Lapham)",
+   "short": "LGAF",
+   "zh": "",
+   "side": "pgu",
+   "level": "army",
+   "parent": "pg-thorp",
+   "rows": [
+    {
+     "from": "1942-05",
+     "to": "1945-01-27",
+     "place": "Umingan, Pangasinan",
+     "ll": [
+      120.798,
+      15.9
+     ],
+     "q": "approx",
+     "r": 10,
+     "cmd": "Robert Lapham",
+     "note": "Umingan and its surroundings became Robert Lapham's base from May 1942; he first set up in a barrio a mile or so outside the town and called Umingan his headquarters for the rest of the war [[bk:lapham-raiders:27]][[bk:lapham-raiders:88]]. By the end of May Squadron 111 at Umingan and Albert Short's Squadron 300 at Lupao were each company strength and formed the nucleus of the force [[bk:lapham-raiders:27]][[bk:lapham-raiders:28]]. In June 1942 he added a mountain command post, Camp Manchuria, several kilometers up a creek [[bk:lapham-raiders:32]]. The source does not date his move to Guimba, so this row ends the day before the first dated mention there.",
+     "src": [
+      "bk:lapham-raiders:27",
+      "bk:lapham-raiders:28",
+      "bk:lapham-raiders:32",
+      "bk:lapham-raiders:88"
+     ]
+    },
+    {
+     "from": "1945-01-28",
+     "to": "1945-08",
+     "place": "Guimba, Nueva Ecija",
+     "ll": [
+      120.768,
+      15.661
+     ],
+     "q": "approx",
+     "r": 10,
+     "cmd": "Robert Lapham",
+     "note": "When the Rangers set out for the Cabanatuan raid at the end of January 1945 Lapham's headquarters was in Guimba [[bk:lapham-raiders:187]]. Sixth Army took operational control of the force on 8 January and Lapham formed the 1st Infantry Regiment (LGAF) at Rosales by 20 January [[bk:lapham-raiders:172]][[bk:lapham-raiders:184]]. Hunt's photograph shows Lapham and Harry McKenzie at Rosales in late January [[bk:hunt-behind:ps6]]. After Lapham broke his shoulder in spring 1945 command passed to McKenzie and then to Alfonso Arellano; the squadrons were released and disbanded after the surrender [[bk:lapham-raiders:190]][[bk:lapham-raiders:241]].",
+     "src": [
+      "bk:hunt-behind:ps6",
+      "bk:lapham-raiders:172",
+      "bk:lapham-raiders:184",
+      "bk:lapham-raiders:187",
+      "bk:lapham-raiders:190",
+      "bk:lapham-raiders:241"
+     ]
+    }
+   ],
+   "note": "Robert Lapham's Luzon Guerrilla Armed Forces grew from a nucleus in Pangasinan and Nueva Ecija to about 13,000 certified men in Pangasinan, Nueva Ecija and Tarlac [[bk:lapham-raiders:55]]. Lapham took the name Luzon Guerrilla Armed Forces; Hunt and Villanueva write it as Luzon Guerrilla Forces and Luzon Guerrilla Army Forces [[bk:hunt-behind:ps6]][[bk:villanueva-awaiting:28]]. Thorp recognized the unit in 1942, and from 1944 it dealt with SWPA directly [[bk:lapham-raiders:115]].",
+   "src": [
+    "bk:hunt-behind:ps6",
+    "bk:lapham-raiders:115",
+    "bk:lapham-raiders:172",
+    "bk:lapham-raiders:184",
+    "bk:lapham-raiders:187",
+    "bk:lapham-raiders:190",
+    "bk:lapham-raiders:241",
+    "bk:lapham-raiders:27",
+    "bk:lapham-raiders:28",
+    "bk:lapham-raiders:32",
+    "bk:lapham-raiders:55",
+    "bk:lapham-raiders:88",
+    "bk:villanueva-awaiting:28"
+   ],
+   "parents": [
+    {
+     "id": "pg-thorp",
+     "from": "1942-05",
+     "to": "1942-10-29",
+     "src": [
+      "bk:lapham-raiders:27",
+      "bk:lapham-raiders:48"
+     ],
+     "note": "Lapham answered to Thorp until his capture."
+    }
+   ]
+  },
+  {
+   "id": "pg-hunt",
+   "name": "Pangasinan command (Ray Hunt, LGAF)",
+   "short": "Hunt",
+   "zh": "",
+   "side": "pgu",
+   "level": "div",
+   "parent": "pg-lgaf",
+   "rows": [
+    {
+     "from": "1944-06-21",
+     "to": "1945-05",
+     "place": "Pangasinan Province (Urdaneta as central town)",
+     "ll": [
+      120.571,
+      15.976
+     ],
+     "q": "approx",
+     "r": 45,
+     "cmd": "Ray Hunt",
+     "note": "Lapham's letter of 21 June 1944 gave Ray Hunt command of Pangasinan, leaving Albert Hendrickson Tarlac [[bk:hunt-behind:158]][[bk:hunt-behind:162]]. Hunt moved about the rice fields of Tarlac and Pangasinan rather than keeping a fixed base [[bk:hunt-behind:96]]. His headquarters detachment raided the Japanese garrison at San Quintin on 4 January 1945 [[bk:hunt-behind:183]]. He divided the province into four sectors and had about 3,400 irregulars [[bk:hunt-behind:167]][[bk:hunt-behind:216]]. The source gives no fixed headquarters town for this period, so the marker is at Urdaneta and covers the province.",
+     "src": [
+      "bk:hunt-behind:158",
+      "bk:hunt-behind:162",
+      "bk:hunt-behind:167",
+      "bk:hunt-behind:183",
+      "bk:hunt-behind:216",
+      "bk:hunt-behind:96"
+     ]
+    },
+    {
+     "from": "1945-05",
+     "to": "1945-08",
+     "place": "Rosales, Pangasinan",
+     "ll": [
+      120.633,
+      15.894
+     ],
+     "q": "sure",
+     "r": 0,
+     "cmd": "Ray Hunt",
+     "note": "In late spring 1945 Hunt left the Villa Verde Trail battle zone, moved to Rosales, Pangasinan, and set up a headquarters to coordinate his guerrillas [[bk:hunt-behind:220]]. From February to June he was liaison between the 32nd Division and the attached guerrillas [[bk:hunt-behind:205]].",
+     "src": [
+      "bk:hunt-behind:205",
+      "bk:hunt-behind:220"
+     ]
+    }
+   ],
+   "note": "Ray Hunt's command covered Pangasinan under Lapham; Volckmann also claimed the province and threatened Hunt with court-martial, and Lapham told him to ignore it [[bk:hunt-behind:162]].",
+   "src": [
+    "bk:hunt-behind:158",
+    "bk:hunt-behind:162",
+    "bk:hunt-behind:167",
+    "bk:hunt-behind:183",
+    "bk:hunt-behind:205",
+    "bk:hunt-behind:216",
+    "bk:hunt-behind:220",
+    "bk:hunt-behind:96"
+   ],
+   "parents": [
+    {
+     "id": "pg-lgaf",
+     "from": "1944-06-21",
+     "src": [
+      "bk:hunt-behind:158"
+     ],
+     "note": "Appointed by Lapham."
+    }
+   ]
+  },
+  {
+   "id": "pg-anderson",
+   "name": "Anderson's command (Bulacan, later Anderson Battalion)",
+   "short": "Anderson",
+   "zh": "",
+   "side": "pgu",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-07",
+     "to": "1945-01-08",
+     "place": "Bulacan Province (Malolos as central town)",
+     "ll": [
+      120.81,
+      14.844
+     ],
+     "q": "approx",
+     "r": 40,
+     "cmd": "Bernard Anderson",
+     "note": "Barker gave Bernard Anderson the guerrillas of the Bulacan area in July 1942 [[bk:villanueva-awaiting:28]]. Several of his squadrons there surrendered to the Japanese in January 1943 after punitive expeditions [[bk:villanueva-awaiting:85]]. Lapham describes him as seldom leaving a mountain stronghold that was distant and hard to find [[bk:lapham-raiders:112]]. In 1944 submarines landed supplies for him and he mediated between the Hunters and Marking's guerrillas [[bk:lapham-raiders:70]][[bk:villanueva-awaiting:74]]. SWPA put his force under Sixth Army control on 8 January 1945, when he fought as the Anderson Battalion in central and eastern Luzon [[bk:lapham-raiders:172]][[bk:villanueva-awaiting:137]]. The sources name the province, not a camp, so the marker is at Malolos.",
+     "src": [
+      "bk:lapham-raiders:112",
+      "bk:lapham-raiders:172",
+      "bk:lapham-raiders:70",
+      "bk:villanueva-awaiting:137",
+      "bk:villanueva-awaiting:28",
+      "bk:villanueva-awaiting:74",
+      "bk:villanueva-awaiting:85"
+     ]
+    }
+   ],
+   "note": "Bernard Anderson, an Air Corps officer, began as Barker's chief of staff and became an independent commander who quarreled with Ramsey over who led Luzon [[bk:villanueva-awaiting:27]][[bk:lapham-raiders:112]].",
+   "src": [
+    "bk:lapham-raiders:112",
+    "bk:lapham-raiders:172",
+    "bk:lapham-raiders:70",
+    "bk:villanueva-awaiting:137",
+    "bk:villanueva-awaiting:27",
+    "bk:villanueva-awaiting:28",
+    "bk:villanueva-awaiting:74",
+    "bk:villanueva-awaiting:85"
+   ]
+  },
+  {
+   "id": "pg-eclga",
+   "name": "East Central Luzon Guerrilla Area (Barker, then Ramsey)",
+   "short": "ECLGA",
+   "zh": "",
+   "side": "pgu",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-06",
+     "to": "1943-01-13",
+     "place": "Zambales foothills (Fassoth camp, near Botolan)",
+     "ll": [
+      120.025,
+      15.29
+     ],
+     "q": "approx",
+     "r": 40,
+     "cmd": "Joseph Barker",
+     "note": "In mid-June 1942 Joseph Barker led men from the Fassoth camp in the Zambales foothills to Thorp, who gave him the East Central Luzon Guerrilla Area, with Edwin Ramsey and Bernard Anderson under him [[bk:lapham-raiders:35]][[bk:lapham-raiders:36]]. Ramsey reached the Fassoth camp on 5 July 1942 [[bk:lapham-raiders:111]]. The camp is not in the gazetteer; the marker is at Botolan in the Zambales foothills. Barker was captured in Manila on 14 January 1943 [[bk:lapham-raiders:111]].",
+     "src": [
+      "bk:lapham-raiders:111",
+      "bk:lapham-raiders:35",
+      "bk:lapham-raiders:36"
+     ]
+    },
+    {
+     "from": "1943-01-14",
+     "to": "1943-06",
+     "place": "Bayambang, Pangasinan",
+     "ll": [
+      120.456,
+      15.813
+     ],
+     "q": "approx",
+     "r": 15,
+     "cmd": "Edwin Ramsey",
+     "note": "After Barker's capture Ramsey proclaimed himself Thorp's heir [[bk:lapham-raiders:111]]. Lapham says Ramsey had his central headquarters at Bayambang before he moved it to the Manila area [[bk:lapham-raiders:63]]. The source does not date the move, so the end of this row is a judgment based on Ramsey and Lapham meeting about the start of May 1943 and travelling down the Agno River [[bk:lapham-raiders:56]][[bk:lapham-raiders:57]].",
+     "src": [
+      "bk:lapham-raiders:111",
+      "bk:lapham-raiders:56",
+      "bk:lapham-raiders:57",
+      "bk:lapham-raiders:63"
+     ]
+    },
+    {
+     "from": "1943-07",
+     "to": "1945-01-08",
+     "place": "Manila and its surroundings",
+     "ll": [
+      120.982,
+      14.604
+     ],
+     "q": "approx",
+     "r": 30,
+     "cmd": "Edwin Ramsey",
+     "note": "Ramsey moved his central headquarters to the vicinity of Manila in 1943 because more information about the Japanese came through the city [[bk:lapham-raiders:63]]. Villanueva estimates his force at about 40,000, a quarter of them armed, when the Lingayen landing came [[bk:villanueva-awaiting:128]].",
+     "src": [
+      "bk:lapham-raiders:63",
+      "bk:villanueva-awaiting:128"
+     ]
+    }
+   ],
+   "note": "Barker held Thorp's East Central Luzon command until his capture in January 1943; Ramsey, his adjutant, then claimed authority over most of Luzon, a claim Lapham and Anderson did not accept [[bk:lapham-raiders:112]][[bk:lapham-raiders:113]].",
+   "src": [
+    "bk:lapham-raiders:111",
+    "bk:lapham-raiders:112",
+    "bk:lapham-raiders:113",
+    "bk:lapham-raiders:35",
+    "bk:lapham-raiders:36",
+    "bk:lapham-raiders:56",
+    "bk:lapham-raiders:57",
+    "bk:lapham-raiders:63",
+    "bk:villanueva-awaiting:128"
+   ],
+   "parents": [
+    {
+     "id": "pg-thorp",
+     "from": "1942-06",
+     "to": "1942-10-29",
+     "src": [
+      "bk:lapham-raiders:35"
+     ],
+     "note": "Created by Thorp."
+    }
+   ]
+  },
+  {
+   "id": "pg-usafip-nl",
+   "name": "United States Armed Forces in the Philippines, North Luzon (USAFIP-NL)",
+   "short": "USAFIP",
+   "zh": "",
+   "side": "pgu",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-10",
+     "to": "1945-01-31",
+     "place": "Northern Luzon mountains (Baguio as nearest town)",
+     "ll": [
+      120.593,
+      16.412
+     ],
+     "q": "approx",
+     "r": 150,
+     "cmd": "Martin Moses and Arthur Noble; from June 1943 Russell Volckmann",
+     "note": "Martin Moses and Arthur Noble formed the North Luzon Command and claimed about 6,000 men in a dozen groups; Japanese forces captured them on 2 or 3 June 1943 and executed them later [[bk:hunt-behind:82]][[bk:hunt-behind:83]][[bk:villanueva-awaiting:83]]. Russell Volckmann took over, divided northern Luzon into seven districts and built a staff on the lines of a division headquarters [[bk:hunt-behind:85]][[bk:villanueva-awaiting:101]]. Hunt puts his headquarters well up in the mountains of the far north [[bk:hunt-behind:96]]. No source gives a dated camp for these years, so the marker is at Baguio and the radius covers the Cordillera and the Ilocos coast. Hunt gives 3 June, Villanueva 2 June, for the capture.",
+     "src": [
+      "bk:hunt-behind:82",
+      "bk:hunt-behind:83",
+      "bk:hunt-behind:85",
+      "bk:hunt-behind:96",
+      "bk:villanueva-awaiting:101",
+      "bk:villanueva-awaiting:83"
+     ]
+    },
+    {
+     "from": "1945-02",
+     "to": "1945-08",
+     "place": "Darigayos Cove (Luna), La Union",
+     "ll": [
+      120.376,
+      16.853
+     ],
+     "q": "approx",
+     "r": 8,
+     "cmd": "Russell Volckmann",
+     "note": "At the start of February 1945 Volckmann's headquarters was at Darigayos Cove on the coast about fifteen miles north of San Fernando, La Union [[bk:smith-triumph:466]]. Sixth Army had taken control of the force on 13 January; it had five regiments, the 11th, 14th, 15th, 66th and 121st, and by the end of February it held most of the west coast north of San Fernando [[bk:smith-triumph:466]]. The cove is not in the gazetteer; the marker is at Luna, the nearest settlement at that distance north of San Fernando. The fight for Bessang Pass ended on 14 June [[bk:smith-triumph:555]].",
+     "src": [
+      "bk:smith-triumph:466",
+      "bk:smith-triumph:555"
+     ]
+    }
+   ],
+   "note": "Volckmann's force had about 8,000 men on 9 January 1945, of whom 2,000 were well armed, and reached 18,000 within two months [[bk:smith-triumph:466]]. Lapham counts 22,000 on the postwar rolls [[bk:lapham-raiders:226]].",
+   "src": [
+    "bk:hunt-behind:82",
+    "bk:hunt-behind:83",
+    "bk:hunt-behind:85",
+    "bk:hunt-behind:96",
+    "bk:lapham-raiders:226",
+    "bk:smith-triumph:466",
+    "bk:smith-triumph:555",
+    "bk:villanueva-awaiting:101",
+    "bk:villanueva-awaiting:83"
+   ]
+  },
+  {
+   "id": "pg-hunters",
+   "name": "Hunters ROTC (Adevoso and Ver)",
+   "short": "Hunters",
+   "zh": "",
+   "side": "pgu",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-04-05",
+     "to": "1942-04-06",
+     "place": "Antipolo and Teresa, Rizal",
+     "ll": [
+      121.123,
+      14.626
+     ],
+     "q": "approx",
+     "r": 10,
+     "cmd": "Eleuterio Adevoso and Miguel Ver",
+     "note": "On 5 April 1942 Adevoso led thirteen cadets to the mountains of Antipolo and Teresa to set up the group's first field headquarters; Mike Ver followed with sixty more the next day [[bk:villanueva-awaiting:26]].",
+     "src": [
+      "bk:villanueva-awaiting:26"
+     ]
+    },
+    {
+     "from": "1942-04-07",
+     "to": "1945-08",
+     "place": "Rizal mountains (Banaba, near Antipolo)",
+     "ll": [
+      121.123,
+      14.626
+     ],
+     "q": "approx",
+     "r": 25,
+     "cmd": "Eleuterio Adevoso",
+     "note": "The first camp lay barely a hundred yards from a national road, so the group moved to a more remote spot at Banaba in the mountains of Rizal [[bk:villanueva-awaiting:26]]. It fought Marking's guerrillas in the same area from 1943 and retreated to the Antipolo mountains after a three-way fight in May 1944 [[bk:villanueva-awaiting:25]][[bk:villanueva-awaiting:74]]. Its 2nd Battalion, 44th Regiment, had a hospital at Calubcob that Japanese and militia raided on 7 December 1944 [[bk:villanueva-awaiting:80]]. About 100 Hunters joined the Los Banos raid on 23 February 1945 [[bk:villanueva-awaiting:136]]. The Banaba near Antipolo is not in the gazetteer, so the marker is at Antipolo.",
+     "src": [
+      "bk:villanueva-awaiting:136",
+      "bk:villanueva-awaiting:25",
+      "bk:villanueva-awaiting:26",
+      "bk:villanueva-awaiting:74",
+      "bk:villanueva-awaiting:80"
+     ]
+    }
+   ],
+   "note": "The Hunters grew from cadets of the Philippine Military Academy and ROTC, whom MacArthur demobilized in December 1941 [[bk:villanueva-awaiting:25]]. They raided the Union College armory in Manila in June 1942 for about 500 rifles and later became a pseudo-division with a US-style staff [[bk:villanueva-awaiting:102]][[bk:villanueva-awaiting:101]].",
+   "src": [
+    "bk:villanueva-awaiting:101",
+    "bk:villanueva-awaiting:102",
+    "bk:villanueva-awaiting:136",
+    "bk:villanueva-awaiting:25",
+    "bk:villanueva-awaiting:26",
+    "bk:villanueva-awaiting:74",
+    "bk:villanueva-awaiting:80"
+   ]
+  },
+  {
+   "id": "pg-marking",
+   "name": "Marking's Guerrillas (Fil-American Yay Regiment)",
+   "short": "Marking",
+   "zh": "",
+   "side": "pgu",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-12",
+     "to": "1944-04",
+     "place": "Antipolo, Rizal",
+     "ll": [
+      121.123,
+      14.626
+     ],
+     "q": "approx",
+     "r": 20,
+     "cmd": "Marcos Augustin (Marking)",
+     "note": "After escaping from a Japanese truck at the Calumpit bridge, Marcos Augustin made his way to Antipolo and formed his group there; by the end of 1942 it affiliated with the Fil-American Irregular Troops under Hugh Straughn [[bk:villanueva-awaiting:25]]. Yay Panlilio was his second in command [[bk:villanueva-awaiting:25]]. The source gives no month for the start, so this row begins with the end-1942 affiliation. Japanese forces swept Rizal against it for three weeks from 18 April 1943 [[bk:villanueva-awaiting:87]].",
+     "src": [
+      "bk:villanueva-awaiting:25",
+      "bk:villanueva-awaiting:87"
+     ]
+    },
+    {
+     "from": "1944-05",
+     "to": "1944-08",
+     "place": "Baras, Rizal",
+     "ll": [
+      121.266,
+      14.517
+     ],
+     "q": "approx",
+     "r": 8,
+     "cmd": "Marcos Augustin (Marking)",
+     "note": "In 1944 Japanese troops, taking advantage of the feud with the Hunters, attacked Marking's lightly defended main base camp in the town of Baras; many escaped. The source dates the feud to spring and summer 1944 and its end to August, not the raid itself [[bk:villanueva-awaiting:74]].",
+     "src": [
+      "bk:villanueva-awaiting:74"
+     ]
+    },
+    {
+     "from": "1945-05-09",
+     "to": "1945-05-17",
+     "place": "Ipo Dam, Norzagaray, Bulacan",
+     "ll": [
+      121.049,
+      14.911
+     ],
+     "q": "approx",
+     "r": 8,
+     "cmd": "Marcos Augustin (Marking)",
+     "note": "About 3,000 of Marking's men advanced independently from the northwest alongside the US 43rd Division to seize Ipo Dam: Mount Kabuyao on 9 May, Four-Cornered Hill on 12 May, and the north end of the dam on 17 May [[bk:villanueva-awaiting:133]]. The source names the dam, not the town; Norzagaray is the town where it stands.",
+     "src": [
+      "bk:villanueva-awaiting:133"
+     ]
+    }
+   ],
+   "note": "Marking's Regiment grew from a group at Antipolo to several thousand men by the Lingayen landing [[bk:villanueva-awaiting:128]]. Its men also secured the beach at the Los Banos raid [[bk:villanueva-awaiting:136]].",
+   "src": [
+    "bk:villanueva-awaiting:128",
+    "bk:villanueva-awaiting:133",
+    "bk:villanueva-awaiting:136",
+    "bk:villanueva-awaiting:25",
+    "bk:villanueva-awaiting:74",
+    "bk:villanueva-awaiting:87"
+   ]
+  },
+  {
+   "id": "pg-huk",
+   "name": "Hukbalahap (People's Anti-Japanese Army)",
+   "short": "Huk",
+   "zh": "",
+   "side": "huk",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-03",
+     "to": "1945-02",
+     "place": "Mount Arayat and the Pampanga plain (Arayat)",
+     "ll": [
+      120.77,
+      15.15
+     ],
+     "q": "approx",
+     "r": 45,
+     "cmd": "Luis Taruc and Casto Alejandrino",
+     "note": "Dissident groups met between Cabiao and Arayat, near Mount Arayat and the Candaba swamp, in March 1942 and formed the Hukbalahap with a military committee of Luis Taruc, Casto Alejandrino, Bernardo Poblete and Dayang-Dayang [[bk:owens-eyedeep:133]][[bk:owens-eyedeep:134]]. Hartendorp says it operated in Pampanga, Tarlac, Nueva Ecija, Bulacan, Laguna and parts of Pangasinan and Tayabas [[bk:hartendorp-2:642]]. In March 1943 a 5,000-man Japanese operation against the Huks' Mount Arayat base lasted ten days, took just under a hundred prisoners and disrupted fourteen squadrons [[bk:villanueva-awaiting:88]]. Lapham found southern Tarlac and southern Nueva Ecija held by the Huks [[bk:lapham-raiders:61]][[bk:lapham-raiders:134]]. The marker is at Arayat with a radius for the central plain.",
+     "src": [
+      "bk:hartendorp-2:642",
+      "bk:lapham-raiders:134",
+      "bk:lapham-raiders:61",
+      "bk:owens-eyedeep:133",
+      "bk:owens-eyedeep:134",
+      "bk:villanueva-awaiting:88"
+     ]
+    },
+    {
+     "from": "1945-03-15",
+     "to": "1945-04",
+     "place": "Candating, Pampanga",
+     "ll": [
+      120.818,
+      15.151
+     ],
+     "q": "approx",
+     "r": 8,
+     "cmd": "Luis Taruc and Casto Alejandrino",
+     "note": "Freed on 15 March 1945 and repudiating the agreement signed with US counterintelligence, Taruc and Alejandrino reassembled their squadrons in the Candaba swamp and the barrios near Mount Arayat and set up a headquarters at Candating [[bk:owens-eyedeep:166]]. They surrendered to Owens at an Easter meeting at Arayat and were sent to Palawan [[bk:owens-eyedeep:187]][[bk:owens-eyedeep:191]]. Owens dates the meeting after a 6 April entry, though Easter fell on 1 April.",
+     "src": [
+      "bk:owens-eyedeep:166",
+      "bk:owens-eyedeep:187",
+      "bk:owens-eyedeep:191"
+     ]
+    },
+    {
+     "from": "1945-04",
+     "to": "1945-08",
+     "place": "Pampanga and Nueva Ecija (Arayat)",
+     "ll": [
+      120.77,
+      15.15
+     ],
+     "q": "approx",
+     "r": 45,
+     "cmd": "Mariano Balgos",
+     "note": "With Taruc and Alejandrino on Palawan, Mariano Balgos led the Huks in Pampanga and Nueva Ecija [[bk:owens-eyedeep:199]]. In May 1945 US counterintelligence authorized a Hukbalahap regiment under Bernardo Poblete, headquartered at Minalin, Pampanga [[bk:owens-eyedeep:202]][[bk:owens-eyedeep:206]].",
+     "src": [
+      "bk:owens-eyedeep:199",
+      "bk:owens-eyedeep:202",
+      "bk:owens-eyedeep:206"
+     ]
+    }
+   ],
+   "note": "The Huks stayed outside the structure SWPA built for the other guerrillas and fought several of them over bases of support [[bk:villanueva-awaiting:76]]. Hartendorp gives about 20,000 members, 4,000 armed [[bk:hartendorp-2:642]]; Owens quotes Taruc and Alejandrino claiming about 10,000 soldiers [[bk:owens-eyedeep:135]]; Villanueva gives about 10,000 including auxiliaries [[bk:villanueva-awaiting:128]].",
+   "src": [
+    "bk:hartendorp-2:642",
+    "bk:lapham-raiders:134",
+    "bk:lapham-raiders:61",
+    "bk:owens-eyedeep:133",
+    "bk:owens-eyedeep:134",
+    "bk:owens-eyedeep:135",
+    "bk:owens-eyedeep:166",
+    "bk:owens-eyedeep:187",
+    "bk:owens-eyedeep:191",
+    "bk:owens-eyedeep:199",
+    "bk:owens-eyedeep:202",
+    "bk:owens-eyedeep:206",
+    "bk:villanueva-awaiting:128",
+    "bk:villanueva-awaiting:76",
+    "bk:villanueva-awaiting:88"
+   ]
+  },
+  {
+   "id": "pg-6md",
+   "name": "6th Military District (Free Panay Force; Peralta)",
+   "short": "6MD",
+   "zh": "",
+   "side": "pgu",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-06-10",
+     "to": "1945-03-18",
+     "place": "Panay interior (Calinog)",
+     "ll": [
+      122.567,
+      11.117
+     ],
+     "q": "approx",
+     "r": 60,
+     "cmd": "Macario Peralta",
+     "note": "After Brigadier General Albert Christie surrendered the 61st Division on 19 May 1942, about 5,000 of its troops took to the hills; on 10 June Peralta issued General Order No. 1 assuming command of the Free Panay Force and reactivated the division [[bk:villanueva-awaiting:32]][[bk:villanueva-awaiting:33]]. The guerrillas used secure base areas in the rugged interior while a small Japanese garrison held only San Jose, Capiz and Iloilo City [[bk:villanueva-awaiting:33]]. SWPA made him commander of the Sixth Military District in February 1943 [[bk:villanueva-awaiting:63]]. Japanese drives against his forces began in December 1942 [[bk:villanueva-awaiting:90]]. About 22,500 guerrillas held much of the island when the US 40th Division landed on 18 March 1945 [[bk:smith-triumph:601]]. The sources name no camp, so the marker is at Calinog, in the middle of the interior.",
+     "src": [
+      "bk:smith-triumph:601",
+      "bk:villanueva-awaiting:32",
+      "bk:villanueva-awaiting:33",
+      "bk:villanueva-awaiting:63",
+      "bk:villanueva-awaiting:90"
+     ]
+    }
+   ],
+   "note": "Macario Peralta, formerly operations officer of the 61st Division, led the Free Panay Force with the civilian guerrilla governor Tomas Confesor [[bk:villanueva-awaiting:33]]. The two feuded over money and abuses in 1944 [[bk:villanueva-awaiting:64]].",
+   "src": [
+    "bk:smith-triumph:601",
+    "bk:villanueva-awaiting:32",
+    "bk:villanueva-awaiting:33",
+    "bk:villanueva-awaiting:63",
+    "bk:villanueva-awaiting:64",
+    "bk:villanueva-awaiting:90"
+   ]
+  },
+  {
+   "id": "pg-7md",
+   "name": "7th Military District (Negros; Abcede)",
+   "short": "7MD",
+   "zh": "",
+   "side": "pgu",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-09",
+     "to": "1945-03",
+     "place": "Negros (northern and central interior; Bacolod as central town)",
+     "ll": [
+      122.95,
+      10.667
+     ],
+     "q": "approx",
+     "r": 80,
+     "cmd": "Salvador Abcede (Jesus Villamor in temporary command May 1943 to March 1944)",
+     "note": "Salvador Abcede, the ROTC commandant at Silliman University, refused to surrender and by September 1942 was consolidating the guerrillas of northern and central Negros; by the end of 1942 he led most of them as commander of the 72nd Division [[bk:villanueva-awaiting:70]][[bk:villanueva-awaiting:71]][[bk:villanueva-awaiting:32]]. Alfredo Montelibano was declared military governor of Negros and Siquijor on 16 December 1942 [[bk:villanueva-awaiting:32]]. SWPA made Negros the Seventh Military District; Villamor took temporary command from May 1943 and Abcede was approved in March 1944 [[bk:villanueva-awaiting:71]]. His force seized an airfield for the Leyte operation on 24 November 1944 [[bk:villanueva-awaiting:94]]. About 14,000 men, a little over half armed, were on the rolls by March 1945 [[bk:villanueva-awaiting:103]]. The source gives areas, not a camp; the marker is at Bacolod.",
+     "src": [
+      "bk:villanueva-awaiting:103",
+      "bk:villanueva-awaiting:32",
+      "bk:villanueva-awaiting:70",
+      "bk:villanueva-awaiting:71",
+      "bk:villanueva-awaiting:94"
+     ]
+    }
+   ],
+   "note": "Abcede ran a staffed, orderly organization on Negros with little Japanese interference in 1943, though rivals Gabriel Gador and others contested his command [[bk:villanueva-awaiting:32]].",
+   "src": [
+    "bk:villanueva-awaiting:103",
+    "bk:villanueva-awaiting:32",
+    "bk:villanueva-awaiting:70",
+    "bk:villanueva-awaiting:71",
+    "bk:villanueva-awaiting:94"
+   ]
+  },
+  {
+   "id": "pg-cebu",
+   "name": "Cebu Area Command (8th Military District; Cushing)",
+   "short": "Cebu",
+   "zh": "",
+   "side": "pgu",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-09",
+     "to": "1945-03-26",
+     "place": "Cebu (southern and central interior; Cebu City as central town)",
+     "ll": [
+      123.891,
+      10.317
+     ],
+     "q": "approx",
+     "r": 70,
+     "cmd": "James Cushing (with Harry Fenton, administration, to September 1943)",
+     "note": "Cebu guerrillas first appeared in September 1942: James Cushing in southern and central Cebu and Harry Fenton in the north; they merged in the fall under a dual command [[bk:villanueva-awaiting:34]][[bk:villanueva-awaiting:69]]. Officers led by Ricardo Estrella executed Fenton on 15 September 1943, and Cushing reorganized in December 1943 and January 1944 [[bk:villanueva-awaiting:69]][[bk:villanueva-awaiting:94]]. SWPA recognized him as commander of the Cebu Area Command in February 1944, later the 82nd Division, and Villanueva also calls it the Eighth Military District [[bk:villanueva-awaiting:94]][[bk:villanueva-awaiting:70]]. His men received the Koga papers from fishermen after the admiral's flying boat crashed on 31 March 1944 [[bk:villanueva-awaiting:95]]. About 8,500 men were on hand when the Americal Division landed on 26 March 1945 [[bk:smith-triumph:608]][[bk:smith-triumph:610]]. The sources name no camp; the marker is at Cebu City.",
+     "src": [
+      "bk:smith-triumph:608",
+      "bk:smith-triumph:610",
+      "bk:villanueva-awaiting:34",
+      "bk:villanueva-awaiting:69",
+      "bk:villanueva-awaiting:70",
+      "bk:villanueva-awaiting:94",
+      "bk:villanueva-awaiting:95"
+     ]
+    }
+   ],
+   "note": "Cushing's headquarters had US-style staff sections, and the 102nd Division garrisoning Cebu admitted it never destroyed his radio stations [[bk:villanueva-awaiting:101]][[bk:villanueva-awaiting:94]].",
+   "src": [
+    "bk:smith-triumph:608",
+    "bk:smith-triumph:610",
+    "bk:villanueva-awaiting:101",
+    "bk:villanueva-awaiting:34",
+    "bk:villanueva-awaiting:69",
+    "bk:villanueva-awaiting:70",
+    "bk:villanueva-awaiting:94",
+    "bk:villanueva-awaiting:95"
+   ]
+  },
+  {
+   "id": "pg-leyte",
+   "name": "Leyte Area Command (92nd Division; Kangleon)",
+   "short": "Leyte",
+   "zh": "",
+   "side": "pgu",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-01",
+     "to": "1944-10",
+     "place": "Leyte (Tacloban as central town)",
+     "ll": [
+      125.005,
+      11.243
+     ],
+     "q": "approx",
+     "r": 60,
+     "cmd": "Ruperto Kangleon",
+     "note": "Ruperto Kangleon escaped from a prison camp in December 1942 and called a conference of Leyte guerrilla leaders in January 1943 [[bk:villanueva-awaiting:96]]. He organized the 92nd Infantry Division (Guerrilla) on 20 April 1943 and SWPA recognized his Leyte Area Command in October 1943 over Blas Miranda's Western Leyte force [[bk:villanueva-awaiting:97]][[bk:villanueva-awaiting:46]][[bk:villanueva-awaiting:67]]. The two sides fought at Baybay in December 1943; Japanese raids then destroyed Miranda's base [[bk:villanueva-awaiting:68]]. Kangleon commanded the Leyte guerrillas at the October 1944 landings [[bk:owens-eyedeep:34]]. The sources name no camp; the marker is at Tacloban and the radius covers the island.",
+     "src": [
+      "bk:owens-eyedeep:34",
+      "bk:villanueva-awaiting:46",
+      "bk:villanueva-awaiting:67",
+      "bk:villanueva-awaiting:68",
+      "bk:villanueva-awaiting:96",
+      "bk:villanueva-awaiting:97"
+     ]
+    }
+   ],
+   "note": "Villanueva calls the force the Leyte Area Command and the 92nd Infantry Division (Guerrilla) and does not number it as a military district [[bk:villanueva-awaiting:97]].",
+   "src": [
+    "bk:owens-eyedeep:34",
+    "bk:villanueva-awaiting:46",
+    "bk:villanueva-awaiting:67",
+    "bk:villanueva-awaiting:68",
+    "bk:villanueva-awaiting:96",
+    "bk:villanueva-awaiting:97"
+   ]
+  },
+  {
+   "id": "pg-10md",
+   "name": "10th Military District (Mindanao; Fertig)",
+   "short": "10MD",
+   "zh": "",
+   "side": "pgu",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-10-04",
+     "to": "1943-02-21",
+     "place": "Misamis Occidental and Zamboanga (Oroquieta)",
+     "ll": [
+      123.805,
+      8.486
+     ],
+     "q": "approx",
+     "r": 100,
+     "cmd": "Wendell Fertig",
+     "note": "On 4 October 1942 Wendell Fertig agreed to head the Mindanao-Visayan Forces; the first regiment under him, the 106th, was activated on 12 November 1942 and based in Misamis Occidental and Zamboanga [[bk:villanueva-awaiting:30]]. By 20 February 1943 he had nine regiments of about 10,300 men [[bk:villanueva-awaiting:89]]. The marker is at Oroquieta in Misamis Occidental.",
+     "src": [
+      "bk:villanueva-awaiting:30",
+      "bk:villanueva-awaiting:89"
+     ]
+    },
+    {
+     "from": "1943-02-22",
+     "to": "1945-08",
+     "place": "Mindanao (island-wide districts; Malaybalay as central town)",
+     "ll": [
+      125.128,
+      8.158
+     ],
+     "q": "approx",
+     "r": 200,
+     "cmd": "Wendell Fertig",
+     "note": "MacArthur named Fertig commander of the Tenth Military District on 22 February 1943 [[bk:villanueva-awaiting:89]]. Fertig made an A Corps under Robert Bowler on 1 January 1944 over the 105th, 106th, 108th and 109th Divisions; by May 1944 there were six divisions, the 105th to 110th [[bk:villanueva-awaiting:89]]. In February 1945 he had over 33,000 men on the rolls, about 16,500 armed, plus the Maranao Militia Force of Moros [[bk:smith-triumph:586]]. His headquarters was at Waloe from mid-May to early June 1945 [[bk:smith-triumph:643]]. Waloe is not in the gazetteer, so the marker is a central point of the island with a wide radius.",
+     "src": [
+      "bk:smith-triumph:586",
+      "bk:smith-triumph:643",
+      "bk:villanueva-awaiting:89"
+     ]
+    }
+   ],
+   "note": "Fertig's was the largest guerrilla organization in the Philippines [[bk:villanueva-awaiting:90]]. Lapham notes his quarrels with other officers and his move to a safe location on the eastern part of the island [[bk:lapham-raiders:110]].",
+   "src": [
+    "bk:lapham-raiders:110",
+    "bk:smith-triumph:586",
+    "bk:smith-triumph:643",
+    "bk:villanueva-awaiting:30",
+    "bk:villanueva-awaiting:89",
+    "bk:villanueva-awaiting:90"
+   ]
+  }
+ ],
+ "open": [
+  "Volckmann's headquarters before February 1945 and Moses and Noble's camps are not placed in any source read; the USAFIP-NL marker for 1942-45 is an area marker at Baguio.",
+  "Huk squadrons are not placed individually: no source gives dated squadron bases.",
+  "Fertig's and Kangleon's camps are not named; the Mindanao and Leyte markers are area markers."
+ ]
+}

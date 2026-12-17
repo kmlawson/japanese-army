@@ -255,6 +255,24 @@
    "note": "Division of the 66th Army, which covered the Hsipaw-Lashio line in April 1942.",
    "src": [
     "zh:中国远征军"
+   ],
+   "parents": [
+    {
+     "id": "c-a66",
+     "from": "1939-05",
+     "to": "1942",
+     "src": [
+      "bk:qi-nra-yange:554"
+     ]
+    },
+    {
+     "id": "c-a71",
+     "from": "1943",
+     "to": "1944",
+     "src": [
+      "bk:qi-nra-yange:554"
+     ]
+    }
    ]
   },
   {
@@ -288,6 +306,16 @@
    "note": "",
    "src": [
     "zh:中国远征军"
+   ],
+   "parents": [
+    {
+     "id": "c-a66",
+     "from": "1939-05",
+     "to": "1943",
+     "src": [
+      "bk:qi-nra-yange:554"
+     ]
+    }
    ]
   },
   {
@@ -359,6 +387,15 @@
    "note": "",
    "src": [
     "zh:中国远征军"
+   ],
+   "parents": [
+    {
+     "id": "c-ag38f",
+     "from": "1941-01",
+     "src": [
+      "bk:qi-nra-yange:541"
+     ]
+    }
    ]
   },
   {
@@ -454,6 +491,36 @@
    "src": [
     "zh:中国远征军",
     "en:Battle of Northern Burma and Western Yunnan"
+   ],
+   "parents": [
+    {
+     "id": "c-ag9-37",
+     "from": "1937-08",
+     "to": "1937-10",
+     "src": [
+      "bk:qi-nra-yange:440"
+     ]
+    },
+    {
+     "id": "c-a27",
+     "from": "1938-04",
+     "to": "1938-11",
+     "src": [
+      "bk:qi-nra-yange:440"
+     ]
+    },
+    {
+     "id": "c-a54",
+     "from": "1940-07",
+     "to": "1944",
+     "src": [
+      "bk:qi-nra-yange:557"
+     ]
+    },
+    {
+     "id": "c-a71",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -697,6 +764,19 @@
    "note": "Division of the 2nd Army in Y Force; named only in the order of battle.",
    "src": [
     "zh:中国远征军"
+   ],
+   "parents": [
+    {
+     "id": "c-a79",
+     "from": "1938",
+     "src": [
+      "bk:qi-nra-yange:454"
+     ]
+    },
+    {
+     "id": "c-a2",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -801,6 +881,23 @@
     "zh:中国远征军",
     "ja:拉孟・騰越の戦い",
     "en:Battle of Northern Burma and Western Yunnan"
+   ],
+   "parents": [
+    {
+     "id": "c-a87",
+     "from": "1938-01",
+     "src": [
+      "bk:qi-nra-yange:474"
+     ]
+    },
+    {
+     "id": "c-a54",
+     "from": "1939",
+     "to": "1944",
+     "src": [
+      "bk:qi-nra-yange:557"
+     ]
+    }
    ]
   },
   {
@@ -1081,6 +1178,24 @@
    "note": "",
    "src": [
     "zh:中国远征军"
+   ],
+   "parents": [
+    {
+     "id": "c-a66",
+     "from": "1938-12",
+     "to": "1942",
+     "src": [
+      "bk:qi-nra-yange:554"
+     ]
+    },
+    {
+     "id": "c-nx1",
+     "from": "1942-12",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:554"
+     ]
+    }
    ]
   },
   {
@@ -1115,6 +1230,16 @@
    "src": [
     "zh:中国远征军",
     "en:Battle of Northern Burma and Western Yunnan"
+   ],
+   "parents": [
+    {
+     "id": "c-wa2",
+     "from": "1937-10",
+     "to": "1938-11",
+     "src": [
+      "bk:qi-nra-yange:450"
+     ]
+    }
    ]
   }
  ],

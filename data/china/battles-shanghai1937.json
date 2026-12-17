@@ -67,6 +67,16 @@
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "en:Battle of Shanghai",
     "bk:peattie-battle:149"
+   ],
+   "parents": [
+    {
+     "id": "c-wa7",
+     "from": "1937-11-25",
+     "to": "1937-12-13",
+     "src": [
+      "bk:qi-nra-yange:465"
+     ]
+    }
    ]
   },
   {
@@ -178,6 +188,60 @@
    "note": "",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ],
+   "parents": [
+    {
+     "id": "c-ag9-38",
+     "from": "1938-06",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:473"
+     ]
+    },
+    {
+     "id": "c-wa4",
+     "from": "1939-04",
+     "to": "1940",
+     "src": [
+      "bk:qi-nra-yange:578"
+     ]
+    },
+    {
+     "id": "c-ag27",
+     "from": "1940",
+     "to": "1942-01",
+     "src": [
+      "bk:qi-nra-yange:575"
+     ]
+    },
+    {
+     "id": "c-ag27",
+     "from": "1940",
+     "to": "1944-04",
+     "src": [
+      "bk:qi-nra-yange:578"
+     ]
+    },
+    {
+     "id": "c-ag19",
+     "from": "1942",
+     "to": "1942",
+     "src": [
+      "bk:qi-nra-yange:578"
+     ]
+    },
+    {
+     "id": "c-wa9",
+     "from": "1944-06",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:578"
+     ]
+    },
+    {
+     "id": "c-ag15-37",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -210,6 +274,23 @@
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "en:Battle of Shanghai"
+   ],
+   "parents": [
+    {
+     "id": "c-ag21",
+     "from": "1938",
+     "src": [
+      "bk:qi-nra-yange:461"
+     ]
+    },
+    {
+     "id": "c-ag21",
+     "from": "1938-11",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:583"
+     ]
+    }
    ]
   },
   {
@@ -272,6 +353,23 @@
    "note": "",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ],
+   "parents": [
+    {
+     "id": "c-ag32",
+     "from": "1939-10",
+     "to": "1943",
+     "src": [
+      "bk:qi-nra-yange:535"
+     ]
+    },
+    {
+     "id": "c-wa3",
+     "from": "1943",
+     "src": [
+      "bk:qi-nra-yange:536"
+     ]
+    }
    ]
   },
   {
@@ -846,6 +944,20 @@
    "note": "Huang Jie's army. Separate id since later 8th Army may be a different lineage.",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ],
+   "parents": [
+    {
+     "id": "c-ag5",
+     "from": "1937-08",
+     "to": "1938-07-02",
+     "src": [
+      "bk:qi-nra-yange:471"
+     ]
+    },
+    {
+     "id": "c-ag9-37",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1017,6 +1129,14 @@
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:hsu-chang:201",
     "bk:guo-zhengmian:p0552"
+   ],
+   "parents": [
+    {
+     "id": "c-a1",
+     "src": [
+      "bk:qi-nra-yange:521"
+     ]
+    }
    ]
   },
   {
@@ -1089,6 +1209,14 @@
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:hsu-chang:201",
     "bk:guo-zhengmian:p0552"
+   ],
+   "parents": [
+    {
+     "id": "c-a1",
+     "src": [
+      "bk:qi-nra-yange:522"
+     ]
+    }
    ]
   },
   {
@@ -1198,6 +1326,20 @@
     "bk:guo-zhengmian:p0552",
     "bk:guo-zhengmian:p0556",
     "bk:hsu-chang:201"
+   ],
+   "parents": [
+    {
+     "id": "c-a75",
+     "from": "1943",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:558"
+     ]
+    },
+    {
+     "id": "c-ag10",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1321,6 +1463,15 @@
     "en:Battle of Nanking",
     "bk:guo-zhengmian:p0552",
     "bk:guo-zhengmian:p0555"
+   ],
+   "parents": [
+    {
+     "id": "c-a66",
+     "from": "1939-10",
+     "src": [
+      "bk:qi-nra-yange:540"
+     ]
+    }
    ]
   },
   {
@@ -1390,6 +1541,20 @@
    "src": [
     "en:Battle of Shanghai",
     "en:Battle of Nanking"
+   ],
+   "parents": [
+    {
+     "id": "c-a65",
+     "from": "1940-07",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:562"
+     ]
+    },
+    {
+     "id": "c-a66",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1569,6 +1734,20 @@
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "en:Battle of Shanghai"
+   ],
+   "parents": [
+    {
+     "id": "c-a86",
+     "from": "1939",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:551"
+     ]
+    },
+    {
+     "id": "c-a18",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1806,6 +1985,16 @@
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:guo-zhengmian:p0553",
     "bk:hsu-chang:201"
+   ],
+   "parents": [
+    {
+     "id": "c-a75",
+     "from": "1939",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:558"
+     ]
+    }
    ]
   },
   {
@@ -1877,6 +2066,19 @@
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:guo-zhengmian:p0557",
     "bk:hsu-chang:192"
+   ],
+   "parents": [
+    {
+     "id": "c-a49",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:534"
+     ]
+    },
+    {
+     "id": "c-a2",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1928,6 +2130,18 @@
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "en:Battle of Shanghai"
+   ],
+   "parents": [
+    {
+     "id": "c-a90",
+     "src": [
+      "bk:qi-nra-yange:522"
+     ]
+    },
+    {
+     "id": "c-a8-37",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1998,6 +2212,28 @@
     "en:Battle of Shanghai",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:guo-zhengmian:p0557"
+   ],
+   "parents": [
+    {
+     "id": "c-a66",
+     "from": "1937-08",
+     "to": "1937-10",
+     "src": [
+      "bk:qi-nra-yange:457"
+     ]
+    },
+    {
+     "id": "c-a62",
+     "from": "1940",
+     "to": "1944",
+     "src": [
+      "bk:qi-nra-yange:561"
+     ]
+    },
+    {
+     "id": "c-ag19",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -2165,6 +2401,19 @@
    "src": [
     "en:Battle of Shanghai",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ],
+   "parents": [
+    {
+     "id": "c-a49",
+     "from": "1940-11",
+     "src": [
+      "bk:qi-nra-yange:534"
+     ]
+    },
+    {
+     "id": "c-a43-37",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -2200,6 +2449,19 @@
     "en:Battle of Shanghai",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:hsu-chang:192"
+   ],
+   "parents": [
+    {
+     "id": "c-a70",
+     "from": "1939-10",
+     "src": [
+      "bk:qi-nra-yange:535"
+     ]
+    },
+    {
+     "id": "c-a67",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -2345,6 +2607,19 @@
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:peattie-battle:153",
     "bk:senshi-086:405"
+   ],
+   "parents": [
+    {
+     "id": "c-a28",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:533"
+     ]
+    },
+    {
+     "id": "c-a28-37",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -2394,6 +2669,19 @@
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "en:Battle of Shanghai"
+   ],
+   "parents": [
+    {
+     "id": "c-a94",
+     "from": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:477"
+     ]
+    },
+    {
+     "id": "c-ag8",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -2447,6 +2735,19 @@
     "bk:guo-zhengmian:p0557",
     "bk:peattie-battle:153-154",
     "bk:senshi-086:405"
+   ],
+   "parents": [
+    {
+     "id": "c-a88",
+     "from": "1943-01",
+     "src": [
+      "bk:qi-nra-yange:536"
+     ]
+    },
+    {
+     "id": "c-ag8",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -2634,6 +2935,19 @@
    ],
    "uncertain": [
     "Jiashan and Jiaxing: the row spans 13-19 November at Jiashan, but He Yingqin has Jiashan falling on 14 November and Jiaxing on 19 November [[bk:he-8years:p0044]]. Which town the 128th held on which days is not stated, so the row is kept."
+   ],
+   "parents": [
+    {
+     "id": "c-wa8",
+     "from": "1943-10",
+     "src": [
+      "bk:qi-nra-yange:570"
+     ]
+    },
+    {
+     "id": "c-ag10",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -2666,6 +2980,15 @@
    "src": [
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ],
+   "parents": [
+    {
+     "id": "c-a57",
+     "from": "1935",
+     "src": [
+      "bk:qi-nra-yange:366"
+     ]
+    }
    ]
   },
   {
@@ -3035,6 +3358,29 @@
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:hsu-chang:192"
+   ],
+   "parents": [
+    {
+     "id": "c-a90",
+     "to": "1940",
+     "src": [
+      "bk:qi-nra-yange:522"
+     ]
+    },
+    {
+     "id": "c-a70",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:535"
+     ]
+    },
+    {
+     "id": "c-a16",
+     "from": "1940",
+     "src": [
+      "bk:qi-nra-yange:522"
+     ]
+    }
    ]
   },
   {
@@ -3498,6 +3844,20 @@
    "note": "Sichuan division of the 23rd Army Group.",
    "src": [
     "en:Battle of Nanking"
+   ],
+   "parents": [
+    {
+     "id": "c-a21",
+     "from": "1939-02",
+     "to": "1939-03",
+     "src": [
+      "bk:qi-nra-yange:533"
+     ]
+    },
+    {
+     "id": "c-ag23",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {

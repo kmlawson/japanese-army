@@ -1,10 +1,10 @@
 /* Layout idea: a railway timetable diagram. Time runs down, theatres run west to east, each division is one line. */
-:root{--bg:#f6f8f8;--panel:#fff;--ink:#16212b;--ink2:#51606c;--line:#d5dcdf;--tint:#ebf0f1;--accent:#a8262b;
+:root{--puppet:#7a8a1c;--bg:#f6f8f8;--panel:#fff;--ink:#16212b;--ink2:#51606c;--line:#d5dcdf;--tint:#ebf0f1;--accent:#a8262b;
 --south:#e5484d;--g-n:#007a68;--g-s:#3fb39a;--man:#a8572a;--ally:#257de0;--allyhq:#164f9c;--allyb:#0e2148;--nch:#f2a600;--cch:#00a388;--jpn:#6a4ce2;--later:#ee7fac;--gone:#8b979f;
 --disp:"Barlow Condensed","Arial Narrow",sans-serif;--body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12191f;--panel:#1b252d;--ink:#e8eef1;--ink2:#a3b1bb;--line:#33414b;--tint:#172027;--accent:#ff8d87;
 --south:#eb6263;--g-n:#12806f;--g-s:#4fc4aa;--man:#c8743f;--ally:#338ced;--allyhq:#1f5fb8;--allyb:#0b1a3a;--nch:#d28e05;--cch:#00a888;--jpn:#9887ef;--later:#e24d8b;--gone:#76838c;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#12191f;--panel:#1b252d;--ink:#e8eef1;--ink2:#a3b1bb;--line:#33414b;--tint:#172027;--accent:#ff8d87;
+:root[data-theme="dark"]{--puppet:#a3b53a;--bg:#12191f;--panel:#1b252d;--ink:#e8eef1;--ink2:#a3b1bb;--line:#33414b;--tint:#172027;--accent:#ff8d87;
 --south:#eb6263;--g-n:#12806f;--g-s:#4fc4aa;--man:#c8743f;--ally:#338ced;--allyhq:#1f5fb8;--allyb:#0b1a3a;--nch:#d28e05;--cch:#00a888;--jpn:#9887ef;--later:#e24d8b;--gone:#76838c;color-scheme:dark}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--body);display:flex;flex-direction:column}
@@ -274,6 +274,7 @@ body.lbopen{overflow:hidden}
 /* battle pulses: a dim red ring that grows and fades */
 #mpulse{pointer-events:none}
 #mpulse .pls{fill:none;stroke:#c0392b;stroke-width:2px;vector-effect:non-scaling-stroke;transform-box:fill-box;transform-origin:center;animation:mpulse 2.4s ease-out infinite;opacity:0}
+#mpulse .pls.sweep{stroke:#e8820c}
 @keyframes mpulse{0%{transform:scale(.2);opacity:.6}100%{transform:scale(1.5);opacity:0}}
 @media (prefers-reduced-motion:reduce){#mpulse .pls{animation:none;opacity:.3;transform:scale(.8)}}
 
@@ -321,7 +322,7 @@ body.lbopen{overflow:hidden}
 
 .mun.al rect{stroke:var(--allyb)!important}.mun.al text{fill:#fff}
 .mun.al.ap rect{fill:var(--ally)!important;fill-opacity:1;stroke:var(--allyb)!important;stroke-width:1.6;stroke-dasharray:3 2}.mun.al.ap text{fill:#fff}
-.mun.cn.ccp rect{stroke:#5c0a18!important}.mun.cn.ccp.ap rect{fill:#b3122e!important}.mun.cn.puppet rect{stroke:#333!important}.mun.cn.puppet.ap rect{fill:#777!important}
+.mun.cn.ccp rect{stroke:#5c0a18!important}.mun.cn.ccp.ap rect{fill:#b3122e!important}.mun.cn.huk rect{stroke:#5c0a18!important}.mun.cn.huk.ap rect{fill:#b3122e!important}.mun.cn.puppet rect{stroke:#333!important}.mun.cn.puppet.ap rect{fill:#777!important}
 
 /* divisions by region: one tall thin column; labels run sideways beside each group */
 .mdc{display:flex;align-items:stretch;gap:3px;max-width:none;padding:6px 5px}
@@ -471,7 +472,7 @@ h2.hnow{margin-bottom:18px!important}
 .mhq{cursor:pointer}.mhq line{stroke:var(--ink)}.mhq rect{stroke:var(--ink);stroke-width:1px;vector-effect:non-scaling-stroke}.mhq.ap rect{stroke-dasharray:3 2}.mhq text{font-family:var(--disp);font-weight:700;fill:#fff;text-anchor:middle;pointer-events:none}.mhq text.ech{fill:var(--ink);paint-order:stroke;stroke:var(--t-land);stroke-width:2.5px;vector-effect:non-scaling-stroke}
 #mhql line{opacity:.75;vector-effect:non-scaling-stroke;pointer-events:none}
 .mdc.sibs .dcb i[data-u]{opacity:.25}.mdc.sibs .dcb i.sib{opacity:1;outline:1.5px solid var(--ink,#222);outline-offset:0}
-ul.roster{list-style:none;padding-left:0}ul.roster>li{margin:.45em 0}.ech0{font-family:var(--disp);font-size:.75em;letter-spacing:-.5px;color:var(--muted,#666)}
+ul.uroster{list-style:none;padding-left:0}ul.uroster>li{margin:.45em 0}.ech0{font-family:var(--disp);font-size:.75em;letter-spacing:-.5px;color:var(--muted,#666)}
 .mhq.lv-area line{stroke-width:2.2px;vector-effect:non-scaling-stroke}.mhq.lv-area rect{stroke-width:1.6px}
 .mhq.lv-general line{stroke-width:3px;vector-effect:non-scaling-stroke}.mhq.lv-general rect{stroke-width:2.4px;outline:none;paint-order:stroke;filter:drop-shadow(0 0 0 var(--ink)) drop-shadow(0 0 1.5px var(--panel,#fff)) drop-shadow(0 0 0.8px var(--ink))}
 .mz .mhelpb{margin-top:6px;font-weight:700}
@@ -516,6 +517,18 @@ section.fnotes li.hit{animation:fnhit 2s ease-out}@keyframes fnhit{0%{background
 #mpvl text.pp{letter-spacing:.06em;font-weight:500}
 #qr .flg{width:24px;height:16px;vertical-align:-3px}
 .mun.al.afl.cfl rect,.mun.al.afl.cfl.ap rect{fill:#b3122e!important}
+.mun.al.afl.cfl.nfl rect,.mun.al.afl.cfl.nfl.ap rect{fill:var(--ally)!important}
 #mpvo:not(.on) path,#mppo:not(.on) path{stroke:none}
 #mpvo.on path,#mppo.on path{stroke:var(--ink2);stroke-opacity:.6;stroke-width:1.1px;stroke-dasharray:5 3}
 #qr .qlab{font-size:.78em;padding:0 4px;border:1px solid var(--rule,#ccc);border-radius:3px;color:var(--ink2);margin-left:4px}
+/* and three abreast if two still pass half the height */
+.mdc.two.three .dcb{width:26px}
+.mdc.two.three .dcl{left:32px}
+.mdc.two.three.four .dcb{width:35px}
+.mdc.two.three.four .dcl{left:41px}
+/* the color key sits above the path image in a unit page's side column */
+.mini .ckey{margin:0 0 14px;font-size:13px}.mini .ckey select{max-width:100%}
+/* a unit's "kind of unit" link lands on its formation box */
+.kflash{animation:kfl 2.4s ease-out}@keyframes kfl{0%,40%{box-shadow:0 0 0 3px #b3122e}100%{box-shadow:0 0 0 3px transparent}}
+
+.mside ul.cpar{list-style:none;padding-left:0;margin:.3em 0 .8em}.mside ul.cpar>li{padding:2px 4px}

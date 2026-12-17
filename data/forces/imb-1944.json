@@ -444,6 +444,14 @@
      6.9,
      "Raised for the Zamboanga Peninsula; under 35th Army",
      true
+    ],
+    [
+     "1945-04",
+     "Siocon, Zamboanga Peninsula",
+     122.135,
+     7.706,
+     "Survivors reach Sibuko Bay on the west coast, then some strike north to Siocon Bay",
+     true
     ]
    ],
    "end": "1945-05",
@@ -461,12 +469,16 @@
     "bk:ness-1:206",
     "ja:フィリピンの戦い (1944年-1945年)",
     "ja:ミンダナオ島の戦い",
-    "bk:hayashi-kogun:122"
+    "bk:hayashi-kogun:122",
+    "bk:smith-triumph:596-597",
+    "bk:smith-triumph:593-597",
+    "bk:smith-triumph:672"
    ],
    "uncertain": [
     "Army id a35 assumed from 35th Army's raising in Aug 1944. End date is approximate: organized resistance ended in spring 1945 but remnants held out. The English table wrongly puts the 54th on Leyte. [[ja:ミンダナオ島の戦い]]",
     "Ness gives no fate; the end date is from JA, citing the official war history. [[ja:ミンダナオ島の戦い]]",
-    "Hayashi lists the 54th IMB at Zamboanga in October 1944, under the 35th Army (which also held the 16th, 102nd, 100th and 30th Divisions) [[bk:hayashi-kogun:122]]. This supports the 35th Army id and the Zamboanga station, and contradicts the English table that puts it on Leyte."
+    "Hayashi lists the 54th IMB at Zamboanga in October 1944, under the 35th Army (which also held the 16th, 102nd, 100th and 30th Divisions) [[bk:hayashi-kogun:122]]. This supports the 35th Army id and the Zamboanga station, and contradicts the English table that puts it on Leyte.",
+    "Smith has about 8,900 Japanese in the Zamboanga area under Hojo when the Americans landed on 10 March 1945 (the figure includes naval troops), about 5,000 of them left when the general retreat began in early April, and about 1,385 of those who retreated alive at the end of the war, with about 1,100 more captured before 15 August [[bk:smith-triumph:596-597]]; JA's 1,200 of 5,200 surrendered in October is a different count. Smith's organization chart of 9 January 1945 puts the 54th under the 35th Army [[bk:smith-triumph:672]]."
    ]
   },
   {
@@ -507,12 +519,17 @@
     "en:Battle of Leyte",
     "bk:hayashi-kogun:122",
     "ja:レイテ島の戦い",
-    "ja:第14方面軍 (日本軍)"
+    "ja:第14方面軍 (日本軍)",
+    "bk:smith-triumph:672",
+    "bk:smith-triumph:597-598",
+    "bk:smith-triumph:597",
+    "bk:smith-triumph:598"
    ],
    "uncertain": [
     "Army id a35 assumed. [[ja:フィリピンの戦い (1944年-1945年)]]",
     "JA's Leyte page says part of the 364th Battalion was lost, its Philippines page says one battalion. The JA 14th Area Army page lists the brigade directly under the Area Army, not under 35th Army. [[ja:レイテ島の戦い]][[ja:フィリピンの戦い (1944年-1945年)]][[ja:第14方面軍 (日本軍)]]",
-    "Hayashi lists the 55th IMB on Jolo in October 1944 in the same 35th Army list [[bk:hayashi-kogun:122]], which supports the Jolo station and the 35th Army id. JA places it directly under the Area Army; the book list is under the 35th Army."
+    "Hayashi lists the 55th IMB on Jolo in October 1944 in the same 35th Army list [[bk:hayashi-kogun:122]], which supports the Jolo station and the 35th Army id. JA places it directly under the Area Army; the book list is under the 35th Army.",
+    "Smith's organization chart of 9 January 1945 also lists the 55th under the 35th Army [[bk:smith-triumph:672]], so two book sources agree against JA's listing under the area army. On Jolo Smith counts about 2,400 men of the brigade with 1,000 army air troops and 350 naval troops [[bk:smith-triumph:597]]. The American 163rd Regimental Combat Team landed unopposed near Jolo town on 9 April 1945 and the Japanese withdrew to Mt Daho and Mt Tumatangus, six miles inland; organized resistance lasted into July [[bk:smith-triumph:598]]."
    ]
   },
   {
@@ -600,11 +617,33 @@
      true
     ],
     [
+     "1945-01-11",
+     "Rosario",
+     120.486,
+     16.23,
+     "Held the Damortis to Rosario road and the Routes 3-11 junction against the US 43rd Division, with its main strength in the coastal hills from Alacan to Aringay"
+    ],
+    [
      "~1945-02",
      "Northern Luzon mountains",
      120.6,
      16.4,
      "Fell back toward Baguio, where it fought with the 23rd Division in late February"
+    ],
+    [
+     "1945-03-31",
+     "Sablan",
+     120.495,
+     16.493,
+     "On the Route 9 line west of Baguio: battalions at Sablan and Calot with a company at Burgos and a reserve at Asin; Sato held the Baguio line with the 19th Division's 1st Battalion, 75th Infantry, as reserve"
+    ],
+    [
+     "~1945-06-15",
+     "Buguias",
+     120.828,
+     16.723,
+     "Ordered to hold the Agno valley from Buguias to Adaoay in the last-stand plan, after the defence at the 21-kilometer point on Route 11 collapsed",
+     true
     ]
    ],
    "end": "1945-08",
@@ -617,7 +656,7 @@
      "Worn down at Lingayen and driven into the mountains; a remnant"
     ]
    ],
-   "note": "Three-battalion Luzon brigade; faced the US landing at Lingayen in January 1945 and was worn down, then retreated into the northern mountains around Baguio.",
+   "note": "Five-battalion Luzon brigade of about 6,900 men under Major General Sato Bunzo, with about 2,150 more in attached heavy artillery. It faced the US landing at Lingayen in January 1945, lost nearly 650 killed on the Damortis to Rosario road by 23 January, and then retreated into the northern mountains around Baguio, where by late April it had perhaps 3,250 men left and no artillery.",
    "src": [
     "bk:ness-1:206",
     "ja:ルソン島の戦い",
@@ -625,13 +664,28 @@
     "bk:hayashi-kogun:130",
     "bk:hayashi-kogun:131",
     "bk:hayashi-kogun:147",
-    "bk:ness-1:239"
+    "bk:ness-1:239",
+    "bk:smith-triumph:99",
+    "bk:smith-triumph:104",
+    "bk:smith-triumph:104-105",
+    "bk:smith-triumph:152",
+    "bk:smith-triumph:479",
+    "bk:smith-triumph:487-488",
+    "bk:smith-triumph:566",
+    "bk:smith-triumph:568",
+    "bk:macarthur-2b:510",
+    "bk:macarthur-2b:438",
+    "bk:macarthur-2b:468",
+    "bk:macarthur-2b:507",
+    "bk:smith-triumph:480",
+    "bk:ness-1:205-206"
    ],
    "uncertain": [
     "Dates of the two later stations are estimates from the Luzon campaign. The end date is the war's end for the remnant. [[ja:ルソン島の戦い]]",
     "Ness says only that Southern Army ordered the brigades in June 1944, and that the 12th Expeditionary Unit became the 58th on arrival in the Philippines, so the first row is dated to the 12th EU's estimated arrival. JA says the 58th held the northern sector at Lingayen; the exact point is not given. [[bk:ness-1:239]][[ja:ルソン島の戦い]]",
     "Hayashi puts the 58th IMB with the 23rd Division in the Lingayen Gulf sector of the Shobu Group in January 1945, and says both pulled back to the mountains behind from mid-February [[bk:hayashi-kogun:130]]; [[bk:hayashi-kogun:131]]. This confirms the first two Luzon rows.",
-    "Contradiction: Hayashi also names a \"58th Independent Mixed Brigade\" in the Twentieth Army for the China Expeditionary Army's Chihchiang campaign of April 1945, with the 47th and 116th Divisions [[bk:hayashi-kogun:147]]. One book cannot place one brigade in both Luzon and Hunan; one reference is an error or a different formation with the same number. Not resolved. The Luzon identification is the better supported (Ness and JA)."
+    "Contradiction: Hayashi also names a \"58th Independent Mixed Brigade\" in the Twentieth Army for the China Expeditionary Army's Chihchiang campaign of April 1945, with the 47th and 116th Divisions [[bk:hayashi-kogun:147]]. One book cannot place one brigade in both Luzon and Hunan; one reference is an error or a different formation with the same number. Not resolved. The Luzon identification is the better supported (Ness and JA).",
+    "Ness lists three battalions for the brigade (the 378th to 380th, June 1944) [[bk:ness-1:205-206]]. MacArthur's Reports have the 380th leaving for Leyte with the 68th Brigade in December [[bk:macarthur-2b:438]], and the 544th to 546th battalions on Luzon [[bk:macarthur-2b:468; bk:macarthur-2b:507]]; Smith counts five battalions of some 900 men each in January [[bk:smith-triumph:104-105]]. The note follows MacArthur and Smith. Smith's chart of 9 January shows the brigade under the 23rd Division, and the text has Yamashita taking it out of the 23rd Division's control in April [[bk:smith-triumph:480]]."
    ]
   },
   {
@@ -732,15 +786,20 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Five-battalion garrison of the islands between Luzon and Taiwan; not directly invaded.",
+   "note": "Five-battalion garrison of the islands between Luzon and Taiwan; not directly invaded. Nominally part of the Shobu Group but left out of its strength, it stayed on its islands to the end and took no part in the Luzon fighting.",
    "src": [
     "bk:ness-1:208",
     "ja:ルソン島の戦い",
     "ja:第10方面軍 (日本軍)",
-    "en:Independent Mixed Brigades"
+    "en:Independent Mixed Brigades",
+    "bk:smith-triumph:96",
+    "bk:smith-triumph:672",
+    "bk:macarthur-2a:334",
+    "bk:macarthur-2a:335"
    ],
    "uncertain": [
-    "The English table says it came from China via Taiwan in Aug 1944; Ness says it was raised in the Philippines. Babuyan point and the July 1945 transfer date come from the English table; the headquarters place is assumed. [[en:Independent Mixed Brigades]]"
+    "The English table says it came from China via Taiwan in Aug 1944; Ness says it was raised in the Philippines. Babuyan point and the July 1945 transfer date come from the English table; the headquarters place is assumed. [[en:Independent Mixed Brigades]]",
+    "Smith's chart of 9 January 1945 places the brigade on Babuyan Island, under the Area Army, while the rows here keep the headquarters at Basco on Batan until July 1945 [[bk:smith-triumph:672]]. MacArthur's Reports have the last elements landing on the Batan Islands in November 1944 and Batan passing to Southern Army on 1 September [[bk:macarthur-2a:334; bk:macarthur-2a:335]]. The chart label may name the group as a whole."
    ]
   },
   {

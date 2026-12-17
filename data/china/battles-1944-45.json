@@ -32,6 +32,31 @@
    "note": "First War Area army group on the Beijing-Hankou line in Henan.",
    "src": [
     "en:Operation Ichi-Go"
+   ],
+   "parents": [
+    {
+     "id": "c-wasj",
+     "from": "1943-02",
+     "to": "1943-12",
+     "src": [
+      "bk:qi-nra-yange:517"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1944",
+     "src": [
+      "bk:qi-nra-yange:518"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1944-04",
+     "to": "1944-05",
+     "src": [
+      "bk:qi-nra-yange:512"
+     ]
+    }
    ]
   },
   {
@@ -135,6 +160,31 @@
    "src": [
     "ja:大陸打通作戦",
     "zh:抗日战争第一战区"
+   ],
+   "parents": [
+    {
+     "id": "c-ag3",
+     "to": "1943-03",
+     "src": [
+      "bk:qi-nra-yange:513"
+     ]
+    },
+    {
+     "id": "c-ag3",
+     "from": "1937-09",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:464"
+     ]
+    },
+    {
+     "id": "c-ag31",
+     "from": "1942-04",
+     "to": "1942-12",
+     "src": [
+      "bk:qi-nra-yange:519"
+     ]
+    }
    ]
   },
   {
@@ -572,6 +622,20 @@
    "note": "Division of the 10th Army at Hengyang (Zhangjia Mountain).",
    "src": [
     "en:Battle of Hengyang"
+   ],
+   "parents": [
+    {
+     "id": "c-a86",
+     "from": "1939-07",
+     "to": "1941",
+     "src": [
+      "bk:qi-nra-yange:579"
+     ]
+    },
+    {
+     "id": "c-a10",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -705,6 +769,16 @@
    "note": "Division of the 62nd Army.",
    "src": [
     "en:Battle of Hengyang"
+   ],
+   "parents": [
+    {
+     "id": "c-a62",
+     "from": "1939",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:561"
+     ]
+    }
    ]
   },
   {
@@ -738,6 +812,20 @@
    "note": "Division of the 79th Army.",
    "src": [
     "en:Battle of Hengyang"
+   ],
+   "parents": [
+    {
+     "id": "c-a91",
+     "from": "1939-02",
+     "to": "1940",
+     "src": [
+      "bk:qi-nra-yange:537"
+     ]
+    },
+    {
+     "id": "c-a79",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -767,13 +855,23 @@
      "src": [
       "zh:抗日战争第四战区",
       "en:Battle of Guilin–Liuzhou"
-     ]
+     ],
+     "hq": true
     }
    ],
    "note": "Guangxi army group (31st, 46th, 93rd Armies) under Xia Wei.",
    "src": [
     "zh:抗日战争第四战区",
     "en:Battle of Guilin–Liuzhou"
+   ],
+   "parents": [
+    {
+     "id": "c-wa4",
+     "from": "1939-01",
+     "src": [
+      "bk:qi-nra-yange:538"
+     ]
+    }
    ]
   },
   {
@@ -1122,6 +1220,43 @@
    "src": [
     "zh:抗日战争第四战区",
     "bk:zh-atlas:239"
+   ],
+   "parents": [
+    {
+     "id": "c-ag31",
+     "to": "1939-07",
+     "src": [
+      "bk:qi-nra-yange:579"
+     ]
+    },
+    {
+     "id": "c-ag15",
+     "from": "1939-07",
+     "to": "1940-10",
+     "src": [
+      "bk:qi-nra-yange:580"
+     ]
+    },
+    {
+     "id": "c-wa9",
+     "from": "1940-10",
+     "to": "1945-04",
+     "src": [
+      "bk:qi-nra-yange:580"
+     ]
+    },
+    {
+     "id": "c-ag27",
+     "from": "1942",
+     "to": "1944",
+     "src": [
+      "bk:qi-nra-yange:580"
+     ]
+    },
+    {
+     "id": "c-ag20",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1327,6 +1462,24 @@
    "note": "Army of the Guizhou-Guangxi-Hunan Border Area command.",
    "src": [
     "en:Battle of Guilin–Liuzhou"
+   ],
+   "parents": [
+    {
+     "id": "c-wa1",
+     "from": "1938-06-22",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:442"
+     ]
+    },
+    {
+     "id": "c-ag19chen",
+     "from": "1945",
+     "to": "1945-09",
+     "src": [
+      "bk:qi-nra-yange:583"
+     ]
+    }
    ]
   },
   {
@@ -1496,6 +1649,20 @@
    "src": [
     "en:Battle of West Henan–North Hubei",
     "zh:第五戰區"
+   ],
+   "parents": [
+    {
+     "id": "c-ag24",
+     "from": "1938-02",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:462"
+     ]
+    },
+    {
+     "id": "c-ag24h",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1531,6 +1698,15 @@
    "src": [
     "en:Battle of West Henan–North Hubei",
     "zh:第五戰區"
+   ],
+   "parents": [
+    {
+     "id": "c-a68",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:546"
+     ]
+    }
    ]
   },
   {
@@ -1632,6 +1808,32 @@
    "note": "",
    "src": [
     "en:Battle of West Hunan"
+   ],
+   "parents": [
+    {
+     "id": "c-wa3",
+     "from": "1937-09",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:452"
+     ]
+    },
+    {
+     "id": "c-wa3",
+     "from": "1939",
+     "to": "1942",
+     "src": [
+      "bk:qi-nra-yange:553"
+     ]
+    },
+    {
+     "id": "c-wa6",
+     "from": "1942",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:554"
+     ]
+    }
    ]
   },
   {
@@ -1711,6 +1913,22 @@
    "note": "Listed in the 26th Army (27th Army Group).",
    "src": [
     "en:Battle of West Hunan"
+   ],
+   "parents": [
+    {
+     "id": "c-a85",
+     "to": "1943",
+     "src": [
+      "bk:qi-nra-yange:518"
+     ]
+    },
+    {
+     "id": "c-a13",
+     "from": "1943",
+     "src": [
+      "bk:qi-nra-yange:519"
+     ]
+    }
    ]
   },
   {
@@ -1812,6 +2030,30 @@
    "src": [
     "en:Battle of West Hunan",
     "bk:zh-atlas:253"
+   ],
+   "parents": [
+    {
+     "id": "c-a9",
+     "from": "1930-12",
+     "src": [
+      "bk:qi-nra-yange:166"
+     ]
+    },
+    {
+     "id": "c-a87",
+     "from": "1938-08",
+     "src": [
+      "bk:qi-nra-yange:467"
+     ]
+    },
+    {
+     "id": "c-a94",
+     "from": "1945",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:560"
+     ]
+    }
    ]
   },
   {
@@ -1845,6 +2087,16 @@
    "note": "With the 5th Division outflanked the Japanese and pushed them north.",
    "src": [
     "en:Battle of West Hunan"
+   ],
+   "parents": [
+    {
+     "id": "c-a94",
+     "from": "1939",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:560"
+     ]
+    }
    ]
   },
   {
@@ -1946,6 +2198,15 @@
    "src": [
     "en:Battle of West Hunan",
     "bk:zh-atlas:253"
+   ],
+   "parents": [
+    {
+     "id": "c-a73",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:548"
+     ]
+    }
    ]
   },
   {
@@ -1981,6 +2242,26 @@
    "src": [
     "en:Battle of West Hunan",
     "bk:zh-atlas:253"
+   ],
+   "parents": [
+    {
+     "id": "c-a73",
+     "from": "1938-06",
+     "src": [
+      "bk:qi-nra-yange:471"
+     ]
+    },
+    {
+     "id": "c-a73",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:548"
+     ]
+    },
+    {
+     "id": "c-ag15-37",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -2185,6 +2466,28 @@
    "note": "Listed in the 100th Army.",
    "src": [
     "en:Battle of West Hunan"
+   ],
+   "parents": [
+    {
+     "id": "c-a91",
+     "from": "1939-02",
+     "to": "1940",
+     "src": [
+      "bk:qi-nra-yange:537"
+     ]
+    },
+    {
+     "id": "c-a25",
+     "from": "1941",
+     "to": "1941",
+     "src": [
+      "bk:qi-nra-yange:536"
+     ]
+    },
+    {
+     "id": "c-a28-37",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -2218,6 +2521,35 @@
    "note": "Listed as an independent division of the 4th Front Army.",
    "src": [
     "en:Battle of West Hunan"
+   ],
+   "parents": [
+    {
+     "id": "c-a75",
+     "from": "1938-06",
+     "src": [
+      "bk:qi-nra-yange:470"
+     ]
+    },
+    {
+     "id": "c-a75",
+     "from": "1939",
+     "to": "1943",
+     "src": [
+      "bk:qi-nra-yange:558"
+     ]
+    },
+    {
+     "id": "c-a86",
+     "from": "1943",
+     "to": "1945-06",
+     "src": [
+      "bk:qi-nra-yange:551"
+     ]
+    },
+    {
+     "id": "c-a25",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -2513,7 +2845,40 @@
      ]
     }
    ],
-   "note": "Central Army corps under Tang Enbo, who was made frontline commander in Chahar."
+   "note": "Central Army corps under Tang Enbo, who was made frontline commander in Chahar.",
+   "parents": [
+    {
+     "id": "c-a20",
+     "from": "1937-10",
+     "to": "1938-06",
+     "src": [
+      "bk:qi-nra-yange:480"
+     ]
+    },
+    {
+     "id": "c-ag31",
+     "from": "1938-06",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:480"
+     ]
+    },
+    {
+     "id": "c-ag31",
+     "from": "1939",
+     "to": "1942-12",
+     "src": [
+      "bk:qi-nra-yange:519"
+     ]
+    },
+    {
+     "id": "c-fa3",
+     "from": "1945",
+     "src": [
+      "bk:qi-nra-yange:519"
+     ]
+    }
+   ]
   },
   {
    "id": "c-ag4",
@@ -2542,7 +2907,33 @@
      ]
     }
    ],
-   "note": ""
+   "note": "",
+   "parents": [
+    {
+     "id": "c-wa4",
+     "from": "1937-09",
+     "to": "1937-12",
+     "src": [
+      "bk:qi-nra-yange:458"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1944-04",
+     "to": "1944-05",
+     "src": [
+      "bk:qi-nra-yange:512"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1945-03-21",
+     "to": "1945-08",
+     "src": [
+      "bk:qi-nra-yange:513"
+     ]
+    }
+   ]
   },
   {
    "id": "c-a15",

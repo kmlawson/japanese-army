@@ -717,6 +717,15 @@
     "bk:guo-zhengmian:p1380",
     "bk:hsu-chang:501",
     "zh:国民革命军第九十七军"
+   ],
+   "parents": [
+    {
+     "id": "c-wahc",
+     "to": "1939-03",
+     "src": [
+      "bk:qi-nra-yange:525"
+     ]
+    }
    ]
   },
   {
@@ -1275,6 +1284,20 @@
     "zh:国民革命军第四十军",
     "bk:senshi-050:368-369",
     "bk:senshi-050:370-371"
+   ],
+   "parents": [
+    {
+     "id": "c-ag2",
+     "from": "1937-09",
+     "to": "1937-11",
+     "src": [
+      "bk:qi-nra-yange:444"
+     ]
+    },
+    {
+     "id": "c-a40",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {

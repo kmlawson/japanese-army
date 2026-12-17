@@ -1,0 +1,1187 @@
+{
+ "group": "collaborationist",
+ "units": [
+  {
+   "id": "c-pz-fa1",
+   "name": "1st Front Army",
+   "zh": "第一方面軍",
+   "short": "偽1FA",
+   "side": "puppet",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-04",
+     "to": "1941-01-21",
+     "place": "Nanjing",
+     "ll": [
+      118.778,
+      32.062
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "As the Jiangsu-Zhejiang-Anhui Pacification Army under Ren Yuandao, formed from the Reformed Government's pacification troops; in October 1940 it was split into seven pacification districts.",
+     "src": [
+      "bk:qi-nra-yange:674"
+     ]
+    },
+    {
+     "from": "1941-01-22",
+     "to": "1945-08",
+     "place": "Nanjing (headquarters); divisions in Jiangsu, Zhejiang and Anhui",
+     "ll": [
+      118.778,
+      32.062
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "Reorganised as the 1st Front Army of the Wang Jingwei regime's army, the seven districts becoming the 1st to 7th Divisions. On 29 March 1943 cut to four divisions in two armies (2nd and 3rd).",
+     "src": [
+      "bk:qi-nra-yange:675"
+     ]
+    }
+   ],
+   "note": "Ren Yuandao's command, the largest of the Wang Jingwei regime's field forces. After the surrender it became the Nanjing Advance Army and most of it went into the Nationalist 71st Army.",
+   "src": [
+    "bk:qi-nra-yange:674",
+    "bk:qi-nra-yange:675"
+   ],
+   "parents": [
+    {
+     "id": "c-pz-suzhou",
+     "from": "1944-11-02",
+     "to": "1945-08",
+     "src": [
+      "bk:qi-nra-yange:686"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-pz-fa2",
+   "name": "2nd Front Army",
+   "zh": "第二方面軍",
+   "short": "偽2FA",
+   "side": "puppet",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1942-04-22",
+     "to": "1944-10",
+     "place": "Dongming and Kaocheng, Henan",
+     "ll": [
+      115.09,
+      35.291
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Formed when Sun Liangcheng, deputy commander of the Nationalist 39th Army Group, went over at Caoxian and Dingtao: two armies (4th, 5th) and the 37th Division. The Eighth Route Army destroyed its headquarters at Puyang in September 1943.",
+     "src": [
+      "bk:qi-nra-yange:676"
+     ]
+    },
+    {
+     "from": "1944-11",
+     "to": "1945-08",
+     "place": "Yangzhou and Taizhou, northern Jiangsu",
+     "ll": [
+      119.908,
+      32.491
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Moved to northern Jiangsu, where it received the 9th Army.",
+     "src": [
+      "bk:qi-nra-yange:676"
+     ]
+    }
+   ],
+   "note": "Sun Liangcheng's command. In October 1945 it was renamed the Nationalist New 2nd Route Army.",
+   "src": [
+    "bk:qi-nra-yange:676"
+   ]
+  },
+  {
+   "id": "c-pz-fa3",
+   "name": "3rd Front Army",
+   "zh": "第三方面軍",
+   "short": "偽3FA",
+   "side": "puppet",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-01-20",
+     "to": "1945-01",
+     "place": "Linyi, southern Shandong",
+     "ll": [
+      118.343,
+      35.063
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Formed as the Shandong Front Army when Wu Huawen's Nationalist New 4th Division went over on 18 January 1943; renamed the 3rd Front Army on 29 July 1943 (6th and 7th Armies, 50th Division). About 12,000 men at first, 6,000 by the end of 1944.",
+     "src": [
+      "bk:qi-nra-yange:677"
+     ]
+    },
+    {
+     "from": "1945-02",
+     "to": "1945-08",
+     "place": "Bengbu, Anhui",
+     "ll": [
+      117.361,
+      32.941
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Moved to Bengbu to guard the southern Tianjin-Pukou railway, under the Bengbu Pacification Office.",
+     "src": [
+      "bk:qi-nra-yange:677"
+     ]
+    }
+   ],
+   "note": "Wu Huawen's command. After the surrender it became the Advance Army 4th Route Army.",
+   "src": [
+    "bk:qi-nra-yange:677"
+   ],
+   "parents": [
+    {
+     "id": "c-pz-bengbu",
+     "from": "1945-02",
+     "to": "1945-08",
+     "src": [
+      "bk:qi-nra-yange:686"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-pz-syb",
+   "name": "Jiangsu-Henan Border Pacification Command",
+   "zh": "蘇豫邊區綏靖總司令部",
+   "short": "偽JHPC",
+   "side": "puppet",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-04-02",
+     "to": "1943-09",
+     "place": "Shangqiu, Henan",
+     "ll": [
+      115.656,
+      34.414
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Hu Yukun commanding, Zhang Lanfeng deputy; from August 1940 three armies, from July 1941 the 1st Army with the Provisional 14th, 16th, 17th and 18th Divisions.",
+     "src": [
+      "bk:qi-nra-yange:678"
+     ]
+    }
+   ],
+   "note": "Formed from Zhang Lanfeng's eastern Henan forces, raised from September 1938 [[bk:qi-nra-yange:677]]. Merged in October 1943 into the 2nd Army Group.",
+   "src": [
+    "bk:qi-nra-yange:678"
+   ]
+  },
+  {
+   "id": "c-pz-ag2z",
+   "name": "2nd Army Group (Zhang Lanfeng)",
+   "zh": "第二集團軍",
+   "short": "偽2AG",
+   "side": "puppet",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-10",
+     "to": "1944-10-09",
+     "place": "Shangqiu, Henan",
+     "ll": [
+      115.656,
+      34.414
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "The Jiangsu-Henan border command and the Henan-Anhui-Jiangsu-Shandong border command merged: 1st Army, 8th Army and the Provisional 15th Division.",
+     "src": [
+      "bk:qi-nra-yange:678"
+     ]
+    }
+   ],
+   "note": "Renamed the 4th Front Army on 10 October 1944. Not the same as Yang Zhonghua's 2nd Army Group of 1941-42 in northern Jiangsu.",
+   "src": [
+    "bk:qi-nra-yange:678"
+   ]
+  },
+  {
+   "id": "c-pz-fa4",
+   "name": "4th Front Army",
+   "zh": "第四方面軍",
+   "short": "偽4FA",
+   "side": "puppet",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-10-10",
+     "to": "1945-08",
+     "place": "Shangqiu, Henan",
+     "ll": [
+      115.656,
+      34.414
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Zhang Lanfeng's 2nd Army Group renamed; its divisions dropped \"Provisional\" on 11 November 1944.",
+     "src": [
+      "bk:qi-nra-yange:678"
+     ]
+    }
+   ],
+   "note": "After the surrender it became the Advance Army 5th Route Army.",
+   "src": [
+    "bk:qi-nra-yange:678"
+   ]
+  },
+  {
+   "id": "c-pz-ag24",
+   "name": "24th Army Group (Pang Bingxun)",
+   "zh": "第二十四集團軍",
+   "short": "偽24AG",
+   "side": "puppet",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-06-22",
+     "to": "1943-12-22",
+     "place": "Tangyin, Henan; units around Huaxian, Qixian and Linxian",
+     "ll": [
+      114.358,
+      35.921
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Formed after the Nationalist 24th Army Group went over: Pang Bingxun was captured and announced his defection on 10 May 1943; Sun Dianying's New 5th Army had defected at Linxian on 23 April. It held the 40th, 27th and New 5th Armies.",
+     "src": [
+      "bk:qi-nra-yange:678"
+     ]
+    },
+    {
+     "from": "1943-12-23",
+     "to": "1944-10-09",
+     "place": "Xinxiang, Qixian and Jixian, Henan",
+     "ll": [
+      113.802,
+      35.19
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Reduced to the Provisional 23rd and 46th (from January 1944 51st) Divisions; Sun Dianying's troops were split off as the Northern Henan Anti-Communist Army.",
+     "src": [
+      "bk:qi-nra-yange:679"
+     ]
+    }
+   ],
+   "note": "Renamed the 5th Front Army on 10 October 1944.",
+   "src": [
+    "bk:qi-nra-yange:678",
+    "bk:qi-nra-yange:679"
+   ]
+  },
+  {
+   "id": "c-pz-fa5",
+   "name": "5th Front Army",
+   "zh": "第五方面軍",
+   "short": "偽5FA",
+   "side": "puppet",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-10-10",
+     "to": "1945-08",
+     "place": "Xinxiang, Qixian and Jixian, Henan",
+     "ll": [
+      113.802,
+      35.19
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Pang Bingxun's 24th Army Group renamed.",
+     "src": [
+      "bk:qi-nra-yange:679"
+     ]
+    }
+   ],
+   "note": "After the surrender it became the Advance Army 1st Route Army.",
+   "src": [
+    "bk:qi-nra-yange:679"
+   ]
+  },
+  {
+   "id": "c-pz-sbfhq",
+   "name": "North Jiangsu Field Headquarters",
+   "zh": "蘇北行營",
+   "short": "偽NJFH",
+   "side": "puppet",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1941-09-18",
+     "to": "1943-05-27",
+     "place": "Taixian (Taizhou), northern Jiangsu",
+     "ll": [
+      119.908,
+      32.491
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Set up by the regime's Military Affairs Commission under Zang Zhuo; it commanded the defected divisions of northern Jiangsu.",
+     "src": [
+      "bk:qi-nra-yange:687"
+     ]
+    }
+   ],
+   "note": "Replaced on 27 May 1943 by the North Jiangsu Pacification Office, whose seat the book does not give.",
+   "src": [
+    "bk:qi-nra-yange:687"
+   ]
+  },
+  {
+   "id": "c-pz-xuzhou",
+   "name": "Xuzhou Pacification Office",
+   "zh": "徐州綏靖公署",
+   "short": "偽XPO",
+   "side": "puppet",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-09",
+     "to": "1945-08",
+     "place": "Xuzhou",
+     "ll": [
+      117.284,
+      34.204
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Hao Pengju, governor of the puppet Huaihai Province, director; it took over the 28th, 33rd and 35th Divisions and three independent brigades from northern Jiangsu.",
+     "src": [
+      "bk:qi-nra-yange:681"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:qi-nra-yange:681"
+   ]
+  },
+  {
+   "id": "c-pz-wuhan",
+   "name": "Wuhan Pacification Office",
+   "zh": "武漢綏靖公署",
+   "short": "偽WPO",
+   "side": "puppet",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-03-22",
+     "to": "1945-08",
+     "place": "Wuhan",
+     "ll": [
+      114.277,
+      30.574
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Ye Peng director. It held the Provisional 11th (Suizhou), 12th (Xinyang) and 29th Divisions; from 17 July 1942 to 21 April 1944 it was the Wuhan Field Headquarters. In January 1945 its troops were formed into the 12th and 14th Armies.",
+     "src": [
+      "bk:qi-nra-yange:682"
+     ]
+    }
+   ],
+   "note": "After the surrender it became the Advance Army 7th Route Army.",
+   "src": [
+    "bk:qi-nra-yange:682"
+   ]
+  },
+  {
+   "id": "c-pz-kaifeng",
+   "name": "Kaifeng Pacification Office",
+   "zh": "開封綏靖公署",
+   "short": "偽KPO",
+   "side": "puppet",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-03-22",
+     "to": "1945-08",
+     "place": "Kaifeng",
+     "ll": [
+      114.307,
+      34.799
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Liu Yufen director, then Sun Liangcheng from 20 August 1942 and Pang Bingxun from 14 September 1944. It controlled the Jiangsu-Henan border force and the Henan defector divisions.",
+     "src": [
+      "bk:qi-nra-yange:683"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:qi-nra-yange:683"
+   ]
+  },
+  {
+   "id": "c-pz-guangzhou",
+   "name": "Guangzhou Pacification Office",
+   "zh": "廣州綏靖公署",
+   "short": "偽GPO",
+   "side": "puppet",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-04-23",
+     "to": "1941-08-15",
+     "place": "Guangzhou",
+     "ll": [
+      113.25,
+      23.117
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "The Military Affairs Commission chairman's Guangdong office, under Li Ouyi.",
+     "src": [
+      "bk:qi-nra-yange:685"
+     ]
+    },
+    {
+     "from": "1941-08-16",
+     "to": "1945-08",
+     "place": "Guangzhou",
+     "ll": [
+      113.25,
+      23.117
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Guangzhou Pacification Office under Chen Yaozu (assassinated 4 April 1944). From April 1943 it held five divisions (20th, 30th, 43rd, 44th, 45th).",
+     "src": [
+      "bk:qi-nra-yange:685"
+     ]
+    }
+   ],
+   "note": "After the surrender the Nationalist 2nd Front Army made its divisions the Provisional 1st to 5th Detachments.",
+   "src": [
+    "bk:qi-nra-yange:685"
+   ]
+  },
+  {
+   "id": "c-pz-minyue",
+   "name": "Fujian-Guangdong Border Pacification Command",
+   "zh": "閩粵邊區綏靖司令部",
+   "short": "偽FGPC",
+   "side": "puppet",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-05-09",
+     "to": "1942-04-04",
+     "place": "Shantou and Chao'an",
+     "ll": [
+      116.679,
+      23.355
+     ],
+     "q": "approx",
+     "r": 20,
+     "note": "Huang Dawei's 1st Army Group, renamed.",
+     "src": [
+      "bk:qi-nra-yange:685"
+     ]
+    }
+   ],
+   "note": "Abolished 4 April 1942, its units placed under Guangzhou.",
+   "src": [
+    "bk:qi-nra-yange:685"
+   ]
+  },
+  {
+   "id": "c-pz-hangzhou",
+   "name": "Hangzhou Pacification Office",
+   "zh": "杭州綏靖公署",
+   "short": "偽HPO",
+   "side": "puppet",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-09-14",
+     "to": "1945-08",
+     "place": "Hangzhou",
+     "ll": [
+      120.161,
+      30.294
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Xiang Zhizhuang director, then Ding Mocun from 3 May 1945; it commanded the 12th Army (34th, 36th, 37th Divisions).",
+     "src": [
+      "bk:qi-nra-yange:684"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:qi-nra-yange:684"
+   ]
+  },
+  {
+   "id": "c-pz-suzhou",
+   "name": "Suzhou Pacification Office",
+   "zh": "蘇州綏靖公署",
+   "short": "偽SPO",
+   "side": "puppet",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-11-02",
+     "to": "1945-08",
+     "place": "Suzhou",
+     "ll": [
+      120.595,
+      31.304
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Ren Yuandao director, over the 1st Front Army and the southern Jiangsu forces.",
+     "src": [
+      "bk:qi-nra-yange:686"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:qi-nra-yange:686"
+   ]
+  },
+  {
+   "id": "c-pz-bengbu",
+   "name": "Bengbu Pacification Office",
+   "zh": "蚌埠綏靖公署",
+   "short": "偽BBPO",
+   "side": "puppet",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1944-09-14",
+     "to": "1945-08",
+     "place": "Bengbu",
+     "ll": [
+      117.361,
+      32.941
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Luo Junqiang director, then Lin Baisheng from 27 December 1944; the 3rd Front Army came under it in February 1945.",
+     "src": [
+      "bk:qi-nra-yange:686"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:qi-nra-yange:686"
+   ]
+  },
+  {
+   "id": "c-pz-jiujiang",
+   "name": "Jiujiang Pacification Office",
+   "zh": "九江綏靖公署",
+   "short": "偽JJPO",
+   "side": "puppet",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1943-12-30",
+     "to": "1945-08",
+     "place": "Jiujiang",
+     "ll": [
+      116.002,
+      29.705
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Gao Guanwu director, then Huang Ziqiang from 3 March 1945.",
+     "src": [
+      "bk:qi-nra-yange:687"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:qi-nra-yange:687"
+   ]
+  },
+  {
+   "id": "c-pz-baoding",
+   "name": "Baoding Pacification Office",
+   "zh": "保定綏靖公署",
+   "short": "偽BDPO",
+   "side": "puppet",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-04-12",
+     "to": "1945-08",
+     "place": "Baoding",
+     "ll": [
+      115.462,
+      38.873
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Rong Zhen director.",
+     "src": [
+      "bk:qi-nra-yange:687"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:qi-nra-yange:687"
+   ]
+  },
+  {
+   "id": "c-pz-jinan",
+   "name": "Jinan Pacification Office",
+   "zh": "濟南綏靖公署",
+   "short": "偽JNPO",
+   "side": "puppet",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-04-12",
+     "to": "1945-08",
+     "place": "Jinan",
+     "ll": [
+      116.997,
+      36.668
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Yang Yuxun director.",
+     "src": [
+      "bk:qi-nra-yange:687"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:qi-nra-yange:687"
+   ]
+  },
+  {
+   "id": "c-pz-huabei",
+   "name": "North China Pacification Army",
+   "zh": "華北綏靖軍",
+   "short": "偽NCPA",
+   "side": "puppet",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-03-22",
+     "to": "1945-08",
+     "place": "Beiping",
+     "ll": [
+      116.397,
+      39.907
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "Qi Xieyuan director-general of North China pacification, from February 1943 commander of the pacification army; later Men Zhizhong. Its groups (1st to 9th, 101st, 102nd) were nominally under the Wang regime but in practice served the Japanese North China Area Army.",
+     "src": [
+      "bk:qi-nra-yange:688"
+     ]
+    }
+   ],
+   "note": "The book says the origins of the groups are unclear, and gives none of their stations. After the surrender it became the North China Advance Army.",
+   "src": [
+    "bk:qi-nra-yange:688"
+   ]
+  },
+  {
+   "id": "c-pz-md1",
+   "name": "1st Military District (Manchukuo)",
+   "zh": "第一軍管區",
+   "short": "偽1MD",
+   "side": "puppet",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1932-04-15",
+     "to": "1934-06-30",
+     "place": "Fengtian (Shenyang)",
+     "ll": [
+      123.433,
+      41.792
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Garrison command.",
+     "src": [
+      "bk:qi-nra-yange:695"
+     ]
+    },
+    {
+     "from": "1934-07-01",
+     "to": "1945-08",
+     "place": "Fengtian (Shenyang)",
+     "ll": [
+      123.433,
+      41.792
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Military district.",
+     "src": [
+      "bk:qi-nra-yange:695"
+     ]
+    }
+   ],
+   "note": "Fengtian Garrison Command under Yu Zhishan; six mixed brigades and a training unit by 1941.",
+   "src": [
+    "bk:qi-nra-yange:695"
+   ]
+  },
+  {
+   "id": "c-pz-md2",
+   "name": "2nd Military District (Manchukuo)",
+   "zh": "第二軍管區",
+   "short": "偽2MD",
+   "side": "puppet",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1932-04-15",
+     "to": "1934-06-30",
+     "place": "Jilin",
+     "ll": [
+      126.561,
+      43.847
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Garrison command.",
+     "src": [
+      "bk:qi-nra-yange:695"
+     ]
+    },
+    {
+     "from": "1934-07-01",
+     "to": "1945-08",
+     "place": "Jilin",
+     "ll": [
+      126.561,
+      43.847
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Military district.",
+     "src": [
+      "bk:qi-nra-yange:695"
+     ]
+    }
+   ],
+   "note": "Jilin Garrison Command under Ji Xing; four mixed brigades and three cavalry brigades.",
+   "src": [
+    "bk:qi-nra-yange:695"
+   ]
+  },
+  {
+   "id": "c-pz-md3",
+   "name": "3rd Military District (Manchukuo)",
+   "zh": "第三軍管區",
+   "short": "偽3MD",
+   "side": "puppet",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1934-07-01",
+     "to": "1945-08",
+     "place": "Qiqihar",
+     "ll": [
+      123.962,
+      47.339
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Military district.",
+     "src": [
+      "bk:qi-nra-yange:696"
+     ]
+    }
+   ],
+   "note": "Five mixed brigades, a cavalry brigade, a training unit and an artillery unit. The book dates the Heilongjiang Garrison Command to 15 April 1934, probably a slip for 1932, so it is drawn from the district's founding only.",
+   "src": [
+    "bk:qi-nra-yange:696"
+   ]
+  },
+  {
+   "id": "c-pz-md4",
+   "name": "4th Military District (Manchukuo)",
+   "zh": "第四軍管區",
+   "short": "偽4MD",
+   "side": "puppet",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1932-04-15",
+     "to": "1934-06-30",
+     "place": "Harbin",
+     "ll": [
+      126.65,
+      45.75
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Garrison command.",
+     "src": [
+      "bk:qi-nra-yange:696"
+     ]
+    },
+    {
+     "from": "1934-07-01",
+     "to": "1945-08",
+     "place": "Harbin",
+     "ll": [
+      126.65,
+      45.75
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Military district.",
+     "src": [
+      "bk:qi-nra-yange:696"
+     ]
+    }
+   ],
+   "note": "Formed from the Road Protection Army under Yu Shenzheng; eight mixed brigades and a cavalry brigade.",
+   "src": [
+    "bk:qi-nra-yange:696"
+   ]
+  },
+  {
+   "id": "c-pz-md5",
+   "name": "5th Military District (Manchukuo)",
+   "zh": "第五軍管區",
+   "short": "偽5MD",
+   "side": "puppet",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1934-07-01",
+     "to": "1945-08",
+     "place": "Chengde",
+     "ll": [
+      117.959,
+      40.952
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Military district.",
+     "src": [
+      "bk:qi-nra-yange:696"
+     ]
+    }
+   ],
+   "note": "Formed from the Rehe Garrison Command; three mixed brigades and a cavalry brigade.",
+   "src": [
+    "bk:qi-nra-yange:696"
+   ]
+  },
+  {
+   "id": "c-pz-md6",
+   "name": "6th Military District (Manchukuo)",
+   "zh": "第六軍管區",
+   "short": "偽6MD",
+   "side": "puppet",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1936-07-10",
+     "to": "1945-08",
+     "place": "Mudanjiang",
+     "ll": [
+      129.626,
+      44.548
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Eastern border; Wang Dianzhong commanding.",
+     "src": [
+      "bk:qi-nra-yange:696"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:qi-nra-yange:696"
+   ]
+  },
+  {
+   "id": "c-pz-md7",
+   "name": "7th Military District (Manchukuo)",
+   "zh": "第七軍管區",
+   "short": "偽7MD",
+   "side": "puppet",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-12",
+     "to": "1945-08",
+     "place": "Jiamusi",
+     "ll": [
+      130.311,
+      46.797
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "The book gives only the year 1939.",
+     "src": [
+      "bk:qi-nra-yange:696"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:qi-nra-yange:696"
+   ]
+  },
+  {
+   "id": "c-pz-md8",
+   "name": "8th Military District (Manchukuo)",
+   "zh": "第八軍管區",
+   "short": "偽8MD",
+   "side": "puppet",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-05-01",
+     "to": "1945-08",
+     "place": "Tonghua",
+     "ll": [
+      125.926,
+      41.72
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "Raised to hunt the Northeast Anti-Japanese United Army's 1st Route Army.",
+     "src": [
+      "bk:qi-nra-yange:696"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:qi-nra-yange:696"
+   ]
+  },
+  {
+   "id": "c-pz-md9",
+   "name": "9th Military District (Manchukuo)",
+   "zh": "第九軍管區",
+   "short": "偽9MD",
+   "side": "puppet",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-12",
+     "to": "1945-08",
+     "place": "Tongliao",
+     "ll": [
+      122.265,
+      43.612
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "Split from the Xing'an Military District; the book gives only the year 1940.",
+     "src": [
+      "bk:qi-nra-yange:697"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:qi-nra-yange:697"
+   ]
+  },
+  {
+   "id": "c-pz-md10",
+   "name": "10th Military District (Manchukuo)",
+   "zh": "第十軍管區",
+   "short": "偽10MD",
+   "side": "puppet",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1940-12",
+     "to": "1945-08",
+     "place": "Hailar",
+     "ll": [
+      119.7,
+      49.2
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "Split from the Xing'an Military District; the book gives only the year 1940.",
+     "src": [
+      "bk:qi-nra-yange:697"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:qi-nra-yange:697"
+   ]
+  },
+  {
+   "id": "c-pz-md11",
+   "name": "11th Military District (Manchukuo)",
+   "zh": "第十一軍管區",
+   "short": "偽11MD",
+   "side": "puppet",
+   "level": "army",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1941-12",
+     "to": "1945-08",
+     "place": "Mishan",
+     "ll": [
+      131.883,
+      45.55
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "The book gives only the year 1941.",
+     "src": [
+      "bk:qi-nra-yange:697"
+     ]
+    }
+   ],
+   "note": "",
+   "src": [
+    "bk:qi-nra-yange:697"
+   ]
+  },
+  {
+   "id": "c-pz-mongol",
+   "name": "Mongol Army",
+   "zh": "蒙古軍",
+   "short": "偽MA",
+   "side": "puppet",
+   "level": "agroup",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1936-02-12",
+     "to": "1936-05-11",
+     "place": "Bailingmiao",
+     "ll": [
+      110.436,
+      41.692
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "Mongol Army headquarters founded under Japanese control, Prince De (Demchugdongrub) commander-in-chief, Li Shouxin deputy.",
+     "src": [
+      "bk:qi-nra-yange:699"
+     ]
+    },
+    {
+     "from": "1936-05-12",
+     "to": "1937-10-13",
+     "place": "Huade (Dehua)",
+     "ll": [
+      113.992,
+      41.891
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "The Mongol Military Government was set up at Dehua on 12 May 1936.",
+     "src": [
+      "bk:qi-nra-yange:699"
+     ]
+    },
+    {
+     "from": "1937-10-14",
+     "to": "1939-08-31",
+     "place": "Guisui (Hohhot)",
+     "ll": [
+      111.652,
+      40.811
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "Li Shouxin took Guisui with the Japanese on 14 October 1937; the Mongolian United Autonomous Government was set up there.",
+     "src": [
+      "bk:qi-nra-yange:700"
+     ]
+    },
+    {
+     "from": "1939-09-01",
+     "to": "1945-08",
+     "place": "Zhangjiakou",
+     "ll": [
+      114.871,
+      40.783
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "Seat of the Mengjiang United Autonomous Government; the army kept the 4th to 9th Divisions, Japanese-run.",
+     "src": [
+      "bk:qi-nra-yange:701"
+     ]
+    }
+   ],
+   "note": "Two armies of eight cavalry divisions in 1936, about 5,000-6,000 men in reality [[bk:qi-nra-yange:702]]. The book places the government, not the army headquarters, at Dehua, Guisui and Zhangjiakou, so these are drawn as approximate.",
+   "src": [
+    "bk:qi-nra-yange:699",
+    "bk:qi-nra-yange:700",
+    "bk:qi-nra-yange:701"
+   ]
+  }
+ ],
+ "open": [
+  "The 6th Front Army, the northern Jiangsu 1st, 2nd and 5th Army Groups, the North Jiangsu Pacification Office, the North China pacification groups, the Manchukuo river fleet and Railway Guard Army, the Capital Garrison and Wang Ying's army are not drawn: the book gives no headquarters town or no dates for them."
+ ]
+}

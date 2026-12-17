@@ -1329,7 +1329,8 @@
      "note": "The army group, south of the Qiantang River with its headquarters at Jinhua, was made responsible for holding Jinhua, Lanxi and the river's south bank. [[bk:hsu-chang:382]]",
      "src": [
       "bk:hsu-chang:382"
-     ]
+     ],
+     "hq": true
     }
    ],
    "note": "In the 3rd War Area until 1942 (Liu Jianxu; 28th and 91st Armies), then in the 6th War Area.",
@@ -1391,7 +1392,8 @@
      "note": "The army group was stationed in southern Zhejiang with its headquarters at Jinyun. [[bk:hsu-chang:382]]",
      "src": [
       "bk:hsu-chang:382"
-     ]
+     ],
+     "hq": true
     },
     {
      "from": "1944-12-01",
@@ -1417,6 +1419,31 @@
     "bk:hsu-chang:382",
     "bk:hsu-chang:441",
     "bk:he-8years:149"
+   ],
+   "parents": [
+    {
+     "id": "c-wa3",
+     "from": "1937-12",
+     "to": "1938-01",
+     "src": [
+      "bk:qi-nra-yange:455"
+     ]
+    },
+    {
+     "id": "c-wa3",
+     "from": "1939-01",
+     "to": "1942-03",
+     "src": [
+      "bk:qi-nra-yange:534"
+     ]
+    },
+    {
+     "id": "c-wa3",
+     "from": "1942-07",
+     "src": [
+      "bk:qi-nra-yange:534"
+     ]
+    }
    ]
   },
   {

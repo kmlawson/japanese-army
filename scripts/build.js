@@ -141,13 +141,20 @@ for(const f of fs.readdirSync(path.join(R,'data/china')).filter(f=>f.endsWith('.
   for(const b of g.bases||[])china.bases.push(b);
   for(const o of g.open||[])china.open.push(`${g.group}: ${o}`);
   for(const u of g.units||[]){
-    const dup=china.units.find(x=>x.id===u.id);if(dup){china.units.splice(china.units.indexOf(dup),1);u.rows=[...dup.rows,...(u.rows||[])];u.src=[...new Set([...(dup.src||[]),...(u.src||[])])];u.note=[...new Set([dup.note,u.note].filter(Boolean))].join(' ');cbad.push(`${u.id}: in two files, rows merged`)}
+    const dup=china.units.find(x=>x.id===u.id);if(dup){china.units.splice(china.units.indexOf(dup),1);u.rows=[...dup.rows,...(u.rows||[])];u.src=[...new Set([...(dup.src||[]),...(u.src||[])])];u.note=[...new Set([dup.note,u.note].filter(Boolean))].join(' ');if(!u.parents&&dup.parents)u.parents=dup.parents;if(!u.parent&&dup.parent)u.parent=dup.parent;cbad.push(`${u.id}: in two files, rows merged`)}
     const rows=(u.rows||[]).filter(r=>{if(!r.from||!Array.isArray(r.ll)||r.ll.length!==2){cbad.push(`${u.id}: row without date or place`);return false}return true}).sort((a,b)=>iso(a.from)<iso(b.from)?-1:1);
     for(let i=0;i<rows.length;i++){const r=rows[i];r.to=r.to||r.from;if(iso(r.to)<iso(r.from))cbad.push(`${u.id} ${r.from}: ends before it starts`);if(i&&iso(r.from)<iso(rows[i-1].to)){const P=rows[i-1];if(iso(r.to||r.from)<iso(P.to)){const d=new Date(iso(r.to||r.from));d.setUTCDate(d.getUTCDate()+1);rows.splice(i+1,0,{...P,from:d.toISOString().slice(0,10)})}cbad.push(`${u.id} ${r.from}: overlaps the row before; trimmed`);P.to=r.from}
       r.vs=(r.vs||[]).filter(v=>known.has(v)||void cbad.push(`${u.id} ${r.from}: unknown Japanese unit ${v}`));if(r.ev&&!evIds.has(r.ev)){cbad.push(`${u.id} ${r.from}: unknown event ${r.ev}`);delete r.ev}
       if(!['sure','approx','disputed'].includes(r.q))r.q='approx';
       for(const s of r.src||[]){const k=s.split('#')[0];if(/^(en|ja|zh):/.test(k)&&!IDX.has(k))cbad.push(`${u.id} ${r.from}: source not cached ${k}`)}}
     china.units.push({...u,group:g.group,rows})}}
+// dated parents: parents:[{id,from,to,src,note}] (from/to optional); a bare parent becomes one undated entry
+{const CID=new Set(china.units.map(u=>u.id));
+ for(const u of china.units){let P=Array.isArray(u.parents)?u.parents:[];if(!P.length&&u.parent)P=[{id:u.parent}];
+  P=P.filter(p=>{if(!CID.has(p.id)){cbad.push(`${u.id}: unknown parent ${p.id}`);return false}if(p.id===u.id){cbad.push(`${u.id}: is its own parent`);return false}if(p.from&&p.to&&iso(p.to)<iso(p.from)){cbad.push(`${u.id}: parent ${p.id} ends before it starts`);return false}
+   for(const s of p.src||[]){const k=s.split('#')[0];if(/^(en|ja|zh):/.test(k)&&!IDX.has(k))cbad.push(`${u.id}: parent ${p.id}: source not cached ${k}`)}return true});
+  P.sort((a,b)=>(a.from?iso(a.from):'')<(b.from?iso(b.from):'')?-1:1);
+  u.parents=P;if(!u.parent&&P.length)u.parent=P[P.length-1].id}}
 console.log(`${china.units.length} Chinese formations, ${china.units.reduce((n,u)=>n+u.rows.length,0)} rows, ${china.bases.length} base areas`+(cbad.length?` (${cbad.length} notes)`+(cbad.some(x=>!/rows merged/.test(x))?'\n  '+cbad.filter(x=>!/rows merged/.test(x)).join('\n  '):''):', no problems'));
 /* the 1944-45 Ichi-go corridor is too short-lived to draw as held land: kept apart, for routing moves along the railways only */
 terr.routes=terr.land.filter(T=>/^ig_/.test(T.id));terr.land=terr.land.filter(T=>!/^ig_/.test(T.id));

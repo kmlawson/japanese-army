@@ -1139,6 +1139,16 @@
     "bk:hsu-chang:199",
     "bk:hsu-chang:200",
     "bk:he-8years:p0039"
+   ],
+   "parents": [
+    {
+     "id": "c-wa2",
+     "from": "1937-08",
+     "to": "1938-11",
+     "src": [
+      "bk:qi-nra-yange:449"
+     ]
+    }
    ]
   },
   {
@@ -1317,6 +1327,19 @@
     "en:Battle of Xuzhou",
     "bk:peattie-battle:193",
     "bk:he-8years:p0065"
+   ],
+   "parents": [
+    {
+     "id": "c-a41",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:546"
+     ]
+    },
+    {
+     "id": "c-ag22",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1423,6 +1446,34 @@
     "bk:guo-zhengmian:p0643",
     "bk:guo-zhengmian:p0645",
     "bk:hsu-chang:227"
+   ],
+   "parents": [
+    {
+     "id": "c-a42",
+     "from": "1937",
+     "to": "1938",
+     "src": [
+      "bk:qi-nra-yange:475"
+     ]
+    },
+    {
+     "id": "c-a30",
+     "from": "1938",
+     "src": [
+      "bk:qi-nra-yange:475"
+     ]
+    },
+    {
+     "id": "c-a30",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:545"
+     ]
+    },
+    {
+     "id": "c-ag2",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {

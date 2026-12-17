@@ -680,6 +680,16 @@
    "src": [
     "en:Battle of Wanjialing",
     "ja:武漢作戦"
+   ],
+   "parents": [
+    {
+     "id": "c-bt2",
+     "from": "1938-07",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:473"
+     ]
+    }
    ]
   },
   {
@@ -744,6 +754,24 @@
     "en:Battle of Shanghai",
     "bk:hsu-chang:204",
     "bk:hsu-chang:208"
+   ],
+   "parents": [
+    {
+     "id": "c-wa3",
+     "from": "1937-09",
+     "to": "1938",
+     "src": [
+      "bk:qi-nra-yange:454"
+     ]
+    },
+    {
+     "id": "c-wa7",
+     "from": "1937-11",
+     "to": "1937-12",
+     "src": [
+      "bk:qi-nra-yange:466"
+     ]
+    }
    ]
   },
   {
@@ -1163,6 +1191,16 @@
     "ja:武漢作戦",
     "en:Battle of Wuhan",
     "bk:guo-zhengmian:p0724"
+   ],
+   "parents": [
+    {
+     "id": "c-wa9",
+     "from": "1938-07",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:473"
+     ]
+    }
    ]
   },
   {
@@ -1760,6 +1798,21 @@
     "en:Battle of Wuhan",
     "bk:peattie-battle:198",
     "bk:he-8years:37"
+   ],
+   "parents": [
+    {
+     "id": "c-a1",
+     "src": [
+      "bk:qi-nra-yange:522"
+     ]
+    },
+    {
+     "id": "c-a16",
+     "from": "1938-08-17",
+     "src": [
+      "bk:qi-nra-yange:471"
+     ]
+    }
    ]
   },
   {
@@ -1869,6 +1922,15 @@
    "src": [
     "bk:zh-atlas:81",
     "en:Battle of Wanjialing"
+   ],
+   "parents": [
+    {
+     "id": "c-ag32",
+     "to": "1940-05",
+     "src": [
+      "bk:qi-nra-yange:520"
+     ]
+    }
    ]
   }
  ],

@@ -232,6 +232,15 @@
    "note": "Zhao Shoushan's Shaanxi army (17th Division, New 35th Division), moved from the Zhongtiao Mountains to the south bank of the Yellow River west of Zhengzhou in October 1940.",
    "src": [
     "zh:国民革命军第三十八军"
+   ],
+   "parents": [
+    {
+     "id": "c-ag4",
+     "from": "1939-01",
+     "src": [
+      "bk:qi-nra-yange:514"
+     ]
+    }
    ]
   },
   {
@@ -255,7 +264,8 @@
      "note": "In January 1942 Tang Enbo was made deputy to Chiang Dingwen and set up his deputy war-area headquarters at Ye county; the First War Area then had eight army groups, four of them his (15th, 19th, 28th, 31st). Where the 31st Army Group itself stood is not stated. [[zh:抗日战争第一战区]]",
      "src": [
       "zh:抗日战争第一战区"
-     ]
+     ],
+     "hq": true
     },
     {
      "from": "1942-03-01",

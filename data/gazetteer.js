@@ -53,6 +53,7 @@ Sanya 109.509 18.254;Magong 119.586 23.565
 Yanji 129.502 42.888;Makassar 119.432 -5.149;Bauang 120.333 16.531;San Fernando, Pampanga 120.684 15.034;Bambang 121.107 16.387
 Dalat 108.442 11.946;Taiping 100.733 4.85;Ipoh 101.083 4.584;Bukittinggi 100.371 -0.309;Menado 124.849 1.482
 Dunhua 128.229 43.37;Hengdaohezi 129.069 44.808;Tonghua 125.926 41.72;Zhengjiatun 123.501 43.511;Pingfang 126.632 45.596
+Naguilian 120.397 16.534
 `.trim().split(/[;\n]/).reduce((o,s)=>{const m=/^(.*) (-?[\d.]+) (-?[\d.]+)$/.exec(s.trim());if(!m)throw Error('gazetteer: '+s);o[m[1]]=[+m[2],+m[3]];return o},{});
 const keys=Object.keys(G).sort((a,b)=>b.length-a.length),esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const rx=keys.map(k=>[k,new RegExp('(^|[^\\p{L}])'+esc(k)+'($|[^\\p{L}])','iu')]);

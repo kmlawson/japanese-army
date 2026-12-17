@@ -229,6 +229,14 @@
    "note": "Central Army division of Tang Enbo's 13th Army.",
    "src": [
     "en:Operation Chahar"
+   ],
+   "parents": [
+    {
+     "id": "c-a13",
+     "src": [
+      "bk:qi-nra-yange:520"
+     ]
+    }
    ]
   },
   {
@@ -487,6 +495,26 @@
     "bk:guo-zhengmian:p0447",
     "bk:hsu-chang:196",
     "bk:he-8years:p0037"
+   ],
+   "parents": [
+    {
+     "id": "c-a93",
+     "to": "1939",
+     "src": [
+      "bk:qi-nra-yange:523"
+     ]
+    },
+    {
+     "id": "c-a14",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:523"
+     ]
+    },
+    {
+     "id": "c-ag14",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -758,6 +786,26 @@
    "note": "Zhao Chengshou's cavalry army sent to Chahar against Demchugdongrub's Mongol forces.",
    "src": [
     "en:Operation Chahar"
+   ],
+   "parents": [
+    {
+     "id": "c-ag13",
+     "from": "1940-10",
+     "src": [
+      "bk:qi-nra-yange:527"
+     ]
+    },
+    {
+     "id": "c-ag13",
+     "from": "1940-12",
+     "src": [
+      "bk:qi-nra-yange:531"
+     ]
+    },
+    {
+     "id": "c-ag6",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -842,6 +890,20 @@
     "en:Battle of Pingxingguan",
     "en:Battle of Taiyuan",
     "en:Battle of Xinkou"
+   ],
+   "parents": [
+    {
+     "id": "c-a34",
+     "from": "1936-07",
+     "to": "1937-12",
+     "src": [
+      "bk:qi-nra-yange:450"
+     ]
+    },
+    {
+     "id": "c-a33",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -875,6 +937,16 @@
    "note": "Li Junkung's division of the 61st Army.",
    "src": [
     "en:Battle of Xinkou"
+   ],
+   "parents": [
+    {
+     "id": "c-a61",
+     "from": "1937-07",
+     "to": "1937-10",
+     "src": [
+      "bk:qi-nra-yange:450"
+     ]
+    }
    ]
   },
   {
@@ -963,6 +1035,14 @@
     "en:Battle of Pingxingguan",
     "en:Battle of Xinkou",
     "bk:peattie-battle:165"
+   ],
+   "parents": [
+    {
+     "id": "c-a33",
+     "src": [
+      "bk:qi-nra-yange:528"
+     ]
+    }
    ]
   },
   {
@@ -995,6 +1075,15 @@
    "note": "Division named with the 14th Army on the Xinkou left flank.",
    "src": [
     "en:Battle of Xinkou"
+   ],
+   "parents": [
+    {
+     "id": "c-a83s",
+     "from": "1939-03",
+     "src": [
+      "bk:qi-nra-yange:530"
+     ]
+    }
    ]
   },
   {
@@ -1050,6 +1139,38 @@
     "en:Battle of Pingxingguan",
     "en:Battle of Xinkou",
     "zh:抗日战争第二战区"
+   ],
+   "parents": [
+    {
+     "id": "c-ag6",
+     "from": "1937-08",
+     "to": "1938-11",
+     "src": [
+      "bk:qi-nra-yange:449"
+     ]
+    },
+    {
+     "id": "c-ag13",
+     "from": "1939-07",
+     "to": "1940-12",
+     "src": [
+      "bk:qi-nra-yange:530"
+     ]
+    },
+    {
+     "id": "c-ag7y",
+     "from": "1940-10",
+     "src": [
+      "bk:qi-nra-yange:527"
+     ]
+    },
+    {
+     "id": "c-ag2",
+     "from": "1941",
+     "src": [
+      "bk:qi-nra-yange:544"
+     ]
+    }
    ]
   },
   {
@@ -1118,6 +1239,31 @@
    "note": "Shanxi-Suiyuan army of Fu Zuoyi's 7th Army Group (zh).",
    "src": [
     "en:Battle of Xinkou"
+   ],
+   "parents": [
+    {
+     "id": "c-ag14",
+     "from": "1937-07",
+     "to": "1937-10",
+     "src": [
+      "bk:qi-nra-yange:448"
+     ]
+    },
+    {
+     "id": "c-ag6",
+     "from": "1939-01",
+     "to": "1940-10",
+     "src": [
+      "bk:qi-nra-yange:526"
+     ]
+    },
+    {
+     "id": "c-ag8s",
+     "from": "1940-10",
+     "src": [
+      "bk:qi-nra-yange:529"
+     ]
+    }
    ]
   },
   {
@@ -1171,6 +1317,23 @@
    "src": [
     "en:Battle of Pingxingguan",
     "en:Battle of Xinkou"
+   ],
+   "parents": [
+    {
+     "id": "c-ag7",
+     "from": "1937-08",
+     "to": "1938-11",
+     "src": [
+      "bk:qi-nra-yange:449"
+     ]
+    },
+    {
+     "id": "c-fzy",
+     "from": "1939-01",
+     "src": [
+      "bk:qi-nra-yange:585"
+     ]
+    }
    ]
   },
   {
@@ -1218,6 +1381,23 @@
    "src": [
     "en:Battle of Pingxingguan",
     "en:Battle of Xinkou"
+   ],
+   "parents": [
+    {
+     "id": "c-ag6",
+     "from": "1937-07",
+     "to": "1938-11",
+     "src": [
+      "bk:qi-nra-yange:449"
+     ]
+    },
+    {
+     "id": "c-ag7y",
+     "from": "1940-10",
+     "src": [
+      "bk:qi-nra-yange:527"
+     ]
+    }
    ]
   },
   {
@@ -1247,6 +1427,31 @@
    "note": "",
    "src": [
     "en:Battle of Pingxingguan"
+   ],
+   "parents": [
+    {
+     "id": "c-ag6",
+     "from": "1937-08",
+     "to": "1937-11",
+     "src": [
+      "bk:qi-nra-yange:448"
+     ]
+    },
+    {
+     "id": "c-ag13",
+     "from": "1939-03",
+     "to": "1940-12",
+     "src": [
+      "bk:qi-nra-yange:530"
+     ]
+    },
+    {
+     "id": "c-ag6",
+     "from": "1940-12",
+     "src": [
+      "bk:qi-nra-yange:526"
+     ]
+    }
    ]
   },
   {
@@ -1280,6 +1485,14 @@
    "note": "Division sent from the 1st War Area to Niangziguan.",
    "src": [
     "en:Battle of Xinkou"
+   ],
+   "parents": [
+    {
+     "id": "c-a38",
+     "src": [
+      "bk:qi-nra-yange:514"
+     ]
+    }
    ]
   },
   {
@@ -1412,6 +1625,23 @@
     "en:Battle of Taiyuan",
     "zh:抗日战争第二战区",
     "bk:he-8years:p0037"
+   ],
+   "parents": [
+    {
+     "id": "c-wa1",
+     "to": "1939-01",
+     "src": [
+      "bk:qi-nra-yange:516"
+     ]
+    },
+    {
+     "id": "c-ag14",
+     "from": "1937-09",
+     "to": "1938",
+     "src": [
+      "bk:qi-nra-yange:446"
+     ]
+    }
    ]
   },
   {
@@ -1474,6 +1704,16 @@
    "note": "",
    "src": [
     "en:Battle of Xinkou"
+   ],
+   "parents": [
+    {
+     "id": "c-wa2",
+     "from": "1937-09",
+     "to": "1937-11",
+     "src": [
+      "bk:qi-nra-yange:451"
+     ]
+    }
    ]
   },
   {

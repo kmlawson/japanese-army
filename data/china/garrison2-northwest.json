@@ -51,6 +51,24 @@
     "bk:hsu-chang:444-445",
     "zh:抗日战争第八战区",
     "bk:he-8years:184-185"
+   ],
+   "parents": [
+    {
+     "id": "c-wa8",
+     "from": "1937-11",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:466"
+     ]
+    },
+    {
+     "id": "c-wa8",
+     "from": "1939",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:562"
+     ]
+    }
    ]
   },
   {
@@ -360,6 +378,16 @@
    "src": [
     "bk:hsu-chang:330",
     "bk:hsu-chang:321"
+   ],
+   "parents": [
+    {
+     "id": "c-ag7",
+     "from": "1937-06",
+     "to": "1938-11",
+     "src": [
+      "bk:qi-nra-yange:451"
+     ]
+    }
    ]
   },
   {
@@ -446,6 +474,15 @@
    "src": [
     "bk:hsu-chang:444",
     "bk:hsu-chang:330"
+   ],
+   "parents": [
+    {
+     "id": "c-wa8",
+     "from": "1939-01",
+     "src": [
+      "bk:qi-nra-yange:586"
+     ]
+    }
    ]
   },
   {
@@ -606,6 +643,32 @@
    "src": [
     "bk:hsu-chang:219",
     "zh:国民革命军第八十二军"
+   ],
+   "parents": [
+    {
+     "id": "c-wa8",
+     "from": "1937",
+     "to": "1943",
+     "src": [
+      "bk:qi-nra-yange:567"
+     ]
+    },
+    {
+     "id": "c-wa8",
+     "from": "1937-10",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:467"
+     ]
+    },
+    {
+     "id": "c-ag40",
+     "from": "1943-09",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:567"
+     ]
+    }
    ]
   },
   {
@@ -638,6 +701,16 @@
    "src": [
     "bk:hsu-chang:445",
     "zh:抗日战争第八战区"
+   ],
+   "parents": [
+    {
+     "id": "c-wa8",
+     "from": "1943-09",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:567"
+     ]
+    }
    ]
   },
   {
@@ -683,6 +756,24 @@
    "src": [
     "bk:hsu-chang:219",
     "bk:hsu-chang:445"
+   ],
+   "parents": [
+    {
+     "id": "c-wa8",
+     "from": "1938",
+     "to": "1943",
+     "src": [
+      "bk:qi-nra-yange:567"
+     ]
+    },
+    {
+     "id": "c-ag40",
+     "from": "1943-09",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:567"
+     ]
+    }
    ]
   },
   {
@@ -729,6 +820,37 @@
    "src": [
     "zh:国民革命军第四十二军",
     "bk:hsu-chang:445"
+   ],
+   "parents": [
+    {
+     "id": "c-wa8",
+     "from": "1939-08",
+     "src": [
+      "bk:qi-nra-yange:568"
+     ]
+    },
+    {
+     "id": "c-ag38",
+     "from": "1942-07",
+     "src": [
+      "bk:qi-nra-yange:568"
+     ]
+    },
+    {
+     "id": "c-wa8",
+     "from": "1943",
+     "src": [
+      "bk:qi-nra-yange:568"
+     ]
+    },
+    {
+     "id": "c-ag29nw",
+     "from": "1944-04",
+     "to": "1945-08",
+     "src": [
+      "bk:qi-nra-yange:568"
+     ]
+    }
    ]
   },
   {
@@ -761,6 +883,15 @@
    "src": [
     "zh:抗日战争第八战区",
     "bk:hsu-chang:445"
+   ],
+   "parents": [
+    {
+     "id": "c-wa8",
+     "from": "1944-03",
+     "src": [
+      "bk:qi-nra-yange:568"
+     ]
+    }
    ]
   },
   {
@@ -883,6 +1014,20 @@
    "note": "Provisional army formed from former Northeast Army troops, in Fu Zuoyi's command.",
    "src": [
     "bk:hsu-chang:444-445"
+   ],
+   "parents": [
+    {
+     "id": "c-wa8",
+     "from": "1939",
+     "to": "1944",
+     "src": [
+      "bk:qi-nra-yange:586"
+     ]
+    },
+    {
+     "id": "c-fzy",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -912,6 +1057,19 @@
    "note": "Cavalry army of Fu Zuoyi's command.",
    "src": [
     "bk:hsu-chang:445"
+   ],
+   "parents": [
+    {
+     "id": "c-wa8",
+     "from": "1940-06",
+     "src": [
+      "bk:qi-nra-yange:586"
+     ]
+    },
+    {
+     "id": "c-fzy",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {

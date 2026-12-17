@@ -80,6 +80,23 @@
     "zh:国民革命军第六十一军",
     "bk:he-8years:86-87",
     "bk:he-8years:170"
+   ],
+   "parents": [
+    {
+     "id": "c-wa2",
+     "from": "1937-08",
+     "to": "1937-11",
+     "src": [
+      "bk:qi-nra-yange:448"
+     ]
+    },
+    {
+     "id": "c-wa2",
+     "from": "1939-01",
+     "src": [
+      "bk:qi-nra-yange:526"
+     ]
+    }
    ]
   },
   {
@@ -111,6 +128,15 @@
    "src": [
     "bk:hsu-chang:440",
     "zh:抗日战争第二战区"
+   ],
+   "parents": [
+    {
+     "id": "c-wa2",
+     "from": "1939-06",
+     "src": [
+      "bk:qi-nra-yange:527"
+     ]
+    }
    ]
   },
   {
@@ -142,6 +168,15 @@
    "src": [
     "bk:hsu-chang:440",
     "zh:抗日战争第二战区"
+   ],
+   "parents": [
+    {
+     "id": "c-wa2",
+     "from": "1939-02",
+     "src": [
+      "bk:qi-nra-yange:529"
+     ]
+    }
    ]
   },
   {
@@ -173,6 +208,15 @@
    "src": [
     "bk:hsu-chang:440",
     "zh:抗日战争第二战区"
+   ],
+   "parents": [
+    {
+     "id": "c-wa2",
+     "from": "1939-03",
+     "src": [
+      "bk:qi-nra-yange:530"
+     ]
+    }
    ]
   },
   {
@@ -250,6 +294,44 @@
    "note": "Shanxi Army corps of the 6th Army Group; listed from 1944 only in the sources used.",
    "src": [
     "bk:hsu-chang:440"
+   ],
+   "parents": [
+    {
+     "id": "c-ag28",
+     "from": "1938-02",
+     "to": "1938-07",
+     "src": [
+      "bk:qi-nra-yange:456"
+     ]
+    },
+    {
+     "id": "c-ag23",
+     "from": "1938-07",
+     "src": [
+      "bk:qi-nra-yange:456"
+     ]
+    },
+    {
+     "id": "c-ag32",
+     "from": "1939-03",
+     "src": [
+      "bk:qi-nra-yange:535"
+     ]
+    },
+    {
+     "id": "c-ag6",
+     "from": "1940-03",
+     "src": [
+      "bk:qi-nra-yange:527"
+     ]
+    },
+    {
+     "id": "c-ag6",
+     "from": "1940-12",
+     "src": [
+      "bk:qi-nra-yange:526"
+     ]
+    }
    ]
   },
   {
@@ -558,6 +640,24 @@
    "src": [
     "zh:国民革命军第八十三军",
     "bk:hsu-chang:440"
+   ],
+   "parents": [
+    {
+     "id": "c-ag6",
+     "from": "1939-07",
+     "to": "1940-12",
+     "src": [
+      "bk:qi-nra-yange:526"
+     ]
+    },
+    {
+     "id": "c-ag13",
+     "from": "1940-12",
+     "src": [
+      "bk:qi-nra-yange:526",
+      "bk:qi-nra-yange:530"
+     ]
+    }
    ]
   },
   {

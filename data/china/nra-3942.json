@@ -99,7 +99,8 @@
       "bk:peattie-battle:15",
       "bk:zh-atlas:128",
       "bk:zh-atlas:133"
-     ]
+     ],
+     "hq": true
     },
     {
      "from": "1941-12-24",
@@ -546,6 +547,16 @@
    "src": [
     "en:Battle of Changsha (1939)",
     "en:Battle of Zaoyang–Yichang"
+   ],
+   "parents": [
+    {
+     "id": "c-wa9",
+     "from": "1939-05",
+     "to": "1940-07",
+     "src": [
+      "bk:qi-nra-yange:577"
+     ]
+    }
    ]
   },
   {
@@ -1229,7 +1240,8 @@
       "bk:hsu-chang:389",
       "bk:hsu-chang:390",
       "bk:hsu-chang:391"
-     ]
+     ],
+     "hq": true
     },
     {
      "from": "1942-01-06",
@@ -2031,7 +2043,8 @@
      "src": [
       "bk:zh-atlas:132",
       "en:Battle of Zaoyang–Yichang"
-     ]
+     ],
+     "hq": true
     }
    ],
    "note": "A 5th War Area army group in the Suixian-Zaoyang battle. (1940-04-15 to 1940-04-30, North of Suixian and south of Gaocheng, Hubei): Its 84th Army held the area north of Suixian and south of Gaocheng [[bk:hsu-chang:366]]; the Japanese 39th Division attacked it on 4 May and overran Gaocheng and Anju on 5 May [[bk:hsu-chang:367]].",
@@ -3559,6 +3572,16 @@
    "note": "Army group labelled at Binyang on the atlas Guinan map; only the atlas names it.",
    "src": [
     "bk:zh-atlas:131"
+   ],
+   "parents": [
+    {
+     "id": "c-wa4",
+     "from": "1939-12",
+     "to": "1941-01",
+     "src": [
+      "bk:qi-nra-yange:541"
+     ]
+    }
    ]
   },
   {

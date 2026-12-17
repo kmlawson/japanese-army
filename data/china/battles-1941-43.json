@@ -188,6 +188,28 @@
    "src": [
     "en:Battle of Changsha (1941)",
     "en:Battle of Changde"
+   ],
+   "parents": [
+    {
+     "id": "c-ag27",
+     "from": "1939",
+     "to": "1942-10",
+     "src": [
+      "bk:qi-nra-yange:574"
+     ]
+    },
+    {
+     "id": "c-wa9",
+     "from": "1940-10",
+     "to": "1942-10",
+     "src": [
+      "bk:qi-nra-yange:574"
+     ]
+    },
+    {
+     "id": "c-ag1",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -500,6 +522,20 @@
    "note": "",
    "src": [
     "en:Battle of Changsha (1941)"
+   ],
+   "parents": [
+    {
+     "id": "c-ag20",
+     "from": "1939",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:557"
+     ]
+    },
+    {
+     "id": "c-ag1",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1157,6 +1193,16 @@
    "note": "6th Provisional Division; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
     "en:Battle of Changsha (1941)"
+   ],
+   "parents": [
+    {
+     "id": "c-a79",
+     "from": "1939",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:556"
+     ]
+    }
    ]
   },
   {
@@ -1190,6 +1236,15 @@
    "note": "8th Provisional Division; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
     "en:Battle of Changsha (1941)"
+   ],
+   "parents": [
+    {
+     "id": "c-a2pc",
+     "from": "1939-12",
+     "src": [
+      "bk:qi-nra-yange:540"
+     ]
+    }
    ]
   },
   {
@@ -1223,6 +1278,19 @@
    "note": "9th Division; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
     "en:Battle of Changsha (1941)"
+   ],
+   "parents": [
+    {
+     "id": "c-a1",
+     "from": "1929-03",
+     "src": [
+      "bk:qi-nra-yange:160"
+     ]
+    },
+    {
+     "id": "c-a2",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1422,6 +1490,20 @@
    "note": "92nd Division; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
     "en:Battle of Changsha (1941)"
+   ],
+   "parents": [
+    {
+     "id": "c-a4",
+     "from": "1937",
+     "to": "1938",
+     "src": [
+      "bk:qi-nra-yange:473"
+     ]
+    },
+    {
+     "id": "c-a99",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1609,6 +1691,15 @@
    "note": "59th Division; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
     "en:Battle of Changsha (1941)"
+   ],
+   "parents": [
+    {
+     "id": "c-a4",
+     "from": "1937",
+     "src": [
+      "bk:qi-nra-yange:473"
+     ]
+    }
    ]
   },
   {
@@ -1642,6 +1733,15 @@
    "note": "90th Division; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
     "en:Battle of Changsha (1941)"
+   ],
+   "parents": [
+    {
+     "id": "c-a4",
+     "from": "1937",
+     "src": [
+      "bk:qi-nra-yange:473"
+     ]
+    }
    ]
   },
   {
@@ -1878,6 +1978,16 @@
    "note": "78th Army; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
     "ja:第二次長沙作戦"
+   ],
+   "parents": [
+    {
+     "id": "c-ag30",
+     "from": "1938-05",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:478"
+     ]
+    }
    ]
   },
   {
@@ -2037,6 +2147,31 @@
     "ja:第二次長沙作戦",
     "en:Battle of West Hubei",
     "en:Battle of Changde"
+   ],
+   "parents": [
+    {
+     "id": "c-ag26",
+     "from": "1939-10",
+     "to": "1942",
+     "src": [
+      "bk:qi-nra-yange:578"
+     ]
+    },
+    {
+     "id": "c-ag38f",
+     "from": "1941-01",
+     "src": [
+      "bk:qi-nra-yange:541"
+     ]
+    },
+    {
+     "id": "c-wa9",
+     "from": "1942",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:578"
+     ]
+    }
    ]
   },
   {
@@ -2049,6 +2184,31 @@
    "note": "72nd Army; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
     "ja:第二次長沙作戦"
+   ],
+   "parents": [
+    {
+     "id": "c-ag9-37",
+     "from": "1937-09-12",
+     "to": "1938-05-02",
+     "src": [
+      "bk:qi-nra-yange:442"
+     ]
+    },
+    {
+     "id": "c-ag30",
+     "from": "1938-05",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:478"
+     ]
+    },
+    {
+     "id": "c-ag30",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:577"
+     ]
+    }
    ]
   },
   {
@@ -2112,6 +2272,30 @@
     "en:Zhejiang-Jiangxi campaign",
     "bk:guo-zhengmian:p0551",
     "bk:hsu-chang:380"
+   ],
+   "parents": [
+    {
+     "id": "c-ag10",
+     "from": "1937-07",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:453"
+     ]
+    },
+    {
+     "id": "c-ag32",
+     "from": "1941",
+     "src": [
+      "bk:qi-nra-yange:533"
+     ]
+    },
+    {
+     "id": "c-ag23",
+     "from": "1941-08",
+     "src": [
+      "bk:qi-nra-yange:533"
+     ]
+    }
    ]
   },
   {
@@ -2142,6 +2326,23 @@
    "src": [
     "en:Zhejiang-Jiangxi campaign",
     "bk:hsu-chang:380"
+   ],
+   "parents": [
+    {
+     "id": "c-ag10",
+     "from": "1939-03",
+     "to": "1940-10",
+     "src": [
+      "bk:qi-nra-yange:536"
+     ]
+    },
+    {
+     "id": "c-ag32",
+     "from": "1940-10",
+     "src": [
+      "bk:qi-nra-yange:536"
+     ]
+    }
    ]
   },
   {
@@ -2376,6 +2577,23 @@
    "note": "Chinese 40th Division (not the Japanese 40th).",
    "src": [
     "en:Zhejiang-Jiangxi campaign"
+   ],
+   "parents": [
+    {
+     "id": "c-a74",
+     "from": "1938-06",
+     "to": "1938-08-31",
+     "src": [
+      "bk:qi-nra-yange:472"
+     ]
+    },
+    {
+     "id": "c-a25",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:536"
+     ]
+    }
    ]
   },
   {
@@ -2405,6 +2623,15 @@
    "note": "183rd Division; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
     "en:Zhejiang-Jiangxi campaign"
+   ],
+   "parents": [
+    {
+     "id": "c-a60",
+     "from": "1937-09",
+     "src": [
+      "bk:qi-nra-yange:475"
+     ]
+    }
    ]
   },
   {
@@ -2497,6 +2724,48 @@
    ],
    "uncertain": [
     "Army group in 1943: the official history's report of March 1943 puts the 87th Army in the 20th Group Army with the 53rd [[bk:senshi-055:368-369]], while Hsu and Chang's April 1943 chart has the 87th Corps (Gao Zhuodong) in Wang Jingjiu's 10th Army Group [[bk:hsu-chang:391]], as on this page. The page is left."
+   ],
+   "parents": [
+    {
+     "id": "c-ag9-38",
+     "from": "1938-01",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:474"
+     ]
+    },
+    {
+     "id": "c-ag20",
+     "from": "1939",
+     "to": "1942",
+     "src": [
+      "bk:qi-nra-yange:551"
+     ]
+    },
+    {
+     "id": "c-rda",
+     "from": "1942",
+     "to": "1943",
+     "src": [
+      "bk:qi-nra-yange:551"
+     ]
+    },
+    {
+     "id": "c-wa5",
+     "from": "1943",
+     "to": "1944",
+     "src": [
+      "bk:qi-nra-yange:551"
+     ]
+    },
+    {
+     "id": "c-ag10",
+     "from": "1944",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:551"
+     ]
+    }
    ]
   },
   {
@@ -2718,6 +2987,28 @@
    "src": [
     "en:Battle of West Hubei",
     "bk:hsu-chang:391"
+   ],
+   "parents": [
+    {
+     "id": "c-ag12",
+     "from": "1939",
+     "to": "1940",
+     "src": [
+      "bk:qi-nra-yange:554"
+     ]
+    },
+    {
+     "id": "c-wa6",
+     "from": "1943-10",
+     "to": "1944",
+     "src": [
+      "bk:qi-nra-yange:555"
+     ]
+    },
+    {
+     "id": "c-ag26",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -2763,6 +3054,15 @@
    "note": "",
    "src": [
     "en:Battle of West Hubei"
+   ],
+   "parents": [
+    {
+     "id": "c-a18",
+     "from": "1930",
+     "src": [
+      "bk:qi-nra-yange:160"
+     ]
+    }
    ]
   },
   {
@@ -2795,6 +3095,15 @@
    "note": "100th Army; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
     "en:Battle of Changde"
+   ],
+   "parents": [
+    {
+     "id": "c-ag25",
+     "from": "1939-01",
+     "src": [
+      "bk:qi-nra-yange:534"
+     ]
+    }
    ]
   },
   {
@@ -2828,6 +3137,15 @@
    "note": "150th Division; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
     "en:Battle of Changde"
+   ],
+   "parents": [
+    {
+     "id": "c-a44",
+     "from": "1940",
+     "src": [
+      "bk:qi-nra-yange:547"
+     ]
+    }
    ]
   },
   {
@@ -2861,6 +3179,16 @@
    "note": "5th Division; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
     "en:Battle of Changde"
+   ],
+   "parents": [
+    {
+     "id": "c-a94",
+     "from": "1943",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:560"
+     ]
+    }
    ]
   },
   {
@@ -2921,7 +3249,51 @@
     }
    ],
    "parent": "c-ag33",
-   "note": "Army that fought in West Hubei, Changde and the relief of Hengyang."
+   "note": "Army that fought in West Hubei, Changde and the relief of Hengyang.",
+   "parents": [
+    {
+     "id": "c-ag19",
+     "from": "1939",
+     "to": "1940-04",
+     "src": [
+      "bk:qi-nra-yange:556"
+     ]
+    },
+    {
+     "id": "c-wa6",
+     "from": "1940",
+     "to": "1940",
+     "src": [
+      "bk:qi-nra-yange:556"
+     ]
+    },
+    {
+     "id": "c-ag15h",
+     "from": "1940-04",
+     "src": [
+      "bk:qi-nra-yange:556"
+     ]
+    },
+    {
+     "id": "c-ag10",
+     "from": "1943",
+     "to": "1944",
+     "src": [
+      "bk:qi-nra-yange:554"
+     ]
+    },
+    {
+     "id": "c-ag25",
+     "from": "1945",
+     "src": [
+      "bk:qi-nra-yange:534"
+     ]
+    },
+    {
+     "id": "c-ag33",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
+   ]
   },
   {
    "id": "c-a74",

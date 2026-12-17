@@ -449,6 +449,27 @@
     "bk:guo-zhengmian:p0927",
     "bk:he-8years:p0064",
     "bk:he-8years:p0040"
+   ],
+   "parents": [
+    {
+     "id": "c-a12",
+     "to": "1944",
+     "src": [
+      "bk:qi-nra-yange:514"
+     ]
+    },
+    {
+     "id": "c-a55",
+     "from": "1944",
+     "src": [
+      "bk:qi-nra-yange:514",
+      "bk:qi-nra-yange:545"
+     ]
+    },
+    {
+     "id": "c-ag3",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -481,6 +502,24 @@
    "src": [
     "bk:hsu-chang:321",
     "bk:guo-zhengmian:p0927"
+   ],
+   "parents": [
+    {
+     "id": "c-wa1",
+     "from": "1939",
+     "to": "1941-05",
+     "src": [
+      "bk:qi-nra-yange:581"
+     ]
+    },
+    {
+     "id": "c-ag15he",
+     "from": "1941-05",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:581"
+     ]
+    }
    ]
   },
   {
@@ -527,6 +566,32 @@
    "note": "First War Area army group in northern Henan; in December 1939 attacked toward Boai and Xinxiang.",
    "src": [
     "bk:hsu-chang:321"
+   ],
+   "parents": [
+    {
+     "id": "c-wa2",
+     "from": "1939-10",
+     "to": "1940-03",
+     "src": [
+      "bk:qi-nra-yange:522"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1940-03",
+     "to": "1945-06",
+     "src": [
+      "bk:qi-nra-yange:522"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1944-04",
+     "to": "1944-05",
+     "src": [
+      "bk:qi-nra-yange:512"
+     ]
+    }
    ]
   },
   {
@@ -794,6 +859,24 @@
     "bk:hsu-chang:289",
     "bk:hsu-chang:354",
     "bk:guo-zhengmian:p0962"
+   ],
+   "parents": [
+    {
+     "id": "c-bt3",
+     "from": "1938-06",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:476"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1941-05",
+     "to": "1941-06",
+     "src": [
+      "bk:qi-nra-yange:512"
+     ]
+    }
    ]
   },
   {
@@ -860,6 +943,36 @@
     "bk:hsu-chang:289",
     "bk:hsu-chang:354",
     "bk:guo-zhengmian:p0962"
+   ],
+   "parents": [
+    {
+     "id": "c-ag5",
+     "from": "1939",
+     "to": "1941",
+     "src": [
+      "bk:qi-nra-yange:565"
+     ]
+    },
+    {
+     "id": "c-ag34",
+     "from": "1942",
+     "to": "1942",
+     "src": [
+      "bk:qi-nra-yange:566"
+     ]
+    },
+    {
+     "id": "c-ag38f",
+     "from": "1942",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:566"
+     ]
+    },
+    {
+     "id": "c-ag14",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1051,6 +1164,32 @@
     "bk:hsu-chang:289",
     "bk:hsu-chang:354",
     "bk:guo-zhengmian:p0962"
+   ],
+   "parents": [
+    {
+     "id": "c-wa2",
+     "from": "1937-10-02",
+     "to": "1937-11-02",
+     "src": [
+      "bk:qi-nra-yange:446"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1941-05",
+     "to": "1941-06",
+     "src": [
+      "bk:qi-nra-yange:512"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1944-04",
+     "to": "1944-05",
+     "src": [
+      "bk:qi-nra-yange:512"
+     ]
+    }
    ]
   },
   {
@@ -1100,6 +1239,23 @@
     "bk:hsu-chang:289",
     "bk:hsu-chang:354",
     "bk:guo-zhengmian:p0962"
+   ],
+   "parents": [
+    {
+     "id": "c-ag8s",
+     "from": "1940-10",
+     "src": [
+      "bk:qi-nra-yange:529"
+     ]
+    },
+    {
+     "id": "c-ag14",
+     "from": "1941-05",
+     "to": "1941-06",
+     "src": [
+      "bk:qi-nra-yange:512"
+     ]
+    }
    ]
   },
   {
@@ -1433,6 +1589,23 @@
    "src": [
     "bk:guo-zhengmian:p1252",
     "bk:hsu-chang:419"
+   ],
+   "parents": [
+    {
+     "id": "c-ag21",
+     "from": "1941-09",
+     "to": "1944",
+     "src": [
+      "bk:qi-nra-yange:519"
+     ]
+    },
+    {
+     "id": "c-ag28",
+     "from": "1944",
+     "src": [
+      "bk:qi-nra-yange:519"
+     ]
+    }
    ]
   },
   {
@@ -1462,6 +1635,15 @@
    "note": "Division of the 15th Provisional Army that held the flood-channel bank opposite Zhongmou.",
    "src": [
     "bk:guo-zhengmian:p1252"
+   ],
+   "parents": [
+    {
+     "id": "c-a15p",
+     "from": "1941-09",
+     "src": [
+      "bk:qi-nra-yange:519"
+     ]
+    }
    ]
   },
   {
@@ -1492,6 +1674,15 @@
    "src": [
     "bk:guo-zhengmian:p1252",
     "bk:guo-zhengmian:p1253"
+   ],
+   "parents": [
+    {
+     "id": "c-a15p",
+     "from": "1943-04",
+     "src": [
+      "bk:qi-nra-yange:519"
+     ]
+    }
    ]
   },
   {
@@ -1659,6 +1850,16 @@
     "bk:guo-zhengmian:p1249",
     "bk:guo-zhengmian:p1254",
     "bk:hsu-chang:418"
+   ],
+   "parents": [
+    {
+     "id": "c-wa1",
+     "from": "1944-04",
+     "to": "1944-05",
+     "src": [
+      "bk:qi-nra-yange:512"
+     ]
+    }
    ]
   },
   {
@@ -1708,6 +1909,23 @@
     "bk:guo-zhengmian:p1249",
     "bk:guo-zhengmian:p1254",
     "bk:hsu-chang:418"
+   ],
+   "parents": [
+    {
+     "id": "c-wa1",
+     "from": "1943-04",
+     "src": [
+      "bk:qi-nra-yange:582"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1944-04",
+     "to": "1944-05",
+     "src": [
+      "bk:qi-nra-yange:512"
+     ]
+    }
    ]
   },
   {
@@ -1863,6 +2081,20 @@
    "src": [
     "bk:guo-zhengmian:p1256",
     "bk:hsu-chang:418"
+   ],
+   "parents": [
+    {
+     "id": "c-wa1",
+     "from": "1945-03",
+     "to": "1945-08",
+     "src": [
+      "bk:qi-nra-yange:513"
+     ]
+    },
+    {
+     "id": "c-ag39",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1893,6 +2125,20 @@
    "src": [
     "bk:guo-zhengmian:p1250",
     "bk:hsu-chang:418"
+   ],
+   "parents": [
+    {
+     "id": "c-wa1",
+     "from": "1944-04",
+     "to": "1944-05",
+     "src": [
+      "bk:qi-nra-yange:512"
+     ]
+    },
+    {
+     "id": "c-wahc",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   }
  ],

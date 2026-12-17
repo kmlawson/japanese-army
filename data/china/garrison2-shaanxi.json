@@ -128,6 +128,31 @@
     "bk:hsu-chang:293",
     "bk:guo-zhengmian:p1386",
     "zh:抗日战争第八战区"
+   ],
+   "parents": [
+    {
+     "id": "c-wa10",
+     "from": "1939-01",
+     "to": "1940-05",
+     "src": [
+      "bk:qi-nra-yange:521"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1940-05",
+     "to": "1941",
+     "src": [
+      "bk:qi-nra-yange:521"
+     ]
+    },
+    {
+     "id": "c-wa8",
+     "from": "1941",
+     "src": [
+      "bk:qi-nra-yange:521"
+     ]
+    }
    ]
   },
   {
@@ -174,6 +199,24 @@
     "bk:guo-zhengmian:p1253",
     "bk:guo-zhengmian:p1301",
     "bk:hsu-chang:439"
+   ],
+   "parents": [
+    {
+     "id": "c-wa1",
+     "from": "1937-09",
+     "to": "1938-07-28",
+     "src": [
+      "bk:qi-nra-yange:439"
+     ]
+    },
+    {
+     "id": "c-ag34",
+     "from": "1941-05",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:521"
+     ]
+    }
    ]
   },
   {
@@ -236,6 +279,36 @@
    "src": [
     "zh:国民革命军第十六军",
     "bk:hsu-chang:293"
+   ],
+   "parents": [
+    {
+     "id": "c-rdf",
+     "from": "1938-03",
+     "to": "1938-08",
+     "src": [
+      "bk:qi-nra-yange:470"
+     ]
+    },
+    {
+     "id": "c-ag37",
+     "from": "1939-11",
+     "to": "1940",
+     "src": [
+      "bk:qi-nra-yange:540"
+     ]
+    },
+    {
+     "id": "c-ag34",
+     "from": "1941-05",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:521"
+     ]
+    },
+    {
+     "id": "c-wa10",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -318,6 +391,24 @@
     "bk:hsu-chang:439",
     "bk:he-8years:94-95",
     "bk:he-8years:167"
+   ],
+   "parents": [
+    {
+     "id": "c-wa1",
+     "from": "1938-02",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:441"
+     ]
+    },
+    {
+     "id": "c-ag34",
+     "from": "1939-01",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:521"
+     ]
+    }
    ]
   },
   {
@@ -425,6 +516,20 @@
    "src": [
     "zh:国民革命军第五十七军",
     "bk:guo-zhengmian:p1301"
+   ],
+   "parents": [
+    {
+     "id": "c-ag38f",
+     "from": "1942",
+     "to": "1945-02",
+     "src": [
+      "bk:qi-nra-yange:566"
+     ]
+    },
+    {
+     "id": "c-ag34",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -448,7 +553,8 @@
      "note": "Under Tao Zhiyue, headquarters at Sanyuan with three armies, to encircle and blockade the border region. [[zh:抗日战争第八战区]]",
      "src": [
       "zh:抗日战争第八战区"
-     ]
+     ],
+     "hq": true
     },
     {
      "from": "1944-04-20",
@@ -471,6 +577,32 @@
    "src": [
     "zh:抗日战争第八战区",
     "bk:hsu-chang:439"
+   ],
+   "parents": [
+    {
+     "id": "c-wa4",
+     "from": "1939-11",
+     "to": "1940",
+     "src": [
+      "bk:qi-nra-yange:540"
+     ]
+    },
+    {
+     "id": "c-wa8",
+     "from": "1942-06",
+     "to": "1944",
+     "src": [
+      "bk:qi-nra-yange:563"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1944",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:564"
+     ]
+    }
    ]
   },
   {
@@ -502,6 +634,24 @@
    "src": [
     "zh:抗日战争第八战区",
     "bk:hsu-chang:439"
+   ],
+   "parents": [
+    {
+     "id": "c-wa8",
+     "from": "1942-08",
+     "to": "1944",
+     "src": [
+      "bk:qi-nra-yange:565"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1944",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:565"
+     ]
+    }
    ]
   },
   {
@@ -593,6 +743,40 @@
    "src": [
     "zh:国民革命军第三军",
     "bk:hsu-chang:439"
+   ],
+   "parents": [
+    {
+     "id": "c-wa1",
+     "from": "1940-07",
+     "to": "1941",
+     "src": [
+      "bk:qi-nra-yange:564"
+     ]
+    },
+    {
+     "id": "c-ag34",
+     "from": "1941",
+     "to": "1942",
+     "src": [
+      "bk:qi-nra-yange:565"
+     ]
+    },
+    {
+     "id": "c-ag34",
+     "from": "1941-05",
+     "to": "1941-12",
+     "src": [
+      "bk:qi-nra-yange:521"
+     ]
+    },
+    {
+     "id": "c-ag37",
+     "from": "1942",
+     "to": "1945-07",
+     "src": [
+      "bk:qi-nra-yange:565"
+     ]
+    }
    ]
   },
   {
@@ -1044,6 +1228,32 @@
    "src": [
     "zh:第十戰區",
     "bk:hsu-chang:447"
+   ],
+   "parents": [
+    {
+     "id": "c-wa5",
+     "from": "1941-05",
+     "to": "1943",
+     "src": [
+      "bk:qi-nra-yange:581"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1944-01",
+     "to": "1944-12",
+     "src": [
+      "bk:qi-nra-yange:581"
+     ]
+    },
+    {
+     "id": "c-wa10",
+     "from": "1945-01",
+     "to": "1945-09",
+     "src": [
+      "bk:qi-nra-yange:581"
+     ]
+    }
    ]
   },
   {
