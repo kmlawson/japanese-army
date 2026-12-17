@@ -538,7 +538,7 @@
      ]
     },
     {
-     "from": "1944-11-01",
+     "from": "1944-11-05",
      "to": "1944-11-24",
      "place": "Yishan, Guangxi",
      "ll": [
@@ -555,12 +555,30 @@
      "src": [
       "zh:抗日战争第四战区"
      ]
+    },
+    {
+     "from": "1944-11-02",
+     "to": "1944-11-04",
+     "place": "Laibin, Guangxi",
+     "ll": [
+      109.222,
+      23.747
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "After the failed Guiping counter-offensive the 46th Army fell back, its New 19th and 188th Divisions toward Laibin and the 175th Division toward Guixian from about 2 November; Senshi has the Japanese 11th Army believing in early November that the army headquarters was at Laibin. [[bk:senshi-030:376]] [[bk:senshi-030:411]]",
+     "src": [
+      "bk:senshi-030:376",
+      "bk:senshi-030:411"
+     ]
     }
    ],
    "note": "",
    "src": [
     "en:Battle of Hengyang",
-    "zh:抗日战争第四战区"
+    "zh:抗日战争第四战区",
+    "bk:senshi-030:376",
+    "bk:senshi-030:411"
    ]
   },
   {
@@ -774,9 +792,10 @@
      ]
     }
    ],
-   "note": "Division of the 62nd Army.",
+   "note": "Division of the 62nd Army. Commanders: Huang Tao; Lian Tisheng from September 1939; Liu Dongcai from September 1941 (confirmed April 1943); Li Hongda from April 1944 [[bk:qi-nra-yange:561]].",
    "src": [
-    "en:Battle of Hengyang"
+    "en:Battle of Hengyang",
+    "bk:qi-nra-yange:561"
    ],
    "parents": [
     {
@@ -817,9 +836,10 @@
      ]
     }
    ],
-   "note": "Division of the 79th Army.",
+   "note": "Division of the 79th Army. Commanders: Chen Defa; Guo Libo from 1940; Gong Chuanwen from October 1942 [[bk:qi-nra-yange:556]].",
    "src": [
-    "en:Battle of Hengyang"
+    "en:Battle of Hengyang",
+    "bk:qi-nra-yange:556"
    ],
    "parents": [
     {
@@ -1062,7 +1082,7 @@
    "rows": [
     {
      "from": "1944-09-01",
-     "to": "1944-11-10",
+     "to": "1944-10-29",
      "place": "Pingle, eastern Guangxi",
      "ll": [
       110.6,
@@ -1078,11 +1098,53 @@
      "src": [
       "zh:抗日战争第四战区"
      ]
+    },
+    {
+     "from": "1944-10-30",
+     "to": "1944-11-03",
+     "place": "Lipu, Guangxi",
+     "ll": [
+      110.393,
+      24.499
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "Its headquarters was at Lipu on 30 October; on 3 November part of the army met the Japanese 34th Infantry at the river south of Lipu before the town fell that morning [[bk:senshi-030:392-393]].",
+     "src": [
+      "bk:senshi-030:392-393"
+     ]
+    },
+    {
+     "from": "1944-11-04",
+     "to": "1944-11-06",
+     "place": "Xiuren, Guangxi",
+     "ll": [
+      110.25,
+      24.417
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "a11"
+     ],
+     "ev": "ichigo3",
+     "note": "The main body, with the 134th Division, held the road east of Xiuren on 4 November against the 34th Infantry, which broke through on 4 and 6 November; part of the 37th Army held the hills to the north [[bk:senshi-030:426-427]] [[bk:senshi-030:443]].",
+     "src": [
+      "bk:senshi-030:426-427",
+      "bk:senshi-030:443"
+     ]
     }
    ],
    "note": "Army of the 27th Army Group (Yang Hanyu); unrelated to the 1938 '20th Army Corps' (c-a20).",
    "src": [
-    "zh:抗日战争第四战区"
+    "zh:抗日战争第四战区",
+    "bk:senshi-030:392-393",
+    "bk:senshi-030:426-427",
+    "bk:senshi-030:443"
    ]
   },
   {
@@ -1113,7 +1175,7 @@
      ]
     },
     {
-     "from": "1944-09-01",
+     "from": "1944-11-01",
      "to": "1944-11-10",
      "place": "Liuzhou, Guangxi",
      "ll": [
@@ -1126,7 +1188,7 @@
       "a11"
      ],
      "ev": "ichigo3",
-     "note": "Zh page: Ding Zhipan's 26th Army 'stationed at Liuzhou' as part of the 27th Army Group; dates inferred.",
+     "note": "Ding Zhipan's 26th Army, in the 27th Army Group, was in Liuzhou itself with the 93rd Army when the Japanese attacked on 7-12 November 1944. [[bk:senshi-030:付図第六]] [[bk:senshi-030:533]]",
      "src": [
       "zh:抗日战争第四战区"
      ]
@@ -1149,13 +1211,33 @@
      "src": [
       "en:Battle of West Hunan"
      ]
+    },
+    {
+     "from": "1944-10-12",
+     "to": "1944-10-31",
+     "place": "Gongcheng and Pingle, northern Guangxi",
+     "ll": [
+      110.824,
+      24.834
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "A 23rd Army intelligence report of 12 October 1944 puts the 26th Army at Gongcheng with the 20th at Pingle and the 37th in the hills to the north, all of Yang Sen's 27th Army Group; the Japanese 3rd Division faced the 20th and 26th Armies on 1 November. [[bk:senshi-030:360]] [[bk:senshi-030:393]]",
+     "src": [
+      "bk:senshi-030:360",
+      "bk:senshi-030:393"
+     ]
     }
    ],
    "note": "",
    "src": [
     "zh:抗日战争第四战区",
     "en:Battle of West Hunan",
-    "bk:zh-atlas:239"
+    "bk:zh-atlas:239",
+    "bk:senshi-030:360",
+    "bk:senshi-030:393",
+    "bk:senshi-030:付図第六",
+    "bk:senshi-030:533"
    ]
   },
   {
@@ -1709,10 +1791,11 @@
      ]
     }
    ],
-   "note": "Division of the 68th Army.",
+   "note": "Division of the 68th Army. Commanders: Li Zengzhi; Huang Qiaosong from March 1941 [[bk:qi-nra-yange:546]].",
    "src": [
     "en:Battle of West Henan–North Hubei",
-    "zh:第五戰區"
+    "zh:第五戰區",
+    "bk:qi-nra-yange:546"
    ],
    "parents": [
     {
@@ -1760,9 +1843,10 @@
      ]
     }
    ],
-   "note": "Tang Enbo's front army (27th Army Group) in west Hunan.",
+   "note": "Tang Enbo's front army (27th Army Group) in west Hunan. Formed in March 1945 from the 26th and 20th Armies of the 27th Army Group and the 94th, 13th and 71st Armies; Tang Enbo commanded it, with Huo Kuizhang and Zhang Xuezhong as deputies [[bk:qi-nra-yange:595]].",
    "src": [
-    "en:Battle of West Hunan"
+    "en:Battle of West Hunan",
+    "bk:qi-nra-yange:595"
    ]
   },
   {
@@ -1794,10 +1878,11 @@
      ]
     }
    ],
-   "note": "Wang Yaowu's front army in west Hunan (18th, 73rd, 74th, 100th Armies).",
+   "note": "Wang Yaowu's front army in west Hunan (18th, 73rd, 74th, 100th Armies). Formed in March 1945 by reorganizing the 24th Army Group (73rd, 74th and 100th Armies, formed in February 1944); Wang Yaowu commanded it, with Xia Chuzhong and Peng Weiren as deputies [[bk:qi-nra-yange:596]].",
    "src": [
     "en:Battle of West Hunan",
-    "bk:he-8years:172"
+    "bk:he-8years:172",
+    "bk:qi-nra-yange:596"
    ]
   },
   {
@@ -1933,9 +2018,10 @@
      ]
     }
    ],
-   "note": "Listed in the 26th Army (27th Army Group).",
+   "note": "Listed in the 26th Army (27th Army Group). Commanders: Chen Daqing; Shi Jue from February 1939; Cai Jianming from March 1942; Luo Zhenshao acting from June 1945 [[bk:qi-nra-yange:518]].",
    "src": [
-    "en:Battle of West Hunan"
+    "en:Battle of West Hunan",
+    "bk:qi-nra-yange:518"
    ],
    "parents": [
     {
@@ -1950,6 +2036,14 @@
      "from": "1943",
      "src": [
       "bk:qi-nra-yange:519"
+     ]
+    },
+    {
+     "id": "c-a13",
+     "from": "1935",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:340"
      ]
     }
    ]
@@ -2049,10 +2143,11 @@
      ]
     }
    ],
-   "note": "Listed in the 94th Army.",
+   "note": "Listed in the 94th Army. Commanders: Zhou Xiangchu; Jin Deyang from March 1939; Li Shilin from December 1941 [[bk:qi-nra-yange:551]].",
    "src": [
     "en:Battle of West Hunan",
-    "bk:zh-atlas:253"
+    "bk:zh-atlas:253",
+    "bk:qi-nra-yange:551"
    ],
    "parents": [
     {
@@ -2224,10 +2319,13 @@
      ]
     }
    ],
-   "note": "Listed in the 73rd Army.",
+   "note": "Listed in the 73rd Army. Hunan division of Wang Dongyuan; he commanded it with the 43rd and 45th Brigades, and Wang Zhibin took over in October 1937 [[bk:qi-nra-yange:279]] [[bk:qi-nra-yange:471]]. The 73rd Army was formed in October 1937 with only this division at first [[bk:qi-nra-yange:471]]. Chen Weihan commanded from January 1939, Liang Zhiliu from March 1942 and Liang Huazhong from June 1945 [[bk:qi-nra-yange:548]].",
    "src": [
     "en:Battle of West Hunan",
-    "bk:zh-atlas:253"
+    "bk:zh-atlas:253",
+    "bk:qi-nra-yange:279",
+    "bk:qi-nra-yange:471",
+    "bk:qi-nra-yange:548"
    ],
    "parents": [
     {
@@ -2278,7 +2376,10 @@
    "note": "Listed in the 73rd Army.",
    "src": [
     "en:Battle of West Hunan",
-    "bk:zh-atlas:253"
+    "bk:zh-atlas:253",
+    "bk:qi-nra-yange:471",
+    "bk:qi-nra-yange:548",
+    "bk:ness-kangzhan:811"
    ],
    "parents": [
     {
@@ -2330,10 +2431,11 @@
      ]
     }
    ],
-   "note": "Listed in the 73rd Army.",
+   "note": "Listed in the 73rd Army. Commanders: Li Zongjian; Ma Liwu from December 1938; Lai Ruxiong from August 1939 (acting; substantive in 1940); Guo Wencan from June 1943; Xiao Chongguang from July 1944 [[bk:qi-nra-yange:520]].",
    "src": [
     "en:Battle of West Hunan",
-    "bk:zh-atlas:253"
+    "bk:zh-atlas:253",
+    "bk:qi-nra-yange:520"
    ],
    "parents": [
     {
@@ -2409,6 +2511,39 @@
      "src": [
       "en:Battle of West Hunan",
       "bk:zh-atlas:253"
+     ]
+    },
+    {
+     "from": "1945-04-08",
+     "to": "1945-04-23",
+     "place": "Huayuanshi near Dongkou, west Hunan",
+     "ll": [
+      110.54,
+      27.05
+     ],
+     "q": "approx",
+     "r": 20,
+     "note": "On 8 April the 57th Division stood at Huayuanshi near Dongkou on the Zhijiang road, with the 58th forward at Xinning [[bk:romanus-cbi:276]].",
+     "src": [
+      "bk:romanus-cbi:276"
+     ]
+    },
+    {
+     "from": "1945-04-24",
+     "to": "1945-05-11",
+     "place": "Between Dongkou and Jiangkou, west Hunan",
+     "ll": [
+      110.47,
+      27.12
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "d116"
+     ],
+     "note": "Fought the main body of the Japanese 116th Division on the Zhijiang road with its US section at Jiangkou; ordered on 28 April to hold the line until 11 May [[bk:romanus-cbi:281]].",
+     "src": [
+      "bk:romanus-cbi:281"
      ]
     }
    ],
@@ -2516,7 +2651,11 @@
    ],
    "note": "Listed in the 100th Army.",
    "src": [
-    "en:Battle of West Hunan"
+    "en:Battle of West Hunan",
+    "bk:qi-nra-yange:351",
+    "bk:qi-nra-yange:597",
+    "bk:ness-kangzhan:811",
+    "bk:romanus-cbi:286"
    ],
    "parents": [
     {
@@ -2538,6 +2677,14 @@
     {
      "id": "c-a28-37",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a100",
+     "from": "1942-11",
+     "to": "1945-06",
+     "src": [
+      "bk:qi-nra-yange:597"
+     ]
     }
    ]
   },
@@ -2600,6 +2747,16 @@
     {
      "id": "c-a25",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a25",
+     "from": "1935-10-19",
+     "to": "1938-06",
+     "src": [
+      "bk:qi-nra-yange:343",
+      "bk:qi-nra-yange:470"
+     ],
+     "note": "the 25th Army under Wan Yaohuang, reformed 19 October 1935"
     }
    ]
   },

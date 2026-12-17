@@ -438,6 +438,13 @@
      "Raised in Malaya (Ind Garr Inf Bns 43-47)"
     ],
     [
+     "1943-11",
+     "Ipoh",
+     101.083,
+     4.584,
+     "Under Southern Army, headquarters at Ipoh [[bk:romanus-command:43]]"
+    ],
+    [
      "~1944-10",
      "Kuala Lumpur",
      101.69,
@@ -453,7 +460,8 @@
     "bk:ness-1:242",
     "bk:ness-1:114",
     "ja:第94師団 (日本軍)",
-    "bk:ness-1:130"
+    "bk:ness-1:130",
+    "bk:romanus-command:43"
    ],
    "uncertain": [
     "Ness's table dates the 94th Division Oct 1943; this page and the Japanese page say Oct 1944. [[bk:ness-1:130]] [[ja:第94師団 (日本軍)]]",
@@ -705,11 +713,13 @@
    "src": [
     "bk:ness-1:225",
     "bk:ness-1:226",
-    "bk:ness-1:242"
+    "bk:ness-1:242",
+    "bk:senshi-015:137"
    ],
    "uncertain": [
     "Same source conflict on the parent (4th or 5th IMR) as the 40th. [[bk:ness-1:225]] [[bk:ness-1:242]]",
-    "No station on Borneo or later fate is given; Balikpapan is a placeholder and the end date is the general surrender."
+    "No station on Borneo or later fate is given; Balikpapan is a placeholder and the end date is the general surrender.",
+    "Senshi 15 names a 41st Independent Garrison Infantry Battalion among the units added in February 1943 to finish the Burma-Thailand railway [[bk:senshi-015:137]]. Ness places the battalion on Borneo [[bk:ness-1:225]]; whether the two are the same battalion is not settled."
    ]
   },
   {
@@ -727,14 +737,31 @@
      16.8,
      "Activated for the 15th Army in Burma",
      true
+    ],
+    [
+     "1942-12-01",
+     "Moulmein",
+     97.63,
+     16.49,
+     "Held Tenasserim with the headquarters at Moulmein and companies from Pegu to Mergui, under Burma Area Army control from March 1943 [[bk:senshi-015:22]] [[bk:senshi-015:266]]"
+    ],
+    [
+     "1943-11-16",
+     "Moulmein",
+     97.63,
+     16.49,
+     "Reorganised as the 24th Independent Mixed Brigade [[bk:senshi-015:146]]"
     ]
    ],
-   "end": "1945-08",
-   "fate": "surrendered",
-   "into": null,
-   "note": "Single garrison battalion of 737 men raised for the 15th Army.",
+   "end": "1943-11",
+   "fate": "converted",
+   "into": "f-imb24",
+   "note": "Single garrison battalion of 737 men raised for the 15th Army. In December 1942 it held Tenasserim with its headquarters at Moulmein and companies posted from Pegu to Mergui [[bk:senshi-015:22]] [[bk:senshi-015:266]]. On 16 November 1943 it was reorganised as the 24th Independent Mixed Brigade [[bk:senshi-015:146]].",
    "src": [
-    "bk:ness-1:242"
+    "bk:ness-1:242",
+    "bk:senshi-015:146",
+    "bk:senshi-015:22",
+    "bk:senshi-015:266"
    ],
    "uncertain": [
     "Ness gives neither a date, a station nor a fate; Rangoon and the date are placeholders. [[bk:ness-1:242]]"
@@ -1348,11 +1375,12 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan. At the surrender in September 1945 it was one of the 12th Army units that gathered at Xinxiang [[bk:liu-kangri-lunji:182]].",
    "src": [
     "bk:ness-1:246",
     "bk:ness-1:63",
-    "ja:第12軍 (日本軍)"
+    "ja:第12軍 (日本軍)",
+    "bk:liu-kangri-lunji:182"
    ],
    "uncertain": [
     "Ness gives no station; the place is the headquarters of the 12th Army, from the Japanese order of battle. [[ja:第12軍 (日本軍)]]",
@@ -1441,11 +1469,12 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan. At the surrender in September 1945 it was one of the 12th Army units that gathered at Zhengzhou [[bk:liu-kangri-lunji:182]].",
    "src": [
     "bk:ness-1:246",
     "bk:ness-1:63",
-    "ja:第12軍 (日本軍)"
+    "ja:第12軍 (日本軍)",
+    "bk:liu-kangri-lunji:182"
    ],
    "uncertain": [
     "Ness gives no station; the place is the headquarters of the 12th Army, from the Japanese order of battle. [[ja:第12軍 (日本軍)]]",
@@ -1534,11 +1563,12 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan. At the surrender in September 1945 it was one of the 12th Army units that gathered at Yancheng, Henan [[bk:liu-kangri-lunji:182]].",
    "src": [
     "bk:ness-1:246",
     "bk:ness-1:63",
-    "ja:第12軍 (日本軍)"
+    "ja:第12軍 (日本軍)",
+    "bk:liu-kangri-lunji:182"
    ],
    "uncertain": [
     "Ness gives no station; the place is the headquarters of the 12th Army, from the Japanese order of battle. [[ja:第12軍 (日本軍)]]",
@@ -1565,11 +1595,12 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan.",
+   "note": "Immobile China guard unit of six guard battalions, raised from poorly trained men sent from Japan. At the surrender in September 1945 it was one of the 12th Army units that gathered at Yancheng, Henan [[bk:liu-kangri-lunji:182]].",
    "src": [
     "bk:ness-1:246",
     "bk:ness-1:63",
-    "ja:第12軍 (日本軍)"
+    "ja:第12軍 (日本軍)",
+    "bk:liu-kangri-lunji:182"
    ],
    "uncertain": [
     "Ness gives no station; the place is the headquarters of the 12th Army, from the Japanese order of battle. [[ja:第12軍 (日本軍)]]",

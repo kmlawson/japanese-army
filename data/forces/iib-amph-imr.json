@@ -11,10 +11,10 @@
    "rows": [
     [
      "1943-12-10",
-     "Henan (12th Army area)",
-     114.31,
-     34.8,
-     "Raised from divisional infantry and men from Japan; established 1944-02-01"
+     "Juxian, Shandong",
+     118.856,
+     35.685,
+     "Raised from divisional infantry and men from Japan; established 1944-02-01; formed at Juxian [[bk:senshi-004:88-89]]"
     ],
     [
      "1945-03",
@@ -32,11 +32,15 @@
     "bk:ness-1:222",
     "bk:ness-1:223",
     "ja:第43軍 (日本軍)",
-    "ja:北支那方面軍"
+    "ja:北支那方面軍",
+    "bk:senshi-004:88-89",
+    "bk:senshi-030:197",
+    "bk:liu-kangri-lunji:183"
    ],
    "uncertain": [
     "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
-    "Ness says 12th Army (bk:ness-1:222); JA lists it under the 43rd Army (formed 1945-03-10) at the end [[ja:第43軍 (日本軍)]]. Date of the move is unknown, 1945-03 is the army's formation date."
+    "Ness says 12th Army (bk:ness-1:222); JA lists it under the 43rd Army (formed 1945-03-10) at the end [[ja:第43軍 (日本軍)]]. Date of the move is unknown, 1945-03 is the army's formation date.",
+    "Senshi 30 has the 1st IIB leave the 12th Army for the North China Area Army on 1 September 1944 [[bk:senshi-030:197]]; the army field here keeps the 12th Army, the brigade's parent when raised, and the 43rd Army row follows Ness and the Japanese Wikipedia [[bk:ness-1:222]] [[ja:第43軍 (日本軍)]]. Liu places it at Qingdao at the 1945 surrender [[bk:liu-kangri-lunji:183]]."
    ]
   },
   {
@@ -49,10 +53,10 @@
    "rows": [
     [
      "1943-12-10",
-     "Beijing (North China Area Army)",
-     116.4,
-     39.9,
-     "Raised for the North China Area Army; established 1944-02-01"
+     "Zhengding, Hebei",
+     114.566,
+     38.145,
+     "Raised for the North China Area Army; established 1944-02-01; formed at Zhengding, and by the eve of the Henan operation held the Shijiazhuang (Shimen) section of the Beijing-Hankou railway under the 63rd Division commander [[bk:senshi-004:88-89]] [[bk:senshi-004:108-109]]"
     ]
    ],
    "end": "1945-08",
@@ -62,7 +66,9 @@
    "src": [
     "bk:ness-1:222",
     "bk:ness-1:223",
-    "ja:北支那方面軍"
+    "ja:北支那方面軍",
+    "bk:senshi-004:88-89",
+    "bk:senshi-004:108-109"
    ],
    "uncertain": [
     "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
@@ -79,10 +85,10 @@
    "rows": [
     [
      "1943-12-10",
-     "Taiyuan, Shanxi (1st Army)",
-     112.55,
-     37.87,
-     "Raised for the 1st Army; established 1944-02-01"
+     "Fenyang, Shanxi (1st Army)",
+     111.778,
+     37.265,
+     "Raised for the 1st Army; established 1944-02-01; formed at Fenyang and took over the Fenyang-Linfen guard area from the 69th Division, 20-29 February 1944 [[bk:senshi-004:88-89]] [[bk:senshi-004:120-121]]"
     ],
     [
      "1944-07-10",
@@ -100,7 +106,9 @@
     "bk:ness-1:222",
     "bk:ness-1:223",
     "ja:第114師団 (日本軍)",
-    "bk:ness-1:166"
+    "bk:ness-1:166",
+    "bk:senshi-004:88-89",
+    "bk:senshi-004:120-121"
    ],
    "uncertain": [
     "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
@@ -123,6 +131,13 @@
      "Raised for the 12th Army; established 1944-02-01"
     ],
     [
+     "1944-03",
+     "Xinxiang",
+     113.9,
+     35.3,
+     "Held the 12th Army liaison post at Xinxiang and the area south of Zhangde, under Maj Gen Suzuki [[bk:senshi-004:102-103]] [[bk:senshi-004:108-109]]"
+    ],
+    [
      "1944-07-10",
      "Xinxiang, Henan",
      113.9,
@@ -139,11 +154,15 @@
     "bk:ness-1:223",
     "ja:第117師団 (日本軍)",
     "bk:ness-1:167",
-    "ja:支那派遣軍"
+    "ja:支那派遣軍",
+    "bk:senshi-004:102-103",
+    "bk:senshi-004:108-109",
+    "bk:senshi-004:88-89"
    ],
    "uncertain": [
     "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
-    "JA says the 117th Division was built on the 14th Independent Infantry Brigade at Xinxiang, but the 87th Brigade held battalions 203-206, which Ness lists as the 4th brigade's. The 14th is still listed under the 1st Army at the surrender [[ja:支那派遣軍]]. Treated here as 4th converted; unresolved. See data/notes 03-ness1-divisions-b.md."
+    "JA says the 117th Division was built on the 14th Independent Infantry Brigade at Xinxiang, but the 87th Brigade held battalions 203-206, which Ness lists as the 4th brigade's. The 14th is still listed under the 1st Army at the surrender [[ja:支那派遣軍]]. Treated here as 4th converted; unresolved. See data/notes 03-ness1-divisions-b.md.",
+    "Senshi 4 puts the 4th IIB at Xinxiang with the 12th Army in March 1944 and the 14th IIB at Changzhi (Lu'an) with the 1st Army [[bk:senshi-004:102-103]] [[bk:senshi-004:88-89]]. That supports Ness's reading that the 117th Division came from the 4th, not the 14th [[bk:ness-1:167]]."
    ]
   },
   {
@@ -156,21 +175,34 @@
    "rows": [
     [
      "1943-12-10",
-     "Wuhan (11th Army)",
-     114.28,
-     30.6,
-     "Raised for the 11th Army; established 1944-02-01"
+     "Jingzhou (Jiangling), Hubei",
+     112.19,
+     30.35,
+     "Formed at Jiangling (Jingzhou) on 10 December 1943 under Maj Gen Noji Kahei and ordered raised on 1 February 1944; battalions 207-210, about 5,900 men [[bk:senshi-016:71]] [[bk:senshi-016:55]]"
+    ],
+    [
+     "1944-05-27",
+     "Songzi",
+     111.772,
+     30.176,
+     "Noji detachment (three battalions) pushed to the Songzi River to pin the 6th War Area at the start of the Hunan offensive [[bk:senshi-016:140]] [[bk:senshi-016:145]]"
     ]
    ],
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 207-210. Under the 6th Area Army at the end of the war.",
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 207-210. From 9 May 1944 it belonged to the Wuhan Defence Army, which became the 34th Army on 17 July 1944; it was under the 6th Area Army at the end of the war [[bk:senshi-016:122]] [[bk:senshi-030:192]].",
    "src": [
     "bk:ness-1:222",
     "bk:ness-1:223",
     "ja:支那派遣軍",
-    "ja:第6方面軍 (日本軍)"
+    "ja:第6方面軍 (日本軍)",
+    "bk:senshi-016:71",
+    "bk:senshi-016:55",
+    "bk:senshi-016:140",
+    "bk:senshi-016:145",
+    "bk:senshi-016:122",
+    "bk:senshi-030:192"
    ],
    "uncertain": [
     "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
@@ -217,21 +249,25 @@
    "rows": [
     [
      "1943-12-10",
-     "Wuhan (11th Army)",
-     114.28,
-     30.6,
-     "Raised for the 11th Army; established 1944-02-01"
+     "Nanchang",
+     115.88,
+     28.68,
+     "Formed at Nanchang on 10 December 1943 under Maj Gen Matsunoo Katsuaki and ordered raised on 1 February 1944; battalions 215-218, 5,989 men [[bk:senshi-016:71]] [[bk:senshi-016:55]]"
     ]
    ],
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 215-218. Under the 6th Area Army at the end of the war.",
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 215-218. From 9 May 1944 it belonged to the Wuhan Defence Army, which became the 34th Army on 17 July 1944; it was under the 6th Area Army at the end of the war [[bk:senshi-016:122]] [[bk:senshi-030:192]].",
    "src": [
     "bk:ness-1:222",
     "bk:ness-1:223",
     "ja:支那派遣軍",
-    "ja:第6方面軍 (日本軍)"
+    "ja:第6方面軍 (日本軍)",
+    "bk:senshi-016:71",
+    "bk:senshi-016:55",
+    "bk:senshi-016:122",
+    "bk:senshi-030:192"
    ],
    "uncertain": [
     "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
@@ -247,21 +283,42 @@
    "army": "a23",
    "rows": [
     [
-     "1943-12-10",
+     "1944-02-01",
      "Guangzhou (23rd Army)",
      113.26,
      23.13,
-     "Raised for the 23rd Army; established 1944-02-01"
+     "Raised for the 23rd Army from the 104th Infantry Group headquarters under Maj Gen Kato, with battalions 219-222 raised in Japan in January 1944; ordered 1 February 1944 [[bk:senshi-030:18]] [[bk:senshi-030:22]] [[bk:senshi-030:25]]"
+    ],
+    [
+     "1944-03-29",
+     "Hong Kong",
+     114.17,
+     22.3,
+     "First echelon arrived 29 March, about half of the brigade at Hong Kong with the 55th Field AA Battalion; the rest reached Canton by mid-May [[bk:senshi-030:25]] [[bk:senshi-030:55]]"
+    ],
+    [
+     "1944-06-30",
+     "Conghua",
+     113.58,
+     23.55,
+     "About three battalions under Maj Gen Kato attacked the Chinese 152nd Division south-east of Conghua and swept the hills east of the town from 4 July [[bk:senshi-030:66]]"
     ]
    ],
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 219-222. Under the 23rd Army in Guangdong to the end.",
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 219-222, 5,985 men with no artillery or transport. Commander Maj Gen Kato. By the end of April 1944 it had relieved the 104th Division of guard duty round Canton. Under the 23rd Army in Guangdong to the end [[bk:senshi-030:25]] [[bk:senshi-030:58]] [[bk:senshi-030:60]].",
    "src": [
     "bk:ness-1:222",
     "bk:ness-1:223",
-    "ja:第23軍 (日本軍)"
+    "ja:第23軍 (日本軍)",
+    "bk:senshi-030:25",
+    "bk:senshi-030:18",
+    "bk:senshi-030:22",
+    "bk:senshi-030:55",
+    "bk:senshi-030:66",
+    "bk:senshi-030:60",
+    "bk:senshi-030:58"
    ],
    "uncertain": [
     "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
@@ -278,17 +335,31 @@
    "rows": [
     [
      "1943-12-10",
-     "Henan (12th Army area)",
-     114.31,
-     34.8,
-     "Raised for the 12th Army; established 1944-02-01"
+     "Kyoto and Osaka",
+     135.77,
+     35.0,
+     "Formed at Kyoto and Osaka in December 1943 from men raised in Japan; established 1944-02-01 [[bk:senshi-004:154-155]]"
     ],
     [
-     "1944-05-19",
-     "Luoyang",
-     112.45,
-     34.62,
-     "With the 63rd Division, attacked Luoyang in Operation Ichigo"
+     "1944-04-15",
+     "Weihui",
+     114.059,
+     35.407,
+     "Concentrated near Jixian (Weihui) by about 15 April for the Zhengzhou attack under Maj Gen Nagamine Kiichi [[bk:senshi-004:104-105]] [[bk:senshi-004:154-155]]"
+    ],
+    [
+     "1944-05-14",
+     "Xin'an",
+     112.133,
+     34.727,
+     "Sugi group of the Kiku force under the 63rd Division commander, which with the Kiku force forced the Hulao pass on 8 May; its leading battalion reached Xin'an on 13 May and on 14 May the brigade passed to the 1st Army. It was not in the attack on Luoyang [[bk:senshi-004:297]] [[bk:senshi-004:488]] [[bk:senshi-004:489]]"
+    ],
+    [
+     "1944-06-05",
+     "Lingbao",
+     110.88,
+     34.52,
+     "Sugi group attacked the Hongnong plateau in the 1st Army Lingbao operation, 5-11 June; back at its starting line on 15 June [[bk:senshi-004:574-575]] [[bk:senshi-004:594]]"
     ],
     [
      "1944-07-10",
@@ -307,11 +378,20 @@
     "bk:ness-1:223",
     "ja:第118師団 (日本軍)",
     "ja:大陸打通作戦",
-    "bk:ness-1:166"
+    "bk:ness-1:166",
+    "bk:senshi-004:154-155",
+    "bk:senshi-004:489",
+    "bk:senshi-004:297",
+    "bk:senshi-004:488",
+    "bk:senshi-004:104-105",
+    "bk:senshi-004:574-575",
+    "bk:senshi-004:594",
+    "bk:senshi-004:598"
    ],
    "uncertain": [
     "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
-    "The 118th Division is not a unit file; id f-d118 is assumed to be the late-divisions force id."
+    "The 118th Division is not a unit file; id f-d118 is assumed to be the late-divisions force id.",
+    "Senshi 4 has the 9th IIB (Sugi group) return to Taiyuan in mid-July 1944 [[bk:senshi-004:598]]; Ness and the Japanese Wikipedia have its battalions form the 118th Division at Datong on 10 July [[bk:ness-1:166]] [[ja:第118師団 (日本軍)]]. The two cannot be reconciled on the notes read."
    ]
   },
   {
@@ -328,6 +408,13 @@
      112.55,
      37.87,
      "Raised for the 1st Army; established 1944-02-01"
+    ],
+    [
+     "1944-03-10",
+     "Yuci",
+     112.732,
+     37.68,
+     "Took over the northern area (Yuci, Yangquan) from the 62nd Division about 10 March 1944 [[bk:senshi-004:108-109]]"
     ]
    ],
    "end": "1945-08",
@@ -338,7 +425,8 @@
     "bk:ness-1:222",
     "bk:ness-1:223",
     "ja:第1軍 (日本軍)",
-    "ja:北支那方面軍"
+    "ja:北支那方面軍",
+    "bk:senshi-004:108-109"
    ],
    "uncertain": [
     "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
@@ -354,29 +442,36 @@
    "army": "a11",
    "rows": [
     [
-     "1944-03",
-     "Wuhan area",
-     114.28,
-     30.6,
-     "Raised in China, no station given"
+     "1944-02-15",
+     "Xinyang",
+     114.07,
+     32.13,
+     "Formed at Xinyang on 15 February 1944 under Maj Gen Miyashita Fumio; relieved the 3rd Division at Yingshan in early April [[bk:senshi-016:71]] [[bk:senshi-016:123]]"
     ],
     [
      "1944-05-09",
      "Queshan, Henan",
      114.02,
      32.8,
-     "Pushed north from the Wuhan side to link with the 27th Division, opening the Beijing-Hankou railway (Miyashita unit)"
+     "The Miyashita force (about seven battalions) moved north from Changtaiguan on 1 May, took Mingang on 2 May and met the 27th Division at Queshan on 9 May, opening the Beijing-Hankou railway [[bk:senshi-004:282]] [[bk:senshi-004:286]] [[bk:senshi-004:287]]"
     ]
    ],
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 231-234. Under the 6th Area Army at the end of the war.",
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 231-234. From 9 May 1944 it belonged to the Wuhan Defence Army, which became the 34th Army on 17 July 1944; it was under the 6th Area Army at the end of the war [[bk:senshi-016:122]] [[bk:senshi-030:192]].",
    "src": [
     "bk:ness-1:222",
     "bk:ness-1:223",
     "ja:第27師団 (日本軍)",
-    "ja:第6方面軍 (日本軍)"
+    "ja:第6方面軍 (日本軍)",
+    "bk:senshi-016:71",
+    "bk:senshi-016:123",
+    "bk:senshi-004:282",
+    "bk:senshi-004:286",
+    "bk:senshi-004:287",
+    "bk:senshi-016:122",
+    "bk:senshi-030:192"
    ],
    "uncertain": [
     "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
@@ -392,22 +487,26 @@
    "army": "aa6",
    "rows": [
     [
-     "1943-12",
-     "Wuhan area",
-     114.28,
-     30.6,
-     "Raised in China, no station given"
+     "1943-12-10",
+     "Xianning",
+     114.32,
+     29.84,
+     "Formed at Xianning on 10 December 1943 under Maj Gen Murata Takao; headquarters at Xianning, guarding the Wuchang-Xianning-Puqi-Yueyang railway in May 1944 [[bk:senshi-016:71]] [[bk:senshi-016:123]]"
     ]
    ],
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 235-238. Under the 6th Area Army at the end of the war.",
+   "note": "Pure infantry brigade of four large battalions for guard work and bandit hunting in China. Independent infantry battalions 235-238. From 9 May 1944 it belonged to the Wuhan Defence Army, which became the 34th Army on 17 July 1944; it was under the 6th Area Army at the end of the war [[bk:senshi-016:122]] [[bk:senshi-030:192]].",
    "src": [
     "bk:ness-1:222",
     "bk:ness-1:223",
     "ja:第6方面軍 (日本軍)",
-    "ja:支那派遣軍"
+    "ja:支那派遣軍",
+    "bk:senshi-016:71",
+    "bk:senshi-016:123",
+    "bk:senshi-016:122",
+    "bk:senshi-030:192"
    ],
    "uncertain": [
     "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
@@ -423,11 +522,18 @@
    "army": "a23",
    "rows": [
     [
-     "1943-12",
+     "1944-02-15",
      "Guangzhou (23rd Army)",
      113.26,
      23.13,
-     "Raised in China, no station given"
+     "Raised at Canton for the 23rd Army by order of 15 February 1944, with cadres from the 104th Division and the 19th and 22nd IMBs and local reservists; commander Maj Gen Ochiai (the Ochiai Group); battalions 239-242, 5,987 men [[bk:senshi-030:22]] [[bk:senshi-030:25]] [[bk:senshi-030:59]] [[bk:senshi-030:60]]"
+    ],
+    [
+     "1944-04",
+     "Jiangmen",
+     113.08,
+     22.58,
+     "Took over the guard area south-west of Canton from the 22nd IMB in early April, after which that brigade concentrated at Jiangmen [[bk:senshi-030:59]]"
     ]
    ],
    "end": "1945-08",
@@ -437,7 +543,11 @@
    "src": [
     "bk:ness-1:222",
     "bk:ness-1:223",
-    "ja:第23軍 (日本軍)"
+    "ja:第23軍 (日本軍)",
+    "bk:senshi-030:22",
+    "bk:senshi-030:25",
+    "bk:senshi-030:59",
+    "bk:senshi-030:60"
    ],
    "uncertain": [
     "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
@@ -454,10 +564,10 @@
    "rows": [
     [
      "1944-03",
-     "Xinxiang, Henan",
-     113.9,
-     35.3,
-     "Raised in China; JA says the 117th Division was built on it at Xinxiang"
+     "Changzhi (Lu'an), Shanxi",
+     113.1,
+     36.2,
+     "Formed at Lu'an (Changzhi) under the 1st Army; took over the southern area (Lu'an, Zezhou) from the 62nd Division about 10 March 1944 [[bk:senshi-004:88-89]] [[bk:senshi-004:108-109]]"
     ],
     [
      "~1945-08",
@@ -476,7 +586,9 @@
     "bk:ness-1:223",
     "ja:第117師団 (日本軍)",
     "ja:北支那方面軍",
-    "ja:第1軍 (日本軍)"
+    "ja:第1軍 (日本軍)",
+    "bk:senshi-004:88-89",
+    "bk:senshi-004:108-109"
    ],
    "uncertain": [
     "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
@@ -729,6 +841,13 @@
      "Assigned to the 25th Army for the Indochina occupation"
     ],
     [
+     "1941-12-06",
+     "Haiphong",
+     106.68,
+     20.86,
+     "In the Hanoi-Haiphong area with the 21st IMB before the war; from 20 March 1942 its 3rd Battalion and the cavalry and artillery companies guarded Thailand and Tenasserim south of 16 degrees N under the Southern Army Railway Unit [[bk:senshi-005:42-43]] [[bk:senshi-005:248-249]]"
+    ],
+    [
      "1942-04",
      "Borneo",
      114.0,
@@ -743,7 +862,9 @@
    "src": [
     "bk:ness-1:225",
     "bk:ness-1:226",
-    "bk:ness-1:242"
+    "bk:ness-1:242",
+    "bk:senshi-005:42-43",
+    "bk:senshi-005:248-249"
    ],
    "uncertain": [
     "Saigon is used as an estimate for Indochina and the Borneo point is only the island centre; neither station is named. It became the 40th and 41st Independent Garrison Infantry Battalions in July 1942; but p.242 credits the 5th IMR with those two battalions in Borneo, an inconsistency in Ness [[bk:ness-1:242]]."

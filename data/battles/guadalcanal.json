@@ -34,10 +34,11 @@
   },
   {
    "label": "Japanese dead",
-   "value": "About 20,000 to 25,600",
+   "value": "About 20,000 to 25,600 (24,600 by the Welfare Ministry's count)",
    "src": [
     "ja:ガダルカナル島の戦い",
-    "bk:rottman-south:65"
+    "bk:rottman-south:65",
+    "bk:senshi-025:211"
    ]
   },
   {
@@ -1078,14 +1079,15 @@
   {
    "unit": "x-aoba",
    "name": "Aoba Detachment (4th Infantry)",
-   "role": "Advance part of the 2nd Division. One battalion broke through on Edson's Ridge",
+   "role": "Advance part of the 2nd Division, sent south-east in May 1942 as the 2nd Infantry Group headquarters, the 4th Infantry and the 2nd Field Artillery. One battalion broke through on Edson's Ridge",
    "strength": "2,300 in the 4th Infantry",
    "commander": "Col. Nakaguma; detachment under Maj. Gen. Nasu Yumio",
    "fate": "Reincorporated into the 2nd Division on 29 August (Rottman's footnote); the unit page dates its rejoining to October",
    "src": [
     "bk:rottman-south:52",
     "bk:rottman-south:53",
-    "bk:rottman-south:61"
+    "bk:rottman-south:61",
+    "bk:senshi-005:591"
    ]
   },
   {
@@ -1094,11 +1096,12 @@
    "role": "16th and 29th Infantry led the attack of 24 to 26 October",
    "strength": "9,847 listed on the island",
    "commander": "Lt. Gen. Maruyama Masao",
-   "fate": "3,700 left by 20 January. Rebuilt in the Philippines, then Burma",
+   "fate": "3,700 left by 20 January. Rebuilt at Manila until October 1943, then sent to Burma",
    "src": [
     "bk:rottman-south:61",
     "bk:rottman-south:64",
-    "bk:ness-1:49"
+    "bk:ness-1:49",
+    "bk:senshi-005:591"
    ]
   },
   {
@@ -1282,7 +1285,8 @@
   "The Aoba Detachment: MacArthur calls it about 1,000 strong, meant to relieve Milne Bay and assigned to Guadalcanal by the 17th Army after 4 September, when the Eighth Fleet ordered the Milne Bay withdrawal [[bk:macarthur-2a:156]]. Rottman has the Aoba Detachment, built on the 4th Infantry (2,300 men), assigned to 17th Army on 15 August and back in the 2nd Division on 29 August [[bk:rottman-south:52]], and Hayashi has three of its battalions landed by 4 September [[bk:hayashi-kogun:59]].",
   "The November convoy: Hayashi says all eleven supply ships were sunk by American aircraft on 14 November [[bk:hayashi-kogun:60]]. Rottman and MacArthur say four reached Tassafaronga and beached [[bk:rottman-south:64]] [[bk:macarthur-2a:193]].",
   "Allied dead: Holland gives 5,875 casualties among the Americans, of whom 1,500 were killed [[bk:pacificwar-4143:49]]. Rottman's Marine volume counts 1,097 Marines killed in action [[bk:rottman-usmc:549]].",
-  "Evacuation plan: MacArthur says 22 destroyers were made available and about 18,000 troops were to be lifted [[bk:macarthur-2a:196]]. Rottman counts 21 destroyers [[bk:rottman-south:64]], and Hayashi says Eighth Area Army thought 20,000 men remained [[bk:hayashi-kogun:64-65]]."
+  "Evacuation plan: MacArthur says 22 destroyers were made available and about 18,000 troops were to be lifted [[bk:macarthur-2a:196]]. Rottman counts 21 destroyers [[bk:rottman-south:64]], and Hayashi says Eighth Area Army thought 20,000 men remained [[bk:hayashi-kogun:64-65]].",
+  "Welfare Ministry figures in Senshi Sosho: 30,600 army and 4,630 navy took part (35,230), 9,800 army and 830 navy were evacuated (10,630), and 20,800 army and 3,800 navy died (24,600), a loss rate of 61 percent [[bk:senshi-025:211]]. That is close to this page's 31,400 army and 4,800 navy, the 10,572 taken off and Rottman's 25,600 dead."
  ],
  "sources": [
   "ja:ガダルカナル島の戦い",
@@ -1340,6 +1344,10 @@
   "bk:rottman-usmc:549",
   "bk:macarthur-2a:196",
   "bk:ness-1:49",
-  "bk:hayashi-kogun:225"
+  "bk:hayashi-kogun:225",
+  "bk:senshi-025",
+  "bk:senshi-025:211",
+  "bk:senshi-005",
+  "bk:senshi-005:591"
  ]
 }

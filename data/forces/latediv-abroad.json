@@ -273,7 +273,7 @@
    ],
    "uncertain": [
     "Ness table says destroyed in Manchuria; JA says it ended the war in Seoul. Followed JA. The bundle says it was raised in Korea; JA says Dongning. The 128th Division was formed from its stay-behinds.",
-    "Contradiction: Hayashi puts the 120th Division \"near Taegu\" in South Korea at the surrender [[bk:hayashi-kogun:172]], where this page has it at Gyeongsan (which is near Taegu) from March 1945 and then in Seoul on 9 August (JA). The book gives no move to Seoul. The Seoul row is kept as JA's but is doubtful.",
+    "Contradiction: Hayashi puts the 120th Division \"near Taegu\" in South Korea at the surrender [[bk:hayashi-kogun:172]], where this page has it at Gyeongsan (which is near Taegu) from March 1945 and then in Seoul on 9 August (JA). Hayashi gives no move to Seoul. The Seoul row is kept as JA's but is doubtful.",
     "Ness and Hata's table date the raising of the division to 21 November 1944 (Hata: Zentsuji) [[bk:hata-jiten:506]], Senshi to 24 November 1944 [[bk:senshi-073:272]]; the first row (July 1944) is the JA start of formation. Ness says it was raised in Korea. Hata's table puts it at Seoul in August 1945, agreeing with the JA row; Hayashi says near Taegu [[bk:hayashi-kogun:172]]. Senshi says the 128th Division was formed from the men and horses it left behind."
    ]
   },
@@ -617,7 +617,8 @@
     "bk:senshi-073:506",
     "bk:hata-jiten:352",
     "bk:hayashi-kogun:173",
-    "bk:glantz-august-storm:106"
+    "bk:glantz-august-storm:106",
+    "bk:glantz-august-storm:40"
    ],
    "uncertain": [
     "Manchuria station not given by Ness; approximated from the army HQ town in the August 1945 order of battle ([[ja:関東軍]] 終戦時の所属部隊). The 12th Border Garrison Unit sat at Hutou/Hulin (not confirmed here); Jixi is the 5th Army HQ.",
@@ -1290,13 +1291,13 @@
      "Datong",
      113.3,
      40.08,
-     "Raised from the 9th Independent Infantry Brigade; Mongolia Garrison Army"
+     "Completed in place on 10 July 1944 from the 9th Independent Infantry Brigade and entered the order of battle on 17 July (Tairikumei 1070); Mongolia Garrison Army"
     ],
     [
      "1945-04",
-     "Shanghai",
-     121.47,
-     31.23,
+     "Taicang, Jiangsu",
+     121.094,
+     31.448,
      "Moved to Central China to strengthen Shanghai; 13th Army"
     ],
     [
@@ -1305,6 +1306,13 @@
      114.88,
      40.81,
      "Ordered north against the Soviets; reached Zhangjiakou when the war ended"
+    ],
+    [
+     "1945-10",
+     "Tianjin",
+     117.177,
+     39.142,
+     "Part of the division at Tianjin and part at Baotou at the surrender; its units concentrated for the North China Area Army's surrender to Sun Lianzhong on 10 Oct 1945"
     ]
    ],
    "end": "1945-08",
@@ -1315,7 +1323,10 @@
     "bk:ness-1:54",
     "bk:ness-1:166",
     "ja:第118師団 (日本軍)",
-    "ja:支那派遣軍"
+    "ja:支那派遣軍",
+    "bk:liu-kangri-lunji:178",
+    "bk:liu-kangri-lunji:183",
+    "bk:senshi-004:607"
    ],
    "uncertain": [
     "[[ja:支那派遣軍]] lists the 118th under the Mongolia Garrison Army at the end, after the Shanghai move in the division's own page; the Shanghai stay's exact town is not given."
@@ -1335,6 +1346,13 @@
      113.26,
      23.13,
      "Raised from field replacement units and the disbanded 19th IMB; 23rd Army"
+    ],
+    [
+     "1945-08",
+     "Danshui, Guangdong",
+     114.467,
+     22.798,
+     "Stationed at Danshui (Huiyang) in the 23rd Army's August 1945 dispositions; concentrated at Guangzhou for the surrender to Zhang Fakui on 16 Sep"
     ]
    ],
    "end": "1945-08",
@@ -1346,7 +1364,9 @@
     "bk:ness-1:178",
     "bk:ness-1:179",
     "ja:支那派遣軍",
-    "ja:第23軍 (日本軍)"
+    "ja:第23軍 (日本軍)",
+    "bk:liu-kangri-lunji:180",
+    "bk:liu-kangri-lunji:181"
    ],
    "uncertain": [
     "Station is the 23rd Army HQ (Guangzhou); the 19th IMB was at Guangzhou in 1941 but no source names this division's garrison."
@@ -1366,6 +1386,13 @@
      113.26,
      23.13,
      "Raised from field replacement units and the disbanded 19th IMB; 23rd Army"
+    ],
+    [
+     "1945-08",
+     "Xinhui, Guangdong",
+     113.048,
+     22.456,
+     "Stationed at Xinhui in the 23rd Army's August 1945 dispositions; part concentrated at Shantou and the rest at Guangzhou for the surrender"
     ]
    ],
    "end": "1945-08",
@@ -1377,7 +1404,10 @@
     "bk:ness-1:178",
     "bk:ness-1:179",
     "ja:支那派遣軍",
-    "ja:第23軍 (日本軍)"
+    "ja:第23軍 (日本軍)",
+    "bk:liu-kangri-lunji:180",
+    "bk:liu-kangri-lunji:181",
+    "bk:liu-kangri-lunji:183"
    ],
    "uncertain": [
     "Station is the 23rd Army HQ (Guangzhou); no source names this division's garrison."
@@ -1398,6 +1428,13 @@
      30.6,
      "Raised from field replacement units; no army named",
      true
+    ],
+    [
+     "1945-08",
+     "Shaoguan, Guangdong",
+     113.583,
+     24.8,
+     "Stationed at Shaoguan (Shaozhou) in the 23rd Army's August 1945 dispositions"
     ]
    ],
    "end": "1945-08",
@@ -1408,11 +1445,14 @@
     "bk:ness-1:62",
     "bk:ness-1:179",
     "ja:支那派遣軍",
-    "bk:hayashi-kogun:146"
+    "bk:hayashi-kogun:146",
+    "bk:liu-kangri-lunji:180",
+    "bk:liu-kangri-lunji:764"
    ],
    "uncertain": [
     "No station given anywhere; Wuhan is a placeholder for a division kept under the Expeditionary Army (the army had moved its HQ to Nanjing). Treat the point as a guess.",
-    "Hayashi says that from the beginning of February 1945 IGHQ began organising three combat divisions (131st to 133rd), twelve mixed brigades and seven independent guard units for China, completed in March [[bk:hayashi-kogun:146]], which agrees with the 1 February start date here."
+    "Hayashi says that from the beginning of February 1945 IGHQ began organising three combat divisions (131st to 133rd), twelve mixed brigades and seven independent guard units for China, completed in March [[bk:hayashi-kogun:146]], which agrees with the 1 February start date here.",
+    "Liu Fenghan puts the 131st Division at Shaozhou (Shaoguan) in the 23rd Army's August 1945 dispositions [[bk:liu-kangri-lunji:180]] and under the Expeditionary Army direct in his order of battle [[bk:liu-kangri-lunji:764]]; the Wuhan placeholder stays as the formation point."
    ]
   },
   {
@@ -1430,6 +1470,13 @@
      30.58,
      "Raised from field replacement units; directly under 6th Area Army",
      true
+    ],
+    [
+     "1945-08",
+     "Dangyang, Hubei",
+     111.811,
+     30.799,
+     "Stationed at Dangyang in the 6th Area Army's August 1945 dispositions; concentrated at Hankou for the surrender to Sun Weiru on 18 Sep"
     ]
    ],
    "end": "1945-08",
@@ -1441,7 +1488,9 @@
     "bk:ness-1:179",
     "ja:支那派遣軍",
     "ja:第6方面軍 (日本軍)",
-    "bk:hayashi-kogun:146"
+    "bk:hayashi-kogun:146",
+    "bk:liu-kangri-lunji:179",
+    "bk:liu-kangri-lunji:182"
    ],
    "uncertain": [
     "6th Area Army had its HQ at Hankou; no source gives the division's garrison.",
@@ -1475,12 +1524,16 @@
     "ja:第6軍 (日本軍)",
     "bk:hayashi-kogun:146",
     "bk:he-8years:234",
-    "bk:hata-jiten:352"
+    "bk:hata-jiten:352",
+    "bk:liu-kangri-lunji:181",
+    "bk:liu-kangri-lunji:182",
+    "bk:liu-kangri-lunji:183"
    ],
    "uncertain": [
     "Hangzhou is the 6th Army's final HQ; the army reached Central China from Manchuria in Jan 1945. The division's own garrison is not named.",
     "Hayashi says that from the beginning of February 1945 IGHQ began organising three combat divisions (131st to 133rd), twelve mixed brigades and seven independent guard units for China, completed in March [[bk:hayashi-kogun:146]], which agrees with the 1 February start date here.",
-    "Hayashi says the Sixth Army headquarters was moved from Manchuria to the Shanghai-Hangzhou area for the lower Yangtze defence [[bk:hayashi-kogun:146]], supporting the 6th Army id."
+    "Hayashi says the Sixth Army headquarters was moved from Manchuria to the Shanghai-Hangzhou area for the lower Yangtze defence [[bk:hayashi-kogun:146]], supporting the 6th Army id.",
+    "Liu Fenghan lists the 133rd Division among the units that surrendered at Shanghai [[bk:liu-kangri-lunji:181]], at Hangzhou [[bk:liu-kangri-lunji:182]] and at Anqing [[bk:liu-kangri-lunji:183]]; the Hangzhou station rests on the army's headquarters and on He Yingqin."
    ]
   },
   {
@@ -1497,6 +1550,13 @@
      121.47,
      31.23,
      "Raised from field replacement units; 13th Army"
+    ],
+    [
+     "1945-08",
+     "Songjiang, Shanghai",
+     121.223,
+     31.034,
+     "Stationed at Songjiang and moving into Shanghai at the end of the war, under the 13th Army"
     ]
    ],
    "end": "1945-08",
@@ -1507,7 +1567,8 @@
     "bk:ness-1:62",
     "bk:ness-1:179",
     "ja:支那派遣軍",
-    "ja:第13軍 (日本軍)"
+    "ja:第13軍 (日本軍)",
+    "bk:liu-kangri-lunji:179"
    ],
    "uncertain": [
     "Shanghai is the 13th Army HQ; the division's own garrison is not named."

@@ -10,7 +10,7 @@
    "army": "a29",
    "rows": [
     [
-     "1944-02",
+     "1944-02-10",
      "Port Blair, Andamans",
      92.7,
      11.7,
@@ -24,7 +24,8 @@
    "src": [
     "bk:ness-1:201",
     "ja:第29軍 (日本軍)",
-    "en:Kawaguchi Detachment"
+    "en:Kawaguchi Detachment",
+    "bk:senshi-015:167"
    ],
    "uncertain": [
     "Ness gives formation as 1944-01; the English page gives 10 Feb 1944 (reactivated in Tokyo, then sent to the Andamans). Port Blair as headquarters is assumed, not named in the sources. [[bk:ness-1:201]]"
@@ -39,7 +40,7 @@
    "army": "a29",
    "rows": [
     [
-     "1944-01",
+     "1944-02-10",
      "Camorta, Nicobars",
      93.5,
      8.0,
@@ -52,7 +53,8 @@
    "note": "Static garrison brigade of three independent infantry battalions in the southern Nicobar Islands.",
    "src": [
     "bk:ness-1:201",
-    "ja:第29軍 (日本軍)"
+    "ja:第29軍 (日本軍)",
+    "bk:senshi-015:167"
    ],
    "uncertain": [
     "Headquarters place (Camorta) is a guess from the 29th Army hospital list; sources say only 'southern Nicobars'. [[bk:ness-1:201]] [[ja:第29軍 (日本軍)]]"
@@ -67,12 +69,13 @@
    "army": "a29",
    "rows": [
     [
-     "1944-01",
+     "1944-02-10",
      "Car Nicobar",
      92.8,
      9.2,
-     "Raised in the northern Nicobars from troops already in place; 29th Army"
-    ]
+     "Formed 10 Feb 1944 from the garrison units on the Andaman and Nicobar islands; its headquarters was made from the 15th Infantry Group HQ, ordered out of Burma to Malaya on 14 Feb with Maj Gen Sato Tame appointed commander the same day, for the Andamans; 29th Army"
+    ],
+    true
    ],
    "end": "1945-08",
    "fate": "surrendered",
@@ -81,10 +84,13 @@
    "src": [
     "bk:ness-1:201",
     "ja:第29軍 (日本軍)",
-    "en:Independent Mixed Brigades"
+    "en:Independent Mixed Brigades",
+    "bk:senshi-015:303",
+    "bk:senshi-015:167"
    ],
    "uncertain": [
-    "Headquarters place (Car Nicobar) is assumed from the 15th Tank Regiment being there. The English list table wrongly puts the 37th in Malaya in 1945. [[bk:ness-1:201]] [[en:Independent Mixed Brigades]]"
+    "Headquarters place (Car Nicobar) is assumed from the 15th Tank Regiment being there. The English list table wrongly puts the 37th in Malaya in 1945. [[bk:ness-1:201]] [[en:Independent Mixed Brigades]]",
+    "Senshi 15 says the 37th IMB headquarters was meant for the Andaman Islands, where the 35th is placed at Port Blair; the Car Nicobar placing rests only on the 15th Tank Regiment being there. The brigade's actual station is unresolved. [[bk:senshi-015:303]]"
    ]
   },
   {
@@ -528,7 +534,7 @@
    "uncertain": [
     "Army id a35 assumed. [[ja:フィリピンの戦い (1944年-1945年)]]",
     "JA's Leyte page says part of the 364th Battalion was lost, its Philippines page says one battalion. The JA 14th Area Army page lists the brigade directly under the Area Army, not under 35th Army. [[ja:レイテ島の戦い]][[ja:フィリピンの戦い (1944年-1945年)]][[ja:第14方面軍 (日本軍)]]",
-    "Hayashi lists the 55th IMB on Jolo in October 1944 in the same 35th Army list [[bk:hayashi-kogun:122]], which supports the Jolo station and the 35th Army id. JA places it directly under the Area Army; the book list is under the 35th Army.",
+    "Hayashi lists the 55th IMB on Jolo in October 1944 in the same 35th Army list [[bk:hayashi-kogun:122]], which supports the Jolo station and the 35th Army id. JA places it directly under the Area Army; Hayashi list is under the 35th Army.",
     "Smith's organization chart of 9 January 1945 also lists the 55th under the 35th Army [[bk:smith-triumph:672]], so two book sources agree against JA's listing under the area army. On Jolo Smith counts about 2,400 men of the brigade with 1,000 army air troops and 350 naval troops [[bk:smith-triumph:597]]. The American 163rd Regimental Combat Team landed unopposed near Jolo town on 9 April 1945 and the Japanese withdrew to Mt Daho and Mt Tumatangus, six miles inland; organized resistance lasted into July [[bk:smith-triumph:598]]."
    ]
   },
@@ -816,6 +822,21 @@
      119.3,
      26.1,
      "Raised in China; 11th/23rd Army area, later under 6th Army"
+    ],
+    [
+     "1944-12",
+     "Shanghai area",
+     121.47,
+     31.23,
+     "Listed under the 13th Army (HQ Shanghai) in the December 1944 order of battle; its 413th Battalion had gone to Fuzhou in June",
+     true
+    ],
+    [
+     "1945-08",
+     "Hangzhou",
+     120.161,
+     30.294,
+     "Under the 6th Army (HQ Hangzhou); concentrated at Hangzhou with the 133rd Division and 91st IMB for the surrender, which Gu Zhutong accepted on 27 Sep 1945"
     ]
    ],
    "end": "1945-08",
@@ -825,7 +846,11 @@
    "src": [
     "bk:ness-1:209",
     "ja:第6軍 (日本軍)",
-    "en:Independent Mixed Brigades"
+    "en:Independent Mixed Brigades",
+    "bk:liu-kangri-lunji:759",
+    "bk:liu-kangri-lunji:764",
+    "bk:liu-kangri-lunji:182",
+    "bk:senshi-030:25"
    ],
    "uncertain": [
     "Fuzhou is the only station given (English table). Its later place in 6th Army (Zhejiang/Hangzhou area) is not documented, so only one row. Which army held it in 1944 is not stated. [[ja:第6軍 (日本軍)]]"
@@ -1059,10 +1084,25 @@
    "rows": [
     [
      "1944-12",
+     "Yenangyaung, Burma",
+     94.88,
+     20.46,
+     "Completed at Yenangyaung in December 1944 [[bk:senshi-025:529]]; formed from two 53rd Division battalions and two from the 61st Infantry"
+    ],
+    [
+     "1945-02-18",
+     "Chauk and Gwebin, Irrawaddy",
+     94.818,
+     20.899,
+     "Holds the Yenangyaung front under the 28th Army, with the 153rd Infantry attached; counter-attacks British columns on the west bank and reaches Gwebin on 18 Feb, then opens 'Kan No. 2' on 10 March"
+    ],
+    [
+     "~1945-05",
      "Moulmein, Burma",
      97.6,
      16.5,
-     "Ordered 17 Dec; formed from two 53rd Division battalions and two from the 61st Infantry"
+     "Worn down in fighting around Moulmein [[bk:ness-1:210]]",
+     true
     ]
    ],
    "end": "1945-08",
@@ -1080,11 +1120,17 @@
     "bk:ness-1:210",
     "ja:ビルマの戦い",
     "ja:緬甸方面軍",
-    "bk:hayashi-kogun:99"
+    "bk:hayashi-kogun:99",
+    "bk:senshi-025:480",
+    "bk:senshi-025:529",
+    "bk:senshi-025:317",
+    "bk:senshi-025:586",
+    "bk:senshi-025:600",
+    "bk:senshi-025:530"
    ],
    "uncertain": [
-    "The English table puts it at Thanbyuzayat. JA says it was formed Nov 1944; Ness says ordered 17 Dec 1944 and completed Jan 1945. [[bk:ness-1:210]]",
-    "Hayashi says the Burma Area Army was reinforced by the 49th and 53rd Divisions and the 72nd IMB at the end of December 1944, deployed near Namhkan, Mongmit and Mandalay [[bk:hayashi-kogun:99]]. This page puts its formation at Moulmein on 17 December and its later fighting around Moulmein; the book gives a northern deployment. The two are not reconciled."
+    "Senshi Sōsho is not consistent: one page has the brigade ordered on 4 November 1944 and completed at Yenangyaung on 17 November [[bk:senshi-025:480]], another has it completed there on 17 December [[bk:senshi-025:529]], and its table gives December 1944 [[bk:senshi-025:317]]. Ness has it ordered on 17 December and completed in January 1945 [[bk:ness-1:210]]. The map follows December.",
+    "Hayashi says the Burma Area Army was reinforced by the 49th and 53rd Divisions and the 72nd IMB at the end of December 1944, deployed near Namhkan, Mongmit and Mandalay [[bk:hayashi-kogun:99]]; Ness has its later fighting around Moulmein [[bk:ness-1:210]]. The two are not reconciled."
    ]
   },
   {

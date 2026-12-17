@@ -418,6 +418,21 @@
       "bk:senshi-050:634-635",
       "bk:senshi-050:636-637"
      ]
+    },
+    {
+     "from": "1937-09-20",
+     "to": "1937-09-21",
+     "place": "Wutai Mountains, south of Pingxingguan, Shanxi",
+     "ll": [
+      113.6,
+      39.0
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "After a march of some 300 miles from Shaanxi the division, about 9,000 men in three infantry regiments, reached the Wutai Mountains a few miles south of Pingxingguan on 20 September 1937 [[bk:dorn-sino:62]].",
+     "src": [
+      "bk:dorn-sino:62"
+     ]
     }
    ],
    "note": "One of the three original Eighth Route Army divisions (about 15,000 men in 1937 under Lin Biao). From 1939 it was in Shandong, where the 115th HQ and Shandong Column worked together.",
@@ -431,7 +446,11 @@
     "bk:zh-atlas:63",
     "bk:senshi-050:634-635",
     "bk:senshi-050:636-637",
-    "bk:senshi-050:238-239"
+    "bk:senshi-050:238-239",
+    "bk:dorn-sino:62"
+   ],
+   "uncertain": [
+    "Pingxingguan casualties: Dorn, following the Communist account, gives nearly 3,000 Japanese killed against about 400 Chinese and says the whole 5th Division was in retreat by 3 p.m. on 25 September 1937 [[bk:dorn-sino:63]]; the page keeps the lower figures. Dorn also notes the Nationalist official history credited the victory to troops under Yan Xishan [[bk:dorn-sino:64]]."
    ]
   },
   {
@@ -644,7 +663,7 @@
      ],
      "q": "approx",
      "r": 100,
-     "note": "Base area between rail lines; no battle specified in the sources. In spring 1940 ten of the North China Area Army's fourteen divisions were assigned to pacification [[bk:peattie-battle:320]]. A brigade commander, Abe Norihide, was killed in coordinated counter-sweeps between May 1939 and Apr 1940 [[bk:peattie-battle:313]] (place not stated in the book).",
+     "note": "Base area between rail lines; no battle specified in the sources. In spring 1940 ten of the North China Area Army's fourteen divisions were assigned to pacification [[bk:peattie-battle:320]]. A brigade commander, Abe Norihide, was killed in coordinated counter-sweeps between May 1939 and Apr 1940 [[bk:peattie-battle:313]] (place not stated in Peattie).",
      "src": [
       "zh:抗日根據地",
       "en:Jin-Cha-Ji Border Region",
@@ -1429,13 +1448,15 @@
      ]
     }
    ],
-   "note": "HQ of the Communist New Fourth Army, established Dec 1937 and reformed after the January 1941 incident.",
+   "note": "HQ of the Communist New Fourth Army, established Dec 1937 and reformed after the January 1941 incident. On 5 January 1941 near Maolin the 3rd War Area's 40th Division attacked the remaining seven regiments, about 7,500 men; from 6 January Gu Zhutong's 80,000 men pressed the column to the river until it ran out of ammunition on 14 January, and on 17 January Chongqing cancelled the army's designation [[bk:dorn-sino:341]] [[bk:dorn-sino:342]].",
    "src": [
     "en:New Fourth Army",
     "zh:新四軍",
     "bk:senshi-086:308-309",
     "bk:senshi-050:634-635",
-    "bk:senshi-050:636-637"
+    "bk:senshi-050:636-637",
+    "bk:dorn-sino:341",
+    "bk:dorn-sino:342"
    ]
   },
   {
@@ -1579,6 +1600,16 @@
    "src": [
     "en:New Fourth Army",
     "zh:新四軍"
+   ],
+   "parents": [
+    {
+     "id": "c-wa5",
+     "from": "1938",
+     "src": [
+      "bk:qi-nra-yange:463"
+     ],
+     "note": "Attached for operations; the army headquarters stayed its parent."
+    }
    ]
   },
   {

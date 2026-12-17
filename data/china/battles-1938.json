@@ -107,14 +107,35 @@
      "src": [
       "ja:徐州会戦"
      ]
+    },
+    {
+     "from": "1938-03-26",
+     "to": "1938-03-29",
+     "place": "Taierzhuang, Shandong",
+     "ll": [
+      117.7,
+      34.6
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "d10"
+     ],
+     "note": "Arrived at Taierzhuang on 26 March and counter-attacked the Japanese east flank on the 27th [[bk:dorn-sino:154]].",
+     "src": [
+      "bk:dorn-sino:154"
+     ]
     }
    ],
-   "note": "A Chinese division named in the Taierzhuang fighting and again in the rearguard list at Xuzhou. Hsu and Chang's chart for early July 1938 puts it, under Huang Qiaosong, in Feng Anbang's 42nd Corps of Sun Lianzhong's 2nd Army Group [[bk:hsu-chang:238]]. Guo and Huang's order of battle for the Niangziguan line in October 1937 draws it in the same army, with Feng Anbang commanding the division and Huang Qiaosong a brigade [[bk:guo-zhengmian:p0451]].",
+   "note": "A Chinese division named in the Taierzhuang fighting and again in the rearguard list at Xuzhou. Hsu and Chang's chart for early July 1938 puts it, under Huang Qiaosong, in Feng Anbang's 42nd Corps of Sun Lianzhong's 2nd Army Group [[bk:hsu-chang:238]]. Guo and Huang's order of battle for the Niangziguan line in October 1937 draws it in the same army, with Feng Anbang commanding the division and Huang Qiaosong a brigade [[bk:guo-zhengmian:p0451]]. Raised as the 27th Division under Gao Shuxun in November 1930 in the 26th Route Army; Sun Lianzhong took it in 1932 and Feng Anbang commanded from August 1933 [[bk:qi-nra-yange:163]] [[bk:qi-nra-yange:265]]. In 1936 it stood at Gong'an, Hubei [[bk:liu-kangri-lunji:32]].",
    "src": [
     "en:Battle of Taierzhuang",
     "ja:徐州会戦",
     "bk:hsu-chang:238",
-    "bk:guo-zhengmian:p0451"
+    "bk:guo-zhengmian:p0451",
+    "bk:qi-nra-yange:163",
+    "bk:qi-nra-yange:265",
+    "bk:liu-kangri-lunji:32"
    ],
    "parents": [
     {
@@ -251,12 +272,15 @@
      ]
     }
    ],
-   "note": "Northwestern Army division, the only division of Pang Bingxun's 40th Army.",
+   "note": "Northwestern Army division, the only division of Pang Bingxun's 40th Army. Made the 1st Division by Zhang Xueliang on 16 January 1931 and renamed the 39th on 17 June 1931 [[bk:qi-nra-yange:293]]. Pang Bingxun commanded it until 8 December 1937, then Ma Fawu [[bk:qi-nra-yange:439]]; from May 1942 Li Yuntong and from July 1944 Si Yuankai [[bk:qi-nra-yange:591]].",
    "src": [
     "en:Battle of Taierzhuang",
     "bk:senshi-086:140",
     "bk:senshi-086:141",
-    "bk:he-8years:14"
+    "bk:he-8years:14",
+    "bk:qi-nra-yange:293",
+    "bk:qi-nra-yange:439",
+    "bk:qi-nra-yange:591"
    ]
   },
   {
@@ -414,7 +438,11 @@
    "note": "",
    "src": [
     "ja:台児荘の戦い",
-    "en:Battle of Wuhan"
+    "en:Battle of Wuhan",
+    "bk:qi-nra-yange:443",
+    "bk:qi-nra-yange:549",
+    "bk:dorn-sino:329",
+    "bk:dorn-sino:313"
    ],
    "parents": [
     {
@@ -432,6 +460,9 @@
       "bk:qi-nra-yange:549"
      ]
     }
+   ],
+   "uncertain": [
+    "Divisions in October 1944: Kangzhan prints the 38th, 108th and Provisional 53rd [[bk:ness-kangzhan:766]]; the Chinese-language sources give the 38th, 180th and Provisional 53rd, which the page follows [[bk:qi-nra-yange:549]]."
    ]
   },
   {
@@ -481,16 +512,52 @@
       "ja:徐州会戦",
       "en:Battle of Xuzhou"
      ]
+    },
+    {
+     "from": "1937-12-01",
+     "to": "1938-03-31",
+     "place": "Wuhan, Hubei",
+     "ll": [
+      114.3,
+      30.58
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Reached Hubei in December 1937 to garrison Wuhan and build its defences before moving north to the Xuzhou front. [[bk:qi-nra-yange:475]]",
+     "src": [
+      "bk:qi-nra-yange:475"
+     ]
+    },
+    {
+     "from": "1938-10-06",
+     "to": "1938-10-15",
+     "place": "Yangxin and Daye, Hubei",
+     "ll": [
+      115.2,
+      29.9
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "Liu Fenghan names the 60th Army (its 184th Division) with the 13th, 75th and 54th Armies against the Japanese 9th Division along the Fushui River: its positions were attacked from 6 October and it fell back by 15 October. [[bk:liu-kangri-lunji:363]] [[bk:liu-kangri-lunji:364]]",
+     "src": [
+      "bk:liu-kangri-lunji:363",
+      "bk:liu-kangri-lunji:364"
+     ]
     }
    ],
-   "note": "Yunnan army; held Yuwang Mountain for close to a month.",
+   "note": "Long Yun's Yunnan army, first numbered the 38th Army and renumbered the 60th on 30 August 1937. Lu Han commanded concurrently; An Enpu from July 1939. Ten Yunnan regiments were first organized as the 182nd, 183rd and 184th Divisions; from 1939 it had two, the 182nd and 184th. It reached Hubei in December 1937 to garrison Wuhan and in spring 1938 fought in the Xuzhou campaign, at Chexiangshan in south Shandong and at Yuwang Mountain, which it held for close to a month; it then returned to Wuhan for the 1938 campaign. [[bk:qi-nra-yange:474]] [[bk:qi-nra-yange:475]] [[bk:qi-nra-yange:593]]",
    "src": [
     "en:Battle of Xuzhou",
     "en:Battle of Taierzhuang",
     "ja:徐州会戦",
     "bk:he-8years:34",
     "bk:hsu-chang:229",
-    "bk:he-8years:43"
+    "bk:he-8years:43",
+    "bk:qi-nra-yange:474",
+    "bk:qi-nra-yange:593",
+    "bk:qi-nra-yange:475",
+    "bk:liu-kangri-lunji:363",
+    "bk:liu-kangri-lunji:364"
    ],
    "parents": [
     {
@@ -573,12 +640,32 @@
       "ja:徐州会戦",
       "en:Battle of Xuzhou"
      ]
+    },
+    {
+     "from": "1939-09-22",
+     "to": "1939-09-28",
+     "place": "Maishi and Wangyajian, Hunan-Hubei border",
+     "ll": [
+      113.96,
+      29.17
+     ],
+     "q": "approx",
+     "r": 30,
+     "vs": [
+      "d33"
+     ],
+     "note": "The Japanese 33rd Division attacked it at Wangyajian and Maishi on 22 September, broke through by the 23rd and took Nanlouling and Taoshugang on 26 September [[bk:dorn-sino:276]].",
+     "src": [
+      "bk:dorn-sino:276"
+     ]
     }
    ],
-   "note": "Guizhou division.",
+   "note": "Guizhou division. Formerly the New 25th Division, under Wang Wenyan from October 1936; it served with the 13th Division in the old 25th Army until that army was cancelled in spring 1938, and Song Siyi commanded from July 1938 [[bk:qi-nra-yange:343]] [[bk:qi-nra-yange:470]].",
    "src": [
     "en:Battle of Xuzhou",
-    "ja:徐州会戦"
+    "ja:徐州会戦",
+    "bk:qi-nra-yange:343",
+    "bk:qi-nra-yange:470"
    ],
    "parents": [
     {
@@ -689,6 +776,16 @@
     {
      "id": "c-ag11",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-ag20",
+     "from": "1939-04",
+     "to": "1940-12",
+     "src": [
+      "bk:qi-nra-yange:604",
+      "bk:liu-kangri-lunji:778"
+     ],
+     "note": "Under Shang Zhen's 20th Army Group from April 1939 (Qi Houjie); Liu Fenghan's Sixth War Area appendix lists it in the 20th Army Group from July 1939 to December 1940."
     }
    ]
   },
@@ -734,10 +831,23 @@
      ]
     }
    ],
-   "note": "",
+   "note": "This is Tan Daoyuan's army (18th and 50th Divisions), appointed commander of the 10th Army Corps in September 1937 and fighting at Xuzhou in spring 1938; Tan was dismissed for illness in July 1938 and the army number was cancelled. It is not the 22nd Army of Gao Shuangcheng in northern Shaanxi, formed in 1938 from the 86th Division. [[bk:qi-nra-yange:463]] [[bk:qi-nra-yange:451]]",
    "src": [
     "en:Battle of Xuzhou",
-    "ja:徐州会戦"
+    "ja:徐州会戦",
+    "bk:qi-nra-yange:463",
+    "bk:qi-nra-yange:451"
+   ],
+   "parents": [
+    {
+     "id": "c-wa5",
+     "from": "1937-09",
+     "to": "1938-07",
+     "src": [
+      "bk:qi-nra-yange:463"
+     ],
+     "note": "Tan Daoyuan's 22nd Army (18th and 50th Divisions, also the 10th Army Corps) served under the Fifth War Area until it was abolished in July 1938."
+    }
    ]
   },
   {
@@ -783,10 +893,12 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Two armies carried this number. The first, Fan Songfu's (28th, 49th and 92nd Divisions), fought at Xuzhou in 1938 and its number was cancelled that year; the second was formed in Guangxi in February 1939 from units of the 8th Army Corps, with Xia Wei commanding, then He Xuan (acting from November 1939). [[bk:qi-nra-yange:539]]",
    "src": [
     "en:Battle of Xuzhou",
-    "ja:徐州会戦"
+    "ja:徐州会戦",
+    "bk:qi-nra-yange:539",
+    "bk:dorn-sino:161"
    ],
    "parents": [
     {
@@ -1037,14 +1149,47 @@
       "bk:he-8years:26",
       "bk:hsu-chang:237"
      ]
+    },
+    {
+     "from": "1938-04-15",
+     "to": "1938-05-15",
+     "place": "Xuzhou front, Jiangsu",
+     "ll": [
+      117.28,
+      34.2
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Among the reinforcements sent to the Fifth War Area at Xuzhou in April and May, which brought the Chinese strength there to more than 600,000 [[bk:lu-xinbian-2:195]].",
+     "src": [
+      "bk:lu-xinbian-2:195"
+     ]
+    },
+    {
+     "from": "1938-08-24",
+     "to": "1938-08-31",
+     "place": "West of Ruichang, Jiangxi",
+     "ll": [
+      115.66,
+      29.68
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "One of the six corps (thirteen divisions) that faced the Japanese 9th and 27th Divisions west of Ruichang from late August [[bk:dorn-sino:404]]; Ness also lists it in the 32nd Army Group of the Ninth War Zone in July [[bk:ness-kangzhan:704]].",
+     "src": [
+      "bk:dorn-sino:404",
+      "bk:ness-kangzhan:704"
+     ]
     }
    ],
-   "note": "",
+   "note": "Formed in February 1938 from the 21st and 95th Divisions under Li Xianzhou; Hou Jingru commanded from January 1943 [[bk:qi-nra-yange:454]] [[bk:qi-nra-yange:518]]. In 1945 its divisions were the 21st, 142nd and Provisional 56th [[bk:qi-nra-yange:518]].",
    "src": [
     "ja:徐州会戦",
     "en:Battle of Xuzhou",
     "bk:he-8years:26",
-    "bk:hsu-chang:237"
+    "bk:hsu-chang:237",
+    "bk:qi-nra-yange:454",
+    "bk:qi-nra-yange:518"
    ],
    "parents": [
     {
@@ -1127,6 +1272,25 @@
      "src": [
       "bk:qi-nra-yange:518"
      ]
+    },
+    {
+     "id": "c-wa9",
+     "from": "1938-07",
+     "to": "1938-10",
+     "src": [
+      "bk:ness-kangzhan:704",
+      "bk:dorn-sino:428"
+     ],
+     "note": "Qi puts it in the Third War Area from April 1938; Ness and Dorn list it in the Ninth War Area during the Wuhan campaign."
+    },
+    {
+     "id": "c-ag28",
+     "from": "1943-02",
+     "to": "1944-01",
+     "src": [
+      "bk:qi-nra-yange:517",
+      "bk:liu-kangri-lunji:799"
+     ]
     }
    ]
   },
@@ -1175,12 +1339,18 @@
      ]
     }
    ],
-   "note": "Han Deqin's army group in northern Jiangsu. Hsu and Chang's chart for early July 1938 shows Han Deqin as deputy commander with the 57th and 89th Corps, Han also commanding the 89th [[bk:hsu-chang:238]]. He Yingqin's early-1938 list for the Fifth War Area names Gu Zhutong as the army group's commander (concurrently) [[bk:he-8years:32]].",
+   "note": "Han Deqin's army group in northern Jiangsu. Hsu and Chang's chart for early July 1938 shows Han Deqin as deputy commander with the 57th and 89th Corps, Han also commanding the 89th [[bk:hsu-chang:238]]. He Yingqin's early-1938 list for the Fifth War Area names Gu Zhutong as the army group's commander (concurrently) [[bk:he-8years:32]]. Three groups carried this number. Han Deqin's was in northern Jiangsu from December 1937 with the 57th and 89th Armies [[bk:ness-kangzhan:702]]. Pang Bingxun's, in the Hebei-Chahar War Area, held by February 1940 the 40th Army and the New 5th Army [[bk:liu-kangri-lunji:478]]; Pang was captured and went over to the Wang Jingwei regime in 1943 [[bk:qi-nra-yange:678]]. Wang Yaowu's, in the Ninth War Area in 1944 [[bk:romanus-command:404]], held the 73rd, 74th and 100th Armies [[bk:ness-kangzhan:766]] and from January 1945 had its headquarters at Shawan in west Hunan [[bk:romanus-cbi:269]].",
    "src": [
     "ja:徐州会戦",
     "en:Battle of Xuzhou",
     "bk:hsu-chang:238",
-    "bk:he-8years:32"
+    "bk:he-8years:32",
+    "bk:ness-kangzhan:702",
+    "bk:liu-kangri-lunji:478",
+    "bk:qi-nra-yange:678",
+    "bk:romanus-command:404",
+    "bk:ness-kangzhan:766",
+    "bk:romanus-cbi:269"
    ],
    "parents": [
     {
@@ -1450,11 +1620,15 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed in September 1937 at Nanning (at first the 19th Army) under Liu Shiyi with the 131st, 135th and 138th Divisions; Wei Yunsong commanded until he was relieved in July 1941, when He Weizhen took over. The army number stood vacant from April 1945 after the Guilin-Liuzhou battle. [[bk:qi-nra-yange:472]] [[bk:qi-nra-yange:538]]",
    "src": [
     "ja:徐州会戦",
     "en:Battle of Xuzhou",
-    "en:Battle of Wuhan"
+    "en:Battle of Wuhan",
+    "bk:qi-nra-yange:472",
+    "bk:qi-nra-yange:538",
+    "bk:liu-kangri-lunji:776",
+    "bk:liu-kangri-lunji:802"
    ],
    "parents": [
     {
@@ -1468,6 +1642,15 @@
     {
      "id": "c-ag21",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-ag16",
+     "from": "1938-08",
+     "src": [
+      "bk:liu-kangri-lunji:776",
+      "bk:liu-kangri-lunji:802"
+     ],
+     "note": "Listed with the 46th Army under the 16th Army Group (Cai Tingkai, then Xia Wei) in each of Liu Fenghan's Appendix 2 orders of battle from August 1938 and again for October 1944 to September 1945; Qi Houjie says the army's number stood vacant from April 1945."
     }
    ]
   },
@@ -1678,9 +1861,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Li Xianzhou, Hou Jingru from May 1938, Nie Songxi (acting May 1942, confirmed April 1943), Huang Huiya from August 1943 and Guo Huicang from December 1944 [[bk:qi-nra-yange:454]] [[bk:qi-nra-yange:518]].",
    "src": [
-    "ja:徐州会戦"
+    "ja:徐州会戦",
+    "bk:qi-nra-yange:454",
+    "bk:qi-nra-yange:518"
    ],
    "parents": [
     {
@@ -1833,14 +2018,16 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed in February 1933 from the Independent 39th Brigade under Huang Guanghua; Li Zhaoying commanded from April 1938 [[bk:qi-nra-yange:292]] [[bk:qi-nra-yange:444]].",
    "src": [
     "en:Battle of Xuzhou",
     "ja:徐州会戦",
     "en:Battle of Wanjialing",
     "bk:hsu-chang:237",
     "bk:senshi-086:140",
-    "bk:senshi-086:141"
+    "bk:senshi-086:141",
+    "bk:qi-nra-yange:292",
+    "bk:qi-nra-yange:444"
    ],
    "parents": [
     {
@@ -1970,9 +2157,10 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Early in the Wuhan campaign it commanded the 20th, 9th and 29th Army Groups and the 37th Army Corps on the west shore of Poyang Lake from Nanchang to De'an; late in the campaign it held the 29th and 34th Army Corps and the Yangtze River Defence Headquarters, about nine armies in all [[bk:qi-nra-yange:469]].",
    "src": [
-    "ja:徐州会戦"
+    "ja:徐州会戦",
+    "bk:qi-nra-yange:469"
    ]
   },
   {
@@ -2005,7 +2193,11 @@
    ],
    "note": "",
    "src": [
-    "ja:徐州会戦"
+    "ja:徐州会戦",
+    "bk:qi-nra-yange:550",
+    "bk:qi-nra-yange:569",
+    "bk:liu-kangri-lunji:258",
+    "bk:dorn-sino:177"
    ],
    "parents": [
     {
@@ -2148,24 +2340,44 @@
       "d5"
      ],
      "ev": "canton",
-     "note": "Listed under Yu Hanmou's 12th Army Group; the main force was in and just east of Guangzhou, with three defensive lines near Daya Bay. Hsu and Chang instead list the 64th Corps with Li Hanhun's 29th Army in Xue Yue's 1st Army Corps at Wuhan in July [[bk:hsu-chang:237]] [[bk:hsu-chang:242]], so the Guangzhou placement is doubtful. He Yingqin lists the 64th Army (Li Hanhun) with Yu Hanmou's 12th Army Group in early 1938 [[bk:he-8years:30]] and, in December 1938, with Deng Longguang as commander in Xia Wei's 16th Army Group of the 4th War Area [[bk:he-8years:65]]; neither list dates a move into Guangzhou in October.",
+     "note": "Listed under Yu Hanmou's 12th Army Group; the main force was in and just east of Guangzhou, with three defensive lines near Daya Bay. Hsu and Chang instead list the 64th Corps with Li Hanhun's 29th Army in Xue Yue's 1st Army Corps at Wuhan in July [[bk:hsu-chang:237]] [[bk:hsu-chang:242]], so the Guangzhou placement is doubtful. He Yingqin lists the 64th Army (Li Hanhun) with Yu Hanmou's 12th Army Group in early 1938 [[bk:he-8years:30]] and, in December 1938, with Deng Longguang as commander in Xia Wei's 16th Army Group of the 4th War Area [[bk:he-8years:65]]; neither list dates a move into Guangzhou in October. Qi Houjie, Liu Fenghan and Dorn also place the army in the Wuhan campaign until October 1938 [[bk:qi-nra-yange:469]] [[bk:liu-kangri-lunji:771]] [[bk:dorn-sino:426]]; Qi gives no date for a move to Guangdong.",
      "src": [
       "en:Canton Operation",
       "bk:hsu-chang:237",
       "bk:hsu-chang:242",
       "bk:he-8years:30",
-      "bk:he-8years:65"
+      "bk:he-8years:65",
+      "bk:qi-nra-yange:469",
+      "bk:liu-kangri-lunji:771",
+      "bk:dorn-sino:426"
+     ]
+    },
+    {
+     "from": "1938-08-24",
+     "to": "1938-08-31",
+     "place": "Ruichang and the roads west, Jiangxi",
+     "ll": [
+      115.66,
+      29.68
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "After Ruichang fell on 24 August the 64th Army was one of the corps of Zhang Fakui's 2nd Army Corps attached to Xue Yue's 1st Army Corps against the Japanese 106th, 9th and 27th Divisions [[bk:dorn-sino:204]]. At this date the 64th Army belonged to the 29th Army Corps of the Wuhan campaign [[bk:qi-nra-yange:469]], so it was in Jiangxi and not at Guangzhou.",
+     "src": [
+      "bk:dorn-sino:204",
+      "bk:qi-nra-yange:469"
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Li Hanhun from its formation, Chen Gongxia from March 1940, Zhang Chi from June 1944 [[bk:qi-nra-yange:539]].",
    "src": [
     "ja:徐州会戦",
     "en:Canton Operation",
     "bk:hsu-chang:237",
     "bk:hsu-chang:242",
     "bk:he-8years:30",
-    "bk:he-8years:65"
+    "bk:he-8years:65",
+    "bk:qi-nra-yange:539"
    ],
    "parents": [
     {
@@ -2226,14 +2438,39 @@
       "bk:hsu-chang:234",
       "bk:he-8years:45"
      ]
+    },
+    {
+     "from": "1938-09-19",
+     "to": "1938-10-29",
+     "place": "Shangcheng-Macheng road, Dabie Mountains",
+     "ll": [
+      115.21,
+      31.49
+     ],
+     "q": "approx",
+     "r": 45,
+     "vs": [
+      "d13",
+      "d16"
+     ],
+     "note": "In the 40-day fighting from 19 September to 29 October the 71st Army (Song Xilian) with the 30th and 10th Armies fought the Japanese 13th and 16th Divisions on the Shangcheng-Macheng road until Macheng fell on 25-26 October [[bk:liu-kangri-lunji:367]]; the 16th Division pursued the 2nd Army Group and the 71st Corps through Jinfu toward Huayuan [[bk:dorn-sino:219]].",
+     "src": [
+      "bk:liu-kangri-lunji:367",
+      "bk:dorn-sino:219"
+     ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Wang Jingjiu from its formation on 12 September 1937, Song Xilian from 1 May 1938, Chen Ruihe from July 1940, Zhong Bin from January 1942 [[bk:qi-nra-yange:442]] [[bk:qi-nra-yange:595]]. Romanus names Zhong Bin as commander in March 1943 [[bk:romanus-mission:297]].",
    "src": [
     "ja:徐州会戦",
     "bk:hsu-chang:231",
     "bk:hsu-chang:234",
-    "bk:he-8years:45"
+    "bk:he-8years:45",
+    "bk:qi-nra-yange:442",
+    "bk:qi-nra-yange:595",
+    "bk:romanus-mission:297",
+    "bk:liu-kangri-lunji:624",
+    "bk:liu-kangri-lunji:376"
    ],
    "parents": [
     {
@@ -2255,7 +2492,28 @@
     {
      "id": "c-ag11",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-wa5",
+     "from": "1938-07",
+     "to": "1938-10-25",
+     "src": [
+      "bk:ness-kangzhan:705",
+      "bk:dorn-sino:429"
+     ]
+    },
+    {
+     "id": "c-fa3",
+     "from": "1945-03",
+     "src": [
+      "bk:qi-nra-yange:595",
+      "bk:liu-kangri-lunji:809",
+      "bk:romanus-cbi:353"
+     ]
     }
+   ],
+   "uncertain": [
+    "Liu Fenghan has the 71st Army, with the 2nd and 3rd Army Groups, form the Western Henan Corps after the fall of Wuhan on 26 October 1938 and move later to the First War Area [[bk:liu-kangri-lunji:624]] [[bk:liu-kangri-lunji:376]], while Qi Houjie has it directly under the Military Council before July 1939, in the Ninth and then the Tenth War Area from July 1939, and in the First War Area before October 1940 [[bk:qi-nra-yange:595]], so the dates of its First War Area service are not settled."
    ]
   },
   {
@@ -2391,14 +2649,32 @@
       "ja:武漢作戦",
       "bk:hsu-chang:237"
      ]
+    },
+    {
+     "from": "1939-09-14",
+     "to": "1939-10-06",
+     "place": "Pingjiang to Changsha, northern Hunan",
+     "ll": [
+      113.58,
+      28.7
+     ],
+     "q": "approx",
+     "r": 45,
+     "note": "In the first Battle of Changsha it had the 53rd Army (116th and 130th Divisions), the 54th Army (14th, 23rd and 50th Divisions) and the 87th Army (43rd and 198th Divisions) [[bk:ness-kangzhan:706]] [[bk:dorn-sino:406]].",
+     "src": [
+      "bk:ness-kangzhan:706",
+      "bk:dorn-sino:406"
+     ]
     }
    ],
-   "note": "",
+   "note": "Formed in September 1937 from the 32nd Army and other units under Shang Zhen (Wan Fulin deputy from October); Huo Kuizhang was acting commander from July 1940 and was confirmed in June 1941 [[bk:qi-nra-yange:444]] [[bk:qi-nra-yange:556]].",
    "src": [
     "ja:徐州会戦",
     "en:Battle of Wanjialing",
     "ja:武漢作戦",
-    "bk:hsu-chang:237"
+    "bk:hsu-chang:237",
+    "bk:qi-nra-yange:444",
+    "bk:qi-nra-yange:556"
    ],
    "parents": [
     {
@@ -2468,9 +2744,10 @@
      ]
     }
    ],
-   "note": "Luo Zhuoying's garrison command for the Wuhan tri-cities.",
+   "note": "Luo Zhuoying's garrison command for the Wuhan tri-cities. On 25 October 1938 the garrison (seven divisions plus the 26th Corps) left Wuhan; most of the 26th Corps was caught in the lakes round Hankou by the Japanese 6th and 16th Divisions [[bk:dorn-sino:220]].",
    "src": [
-    "ja:武漢作戦"
+    "ja:武漢作戦",
+    "bk:dorn-sino:220"
    ],
    "parents": [
     {
@@ -2606,10 +2883,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Xiao Zhichu until January 1942, then Ding Zhipan, who was dismissed but kept in post after the Guilin-Liuzhou battle in May 1945. Divisions 32nd, 41st and 44th; the 169th Division was under it briefly in 1945. [[bk:qi-nra-yange:576]]",
    "src": [
     "en:Battle of Wuhan",
-    "bk:senshi-055:223"
+    "bk:senshi-055:223",
+    "bk:qi-nra-yange:576"
    ],
    "parents": [
     {
@@ -2680,6 +2958,15 @@
      "src": [
       "bk:qi-nra-yange:576"
      ]
+    },
+    {
+     "id": "c-ag10",
+     "from": "1941-05",
+     "to": "1943-01",
+     "src": [
+      "bk:liu-kangri-lunji:785"
+     ],
+     "note": "Listed with the 86th and 49th Armies under the 10th Army Group (Liu Jianxu, then Wang Jingjiu) in the Third War Area."
     }
    ]
   },
@@ -2710,7 +2997,10 @@
    ],
    "note": "",
    "src": [
-    "en:Battle of Wuhan"
+    "en:Battle of Wuhan",
+    "bk:qi-nra-yange:443",
+    "bk:qi-nra-yange:545",
+    "bk:ness-kangzhan:762"
    ],
    "parents": [
     {
@@ -2801,9 +3091,12 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Two armies carried this number. The first was formed in April 1938 from the 103rd and 121st Divisions under He Zhizhong and fought in the Wuhan campaign [[bk:qi-nra-yange:474]]. The second was formed in June 1939 at Jinhua, Zhejiang, from the 16th and 67th Divisions and the Reserve 10th Division under Yu Jishi; its commanders were Feng Shengfa (December 1939), Mo Yushuo (March 1940), Fang Riying (1942) and Zhu Dingqing (July 1943), and the number was abolished in June 1945 [[bk:qi-nra-yange:550]] [[bk:qi-nra-yange:551]].",
    "src": [
-    "en:Battle of Wuhan"
+    "en:Battle of Wuhan",
+    "bk:qi-nra-yange:474",
+    "bk:qi-nra-yange:550",
+    "bk:qi-nra-yange:551"
    ],
    "parents": [
     {
@@ -2889,13 +3182,32 @@
       "bk:hsu-chang:238",
       "bk:he-8years:37"
      ]
+    },
+    {
+     "from": "1938-10-28",
+     "to": "1938-11-06",
+     "place": "Xiangyang, Hubei",
+     "ll": [
+      112.121,
+      32.004
+     ],
+     "q": "approx",
+     "r": 80,
+     "note": "After Wuhan fell the Fifth War Area was reorganized and the 2nd Army Group (30th and 42nd Armies) moved to the Hubei-Henan front; the 42nd Army's commander Feng Anbang was killed at Xiangyang on 4 November 1938. [[bk:liu-kangri-lunji:376]] [[bk:liu-kangri-lunji:626]]",
+     "src": [
+      "bk:liu-kangri-lunji:376",
+      "bk:liu-kangri-lunji:626"
+     ]
     }
    ],
-   "note": "",
+   "note": "Feng Anbang commanded from 25 August 1937 (after Sun Lianzhong) until he was killed on 4 November 1938; the army held the 27th Division and, at first, the 31st, which passed to the 30th Army. [[bk:qi-nra-yange:475]]",
    "src": [
     "ja:武漢作戦",
     "bk:hsu-chang:238",
-    "bk:he-8years:37"
+    "bk:he-8years:37",
+    "bk:liu-kangri-lunji:376",
+    "bk:liu-kangri-lunji:626",
+    "bk:qi-nra-yange:475"
    ],
    "parents": [
     {
@@ -2975,7 +3287,7 @@
      "q": "approx",
      "r": 150,
      "ev": "wuhan",
-     "note": "Only listed in ja Wuhan under Sun Lianzhong's 3rd Corps (commander Tian Zhennan); no place or date is given.",
+     "note": "Only listed in ja Wuhan under Sun Lianzhong's 3rd Corps (commander Tian Zhennan); no place or date is given. In the 40-day fighting on the Shangcheng-Macheng road (19 September to 29 October 1938) the army, with the 71st and 10th Armies, fought the Japanese 13th and 16th Divisions; the Japanese took Macheng on 25-26 October and Huang'an on 27 October, and the four Chinese armies lost over 19,000 killed, wounded and missing [[bk:liu-kangri-lunji:367]].",
      "src": [
       "ja:武漢作戦"
      ]
@@ -2983,7 +3295,12 @@
    ],
    "note": "",
    "src": [
-    "ja:武漢作戦"
+    "ja:武漢作戦",
+    "bk:qi-nra-yange:475",
+    "bk:qi-nra-yange:545",
+    "bk:ness-kangzhan:764",
+    "bk:liu-kangri-lunji:367",
+    "bk:dorn-sino:314"
    ],
    "parents": [
     {
@@ -3025,6 +3342,13 @@
     {
      "id": "c-rdfuy",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-rdfuy",
+     "from": "1943-07",
+     "src": [
+      "bk:qi-nra-yange:545"
+     ]
     }
    ]
   },
@@ -3056,12 +3380,15 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed on 26 June 1938 in southern Anhui under the Third War Area; Shangguan Yunxiang was commander, and Li Mo'an later [[bk:qi-nra-yange:453]] [[bk:liu-kangri-lunji:785]]. In the 1941 Southern Anhui Incident it attacked the New Fourth Army [[bk:qi-nra-yange:532]].",
    "src": [
     "en:Battle of Wuhan",
     "ja:武漢作戦",
     "bk:hsu-chang:237",
-    "bk:he-8years:63"
+    "bk:he-8years:63",
+    "bk:qi-nra-yange:453",
+    "bk:liu-kangri-lunji:785",
+    "bk:qi-nra-yange:532"
    ],
    "parents": [
     {
@@ -3179,9 +3506,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Gan Lichu's army (49th, 93rd and Provisional 55th Divisions, later the New 39th and Reserve 2nd) went into Burma in January-March 1942 as part of the Chinese Expeditionary Army and broke up in the Shan States in April-May; Stilwell asked for Gan's removal after the campaign. [[bk:qi-nra-yange:600]] [[bk:romanus-mission:151]]",
    "src": [
-    "en:Battle of Wuhan"
+    "en:Battle of Wuhan",
+    "bk:qi-nra-yange:600",
+    "bk:romanus-mission:151"
    ],
    "parents": [
     {
@@ -3228,11 +3557,12 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Huo Kuizhang; Chen Lie from July 1939 (died of illness in autumn 1940); Huang Wei; Zhang Yaoming from April 1943; Fang Tian from August 1943; Que Hanqian from July 1944. [[bk:qi-nra-yange:557]]",
    "src": [
     "en:Battle of Wuhan",
     "bk:hsu-chang:237",
-    "bk:he-8years:34"
+    "bk:he-8years:34",
+    "bk:qi-nra-yange:557"
    ],
    "parents": [
     {
@@ -3421,11 +3751,15 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Three armies carried this number. The first was formed in August 1937 from the Tax Police General Corps and the 166th Division under Huang Jie and was abolished on 2 July 1938 [[bk:qi-nra-yange:471]]. The second was re-formed in July 1938 under Li Yutang (3rd Division and the 2nd and 11th Reserve Divisions) and ended in May 1940 when Li went to the 10th Army [[bk:qi-nra-yange:472]] [[bk:qi-nra-yange:580]]. The third began in March 1940 as the New 11th Army under Zheng Dongguo and took the number 8th Army in September 1941 [[bk:qi-nra-yange:599]]; Li Mi took it over in January 1945.",
    "src": [
     "en:Battle of Wuhan",
     "bk:hsu-chang:237",
-    "bk:hsu-chang:201"
+    "bk:hsu-chang:201",
+    "bk:qi-nra-yange:471",
+    "bk:qi-nra-yange:472",
+    "bk:qi-nra-yange:580",
+    "bk:qi-nra-yange:599"
    ],
    "parents": [
     {
@@ -3446,6 +3780,14 @@
     {
      "id": "c-ehn",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-ag20",
+     "from": "1942",
+     "src": [
+      "bk:qi-nra-yange:599"
+     ],
+     "note": "Qi puts the army under the 20th Army Group from autumn 1942; Liu Fenghan's tables for May 1941 to January 1943 list it in the Upper Yangtze River Defense Army."
     }
    ]
   },
@@ -3674,7 +4016,10 @@
    ],
    "note": "",
    "src": [
-    "en:Battle of Wuhan"
+    "en:Battle of Wuhan",
+    "bk:qi-nra-yange:463",
+    "bk:qi-nra-yange:547",
+    "bk:ness-kangzhan:762"
    ],
    "parents": [
     {
@@ -3682,6 +4027,14 @@
      "from": "1939",
      "src": [
       "bk:qi-nra-yange:546"
+     ]
+    },
+    {
+     "id": "c-ag22",
+     "from": "1937-11",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:463"
      ]
     }
    ]
@@ -3715,10 +4068,12 @@
      ]
     }
    ],
-   "note": "Sichuan army group in the Third War Area.",
+   "note": "Sichuan army group in the Third War Area. Formed in early December 1937 under the Seventh War Area from the 21st Army (Tang Shizun) and 23rd Army (Pan Wenhua), with Liu Xiang as commander; Tang Shizun commanded from January 1938 [[bk:qi-nra-yange:455]]. Its armies were the 21st, 23rd and 50th at the end of 1938, the 21st, 28th and 80th in August 1941 and the 28th, 50th and 21st in April 1944 [[bk:qi-nra-yange:455]] [[bk:qi-nra-yange:532]].",
    "src": [
     "en:Battle of Wuhan",
-    "bk:he-8years:55"
+    "bk:he-8years:55",
+    "bk:qi-nra-yange:455",
+    "bk:qi-nra-yange:532"
    ],
    "parents": [
     {
@@ -3779,11 +4134,13 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed in November 1937 at Guangzhou (first in the 83rd Army, soon in the 64th); Peng Linsheng commanded, Kong Kequan from September 1938 and Zhang Guangqiong from March 1940 [[bk:qi-nra-yange:469]] [[bk:qi-nra-yange:562]].",
    "src": [
     "en:Battle of Wanjialing",
     "bk:hsu-chang:237",
-    "bk:guo-zhengmian:p1376"
+    "bk:guo-zhengmian:p1376",
+    "bk:qi-nra-yange:469",
+    "bk:qi-nra-yange:562"
    ],
    "parents": [
     {
@@ -3844,12 +4201,14 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed in February 1933 as the whole of the 63rd Army under Feng Zhanhai from the Jilin volunteers; when that army was abolished on 8 April 1936 the division passed to the 53rd Army [[bk:qi-nra-yange:295]] [[bk:qi-nra-yange:366]].",
    "src": [
     "en:Battle of Wanjialing",
     "bk:hsu-chang:237",
     "bk:senshi-086:140",
-    "bk:senshi-086:141"
+    "bk:senshi-086:141",
+    "bk:qi-nra-yange:295",
+    "bk:qi-nra-yange:366"
    ],
    "parents": [
     {
@@ -3971,14 +4330,36 @@
       "bk:senshi-086:140",
       "bk:senshi-086:141"
      ]
+    },
+    {
+     "from": "1939-03-17",
+     "to": "1939-03-27",
+     "place": "Nanchang, Jiangxi",
+     "ll": [
+      115.85,
+      28.68
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d101",
+      "d106"
+     ],
+     "note": "Held at Wuchengzhen and Tujiabu with the 14th and 5th Reserve Divisions until at least 23 March; its main body reached Nanchang on 26 March and broke out to Jinxian when the city fell on the night of the 27th [[bk:dorn-sino:252]] [[bk:dorn-sino:255]].",
+     "src": [
+      "bk:dorn-sino:252",
+      "bk:dorn-sino:255"
+     ]
     }
    ],
-   "note": "",
+   "note": "Formed in February 1933 from the Independent 42nd Brigade under Li Jicun; Liu Chunling replaced Fu Liping as commander in April 1942 [[bk:qi-nra-yange:292]] [[bk:qi-nra-yange:518]].",
    "src": [
     "en:Battle of Wanjialing",
     "bk:hsu-chang:237",
     "bk:senshi-086:140",
-    "bk:senshi-086:141"
+    "bk:senshi-086:141",
+    "bk:qi-nra-yange:292",
+    "bk:qi-nra-yange:518"
    ],
    "parents": [
     {
@@ -4080,12 +4461,33 @@
       "en:Battle of Wanjialing",
       "bk:hsu-chang:237"
      ]
+    },
+    {
+     "from": "1939-09-24",
+     "to": "1939-09-26",
+     "place": "Guiyi, Miluo River, Hunan",
+     "ll": [
+      113.06,
+      28.81
+     ],
+     "q": "approx",
+     "r": 20,
+     "vs": [
+      "d3",
+      "d6"
+     ],
+     "note": "In the first Battle of Changsha its line at the mouth of the Miluo relieved the 95th Division on 24 September and was broken by the Japanese 3rd Division on the 25th; the 6th Division crossed near Guiyi on the 26th [[bk:dorn-sino:281]].",
+     "src": [
+      "bk:dorn-sino:281"
+     ]
     }
    ],
-   "note": "",
+   "note": "Li Jue commanded it in 1935-38; Tang Boyin from June 1939; it passed from the 70th Army to the 100th in 1942, and Yang Yin took command in January 1945 [[bk:qi-nra-yange:348]] [[bk:qi-nra-yange:597]].",
    "src": [
     "en:Battle of Wanjialing",
-    "bk:hsu-chang:237"
+    "bk:hsu-chang:237",
+    "bk:qi-nra-yange:348",
+    "bk:qi-nra-yange:597"
    ],
    "parents": [
     {
@@ -4186,10 +4588,12 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Cai Tingkai's 60th Division of the 19th Route Army, raised in August 1929, was recast on 28 January 1934 as a three-regiment central division; Chen Pei commanded it in 1935-36 [[bk:qi-nra-yange:311]] [[bk:qi-nra-yange:351]].",
    "src": [
     "en:Battle of Wanjialing",
-    "bk:hsu-chang:237"
+    "bk:hsu-chang:237",
+    "bk:qi-nra-yange:311",
+    "bk:qi-nra-yange:351"
    ],
    "parents": [
     {
@@ -4293,10 +4697,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Li Zhenqiu at first, Miu Peinan from April 1939, Huang Guoliang from February 1940 [[bk:qi-nra-yange:561]].",
    "src": [
     "en:Canton Operation",
-    "bk:hsu-chang:246"
+    "bk:hsu-chang:246",
+    "bk:qi-nra-yange:561"
    ],
    "parents": [
     {
@@ -4365,10 +4770,13 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Zhang Da commanded the army until September 1939 and Huang Tao afterwards; divisions 151st, 152nd and 157th, in the 12th Army Group. In April 1944 it was sent to the Ninth War Area and was near Leiyang when the Japanese attacked. [[bk:qi-nra-yange:561]] [[bk:senshi-030:73]]",
    "src": [
     "en:Canton Operation",
-    "bk:hsu-chang:246"
+    "bk:hsu-chang:246",
+    "bk:qi-nra-yange:561",
+    "bk:senshi-030:73",
+    "bk:liu-kangri-lunji:802"
    ],
    "parents": [
     {
@@ -4386,6 +4794,15 @@
      "src": [
       "bk:qi-nra-yange:561"
      ]
+    },
+    {
+     "id": "c-ag27",
+     "from": "1944-10",
+     "to": "1945-01",
+     "src": [
+      "bk:liu-kangri-lunji:802"
+     ],
+     "note": "Listed with the 10th and 79th Armies under Yang Sen's 27th Army Group in the Fourth War Area (deputy Li Yutang)."
     }
    ]
   },
@@ -4455,9 +4872,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanded by Chen Ce; the works stood round an old stone fort with guns up to six inches on the east shore of the Pearl estuary, about 30 miles below Canton [[bk:dorn-sino:431]] [[bk:dorn-sino:226]].",
    "src": [
-    "en:Canton Operation"
+    "en:Canton Operation",
+    "bk:dorn-sino:431",
+    "bk:dorn-sino:226"
    ]
   },
   {
@@ -4489,10 +4908,12 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed on 7 August 1936 as one of the ten Guangdong reorganised divisions under Mo Xide [[bk:qi-nra-yange:353]]; in the Canton defence of October 1938 it belonged to the 62nd Corps [[bk:dorn-sino:431]].",
    "src": [
     "en:Canton Operation",
-    "bk:hsu-chang:246"
+    "bk:hsu-chang:246",
+    "bk:qi-nra-yange:353",
+    "bk:dorn-sino:431"
    ],
    "parents": [
     {
@@ -4534,10 +4955,12 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed on 7 August 1936 as one of the ten Guangdong reorganised divisions under Zhang Ruigui [[bk:qi-nra-yange:353]]; in the Canton defence of October 1938 it belonged to the 63rd Corps [[bk:dorn-sino:431]].",
    "src": [
     "en:Canton Operation",
-    "bk:hsu-chang:246"
+    "bk:hsu-chang:246",
+    "bk:qi-nra-yange:353",
+    "bk:dorn-sino:431"
    ],
    "parents": [
     {
@@ -4583,10 +5006,13 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed on 7 August 1936 as one of the ten Guangdong reorganised divisions; Zeng Youren commanded until May 1939, then Lin Yunhua, Chen Jinjun from August 1942 and Liu Dongcai from April 1944 [[bk:qi-nra-yange:353]] [[bk:qi-nra-yange:562]]. On 17 December 1939 it checked the left column of the Japanese 104th Division about 30 miles north-west of Canton [[bk:dorn-sino:310]].",
    "src": [
     "en:Canton Operation",
-    "bk:hsu-chang:246"
+    "bk:hsu-chang:246",
+    "bk:qi-nra-yange:353",
+    "bk:qi-nra-yange:562",
+    "bk:dorn-sino:310"
    ],
    "parents": [
     {
@@ -4794,11 +5220,14 @@
     }
    ],
    "parent": "c-a74",
-   "note": "Division that defended Changde.",
+   "note": "Division that defended Changde. Commanders: Li Songshan from August 1931, Ruan Zhaochang from January 1934, Shi Zhongcheng, Yu Chengwan from September 1940 and Li Yan from October 1943 [[bk:qi-nra-yange:258]] [[bk:qi-nra-yange:597]]. In 1935-36 it was at Jiaxing [[bk:liu-kangri-lunji:31]].",
    "src": [
     "bk:hsu-chang:244",
     "bk:hsu-chang:237",
-    "bk:he-8years:34"
+    "bk:he-8years:34",
+    "bk:qi-nra-yange:258",
+    "bk:qi-nra-yange:597",
+    "bk:liu-kangri-lunji:31"
    ],
    "parents": [
     {

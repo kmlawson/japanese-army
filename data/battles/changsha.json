@@ -80,6 +80,13 @@
     "ja:大陸打通作戦",
     "en:Operation Ichi-Go"
    ]
+  },
+  {
+   "label": "Japanese losses, 27 May to 20 June 1944",
+   "value": "1,503 killed and 3,662 wounded, by the 11th Army's own report. It claimed 35,400 Chinese bodies counted and 11,300 prisoners",
+   "src": [
+    "bk:senshi-016:212"
+   ]
   }
  ],
  "maps": [
@@ -811,9 +818,10 @@
     "d13",
     "d39"
    ],
-   "text": "While the army was away, about 15 divisions of Chen Cheng's Sixth War Zone attacked Yichang from 28 September. Chiang ordered it retaken within three days. The 13th Division under Uchiyama Eitaro had given a third of its strength, 7,711 men, to the Hayabuchi Detachment, and he did not tell army headquarters about the attack. On 2 October he found old trenches on the Dongshan Temple plateau and manned them with 388 clerks, medical staff, drivers and hospital patients, with three mountain guns on the flanks. Five Chinese divisions attacked there every night from 6 October. The staff burned the regimental colors on the 10th and wrote a farewell telegram. The 39th Division arrived on the 11th, but the Chinese had already pulled back.",
+   "text": "While the army was away, Chen Cheng's Sixth War Zone attacked Yichang from 28 September. The Japanese official history counts 13 Chinese divisions, three of which got round to the east of the city [[bk:senshi-030:146]]. Chiang ordered it retaken within three days. The 13th Division under Uchiyama Eitaro had given a third of its strength, 7,711 men, to the Hayabuchi Detachment, and he did not tell army headquarters about the attack. On 2 October he found old trenches on the Dongshan Temple plateau and manned them with 388 clerks, medical staff, drivers and hospital patients, with three mountain guns on the flanks. Five Chinese divisions attacked there every night from 6 October. The staff burned the regimental colors on the 10th and wrote a farewell telegram. The 39th Division arrived on the 11th, but the Chinese had begun to pull back on 10 October. Its commander Sumita Raishiro had flown in a platoon, then led two battalions of the 233rd Infantry and the returning Hayabuchi Detachment to the city [[bk:senshi-030:146]].",
    "src": [
-    "ja:第一次長沙作戦"
+    "ja:第一次長沙作戦",
+    "bk:senshi-030:146"
    ]
   },
   {
@@ -889,15 +897,17 @@
    "units": [
     "d34",
     "d58",
-    "d116",
     "d3",
     "d13",
     "d40"
    ],
-   "text": "Changsha was taken once more in June 1944, but this was another kind of battle. The 11th Army, now under Yokoyama Isamu and larger than before, began Operation Ichi-Go on 27 May. It used three divisions on the city and kept the rest to chase the Chinese field army, which again would not stand. The 34th, 58th and 116th Divisions attacked on 16 June. The Chinese 4th Army held the hills around the city, then slipped away at night on 18 June after two 15 cm howitzers had been brought up by water. The English article says Xue Yue's defenders were outnumbered, 10,000 to 30,000. Yokoyama banned his men from the town, and that night American planes burned it. The rest of this story is on the Ichi-Go page.",
+   "text": "Changsha was taken once more in June 1944, but this was another kind of battle. The 11th Army, now under Yokoyama Isamu and larger than before, began Operation Ichi-Go on 27 May. It used two divisions on the city and kept the rest to chase the Chinese field army, which again would not stand. The 34th Division began its attack on Yuelu Mountain, across the Xiang, on 16 June and took the summit at about dawn on 18 June. The 58th Division, trained for a walled town, broke into the south-east of Changsha at 08:00 that day and held all of it by 15:00 [[bk:senshi-016:206-211]]. The 116th Division had crossed the Liuyang on 12 June and gone on toward Xiangtan [[bk:senshi-016:198-199]]. The Chinese 4th Army, with the 90th Division on the mountain and the 59th and 102nd in the city, lost touch with the war zone headquarters from the night of 17 June, and many men drowned crossing the Xiang. Heavy guns came late: two 10 cm guns landed on 17 June, and a party hauling 15 cm howitzers overland fired 75 rounds in three days [[bk:senshi-016:211]]. The English article says Xue Yue's defenders were outnumbered, 10,000 to 30,000. Yokoyama banned his men from the town, and that night American planes burned it. The rest of this story is on the Ichi-Go page.",
    "src": [
     "ja:大陸打通作戦",
-    "en:Operation Ichi-Go"
+    "en:Operation Ichi-Go",
+    "bk:senshi-016:206-211",
+    "bk:senshi-016:198-199",
+    "bk:senshi-016:211"
    ]
   }
  ],
@@ -1052,13 +1062,15 @@
   },
   {
    "unit": "d34",
-   "name": "34th, 58th and 116th Divisions (1944)",
-   "role": "Took Changsha on 18 June 1944",
+   "name": "34th and 58th Divisions (1944)",
+   "role": "The 34th took Yuelu Mountain and the 58th took the city on 18 June 1944",
    "strength": "Part of an army of 360,000",
    "commander": "Not given",
-   "fate": "Went on to Hengyang. See Ichi-Go",
+   "fate": "Changsha taken at 15:00 on 18 June. The two divisions then mopped up around it while the 68th and 116th went on to Hengyang. See Ichi-Go",
    "src": [
-    "ja:大陸打通作戦"
+    "ja:大陸打通作戦",
+    "bk:senshi-016:206-211",
+    "bk:senshi-016:227"
    ]
   },
   {
@@ -1096,11 +1108,26 @@
    "unit": null,
    "name": "Sixth War Zone",
    "role": "Attacked Yichang in October 1941 with about 15 divisions",
-   "strength": "About 15 divisions and 140 guns",
+   "strength": "About 13 divisions (Japanese official history); about 15 divisions and 140 guns (Japanese article)",
    "commander": "Chen Cheng",
-   "fate": "Pulled back on 10 and 11 October",
+   "fate": "Began to pull back on 10 October; the Japanese article says 10 and 11 October",
    "src": [
-    "ja:第一次長沙作戦"
+    "ja:第一次長沙作戦",
+    "bk:senshi-030:146"
+   ]
+  },
+  {
+   "side": "us",
+   "unit": null,
+   "name": "4th Army (Changsha, 1944)",
+   "role": "Held Changsha and Yuelu Mountain: the 90th Division on the mountain, the 59th and 102nd Divisions in the city and the Provisional 54th Division",
+   "strength": "Not given",
+   "commander": "Zhang Deneng",
+   "fate": "Broke and fled across the Xiang on 17 and 18 June; Zhang was arrested and shot in late July",
+   "src": [
+    "bk:senshi-016:211",
+    "bk:senshi-016:225",
+    "bk:qi-nra-yange:577-578"
    ]
   }
  ],
@@ -1109,7 +1136,8 @@
    "title": "How Xue Yue's defense worked",
    "text": [
     "Xue Yue called his method the Heavenly Furnace. The Ninth War Zone gave ground in the north, tore up every road, flooded the fields and carried the food away. The area between the Xinqiang and the Miluo was the ambush zone. The ground from the Liuyang River to the Laodao was the decisive zone, where the Japanese were to be surrounded like iron in a furnace. The 10th Army held the city itself, with heavy guns across the river on Yuelu Mountain, where the 11th Army could not reach them without crossing the Xiang. More than 200,000 villagers did the digging and carried supplies, and village militia also acted as scouts and lit signal fires. In 1941 the flooded fields and broken roads meant the Japanese heavy guns and tanks stopped at the Miluo [[ja:第二次長沙作戦]] [[ja:第一次長沙作戦]].",
-    "In 1939 and 1941 each side claimed the other had lost far more men than the other admitted, and the totals differ widely (see the notes below). In 1944 the defense failed. The Military Affairs Commission ordered Changsha held on 29 May, but the English article says Chiang sent it no supplies because he doubted Xue Yue's loyalty. The Japanese used 360,000 men in the whole operation, and the Chinese 4th Army fell back after two days at the hills [[ja:大陸打通作戦]] [[en:Operation Ichi-Go]]."
+    "In 1939 and 1941 each side claimed the other had lost far more men than the other admitted, and the totals differ widely (see the notes below). In 1944 the defense failed. The Military Affairs Commission ordered Changsha held on 29 May, but the English article says Chiang sent it no supplies because he doubted Xue Yue's loyalty. The Japanese used 360,000 men in the whole operation, and the Chinese 4th Army fell back after two days at the hills [[ja:大陸打通作戦]] [[en:Operation Ichi-Go]].",
+    "On 3 June 1944 Chiang Kai-shek told the Ninth War Zone that no ordered position could be given up on pain of punishment under collective responsibility. The 4th Army commander who lost Changsha, Zhang Deneng, was arrested and shot in late July [[bk:senshi-016:225]]. The Chinese army-history volume says he was handed to the military law office for leaving Changsha on his own authority, and that the commanders of the 90th and 102nd Divisions were dismissed in August [[bk:qi-nra-yange:577-578]]."
    ],
    "src": [
     "ja:第一次長沙作戦",
@@ -1122,7 +1150,8 @@
    "text": [
     "None of the three operations was meant to hold Changsha. Orders in 1941 said the aim was to break the Ninth War Zone, not to take places or goods. That left every column carrying a few days of food and shells. The third attack was decided in days, to relieve the pressure on Hong Kong, and the staff admitted that ammunition, food, medicine and transport were not ready. The rumor in the 40th Division that the operation would end at the Miluo made the men use their ammunition faster. When the 236th Regiment was cut off in January 1942 it had under 20 percent left, and an air drop of ammunition missed [[ja:第二次長沙作戦]].",
     "Aircraft helped more than once. In October 1941 pilots of the 3rd Air Brigade landed at Yichang and flew in infantry under fire, and in January 1942 aircraft helped get the 26th Brigade out [[ja:第一次長沙作戦]] [[ja:第二次長沙作戦]].",
-    "The Japanese official history says that in the third battle the Chinese drew the 11th Army deep into Changsha and surrounded it with about 300,000 men, and that it took more than a year to restore the shaken confidence of some commanders in victory [[bk:senshi-090:478]]."
+    "The Japanese official history says that in the third battle the Chinese drew the 11th Army deep into Changsha and surrounded it with about 300,000 men, and that it took more than a year to restore the shaken confidence of some commanders in victory [[bk:senshi-090:478]].",
+    "Neighboring armies helped. In September 1941 the North China Area Army crossed the Yellow River at the Beijing-Hankou railway bridge in step with the 11th Army's attack, fought near Zhengzhou, and left a bridgehead at Bawangcheng as a base for a later advance into Henan [[bk:senshi-004:74]]. The 23rd Army at Guangzhou ran the North River operation with the main bodies of the 18th and 104th Divisions [[bk:senshi-030:13]]."
    ],
    "src": [
     "ja:第一次長沙作戦",
@@ -1205,6 +1234,25 @@
     "ja:第二次長沙作戦",
     "en:Battle of Changsha (1941–1942)"
    ]
+  },
+  {
+   "name": "Yokoyama Isamu",
+   "ja": "横山勇",
+   "who": "Commanded the 11th Army in the 1944 drive from the Yangtze to Changsha",
+   "src": [
+    "bk:senshi-016:208",
+    "ja:第11軍 (日本軍)"
+   ]
+  },
+  {
+   "name": "Zhang Deneng",
+   "ja": "張德能",
+   "who": "Commanded the Chinese 4th Army at Changsha in June 1944; arrested and shot in late July for giving up the city",
+   "src": [
+    "bk:senshi-016:211",
+    "bk:senshi-016:225",
+    "bk:qi-nra-yange:577-578"
+   ]
   }
  ],
  "differ": [
@@ -1214,7 +1262,7 @@
   "1941 losses: the Japanese give 1,670 killed and 5,184 wounded for themselves and about 54,000 bodies and 4,300 prisoners for the Chinese (Japanese article). The Japanese official history gives the same figures, adds that 123 officers were among the dead, and says about 500,000 Chinese were engaged [[bk:senshi-090:412]]. The English article gives the Chinese Ninth War Zone 23,858 killed, 35,220 wounded and 11,594 missing, and nearly 100,000 including the Yichang front and other zones.",
   "1942 losses: the Japanese official history counts 1,462 killed and 4,029 wounded [[bk:senshi-090:478]], against 1,591 killed and 4,412 wounded in the Japanese article and nearly 1,600 killed and nearly 4,500 wounded in Peattie [[bk:peattie-battle:426]]. The Japanese article says they left 28,612 Chinese dead and took 1,065 prisoners; Peattie says over 26,000 Chinese killed or wounded and about 1,000 captured. The English article gives a Chinese claim of 33,941 Japanese killed and 23,003 wounded and 401 officers and 11,176 men of their own killed, and Hsu and Chang say over 50,000 Japanese casualties [[bk:hsu-chang:374]].",
   "Strength: 322 guns (Japanese article, and Senshi Sosho, which also gives 45 infantry battalions [[bk:senshi-090:408]]) against 326 (English article) in 1941. For 1942 the Japanese article gives three divisions and a brigade against about 200,000 Chinese, Peattie gives about 60,000 Japanese against 22 divisions or 190,000 Chinese [[bk:peattie-battle:426]], and the English article gives 120,000 Japanese against 19,623 officers and 249,058 men.",
-  "Changsha 1944: the Japanese article says the 4th Army's three divisions defended and the 34th, 58th and 116th attacked on 16 June. The English article says three understrength divisions under Zhang Deneng, 10,000 men against 30,000, and three days of fighting. Both agree on 18 June.",
+  "Changsha 1944: the Japanese article says the 4th Army's three divisions defended and the 34th, 58th and 116th attacked on 16 June. The Japanese official history has the 34th attacking Yuelu Mountain from 16 June and the 58th assaulting the city on 18 June, with the 116th gone toward Xiangtan [[bk:senshi-016:206-211]] [[bk:senshi-016:198-199]]. The English article says three understrength divisions under Zhang Deneng, 10,000 men against 30,000, and three days of fighting. Both agree on 18 June.",
   "1939 dates and losses, the Chinese atlas: the map titled First Changsha Battle runs 14 September to 6 October 1939 [[bk:zh-atlas:129]], four days before the 10 October end of this page's second 1939 phase, and the text says the battle killed or wounded over 20,000 Japanese [[bk:zh-atlas:127]]. That is the Chinese claim set beside the Japanese claim of 850 killed and 2,700 wounded. The atlas also says the 11th Army at Wuhan then had seven divisions and two independent mixed brigades, facing 86 Chinese infantry divisions of the Fifth and Ninth War Zones [[bk:zh-atlas:127]].",
   "1941 dates and losses, the Chinese atlas: the map titled Second Changsha Battle runs 7 September to 9 October 1941 [[bk:zh-atlas:134]], against 18 September to 6 October in the Japanese article and 6 September to 8 October in the English article. The atlas says over 20,000 Japanese were killed and that Chinese casualties and missing were over 70,000 [[bk:zh-atlas:128]]. The Japanese count for themselves is 1,670 killed and 5,184 wounded.",
   "The January 1942 battle, the Chinese atlas: it calls this the Third Changsha Battle, says over 70,000 Japanese under Anami Korechika attacked north Hunan in December 1941, that the Ninth War Zone held Changsha with one army and posted nine armies outside it, that the Japanese reached the suburbs on 3 January 1942 and then broke out northward, and that they retreated over the Xinqiang River after more than ten days [[bk:zh-atlas:194]]. This page, from the Japanese article, has three divisions and a brigade.",
@@ -1228,8 +1276,12 @@
   "1939 commanders: Hsu and Chang print the 13th Division's commander as Tanaka Seiji [[bk:hsu-chang:303]], where Hata and Hayashi give Tanaka Shizuichi, the name used here [[bk:hata-jiten:84]] [[bk:hayashi-kogun:236]].",
   "The 3rd Division's commander in January 1942: the Japanese article, and Hsu and Chang for mid-December, name Teshima Fusataro [[bk:hsu-chang:363]]. Hata gives his term as 28 September 1940 to 24 December 1941 and names Takahashi Takaji from 24 December [[bk:hata-jiten:344]], and Senshi Sosho shows Takahashi in command in July 1942 [[bk:senshi-055:105]]. This page follows the Japanese article.",
   "Who drew up the 1941 defense: Peattie says the Second Changsha plan was drafted by Soviet advisers and adopted in full by the Chinese [[bk:peattie-battle:292]]; the Japanese articles credit Xue Yue's Heavenly Furnace method.",
-  "Divisions at Changsha in 1944: the Japanese article and this page name the 34th, 58th and 116th. Peattie says two divisions, about 30,000 men, besieged a garrison of about 10,000 [[bk:peattie-battle:409]]. Van de Ven says two divisions assaulted the city, held by three understrength Chinese divisions [[bk:vandeven-war:186]]. Hsu and Chang name the 34th and 58th as the second-line divisions committed from 3 June [[bk:hsu-chang:424]].",
-  "Entry into Changsha in 1944: the Japanese article, Hayashi and Peattie say 18 June [[bk:hayashi-kogun:89]] [[bk:peattie-battle:410]]. The atlas map arrows read 19 June [[bk:zh-atlas:239]]. Hsu and Chang have the defenders breaking out on 18 June and put the fall of the city on 19 June [[bk:hsu-chang:425]]."
+  "Divisions at Changsha in 1944: the Japanese article names the 34th, 58th and 116th. The Japanese official history names only the 34th, against Yuelu Mountain, and the 58th, against the city, and sends the 116th toward Xiangtan [[bk:senshi-016:206-211]] [[bk:senshi-016:198-199]]. Hsu and Chang also name the 34th and 58th [[bk:hsu-chang:424]], and this page follows them. Peattie says two divisions, about 30,000 men, besieged a garrison of about 10,000 [[bk:peattie-battle:409]]. Van de Ven says two divisions assaulted the city, held by three understrength Chinese divisions [[bk:vandeven-war:186]].",
+  "Entry into Changsha in 1944: the Japanese article, Hayashi and Peattie say 18 June [[bk:hayashi-kogun:89]] [[bk:peattie-battle:410]]. The atlas map arrows read 19 June [[bk:zh-atlas:239]]. Hsu and Chang have the defenders breaking out on 18 June and put the fall of the city on 19 June [[bk:hsu-chang:425]]. Senshi Sosho has the 58th Division fully in the city at 15:00 on 18 June [[bk:senshi-016:210]].",
+  "Chinese histories on dates: Liu and Qi start the first battle on 14 September 1939 [[bk:liu-kangri-lunji:647]] [[bk:qi-nra-yange:571]], while the Lu Fangshang volume has the Japanese attack on the Xinqiang line begin on 19 September, the Chinese counterattack on 2 October and the pre-battle line restored by 6 October [[bk:lu-xinbian-2:219]]. For the second battle Liu and Qi give 7 September to 8 October 1941 [[bk:liu-kangri-lunji:682]] [[bk:qi-nra-yange:572]]. For the third, Liu gives 24 December 1941 to 15 January 1942 [[bk:liu-kangri-lunji:687]], the Lu volume 24 December to 15 or 16 January [[bk:lu-xinbian-2:255]], and Qi puts the opening on 17 December, with the Japanese back north of the Xinqiang on 15 January [[bk:qi-nra-yange:572]].",
+  "Losses in the Lu Fangshang volume: for 1939, about 14,000 Chinese killed, 16,000 wounded and 5,000 missing against over 800 Japanese killed and about 2,700 wounded [[bk:lu-xinbian-2:221]]; for September 1941, the Japanese figures of 1,670 killed, 5,184 wounded and 14 missing, against over 20,000 Chinese killed, over 35,000 wounded and 10,000 missing, with over 21,000 Chinese casualties on the Yichang front [[bk:lu-xinbian-2:249]]; for January 1942, over 10,000 Chinese killed, about 16,000 wounded and over 3,000 missing, against 1,462 Japanese killed and 4,029 wounded [[bk:lu-xinbian-2:257]].",
+  "1939 Chinese strength: the Lu Fangshang volume gives the Ninth War Zone 32 infantry divisions and three advance columns, about 240,000 men [[bk:lu-xinbian-2:217]]; Qi gives 15 armies of over 30 divisions, about 400,000 men, under the 19th, 27th, 15th and 30th Army Groups [[bk:qi-nra-yange:571]].",
+  "Yichang in October 1941: the Japanese official history counts 13 Chinese divisions of the Sixth War Zone, naming the 77th, 44th, 75th, 38th and 2nd Armies [[bk:senshi-030:146]], where the Japanese article gives about 15."
  ],
  "sources": [
   "ja:第一次長沙作戦",
@@ -1302,6 +1354,35 @@
   "bk:hsu-chang:424",
   "bk:hayashi-kogun:89",
   "bk:peattie-battle:410",
-  "bk:hsu-chang:425"
+  "bk:hsu-chang:425",
+  "bk:senshi-016",
+  "bk:senshi-016:206-211",
+  "bk:senshi-016:198-199",
+  "bk:senshi-016:211",
+  "bk:senshi-016:212",
+  "bk:senshi-016:225",
+  "bk:senshi-016:227",
+  "bk:senshi-016:208",
+  "bk:senshi-016:210",
+  "bk:senshi-030",
+  "bk:senshi-030:146",
+  "bk:senshi-030:13",
+  "bk:senshi-004",
+  "bk:senshi-004:74",
+  "bk:lu-xinbian-2",
+  "bk:lu-xinbian-2:217",
+  "bk:lu-xinbian-2:219",
+  "bk:lu-xinbian-2:221",
+  "bk:lu-xinbian-2:249",
+  "bk:lu-xinbian-2:255",
+  "bk:lu-xinbian-2:257",
+  "bk:liu-kangri-lunji",
+  "bk:liu-kangri-lunji:647",
+  "bk:liu-kangri-lunji:682",
+  "bk:liu-kangri-lunji:687",
+  "bk:qi-nra-yange",
+  "bk:qi-nra-yange:571",
+  "bk:qi-nra-yange:572",
+  "bk:qi-nra-yange:577-578"
  ]
 }

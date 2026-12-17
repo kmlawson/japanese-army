@@ -81,7 +81,7 @@
      ]
     }
    ],
-   "note": "German-trained elite division under Sun Yuanliang (72nd Army); bled white at Shanghai and destroyed at Nanjing. Van de Ven confirms Sun as its Shanghai commander.",
+   "note": "German-trained elite division under Sun Yuanliang (72nd Army); bled white at Shanghai and destroyed at Nanjing. Van de Ven confirms Sun as its Shanghai commander. Formed from the Guard Army's 2nd Division (June 1931) and renamed the 88th in January 1932 under Yu Jishi; Sun Yuanliang took it in January 1933 [[bk:qi-nra-yange:270]], and from 1935 to June 1937 it was a central-government division, sent into Sichuan in early 1935 [[bk:qi-nra-yange:351]]. The 72nd Army was formed from it on 12 September 1937; when Sun resigned on 2 May 1938 the army was abolished and the division went to the 71st Army, under Long Muhan (shot in June 1938 after Kaifeng) and then Zhong Bin [[bk:qi-nra-yange:442-443]].",
    "src": [
     "en:Battle of Shanghai",
     "en:Battle of Nanking",
@@ -90,7 +90,28 @@
     "bk:vandeven-war:108",
     "bk:vandeven-war:94",
     "bk:hsu-chang:212",
-    "bk:hsu-chang:213"
+    "bk:hsu-chang:213",
+    "bk:qi-nra-yange:270",
+    "bk:qi-nra-yange:351",
+    "bk:qi-nra-yange:442-443"
+   ],
+   "parents": [
+    {
+     "id": "c-a72",
+     "from": "1937-09-12",
+     "to": "1938-05-02",
+     "src": [
+      "bk:qi-nra-yange:442-443"
+     ],
+     "note": "72nd Army formed from the division; under the 9th Army Group at Shanghai"
+    },
+    {
+     "id": "c-a71",
+     "from": "1938-05-02",
+     "src": [
+      "bk:qi-nra-yange:442"
+     ]
+    }
    ]
   },
   {
@@ -164,16 +185,62 @@
       "bk:hsu-chang:212",
       "bk:hsu-chang:213"
      ]
+    },
+    {
+     "from": "1942-05-09",
+     "to": "1942-05-31",
+     "place": "Longling to Huitong Bridge, western Yunnan",
+     "ll": [
+      98.7,
+      24.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "With the 36th Division it attacked toward Longling on 9 May 1942; the 87th was driven back to Hongmoshu near the Huitong Bridge, and Chinese counterattacks from 15 May retook Huangcaoba and Fangmaqiao [[bk:romanus-mission:147]].",
+     "src": [
+      "bk:romanus-mission:147"
+     ],
+     "vs": [
+      "d56"
+     ]
     }
    ],
-   "note": "German-trained division of Wang Jingjiu (71st Army). Yang Tianshi: on 23 Aug Zhang Zhizhong made Wang Jingjiu frontline commander in Shanghai.",
+   "note": "German-trained division of Wang Jingjiu (71st Army). Yang Tianshi: on 23 Aug Zhang Zhizhong made Wang Jingjiu frontline commander in Shanghai. Formed on 1 January 1932 by renaming the Guard Army's 1st Division, which had grown from the Nanjing Training Corps of 1929; it joined the 5th Army for Shanghai in February 1932, and in October 1933 part of it was expanded into the new 36th Division [[bk:qi-nra-yange:269]]. Commanders: Wang Jingjiu from August 1932; Shen Fazao from 15 October 1937 [[bk:qi-nra-yange:442]]; Xiang Fengwu from May 1939; Zhang Shaoxun from June 1942; Huang Yan from November 1944 [[bk:qi-nra-yange:596]]. In Y Force returns it had 4,600 men reported and 2,423 on the American estimate on 31 July 1944 [[bk:ness-kangzhan:800]], and 4,847 reported and 3,627 estimated on 31 October [[bk:ness-kangzhan:802]].",
    "src": [
     "en:Battle of Shanghai",
     "en:Battle of Nanking",
     "en:Order of battle of the Battle of Shanghai",
     "bk:peattie-battle:149",
     "bk:hsu-chang:212",
-    "bk:hsu-chang:213"
+    "bk:hsu-chang:213",
+    "bk:qi-nra-yange:269",
+    "bk:qi-nra-yange:442",
+    "bk:qi-nra-yange:596",
+    "bk:ness-kangzhan:800",
+    "bk:ness-kangzhan:802",
+    "bk:romanus-command:356",
+    "bk:romanus-mission:147"
+   ],
+   "parents": [
+    {
+     "id": "c-ag9-37",
+     "from": "1937-08",
+     "to": "1937-09",
+     "src": [
+      "bk:hsu-chang:201"
+     ],
+     "note": "Parent given in the Shanghai order of battle."
+    },
+    {
+     "id": "c-a71",
+     "from": "1937-09-12",
+     "src": [
+      "bk:qi-nra-yange:442"
+     ]
+    }
+   ],
+   "uncertain": [
+    "Start of the Longling fight: Romanus has the 88th Division at the east gate on 7 June 1944 and the 87th at the North Gate on 8 June [[bk:romanus-command:356]], while the page follows 10 June from the Japanese account; the page keeps 10 June."
    ]
   },
   {
@@ -236,9 +303,76 @@
       "ja:南京攻略戦",
       "bk:hsu-chang:212"
      ]
+    },
+    {
+     "from": "1942-05-09",
+     "to": "1942-05-31",
+     "place": "Longling to Huitong Bridge, western Yunnan",
+     "ll": [
+      98.7,
+      24.6
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "The 71st Army attacked toward Longling on 9 May 1942 with the 87th and 36th Divisions, the 88th in reserve at Baoshan; Chinese counterattacks from 15 May retook Huangcaoba and Fangmaqiao, and the Japanese made no breakthrough into Yunnan [[bk:romanus-mission:147]].",
+     "src": [
+      "bk:romanus-mission:147"
+     ],
+     "vs": [
+      "d56"
+     ]
+    },
+    {
+     "from": "1944-05-11",
+     "to": "1944-05-13",
+     "place": "Mengka ferry on the Salween and Datangzi pass, western Yunnan",
+     "ll": [
+      99.16,
+      24.98
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Crossed the Salween at Mengka ferry on 11-12 May 1944. On the night of 12 May a Japanese attack overran its command post at the east end of Datangzi pass and drove it back to the river; the division was then out of the fighting for some weeks [[bk:romanus-command:341]] [[bk:romanus-command:346]].",
+     "src": [
+      "bk:romanus-command:341",
+      "bk:romanus-command:346"
+     ]
+    },
+    {
+     "from": "1944-06-01",
+     "to": "1944-06-22",
+     "place": "Upper Shweli valley: Jietou, Watian and Gutong",
+     "ll": [
+      98.65,
+      25.43
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Bypassing Datangzi pass, the division came into the upper Shweli valley on 1 June 1944; Jietou was taken on 2 June, and it attacked Watian on 18 June (Gutong fell on 19 June and Watian on 20 June) [[bk:romanus-command:347]] [[bk:romanus-command:349]] [[bk:romanus-command:350]].",
+     "src": [
+      "bk:romanus-command:347",
+      "bk:romanus-command:349",
+      "bk:romanus-command:350"
+     ]
+    },
+    {
+     "from": "1944-06-25",
+     "to": "1944-08-04",
+     "place": "Tengchong, western Yunnan",
+     "ll": [
+      98.51,
+      25.0
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "Part of the division came down the Gutong trail to the hills around Tengchong in late June 1944; a company of the 107th Regiment was among those that scaled the south-east wall on 3 August [[bk:romanus-command:351]] [[bk:romanus-command:393]].",
+     "src": [
+      "bk:romanus-command:351",
+      "bk:romanus-command:393"
+     ]
     }
    ],
-   "note": "German-trained division of Song Xilian (78th Army), with a supplementary brigade.",
+   "note": "German-trained division of Song Xilian (78th Army), with a supplementary brigade. Commanders: Song Xilian in 1937; Chen Ruihe until July 1940, when he took the 71st Army, then Li Zhipeng from September 1940 [[bk:qi-nra-yange:557]]. In Y Force returns of April 1944 it had 9,016 men reported on a table strength of 11,460 and an American estimate of 7,000 [[bk:ness-kangzhan:796]]; on 31 July 5,175 reported and 2,484 on the American estimate [[bk:ness-kangzhan:800]]; and on 31 October 4,174 [[bk:ness-kangzhan:802]].",
    "src": [
     "en:Battle of Shanghai",
     "en:Battle of Nanking",
@@ -566,9 +700,43 @@
      "src": [
       "en:Battle of Wanjialing"
      ]
+    },
+    {
+     "from": "1937-10-15",
+     "to": "1937-10-17",
+     "place": "Pengcheng, on the Zhang River, Hebei",
+     "ll": [
+      114.17,
+      36.43
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "After the fall of Shijiazhuang the 32nd Corps fell back to Pengcheng on the Zhang River in mid-October 1937 [[bk:dorn-sino:112]].",
+     "src": [
+      "bk:dorn-sino:112"
+     ]
+    },
+    {
+     "from": "1939-03-26",
+     "to": "1939-03-27",
+     "place": "Nanchang, Jiangxi",
+     "ll": [
+      115.85,
+      28.68
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "On 26 March 1939 the 139th and 141st Divisions fled south as the Japanese reached the Gan River; the 142nd Division reached Nanchang that day and broke out to Jinxian when the city fell on the night of 27 March [[bk:dorn-sino:255]].",
+     "src": [
+      "bk:dorn-sino:255"
+     ],
+     "vs": [
+      "d101",
+      "d106"
+     ]
     }
    ],
-   "note": "Army under Shang Zhen (Shanxi origin) in the Wanjialing front; ja Wuhan lists a 32nd Group Army under the 2nd Corps.",
+   "note": "Army under Shang Zhen (Shanxi origin) in the Wanjialing front; ja Wuhan lists a 32nd Group Army under the 2nd Corps. Commanders: Shang Zhen; Song Kentang from January 1939; Tang Yongliang from May 1944 [[bk:qi-nra-yange:558]]. The 142nd Division left for the 92nd Army in July 1939, leaving the 139th and 141st [[bk:qi-nra-yange:558]]. In October 1944 it had 3,195 headquarters troops and divisions of 8,964 (139th) and 9,863 (141st) men, with the Temporary 34th Division of 3,691 [[bk:ness-kangzhan:764]].",
    "src": [
     "en:Battle of Wanjialing",
     "ja:武漢作戦"
@@ -952,9 +1120,42 @@
      "src": [
       "en:Battle of Wuhan"
      ]
+    },
+    {
+     "from": "1938-07-06",
+     "to": "1938-07-08",
+     "place": "Hukou, Jiangxi",
+     "ll": [
+      116.22,
+      29.74
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "Two divisions of the 18th Corps (the 11th and 16th) arrived on 6 July 1938, too late to save Hukou from the 101st Division [[bk:dorn-sino:196]].",
+     "src": [
+      "bk:dorn-sino:196"
+     ],
+     "vs": [
+      "d101"
+     ]
+    },
+    {
+     "from": "1945-04-08",
+     "to": "1945-04-22",
+     "place": "Changde, Hunan",
+     "ll": [
+      111.7,
+      29.03
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "When the Japanese struck on 8 April 1945 the army was at Changde, about 150 miles north of the Zhijiang road [[bk:romanus-cbi:276]].",
+     "src": [
+      "bk:romanus-cbi:276"
+     ]
     }
    ],
-   "note": "Army of Luo Zhuoying (11th, 14th, 60th, 67th Divisions); en Wuhan also calls an '18th Corps'. Contradiction on composition: the atlas Shanghai map gives the 11th, 14th and 67th Divisions to a 54th Army on the Yangtze right bank [[bk:zh-atlas:76]], where en lists them under the 18th Army; see c-a54.",
+   "note": "Army of Luo Zhuoying (11th, 14th, 60th, 67th Divisions); en Wuhan also calls an '18th Corps'. Contradiction on composition: the atlas Shanghai map gives the 11th, 14th and 67th Divisions to a 54th Army on the Yangtze right bank [[bk:zh-atlas:76]], where en lists them under the 18th Army; see c-a54. Commanders: Luo Zhuoying until May 1938, Huang Wei, Peng Shan from May 1939, Fang Tian from December 1940, Luo Guangwen from 1943, Hu Lian from August 1944 [[bk:qi-nra-yange:598]]. Its divisions were the 11th and New 23rd in 1939, with the 18th and 199th added in 1940; the 199th left and the 55th joined in 1943 [[bk:qi-nra-yange:598]]. In October 1944 the army had 6,081 headquarters troops and divisions of 8,622 (11th), 8,683 (18th) and 9,026 (55th) men [[bk:ness-kangzhan:764]].",
    "src": [
     "en:Battle of Shanghai",
     "en:Order of battle of the Battle of Shanghai",
@@ -1501,7 +1702,7 @@
      ]
     }
    ],
-   "note": "Fifth War Area army defending Huangchuan.",
+   "note": "Fifth War Area army defending Huangchuan. Commanders: Deng Xihou, then Chen Dingxun from April 1938 [[bk:qi-nra-yange:463]]. In May 1938 it was expanded into the 45th and 95th Armies, the 126th Division going to the 95th; the 125th (Wang Shijun from May 1938 in Qi's army entry, but from August 1939 in its division entry) and 127th (Chen Li) stayed [[bk:qi-nra-yange:463]] [[bk:qi-nra-yange:547]]. In October 1944 the two divisions together numbered 19,306 men [[bk:ness-kangzhan:762]].",
    "src": [
     "en:Battle of Wuhan"
    ]

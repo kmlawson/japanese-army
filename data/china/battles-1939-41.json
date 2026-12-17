@@ -572,6 +572,21 @@
      "src": [
       "en:Battle of Suixian–Zaoyang"
      ]
+    },
+    {
+     "from": "1940-05-08",
+     "to": "1940-05-17",
+     "place": "Zaoyang, Hubei",
+     "ll": [
+      112.75,
+      32.1
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "Zaoyang fell on 8 May and its commander Zhong Yi was killed; the division briefly retook the town on 10 May and lost it again on 17 May [[bk:liu-kangri-lunji:662]].",
+     "src": [
+      "bk:liu-kangri-lunji:662"
+     ]
     }
    ],
    "note": "",
@@ -750,15 +765,18 @@
       "d106"
      ],
      "ev": "changsha1",
-     "note": "Division commander Wan Baobang; attacked by the Japanese 106th Division, abandoned Gao'an.",
+     "note": "Division commander Wan Baobang; attacked by the Japanese 106th Division, abandoned Gao'an. Dorn has the Japanese 106th Division attack the division at Huifu on the Jin River on 13 September, break through there on the 17th and reach Cunqianjie [[bk:dorn-sino:273]]; on 1 October the division retook Ganfang [[bk:dorn-sino:275]].",
      "src": [
-      "en:Battle of Changsha (1939)"
+      "en:Battle of Changsha (1939)",
+      "bk:dorn-sino:273",
+      "bk:dorn-sino:275"
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Zhang Chong, Wan Baobang from February 1939 and Zeng Zesheng from June 1943 [[bk:qi-nra-yange:594]].",
    "src": [
-    "en:Battle of Changsha (1939)"
+    "en:Battle of Changsha (1939)",
+    "bk:qi-nra-yange:594"
    ],
    "parent": "c-a60",
    "parents": [
@@ -820,7 +838,12 @@
    ],
    "note": "",
    "src": [
-    "en:Battle of Changsha (1939)"
+    "en:Battle of Changsha (1939)",
+    "bk:qi-nra-yange:558",
+    "bk:qi-nra-yange:444",
+    "bk:ness-kangzhan:764",
+    "bk:dorn-sino:112",
+    "bk:dorn-sino:255"
    ],
    "parents": [
     {
@@ -854,6 +877,14 @@
      "src": [
       "bk:qi-nra-yange:559"
      ]
+    },
+    {
+     "id": "c-ag20",
+     "from": "1937-09",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:444"
+     ]
     }
    ]
   },
@@ -881,6 +912,21 @@
      "note": "Division of the 32nd Corps that retook Gao'an on 22 September.",
      "src": [
       "en:Battle of Changsha (1939)"
+     ]
+    },
+    {
+     "from": "1939-12-12",
+     "to": "1939-12-31",
+     "place": "Jing'an, Jiangxi",
+     "ll": [
+      115.24,
+      28.96
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "In the winter offensive the division attacked Jing'an and on the night of 21 December burned installations there [[bk:dorn-sino:318]].",
+     "src": [
+      "bk:dorn-sino:318"
      ]
     }
    ],
@@ -917,9 +963,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed in February 1933 from the Independent 41st Brigade under Gao Hongwen; Song Kentang commanded it by 1935-36 [[bk:qi-nra-yange:292]] [[bk:qi-nra-yange:344]].",
    "src": [
-    "en:Battle of Changsha (1939)"
+    "en:Battle of Changsha (1939)",
+    "bk:qi-nra-yange:292",
+    "bk:qi-nra-yange:344"
    ],
    "parent": "c-a32",
    "parents": [
@@ -979,10 +1027,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Wang Yaowu; Li Tianxia from July 1939; Zhou Zhidao from December 1942; Qiu Weida from September 1945 [[bk:qi-nra-yange:597]].",
    "src": [
     "en:Battle of Changsha (1939)",
-    "en:Battle of Shanggao"
+    "en:Battle of Shanggao",
+    "bk:qi-nra-yange:597"
    ],
    "parent": "c-a74"
   },
@@ -1046,9 +1095,10 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Feng Shengfa; Chen Shizheng from August 1939; Liao Lingqi from February 1940, shot in October 1942 for fleeing in battle; Zhang Lingfu acting from October 1942 and substantive from August 1943; Cai Renjie from May 1944 [[bk:qi-nra-yange:597]].",
    "src": [
-    "en:Battle of Changsha (1939)"
+    "en:Battle of Changsha (1939)",
+    "bk:qi-nra-yange:597"
    ],
    "parent": "c-a74"
   },
@@ -1177,9 +1227,10 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Liang Kai, Qin Yizhi from June 1939 and Zheng Mingxin from March 1943 [[bk:qi-nra-yange:594]].",
    "src": [
-    "en:Battle of Changsha (1939)"
+    "en:Battle of Changsha (1939)",
+    "bk:qi-nra-yange:594"
    ],
    "parent": "c-a52",
    "parents": [
@@ -1226,7 +1277,14 @@
    ],
    "note": "Division named only for its attack on the Yingtian naval port.",
    "src": [
-    "en:Battle of Changsha (1939)"
+    "en:Battle of Changsha (1939)",
+    "bk:qi-nra-yange:343",
+    "bk:qi-nra-yange:480",
+    "bk:qi-nra-yange:518",
+    "bk:dorn-sino:174",
+    "bk:ness-kangzhan:816",
+    "bk:dorn-sino:161",
+    "bk:liu-kangri-lunji:255"
    ],
    "parents": [
     {
@@ -1245,6 +1303,15 @@
     {
      "id": "c-ag15-37",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a27",
+     "from": "1931-06",
+     "to": "1936-12",
+     "src": [
+      "bk:qi-nra-yange:278",
+      "bk:qi-nra-yange:343"
+     ]
     }
    ]
   },
@@ -1276,10 +1343,12 @@
      ]
     }
    ],
-   "note": "Veteran-wounded 'Honor' division in the 5th Army.",
+   "note": "Veteran-wounded 'Honor' division in the 5th Army. Formed at Yichang in April 1938 from the honour regiments (disabled veterans) of the 92nd, 190th and 50th Divisions and of the Hunan Peace Preservation force; Song Xilian commanded it at first and Lin Ying from May 1938 [[bk:qi-nra-yange:484]]. Later commanders: Zheng Dongguo; Li Mi from September 1940; Wang Bo from July 1942 [[bk:qi-nra-yange:600]].",
    "src": [
     "en:Battle of Kunlun Pass",
-    "bk:zh-atlas:131"
+    "bk:zh-atlas:131",
+    "bk:qi-nra-yange:484",
+    "bk:qi-nra-yange:600"
    ],
    "parent": "c-a5"
   },
@@ -1344,9 +1413,10 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: He Weizhen (also deputy army commander); Xiao Zhaopeng from May 1940; Kan Weiyong from 1942 (confirmed February 1943), who took his own life in the Guilin-Liuzhou battle of 1944; Huang Bingdian from February 1945 [[bk:qi-nra-yange:538]].",
    "src": [
-    "en:Battle of South Guangxi"
+    "en:Battle of South Guangxi",
+    "bk:qi-nra-yange:538"
    ],
    "parent": "c-a31"
   },
@@ -1393,10 +1463,12 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Guangxi division of the 31st Army, formed in October 1937 at Liuzhou under Su Zuxin; Yan Sengwu commanded from September 1940 (confirmed March 1941) and Yang Zanmo from December 1943 [[bk:qi-nra-yange:472]] [[bk:qi-nra-yange:538]].",
    "src": [
     "en:Battle of South Guangxi",
-    "bk:zh-atlas:131"
+    "bk:zh-atlas:131",
+    "bk:qi-nra-yange:472",
+    "bk:qi-nra-yange:538"
    ],
    "parent": "c-a31"
   },
@@ -1424,9 +1496,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed in March 1938 in Guangxi from four regiments of the Guangxi 5th Route Army under Liu Ren; Wei Zhen from February 1939; Hai Jingqiang from July 1941 (confirmed October 1942) [[bk:qi-nra-yange:473]] [[bk:qi-nra-yange:538]].",
    "src": [
-    "en:Battle of South Guangxi"
+    "en:Battle of South Guangxi",
+    "bk:qi-nra-yange:473",
+    "bk:qi-nra-yange:538"
    ],
    "parent": "c-a31",
    "parents": [
@@ -1554,10 +1628,12 @@
      ]
     }
    ],
-   "note": "",
+   "note": "It was in the 49th Army until April 1939 and then the 79th [[bk:qi-nra-yange:534]]. It passed to the 18th Army in 1940 and the 87th in 1941, and in 1945 to the 18th again and then back to the 87th. Commanders: Wang Yan (acting, substantive December 1942); Li Xuezheng from October 1944; Dai Pu from May 1945 [[bk:qi-nra-yange:598]].",
    "src": [
     "en:Battle of South Guangxi",
-    "bk:zh-atlas:131"
+    "bk:zh-atlas:131",
+    "bk:qi-nra-yange:534",
+    "bk:qi-nra-yange:598"
    ],
    "parent": "c-a99",
    "parents": [
@@ -1668,10 +1744,12 @@
      ]
     }
    ],
-   "note": "Division of the 3rd Army; en says 'from Yunnan' in the Winter Offensive page.",
+   "note": "Division of the 3rd Army; en says 'from Yunnan' in the Winter Offensive page. Zeng Wanzhong commanded from April 1931 and Tang Huaiyuan from March 1933; in 1935-36 it was in the 3rd Army in Shaanxi and Gansu [[bk:qi-nra-yange:268]] [[bk:qi-nra-yange:338]].",
    "src": [
     "en:1939–1940 Winter Offensive",
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:268",
+    "bk:qi-nra-yange:338"
    ],
    "parent": "c-a3"
   },
@@ -1721,12 +1799,31 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Zeng Wanzhong in 1935-36; Li Shilong from September 1937; Li Yongzhang from April 1944 [[bk:qi-nra-yange:338]] [[bk:qi-nra-yange:447]] [[bk:qi-nra-yange:566]].",
    "src": [
     "en:1939–1940 Winter Offensive",
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:338",
+    "bk:qi-nra-yange:447",
+    "bk:qi-nra-yange:566"
    ],
-   "parent": "c-a3"
+   "parent": "c-a3",
+   "parents": [
+    {
+     "id": "c-a3",
+     "src": [
+      "bk:qi-nra-yange:566"
+     ]
+    },
+    {
+     "id": "c-a3",
+     "from": "1935",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:338"
+     ]
+    }
+   ]
   },
   {
    "id": "c-d84",
@@ -1786,6 +1883,15 @@
      "src": [
       "bk:qi-nra-yange:524"
      ]
+    },
+    {
+     "id": "c-a32",
+     "from": "1935",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:345"
+     ],
+     "note": "11th Column of the Northwest bandit-suppression 3rd Route from September 1935"
     }
    ]
   },
@@ -1905,10 +2011,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed in March 1937 when Feng Qinzai's 42nd Division was expanded into the 42nd (Liu Yanbiao) and the 169th (Wu Shimin) [[bk:qi-nra-yange:369]].",
    "src": [
     "en:1939–1940 Winter Offensive",
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:369"
    ],
    "parent": "c-a98",
    "parents": [
@@ -2089,6 +2196,15 @@
      "src": [
       "bk:qi-nra-yange:557"
      ]
+    },
+    {
+     "id": "c-a18",
+     "from": "1935-09",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:342"
+     ],
+     "note": "Chen Cheng's 18th Army, which the division served in from 1931"
     }
    ]
   },
@@ -2200,9 +2316,12 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Wang Zanxu to October 1938, then Liao Zhen; Wang Zejun acting from November 1940 and confirmed in May 1941 [[bk:qi-nra-yange:474]] [[bk:qi-nra-yange:547]]. It held the 149th and 162nd Divisions in 1939 and the 149th and 150th in 1940; the 161st and 162nd joined in January 1943 when the 67th Army was cancelled [[bk:qi-nra-yange:547]] [[bk:qi-nra-yange:548]].",
    "src": [
-    "en:Battle of Zaoyang–Yichang"
+    "en:Battle of Zaoyang–Yichang",
+    "bk:qi-nra-yange:474",
+    "bk:qi-nra-yange:547",
+    "bk:qi-nra-yange:548"
    ],
    "parent": "c-ag29",
    "parents": [
@@ -2263,9 +2382,13 @@
      ]
     }
    ],
-   "note": "",
+   "note": "The number was cancelled in November 1937 with the army of Wu Keren (107th and 108th Divisions), which lost its commander at Songjiang, and was reissued in February 1938 for a new army formed from the 150th and 161st Divisions under Xu Shaozong [[bk:qi-nra-yange:456]] [[bk:qi-nra-yange:474]]. Xu commanded it until Yu Nianci took over in November 1940; the army was disbanded in January 1943 and its 161st and 162nd Divisions passed to the 44th Army [[bk:qi-nra-yange:547]] [[bk:qi-nra-yange:548]].",
    "src": [
-    "en:Battle of Zaoyang–Yichang"
+    "en:Battle of Zaoyang–Yichang",
+    "bk:qi-nra-yange:456",
+    "bk:qi-nra-yange:474",
+    "bk:qi-nra-yange:547",
+    "bk:qi-nra-yange:548"
    ],
    "parent": "c-ag29",
    "parents": [
@@ -2355,7 +2478,10 @@
    ],
    "note": "",
    "src": [
-    "en:Battle of Zaoyang–Yichang"
+    "en:Battle of Zaoyang–Yichang",
+    "bk:qi-nra-yange:463",
+    "bk:qi-nra-yange:546",
+    "bk:ness-kangzhan:762"
    ],
    "parent": "c-ag22",
    "parents": [
@@ -2364,6 +2490,14 @@
      "from": "1939",
      "src": [
       "bk:qi-nra-yange:546"
+     ]
+    },
+    {
+     "id": "c-ag22",
+     "from": "1937-11",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:463"
      ]
     }
    ]
@@ -2475,11 +2609,27 @@
      "src": [
       "en:Battle of Zaoyang–Yichang"
      ]
+    },
+    {
+     "from": "1937-10-11",
+     "to": "1937-10-11",
+     "place": "Leling and Deping, Shandong",
+     "ll": [
+      117.2,
+      37.7
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "With the 55th Army (Cao Fulin) of Han Fuju's 3rd Army Group at Leling and Deping on 11 October [[bk:liu-kangri-lunji:214]].",
+     "src": [
+      "bk:liu-kangri-lunji:214"
+     ]
     }
    ],
-   "note": "Distinct from the New 29th Division.",
+   "note": "Distinct from the New 29th Division. Formed in July 1931 by reducing the old 14th Army, under Cao Fulin, in the 12th Army [[bk:qi-nra-yange:272]].",
    "src": [
-    "en:Battle of Zaoyang–Yichang"
+    "en:Battle of Zaoyang–Yichang",
+    "bk:qi-nra-yange:272"
    ],
    "parent": "c-a55",
    "parents": [
@@ -2517,11 +2667,56 @@
      "src": [
       "en:Battle of Zaoyang–Yichang"
      ]
+    },
+    {
+     "from": "1939-12-12",
+     "to": "1939-12-31",
+     "place": "Zhongxiang and Changshoudian, Hubei",
+     "ll": [
+      112.57,
+      31.17
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d13"
+     ],
+     "ev": "winter",
+     "note": "With the Right Flank Army it crossed the Han on 12 December 1939 and attacked a Japanese force south of Zhongxiang; after the Japanese took Changshoudian on 28 December it joined the 50th Corps in a flank attack from the south [[bk:dorn-sino:313]].",
+     "src": [
+      "bk:dorn-sino:313"
+     ]
+    },
+    {
+     "from": "1940-05-16",
+     "to": "1940-05-16",
+     "place": "Zaoyang area, Hubei",
+     "ll": [
+      112.75,
+      32.13
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d39",
+      "d13"
+     ],
+     "ev": "yichang",
+     "note": "With two of its regiments and the headquarters guard battalion of the 33rd Army Group it crossed the Han in mid-May 1940; the army group commander Zhang Zizhong was killed leading the charge about noon on 16 May [[bk:lu-xinbian-2:236]] [[bk:dorn-sino:328-329]].",
+     "src": [
+      "bk:lu-xinbian-2:236",
+      "bk:dorn-sino:328-329"
+     ]
     }
    ],
-   "note": "Distinct from the 74th Army.",
+   "note": "Distinct from the 74th Army. Commanders: Qiao Lizhi to May 1933; Li Hanzhang from May 1933 [[bk:qi-nra-yange:270]]; Li Yizhi from April 1940; Han Zengdong from October 1942 [[bk:qi-nra-yange:545]].",
    "src": [
-    "en:Battle of Zaoyang–Yichang"
+    "en:Battle of Zaoyang–Yichang",
+    "bk:qi-nra-yange:270",
+    "bk:qi-nra-yange:545",
+    "bk:dorn-sino:313",
+    "bk:lu-xinbian-2:236",
+    "bk:dorn-sino:328-329"
    ],
    "parent": "c-a55",
    "parents": [
@@ -2690,9 +2885,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed in June 1938 from the 185th Division with Wuhan police and anti-aircraft troops under Guo Qian [[bk:qi-nra-yange:477]]. From 1939 to 1942 it held the 55th, 121st and 185th Divisions; the 185th went to the 66th Army in 1943 and the 5th Division joined, the Provisional 35th in 1944 and the 43rd in 1945 [[bk:qi-nra-yange:559]].",
    "src": [
-    "en:Battle of Zaoyang–Yichang"
+    "en:Battle of Zaoyang–Yichang",
+    "bk:qi-nra-yange:477",
+    "bk:qi-nra-yange:559"
    ],
    "parents": [
     {
@@ -2746,7 +2943,15 @@
    ],
    "note": "",
    "src": [
-    "en:Battle of Zaoyang–Yichang"
+    "en:Battle of Zaoyang–Yichang",
+    "bk:qi-nra-yange:598",
+    "bk:qi-nra-yange:455",
+    "bk:ness-kangzhan:764",
+    "bk:dorn-sino:196",
+    "bk:romanus-cbi:276",
+    "bk:romanus-cbi:289",
+    "bk:romanus-cbi:279",
+    "bk:romanus-cbi:286"
    ],
    "parents": [
     {
@@ -2759,7 +2964,34 @@
     },
     {
      "id": "c-rdfuy",
-     "note": "Also given as its parent in other accounts, dates not stated."
+     "from": "1940-10",
+     "to": "1945-03",
+     "src": [
+      "bk:qi-nra-yange:598"
+     ],
+     "note": "The River Defence Headquarters, from October 1940; before that the Chongqing Garrison Headquarters."
+    },
+    {
+     "id": "c-ag15-37",
+     "from": "1937-09",
+     "to": "1937-11",
+     "src": [
+      "bk:qi-nra-yange:455"
+     ]
+    },
+    {
+     "id": "c-ag31",
+     "to": "1939-07",
+     "src": [
+      "bk:qi-nra-yange:598"
+     ]
+    },
+    {
+     "id": "c-fa4",
+     "from": "1945-03",
+     "src": [
+      "bk:qi-nra-yange:598"
+     ]
     }
    ]
   },
@@ -3086,9 +3318,11 @@
      ]
     }
    ],
-   "note": "Third War Area division in southern Anhui.",
+   "note": "Third War Area division in southern Anhui. Qi has a Northeastern 108th Division in the 67th Army, which joined the 79th Army in January 1938 after absorbing the remnants of the 107th [[bk:qi-nra-yange:454]], and a 108th Division in the 25th Army from 1939, commanded by Zhang Wenqing, then Cheng Jiwu from November 1939 and Gu Hongyang from November 1942 [[bk:qi-nra-yange:537]]. Qi does not say whether they are the same formation.",
    "src": [
-    "en:Battle of Zaoyang–Yichang"
+    "en:Battle of Zaoyang–Yichang",
+    "bk:qi-nra-yange:454",
+    "bk:qi-nra-yange:537"
    ],
    "parents": [
     {
@@ -3108,6 +3342,16 @@
     {
      "id": "c-a67",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a67",
+     "from": "1937",
+     "to": "1938-01",
+     "src": [
+      "bk:qi-nra-yange:367",
+      "bk:qi-nra-yange:454"
+     ],
+     "note": "the Northeastern 108th Division under Zhang Wenqing"
     }
    ]
   },
@@ -3138,9 +3382,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed in October 1937 as the 11th Reserve Division from the Hunan Provincial Police force and renamed the 192nd in December 1937; Hu Da commanded it, followed by Wang Qi from December 1940 [[bk:qi-nra-yange:473]] [[bk:qi-nra-yange:533]].",
    "src": [
-    "en:Battle of Zaoyang–Yichang"
+    "en:Battle of Zaoyang–Yichang",
+    "bk:qi-nra-yange:473",
+    "bk:qi-nra-yange:533"
    ],
    "parents": [
     {
@@ -3221,9 +3467,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Tang Shizun; Chen Wanren from February 1939; Liu Yuqing from January 1942 [[bk:qi-nra-yange:533]]. It reached the front in October 1937 under the 19th Army Group at Shanghai with the 145th, 146th and 162nd Divisions [[bk:qi-nra-yange:455]]; after the 1939 reorganization its divisions were the 146th, 147th and 145th, the last passing to the 50th Army in March 1939 [[bk:qi-nra-yange:533]].",
    "src": [
-    "en:Battle of Zaoyang–Yichang"
+    "en:Battle of Zaoyang–Yichang",
+    "bk:qi-nra-yange:455",
+    "bk:qi-nra-yange:533"
    ],
    "parent": "c-ag23",
    "parents": [
@@ -3240,6 +3488,14 @@
      "from": "1939",
      "src": [
       "bk:qi-nra-yange:532"
+     ]
+    },
+    {
+     "id": "c-ag23",
+     "from": "1937-12",
+     "src": [
+      "bk:qi-nra-yange:455",
+      "bk:qi-nra-yange:533"
      ]
     }
    ]
@@ -3284,6 +3540,15 @@
     {
      "id": "c-ag23",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-ag23",
+     "from": "1937-11",
+     "to": "1937-12-13",
+     "src": [
+      "bk:qi-nra-yange:466"
+     ],
+     "note": "as part of the 21st Army, 23rd Army Group, in the Guangde counterattack"
     }
    ]
   },
@@ -3311,9 +3576,10 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Renamed in January 1937 from the army instruction division of the 23rd Army under Yang Guozhen; Chen Wanren commanded in early 1938 and Zhang Anping from June 1938. The army left Sichuan in August 1937 [[bk:qi-nra-yange:455]].",
    "src": [
-    "en:Battle of Zaoyang–Yichang"
+    "en:Battle of Zaoyang–Yichang",
+    "bk:qi-nra-yange:455"
    ],
    "parent": "c-a21",
    "parents": [
@@ -3350,9 +3616,10 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Chen Wanren; Pan Zuo from August 1939; Liao Jing'an from September 1943 [[bk:qi-nra-yange:534]].",
    "src": [
-    "en:Battle of Zaoyang–Yichang"
+    "en:Battle of Zaoyang–Yichang",
+    "bk:qi-nra-yange:534"
    ],
    "parent": "c-a21",
    "parents": [
@@ -4107,9 +4374,10 @@
      ]
     }
    ],
-   "note": "",
+   "note": "In 1931 its commander Yue Weijun was captured fighting the Red Army; Zhang Wanxin took over, on the Henan-Hubei border [[bk:qi-nra-yange:282]].",
    "src": [
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:282"
    ],
    "parent": "c-ag5"
   },
@@ -4140,9 +4408,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Liu Zhenhua to February 1936; Wu Tinglin until his promotion to army commander in October 1939; Yao Beichen from December 1939; Liu Xianjie from November 1943 [[bk:qi-nra-yange:341]] [[bk:qi-nra-yange:515]].",
    "src": [
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:341",
+    "bk:qi-nra-yange:515"
    ],
    "parent": "c-a15",
    "parents": [
@@ -4150,6 +4420,14 @@
      "id": "c-a15",
      "src": [
       "bk:qi-nra-yange:515"
+     ]
+    },
+    {
+     "id": "c-a15",
+     "from": "1935",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:341"
      ]
     }
    ]
@@ -4181,9 +4459,10 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Liu Maoen, who also led the army; Xing Qingzhong from April 1939 until he died in March 1941; Li Jiyun from April 1941 [[bk:qi-nra-yange:515]].",
    "src": [
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:515"
    ],
    "parent": "c-a15",
    "parents": [
@@ -4191,6 +4470,14 @@
      "id": "c-a15",
      "src": [
       "bk:qi-nra-yange:515"
+     ]
+    },
+    {
+     "id": "c-a15",
+     "from": "1935",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:341"
      ]
     }
    ]
@@ -4222,9 +4509,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Shangguan Yunxiang commanded in 1931, when most of the division was lost attacking the Red Army and the remnant refilled at Bengbu [[bk:qi-nra-yange:271]]. In December 1943 it formed the Provisional 4th Army with the new Provisional 4th Division, in the 14th Army Group; Xie Fusan commanded the army [[bk:qi-nra-yange:517]].",
    "src": [
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:271",
+    "bk:qi-nra-yange:517"
    ],
    "parent": "c-a9",
    "parents": [
@@ -4264,9 +4553,10 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Kong Fanying; Wang Jin from May 1939; Shi Songquan from October 1943 [[bk:qi-nra-yange:517]].",
    "src": [
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:517"
    ],
    "parent": "c-a9",
    "parents": [
@@ -4279,6 +4569,14 @@
     {
      "id": "c-a10",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a9",
+     "from": "1935",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:339"
+     ]
     }
    ]
   },
@@ -4309,11 +4607,30 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Wang Jingguo commanded it from 1931 and Du Kun in 1937 [[bk:qi-nra-yange:257]] [[bk:qi-nra-yange:449]]. The wartime list gives Ma Fenggang; Chen Qinghua from April 1939; Zhao Shiling from December 1940; Shi Yuheng from January 1941, killed in September 1941 at Jiang county; Liu Yongzhi; Zheng Jizhou from October 1942 [[bk:qi-nra-yange:529]].",
    "src": [
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:257",
+    "bk:qi-nra-yange:449",
+    "bk:qi-nra-yange:529"
    ],
-   "parent": "c-a43"
+   "parent": "c-a43",
+   "parents": [
+    {
+     "id": "c-a19",
+     "from": "1935",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:342"
+     ]
+    },
+    {
+     "id": "c-a43",
+     "src": [
+      "bk:qi-nra-yange:529"
+     ]
+    }
+   ]
   },
   {
    "id": "c-d85",
@@ -4387,9 +4704,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Chen Xiping from March 1939; Cai Shao from July 1939; Liu Mingxia from May 1940; Wang Lianqing from July 1941; Mei Zhanyi in 1944 [[bk:qi-nra-yange:523]] [[bk:qi-nra-yange:524]].",
    "src": [
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:523",
+    "bk:qi-nra-yange:524"
    ],
    "parent": "c-a14",
    "parents": [
@@ -4403,6 +4722,13 @@
     {
      "id": "c-a97z",
      "to": "1940-05",
+     "src": [
+      "bk:qi-nra-yange:523"
+     ]
+    },
+    {
+     "id": "c-a97",
+     "to": "1940",
      "src": [
       "bk:qi-nra-yange:523"
      ]
@@ -4460,6 +4786,17 @@
     {
      "id": "c-ag14",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a14",
+     "from": "1931-10",
+     "to": "1939",
+     "src": [
+      "bk:qi-nra-yange:274",
+      "bk:qi-nra-yange:341",
+      "bk:qi-nra-yange:523"
+     ],
+     "note": "exchanged in 1939 with the 93rd Army's 83rd Division"
     }
    ]
   },
@@ -4609,7 +4946,11 @@
    ],
    "note": "",
    "src": [
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:145",
+    "bk:qi-nra-yange:440",
+    "bk:qi-nra-yange:524",
+    "bk:qi-nra-yange:343"
    ],
    "parent": "c-a27",
    "parents": [
@@ -4624,6 +4965,14 @@
     {
      "id": "c-ag9-37",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a27",
+     "from": "1935-01",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:343"
+     ]
     }
    ]
   },
@@ -4655,10 +5004,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed in April 1939 from the Shaanxi Garrison 1st Brigade and a regiment of the 19th Replenishment Training Office, directly under the 34th Army Group. Commanders: Zhang Kunsheng; Wang Jun from 1940, killed in the Zhongtiao Mountains battle in May; Yang Xian from September; Yan Yinggao from October 1942 [[bk:qi-nra-yange:564]].",
    "src": [
     "en:Battle of South Shanxi",
-    "bk:he-8years:110"
+    "bk:he-8years:110",
+    "bk:qi-nra-yange:564"
    ],
    "parent": "c-a80",
    "parents": [
@@ -4699,9 +5049,10 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed in February 1939 from Wang Qifeng's 4th Cavalry Division under Zhang Dongkai, it served in the 97th Army and passed to the 9th Army in 1940. Commanders: Zhang Dongkai; Song Ziying from August 1942; Xia Jiping from April 1944 [[bk:qi-nra-yange:517]].",
    "src": [
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:517"
    ],
    "parent": "c-a9",
    "parents": [
@@ -4807,9 +5158,10 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Formed in January 1941 from the Independent 8th Brigade under Sun Ruikun; Wang Weizhen took over in 1942 [[bk:qi-nra-yange:529]].",
    "src": [
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:529"
    ],
    "parent": "c-a43",
    "parents": [
@@ -4850,9 +5202,10 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Jiang Zaizhen; Chen Munong from September 1939; Ma Shuming from August 1940 [[bk:qi-nra-yange:516]].",
    "src": [
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:516"
    ],
    "parent": "c-a93",
    "parents": [
@@ -4903,9 +5256,10 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Commanders: Chen Sunong; Chen Xiaoqiang from April 1942 [[bk:qi-nra-yange:524]].",
    "src": [
-    "en:Battle of South Shanxi"
+    "en:Battle of South Shanxi",
+    "bk:qi-nra-yange:524"
    ],
    "parent": "c-a27"
   },

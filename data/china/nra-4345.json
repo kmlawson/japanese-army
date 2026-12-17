@@ -291,7 +291,7 @@
      ],
      "q": "disputed",
      "r": 40,
-     "note": "Hsu and Chang: the New 22nd Division (New 6th Army) went north of the Irrawaddy on 1 November, took Shwegu on 7 November, Mantha on 12 to 14 November, Sikaw and Tangkua on 21 November, and flew to China in December with the 14th Division [[bk:hsu-chang:403]][[bk:hsu-chang:404]]. The earlier reading, attacking Bhamo with the New 1st Army from 16 October, is from the English page and the atlas; Bhamo itself was taken by the New 38th and 30th Divisions on 15 December.",
+     "note": "Hsu and Chang: the New 22nd Division (New 6th Army) went north of the Irrawaddy on 1 November, took Shwegu on 7 November, Mantha on 12 to 14 November, Sikaw and Tangkua on 21 November, and flew to China in December with the 14th Division [[bk:hsu-chang:403]][[bk:hsu-chang:404]]. The earlier reading, attacking Bhamo with the New 1st Army from 16 October, is from the English page and the atlas; Bhamo itself was taken by the New 38th and 30th Divisions on 15 December. Romanus agrees: the division marched from Kamaing on 15 October, reached the Irrawaddy's north bank on 3 November, took Shwegu on 7 November and Man Tha on 14 November [[bk:romanus-cbi:107-108]].",
      "src": [
       "zh:中国远征军",
       "en:Battle of Northern Burma and Western Yunnan",
@@ -309,7 +309,7 @@
      ],
      "q": "approx",
      "r": 100,
-     "note": "Airlifted from Burma to Zhanyi to protect the south-west; exact stations between December and April are not stated. Van de Ven says two Nationalist divisions were moved from Burma to Guizhou by Wedemeyer (unnamed) [[bk:vandeven-war:189]].",
+     "note": "Airlifted from Burma to Zhanyi to protect the south-west; exact stations between December and April are not stated. Van de Ven says two Nationalist divisions were moved from Burma to Guizhou by Wedemeyer (unnamed) [[bk:vandeven-war:189]]. Romanus has the order to prepare the division for airlift on 5 December [[bk:romanus-cbi:110]]; its move began on 22 December from an airstrip at Nansin and was complete by 5 January 1945 [[bk:romanus-cbi:147-149]].",
      "src": [
       "zh:中国远征军",
       "en:Y Force",
@@ -336,10 +336,58 @@
      ]
     }
    ],
-   "note": "Division of the 5th Army, rebuilt at Ramgarh and then part of the New 1st and later New 6th Army.",
+   "note": "Division of the 5th Army, rebuilt at Ramgarh and then part of the New 1st and later New 6th Army. Formed in October 1938 under Qiu Qingquan from cadres of the 200th Division and recruits of the Hunan-Jiangxi Military Region Command; Liao Yaoxiang commanded it from May 1940 and, on becoming commander of the New 6th Army in May 1944, handed it to Li Tao [[bk:qi-nra-yange:604]].",
    "src": [
     "zh:中国远征军",
-    "en:Battle of Northern Burma and Western Yunnan"
+    "en:Battle of Northern Burma and Western Yunnan",
+    "bk:qi-nra-yange:484",
+    "bk:qi-nra-yange:603",
+    "bk:qi-nra-yange:604",
+    "bk:romanus-command:119",
+    "bk:romanus-command:131",
+    "bk:romanus-command:148",
+    "bk:romanus-command:152",
+    "bk:romanus-cbi:107-108",
+    "bk:romanus-cbi:110",
+    "bk:romanus-cbi:147-149"
+   ],
+   "parents": [
+    {
+     "id": "c-n11a",
+     "from": "1938-10",
+     "to": "1939",
+     "src": [
+      "bk:qi-nra-yange:484"
+     ]
+    },
+    {
+     "id": "c-a5",
+     "from": "1939",
+     "to": "1942-12",
+     "src": [
+      "bk:qi-nra-yange:604"
+     ]
+    },
+    {
+     "id": "c-nx1",
+     "from": "1942-12",
+     "to": "1944-05",
+     "src": [
+      "bk:qi-nra-yange:604"
+     ]
+    },
+    {
+     "id": "c-nx6",
+     "from": "1944-05",
+     "src": [
+      "bk:qi-nra-yange:604",
+      "bk:qi-nra-yange:603"
+     ]
+    }
+   ],
+   "uncertain": [
+    "Entry into the Hukawng valley: the row has the division entering in late October 1943, but Romanus has only the 38th Division engaged from 30 October, with the 22nd coming forward behind it in December and its 65th Regiment going into action on the Taro Plain only about 6 January 1944 [[bk:romanus-command:119]] [[bk:romanus-command:131]]. The row is left.",
+    "The tank raid of 3 March 1944: the row has a tank battalion with the 66th Regiment raiding the 18th Division's headquarters at Walawbum on 3 March, while Romanus has the tank group setting out on 3 March with a battalion of the 65th Regiment and firing, unknowingly, on the headquarters late on 5 March on the Maingkwan-Wesu Ga trail [[bk:romanus-command:152]]. Romanus adds that the 66th Regiment bypassed Maingkwan on 5 March and its 3rd Battalion entered from the south [[bk:romanus-command:148]]. The row is left."
    ]
   },
   {
@@ -352,7 +400,7 @@
    "rows": [
     {
      "from": "1942-02-15",
-     "to": "1942-04-24",
+     "to": "1942-04-14",
      "place": "Kengtung (Shan States, eastern Burma)",
      "ll": [
       99.6,
@@ -424,12 +472,34 @@
       "zh:中国远征军",
       "bk:peattie-battle:372"
      ]
+    },
+    {
+     "from": "1942-04-15",
+     "to": "1942-04-24",
+     "place": "Taunggyi, Loikaw and Kengtung, Shan States",
+     "ll": [
+      97.038,
+      20.789
+     ],
+     "q": "approx",
+     "r": 120,
+     "note": "Senshi gives the Japanese estimate of mid-April: Gan Lichu's headquarters at Taunggyi, the Provisional 55th Division spread around Thazi, Taunggyi and to the south, the 49th Division at Mawkmai and the 93rd Division moving from Kengtung toward Taunggyi; Romanus puts the 49th at Mong Pan. The Provisional 55th broke on 16-19 April at the Htu Chaung and the 49th retreated from Loilem on 24 April. [[bk:senshi-005:338]] [[bk:romanus-mission:127]] [[bk:romanus-mission:131]]",
+     "src": [
+      "bk:senshi-005:338",
+      "bk:senshi-005:398",
+      "bk:romanus-mission:127",
+      "bk:romanus-mission:131"
+     ]
     }
    ],
    "note": "Yunnan army (49th, 93rd, Prov. 55th Divisions) sent to Burma in 1942, rebuilt in Yunnan as part of the 11th Army Group in 1943-44.",
    "src": [
     "zh:中国远征军",
-    "ja:拉孟・騰越の戦い"
+    "ja:拉孟・騰越の戦い",
+    "bk:senshi-005:338",
+    "bk:senshi-005:398",
+    "bk:romanus-mission:127",
+    "bk:romanus-mission:131"
    ]
   },
   {
@@ -522,7 +592,7 @@
      "q": "sure",
      "r": 0,
      "ev": "burma2",
-     "note": "Under Sun Li-jen, relieved the encircled British 1st Burma Division; the oilfield was retaken on 19 April and over 7,000 British were freed. Contradictory evidence on date and outcome. The atlas says the British force north of Yenangyaung was encircled in early April and that the New 38th Division 'rushed to the rescue', routed the main Japanese force, retook Yenangyaung and rescued over 7,000 British [[bk:zh-atlas:200]][[bk:zh-atlas:203]] (the row has 14-20 April). The Pacific War Companion instead says the British 1st Burma Division was cut off on 15-19 April, 'the Chinese attack faltered', and the division broke out in small groups, abandoning its vehicles and ceasing to exist as a formation [[bk:pacific-companion:103]]. Not reconciled; row kept.",
+     "note": "Under Sun Li-jen, relieved the encircled British 1st Burma Division; the oilfield was retaken on 19 April and over 7,000 British were freed. Contradictory evidence on date and outcome. The atlas says the British force north of Yenangyaung was encircled in early April and that the New 38th Division 'rushed to the rescue', routed the main Japanese force, retook Yenangyaung and rescued over 7,000 British [[bk:zh-atlas:200]][[bk:zh-atlas:203]] (the row has 14-20 April). The Pacific War Companion instead says the British 1st Burma Division was cut off on 15-19 April, 'the Chinese attack faltered', and the division broke out in small groups, abandoning its vehicles and ceasing to exist as a formation [[bk:pacific-companion:103]]. Not reconciled; row kept. Senshi 5 has its leading regiment sent to Kyaukpadaung under Slim on 12 April and arriving on 16 April [[bk:senshi-005:399]]; Romanus has the 113th Regiment within marching distance of Yenangyaung by 17 April, the division clearing the Pin Chaung on 18 April and attacking into the town at 0800 on 19 April, driving the Japanese south and east by about 1600 [[bk:romanus-mission:125]] [[bk:romanus-mission:126]].",
      "src": [
       "zh:中国远征军",
       "en:Japanese conquest of Burma",
@@ -557,7 +627,7 @@
      ],
      "q": "sure",
      "r": 0,
-     "note": "Arrived at Imphal on 24 May; moved to Ramgarh on 15 July.",
+     "note": "Arrived at Imphal on 24 May; moved to Ramgarh on 15 July. Romanus has the other regiments reaching India on 25 May and the 113th Regiment, as rear guard, crossing the Chindwin on 30 May; Sun Liren took the division to India on his own decision [[bk:romanus-mission:140]].",
      "src": [
       "zh:中国远征军",
       "en:Japanese conquest of Burma"
@@ -573,7 +643,7 @@
      ],
      "q": "approx",
      "r": 50,
-     "note": "Trained and re-equipped as part of X Force under Stilwell.",
+     "note": "Trained and re-equipped as part of X Force under Stilwell. The Ramgarh Training Center was activated on 26 August 1942 [[bk:romanus-mission:192-194]]; in September the 22nd and 38th Divisions there were each 5,000-6,000 men under strength [[bk:romanus-mission:215]]. In August 1943 Stilwell inspected the division in training at Likhapani in Assam, covering the Ledo base [[bk:romanus-mission:350]], and the New 1st Army headquarters had it by September [[bk:romanus-command:29]].",
      "src": [
       "zh:中国远征军"
      ]
@@ -592,7 +662,7 @@
       "d18"
      ],
      "ev": "hukawng",
-     "note": "Took Yupang Ga. Sources disagree on the end: zh gives 29 December 1943 for the capture, en lists the Battle of Yupang as 30 October-24 December 1943. Hsu and Chang: the 112th Regiment advanced from Tagaplung Ga through Shingbwiyang towards Taro, Yupang and Ningbyen at the end of October; the siege of Yupang lasted over a month and the 114th Regiment relieved it in the last ten days of December, the first Chinese victory [[bk:hsu-chang:399]].",
+     "note": "Took Yupang Ga. Sources disagree on the end: zh gives 29 December 1943 for the capture, en lists the Battle of Yupang as 30 October-24 December 1943. Hsu and Chang: the 112th Regiment advanced from Tagaplung Ga through Shingbwiyang towards Taro, Yupang and Ningbyen at the end of October; the siege of Yupang lasted over a month and the 114th Regiment relieved it in the last ten days of December, the first Chinese victory [[bk:hsu-chang:399]]. Romanus puts the start of the North Burma campaign at about noon on 30 October 1943 [[bk:romanus-command:46]] and settles the two end dates: the besieged 1st Battalion, 112th Regiment was relieved on 24 December, the Japanese companies at the Yupbang Ga crossing were broken on 28-29 December, and the last Japanese strongpoint held out until 13 January 1944 [[bk:romanus-command:127]] [[bk:romanus-command:128]].",
      "src": [
       "zh:中国远征军",
       "en:Battle of Northern Burma and Western Yunnan",
@@ -613,7 +683,7 @@
       "d18"
      ],
      "ev": "hukawng",
-     "note": "The Tarung River line was cleared in early January 1944; the 65th Regiment of the New 22nd took Taro on 31 January [[bk:hsu-chang:399]].",
+     "note": "The Tarung River line was cleared in early January 1944; the 65th Regiment of the New 22nd took Taro on 31 January [[bk:hsu-chang:399]]. Romanus dates the 65th Regiment's capture of Taro to 30 January [[bk:romanus-command:138]].",
      "src": [
       "bk:hsu-chang:399"
      ]
@@ -691,7 +761,7 @@
       "d18"
      ],
      "ev": "hukawng",
-     "note": "Awarded a Flying Tiger flag for Yupang, Mogaung, Bhamo and Lashio. Hsu and Chang have the 114th Regiment take Mogaung, which fell on 25 June; the Kamaing capture came on 16 June [[bk:hsu-chang:400]][[bk:hsu-chang:401]][[bk:hsu-chang:402]].",
+     "note": "Awarded a Flying Tiger flag for Yupang, Mogaung, Bhamo and Lashio. Hsu and Chang have the 114th Regiment take Mogaung, which fell on 25 June; the Kamaing capture came on 16 June [[bk:hsu-chang:400]][[bk:hsu-chang:401]][[bk:hsu-chang:402]]. Romanus dates the fall of Mogaung to 26 June, after the 77th Chindit Brigade's attacks of 22-26 June, which the 114th Regiment joined [[bk:romanus-command:221]].",
      "src": [
       "en:Battle of Northern Burma and Western Yunnan",
       "bk:hsu-chang:400",
@@ -712,7 +782,7 @@
      "vs": [
       "a33"
      ],
-     "note": "Advanced from Myitkyina to Bhamo (30th and 38th Divisions); Bhamo fell on 15 December.",
+     "note": "Advanced from Myitkyina to Bhamo (30th and 38th Divisions); Bhamo fell on 15 December. The division led the advance with its 113th Regiment, meeting Japanese patrols near Myothit and Momauk between 28 October and 10 November [[bk:romanus-cbi:116-117]]. The Bhamo garrison fired off its ammunition on the night of 14 December and slipped away, and the town was occupied on 15 December [[bk:romanus-cbi:122-123]].",
      "src": [
       "en:Y Force",
       "en:Battle of Northern Burma and Western Yunnan"
@@ -776,13 +846,47 @@
       "bk:hsu-chang:407",
       "bk:hsu-chang:408"
      ]
+    },
+    {
+     "from": "1938-12-01",
+     "to": "1942-04-06",
+     "place": "Duyun, Guizhou",
+     "ll": [
+      107.52,
+      26.27
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Formed in December 1938 from the Finance Ministry's Tax Police General Corps and stationed at Duyun [[bk:qi-nra-yange:554]]. Japanese intelligence in April 1942 reported it leaving Xingyi in Guizhou on 7 April for Burma [[bk:senshi-005:360]].",
+     "src": [
+      "bk:qi-nra-yange:554",
+      "bk:senshi-005:360"
+     ]
     }
    ],
-   "note": "Sun Li-jen's division (ex-Salt Gendarmerie): the only 1942 Chinese unit to retreat into India intact, then the core of X Force and the New 1st Army.",
+   "note": "Sun Li-jen's division (ex-Salt Gendarmerie): the only 1942 Chinese unit to retreat into India intact, then the core of X Force and the New 1st Army. It was formed in December 1938 from the Finance Ministry's Tax Police General Corps under Sun Liren and stationed at Duyun, Guizhou [[bk:qi-nra-yange:554]]. The New 1st Army was formed in January 1943 from the New 22nd, New 38th and New 30th Divisions, and Sun Liren took over the army on 1 May 1944 [[bk:qi-nra-yange:603]].",
    "src": [
     "zh:中国远征军",
     "en:Y Force",
-    "en:Battle of Northern Burma and Western Yunnan"
+    "en:Battle of Northern Burma and Western Yunnan",
+    "bk:qi-nra-yange:554",
+    "bk:qi-nra-yange:603",
+    "bk:senshi-005:360",
+    "bk:senshi-005:399",
+    "bk:romanus-mission:125",
+    "bk:romanus-mission:126",
+    "bk:romanus-mission:140",
+    "bk:romanus-mission:192-194",
+    "bk:romanus-mission:215",
+    "bk:romanus-command:29",
+    "bk:romanus-command:138",
+    "bk:romanus-mission:350",
+    "bk:romanus-command:46",
+    "bk:romanus-command:127",
+    "bk:romanus-command:128",
+    "bk:romanus-command:221",
+    "bk:romanus-cbi:116-117",
+    "bk:romanus-cbi:122-123"
    ]
   },
   {
@@ -803,7 +907,7 @@
      ],
      "q": "approx",
      "r": 100,
-     "note": "Left Du Yuming at Indaw, went by Mogaung and Maingkwan through the Hukawng Valley and the Naga hills. The atlas Burma map shows the 96th Division at Meiktila-Pyawbwe in the spring and then at Putao in the far north [[bk:zh-atlas:201]].",
+     "note": "Left Du Yuming at Indaw, went by Mogaung and Maingkwan through the Hukawng Valley and the Naga hills. The atlas Burma map shows the 96th Division at Meiktila-Pyawbwe in the spring and then at Putao in the far north [[bk:zh-atlas:201]]. On 18 May Chiang ordered the 5th Army, by then the 22nd and 96th Divisions and the headquarters, to take position between Myitkyina and Fort Hertz; the division went by Taro, Shingbwiyang and Fort Hertz [[bk:romanus-mission:141]].",
      "src": [
       "zh:中国远征军",
       "bk:zh-atlas:201"
@@ -827,7 +931,8 @@
    ],
    "note": "Division of the 5th Army that retreated to China via the far north of Burma, the longest route.",
    "src": [
-    "zh:中国远征军"
+    "zh:中国远征军",
+    "bk:romanus-mission:141"
    ]
   },
   {
@@ -839,7 +944,7 @@
    "parent": null,
    "rows": [
     {
-     "from": "1943-03-15",
+     "from": "1943-01-01",
      "to": "1943-09-30",
      "place": "Ramgarh, Bihar (India)",
      "ll": [
@@ -848,9 +953,11 @@
      ],
      "q": "approx",
      "r": 50,
-     "note": "Formed at Ramgarh in March 1943 under Zheng Dongguo (New 38th, New 22nd, later New 30th Divisions) and trained with US equipment.",
+     "note": "Formed at Ramgarh in January 1943 under Zheng Dongguo (Qiu Qingquan was named first but did not come) and trained with US equipment; 戚厚杰 lists the New 22nd, New 38th and New 30th Divisions as its first formations, while Stilwell's January 1943 programme names the 22nd and 38th in combat training there [[bk:qi-nra-yange:603]] [[bk:romanus-mission:264]].",
      "src": [
-      "zh:中国远征军"
+      "zh:中国远征军",
+      "bk:qi-nra-yange:603",
+      "bk:romanus-mission:264"
      ]
     },
     {
@@ -867,7 +974,7 @@
       "d18"
      ],
      "ev": "hukawng",
-     "note": "Opened the northern Burma offensive from Ledo; Yupang, Maingkwan and Walawbum. The chronology records the Chinese Expeditionary Force re-entering the Hukawng Valley on 10 January 1944 [[bk:peattie-battle:21]]; Asano says X-Force opened the advance in November 1943 and the fighting resumed in earnest in February 1944 [[bk:peattie-battle:367]]. Atlas dates: the Chinese Army in India began the northern Burma offensive in late October 1943 and cleared the Hukawng Valley and took the Jambu Bum pass in March 1944 [[bk:zh-atlas:231]]. Contradictory timing from the Japanese side: Hayashi has the Chinese First Army (two or three divisions) attacking the 18th Division and advancing to the Kamaing district 'from about the middle of January 1944' [[bk:hayashi-kogun:95]], earlier than the Walawbum-Maingkwan fighting of Feb-March in the row; and has Chinese troops reach Kamaing in pursuit on 16 June [[bk:hayashi-kogun:97]]. Not reconciled.",
+     "note": "Opened the northern Burma offensive from Ledo; Yupang, Maingkwan and Walawbum. The chronology records the Chinese Expeditionary Force re-entering the Hukawng Valley on 10 January 1944 [[bk:peattie-battle:21]]; Asano says X-Force opened the advance in November 1943 and the fighting resumed in earnest in February 1944 [[bk:peattie-battle:367]]. Atlas dates: the Chinese Army in India began the northern Burma offensive in late October 1943 and cleared the Hukawng Valley and took the Jambu Bum pass in March 1944 [[bk:zh-atlas:231]]. Contradictory timing from the Japanese side: Hayashi has the Chinese First Army (two or three divisions) attacking the 18th Division and advancing to the Kamaing district 'from about the middle of January 1944' [[bk:hayashi-kogun:95]], earlier than the Walawbum-Maingkwan fighting of Feb-March in the row; and has Chinese troops reach Kamaing in pursuit on 16 June [[bk:hayashi-kogun:97]]. Not reconciled. Stilwell took post in north Burma at the end of December 1943 to command the army himself, reaching Shingbwiyang on 21 December [[bk:romanus-command:82]] [[bk:romanus-command:124]]; Chiang inspected it at Ramgarh on 30 November [[bk:romanus-command:66]].",
      "src": [
       "zh:中国远征军",
       "en:Battle of Northern Burma and Western Yunnan",
@@ -960,7 +1067,7 @@
      "vs": [
       "a33"
      ],
-     "note": "Took Hsenwi and Lashio.",
+     "note": "Took Hsenwi and Lashio. Advancing from the Hosi-Namhpakka area the army found Kutkai abandoned on 19 February; the 56th Division fought only delaying actions at Lashio on 6-7 March [[bk:romanus-cbi:227]]. After the Hsipaw link-up on 24 March the Chinese were pulled back to the Myitkyina area [[bk:romanus-cbi:230]].",
      "src": [
       "zh:中国远征军",
       "en:Battle of Northern Burma and Western Yunnan"
@@ -970,7 +1077,20 @@
    "note": "Main body of the Chinese Army in India (X Force), under Zheng Dongguo then Sun Li-jen (from August 1944).",
    "src": [
     "zh:中国远征军",
-    "en:Battle of Northern Burma and Western Yunnan"
+    "en:Battle of Northern Burma and Western Yunnan",
+    "bk:qi-nra-yange:603",
+    "bk:romanus-mission:264",
+    "bk:romanus-command:29",
+    "bk:romanus-command:82",
+    "bk:romanus-command:139",
+    "bk:romanus-cbi:32-33",
+    "bk:romanus-command:124",
+    "bk:romanus-command:66",
+    "bk:romanus-cbi:227",
+    "bk:romanus-cbi:230"
+   ],
+   "uncertain": [
+    "Commander from 1944: 戚厚杰 has Sun Liren taking over the army on 1 May 1944 [[bk:qi-nra-yange:603]], where this unit's note has Sun from August 1944; Romanus has Zheng Dongguo already vice-commander of the Chinese Army in India by April 1944 [[bk:romanus-command:139]] and Sun Liren commanding the army in October 1944 [[bk:romanus-cbi:32-33]]. The note is left."
    ]
   },
   {
@@ -1043,7 +1163,11 @@
     "zh:中国远征军",
     "en:Battle of West Hunan",
     "bk:peattie-battle:366",
-    "bk:peattie-battle:368"
+    "bk:peattie-battle:368",
+    "bk:qi-nra-yange:603"
+   ],
+   "uncertain": [
+    "Formation of the army: 戚厚杰 has the New 6th Army formed in May 1944 from the 14th, 50th and New 22nd Divisions under Liao Yaoxiang [[bk:qi-nra-yange:603]], as against the August 1944 of the English-language source on this page; Peattie already finds it in February 1944. The dates are left."
    ]
   },
   {
@@ -1211,7 +1335,7 @@
       "d56"
      ],
      "ev": "hukawng",
-     "note": "Elements (41st and 42nd Regiments) flown in; listed in the NCAC order of battle. Atlas text: with the 50th Division, flown to India in early April 1944 [[bk:zh-atlas:231]].",
+     "note": "Elements (41st and 42nd Regiments) flown in; listed in the NCAC order of battle. Atlas text: with the 50th Division, flown to India in early April 1944 [[bk:zh-atlas:231]]. At Stilwell's request of 1 April 1944 Chiang agreed to fly the 14th Division after the 50th; its men began arriving at the Hump airfields in the week of 15 April [[bk:romanus-command:202]]. At Myitkyina its 42nd Regiment attacked with the 150th on 3 June and again on 10-17 June [[bk:romanus-command:244]].",
      "src": [
       "ja:ミイトキーナの戦い",
       "en:Siege of Myitkyina",
@@ -1250,15 +1374,20 @@
       "a20"
      ],
      "ev": "zhijiang",
-     "note": "Division of the New 6th Army in the order of battle for West Hunan.",
+     "note": "Division of the New 6th Army in the order of battle for West Hunan. The airlift to Zhijiang (Operation ROOSTER) began on 21 April 1945; the division followed by truck, and some 3,750 of its men reached Anjiang a few days after 29 April [[bk:romanus-cbi:279]].",
      "src": [
       "en:Battle of West Hunan"
      ]
     }
    ],
-   "note": "Division of the 54th Army flown to India in 1944 and then to the New 6th Army.",
+   "note": "Division of the 54th Army flown to India in 1944 and then to the New 6th Army. It was reformed on 7 November 1930 from the 3rd Training Division under Qian Dajun [[bk:qi-nra-yange:161]]; Chen Lie commanded it in 1937, Que Hanqian from June 1939 and Long Tianwu from April 1944, when it passed to the New 6th Army [[bk:qi-nra-yange:557]].",
    "src": [
-    "zh:中国远征军"
+    "zh:中国远征军",
+    "bk:qi-nra-yange:161",
+    "bk:qi-nra-yange:557",
+    "bk:romanus-command:202",
+    "bk:romanus-command:244",
+    "bk:romanus-cbi:279"
    ]
   },
   {
@@ -1474,14 +1603,16 @@
       "d56"
      ],
      "ev": "salween",
-     "note": "Besieged the Japanese 148th Infantry Regiment (about 2,000 men) in Tengchong; army group commander Huo Kuizhang reported the fall on 14 September. Tengchong fell 14 September per Zang (a week after Songshan, [[bk:peattie-battle:390]]) and the chronology [[bk:peattie-battle:23]]; Asano says the last 300 defenders perished in a banzai charge on 13 September [[bk:peattie-battle:380]]. Atlas text: Songshan, Tengchong and Pingga were recaptured in September 1944 [[bk:zh-atlas:233]].",
+     "note": "Besieged the Japanese 148th Infantry Regiment (about 2,000 men) in Tengchong; army group commander Huo Kuizhang reported the fall on 14 September. Tengchong fell 14 September per Zang (a week after Songshan, [[bk:peattie-battle:390]]) and the chronology [[bk:peattie-battle:23]]; Asano says the last 300 defenders perished in a banzai charge on 13 September [[bk:peattie-battle:380]]. Atlas text: Songshan, Tengchong and Pingga were recaptured in September 1944 [[bk:zh-atlas:233]]. Romanus: the siege opened on 26 June with B-25 strikes, the infantry attack began on 2 July, and after air strikes breached the south-east wall on 2 August the Chinese entered the city on 4 August [[bk:romanus-command:391]] [[bk:romanus-command:394]].",
      "src": [
       "ja:拉孟・騰越の戦い",
       "ja:断作戦",
       "bk:peattie-battle:390",
       "bk:peattie-battle:23",
       "bk:peattie-battle:380",
-      "bk:zh-atlas:233"
+      "bk:zh-atlas:233",
+      "bk:romanus-command:391",
+      "bk:romanus-command:394"
      ]
     }
    ],
@@ -1523,6 +1654,23 @@
       "bk:hsu-chang:409",
       "bk:hsu-chang:410"
      ]
+    },
+    {
+     "from": "1945-02-01",
+     "to": "1945-05-25",
+     "place": "Kunming area, Yunnan",
+     "ll": [
+      102.72,
+      25.04
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "In the Reserve Command under Du Yuming with the 5th, New 6th and 54th Armies; Li Mi commanded it from January 1945. Its Honor 1st and 103rd Divisions were badly malnourished [[bk:romanus-cbi:266]] [[bk:qi-nra-yange:599]]. In May it was still rated at 80 percent of its US weapons [[bk:romanus-cbi:268]].",
+     "src": [
+      "bk:romanus-cbi:266",
+      "bk:qi-nra-yange:599",
+      "bk:romanus-cbi:268"
+     ]
     }
    ],
    "note": "Army directly under the Y Force HQ (Honor 1st, 82nd, 103rd Divisions), the main assault force at Songshan.",
@@ -1540,7 +1688,7 @@
    "parent": "c-ag11",
    "rows": [
     {
-     "from": "1942-05-10",
+     "from": "1942-06-01",
      "to": "1944-05-10",
      "place": "East bank of the Salween (Baoshan region)",
      "ll": [
@@ -1578,6 +1726,25 @@
       "bk:hsu-chang:409",
       "bk:hsu-chang:410"
      ]
+    },
+    {
+     "from": "1942-05-09",
+     "to": "1942-05-31",
+     "place": "Longling and Pingjia, west of the Salween",
+     "ll": [
+      98.7,
+      24.6
+     ],
+     "q": "approx",
+     "r": 40,
+     "vs": [
+      "d56"
+     ],
+     "note": "Attacked toward Longling on 9 May with the 87th and 36th Divisions (the 88th in reserve at Baoshan); the 87th was thrown back to the Huitong Bridge, then from 15 May the counterattack took Pingjia and neared Longling in confused fighting until the end of May [[bk:senshi-005:459]] [[bk:romanus-mission:147]].",
+     "src": [
+      "bk:senshi-005:459",
+      "bk:romanus-mission:147"
+     ]
     }
    ],
    "note": "Army under Zhong Bin (87th, 88th, New 28th Divisions) of the 11th Army Group.",
@@ -1613,12 +1780,48 @@
       "ja:拉孟・騰越の戦い",
       "en:Battle of Northern Burma and Western Yunnan"
      ]
+    },
+    {
+     "from": "1944-05-11",
+     "to": "1944-06-26",
+     "place": "Mamian Pass and the upper Shweli valley, toward Tengchong",
+     "ll": [
+      98.5,
+      25.0
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Crossing the Salween with the 53rd Army, the 54th Army sent its 593rd Regiment through Mamian Pass into the Shweli valley; Jietou was occupied on 2 June, the last pillboxes at Chaigongtang were blown on 13 June, and the Japanese left Qiaotoujie on 14 June before the army turned toward Tengchong. [[bk:romanus-command:330]] [[bk:romanus-command:345]]",
+     "src": [
+      "bk:romanus-command:330",
+      "bk:romanus-command:345"
+     ]
+    },
+    {
+     "from": "1945-02-01",
+     "to": "1945-05-25",
+     "place": "Kunming area, Yunnan (Reserve Command)",
+     "ll": [
+      102.718,
+      25.039
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "In February 1945 Du Yuming's Reserve Command near Kunming held the 5th, New 6th, 8th and 54th Armies; on 25 May the 54th Army's 8th, 36th and 198th Divisions had received 85, 70 and 40 percent of their US weapons. [[bk:romanus-cbi:266]] [[bk:romanus-cbi:268]]",
+     "src": [
+      "bk:romanus-cbi:266",
+      "bk:romanus-cbi:268"
+     ]
     }
    ],
    "note": "Army of the 20th Army Group; its 14th and 50th Divisions went to Burma in 1944.",
    "src": [
     "ja:拉孟・騰越の戦い",
-    "zh:中国远征军"
+    "zh:中国远征军",
+    "bk:romanus-command:330",
+    "bk:romanus-command:345",
+    "bk:romanus-cbi:266",
+    "bk:romanus-cbi:268"
    ]
   },
   {
@@ -2090,7 +2293,7 @@
       "a20"
      ],
      "ev": "zhijiang",
-     "note": "18th Army (Hu Lien: 11th, 18th, 118th Divisions) moved into the Japanese rear from the north. The atlas map labels the 18th Army (118th Division) between Shanmen and Tianxiangqiao, south of the Japanese 118th Division's route; the 94th Army's divisions (5th, 121st, 193rd) are drawn south-west at Wugang and Wangfuqiao [[bk:zh-atlas:253]]. Hsu and Chang: the 18th Army (11th and 118th Divisions) raced south from Changde and Taoyuan [[bk:hsu-chang:459]][[bk:hsu-chang:460]].",
+     "note": "18th Army (Hu Lien: 11th, 18th, 118th Divisions) moved into the Japanese rear from the north. The atlas map labels the 18th Army (118th Division) between Shanmen and Tianxiangqiao, south of the Japanese 118th Division's route; the 94th Army's divisions (5th, 121st, 193rd) are drawn south-west at Wugang and Wangfuqiao [[bk:zh-atlas:253]]. Hsu and Chang: the 18th Army (11th and 118th Divisions) raced south from Changde and Taoyuan [[bk:hsu-chang:459]][[bk:hsu-chang:460]]. It marched from Taoyuan near Changde and was diverted to Baima Shan, north of Shanmen [[bk:romanus-cbi:279]]; on 11 May its 11th Division retook Shanmen [[bk:romanus-cbi:286]].",
      "src": [
       "en:Battle of West Hunan",
       "bk:zh-atlas:253",
@@ -2868,7 +3071,7 @@
      ]
     }
    ],
-   "note": "Group (兵團) labelled on the atlas Changde map; its army numbers are not printed, and the book does not say which army it is.",
+   "note": "Group (兵團) labelled on the atlas Changde map; its army numbers are not printed, and the atlas does not say which army it is.",
    "src": [
     "bk:zh-atlas:199"
    ]
@@ -3402,9 +3605,10 @@
      "q": "sure",
      "r": 0,
      "ev": "ichigo3",
-     "note": "The 64th Army retook Nanning on 27 May 1945; the 156th Division took Longzhou on 6 June [[bk:hsu-chang:464]].",
+     "note": "The 64th Army retook Nanning on 27 May 1945; the 156th Division took Longzhou on 6 June [[bk:hsu-chang:464]]. Romanus dates the Chinese entry to the day before, 26 May, when the Japanese rear guard was driven out [[bk:romanus-cbi:355]].",
      "src": [
-      "bk:hsu-chang:464"
+      "bk:hsu-chang:464",
+      "bk:romanus-cbi:355"
      ]
     }
    ],

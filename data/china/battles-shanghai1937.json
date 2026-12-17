@@ -61,12 +61,14 @@
      ]
     }
    ],
-   "note": "Luo Zhuoying's group army; the name 15th Army Group is reused elsewhere in 1939-41, hence the separate id.",
+   "note": "Luo Zhuoying's group army; the name 15th Army Group is reused elsewhere in 1939-41, hence the separate id. Its 54th Army was formed on 17 October 1937 at Jiading under Huo Kuizhang with the 14th Division and army troops, and the 26th Army under Xiao Zhichu also served in it at Shanghai [[bk:qi-nra-yange:476]]. Kangzhan lists a '15th Army' with the 23rd, 53rd, 102nd and 103rd Divisions in it, a label that does not fit the 15th Army of Shanxi [[bk:ness-kangzhan:699]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "en:Battle of Shanghai",
-    "bk:peattie-battle:149"
+    "bk:peattie-battle:149",
+    "bk:qi-nra-yange:476",
+    "bk:ness-kangzhan:699"
    ],
    "parents": [
     {
@@ -148,7 +150,7 @@
      "q": "approx",
      "r": 50,
      "ev": "nanjing",
-     "note": "The 2nd Army (41st and 48th Divisions) was one of the units ordered in after 26 November to reinforce Nanjing; the book gives no exact dates or sector.",
+     "note": "The 2nd Army (41st and 48th Divisions) was one of the units ordered in after 26 November to reinforce Nanjing; Hsu and Chang give no exact dates or sector.",
      "src": [
       "bk:hsu-chang:212",
       "bk:hsu-chang:213"
@@ -319,10 +321,12 @@
      ]
     }
    ],
-   "note": "Sichuan army of Yang Sen in the Left Wing Force. Id suffix because c-a20 is the 20th Army Corps of 1938.",
+   "note": "Sichuan army of Yang Sen in the Left Wing Force. Id suffix because c-a20 is the 20th Army Corps of 1938. Dorn and Kangzhan both place it under Xue Yue's 19th Army Group in the Left Wing Force, with the 133rd and 134th Divisions [[bk:dorn-sino:412-414]] [[bk:ness-kangzhan:699]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
-    "en:Battle of Shanghai"
+    "en:Battle of Shanghai",
+    "bk:dorn-sino:412-414",
+    "bk:ness-kangzhan:699"
    ]
   },
   {
@@ -404,9 +408,11 @@
      ]
     }
    ],
-   "note": "Tao Guang's army; separate id as the 1940-42 28th Army may be another lineage.",
+   "note": "Tao Guang's army; separate id as the 1940-42 28th Army may be another lineage. Dorn and Kangzhan both have it in Zhang Fakui's 8th Army Group, Right Wing Force, under Tao Guang with the 62nd and 63rd Divisions [[bk:dorn-sino:411-412]] [[bk:ness-kangzhan:698-699]].",
    "src": [
-    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "bk:dorn-sino:411-412",
+    "bk:ness-kangzhan:698-699"
    ]
   },
   {
@@ -499,10 +505,12 @@
      ]
     }
    ],
-   "note": "Sichuan Army formation of one division (26th); arrived 14 October. Separate id since the 1941 43rd Army may be a different lineage.",
+   "note": "Sichuan Army formation of one division (26th); arrived 14 October. Separate id since the 1941 43rd Army may be a different lineage. Dorn and Kangzhan place it, under Guo Rudong with the 26th Division, in the River Defence Force under Liu Xing, below Nanjing [[bk:dorn-sino:413-414]] [[bk:ness-kangzhan:699-700]].",
    "src": [
     "en:Battle of Shanghai",
-    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "bk:dorn-sino:413-414",
+    "bk:ness-kangzhan:699-700"
    ]
   },
   {
@@ -891,6 +899,23 @@
       "ja:南京戦",
       "en:Battle of Nanking"
      ]
+    },
+    {
+     "from": "1937-09-12",
+     "to": "1937-11-08",
+     "place": "Shanghai front, Jiangsu",
+     "ll": [
+      121.46,
+      31.22
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Formed on 12 September 1937 from the 87th Division under Wang Jingjiu, in Zhu Shaoliang's 9th Army Group at Shanghai [[bk:qi-nra-yange:442]]; the Central Force order of battle lists it as the 71st Corps with the 87th Division [[bk:dorn-sino:412]].",
+     "src": [
+      "bk:qi-nra-yange:442",
+      "bk:dorn-sino:412",
+      "bk:ness-kangzhan:699"
+     ]
     }
    ],
    "note": "",
@@ -970,9 +995,11 @@
      ]
     }
    ],
-   "note": "Huang Jie's army. Separate id since later 8th Army may be a different lineage.",
+   "note": "Huang Jie's army. Separate id since later 8th Army may be a different lineage. Dorn and Kangzhan have it, under Huang Jie with the 61st Division and the Salt Gabelle Division, in Zhu Shaoliang's 9th Army Group, Central Force [[bk:dorn-sino:412]] [[bk:ness-kangzhan:699]].",
    "src": [
-    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "bk:dorn-sino:412",
+    "bk:ness-kangzhan:699"
    ],
    "parents": [
     {
@@ -1152,19 +1179,25 @@
      ]
     }
    ],
-   "note": "Central Army division of the 1st Army (Hu Zongnan). Li Tiejun commanded it in September 1937 [[bk:hsu-chang:201]] [[bk:guo-zhengmian:p0552]].",
+   "note": "Central Army division of the 1st Army (Hu Zongnan). Li Tiejun commanded it in September 1937 [[bk:hsu-chang:201]] [[bk:guo-zhengmian:p0552]]. Hu Zongnan commanded it in 1935 with Li Tiejun as a brigade commander; Li Tiejun became division commander on 24 April 1937 and Li Zhengxian on 12 May 1938, followed by Gao Chunyong in June 1943 and Huang Zhengcheng in July 1945 [[bk:qi-nra-yange:337]] [[bk:qi-nra-yange:439-440]] [[bk:qi-nra-yange:521-522]]. After the Shanghai battle the 1st Army came under the 17th Corps from September 1937 to July 1938 [[bk:qi-nra-yange:439-440]].",
    "src": [
     "en:Battle of Shanghai",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:hsu-chang:201",
-    "bk:guo-zhengmian:p0552"
+    "bk:guo-zhengmian:p0552",
+    "bk:qi-nra-yange:337",
+    "bk:qi-nra-yange:439-440",
+    "bk:qi-nra-yange:521-522"
    ],
    "parents": [
     {
      "id": "c-a1",
+     "from": "1935",
      "src": [
-      "bk:qi-nra-yange:521"
-     ]
+      "bk:qi-nra-yange:521",
+      "bk:qi-nra-yange:337"
+     ],
+     "note": "under the 1st Army from 1935; after Shanghai in the 17th Corps, 1937-38"
     }
    ]
   },
@@ -1202,6 +1235,22 @@
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:hsu-chang:201",
     "bk:guo-zhengmian:p0552"
+   ],
+   "parents": [
+    {
+     "id": "c-a26"
+    },
+    {
+     "id": "c-a1"
+    },
+    {
+     "id": "c-a31",
+     "from": "1935",
+     "to": "1936-07",
+     "src": [
+      "bk:qi-nra-yange:345"
+     ]
+    }
    ]
   },
   {
@@ -1232,12 +1281,15 @@
      ]
     }
    ],
-   "note": "Division of the 1st Army. Li Wen commanded it [[bk:hsu-chang:201]] [[bk:guo-zhengmian:p0552]].",
+   "note": "Division of the 1st Army. Li Wen commanded it [[bk:hsu-chang:201]] [[bk:guo-zhengmian:p0552]]. This is the division re-formed in September 1936 from the 1st Division's independent brigade under Ding Delong [[bk:qi-nra-yange:337]]. Commanders: Li Wen from May 1937; Liu Anqi from 7 July 1938; Han Xihou from September 1940; Xu Liangyu from June 1941; Xue Minquan from January 1945; Xu Liangyu again from May 1945 [[bk:qi-nra-yange:440]] [[bk:qi-nra-yange:522]]. (The 78th Division of the 19th Route Army in 1932 was a different formation.)",
    "src": [
     "en:Battle of Shanghai",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:hsu-chang:201",
-    "bk:guo-zhengmian:p0552"
+    "bk:guo-zhengmian:p0552",
+    "bk:qi-nra-yange:337",
+    "bk:qi-nra-yange:440",
+    "bk:qi-nra-yange:522"
    ],
    "parents": [
     {
@@ -1345,16 +1397,50 @@
      "src": [
       "en:Battle of Shanghai"
      ]
+    },
+    {
+     "from": "1939-04-23",
+     "to": "1939-04-26",
+     "place": "South of Nanchang, Jiangxi (Xincunxu, Xiliangshan)",
+     "ll": [
+      115.85,
+      28.5
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "With the 10th Reserve Division of the 32nd Army Group it attacked Xincunxu and Xiliangshan south of Nanchang on 23 April 1939 [[bk:dorn-sino:257]].",
+     "src": [
+      "bk:dorn-sino:257"
+     ]
+    },
+    {
+     "from": "1939-12-16",
+     "to": "1939-12-20",
+     "place": "South bank of the Yangtze, Wuhu to Jiujiang",
+     "ll": [
+      116.5,
+      30.2
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "In the winter offensive the division and the 10th Reserve Division went forward with the 23rd Army Group, were caught by Japanese outposts and gunboats, and were relieved on 20 December 1939 [[bk:dorn-sino:308]].",
+     "src": [
+      "bk:dorn-sino:308"
+     ]
     }
    ],
-   "note": "Listed in 10th Group Army (early) and 21st Group Army (later); positions in between not given. Not to be confused with the Japanese 16th Division. Peng Weiren commanded it on 6 September 1937 [[bk:guo-zhengmian:p0552]]. Guo's later table has it in Tao Zhiyue's 8th Army under Peng Songling [[bk:guo-zhengmian:p0556]], and Hsu and Chang also print Peng Sung-ling for the 16th Division, among the 21st Group Army units [[bk:hsu-chang:201]].",
+   "note": "Listed in 10th Group Army (early) and 21st Group Army (later); positions in between not given. Not to be confused with the Japanese 16th Division. Peng Weiren commanded it on 6 September 1937 [[bk:guo-zhengmian:p0552]]. Guo's later table has it in Tao Zhiyue's 8th Army under Peng Songling [[bk:guo-zhengmian:p0556]], and Hsu and Chang also print Peng Sung-ling for the 16th Division, among the 21st Group Army units [[bk:hsu-chang:201]]. Commanders: Zhang Liangji from August 1934, Peng Songling (undated), Du Daozhou from May 1939, Cao Zhenduo from November 1940, Tang Su from September 1942 [[bk:qi-nra-yange:558]]. In the Hunan 28th Army from 1931 [[bk:qi-nra-yange:278]], and in the 86th Army from July 1939 according to Qi's 28th Army entry [[bk:qi-nra-yange:533]], although Qi's entry for the division itself dates the transfer to November 1940 [[bk:qi-nra-yange:558]]; it went to the 75th Army in 1943 [[bk:qi-nra-yange:551]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "en:Battle of Shanghai",
     "bk:guo-zhengmian:p0552",
     "bk:guo-zhengmian:p0556",
-    "bk:hsu-chang:201"
+    "bk:hsu-chang:201",
+    "bk:qi-nra-yange:278",
+    "bk:qi-nra-yange:551",
+    "bk:qi-nra-yange:558",
+    "bk:qi-nra-yange:533"
    ],
    "parents": [
     {
@@ -1383,6 +1469,24 @@
     {
      "id": "c-ag10",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a28",
+     "from": "1931",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:278",
+      "bk:qi-nra-yange:344"
+     ]
+    },
+    {
+     "id": "c-a86",
+     "from": "1939-07",
+     "to": "1943",
+     "src": [
+      "bk:qi-nra-yange:533",
+      "bk:qi-nra-yange:551"
+     ]
     }
    ]
   },
@@ -1414,11 +1518,17 @@
      ]
     }
    ],
-   "note": "Listed in the 15th Group Army (Left Wing Force). Tao Zhiyue headed it in the 6 September 1937 order of battle [[bk:guo-zhengmian:p0552]].",
+   "note": "Listed in the 15th Group Army (Left Wing Force). Tao Zhiyue headed it in the 6 September 1937 order of battle [[bk:guo-zhengmian:p0552]]. Formed in 1928 from the 40th Army under Zhu Shaoliang; Mao Bingwen commanded it from September 1929 and Tao Zhiyue from August 1932 [[bk:qi-nra-yange:144]] [[bk:qi-nra-yange:159]] [[bk:qi-nra-yange:280]]. Zeng Zhiyuan took it in July 1938, Yuan Pu in February 1939 and Wu Jun in June 1943 [[bk:qi-nra-yange:482]] [[bk:qi-nra-yange:566]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "en:Battle of Shanghai",
-    "bk:guo-zhengmian:p0552"
+    "bk:guo-zhengmian:p0552",
+    "bk:qi-nra-yange:144",
+    "bk:qi-nra-yange:159",
+    "bk:qi-nra-yange:280",
+    "bk:qi-nra-yange:482",
+    "bk:qi-nra-yange:566",
+    "bk:qi-nra-yange:346"
    ],
    "parents": [
     {
@@ -1431,7 +1541,27 @@
     {
      "id": "c-ag15-37",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a37",
+     "from": "1932-08",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:280",
+      "bk:qi-nra-yange:346"
+     ]
+    },
+    {
+     "id": "c-a57",
+     "from": "1941",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:566"
+     ]
     }
+   ],
+   "uncertain": [
+    "Parent army after 1941: Qi gives the 57th Army from autumn 1941 and the 54th Army from 1945 [[bk:qi-nra-yange:566]]; other accounts place it elsewhere."
    ]
   },
   {
@@ -1462,7 +1592,7 @@
      ]
     }
    ],
-   "note": "Listed in the 15th Group Army (Left Wing Force). Luo Lin commanded it [[bk:guo-zhengmian:p0552]] [[bk:guo-zhengmian:p0556]].",
+   "note": "Listed in the 15th Group Army (Left Wing Force). Luo Lin commanded it [[bk:guo-zhengmian:p0552]] [[bk:guo-zhengmian:p0556]]. Commanders: Luo Lin; Peng Weiren from January 1938 [[bk:qi-nra-yange:471]]; Liu Jiming; Han Jun from March 1941; Tang Shenghai from April 1944 [[bk:qi-nra-yange:548]]. It joined the 73rd Army in June 1938 [[bk:qi-nra-yange:471]]. On 15 November 1944 it had 285 combat officers and 4,429 enlisted, 6,744 men in all with non-combat staff [[bk:ness-kangzhan:811]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "en:Battle of Shanghai",
@@ -1512,14 +1642,34 @@
      "src": [
       "en:Battle of Nanking"
      ]
+    },
+    {
+     "from": "1944-07-13",
+     "to": "1944-07-14",
+     "place": "Dadongxu, north of Qingyuan, Guangdong",
+     "ll": [
+      113.03,
+      23.8
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Headquarters and part of the 475th Regiment were encircled with the 64th Army at Dadongxu by the 104th Division [[bk:senshi-030:71]].",
+     "src": [
+      "bk:senshi-030:71"
+     ],
+     "vs": [
+      "d104"
+     ]
     }
    ],
-   "note": "Guangdong division of the 66th Army (Ye Zhao). Tan Sui commanded it [[bk:guo-zhengmian:p0552]] [[bk:guo-zhengmian:p0555]].",
+   "note": "Guangdong division of the 66th Army (Ye Zhao). Tan Sui commanded it [[bk:guo-zhengmian:p0552]] [[bk:guo-zhengmian:p0555]]. Formed in the Guangdong reorganization of 7 August 1936 under Tan Sui [[bk:qi-nra-yange:353]]; Chen Ji succeeded him in October 1938 [[bk:qi-nra-yange:469]].",
    "src": [
     "en:Battle of Shanghai",
     "en:Battle of Nanking",
     "bk:guo-zhengmian:p0552",
-    "bk:guo-zhengmian:p0555"
+    "bk:guo-zhengmian:p0555",
+    "bk:qi-nra-yange:353",
+    "bk:qi-nra-yange:469"
    ],
    "parents": [
     {
@@ -1528,6 +1678,13 @@
      "src": [
       "bk:qi-nra-yange:540"
      ]
+    },
+    {
+     "id": "c-a64",
+     "src": [
+      "bk:qi-nra-yange:540"
+     ],
+     "note": "Commanders: Guan Wei from October 1939, Liu Shaowu from January 1942 (confirmed July 1942)."
     }
    ]
   },
@@ -1594,10 +1751,12 @@
      ]
     }
    ],
-   "note": "Guangdong division (commander Ye Zhao) of the 66th Army.",
+   "note": "Guangdong division (commander Ye Zhao) of the 66th Army. Formed in the Guangdong reorganization of 7 August 1936 [[bk:qi-nra-yange:353]]. Ye Zhao commanded the 66th Army; Hua Zhenzhong took over the division in February 1938 [[bk:qi-nra-yange:469]].",
    "src": [
     "en:Battle of Shanghai",
-    "en:Battle of Nanking"
+    "en:Battle of Nanking",
+    "bk:qi-nra-yange:353",
+    "bk:qi-nra-yange:469"
    ],
    "parents": [
     {
@@ -1643,10 +1802,13 @@
      ]
     }
    ],
-   "note": "Hunan Army division of Wan Yaohuang's 25th Army. Not the Japanese 13th Division.",
+   "note": "Hunan Army division of Wan Yaohuang's 25th Army. Not the Japanese 13th Division. Wan Yaohuang commanded it as well as the army from 1935, and Wu Liangshen from November 1937 [[bk:qi-nra-yange:343]] [[bk:qi-nra-yange:470]]. In 1943 it moved from the 75th Army to the 86th, under Cao Jinlun and later Jin Lisan, Luo Xianda from June 1945 [[bk:qi-nra-yange:551]].",
    "src": [
     "en:Battle of Shanghai",
-    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "bk:qi-nra-yange:343",
+    "bk:qi-nra-yange:470",
+    "bk:qi-nra-yange:551"
    ]
   },
   {
@@ -1786,11 +1948,14 @@
      ]
     }
    ],
-   "note": "Not the 67th Army (Northeastern Army), which was a different formation.",
+   "note": "Not the 67th Army (Northeastern Army), which was a different formation. Commanders: Luo Zhuoying (concurrently) and Li Shusen from January 1936; Huang Wei from September 1937; Mo Yushuo from April 1938; Chen Yiding from March 1942; Luo Xianda from February 1943; Li Xuezheng from June 1945 [[bk:qi-nra-yange:342]] [[bk:qi-nra-yange:454]] [[bk:qi-nra-yange:551]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
-    "en:Battle of Shanghai"
+    "en:Battle of Shanghai",
+    "bk:qi-nra-yange:342",
+    "bk:qi-nra-yange:454",
+    "bk:qi-nra-yange:551"
    ],
    "parents": [
     {
@@ -1803,7 +1968,13 @@
     },
     {
      "id": "c-a18",
-     "note": "Also given as its parent in other accounts, dates not stated."
+     "from": "1935-09",
+     "to": "1939",
+     "src": [
+      "bk:qi-nra-yange:342",
+      "bk:qi-nra-yange:454"
+     ],
+     "note": "Also given as its parent in other accounts."
     }
    ]
   },
@@ -1911,13 +2082,30 @@
      "src": [
       "en:Battle of Shanghai"
      ]
+    },
+    {
+     "from": "1937-08-11",
+     "to": "1937-08-19",
+     "place": "Pudong, Shanghai",
+     "ll": [
+      121.55,
+      31.2
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "Moved with the 55th and 56th Divisions on Pudong on 11 August 1937 [[bk:dorn-sino:69]].",
+     "src": [
+      "bk:dorn-sino:69"
+     ]
     }
    ],
-   "note": "Division of the 69th Army (Yuan Chaochang); separate id since the 1943 57th Division is another lineage.",
+   "note": "Division of the 69th Army (Yuan Chaochang); separate id since the 1943 57th Division is another lineage. Commanders: Ruan Zhaochang, then Shi Zhongcheng from February 1938 [[bk:qi-nra-yange:442]]. With the 55th Division it formed the first 69th Army on 31 August 1937 [[bk:qi-nra-yange:441]].",
    "src": [
     "en:Battle of Shanghai",
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
-    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "bk:qi-nra-yange:441",
+    "bk:qi-nra-yange:442"
    ]
   },
   {
@@ -2015,12 +2203,26 @@
      ]
     }
    ],
-   "note": "Division of the 39th Army. Liu Shangzhi commanded the division, and Liu Heting the army [[bk:hsu-chang:201]] [[bk:guo-zhengmian:p0552]].",
+   "note": "Division of the 39th Army. Liu Shangzhi commanded the division, and Liu Heting the army [[bk:hsu-chang:201]] [[bk:guo-zhengmian:p0552]]. Commanders: Liu Heding until 1935, Liu Shangzhi from December 1935; Feng Bangzhen from January 1939; Li Dingzhang from September 1939 (confirmed February 1940); Kong Haikun from August 1942 [[bk:qi-nra-yange:347]] [[bk:qi-nra-yange:550]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:hsu-chang:201",
-    "bk:guo-zhengmian:p0552"
+    "bk:guo-zhengmian:p0552",
+    "bk:qi-nra-yange:347",
+    "bk:qi-nra-yange:550",
+    "bk:qi-nra-yange:281"
+   ],
+   "parents": [
+    {
+     "id": "c-a39",
+     "from": "1933-12",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:281",
+      "bk:qi-nra-yange:347"
+     ]
+    }
    ]
   },
   {
@@ -2047,14 +2249,34 @@
       "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
       "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
      ]
+    },
+    {
+     "from": "1939-12-12",
+     "to": "1939-12-31",
+     "place": "Han River crossing toward the Yonglong River, Hubei",
+     "ll": [
+      113.44,
+      30.37
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "The 6th, 13th and 41st Divisions crossed the Han toward the Yonglong River from 12 December 1939; the 13th held Sigang and Xiantao on 17 December, the Japanese counterattacked on 22 December and by the 31st the Chinese were back west of the river [[bk:dorn-sino:312]].",
+     "src": [
+      "bk:dorn-sino:312"
+     ]
     }
    ],
-   "note": "Chinese 6th Division, not the Japanese 6th Division.",
+   "note": "Chinese 6th Division, not the Japanese 6th Division. Commanders: Chen Zhuo (August 1928), Fang Ce (February 1929), Zhao Guantao (1931), Zhou Yan; later Zhang Gong, Ding Yousong (September 1940), Shen Chengnian (November 1941), Wu Zhongzhi (October 1943) and Lin Xixiang (February 1945) [[bk:qi-nra-yange:144]] [[bk:qi-nra-yange:271]] [[bk:qi-nra-yange:558]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:guo-zhengmian:p0553",
-    "bk:hsu-chang:201"
+    "bk:hsu-chang:201",
+    "bk:qi-nra-yange:144",
+    "bk:qi-nra-yange:271",
+    "bk:qi-nra-yange:558",
+    "bk:qi-nra-yange:339",
+    "bk:dorn-sino:312"
    ],
    "parents": [
     {
@@ -2063,6 +2285,15 @@
      "to": "1945",
      "src": [
       "bk:qi-nra-yange:558"
+     ]
+    },
+    {
+     "id": "c-a8",
+     "from": "1931-06",
+     "to": "1935-08",
+     "src": [
+      "bk:qi-nra-yange:271",
+      "bk:qi-nra-yange:339"
      ]
     }
    ]
@@ -2130,12 +2361,15 @@
      ]
     }
    ],
-   "note": "Northeastern Army division in the 2nd Army. Gao Pengyun commanded it [[bk:guo-zhengmian:p0557]]; Hsu and Chang list it in a 49th Corps with the 109th Division on the Hebei front in early September 1937 [[bk:hsu-chang:192]].",
+   "note": "Northeastern Army division in the 2nd Army. Gao Pengyun commanded it [[bk:guo-zhengmian:p0557]]; Hsu and Chang list it in a 49th Corps with the 109th Division on the Hebei front in early September 1937 [[bk:hsu-chang:192]]. It was formed in March 1933 from the guard of the Beiping Branch of the Military Affairs Commission under Liu Duoquan [[bk:qi-nra-yange:291]]; the 49th Army was built on it in February 1937, with Gao Pengyun taking the division [[bk:qi-nra-yange:365-366]]. Later commanders were Wang Tiehan (to February 1941), Ying Honglun (to June 1944) and Liu Hanyu [[bk:qi-nra-yange:534]].",
    "src": [
     "en:Battle of Shanghai",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:guo-zhengmian:p0557",
-    "bk:hsu-chang:192"
+    "bk:hsu-chang:192",
+    "bk:qi-nra-yange:291",
+    "bk:qi-nra-yange:365-366",
+    "bk:qi-nra-yange:534"
    ],
    "parents": [
     {
@@ -2148,6 +2382,15 @@
     {
      "id": "c-a2",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a49",
+     "from": "1937-02",
+     "src": [
+      "bk:qi-nra-yange:365-366",
+      "bk:qi-nra-yange:534"
+     ],
+     "note": "the 49th Army, formed in February 1937 on the 105th Division as its core"
     }
    ]
   },
@@ -2195,11 +2438,13 @@
      ]
     }
    ],
-   "note": "Zhong Song's division in the 8th Army.",
+   "note": "Zhong Song's division in the 8th Army. In 1935-36 it served under Yang Bufei in northern Shaanxi and Gansu with Hu Zongnan's 1st Column against the Red Army [[bk:qi-nra-yange:351]]. In February 1938 the remnants of the 52nd Division were merged into it [[bk:qi-nra-yange:470]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
-    "en:Battle of Shanghai"
+    "en:Battle of Shanghai",
+    "bk:qi-nra-yange:351",
+    "bk:qi-nra-yange:470"
    ],
    "parents": [
     {
@@ -2242,7 +2487,7 @@
      ]
     }
    ],
-   "note": "Division in the Central Force. Dai Sixia commanded it [[bk:guo-zhengmian:p0557]].",
+   "note": "Division in the Central Force. Dai Sixia commanded it [[bk:guo-zhengmian:p0557]]. Formed in January 1929 from the 37th Army under Fan Xiji [[bk:qi-nra-yange:145]]. After heavy losses at Shanghai its remnants were merged into the 11th and 61st Divisions in January 1938, and the division was re-formed in February 1938 from the Training Brigade under Gui Yongqing; Huang Zuxun took over on 1 July 1938, Su Qiuruo in November 1942 and Li Riji in December 1943 [[bk:qi-nra-yange:440]] [[bk:qi-nra-yange:524]].",
    "src": [
     "en:Battle of Shanghai",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
@@ -2277,11 +2522,15 @@
      ]
     }
    ],
-   "note": "Division in the Left Wing Force. Wu Jianxiong commanded it [[bk:guo-zhengmian:p0557]].",
+   "note": "Division in the Left Wing Force. Wu Jianxiong commanded it [[bk:guo-zhengmian:p0557]]. It was one of the ten reorganised Guangdong divisions of August 1936, under Wu Jianxiong [[bk:qi-nra-yange:353]]; Liang Shiji took it in January 1938, and in 1940 it moved to the 62nd Army, then in 1944 to the 65th [[bk:qi-nra-yange:561]].",
    "src": [
     "en:Battle of Shanghai",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
-    "bk:guo-zhengmian:p0557"
+    "bk:guo-zhengmian:p0557",
+    "bk:qi-nra-yange:353",
+    "bk:qi-nra-yange:561",
+    "bk:qi-nra-yange:457",
+    "bk:qi-nra-yange:458"
    ],
    "parents": [
     {
@@ -2303,6 +2552,15 @@
     {
      "id": "c-ag19",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a83",
+     "from": "1937-10",
+     "src": [
+      "bk:qi-nra-yange:458",
+      "bk:qi-nra-yange:457"
+     ],
+     "note": "the 83rd Army formed in October 1937 from the 154th and 156th Divisions"
     }
    ]
   },
@@ -2421,6 +2679,22 @@
     "en:Battle of Shanghai",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:peattie-battle:152"
+   ],
+   "parents": [
+    {
+     "id": "c-a18"
+    },
+    {
+     "id": "c-ag9-37"
+    },
+    {
+     "id": "c-a22",
+     "from": "1935",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:342"
+     ]
+    }
    ]
   },
   {
@@ -2465,12 +2739,32 @@
      "src": [
       "en:Battle of Shanghai"
      ]
+    },
+    {
+     "from": "1939-04-30",
+     "to": "1939-05-09",
+     "place": "Liantang, south of Nanchang",
+     "ll": [
+      115.9,
+      28.55
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "In the 29th Corps (Chen Anbao) it retook Liantang on 30 April 1939 and fought on the southern outskirts of Nanchang until the attack halted about 9 May; Chen was killed and the division commander, Liu Yuqing, wounded [[bk:dorn-sino:258]] [[bk:lu-xinbian-2:213]].",
+     "src": [
+      "bk:dorn-sino:258",
+      "bk:lu-xinbian-2:213"
+     ]
     }
    ],
-   "note": "Sichuan division of Liu Yuqing in the 43rd Army.",
+   "note": "Sichuan division of Liu Yuqing in the 43rd Army. Commanders: Guo Rudong until October 1935 [[bk:qi-nra-yange:347]], then Liu Yuqing, who was wounded at Nanchang in 1939 [[bk:lu-xinbian-2:213]]; Liu Guangji from May 1939, Wang Kejun from November 1940 and Cao Tiange from December 1943 [[bk:qi-nra-yange:534]]. In May 1945 it was part of the 49th Army [[bk:qi-nra-yange:534]].",
    "src": [
     "en:Battle of Shanghai",
-    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "bk:qi-nra-yange:347",
+    "bk:qi-nra-yange:534",
+    "bk:lu-xinbian-2:213",
+    "bk:dorn-sino:258"
    ],
    "parents": [
     {
@@ -2490,7 +2784,14 @@
     },
     {
      "id": "c-a43-37",
-     "note": "Also given as its parent in other accounts, dates not stated."
+     "from": "1934-09",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:281",
+      "bk:qi-nra-yange:347",
+      "bk:qi-nra-yange:471"
+     ],
+     "note": "Also given as its parent in other accounts."
     }
    ]
   },
@@ -2522,11 +2823,13 @@
      ]
     }
    ],
-   "note": "Division of the 67th Army. In early September 1937 Hsu and Chang list it in Wu Keren's 67th Corps on the Hebei front, before the army was sent to Shanghai [[bk:hsu-chang:192]].",
+   "note": "Division of the 67th Army. In early September 1937 Hsu and Chang list it in Wu Keren's 67th Corps on the Hebei front, before the army was sent to Shanghai [[bk:hsu-chang:192]]. Under Liu Handong in the Northwest campaign of 1935, it later passed to Jin Kuibi, with brigades under Zhu Zhirong and Wu Qian; after the losses at Shanghai its remnants were merged into the 108th Division in January 1938 [[bk:qi-nra-yange:367]] [[bk:qi-nra-yange:454]].",
    "src": [
     "en:Battle of Shanghai",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
-    "bk:hsu-chang:192"
+    "bk:hsu-chang:192",
+    "bk:qi-nra-yange:367",
+    "bk:qi-nra-yange:454"
    ],
    "parents": [
     {
@@ -2538,7 +2841,13 @@
     },
     {
      "id": "c-a67",
-     "note": "Also given as its parent in other accounts, dates not stated."
+     "from": "1935-09",
+     "to": "1938-01",
+     "src": [
+      "bk:qi-nra-yange:367",
+      "bk:qi-nra-yange:454"
+     ],
+     "note": "6th Column, 2nd Route of the Northwest bandit-suppression army from 1935; after Shanghai its remnants were merged into the 108th Division in January 1938"
     }
    ]
   },
@@ -2623,9 +2932,24 @@
      "src": [
       "en:Battle of Shanghai"
      ]
+    },
+    {
+     "from": "1945-05-11",
+     "to": "1945-05-11",
+     "place": "Shanmen and the Zhijiang-Baoqing road, west Hunan",
+     "ll": [
+      110.0,
+      27.5
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "On 11 May 1945 it pushed the Japanese back toward Shanmen, which the 11th Division of the 18th Army then retook [[bk:romanus-cbi:286]].",
+     "src": [
+      "bk:romanus-cbi:286"
+     ]
     }
    ],
-   "note": "Division of the 28th Army (Chen Kuangchung); placed in the 10th Group Army in the early list and the 28th Army in the later one. On 18 October the Military Affairs Commission judged a landing in Hangzhou Bay a one-division sideshow, but Zhang Fakui moved the 62nd and 63rd Divisions to the bay anyway [[bk:peattie-battle:153]].",
+   "note": "Division of the 28th Army (Chen Kuangchung); placed in the 10th Group Army in the early list and the 28th Army in the later one. On 18 October the Military Affairs Commission judged a landing in Hangzhou Bay a one-division sideshow, but Zhang Fakui moved the 62nd and 63rd Divisions to the bay anyway [[bk:peattie-battle:153]]. Commanders: Chen Guangzhong; Tan Jingguo; Wang Yi from February 1939; Zhao Xitian from November 1942; Xu Zhixu from June 1944 [[bk:qi-nra-yange:351]] [[bk:qi-nra-yange:597]]. On 15 November 1944 it had 302 combat officers and 3,585 enlisted, 7,103 men in all with non-combat staff [[bk:ness-kangzhan:811]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
@@ -2677,14 +3001,35 @@
       "bk:peattie-battle:153",
       "bk:senshi-086:405"
      ]
+    },
+    {
+     "from": "1939-12-13",
+     "to": "1940-01-27",
+     "place": "Hangzhou suburbs and Xiaoshan, Zhejiang",
+     "ll": [
+      120.26,
+      30.17
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "With the 192nd Division of the 10th Army Group it entered villages and suburbs near Hangzhou on 13 December 1939; when a regiment of the Japanese 22nd Division crossed the Qiantang and took Xiaoshan on 22 January 1940, militia attacks on 25-27 January forced it back [[bk:dorn-sino:310]].",
+     "src": [
+      "bk:dorn-sino:310"
+     ],
+     "vs": [
+      "d22"
+     ]
     }
    ],
-   "note": "Division of the 28th Army.",
+   "note": "Division of the 28th Army. Formed in September 1931 by renaming the New 31st Division under Tao Guang [[bk:qi-nra-yange:259]]. Commanders: Zhong Guangren from July 1935, Tao Liu from November 1936, Liu Xunhao from March 1942, Tan Daoping acting from June 1945 [[bk:qi-nra-yange:344]] [[bk:qi-nra-yange:533]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:peattie-battle:153",
-    "bk:senshi-086:405"
+    "bk:senshi-086:405",
+    "bk:qi-nra-yange:259",
+    "bk:qi-nra-yange:344",
+    "bk:dorn-sino:310"
    ],
    "parents": [
     {
@@ -2697,6 +3042,14 @@
     {
      "id": "c-a28-37",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a28",
+     "from": "1934-11",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:344"
+     ]
     }
    ]
   },
@@ -2740,13 +3093,47 @@
      "src": [
       "en:Battle of Shanghai"
      ]
+    },
+    {
+     "from": "1937-08-11",
+     "to": "1937-08-19",
+     "place": "Pudong, Shanghai",
+     "ll": [
+      121.55,
+      31.2
+     ],
+     "q": "approx",
+     "r": 25,
+     "note": "Moved with the 56th and 57th Divisions on Pudong on 11 August 1937 [[bk:dorn-sino:69]].",
+     "src": [
+      "bk:dorn-sino:69"
+     ]
+    },
+    {
+     "from": "1939-12-15",
+     "to": "1939-12-31",
+     "place": "North of Shayang, Hubei",
+     "ll": [
+      112.59,
+      30.71
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "In the winter offensive the 55th Division and the 4th Reserve Division crossed the Han north of Shayang on the night of 15 December 1939; by 31 December the Chinese were back west of the river [[bk:dorn-sino:312]].",
+     "src": [
+      "bk:dorn-sino:312"
+     ]
     }
    ],
-   "note": "Division of the 8th Group Army.",
+   "note": "Division of the 8th Group Army. Commanders: Ruan Zhaochang until January 1934, then Li Songshan; Liu Jiming from February 1938 [[bk:qi-nra-yange:258]] [[bk:qi-nra-yange:442]]. It went to the 94th Army in February 1938 after a January refit [[bk:qi-nra-yange:442]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
-    "en:Battle of Shanghai"
+    "en:Battle of Shanghai",
+    "bk:qi-nra-yange:258",
+    "bk:qi-nra-yange:442",
+    "bk:qi-nra-yange:454",
+    "bk:qi-nra-yange:441"
    ],
    "parents": [
     {
@@ -2758,7 +3145,20 @@
     },
     {
      "id": "c-ag8",
-     "note": "Also given as its parent in other accounts, dates not stated."
+     "from": "1937-09",
+     "to": "1938-01",
+     "src": [
+      "bk:qi-nra-yange:454"
+     ],
+     "note": "Also given as its parent in other accounts."
+    },
+    {
+     "id": "c-a69",
+     "from": "1937-08-31",
+     "to": "1937-12",
+     "src": [
+      "bk:qi-nra-yange:441"
+     ]
     }
    ]
   },
@@ -2805,14 +3205,35 @@
       "bk:peattie-battle:153-154",
       "bk:senshi-086:405"
      ]
+    },
+    {
+     "from": "1939-04-23",
+     "to": "1939-04-26",
+     "place": "East of Nanchang, across the Fu River",
+     "ll": [
+      115.95,
+      28.65
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "With the 5th Reserve Division it crossed the Fu River east of Nanchang on 23 April 1939 [[bk:dorn-sino:257]].",
+     "src": [
+      "bk:dorn-sino:257"
+     ]
     }
    ],
-   "note": "Division of the 8th Group Army. Chen Anbao commanded it [[bk:guo-zhengmian:p0557]].",
+   "note": "Division of the 8th Group Army. Chen Anbao commanded it [[bk:guo-zhengmian:p0557]]. Formed in July 1931 from the New 13th Division under Lu Xiaochen [[bk:qi-nra-yange:279]]. Commanders: Fan Songfu until April 1936, then Chen Anbao [[bk:qi-nra-yange:348]]; Duan Langru from January 1939, Li Zubai from May 1939, Zhang Xingbai acting from August 1939, Duan Linmao from 1940 [[bk:qi-nra-yange:536]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:guo-zhengmian:p0557",
     "bk:peattie-battle:153-154",
-    "bk:senshi-086:405"
+    "bk:senshi-086:405",
+    "bk:qi-nra-yange:279",
+    "bk:qi-nra-yange:348",
+    "bk:qi-nra-yange:536",
+    "bk:qi-nra-yange:551",
+    "bk:qi-nra-yange:579",
+    "bk:dorn-sino:257"
    ],
    "parents": [
     {
@@ -2825,6 +3246,23 @@
     {
      "id": "c-ag8",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a46",
+     "from": "1935-12",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:348"
+     ]
+    },
+    {
+     "id": "c-a86",
+     "from": "1940-05",
+     "to": "1943-01",
+     "src": [
+      "bk:qi-nra-yange:551",
+      "bk:qi-nra-yange:579"
+     ]
     }
    ]
   },
@@ -3002,14 +3440,16 @@
      ]
     }
    ],
-   "note": "Hunanese (western Hunan, Tujia and Miao) division of the 10th Group Army. Gu Jiaqi commanded it [[bk:hsu-chang:201]]. Guo prints the same name for a 126th Division in the 10th Group Army [[bk:guo-zhengmian:p0553]]. He Yingqin dates the fall of Jiashan to 14 November and of Jiaxing to 19 November [[bk:he-8years:p0044]].",
+   "note": "Hunanese (western Hunan, Tujia and Miao) division of the 10th Group Army. Gu Jiaqi commanded it [[bk:hsu-chang:201]]. Guo prints the same name for a 126th Division in the 10th Group Army [[bk:guo-zhengmian:p0553]]. He Yingqin dates the fall of Jiashan to 14 November and of Jiaxing to 19 November [[bk:he-8years:p0044]]. The Western Hunan frontier force of Chen Quzhen became the New 34th Division in 1930 under the 4th Route Army, with Gu Jiaqi as a brigade commander; Chen was removed in spring 1935 and Gu took over [[bk:qi-nra-yange:175]]. It was renamed the 128th Division in October 1937 within the 70th Army [[bk:qi-nra-yange:472]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "en:Battle of Shanghai",
     "bk:he-8years:p0044",
     "bk:hsu-chang:201",
-    "bk:guo-zhengmian:p0553"
+    "bk:guo-zhengmian:p0553",
+    "bk:qi-nra-yange:175",
+    "bk:qi-nra-yange:472"
    ],
    "uncertain": [
     "Jiashan and Jiaxing: the row spans 13-19 November at Jiashan, but He Yingqin has Jiashan falling on 14 November and Jiaxing on 19 November [[bk:he-8years:p0044]]. Which town the 128th held on which days is not stated, so the row is kept."
@@ -3025,6 +3465,15 @@
     {
      "id": "c-ag10",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a70",
+     "from": "1937-08",
+     "to": "1938",
+     "src": [
+      "bk:qi-nra-yange:472"
+     ],
+     "note": "70th Army formed in August 1937 from the 19th and 128th Divisions under Li Jue; autumn 1937 under the 10th Army Group at Shanghai"
     }
    ]
   },
@@ -3131,14 +3580,27 @@
      ]
     }
    ],
-   "note": "Northeastern Army division of the 57th Army. Huo Shouyi commanded it [[bk:guo-zhengmian:p0556]] [[bk:hsu-chang:201]].",
+   "note": "Northeastern Army division of the 57th Army. Huo Shouyi commanded it [[bk:guo-zhengmian:p0556]] [[bk:hsu-chang:201]]. In the Northeast Army's 1936-37 reorganisation it stayed in the 57th Army, and in October 1937 it and the 111th Division were placed under the Yangtze river defence headquarters at Yangzhou [[bk:qi-nra-yange:462]]. Huo Shouyi became commander of the Provisional 9th Army in April 1943 and Wang Bingyue took the division [[bk:qi-nra-yange:589]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "en:Battle of Nanking",
     "bk:guo-zhengmian:p0556",
     "bk:hsu-chang:201",
-    "bk:he-8years:p0044"
+    "bk:he-8years:p0044",
+    "bk:qi-nra-yange:366-367",
+    "bk:qi-nra-yange:462",
+    "bk:qi-nra-yange:589"
+   ],
+   "parents": [
+    {
+     "id": "c-a57",
+     "from": "1935-09",
+     "src": [
+      "bk:qi-nra-yange:366-367"
+     ],
+     "note": "the Northeastern 112th Division in the 57th Army from the 1935 Northwest campaign; in October 1937 it moved to the Yangtze riverside at Yangzhou under the river defence headquarters"
+    }
    ]
   },
   {
@@ -3202,14 +3664,17 @@
      ]
     }
    ],
-   "note": "Former Guizhou Army division. He Zhizhong commanded it [[bk:guo-zhengmian:p0556]] [[bk:hsu-chang:201]].",
+   "note": "Former Guizhou Army division. He Zhizhong commanded it [[bk:guo-zhengmian:p0556]] [[bk:hsu-chang:201]]. Formed in May 1935 from Guizhou's 25th Army under He Zhizhong and sent to Sichuan in June 1935, then to Hubei [[bk:qi-nra-yange:321-322]]. It was in the 86th Army from April 1938, and He Shaozhou took it from August 1938 [[bk:qi-nra-yange:474]]; it joined the 8th Army by 1941 [[bk:qi-nra-yange:600]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "en:Battle of Nanking",
     "bk:guo-zhengmian:p0556",
     "bk:hsu-chang:201",
     "bk:he-8years:p0044",
-    "bk:guo-zhengmian:p0010"
+    "bk:guo-zhengmian:p0010",
+    "bk:qi-nra-yange:321-322",
+    "bk:qi-nra-yange:474",
+    "bk:qi-nra-yange:600"
    ],
    "uncertain": [
     "Date of the withdrawal from Jiangyin: He Yingqin has the fortress falling on 1 December [[bk:he-8years:p0044]]; one regimental commander of the 103rd Division recalled being ordered toward Zhenjiang on the night of 1 December, while a battalion commander of the same regiment put the order on 2 December after two days and nights of fighting [[bk:guo-zhengmian:p0010]]."
@@ -3304,13 +3769,33 @@
      "src": [
       "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
      ]
+    },
+    {
+     "from": "1938-05-11",
+     "to": "1938-05-14",
+     "place": "Yuncheng and Heze, western Shandong",
+     "ll": [
+      115.47,
+      35.24
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Opposed the Japanese crossing of the Yellow River at Puxian in May 1938. Yuncheng fell on 11-12 May and the commander, Li Bifan, was killed [[bk:liu-kangri-lunji:255]]; the 14th Division took Heze in the surprise crossing of 14 May [[bk:dorn-sino:174]].",
+     "src": [
+      "bk:liu-kangri-lunji:255",
+      "bk:dorn-sino:174"
+     ],
+     "vs": [
+      "d14"
+     ]
     }
    ],
-   "note": "Li Pifan's division. In early September 1937 Hsu and Chang show it under the 6th War Area on the Tianjin-Pukou railway front in Hebei, with Li Pifan in command [[bk:hsu-chang:192]]. By late September they list it with the River Defense Forces under Liu Xing [[bk:hsu-chang:201]].",
+   "note": "Li Pifan's division. In early September 1937 Hsu and Chang show it under the 6th War Area on the Tianjin-Pukou railway front in Hebei, with Li Pifan in command [[bk:hsu-chang:192]]. By late September they list it with the River Defense Forces under Liu Xing [[bk:hsu-chang:201]]. Commanders: Li Yunjie, then Li Bifan from January 1936 [[bk:qi-nra-yange:343]]; Li Bifan died in May 1938: Liu Fenghan has him killed at Yuncheng on 11 May [[bk:liu-kangri-lunji:255]], Qi places his death at Heze [[bk:qi-nra-yange:480]], and Dorn says he killed himself after the division broke at Heze [[bk:dorn-sino:174]], and Ouyang Cai acted until Li Chuying (October 1938); then Ni Zuyao (January 1941), Zhang Wenxin (February 1943), Huang Zihua (July 1944) [[bk:qi-nra-yange:518]]. In December 1944, as part of the 85th Army, it had 450 officers and 7,195 enlisted [[bk:ness-kangzhan:816]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:hsu-chang:192",
-    "bk:hsu-chang:201"
+    "bk:hsu-chang:201",
+    "bk:liu-kangri-lunji:255"
    ]
   },
   {
@@ -3341,6 +3826,22 @@
    "note": "Chen Yong's division.",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ],
+   "parents": [
+    {
+     "id": "c-a26"
+    },
+    {
+     "id": "c-ag15-37"
+    },
+    {
+     "id": "c-a26",
+     "from": "1935",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:343"
+     ]
+    }
    ]
   },
   {
@@ -3432,10 +3933,14 @@
      ]
     }
    ],
-   "note": "Division listed directly under the Left Wing Force. Hsu and Chang list a 109th Division (Chao Yi) in a 49th Corps on the Hebei front in early September 1937, with the 105th Division [[bk:hsu-chang:192]].",
+   "note": "Division listed directly under the Left Wing Force. Hsu and Chang list a 109th Division (Chao Yi) in a 49th Corps on the Hebei front in early September 1937, with the 105th Division [[bk:hsu-chang:192]]. Qi Houjie is inconsistent about this number: one passage has the 109th Division (Niu Yuanfeng) of the 57th Army wiped out at Zhiluozhen in November 1935 with its number cancelled, another has a 109th Division (He Kui, then Zhao Yi) under the 49th Army in 1937 [[bk:qi-nra-yange:365-367]]. In 1938 it was attached to the 31st Army Corps, with Li Shusen commanding from May and Hu Songlin from December 1938 [[bk:qi-nra-yange:482]]; it came under the 70th Army in 1939 [[bk:qi-nra-yange:535]] and in 1940 was exchanged with the 28th Division into the 16th Army [[bk:qi-nra-yange:522]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
-    "bk:hsu-chang:192"
+    "bk:hsu-chang:192",
+    "bk:qi-nra-yange:365-367",
+    "bk:qi-nra-yange:482",
+    "bk:qi-nra-yange:535",
+    "bk:qi-nra-yange:522"
    ],
    "parents": [
     {
@@ -3496,10 +4001,13 @@
    "note": "Division of the Central Force. Su Zuxin commanded it [[bk:guo-zhengmian:p0555]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
-    "bk:guo-zhengmian:p0555"
+    "bk:guo-zhengmian:p0555",
+    "bk:qi-nra-yange:358-360",
+    "bk:qi-nra-yange:472"
    ],
    "uncertain": [
-    "Army group: the page puts it in the 9th Group Army; Guo's table for the middle of the defensive phase lists it among the divisions of Liao Lei's 21st Group Army, with no heading of its own [[bk:guo-zhengmian:p0555]]. The page is left."
+    "Army group: the page puts it in the 9th Group Army; Guo's table for the middle of the defensive phase lists it among the divisions of Liao Lei's 21st Group Army, with no heading of its own [[bk:guo-zhengmian:p0555]]. The page is left.",
+    "Which 135th Division: 戚厚杰 has a Sichuan 135th Division under Yang Hanzhong in Yang Sen's 20th Army from 1935 [[bk:qi-nra-yange:358-360]] and a Guangxi 135th Division formed in October 1937 at Liuzhou under Su Zuxin [[bk:qi-nra-yange:472]]; the page's Shanghai division is credited with Su Zuxin by Guo. 戚厚杰 does not say whether the numbers were shared or reassigned, and the page is left."
    ]
   },
   {
@@ -3541,11 +4049,47 @@
      "src": [
       "bk:hsu-chang:213"
      ]
+    },
+    {
+     "from": "1940-03-24",
+     "to": "1940-03-25",
+     "place": "Lingshan, Guangxi",
+     "ll": [
+      109.29,
+      22.42
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "With the 46th Corps the division attacked Lingshan on 24 March 1940 (64th Corps); the Japanese left it on the 25th and fell back toward the Nanning-Qinzhou road [[bk:dorn-sino:293]].",
+     "src": [
+      "bk:dorn-sino:293"
+     ]
+    },
+    {
+     "from": "1944-07-02",
+     "to": "1944-07-14",
+     "place": "North of Qingyuan, Guangdong (Dadongxu)",
+     "ll": [
+      113.03,
+      23.8
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Held the main Chinese position north of Qingyuan against the 104th Division from 2 July 1944; the 104th took the town on 3 July and on 13-14 July encircled the 64th Army at Dadongxu, where the 156th (headquarters, part of the 467th and most of the 468th Regiment) and part of the 159th, about 3,300 men, lost over 400 dead and 319 prisoners [[bk:senshi-030:67]] [[bk:senshi-030:71]].",
+     "src": [
+      "bk:senshi-030:67",
+      "bk:senshi-030:71"
+     ],
+     "vs": [
+      "d104"
+     ]
     }
    ],
-   "note": "Division of the Central Force.",
+   "note": "Division of the Central Force. Formed in the Guangdong reorganization of 7 August 1936 under Deng Longguang [[bk:qi-nra-yange:353]]; Li Jiang and then Wang Dequan (28 September 1938) succeeded him [[bk:qi-nra-yange:458]].",
    "src": [
-    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "bk:qi-nra-yange:353",
+    "bk:qi-nra-yange:458"
    ],
    "parents": [
     {
@@ -3558,6 +4102,13 @@
     {
      "id": "c-ag9-37",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a64",
+     "src": [
+      "bk:qi-nra-yange:540"
+     ],
+     "note": "Commanders: Wang Dequan, Liu Qikuan from March 1942, Deng Bohan from June 1943, Liu Zhenxiang from November 1944."
     }
    ]
   },
@@ -3616,15 +4167,30 @@
      ]
     }
    ],
-   "note": "Division of Ma Xingyuan, river defence.",
+   "note": "Division of Feng Xingxian (馮興賢), river defence. Commanders: Ge Yunlong, then Feng Xingxian from early 1933 [[bk:qi-nra-yange:264]]; stationed in Hubei against the Red Army from 1935 to June 1937 [[bk:qi-nra-yange:349]]. Qi says Feng commanded it at Songhu in 1937 and his deputy Zhao Dingchang succeeded him; the division was merged into the 32nd Division in February 1938 and re-formed that April in the 89th Army from Jiangsu peace preservation regiments under Jia Yunshan, then Sun Qiren (1940), Jiang Yunqing (May 1942) and Duan Haizhou (1944) [[bk:qi-nra-yange:462]] [[bk:qi-nra-yange:589]].",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "bk:hsu-chang:201",
     "bk:guo-zhengmian:p0556",
-    "bk:guo-zhengmian:p0557"
+    "bk:guo-zhengmian:p0557",
+    "bk:qi-nra-yange:264",
+    "bk:qi-nra-yange:349",
+    "bk:qi-nra-yange:462",
+    "bk:qi-nra-yange:589"
    ],
    "uncertain": [
-    "Commander: the page gives Ma Xingyuan. Hsu and Chang print Ma Hsing-hsien for the 33rd Division in the River Defense Forces [[bk:hsu-chang:201]], while Guo prints Feng Xingxian (馮興賢) in both the 11th Army Group list and the Suzhou Creek footnote [[bk:guo-zhengmian:p0556]] [[bk:guo-zhengmian:p0557]]. The name on the page is left."
+    "Commander: the page gives Ma Xingyuan. Hsu and Chang print Ma Hsing-hsien for the 33rd Division in the River Defense Forces [[bk:hsu-chang:201]], while Guo prints Feng Xingxian (馮興賢) in both the 11th Army Group list and the Suzhou Creek footnote [[bk:guo-zhengmian:p0556]] [[bk:guo-zhengmian:p0557]]. The name on the page is left.",
+    "Commander: Hsu and Chang print Ma Hsing-hsien [[bk:hsu-chang:201]]; Guo [[bk:guo-zhengmian:p0556]] and Qi [[bk:qi-nra-yange:349]] give Feng Xingxian, which the page follows."
+   ],
+   "parents": [
+    {
+     "id": "c-a89",
+     "from": "1938-04",
+     "src": [
+      "bk:qi-nra-yange:462",
+      "bk:qi-nra-yange:589"
+     ]
+    }
    ]
   },
   {
@@ -3650,11 +4216,29 @@
      "src": [
       "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
      ]
+    },
+    {
+     "from": "1944-05-11",
+     "to": "1944-09-22",
+     "place": "Pingka valley, west of the Salween, Yunnan",
+     "ll": [
+      98.8,
+      24.7
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "The 228th Regiment crossed the Salween 11 miles below Pingka on 11 May 1944; the division drove Japanese outposts back to the heights above the village, and from late May the 226th Regiment besieged the Japanese 1st Battalion, 146th Infantry in the valley until it was relieved on 22 September [[bk:romanus-command:343]] [[bk:romanus-command:353]] [[bk:romanus-command:354]].",
+     "src": [
+      "bk:romanus-command:343",
+      "bk:romanus-command:353",
+      "bk:romanus-command:354"
+     ]
     }
    ],
-   "note": "Division of Wang Lingyun, river defence.",
+   "note": "Division of Wang Lingyun, river defence. Commanders: Zhang Fang concurrently, then Wang Lingyun from November 1937 [[bk:qi-nra-yange:454]]. In Y Force returns it had a table strength of 4,000 on 30 April 1944 [[bk:ness-kangzhan:797]], 5,900 reported and 2,832 on the American estimate on 31 July [[bk:ness-kangzhan:800]], and 3,965 reported and 3,865 estimated on 31 October [[bk:ness-kangzhan:802]].",
    "src": [
-    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+    "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
+    "bk:ness-kangzhan:797"
    ]
   },
   {
@@ -3906,9 +4490,11 @@
      ]
     }
    ],
-   "note": "Sichuan division of the 23rd Army Group.",
+   "note": "Sichuan division of the 23rd Army Group. Its commander Guo Xunqi was wounded in the counterattack towards Guangde and Changxing on 19-20 November 1937 [[bk:qi-nra-yange:466]]. From 1939 the division was in the 50th Army, commanded by Fan Ziying, then Liu Ruzhai from January 1940, Bai Liang from September 1943 and Luo Jieying from August 1944 [[bk:qi-nra-yange:533-534]].",
    "src": [
-    "en:Battle of Nanking"
+    "en:Battle of Nanking",
+    "bk:qi-nra-yange:466",
+    "bk:qi-nra-yange:533-534"
    ],
    "parents": [
     {
@@ -3920,7 +4506,12 @@
     },
     {
      "id": "c-ag23",
-     "note": "Also given as its parent in other accounts, dates not stated."
+     "from": "1937-11",
+     "to": "1937-12-13",
+     "src": [
+      "bk:qi-nra-yange:466"
+     ],
+     "note": "23rd Army Group (Liu Xiang) under the 7th War Area"
     }
    ]
   },
@@ -3952,9 +4543,12 @@
      ]
     }
    ],
-   "note": "Sichuan division of the 23rd Army Group.",
+   "note": "Sichuan division of the 23rd Army Group. The 21st Army (Tang Shizun) reached the front in October 1937 and came under the 19th Army Group at Shanghai; Rao Guohua commanded the 145th until he was killed on 30 November 1937 defending Guangde, and Tong Yi took over in May 1938 [[bk:qi-nra-yange:455]]. Later commanders were Meng Haoran (from December 1939), Yue Xingming (July 1944) and Ling Jianxian (August 1944) [[bk:qi-nra-yange:533]]. Qi's 50th Army entry also lists it from March 1939, but its 21st Army list keeps it [[bk:qi-nra-yange:533]].",
    "src": [
-    "en:Battle of Nanking"
+    "en:Battle of Nanking",
+    "bk:qi-nra-yange:466",
+    "bk:qi-nra-yange:455",
+    "bk:qi-nra-yange:533"
    ],
    "parents": [
     {
@@ -3974,7 +4568,12 @@
     },
     {
      "id": "c-ag23",
-     "note": "Also given as its parent in other accounts, dates not stated."
+     "from": "1937-11",
+     "to": "1937-12-13",
+     "src": [
+      "bk:qi-nra-yange:466"
+     ],
+     "note": "23rd Army Group (Liu Xiang) under the 7th War Area; the 145th Division belonged to the 21st Army"
     }
    ]
   },
@@ -4006,9 +4605,11 @@
      ]
     }
    ],
-   "note": "Sichuan division of the 23rd Army Group.",
+   "note": "Sichuan division of the 23rd Army Group. Liu Zhaoli commanded it in 1937 and Zhou Shaoxuan in 1938 [[bk:qi-nra-yange:455]]; later Shi Zhaoyi (June 1940) and Dai Chuanxin (January 1943) [[bk:qi-nra-yange:533]].",
    "src": [
-    "en:Battle of Nanking"
+    "en:Battle of Nanking",
+    "bk:qi-nra-yange:455",
+    "bk:qi-nra-yange:533"
    ]
   },
   {
@@ -4180,7 +4781,20 @@
     }
    ],
    "parent": "c-a26",
-   "note": "Listed in the 26th Army (27th Army Group)."
+   "note": "Listed in the 26th Army (27th Army Group).",
+   "parents": [
+    {
+     "id": "c-a26"
+    },
+    {
+     "id": "c-a10",
+     "from": "1935",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:340"
+     ]
+    }
+   ]
   },
   {
    "id": "c-d48",
@@ -4205,13 +4819,57 @@
       "bk:hsu-chang:212",
       "bk:hsu-chang:213"
      ]
+    },
+    {
+     "from": "1942-09-23",
+     "to": "1942-12-31",
+     "place": "Suzhou (Jiuquan) and Yumen, Gansu",
+     "ll": [
+      98.52,
+      39.74
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "Chiang Kai-shek ordered the 42nd Army (48th Division under Xie Yifeng, 191st Division and Reserve 7th Division) redeployed to the Suzhou (Jiuquan) and Yumen area on 23 September 1942 [[bk:liu-kangri-lunji:700]].",
+     "src": [
+      "bk:liu-kangri-lunji:700"
+     ]
     }
    ],
-   "note": "Division of the 2nd Army sent to reinforce Nanjing in December 1937.",
+   "note": "Division of the 2nd Army sent to reinforce Nanjing in December 1937. Formed in January 1929 from Xu Yuanquan's part of the 6th Army Corps [[bk:qi-nra-yange:145]]; Xu Jiwu commanded it from November 1936 [[bk:qi-nra-yange:340]]. The 10th Army and the division's number were cancelled in January 1939 and the number was later re-used [[bk:qi-nra-yange:460]]; in 1942 it was in the 42nd Army under Xie Yifeng [[bk:liu-kangri-lunji:700]].",
    "parent": "c-a2",
    "src": [
     "bk:hsu-chang:212",
-    "bk:hsu-chang:213"
+    "bk:hsu-chang:213",
+    "bk:qi-nra-yange:145",
+    "bk:qi-nra-yange:340",
+    "bk:qi-nra-yange:460",
+    "bk:liu-kangri-lunji:700"
+   ],
+   "parents": [
+    {
+     "id": "c-a10",
+     "from": "1935-01",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:340"
+     ]
+    },
+    {
+     "id": "c-a10",
+     "from": "1938-01",
+     "to": "1939-01",
+     "src": [
+      "bk:qi-nra-yange:460"
+     ]
+    },
+    {
+     "id": "c-a42",
+     "from": "1942-09",
+     "src": [
+      "bk:liu-kangri-lunji:700"
+     ]
+    }
    ]
   },
   {
@@ -4238,7 +4896,7 @@
      ]
     }
    ],
-   "note": "Guangdong army in Nanjing garrison.",
+   "note": "Guangdong army in Nanjing garrison. It was formed in October 1937 from the 154th and 156th Divisions under Deng Longguang, came under the 9th Army Group soon after and fought the Shanghai campaign [[bk:qi-nra-yange:458]]; the 156th had been moved to it from the 64th Army in September [[bk:qi-nra-yange:469]].",
    "parents": [
     {
      "id": "c-ag9-37",

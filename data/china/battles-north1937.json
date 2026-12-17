@@ -88,13 +88,15 @@
      ]
     }
    ],
-   "note": "Feng Zhi'an's division of the 29th Army; its 219th Regiment held Wanping at the Marco Polo Bridge. In early July 1937 the Japanese order of battle put it at Xiyuan near Beiping with about 15,750 men [[bk:senshi-086:141]].",
+   "note": "Feng Zhi'an's division of the 29th Army; its 219th Regiment held Wanping at the Marco Polo Bridge. In early July 1937 the Japanese order of battle put it at Xiyuan near Beiping with about 15,750 men [[bk:senshi-086:141]]. From August 1937 it served in the 77th Army, formed from it and the 132nd Division; Feng Zhi'an commanded, then Liu Zizhen and, from February 1938, Zhang Lingyun; Ji Xingwen acted from January 1939 and was confirmed in April 1941 [[bk:qi-nra-yange:462]] [[bk:qi-nra-yange:550]].",
    "src": [
     "en:Battle of Beiping–Tianjin",
     "en:Marco Polo Bridge incident",
     "bk:senshi-086:141",
     "bk:senshi-086:213",
-    "bk:senshi-086:226"
+    "bk:senshi-086:226",
+    "bk:qi-nra-yange:462",
+    "bk:qi-nra-yange:550"
    ],
    "parents": [
     {
@@ -108,6 +110,15 @@
     {
      "id": "c-a29",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a77",
+     "from": "1937-08",
+     "src": [
+      "bk:qi-nra-yange:462",
+      "bk:qi-nra-yange:550"
+     ],
+     "note": "the 77th Army, formed in August 1937 from the 37th and 132nd Divisions of the 29th Army"
     }
    ]
   },
@@ -240,16 +251,24 @@
      ]
     }
    ],
-   "note": "Central Army division of Tang Enbo's 13th Army.",
+   "note": "Central Army division of Tang Enbo's 13th Army. It was formed in December 1931 from units of the Wuhan Fortress Command under Qian Dajun; Tang Enbo took it in May 1932 and Wang Zhonglian in September 1934 [[bk:qi-nra-yange:273]]. In 1936 it was stationed at Tongcheng, Hubei [[bk:liu-kangri-lunji:32-33]]. Zhang Xuezhong commanded it later, then Shu Rong from August 1939 [[bk:qi-nra-yange:520]].",
    "src": [
-    "en:Operation Chahar"
+    "en:Operation Chahar",
+    "bk:qi-nra-yange:273",
+    "bk:qi-nra-yange:340",
+    "bk:qi-nra-yange:520",
+    "bk:liu-kangri-lunji:32-33"
    ],
    "parents": [
     {
      "id": "c-a13",
+     "from": "1932-05",
      "src": [
-      "bk:qi-nra-yange:520"
-     ]
+      "bk:qi-nra-yange:520",
+      "bk:qi-nra-yange:273",
+      "bk:qi-nra-yange:340"
+     ],
+     "note": "the 13th Army re-formed in May 1932; Qi lists the division in it in 1935-37 and in its later entry"
     }
    ]
   },
@@ -355,10 +374,12 @@
      ]
     }
    ],
-   "note": "Gao Guizi's division of the 17th Army, from Shaanxi.",
+   "note": "Gao Guizi's division of the 17th Army, from Shaanxi. It descended from the old 47th Army, became the New 19th Division in 1930 and the Zhengtai Railway Guard Army's 1st Division in 1931, and was the 84th Division from the winter of 1931; it was under the 32nd Army from 1933 [[bk:qi-nra-yange:292]]. Gao Jianbai commanded it from November 1941, Ren Shixun from December 1943 and Bie Guanghan from May 1945 [[bk:qi-nra-yange:524]].",
    "src": [
     "en:Operation Chahar",
-    "bk:peattie-battle:165"
+    "bk:peattie-battle:165",
+    "bk:qi-nra-yange:292",
+    "bk:qi-nra-yange:524"
    ]
   },
   {
@@ -443,13 +464,16 @@
      ]
     }
    ],
-   "note": "Central Army division said by the Chahar page to belong to Wei Lihuang's 14th Army Group.",
+   "note": "Central Army division said by the Chahar page to belong to Wei Lihuang's 14th Army Group. It was formed in May 1931 by renaming the 45th Division under Wei Lihuang; Li Mo'an took it in October 1931 [[bk:qi-nra-yange:274]]. In 1935-36 it was stationed at Longyan, Fujian [[bk:liu-kangri-lunji:32]]. In 1939 it was exchanged with the 93rd Army's 83rd Division [[bk:qi-nra-yange:523]].",
    "src": [
     "en:Operation Chahar",
     "zh:抗日战争第二战区",
     "bk:guo-zhengmian:p0447",
     "bk:hsu-chang:196",
-    "bk:he-8years:p0037"
+    "bk:he-8years:p0037",
+    "bk:qi-nra-yange:274",
+    "bk:liu-kangri-lunji:32",
+    "bk:qi-nra-yange:523"
    ]
   },
   {
@@ -502,13 +526,17 @@
      ]
     }
    ],
-   "note": "Central Army division said by the Chahar page to belong to Wei Lihuang's 14th Army Group.",
+   "note": "Central Army division said by the Chahar page to belong to Wei Lihuang's 14th Army Group. It was formed in October 1931 from the 10th Division's Independent Brigade and part of the 52nd Division under Jiang Fusheng; Liu Kan took it in December 1932, it served on the Great Wall front under the Beiping Branch of the Military Affairs Commission in 1933, and in 1936 it was stationed at Ningdu, Jiangxi [[bk:qi-nra-yange:274]] [[bk:liu-kangri-lunji:32]]. In 1939 it moved to the 14th Army in exchange for the 10th Division, under Chen Wu and from July 1943 Shen Xiangkui [[bk:qi-nra-yange:523]].",
    "src": [
     "en:Operation Chahar",
     "zh:抗日战争第二战区",
     "bk:guo-zhengmian:p0447",
     "bk:hsu-chang:196",
-    "bk:he-8years:p0037"
+    "bk:he-8years:p0037",
+    "bk:qi-nra-yange:274",
+    "bk:qi-nra-yange:341",
+    "bk:liu-kangri-lunji:32",
+    "bk:qi-nra-yange:523"
    ],
    "parents": [
     {
@@ -528,6 +556,14 @@
     {
      "id": "c-ag14",
      "note": "Also given as its parent in other accounts, dates not stated."
+    },
+    {
+     "id": "c-a14",
+     "from": "1935",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:341"
+     ]
     }
    ]
   },
@@ -581,13 +617,25 @@
      ]
     }
    ],
-   "note": "Central Army division said by the Chahar page to belong to Wei Lihuang's 14th Army Group.",
+   "note": "Central Army division said by the Chahar page to belong to Wei Lihuang's 14th Army Group. It was renamed the 85th Division in December 1931 from the New 10th Division under Xie Bin, went to Fujian in 1933 and in late 1934 to the Sichuan-Hubei border; Chen Tie took it in October 1935, and Chen Hongyuan commanded it later [[bk:qi-nra-yange:283]] [[bk:qi-nra-yange:351]] [[bk:qi-nra-yange:523]].",
    "src": [
     "en:Operation Chahar",
     "zh:抗日战争第二战区",
     "bk:guo-zhengmian:p0447",
     "bk:hsu-chang:196",
-    "bk:he-8years:p0037"
+    "bk:he-8years:p0037",
+    "bk:qi-nra-yange:283",
+    "bk:qi-nra-yange:351",
+    "bk:qi-nra-yange:523"
+   ],
+   "parents": [
+    {
+     "id": "c-a14",
+     "src": [
+      "bk:qi-nra-yange:523"
+     ],
+     "note": "One of the 14th Army's three original divisions in Qi's entry; Qi gives no date for the 85th joining it."
+    }
    ]
   },
   {
@@ -638,13 +686,27 @@
      ]
     }
    ],
-   "note": "Fu Zuoyi's 7th Army Group grouped it temporarily with the 7th Separate Brigade and the 200th and 211th Brigades in August 1937 [[bk:hsu-chang:182]]. At Xinkou it stood in the 19th Army.",
+   "note": "Fu Zuoyi's 7th Army Group grouped it temporarily with the 7th Separate Brigade and the 200th and 211th Brigades in August 1937 [[bk:hsu-chang:182]]. At Xinkou it stood in the 19th Army. Before the war it was commanded by Li Shengda until early 1935 and then Chen Changjie; Duan Shuhua led a brigade [[bk:qi-nra-yange:342]].",
    "src": [
     "en:Operation Chahar",
     "bk:guo-zhengmian:p0448",
     "bk:hsu-chang:196",
     "bk:he-8years:p0037",
-    "bk:hsu-chang:182"
+    "bk:hsu-chang:182",
+    "bk:qi-nra-yange:342",
+    "bk:qi-nra-yange:448-449"
+   ],
+   "parents": [
+    {
+     "id": "c-a19",
+     "from": "1935",
+     "to": "1937-12",
+     "src": [
+      "bk:qi-nra-yange:342",
+      "bk:qi-nra-yange:448-449"
+     ],
+     "note": "the 19th Army (Wang Jingguo); the 72nd Division was under it until December 1937"
+    }
    ]
   },
   {
@@ -677,7 +739,18 @@
    "note": "Ma Yanshou's brigade of the 7th Army Group (a brigade; listed here as a division-level row). Hsu and Chang list it, with the 72nd Division and the 200th and 211th Brigades, in Fu Zuoyi's temporary grouping of August 1937 [[bk:hsu-chang:182]].",
    "src": [
     "en:Operation Chahar",
-    "bk:hsu-chang:182"
+    "bk:hsu-chang:182",
+    "bk:qi-nra-yange:449",
+    "bk:dorn-sino:410"
+   ],
+   "parents": [
+    {
+     "id": "c-ag7",
+     "from": "1937-08",
+     "src": [
+      "bk:qi-nra-yange:449"
+     ]
+    }
    ]
   },
   {
@@ -911,7 +984,8 @@
    "src": [
     "en:Battle of Pingxingguan",
     "en:Battle of Taiyuan",
-    "en:Battle of Xinkou"
+    "en:Battle of Xinkou",
+    "bk:qi-nra-yange:449"
    ],
    "parents": [
     {
@@ -924,8 +998,16 @@
     },
     {
      "id": "c-a33",
-     "note": "Also given as its parent in other accounts, dates not stated."
+     "from": "1937-08",
+     "to": "1938-11",
+     "src": [
+      "bk:qi-nra-yange:449"
+     ],
+     "note": "under the 33rd Army, 6th Army Group, as listed in 戚厚杰; the book also lists the division under the 34th Army"
     }
+   ],
+   "uncertain": [
+    "Army in 1937-38: 戚厚杰 lists the 73rd Division under the 33rd Army on p.449 and under the 34th Army on p.450 [[bk:qi-nra-yange:449]]; both parents are kept as dated."
    ]
   },
   {
@@ -956,9 +1038,12 @@
      ]
     }
    ],
-   "note": "Li Junkung's division of the 61st Army.",
+   "note": "Li Junkung's division of the 61st Army. It was formed in May 1931 from the former Shanxi 1st Army under Sun Chu as the Zhengtai Railway Guard Army and became the 101st Division in January 1934 [[bk:qi-nra-yange:257]]. After poor results at Xinkou the original division, under Li Junbo, was broken up and its commander removed; a new 101st Division was formed in December 1937 under Dong Qiwu [[bk:qi-nra-yange:450]].",
    "src": [
-    "en:Battle of Xinkou"
+    "en:Battle of Xinkou",
+    "bk:qi-nra-yange:257",
+    "bk:qi-nra-yange:346",
+    "bk:qi-nra-yange:450"
    ],
    "parents": [
     {
@@ -968,7 +1053,26 @@
      "src": [
       "bk:qi-nra-yange:450"
      ]
+    },
+    {
+     "id": "c-a35",
+     "from": "1935",
+     "to": "1937-06",
+     "src": [
+      "bk:qi-nra-yange:346"
+     ]
+    },
+    {
+     "id": "c-a35",
+     "from": "1937-12",
+     "src": [
+      "bk:qi-nra-yange:450"
+     ],
+     "note": "after reformation: a new 101st Division under Dong Qiwu, formed in December 1937"
     }
+   ],
+   "uncertain": [
+    "Commander in October 1937: 戚厚杰 names Li Junbo for the original 101st Division and Dong Qiwu for the new division of December 1937 [[bk:qi-nra-yange:450]]; the page's own sources name Li Junkung. The Chinese source's spelling Li Junbo is noted; the page text is left."
    ]
   },
   {
@@ -999,10 +1103,11 @@
      ]
     }
    ],
-   "note": "Jin Xianzhang's division (formerly Song Zheyuan's turned-over troops, per zh), in Fu Zuoyi's command.",
+   "note": "Jin Xianzhang's division (formerly Song Zheyuan's turned-over troops, per zh), in Fu Zuoyi's command. It was formed in October 1936 from defected Mongol troops of the puppet army under Jin Xianzhang [[bk:qi-nra-yange:524-525]].",
    "src": [
     "en:Battle of Xinkou",
-    "zh:抗日战争第二战区"
+    "zh:抗日战争第二战区",
+    "bk:qi-nra-yange:524-525"
    ]
   },
   {
@@ -1052,19 +1157,27 @@
      ]
     }
    ],
-   "note": "Guo Zongfen's Shanxi division, listed with the 34th Army in zh.",
+   "note": "Guo Zongfen's Shanxi division, listed with the 34th Army in zh. After Guo Zongfen it was commanded by Zhao Jin (July 1939), Fan Zhao (March 1940), Shang Degong (June 1940), Yan Junxian (June 1942) and Wei Yukun (June 1944) [[bk:qi-nra-yange:528]].",
    "src": [
     "en:Battle of Pingxingguan",
     "en:Battle of Xinkou",
-    "bk:peattie-battle:165"
+    "bk:peattie-battle:165",
+    "bk:qi-nra-yange:528",
+    "bk:qi-nra-yange:345-346"
    ],
    "parents": [
     {
      "id": "c-a33",
+     "from": "1936",
      "src": [
-      "bk:qi-nra-yange:528"
-     ]
+      "bk:qi-nra-yange:528",
+      "bk:qi-nra-yange:345-346"
+     ],
+     "note": "under the 33rd Army in the 1936 Shanxi order of battle"
     }
+   ],
+   "uncertain": [
+    "The 71st Division in 1931-37: 戚厚杰 puts a 71st Division under Yang Yaofang in the 34th Army from June 1931 [[bk:qi-nra-yange:257]], while its 1936 Shanxi list has Guo Zongfen's 71st Division in the 33rd Army [[bk:qi-nra-yange:345-346]]. 戚厚杰 does not say whether these are one division; only the 1936 entry is used."
    ]
   },
   {
@@ -1096,7 +1209,9 @@
    ],
    "note": "Division named with the 14th Army on the Xinkou left flank.",
    "src": [
-    "en:Battle of Xinkou"
+    "en:Battle of Xinkou",
+    "bk:qi-nra-yange:345-346",
+    "bk:qi-nra-yange:530"
    ],
    "parents": [
     {
@@ -1105,7 +1220,19 @@
      "src": [
       "bk:qi-nra-yange:530"
      ]
+    },
+    {
+     "id": "c-a34",
+     "from": "1936",
+     "to": "1939-03",
+     "src": [
+      "bk:qi-nra-yange:345-346"
+     ],
+     "note": "66th Division under Yang Xiao'ou in the 34th Army's 1936 order of battle"
     }
+   ],
+   "uncertain": [
+    "Formation of the division: 戚厚杰 p.530 puts it in the 83rd Army from March 1939, but the division's own history there has it formed in August 1940 by renaming the 201st Brigade [[bk:qi-nra-yange:530]]; the 1936 list names a 66th Division under Yang Xiao'ou [[bk:qi-nra-yange:345-346]]. 戚厚杰 does not reconcile them, and the page is left."
    ]
   },
   {
@@ -1512,16 +1639,24 @@
      ]
     }
    ],
-   "note": "Division sent from the 1st War Area to Niangziguan.",
+   "note": "Division sent from the 1st War Area to Niangziguan. Its origin was the 3rd Route of the Shaanxi Jingguo Army; in 1932 it was commanded by Sun Weiru with the 49th, 50th and 51st Brigades [[bk:qi-nra-yange:271]]. In March 1937 the 17th Division was reorganised under Zhao Shoushan, with Geng Zhijie and Zhang Junjing as brigade commanders, and the 177th Division was formed beside it; Geng Zhijie commanded from January 1938 [[bk:qi-nra-yange:370]] [[bk:qi-nra-yange:514]].",
    "src": [
-    "en:Battle of Xinkou"
+    "en:Battle of Xinkou",
+    "bk:qi-nra-yange:271",
+    "bk:qi-nra-yange:370",
+    "bk:qi-nra-yange:514",
+    "bk:qi-nra-yange:280"
    ],
    "parents": [
     {
      "id": "c-a38",
+     "from": "1932-09",
      "src": [
-      "bk:qi-nra-yange:514"
-     ]
+      "bk:qi-nra-yange:514",
+      "bk:qi-nra-yange:271",
+      "bk:qi-nra-yange:280"
+     ],
+     "note": "17th Route Army's 38th Army under Sun Weiru, 1932; in September 1935 it was the 10th Column of the 38th Army's 3rd Route"
     }
    ]
   },

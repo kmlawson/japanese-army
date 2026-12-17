@@ -5,7 +5,7 @@
  "callsign": "波 Nami",
  "level": "army",
  "theatre": "SCH",
- "hq": "Guangzhou",
+ "hq": "Guangzhou → Wuzhou → Danzhu → Laibin → Guangzhou",
  "periods": [
   {
    "from": "1941-06-28",
@@ -83,14 +83,34 @@
    "text": "On 11 October 1942 Imperial Headquarters told the China Expeditionary Army informally that the 51st Division, of the 23rd Army, would be taken for the south-east area, and the order sending it to the 17th Army was issued on 20 October [[bk:senshi-055:78-79; bk:senshi-050:212-215]]. The planned Sichuan operation was shelved step by step, and the loss of the division was one of the steps [[bk:senshi-050:212-215]]."
   },
   {
+   "date": "1944-06-27",
+   "title": "Pinning the Seventh War Area",
+   "text": "From 24 June 1944 the army moved against the Chinese 7th War Area to hold it while the 11th Army attacked Hengyang. The 22nd Independent Mixed Brigade took Taishan on 29 June, the 8th Independent Infantry Brigade fought at Conghua, and the 104th Division pushed up the Beijiang to the Lianjiang. By 29 July the army reported 1,944 Chinese dead left behind and 673 prisoners, against 110 of its own killed [[bk:senshi-030:61; bk:senshi-030:66; bk:senshi-030:67; bk:senshi-030:72]]."
+  },
+  {
    "date": "1944-09",
    "title": "Up the Xi River",
    "text": "The 22nd and 104th Divisions advanced into Guangxi as part of Ichi-Go, taking Zhaoqing on 16 September. Nanning was retaken in November. Hayashi dates the army's Siang-Kwei advance to 27 June, with Tanaka's army built around the 22nd and 104th Divisions under the 6th Area Army [[bk:hayashi-kogun:89; bk:hayashi-kogun:90]]."
   },
   {
+   "date": "1944-09-10",
+   "title": "Sixth Area Army formed",
+   "text": "The 6th Area Army completed its formation at Hankou on 10 September 1944, but the 23rd Army stayed directly under the China Expeditionary Army for the time being [[bk:senshi-030:197]]. The army opened its advance up the Xi River about the same day; US air attacks on river shipping cut the 5,000 tons planned for Wuzhou by the end of September to about 1,500 [[bk:senshi-030:248-249; bk:senshi-030:269-270]]."
+  },
+  {
    "date": "1944-10-11",
    "title": "Guiping, Liuzhou and Nanning",
-   "text": "On 11 October 1944 the 23rd Independent Mixed Brigade crossed the Yong River and took Guiping the next day. The 22nd Division took Guixian on 3 November and the 104th Division Wuxuan on the 4th, and on 10 November the 104th and the 11th Army's 3rd Division took the Liuzhou airfield [[bk:guo-zhengmian:1286; bk:guo-zhengmian:1288; bk:guo-zhengmian:1290]]. On 18 November the 104th was called back to Guangdong against a feared American landing, while the 22nd Division and the brigade went on to take Nanning on 24 November [[bk:guo-zhengmian:1291; bk:hayashi-kogun:90]]."
+   "text": "The 23rd Independent Mixed Brigade, marching up from the Leizhou Peninsula, took Guiping on 11 October 1944 [[bk:senshi-030:132; bk:senshi-030:240]]. The 22nd Division took Guixian on 3 November and the 104th Division Wuxuan on the 4th, and on 10 November the 104th and the 11th Army's 3rd Division took the Liuzhou airfield [[bk:guo-zhengmian:1286; bk:guo-zhengmian:1288; bk:guo-zhengmian:1290]]. On 18 November the 104th was called back to Guangdong against a feared American landing, while the 22nd Division and the brigade went on to take Nanning on 24 November [[bk:guo-zhengmian:1291; bk:hayashi-kogun:90]]."
+  },
+  {
+   "date": "1944-11-14",
+   "title": "Headquarters reaches Laibin",
+   "text": "The army headquarters left Danzhu on 4 November and crossed the Dayao mountains on foot, taking three nights; radio contact with the 6th Area Army was nearly lost from 7 November to 17 November. It reached Wuxuan about 11 November and opened its battle command post at Laibin at 02:00 on the 14th [[bk:senshi-030:510; bk:senshi-030:512; bk:senshi-030:565]]."
+  },
+  {
+   "date": "1944-12-08",
+   "title": "Back to Guangdong",
+   "text": "On 8 December 1944 the 6th Area Army ended the Guangxi battle and told the 23rd Army to return to Guangdong to prepare against the Americans and hold the Shantou and Leizhou routes. The 104th Division reached Wuzhou on 12 December and moved on to Sihui, completing the move by early January 1945 [[bk:senshi-030:651; bk:senshi-030:658]]."
   },
   {
    "date": "1944-12-16",
@@ -137,6 +157,16 @@
    ]
   },
   {
+   "date": "1944-04",
+   "title": "Before the Xianggui operation (Senshi Sosho)",
+   "items": [
+    "104th Division",
+    "22nd Division, put under the army by order of 1 February 1944 and moving from the Jinhua area",
+    "19th, 22nd and 23rd Independent Mixed Brigades; the 22nd and 23rd were to attack",
+    "8th and 13th Independent Infantry Brigades, new, to hold the occupied area [[bk:senshi-030:22; bk:senshi-030:29; bk:senshi-030:36]]"
+   ]
+  },
+  {
    "date": "1944-09",
    "title": "Ichi-Go, under the 6th Area Army (Hayashi, Guo)",
    "items": [
@@ -155,7 +185,7 @@
    ]
   }
  ],
- "strengthNote": null,
+ "strengthNote": "In January 1944 the army had one division and three brigades; for the Guangxi advance it reckoned its attacking force at about five divisions of ration strength [[bk:senshi-004:42-43; bk:senshi-030:247-248]].",
  "sources": [
   "ja:第23軍 (日本軍)",
   "ja:第38師団 (日本軍)",
@@ -192,7 +222,37 @@
   "bk:hata-jiten:502",
   "bk:senshi-090:412",
   "bk:hata-jiten:506",
-  "bk:hata-jiten:21"
+  "bk:hata-jiten:21",
+  "bk:senshi-030:271",
+  "bk:senshi-030:238",
+  "bk:senshi-030:349",
+  "bk:senshi-030:510",
+  "bk:senshi-030:544",
+  "bk:senshi-030:565",
+  "bk:senshi-030:651",
+  "bk:liu-kangri-lunji:759-760",
+  "bk:senshi-030:132",
+  "bk:senshi-030:240",
+  "bk:senshi-030:61",
+  "bk:senshi-030:66",
+  "bk:senshi-030:67",
+  "bk:senshi-030:72",
+  "bk:senshi-030:197",
+  "bk:senshi-030:248-249",
+  "bk:senshi-030:269-270",
+  "bk:senshi-030:512",
+  "bk:senshi-030:658",
+  "bk:senshi-030:22",
+  "bk:senshi-030:29",
+  "bk:senshi-030:36",
+  "bk:senshi-004:42-43",
+  "bk:senshi-030:247-248",
+  "bk:senshi-030:17",
+  "bk:senshi-030:214-215",
+  "bk:senshi-030:498",
+  "bk:senshi-030:527",
+  "bk:senshi-030:266",
+  "bk:senshi-030:273"
  ],
  "uncertain": [
   "The English page dates the formation 26 June 1941, as does Hata's unit table [[bk:hata-jiten:502]]; Hata's commander table opens the command on 28 June [[bk:hata-jiten:337]].",
@@ -202,13 +262,43 @@
   "Hayashi says the Hong Kong assault was mounted on 14 December and the city fell on the 25th [[bk:hayashi-kogun:38]], against the 18 December island landing used here.",
   "The official history says the 23rd Army, at Guangzhou, returned to the China Expeditionary Army by Imperial Order 528 of 12 August 1941, effective 15 August, about a year after it had left that command; the 38th Division was its main force in September 1941 [[bk:senshi-090:401; bk:senshi-090:412]].",
   "Earlier figures for Japanese losses at Hong Kong, 675 killed and 2,079 wounded, are given by other accounts; the army's own report has 683 killed and 1,413 wounded [[bk:senshi-090:478]].",
-  "Hata puts the 104th Division at Huizhou in August 1945 [[bk:hata-jiten:506]], while the Chinese atlas has it at Shantou on 13 September [[bk:zh-atlas:254]]."
+  "Hata puts the 104th Division at Huizhou in August 1945 [[bk:hata-jiten:506]], while the Chinese atlas has it at Shantou on 13 September [[bk:zh-atlas:254]].",
+  "Senshi 30 reads as though the army commander also served as Governor-General of Hong Kong from late 1943 [[bk:senshi-030:17]], but it also shows Lt Gen Isogai Rensuke as governor on 29 September 1944 [[bk:senshi-030:214-215]]; the story entry follows Hata's date of 16 December 1944 for Tanaka [[bk:hata-jiten:337]].",
+  "Senshi 30 gives two dates for Wuxuan, 4 November 1944 in the army reports and 5-6 November in the narrative [[bk:senshi-030:498]], and two for the Liuzhou airfield, 9 November in the 104th Division record and 10 November in the army narrative [[bk:senshi-030:527]]; the story follows the reports.",
+  "Senshi 30 gives the Danzhu airfield as taken on 27 September in its air-war chapter [[bk:senshi-030:132]] but on 28 September at 19:30 in the army narrative, and has the 22nd IMB reaching Wuzhou on the evening of 25 September [[bk:senshi-030:266; bk:senshi-030:273]]; the rows follow the army narrative.",
+  "Senshi 30 says the 23rd Army stayed directly under the China Expeditionary Army when the 6th Area Army was formed on 10 September 1944 [[bk:senshi-030:197]]; Liu's December 1944 order of battle places it under the 6th Area Army [[bk:liu-kangri-lunji:759-760]]. The date of the change is not given, so the parent list is left as it is."
  ],
  "hqs": [
   {
    "from": "1941-08-12",
    "place": "Guangzhou",
    "note": "Order 528 of 12 August 1941 returned 'the 23rd Army at Guangzhou' to the China Expeditionary Army [[bk:senshi-090:400-401]]. Hata gives Guangzhou as its last station [[bk:hata-jiten:502]], and the surrender assembly of 13 September 1945 names Guangzhou for the army headquarters [[bk:zh-atlas:254; bk:he-8years:233]]."
+  },
+  {
+   "from": "1944-10-04",
+   "place": "Wuzhou",
+   "note": "Lt Gen Tanaka flew from Sanshui to Wuzhou with his staff on 4 October 1944 and opened the army battle command post there [[bk:senshi-030:271]]."
+  },
+  {
+   "from": "1944-10-21",
+   "place": "Danzhu",
+   "note": "The army headquarters moved on 21 October from Wuzhou to Baima, about 10 km east of Danzhu on the Xi River [[bk:senshi-030:238]] [[bk:senshi-030:349]]."
+  },
+  {
+   "from": "1944-11-04",
+   "place": null,
+   "note": "The headquarters left Danzhu on 4 November and crossed the Dayao mountains on foot from 7 November, with its signals largely cut; the sources used here give no fixed station until Laibin [[bk:senshi-030:510]] [[bk:senshi-030:544]]."
+  },
+  {
+   "from": "1944-11-14",
+   "place": "Laibin",
+   "note": "The headquarters reached Laibin at 02:00 on 14 November 1944 and opened its battle command post there [[bk:senshi-030:565]]."
+  },
+  {
+   "from": "~1944-12",
+   "place": "Guangzhou",
+   "approx": true,
+   "note": "Ordered on 8 December 1944 to return to Guangdong [[bk:senshi-030:651]]; Liu's December 1944 order of battle gives the army headquarters at Guangzhou [[bk:liu-kangri-lunji:759-760]]."
   }
  ]
 }

@@ -31,7 +31,7 @@
    "th": "PHI",
    "army": "a16",
    "place": "Davao → Jolo",
-   "note": "Landed at Davao on 20 December from Palau; part of the force took Jolo four days later [[bk:morton-strategy:137]]."
+   "note": "Landed at Davao on 20 December from Palau; part of the force took Jolo four days later [[bk:morton-strategy:137]]. Senshi dates Davao to 20 December and Jolo to 25 December [[bk:senshi-005:109-110]]."
   },
   {
    "from": "1942-01-11",
@@ -48,11 +48,18 @@
    "note": "Crossed Java by truck to take its main southern port."
   },
   {
-   "from": "1942-04-10",
+   "from": "1942-04-20",
    "th": "BUR",
    "army": "a15",
    "place": "Rangoon",
-   "note": "Shipped from Java to Rangoon and rejoined the 56th Division [[bk:rottman-conquest:82]]."
+   "note": "Left Java on 31 March 1942, without the Kume Detachment (1st Battalion, 146th Infantry, left at Sangasanga), on a convoy from Singapore; it reached Rangoon on 19 April and landed on 20 April [[bk:senshi-005:240-241;bk:senshi-005:345]]. It left Rangoon on 22 April, passed Pyawbwe on 25 April and Taunggyi on 27 April and rejoined the 56th Division at Lashio on 30 April [[bk:senshi-005:375;bk:senshi-005:378]]. Rottman also has it rejoining the 56th Division [[bk:rottman-conquest:82]]."
+  },
+  {
+   "from": "1942-04-30",
+   "th": "BUR",
+   "army": "a15",
+   "place": "Lashio",
+   "note": "Rejoined the 56th Division at Lashio on 30 April 1942 [[bk:senshi-005:378]]."
   }
  ],
  "regiments": [
@@ -129,7 +136,12 @@
   "bk:hayashi-kogun:38",
   "bk:hayashi-kogun:233",
   "bk:morton-strategy:137",
-  "bk:morton-strategy:167"
+  "bk:morton-strategy:167",
+  "bk:senshi-005:109-110",
+  "bk:senshi-005:240-241",
+  "bk:senshi-005:345",
+  "bk:senshi-005:375",
+  "bk:senshi-005:378"
  ],
  "uncertain": [
   "EN's 56th Division page has it leaving Palau on 16 December and landing at Davao on the 17th; JA gives 20 December.",
@@ -138,7 +150,7 @@
   "Cilacap: 7 March in JA, 8 March in EN.",
   "The number of transports sunk at Balikpapan differs: two in JA [[ja:蘭印作戦]], five in the EN infobox [[en:Battle of Balikpapan (1942)]]. The JA figure is used for the 39 dead.",
   "Jolo fell on 24 December in Rottman [[bk:rottman-conquest:61]] and on 25 December in the Japanese Dutch East Indies article [[ja:蘭印作戦]]; the stay note uses 25 December.",
-  "The return to the 56th Division in April 1942 is from [[ja:第56師団 (日本軍)]] and [[bk:rottman-conquest:82]]. No cached source gives the day or the port, so 10 April and Rangoon are estimates.",
+  "The return to the 56th Division in April 1942 is from [[ja:第56師団 (日本軍)]] and [[bk:rottman-conquest:82]]; the official history gives the Rangoon landing on 20 April and the rejoining at Lashio on 30 April [[bk:senshi-005:240-241;bk:senshi-005:378]].",
   "EN says the unit left Davao on 7 January 1942 [[en:56th Division (Imperial Japanese Army)]]; the Borneo stay starts on 11 January, the Tarakan landing.",
   "Palau stay: added from Hayashi, who lists the Sakaguchi Detachment on Palau at the start of the war [[bk:hayashi-kogun:35]], and Morton, who says the Davao force came from Palau [[bk:morton-strategy:137]]. The month of arrival (November) is an estimate; no book gives it. EN has it leaving Palau on 16 December.",
   "Davao landing: 20 December in Morton and in JA [[bk:morton-strategy:137]]; EN has the 17th. Jolo: Morton says four days after Davao (24 December), agreeing with Rottman [[bk:morton-strategy:137]]; the stay note had followed JA for the 25th.",

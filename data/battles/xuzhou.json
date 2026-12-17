@@ -1052,6 +1052,17 @@
     "bk:hsu-chang:226",
     "bk:hsu-chang:227"
    ]
+  },
+  {
+   "unit": null,
+   "name": "3rd and 13th Mixed Brigades (from the Kwantung Army)",
+   "role": "Ordered by Imperial Headquarters on 10 May 1938 to join the 2nd Army and the 16th Division on the Xuzhou front. The 3rd (4th and 29th Infantry, drawn from the 2nd Division) was 4,900 strong; the 13th (25th and 26th Infantry, drawn from the 7th Division) was 5,300",
+   "strength": "4,900 and 5,300",
+   "commander": "Maj. Gen. Tamura Motoichi (田村元一), 3rd Brigade; Maj. Gen. Morita Masanori (森田正範), 13th Brigade",
+   "fate": "Not given in the source used",
+   "src": [
+    "bk:liu-kangri-lunji:247"
+   ]
   }
  ],
  "sections": [
@@ -1101,6 +1112,17 @@
    "src": [
     "en:Battle of Xuzhou",
     "ja:徐州会戦"
+   ]
+  },
+  {
+   "title": "Fighting on the flanks",
+   "text": [
+    "North of Taierzhuang the Chinese 60th Army under Lu Han (the 182nd, 183rd and 184th Divisions), part of Sun Lianzhong's group, fought a detachment of the Japanese 10th Division around Yuwangshan from 20 April to 13 May. The Chinese 3rd and 50th Divisions joined on 4 May. On 14 May the Chinese drew back from the canal line to concentrate, at heavy cost [[bk:liu-kangri-lunji:243-244]].",
+    "In eastern Henan the Chinese side brought five armies (the 1st, 64th, 74th, 71st and 27th) against the 14th Division between Kaifeng and Lanfeng in late May. The commander of the 88th Division, Long Muhan, who held Lanfeng, was later sentenced to death for giving it up [[bk:liu-kangri-lunji:604-605]]."
+   ],
+   "src": [
+    "bk:liu-kangri-lunji:243-244",
+    "bk:liu-kangri-lunji:604-605"
    ]
   }
  ],
@@ -1171,6 +1193,15 @@
    "src": [
     "ja:台児荘の戦い"
    ]
+  },
+  {
+   "name": "Wang Mingzhang",
+   "ja": "王銘章",
+   "who": "Commanded the Chinese 122nd Division, which fought the 10th Division at Teng County from 3 March 1938; he and his chief of staff were killed when the town fell on 17 March",
+   "src": [
+    "bk:liu-kangri-lunji:596",
+    "bk:liu-kangri-lunji:597"
+   ]
   }
  ],
  "differ": [
@@ -1194,7 +1225,9 @@
   "Yongcheng: the Japanese article has the Iwanaka Detachment taking it on 12 May [[ja:徐州会戦]]; the Japanese official history has the 9th and 13th Divisions reaching Baishan and Yongcheng on 13 May [[bk:senshi-089:70]].",
   "Yancheng: the atlas gives 27 April for the Sato Detachment [[bk:zh-atlas:80]]; the Japanese official history has it leaving Dongtai on 24 April and taking Yancheng on 26 April [[bk:senshi-089:69]].",
   "Kaifeng: the Japanese article has the 14th Division taking it on 5 June [[ja:徐州会戦]], He Yingqin has the Chinese leaving it on 5 June [[bk:he-8years:71]], and the Japanese official history says the division fully occupied it on 6 June [[bk:senshi-089:76]].",
-  "The flood: the Japanese official history has the Chinese breaking the south dike at Sanliuzhai and Jingshuizhen on the night of 12 June [[bk:senshi-089:77]], a day after the Japanese article's date of 11 June [[ja:徐州会戦]]."
+  "The flood: the Japanese official history has the Chinese breaking the south dike at Sanliuzhai and Jingshuizhen on the night of 12 June [[bk:senshi-089:77]], a day after the Japanese article's date of 11 June [[ja:徐州会戦]].",
+  "Taierzhuang losses in the Chinese-language studies: Lu Fangshang and Liu Fenghan both give the Japanese official history's count of 1,281 killed and 5,478 wounded in the 5th Division and 1,088 killed and 4,137 wounded in the 10th, 11,984 in all [[bk:lu-xinbian-2:192-194]] [[bk:liu-kangri-lunji:243-244]]. That is the same total as the Japanese article's 2,369 dead and 9,615 wounded. Liu thinks the real Japanese loss may have been about 17,700 [[bk:liu-kangri-lunji:243-244]].",
+  "The breach of the dikes: Liu Fenghan says a proposal of 3 June was approved by the central government and ordered carried out on 6 June, that the 39th Army under Liu Heding cut the dike at Zhaokou on the night of 7 June and the New 8th Division under Jiang Zaizhen opened a second breach at Huayuankou on 9 June, that heavy rain on 11 June widened the gap to 60 meters, and that the water reached Zhongmu on 13 June and Weishi on 14 June [[bk:liu-kangri-lunji:258]]. The Japanese article has Chiang approving the plan on 4 June [[ja:徐州会戦]]. Lu Fangshang puts the toll at about 890,000 dead and 12.5 million people affected, with 3.9 million fleeing, and says 13,000 to 15,000 square kilometers were flooded out of about 30,000 affected [[bk:lu-xinbian-2:197]]. The English article has 400,000 to 500,000 dead and 54,000 square kilometers [[en:Battle of Xuzhou]]."
  ],
  "sources": [
   "ja:徐州会戦",
@@ -1241,6 +1274,16 @@
   "bk:senshi-089:70",
   "bk:zh-atlas:80",
   "bk:he-8years:71",
-  "bk:senshi-089:76"
+  "bk:senshi-089:76",
+  "bk:lu-xinbian-2",
+  "bk:lu-xinbian-2:192-194",
+  "bk:lu-xinbian-2:197",
+  "bk:liu-kangri-lunji",
+  "bk:liu-kangri-lunji:243-244",
+  "bk:liu-kangri-lunji:247",
+  "bk:liu-kangri-lunji:258",
+  "bk:liu-kangri-lunji:596",
+  "bk:liu-kangri-lunji:597",
+  "bk:liu-kangri-lunji:604-605"
  ]
 }

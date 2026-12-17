@@ -453,7 +453,7 @@
     },
     {
      "from": "1940-06-13",
-     "to": "1944-06-30",
+     "to": "1944-03-31",
      "place": "Northern Guangdong with the 12th Army Group (Conghua, Zengcheng, Huiyang)",
      "ll": [
       113.8,
@@ -466,12 +466,30 @@
       "bk:hsu-chang:455",
       "zh:国民革命军第六十二军"
      ]
+    },
+    {
+     "from": "1944-04-01",
+     "to": "1944-06-30",
+     "place": "Leiyang, Hunan (Ninth War Area)",
+     "ll": [
+      112.859,
+      26.402
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "The Seventh War Area sent the 62nd Army (151st and 157th Divisions) to the Ninth War Area on central orders in April; it was near Leiyang when the Japanese 11th Army attacked in late May. [[bk:senshi-030:73]]",
+     "src": [
+      "bk:senshi-030:73",
+      "bk:senshi-030:60"
+     ]
     }
    ],
    "note": "Guangdong army of the Yu Hanmou group; other agents' battle rows cover 1938, 1940 and Hengyang 1944.",
    "src": [
     "zh:国民革命军第六十二军",
-    "bk:hsu-chang:277"
+    "bk:hsu-chang:277",
+    "bk:senshi-030:73",
+    "bk:senshi-030:60"
    ]
   },
   {
@@ -602,7 +620,7 @@
     },
     {
      "from": "1940-11-18",
-     "to": "1944-10-31",
+     "to": "1944-05-31",
      "place": "West River (Xijiang) front, western Guangdong",
      "ll": [
       111.8,
@@ -630,6 +648,72 @@
      "note": "On reaching Tiandong on 1 December the 62nd went to Jingxi and the 64th stayed at Guode to watch Nanning.",
      "src": [
       "zh:抗日战争第四战区"
+     ]
+    },
+    {
+     "from": "1944-06-01",
+     "to": "1944-07-12",
+     "place": "Qingyuan and Yingde, northern Guangdong",
+     "ll": [
+      113.22,
+      23.93
+     ],
+     "q": "approx",
+     "r": 45,
+     "note": "In the Seventh War Area under Yu Hanmou, 64th Army with the 156th Division and the main body of the 155th [[bk:senshi-030:60]]; its main body stood near Yingde on the Guangzhou-Hankou railway until it was moved to the Fourth War Area from mid-September [[bk:senshi-030:366]].",
+     "src": [
+      "bk:senshi-030:60",
+      "bk:senshi-030:366"
+     ]
+    },
+    {
+     "from": "1944-07-13",
+     "to": "1944-07-17",
+     "place": "North of Qingyuan, northern Guangdong",
+     "ll": [
+      113.03,
+      23.7
+     ],
+     "q": "approx",
+     "r": 25,
+     "vs": [
+      "d104"
+     ],
+     "note": "The Japanese 104th Division encircled the army main body at Dadongxu north of Qingyuan on 13 and 14 July: the 156th Division and part of the 159th, about 3,300 men, left 406 dead and 319 prisoners; the Chinese reported a division commander, his deputy and a regimental commander missing on 17 July [[bk:senshi-030:71]].",
+     "src": [
+      "bk:senshi-030:71"
+     ]
+    },
+    {
+     "from": "1944-10-12",
+     "to": "1944-10-19",
+     "place": "Xiuren, Guangxi",
+     "ll": [
+      110.25,
+      24.42
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "A 23rd Army intelligence report of 12 October placed the 64th Army, coming from the Seventh War Area, at Xiuren north of the West River [[bk:senshi-030:360]].",
+     "src": [
+      "bk:senshi-030:360"
+     ]
+    },
+    {
+     "from": "1944-10-20",
+     "to": "1944-10-31",
+     "place": "Guiping, Guangxi",
+     "ll": [
+      110.07,
+      23.4
+     ],
+     "q": "approx",
+     "r": 30,
+     "note": "From about 20 October its main body (two or three divisions, with part of the 46th Army) attacked the Japanese 23rd Independent Mixed Brigade west and south-west of Guiping under heavy US air support; the Japanese counted four divisions in front of the brigade on 28 October and 170 Chinese dead on the 26th [[bk:senshi-030:365]] [[bk:senshi-030:370]]. Romanus has it taking Menghu on 21 October before a night counterattack threw it out [[bk:romanus-command:467]].",
+     "src": [
+      "bk:senshi-030:365",
+      "bk:senshi-030:370",
+      "bk:romanus-command:467"
      ]
     }
    ],
@@ -858,10 +942,21 @@
      ]
     }
    ],
-   "note": "Guangdong division; in 1944 part of the 64th Army (it was in the 83rd Army at Shanghai in 1937).",
+   "note": "Guangdong division; in 1944 part of the 64th Army (it was in the 83rd Army at Shanghai in 1937). One of the ten reorganized Guangdong divisions formed on 7 August 1936 under Li Hanhun [[bk:qi-nra-yange:353]]. Qi says the 64th Army was formed in August 1937 from the Guangdong 155th and 156th Divisions, and that in September the 156th went to the 83rd Army for Songhu [[bk:qi-nra-yange:469]].",
    "src": [
     "bk:hsu-chang:459",
-    "zh:国民革命军第六十四军"
+    "zh:国民革命军第六十四军",
+    "bk:qi-nra-yange:353",
+    "bk:qi-nra-yange:469"
+   ],
+   "parents": [
+    {
+     "id": "c-a64",
+     "src": [
+      "bk:qi-nra-yange:540"
+     ],
+     "note": "Commanders: Chen Gongxia (also deputy army commander), Zhang Chi from January 1939, Deng E from March 1940, Liu Junkai from February 1943, Gu Zhaoying from May 1944, Zhang Xianqi from October 1944."
+    }
    ]
   },
   {
@@ -990,6 +1085,6 @@
   "Seventh War Area coastal and guerrilla commands (Fujian-Guangdong-Jiangxi border command, East River advance column, Haifeng-Lufeng garrison) are listed by Chinese Wikipedia without dates or commanders; not added.",
   "12th Army Group 1938-45 is already covered by garrison-south.json; sub-army rows here are placed inside its windows. The 83rd Army (Deng Longguang, 1937-39, disbanded after Guangzhou) has no cached page.",
   "Guangxi 31st Army: no army page cached; 1940-44 sector rests on Hsu-Chang and the Fourth War Area page only.",
-  "5th Reserve Division (Guangdong) is probably a Guangdong local formation distinct from the existing Jiangxi c-dr5; the book does not say."
+  "5th Reserve Division (Guangdong) is probably a Guangdong local formation distinct from the existing Jiangxi c-dr5; Hsu and Chang do not say."
  ]
 }
