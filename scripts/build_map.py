@@ -103,6 +103,9 @@ def get(k): return (atoms.get(k) if k in PREFER_ATOMS else None) or whole.get(k)
 BIG, MID, ISLE = (0.7, 3), (0.35, 0.6), (0.08, 0.004)
 P = {}
 for k in "ussr mongolia tibet xinjiang india nepal bhutan australia".split(): P[k] = simp(get(k), *BIG)
+# Tuva (independent until the Soviet annexation of October 1944) and the froginawell "other" atom: Afghanistan
+# with a strip of eastern Iran at the western edge of the map
+for k in ("tuva", "other"): P[k] = simp(get(k), *BIG)
 for k in ("japan korea taiwan manchuria jehol chahar suiyuan mengjiang siam siamgain burma saharat indochina malaya "
           "malaya_thai sarawak northborneo brunei philippines newguinea_au ceylon timor_pt occupiedzone").split():
     P[k] = simp(get(k), *MID)
@@ -134,7 +137,28 @@ def line(ds):
     return s
 
 
-P["rivers"] = line(atoms["river-yangzi"] + atoms["river-yellow_upper"] + atoms["river-yellow_lower"])
+P["rivers"] = line(atoms["river-yangzi"] + atoms["river-yellow_upper"])
+# The Yellow River below the Huayuankou breach has two courses, both from the froginawell student map (its
+# 1930 and 1942 sheets). Before June 1938, the 1855 bed to the Gulf of Chihli; the tail out through the delta
+# is its YELLOW_TAIL (Natural Earth's centreline stops short of the sea). From the breach of 9 June 1938, the
+# flood course down the Jialu, Ying and Huai to Hongze Lake, the Grand Canal and the Yangtze: its YELLOW_1938,
+# traced from the channel map at disasterhistory.org (Courtney, after Saito et al. 2000).
+def ll(pts):
+    k = math.log(math.tan(math.pi / 4 + 55 * math.pi / 360))
+    return "M" + "L".join(f"{(lo - 60.5) * 20:.2f} {(k - math.log(math.tan(math.pi / 4 + math.radians(la) / 2))) * 11459.1559 / 10:.2f}" for lo, la in pts)
+YELLOW_TAIL = [(118.77, 37.77), (119.035, 37.803), (119.100, 37.788), (119.160, 37.775), (119.225, 37.760)]
+YELLOW_1938 = [(113.68, 34.92), (114.02, 34.72), (114.19, 34.41), (114.39, 34.06), (114.53, 33.79), (114.65, 33.63),
+    (115.10, 33.40), (115.36, 33.26), (115.82, 32.90), (116.26, 32.63), (116.53, 32.53), (116.79, 32.55), (117.36, 32.94),
+    (117.89, 33.14), (118.22, 33.46), (118.55, 33.30), (119.02, 33.02), (119.44, 32.79), (119.42, 32.55), (119.50, 32.24)]
+P["yr_old"] = line(atoms["river-yellow_lower"] + [ll(YELLOW_TAIL)])
+P["yr_new"] = line([ll(YELLOW_1938)])
+# Provinces of the Philippines: research/froginawell/ph-provinces.geojson, cut from the froginawell student
+# map's administrative layer (deploy/gis/sub-units.geojson)
+php = {}
+for f in json.load(open(ROOT / "research/froginawell/ph-provinces.geojson"))["features"]:
+    n = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", f["properties"]["name"])
+    g = f["geometry"]; polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+    php[n] = simp([ll(r) + "Z" for poly in polys for r in poly[:1]], *MID)
 # Some territories were only partly lost by the surrender: split off the islands that were lost, by their position
 def lonlat(x, y): return 60.5 + x / 20, math.degrees(2 * math.atan(math.exp(math.log(math.tan(math.pi / 4 + 55 * math.pi / 360)) - y * 10 / 11459.1559)) - math.pi / 2)
 def split(ds, test):
@@ -230,7 +254,7 @@ CORRIDOR = {
     "ig_fuzhou": [(119.3, 26.08)],
 }
 for k, pts in CORRIDOR.items(): P[k] = ribbon(pts)
-out = {"lon0": 60.5, "latMax": 55.0, "ppd": 200, "r": 11459.1559, "w": 29100, "h": 15849, "p": P, "china": china, "mprov": mprov, "ccp": ccp}
+out = {"lon0": 60.5, "latMax": 55.0, "ppd": 200, "r": 11459.1559, "w": 29100, "h": 15849, "p": P, "china": china, "mprov": mprov, "ccp": ccp, "php": php}
 f = ROOT / "site/mapdata.js"
 f.write_text("/* Outlines simplified from the Japanese Empire map at froginawell.net/reference/japanese-empire/ */\nwindow.IJAMAP="
              + json.dumps(out, separators=(",", ":"), ensure_ascii=False) + ";\n")

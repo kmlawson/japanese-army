@@ -483,9 +483,39 @@ ul.roster{list-style:none;padding-left:0}ul.roster>li{margin:.45em 0}.ech0{font-
 .mun.afl.lv-army line{stroke-width:2.2px;vector-effect:non-scaling-stroke}.mun.afl.lv-army rect{stroke-width:1.6px!important}.mun.afl.lv-front line{stroke-width:3px;vector-effect:non-scaling-stroke}.mun.afl.lv-front rect{stroke-width:2.4px!important}
 .mun.al text.ech,.mun.cn text.ech{fill:var(--ink)!important}
 .mhelp .mkeys{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0 0 8px}.mhelp .mkeys dt{margin:0;font-weight:700;white-space:nowrap}.mhelp .mkeys dd{margin:0}.mhelp h3+dl.mkeys{margin-top:4px}.mhelp dl+h3{margin-top:14px}
-.mun.ap .dm{fill-opacity:.5!important;stroke:var(--ink)!important;stroke-width:1.2;stroke-dasharray:2.5 1.5;vector-effect:non-scaling-stroke}
+.mun.ap .dm{fill-opacity:.8!important;stroke:var(--ink)!important;stroke-width:1.2;stroke-dasharray:2.5 1.5;vector-effect:non-scaling-stroke}
 /* layer menu: an explanation appears at once beside the option under the mouse */
 #mlay label[data-tip]{position:relative}
 @media (hover:hover) and (pointer:fine){#mlay label[data-tip]:hover::after{content:attr(data-tip);position:absolute;left:calc(100% + 12px);top:50%;transform:translateY(-50%);width:250px;background:var(--ink);color:var(--panel,#fff);padding:6px 9px;border-radius:5px;font:400 12px/1.4 var(--body,inherit);z-index:60;pointer-events:none;white-space:normal;box-shadow:0 2px 8px rgba(0,0,0,.2)}}
 #mlay .mddp>label{align-self:stretch}
 .mdc.nolt .dcb i.lt{opacity:.5}
+#qr .flg{vertical-align:-1px;margin-right:4px;border:1px solid rgba(0,0,0,.25);border-radius:1px;box-sizing:content-box}
+/* footnotes */
+sup.fnr{font-size:.68em;line-height:0;margin-left:1px}sup.fnr a{text-decoration:none;color:var(--accent,#9b2335);padding:0 1px;font-weight:600}sup.fnr a:hover{text-decoration:underline}
+section.fnotes{margin-top:2.2em;border-top:1px solid var(--line);padding-top:.6em}section.fnotes ol{font-size:.86rem;line-height:1.45;padding-left:2.2em;margin:.4em 0;color:var(--ink2,inherit)}section.fnotes li{margin:.15em 0;padding:1px 4px;border-radius:3px}
+section.fnotes li.hit{animation:fnhit 2s ease-out}@keyframes fnhit{0%{background:color-mix(in srgb,var(--accent,#c33) 22%,transparent)}100%{background:transparent}}
+/* map Find: the match flashes */
+.mflash{pointer-events:none}.mflash circle{fill:none;stroke:#e0161b;stroke-width:3px;vector-effect:non-scaling-stroke;opacity:0;animation:mfl 1.3s ease-out 2 both}
+.mflash circle.core{fill:#e0161b;fill-opacity:.25;stroke-width:2px;animation:mflc 2.5s ease-out both}
+@keyframes mfl{0%{r:var(--r0);opacity:1}100%{r:var(--r1);opacity:0}}@keyframes mflc{0%,70%{opacity:1}100%{opacity:0}}
+/* the Yellow River changes course (June 1938) */
+.riv.yr.rfl{stroke:#1f6fd1;animation:rfl 1.3s ease-in-out 3}
+@keyframes rfl{0%,100%{stroke-width:1.1;stroke-opacity:1}50%{stroke-width:7;stroke-opacity:.85}}
+/* Chinese provinces: borders over every territory colour, click targets, names */
+#mpvo path{fill:transparent;stroke:var(--t-edge);stroke-width:.8;stroke-opacity:.7;vector-effect:non-scaling-stroke;cursor:pointer}
+#mpvo path:hover{fill:rgba(0,0,0,.05)}
+#mpvl{pointer-events:none}#mpvl text{font-family:var(--body);font-weight:600;fill:var(--ink2);text-anchor:middle;letter-spacing:.14em;text-transform:uppercase;paint-order:stroke;stroke:var(--t-land);stroke-width:3px;stroke-opacity:.8;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+/* All settlements */
+.stl circle{fill:var(--ink2);stroke:var(--t-land);stroke-width:.8;vector-effect:non-scaling-stroke}
+.stl.t4 circle{fill:var(--t-land);stroke:var(--ink2);stroke-width:1}
+.stl text{font-family:var(--body);fill:var(--ink2);paint-order:stroke;stroke:var(--t-land);stroke-width:2.5px;vector-effect:non-scaling-stroke;stroke-linejoin:round;pointer-events:none}
+#mpvo path{stroke:var(--ink2);stroke-opacity:.38;stroke-width:.7;stroke-dasharray:4 3}
+.riv{stroke:#6f9fcb;stroke-width:1.4}
+#mppo path{fill:transparent;stroke:var(--ink2);stroke-opacity:.38;stroke-width:.6;stroke-dasharray:3 2.5;vector-effect:non-scaling-stroke;cursor:pointer}
+#mppo path:hover{fill:rgba(0,0,0,.05)}
+#mpvl text.pp{letter-spacing:.06em;font-weight:500}
+#qr .flg{width:24px;height:16px;vertical-align:-3px}
+.mun.al.afl.cfl rect,.mun.al.afl.cfl.ap rect{fill:#b3122e!important}
+#mpvo:not(.on) path,#mppo:not(.on) path{stroke:none}
+#mpvo.on path,#mppo.on path{stroke:var(--ink2);stroke-opacity:.6;stroke-width:1.1px;stroke-dasharray:5 3}
+#qr .qlab{font-size:.78em;padding:0 4px;border:1px solid var(--rule,#ccc);border-radius:3px;color:var(--ink2);margin-left:4px}

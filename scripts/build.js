@@ -151,7 +151,7 @@ for(const f of fs.readdirSync(path.join(R,'data/china')).filter(f=>f.endsWith('.
 console.log(`${china.units.length} Chinese formations, ${china.units.reduce((n,u)=>n+u.rows.length,0)} rows, ${china.bases.length} base areas`+(cbad.length?` (${cbad.length} notes)`+(cbad.some(x=>!/rows merged/.test(x))?'\n  '+cbad.filter(x=>!/rows merged/.test(x)).join('\n  '):''):', no problems'));
 /* the 1944-45 Ichi-go corridor is too short-lived to draw as held land: kept apart, for routing moves along the railways only */
 terr.routes=terr.land.filter(T=>/^ig_/.test(T.id));terr.land=terr.land.filter(T=>!/^ig_/.test(T.id));
-fs.writeFileSync(path.join(R,'site/data.js'),'window.IJA='+JSON.stringify({units,armies,events,bundles,lanes:K,end:END,terr,hist,early,forces,china})+';\n');
+fs.writeFileSync(path.join(R,'site/data.js'),'window.IJA='+JSON.stringify({units,armies,events,bundles,lanes:K,end:END,terr,hist,early,forces,china,settle:require('../data/settlements.js')})+';\n');
 console.log(`${units.length} units, ${armies.length} armies, ${events.length} events, ${warn.length} warnings; lanes`,JSON.stringify(K),Object.values(K).reduce((a,b)=>a+b));
 
 // battle and list pages go in their own file
