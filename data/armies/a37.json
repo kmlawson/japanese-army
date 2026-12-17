@@ -5,7 +5,7 @@
  "callsign": "灘 Nada (Open sea)",
  "level": "army",
  "theatre": "MAL",
- "hq": "Kuching → Jesselton → Sapong, Borneo",
+ "hq": "Kuching → Sapong, Borneo",
  "periods": [
   {
    "from": "1942-04-11",
@@ -47,24 +47,34 @@
  "summary": "Began as the Borneo Garrison Army, a small occupation force for the former British territories in the north of the island. It became the 37th Army in September 1944 when invasion looked likely. It had two mixed brigades and no division. Australian troops landed in its area in June 1945.",
  "story": [
   {
+   "date": "1942-04-10",
+   "title": "Chiefs of staff",
+   "text": "Manaki Takanobu was chief of staff of the Borneo Garrison Army from 10 April 1942 and stayed on when it became the 37th Army, to 24 February 1945. 黒田茂 followed [[bk:hata-jiten:338]]. Manaki had been deputy chief of staff of the 25th Army and head of its military government department, and he left to command the 2nd Division in March 1945 [[bk:hata-jiten:131]]."
+  },
+  {
    "date": "1942-04-11",
    "title": "Borneo Garrison Army formed",
-   "text": "It took over Sarawak, Brunei and North Borneo under a recalled reserve general."
+   "text": "It took over Sarawak, Brunei and North Borneo under a recalled reserve general [[bk:hata-jiten:132]]."
   },
   {
    "date": "1942-09-05",
    "title": "Maeda dies",
-   "text": "Maeda died in command. Yamawaki followed on 18 September."
+   "text": "Maeda was killed in an air accident on 5 September while in command. Hata records his promotion to full general in September 1942 without saying whether it came before or after his death. Yamawaki followed on 18 September [[bk:hata-jiten:132; bk:hata-jiten:338]]."
   },
   {
    "date": "1944-09-12",
    "title": "Renamed the 37th Army",
-   "text": "The garrison became a field army and prepared for a landing. Hayashi's chronology records the Borneo Garrison Army headquarters being reorganised as the 37th Army, and in late October 1944 the army and the 2nd Area Army agreed to take command of naval units and ground defences in their areas; the army was under Baba Masao with a strength built mainly on two independent mixed brigades [[bk:hayashi-kogun:135; bk:hayashi-kogun:190]]."
+   "text": "The garrison became a field army and prepared for a landing. Hata's tables give 12 September 1944 for the 37th Army, with its last location at Sapong [[bk:hata-jiten:503]], while Hayashi's diary has the headquarters reorganised as the 37th Army on 22 January 1945 [[bk:hayashi-kogun:190]]. In late October 1944 the Army and Navy agreed that the 2nd Area Army and the 37th Army would also command the naval units in their areas and control all ground defenses. Hayashi names Baba Masao as the army's commander, with a strength built mainly on two independent mixed brigades [[bk:hayashi-kogun:135]]."
+  },
+  {
+   "date": "1944-12-26",
+   "title": "Baba takes command",
+   "text": "Yamawaki, by then a reserve general, led the army under its new name from 22 September to 26 December 1944. Baba Masao took over on 26 December [[bk:hata-jiten:338]]."
   },
   {
    "date": "1945-06",
    "title": "Australian landings",
-   "text": "Australian forces land in the Brunei Bay area and the army withdraws inland."
+   "text": "Australian forces land in the Brunei Bay area on 10 June and the army withdraws inland [[bk:hayashi-kogun:136]]."
   }
  ],
  "orbat": [
@@ -86,12 +96,33 @@
   "bk:hayashi-kogun:135",
   "bk:hayashi-kogun:190",
   "bk:hayashi-kogun:136",
-  "bk:hayashi-kogun:38"
+  "bk:hayashi-kogun:38",
+  "bk:hata-jiten:338",
+  "bk:hata-jiten:131",
+  "bk:hata-jiten:132",
+  "bk:hata-jiten:503",
+  "bk:hata-jiten:502",
+  "bk:hayashi-kogun:185"
  ],
  "uncertain": [
   "The spell under the 7th Area Army comes from that command's page; the army's own page mentions only the Southern Expeditionary Army Group.",
-  "Maeda's death, the move to Jesselton and the Brunei Bay landing are general knowledge.",
-  "Hayashi's table has the Borneo Garrison Army set up in the spring of 1942 and its reorganisation as the 37th Army in the second half of 1944 [[bk:hayashi-kogun:190]]; he calls it 'in South Borneo' [[bk:hayashi-kogun:135]], whereas the army's area was the north of the island. He dates the Australian landings to 1 May at Tarakan, 10 June at Brunei Bay and 1 July at Balikpapan [[bk:hayashi-kogun:136]].",
-  "Hayashi lists the first conquest of Borneo's north: Kuching fell on 25 December 1941 and Brunei on 31 December [[bk:hayashi-kogun:38]]."
+  "Hata's biography of Maeda has his recall in April 1942 and his death in an air crash on 5 September 1942 [[bk:hata-jiten:132]]. No source used here puts the army headquarters at Jesselton, so the headquarters line runs from Kuching, Hata's location for the Borneo Garrison Army, to Sapong, his last location for the 37th Army [[bk:hata-jiten:502; bk:hata-jiten:503]].",
+  "Hayashi's table has the Borneo Garrison Army set up in the spring of 1942 and its reorganisation as the 37th Army on 22 January 1945 in his diary [[bk:hayashi-kogun:190]], against 12 September 1944 in Hata's tables [[bk:hata-jiten:503]]; he calls it 'in South Borneo' [[bk:hayashi-kogun:135]], whereas the army's area was the north of the island. He dates the Australian landings to 1 May at Tarakan, 10 June at Brunei Bay and 1 July at Balikpapan [[bk:hayashi-kogun:136]].",
+  "Hayashi lists the first conquest of Borneo's north: Kuching fell on 25 December 1941 and Brunei on 31 December [[bk:hayashi-kogun:38]].",
+  "Hata's unit table dates the Borneo Garrison Army's raising to 4 July 1942, with its last location at Kuching [[bk:hata-jiten:502]], against 11 April 1942 in his commander table and in Hayashi's diary [[bk:hata-jiten:338; bk:hayashi-kogun:185]].",
+  "Hayashi names Baba Masao as the 37th Army's commander in the late October 1944 agreement [[bk:hayashi-kogun:135]]; Hata has Yamawaki in command from 22 September to 26 December 1944 [[bk:hata-jiten:338]]."
+ ],
+ "hqs": [
+  {
+   "from": "~1944-09",
+   "place": "Kuching",
+   "note": "Hata gives Kuching as the last location of the Borneo Garrison Army [[bk:hata-jiten:502]], which was abolished on 12 September 1944 when the 37th Army was formed [[bk:hata-jiten:503]]. The sources used here do not give earlier stations.",
+   "approx": true
+  },
+  {
+   "from": "1944-10",
+   "place": null,
+   "note": "The sources used here do not place the headquarters after the Borneo Garrison Army became the 37th Army. Hata gives Sabon, Borneo (written サボン) as the 37th Army's last location [[bk:hata-jiten:503]]. The gazetteer has no match for the name, so no marker is drawn."
+  }
  ]
 }

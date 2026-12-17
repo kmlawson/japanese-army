@@ -1,15 +1,14 @@
-event xuzhou (NCH 1938-04-07..1938-06-09): d9 is in CCH [1937-12-21 CCH sea Suzhou | 1938-02-18 CCH ccea Huai River]
-event xuzhou (NCH 1938-04-07..1938-06-09): d13 is in CCH [1938-01-26 CCH sea Bengbu | 1938-02-18 CCH ccea Huai River front, Anhui | 1938-07-04 CCH a2 Dabie Mountains → Wuhan]
-event xuzhou (NCH 1938-04-07..1938-06-09): d3 is in CCH [1937-12-21 CCH sea Zhenjiang | 1938-02-18 CCH ccea Huai River | 1938-05-19 CCH ccea Xuzhou]
-event ichigo3 (SCH 1944-09-01..1944-12-10): d40 is in CCH [1944-06-10 CCH a11 Yiyang | 1944-07-09 CCH a11 Hunan | 1944-12-14 CCH a20 Southern Hunan | 1945-01-27 SCH a20 Shaoguan, northern Guangdong]
-event laohekou (NCH 1945-03-21..1945-05-11): d39 is in CCH [1944-07 CCH a34 Jingmen and western Hubei | 1945-07 MAN a30 Siping, southern Manchuria]
-event thaikb41 (MAL 1941-12-08..1941-12-09): d18 is in  [1941-06-28 SCH a23 Guangzhou and the Pearl River delta | 1942-01 MAL a25 Johor → Singapore]
+event xuzhou (NCH 1938-04-07..1938-06-09): d9 is in CCH [1937-12-21 CCH sea Suzhou | 1938-02-18 CCH ccea Huai River | 1938-05-29 CCH ccea Bengbu → Suzhou]
+event xuzhou (NCH 1938-04-07..1938-06-09): d13 is in CCH [1938-01-26 CCH sea Bengbu | 1938-02-18 CCH ccea Huai River front, Anhui | 1938-05-09 CCH ccea Mengcheng → Yongcheng → Xuzhou | 1938-05-21 CCH ccea Mengcheng | 1938-06-02 CCH ccea Zhengyangguan | 1938-06-21 CCH ccea Hefei | 1938-07-04 CCH a2 Hefei]
+event xuzhou (NCH 1938-04-07..1938-06-09): d3 is in CCH [1937-12-21 CCH sea Zhenjiang | 1938-02-18 CCH ccea Huai River | 1938-05-19 CCH ccea Suxian]
+event ichigo3 (SCH 1944-09-01..1944-12-10): d40 is in CCH [1944-06-19 CCH a11 Ningxiang → Xiangxiang | 1944-07-09 CCH a11 Hunan | 1944-12-14 CCH a20 Southern Hunan | 1945-01-27 SCH a20 Shaoguan, northern Guangdong]
+event laohekou (NCH 1945-03-21..1945-05-11): d39 is in CCH [1944-07 CCH a34 Jingmen and western Hubei]
+event thaikb41 (MAL 1941-12-08..1941-12-09): d18 is in SCH [1941-06-28 SCH a23 Guangzhou and the Pearl River delta | 1941-11-15 SCH a25 Guangzhou | 1942-01-22 MAL a25 Songkhla → Kluang → Singapore]
 merge x-41inf(NGS) → d30 at 1943-08 which is in KOR
 merge x-ichiki(NGS) → d7 at 1943-03 which is in JPN
 merge x-kawaguchi(NGS) → d31 at 1943-03-22 which is in IDC
 merge x-nagano(PHI) → d21 at 1942-12-05 which is in IDC
-merge x-southseas(NGS) → d55 at 1943-11 which is in BUR
-no army page ihq: d1 d109b d109b d4 d47 d5 d57 d7 gd1 imb21 x-attu x-hokkai x-hokkai x-ichiki x-ichiki x-southseas x-southseas x-southseas
+merge x-southseas(NGS) → d55 at 1943-06 which is in BUR
 no army page a55: d11
 no army page aa16: d25 d57
 no army page a36: d57 d93 t1 t4

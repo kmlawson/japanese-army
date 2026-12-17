@@ -39,10 +39,10 @@
   "149th Infantry (Kōfu)",
   "157th Infantry (Sakura)"
  ],
- "regimentNote": "Formed without artillery. On 1 February 1945 it received a three-company mortar battalion of 81 mm weapons, usually helped by an attached field artillery battalion, and its engineers grew from a company to a 901-man unit [[bk:ness-1:125]].",
+ "regimentNote": "Formed without artillery. On 1 February 1945 it received a three-company mortar battalion of 81 mm weapons, usually helped by an attached field artillery battalion, and its engineers grew from a company to a 901-man unit [[bk:ness-1:125]]. Hata's tables show the 101st, 149th and 157th Infantry coming to it from the 101st Division [[bk:hata-jiten:362; bk:hata-jiten:364]].",
  "commanders": [
   {
-   "name": "Tanaka Tsutomu",
+   "name": "田中勤",
    "ja": "田中勤",
    "from": "1943-03-18"
   }
@@ -61,6 +61,11 @@
    "text": "It took over security from Nanjing to Wuhu as the 15th Division departed for Burma."
   },
   {
+   "date": "1943-09-30",
+   "title": "Guangde operation",
+   "text": "In the 13th Army's Guangde operation the division attacked from its front line after dark on 30 September 1943 with the 64th and 70th Divisions. The 70th took Guangde at 2000 on 2 October and the 61st entered the town on the morning of 3 October [[bk:senshi-055:457]]."
+  },
+  {
    "date": "1945-02",
    "title": "Shifts to Shanghai",
    "text": "A mortar unit was added, the division's first artillery, and it moved to prepare defences against a landing. Ness dates the mortar battalion to 1 February 1945 [[bk:ness-1:125]]."
@@ -72,13 +77,16 @@
   "ja:第61師団 (日本軍)",
   "ja:第15師団 (日本軍)",
   "bk:ness-1:125",
-  "bk:ness-1:195"
+  "bk:ness-1:195",
+  "bk:senshi-055:457",
+  "bk:hata-jiten:362",
+  "bk:hata-jiten:364"
  ],
  "uncertain": [
   "Arrival in China: EN ties it to the 15th Division's departure in June 1943; JA gives no month. The 15th had moved from Nanjing to Shanghai in April 1943.",
   "JA does not date the move to Shanghai beyond 1945; February is from EN.",
   "The higher command during formation in Tokyo is inferred.",
-  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Tanaka Tsutomu.",
+  "Tanaka (田中勤) is named in kanji only, because no source used prints a reading.",
   "Cohort is 'late' on purpose. The 61st was raised in Japan with three regiments, unlike the 58th to 65th security divisions built from brigades in China [[ja:第61師団 (日本軍)]]."
  ]
 }

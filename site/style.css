@@ -1,11 +1,11 @@
 /* Layout idea: a railway timetable diagram. Time runs down, theatres run west to east, each division is one line. */
 :root{--bg:#f6f8f8;--panel:#fff;--ink:#16212b;--ink2:#51606c;--line:#d5dcdf;--tint:#ebf0f1;--accent:#a8262b;
---south:#e5484d;--g-n:#007a68;--g-s:#3fb39a;--man:#a8572a;--ally:#257de0;--allyb:#0e2148;--nch:#f2a600;--cch:#00a388;--jpn:#6a4ce2;--later:#ee7fac;--gone:#8b979f;
+--south:#e5484d;--g-n:#007a68;--g-s:#3fb39a;--man:#a8572a;--ally:#257de0;--allyhq:#164f9c;--allyb:#0e2148;--nch:#f2a600;--cch:#00a388;--jpn:#6a4ce2;--later:#ee7fac;--gone:#8b979f;
 --disp:"Barlow Condensed","Arial Narrow",sans-serif;--body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12191f;--panel:#1b252d;--ink:#e8eef1;--ink2:#a3b1bb;--line:#33414b;--tint:#172027;--accent:#ff8d87;
---south:#eb6263;--g-n:#12806f;--g-s:#4fc4aa;--man:#c8743f;--ally:#338ced;--allyb:#0b1a3a;--nch:#d28e05;--cch:#00a888;--jpn:#9887ef;--later:#e24d8b;--gone:#76838c;color-scheme:dark}}
+--south:#eb6263;--g-n:#12806f;--g-s:#4fc4aa;--man:#c8743f;--ally:#338ced;--allyhq:#1f5fb8;--allyb:#0b1a3a;--nch:#d28e05;--cch:#00a888;--jpn:#9887ef;--later:#e24d8b;--gone:#76838c;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#12191f;--panel:#1b252d;--ink:#e8eef1;--ink2:#a3b1bb;--line:#33414b;--tint:#172027;--accent:#ff8d87;
---south:#eb6263;--g-n:#12806f;--g-s:#4fc4aa;--man:#c8743f;--ally:#338ced;--allyb:#0b1a3a;--nch:#d28e05;--cch:#00a888;--jpn:#9887ef;--later:#e24d8b;--gone:#76838c;color-scheme:dark}
+--south:#eb6263;--g-n:#12806f;--g-s:#4fc4aa;--man:#c8743f;--ally:#338ced;--allyhq:#1f5fb8;--allyb:#0b1a3a;--nch:#d28e05;--cch:#00a888;--jpn:#9887ef;--later:#e24d8b;--gone:#76838c;color-scheme:dark}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--body);display:flex;flex-direction:column}
 a{color:inherit;text-decoration-color:var(--ink2);text-underline-offset:3px}a:hover{color:var(--accent)}
@@ -264,7 +264,7 @@ body.lbopen{overflow:hidden}
 .srch1 input{padding:3px 6px;border:1px solid var(--line);border-radius:4px;background:var(--panel);font:inherit;width:150px}
 /* the side pane folds away */
 .mapmain{position:relative}
-.msidet{position:absolute;top:96px;right:330px;z-index:12;width:22px;height:44px;border:1px solid var(--line);border-right:0;border-radius:6px 0 0 6px;background:var(--panel);color:var(--ink);font:700 16px/1 var(--disp);cursor:pointer;padding:0}
+.msidet{position:absolute;top:150px;right:330px;z-index:12;width:22px;height:44px;border:1px solid var(--line);border-right:0;border-radius:6px 0 0 6px;background:var(--panel);color:var(--ink);font:700 16px/1 var(--disp);cursor:pointer;padding:0}
 .msidet:hover{background:var(--tint)}
 .mapmain.noside .mside{display:none}
 .mapmain.noside .msidet{right:0}
@@ -339,6 +339,9 @@ body.lbopen{overflow:hidden}
 .mdc .dcr{position:relative;cursor:default}
 .mdc .dcl{display:none;position:absolute;left:14px;bottom:-2px;writing-mode:horizontal-tb;transform:none;white-space:nowrap;font-size:11px;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:1px 6px;box-shadow:0 1px 4px rgba(0,0,0,.12);z-index:5}
 .mdc .dcr:hover .dcl{display:block}
+.mdc[hidden]{display:none}
+.mdc .dcl i.dcn{display:block;font-style:normal;font-weight:600;color:var(--ink,#222)}
+.mdc .dcb i:hover{outline:2px solid var(--ink,#222);position:relative;z-index:1}
 .mdc .dcr:hover .dcb i{outline:1px solid var(--ink,#222)}
 
 /* when the column would pass half the map's height, each group's boxes go two abreast */
@@ -463,3 +466,26 @@ h2.hnow{margin-bottom:18px!important}
 /* each box in the divisions panel is one division: hover names it, click selects it */
 .mdc .dcb i[data-u]{cursor:pointer}
 .mdc .dcb i[data-u]:hover{outline:1.5px solid var(--ink,#222);outline-offset:0}
+.mun text.ech{fill:var(--ink);font-weight:700;letter-spacing:-.5px;paint-order:stroke;stroke:var(--t-land);stroke-width:2.5px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.mech{max-width:280px;margin:6px 0 0;line-height:1.35}
+.mhq{cursor:pointer}.mhq line{stroke:var(--ink)}.mhq rect{stroke:var(--ink);stroke-width:1px;vector-effect:non-scaling-stroke}.mhq.ap rect{stroke-dasharray:3 2}.mhq text{font-family:var(--disp);font-weight:700;fill:#fff;text-anchor:middle;pointer-events:none}.mhq text.ech{fill:var(--ink);paint-order:stroke;stroke:var(--t-land);stroke-width:2.5px;vector-effect:non-scaling-stroke}
+#mhql line{opacity:.75;vector-effect:non-scaling-stroke;pointer-events:none}
+.mdc.sibs .dcb i[data-u]{opacity:.25}.mdc.sibs .dcb i.sib{opacity:1;outline:1.5px solid var(--ink,#222);outline-offset:0}
+ul.roster{list-style:none;padding-left:0}ul.roster>li{margin:.45em 0}.ech0{font-family:var(--disp);font-size:.75em;letter-spacing:-.5px;color:var(--muted,#666)}
+.mhq.lv-area line{stroke-width:2.2px;vector-effect:non-scaling-stroke}.mhq.lv-area rect{stroke-width:1.6px}
+.mhq.lv-general line{stroke-width:3px;vector-effect:non-scaling-stroke}.mhq.lv-general rect{stroke-width:2.4px;outline:none;paint-order:stroke;filter:drop-shadow(0 0 0 var(--ink)) drop-shadow(0 0 1.5px var(--panel,#fff)) drop-shadow(0 0 0.8px var(--ink))}
+.mz .mhelpb{margin-top:6px;font-weight:700}
+.mhelp{position:absolute;right:52px;top:12px;z-index:30;width:min(380px,calc(100% - 80px));max-height:calc(100% - 30px);overflow:auto;background:var(--panel,#fff);border:1px solid var(--line,#ccc);border-radius:6px;box-shadow:0 4px 18px rgba(0,0,0,.15);padding:12px 16px;font-size:.88rem;line-height:1.4}
+.mhelp h3{margin:0 0 8px}.mhelp dt{font-weight:700;margin-top:8px}.mhelp dd{margin:2px 0 0}.mhelp .mhx{position:absolute;right:8px;top:6px;border:0;background:none;font-size:1.3rem;cursor:pointer}
+.mhelp .hk{display:inline-block;width:16px;height:10px;margin-right:4px;vertical-align:middle}.mhelp .hk.box{background:var(--g-s);border-radius:2px}.mhelp .hk.dm{width:9px;height:9px;background:#8a929b;transform:rotate(45deg)}.mhelp .hk.al{background:var(--ally);border-radius:5px}.mhelp .hk.fl{width:14px;height:9px;background:var(--g-n);border:1px solid var(--ink);box-shadow:-2px 6px 0 -1px var(--ink)}
+.mhq.lv-supreme line{stroke-width:3px;vector-effect:non-scaling-stroke}.mhq.lv-supreme rect{stroke-width:2.4px}
+.mun.afl{cursor:pointer}.mun.al.afl line{stroke:var(--ink)}.mun.al.afl rect,.mun.al.afl.ap rect{fill:var(--allyhq)!important;stroke:var(--ink)!important;stroke-width:1px;vector-effect:non-scaling-stroke}.mun.al.afl.ap rect{stroke-dasharray:3 2}.mun.al.afl text{font-family:var(--disp);font-weight:700;fill:#fff;text-anchor:middle}.mun.al.afl text.ech{fill:var(--ink)}
+.mun.afl.lv-army line{stroke-width:2.2px;vector-effect:non-scaling-stroke}.mun.afl.lv-army rect{stroke-width:1.6px!important}.mun.afl.lv-front line{stroke-width:3px;vector-effect:non-scaling-stroke}.mun.afl.lv-front rect{stroke-width:2.4px!important}
+.mun.al text.ech,.mun.cn text.ech{fill:var(--ink)!important}
+.mhelp .mkeys{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0 0 8px}.mhelp .mkeys dt{margin:0;font-weight:700;white-space:nowrap}.mhelp .mkeys dd{margin:0}.mhelp h3+dl.mkeys{margin-top:4px}.mhelp dl+h3{margin-top:14px}
+.mun.ap .dm{fill-opacity:.5!important;stroke:var(--ink)!important;stroke-width:1.2;stroke-dasharray:2.5 1.5;vector-effect:non-scaling-stroke}
+/* layer menu: an explanation appears at once beside the option under the mouse */
+#mlay label[data-tip]{position:relative}
+@media (hover:hover) and (pointer:fine){#mlay label[data-tip]:hover::after{content:attr(data-tip);position:absolute;left:calc(100% + 12px);top:50%;transform:translateY(-50%);width:250px;background:var(--ink);color:var(--panel,#fff);padding:6px 9px;border-radius:5px;font:400 12px/1.4 var(--body,inherit);z-index:60;pointer-events:none;white-space:normal;box-shadow:0 2px 8px rgba(0,0,0,.2)}}
+#mlay .mddp>label{align-self:stretch}
+.mdc.nolt .dcb i.lt{opacity:.5}

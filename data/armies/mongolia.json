@@ -2,7 +2,7 @@
  "id": "mongolia",
  "name": "Mongolia Garrison Army",
  "ja": "駐蒙軍",
- "callsign": "戌 Bo",
+ "callsign": "戊 Bo",
  "level": "army",
  "theatre": "NCH",
  "hq": "Zhangjiakou (Kalgan)",
@@ -34,7 +34,7 @@
    "from": "1939-08-31"
   },
   {
-   "name": "Okabe Naozaburo",
+   "name": "Okabe Naosaburo",
    "ja": "岡部直三郎",
    "from": "1939-09-12"
   },
@@ -70,7 +70,7 @@
   {
    "date": "1937-12-27",
    "title": "Corps headquarters ordered",
-   "text": "The Mongolia Garrison Corps was built because the army leaders wanted the Kwantung Army out of the Chahar campaign and an independent force between it and the North China Area Army. Its headquarters was ordered up on 27 December 1937 and finished forming on 8 January 1938 under Hamanuma; its commander had an army commander's powers and answered to the Emperor [[bk:senshi-086:450]]."
+   "text": "The Mongolia Garrison Corps was built because the army leaders wanted the Kwantung Army out of the Chahar campaign and an independent force between it and the North China Area Army. Its headquarters was ordered up on 27 December 1937 and finished forming on 8 January 1938 under Hasunuma; its commander had an army commander's powers and answered to the Emperor [[bk:senshi-086:450]]."
   },
   {
    "date": "1938-01-04",
@@ -88,9 +88,44 @@
    "text": "The Cavalry Group joined the garrison and gave it a mobile force for operations on the steppe."
   },
   {
+   "date": "1939-04-03",
+   "title": "Spring counter-attack",
+   "text": "The Chinese April offensive threatened Houhe from the south and west, so the army struck first. The Cavalry Group, which had taken over Baotou and Guyang from the 26th Division in January, took Anbei on 10 April and later destroyed Chinese forces north of Baotou. The 26th Division worked east and north of Houhe and in the Yinshan range, and went back to its normal positions on 31 May after about 130 engagements. An imperial order of 3 August let part of the army garrison Anbei [[bk:senshi-089:420-423]]."
+  },
+  {
+   "date": "1940-01-28",
+   "title": "Wuyuan operation",
+   "text": "Okabe resolved on 15 January to destroy Fu Zuoyi's base at Wuyuan, about 300 km beyond the army's assigned operational limit, and Imperial HQ authorised it on 24 January. From 28 January the Cavalry Group, a detachment of the 2nd Independent Mixed Brigade and the 26th Division advanced from Baotou on both banks of the Yellow River. The 26th Division reached Wuyuan on 3 February, pursuit columns took Linhe on the evening of 4 February and pushed on the next day, but about 30,000 Chinese escaped to Ningxia and the Ordos [[bk:senshi-090:94-97]]."
+  },
+  {
+   "date": "1940-03-22",
+   "title": "Second Wuyuan operation",
+   "text": "A special service agency set up to hold Wuyuan without army units was destroyed in March. The army then sent the Cavalry Group and part of the 26th Division, and Imperial HQ endorsed the move on 22 March. The cavalry forced the Wujia River on 25 March and entered Wuyuan on 26 March to find the Chinese gone, then returned to base on 27 March [[bk:senshi-090:98-101]]."
+  },
+  {
    "date": "1942-06",
    "title": "Cavalry into tanks",
    "text": "The Cavalry Group was reorganised as the 3rd Tank Division, formed on 24 June 1942 [[ja:戦車第3師団 (日本軍)]]. The division fought in Henan in 1944 and did not return."
+  },
+  {
+   "date": "1942-12-25",
+   "title": "Tank division joins",
+   "text": "The 3rd Tank Division finished forming at Baotou on 14 December 1942 under Nishihara Issaku and entered the army's order of battle on 25 December. The 4th Cavalry Brigade passed from the army to the 12th Army the same day [[bk:senshi-050:226-227]]."
+  },
+  {
+   "date": "1943-07-15",
+   "title": "Plan for a Soviet war",
+   "text": "Army Directive 1574 of 15 July set the army, then two divisions and a brigade strong, to hold a line north of the Yinshan range from Abaga through Baimiao to Baotou, to delay Soviet-Mongolian and Chongqing forces and, if needed, to strike toward Outer Mongolia to pin enemy forces for the Kwantung Army. Little was built, and the plan was cut back when the 3rd Tank Division left in March 1944 and the 26th Division in July [[bk:senshi-050:374-376]]."
+  },
+  {
+   "date": "1944-07-15",
+   "title": "26th Division leaves",
+   "text": "The 26th Division, the core of the army's security and anti-Soviet planning, was placed in the Fourteenth Army's order of battle on 15 July, left Datong about 19 July and boarded ship at Busan in early August for the Philippines. The new 118th Division took over Datong, and the army scaled down its plans for the Mongolian front [[bk:senshi-050:503; bk:senshi-050:516-517; bk:senshi-073:280-281]]."
+  },
+  {
+   "date": "1945-08-19",
+   "title": "Soviet attack on Zhangbei",
+   "text": "Soviet and Mongolian forces attacked Zhangbei from 19 August. The army negotiated from the 20th, placed the 118th Division south of Zhangjiakou, and began moving out civilians. Because the Soviets demanded full disarmament, it began to withdraw on the night of 21 August. The Soviets withdrew on the night of 28 August [[bk:senshi-050:562-563]]."
   },
   {
    "date": "1945-08-20",
@@ -131,11 +166,12 @@
    "title": "At the surrender",
    "items": [
     "2nd Independent Mixed Brigade",
-    "4th Independent Guard Unit"
+    "4th Independent Guard Unit",
+    "118th Division"
    ]
   }
  ],
- "strengthNote": null,
+ "strengthNote": "On 8 December 1941 the army held the 26th Division, a Cavalry Group and the 2nd Independent Mixed Brigade [[bk:senshi-050:28-29]]; MacArthur's chart counts it as two divisions [[bk:macarthur-2a:55]]. In 1943 the North China Area Army judged the Mongolian front far too wide for the 26th Division and the 2nd Independent Mixed Brigade, the garrison then in place [[bk:senshi-073:228-229]].",
  "sources": [
   "ja:駐蒙軍",
   "en:Mongolia Garrison Army",
@@ -149,16 +185,60 @@
   "bk:senshi-086:488",
   "bk:senshi-090:p0002",
   "bk:senshi-050:342-343",
-  "bk:senshi-050:530-531"
+  "bk:senshi-050:530-531",
+  "bk:hata-jiten:503",
+  "bk:senshi-089:420-423",
+  "bk:senshi-089:211-212",
+  "bk:senshi-089:388-389",
+  "bk:senshi-089:96",
+  "bk:senshi-089:102",
+  "bk:senshi-089:2",
+  "bk:senshi-090:94-97",
+  "bk:senshi-090:98-101",
+  "bk:senshi-050:226-227",
+  "bk:senshi-050:374-376",
+  "bk:senshi-050:503",
+  "bk:senshi-050:516-517",
+  "bk:senshi-050:553",
+  "bk:senshi-050:562-563",
+  "bk:senshi-050:28-29",
+  "bk:senshi-073:228-229",
+  "bk:senshi-073:280-281",
+  "bk:macarthur-2a:55",
+  "bk:hayashi-kogun:149",
+  "bk:he-8years:234",
+  "bk:li-north-china:16",
+  "bk:jowett-allies:89",
+  "bk:senshi-089:420-421",
+  "bk:senshi-086:451",
+  "bk:senshi-050:p0335",
+  "bk:senshi-090:8-9"
  ],
  "uncertain": [
   "The English page dates formation to 27 December 1937; the Japanese 4 January 1938 is used.",
-  "The English page prints the callsign character as 戊; the Japanese page has 戌. The reading Bo follows the pages and does not fit 戌 well.",
+  "The Japanese page has 戌 for the callsign character; the English page and Hata's table have 戊, read bo, which is used here [[bk:hata-jiten:503]].",
   "Sugiyama held the command concurrently with that of the North China Area Army.",
-  "The 118th Division was part of the army from late 1944; sources disagree on whether it had left by August 1945.",
+  "The 118th Division joined the army in the second half of 1944, after the 26th Division left. Senshi has it guarding the Datong-Baotou area in June 1945 and south of Zhangjiakou from 17 August [[bk:senshi-050:553; bk:senshi-050:562-563]], and Kogun's August table lists it with the army [[bk:hayashi-kogun:149]]; the surrender plan later placed it at Tianjin [[bk:he-8years:234]].",
   "Command dates from Kogun's digests: Sugiyama commanded the Mongolia Garrison Army concurrently from August 1939 [[bk:hayashi-kogun:235]], Shichida from March 1942 [[bk:hayashi-kogun:234]] (the list here has 2 March), and Kozuki from June 1943 [[bk:hayashi-kogun:228]], where the list has 28 May.",
   "Kogun mentions the Inner Mongolia Army raised by the Kwantung Army and beaten by Fu Zuoyi's Chinese troops at Suiyuan in November 1936 [[bk:hayashi-kogun:9]]; the later garrison force held ground in the same region but the sources here do not link the two.",
-  "The corps order of 4 January 1938 (Army Order 39) set its boundary with the Kwantung Army along the Manchukuo frontier and with the North China Area Army along the inner Great Wall line; Hamanuma's staff chief was Ishimoto Torazo [[bk:senshi-086:450; bk:senshi-086:451]]. It was only a corps, not an army, until July 1938.",
-  "Okabe Naozaburo is shown as commander from September 1939 to September 1940 and Shichida Ichiro to 28 May 1943, when Kozuki Yoshio took over; this matches the commander list here and settles the June date given in Kogun [[bk:senshi-090:p0002; bk:senshi-050:342-343]]. Nemoto commanded in December 1944 [[bk:senshi-050:530-531]]. In April 1943 the army held the 26th Division (Saeki) and the 2nd Independent Mixed Brigade [[bk:senshi-050:342-343]]."
+  "The corps order of 4 January 1938 (Army Order 39) set its boundary with the Kwantung Army along the Manchukuo frontier and with the North China Area Army along the inner Great Wall line; Hasunuma's staff chief was Ishimoto Torazo [[bk:senshi-086:450; bk:senshi-086:451]]. It was only a corps, not an army, until July 1938.",
+  "Okabe Naosaburo is shown as commander from September 1939 to September 1940 and Shichida Ichiro to 28 May 1943, when Kozuki Yoshio took over; this matches the commander list here and settles the June date given in Kogun [[bk:senshi-090:p0002; bk:senshi-050:342-343]]. Nemoto commanded in December 1944 [[bk:senshi-050:530-531]]. In April 1943 the army held the 26th Division (Saeki) and the 2nd Independent Mixed Brigade [[bk:senshi-050:342-343]].",
+  "Li places the Mongolia Army Corps under the North China Army command in late February 1938 [[bk:li-north-china:16]]; Senshi Sosho has the corps become the Mongolia Army under the North China Area Army in July 1938 [[bk:senshi-089:102]], which is the date used here.",
+  "Hata gives 4 July 1938 for the title 'Mongolia Garrison Army' [[bk:hata-jiten:503]], and Senshi Sosho's order of battle after Imperial Order 132 of 4 July lists it under that title [[bk:senshi-089:211-212]]; before that it was the Mongolia Garrison Corps, ordered on 27 December 1937 [[bk:senshi-086:450]] and complete on 8 January 1938 [[bk:senshi-089:2]]. The period here starts with the corps on 4 January 1938, the date of Army Order 39 fixing its zone.",
+  "The 1938-03 snapshot lists the Cavalry Group, but Senshi Sosho's order of battle for 4 July 1938 shows only the 26th Division and the 2nd Independent Mixed Brigade [[bk:senshi-089:211-212]], and it says the Cavalry Group took over Baotou and Guyang from the 26th Division in January 1939 [[bk:senshi-089:420-421]]; its 10 January 1939 list places the Cavalry Group under the 12th Army [[bk:senshi-089:388-389]]. When the group joined the Mongolia Garrison Army is not settled.",
+  "Jowett says Soviet-Mongolian forces fought the Inner Mongolian cavalry at Kanbao on 15 August 1945 and swept aside a cavalry division north of Zhangjiakou [[bk:jowett-allies:89]]; Senshi Sosho dates the Soviet attack on Zhangbei from 19 August [[bk:senshi-050:562-563]], which the story follows."
+ ],
+ "hqs": [
+  {
+   "from": "1938-01-04",
+   "place": null,
+   "note": "The sources used here do not place the headquarters between the formation of the garrison corps and the end of 1939."
+  },
+  {
+   "from": "1939-12",
+   "place": "Zhangjiakou",
+   "approx": true,
+   "note": "The deployment map for the end of 1939 puts the Mongolia Garrison Army headquarters at Zhangjiakou [[bk:senshi-090:8-9]]. The map for early June 1945 shows it there [[bk:senshi-050:p0335]], and Hata gives Zhangjiakou as its last station [[bk:hata-jiten:503]]."
+  }
  ]
 }

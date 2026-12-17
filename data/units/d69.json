@@ -17,7 +17,7 @@
    "th": "NCH",
    "army": "a1",
    "place": "Linfen, Shanxi",
-   "note": "Formed from the 16th Independent Mixed Brigade; garrisoned central and western Shanxi. In 1943 parts of the division joined the spring clearance of the Taihang hills and the autumn drives on the Lüliang and Taiyue bases [[bk:senshi-050:368-369; bk:senshi-050:422-423; bk:senshi-050:424-425]]. Inoue Sadae still commanded it in April 1943 [[bk:senshi-050:342-343]]."
+   "note": "Formed from the 16th Independent Mixed Brigade; garrisoned central and western Shanxi. In 1943 parts of the division joined the spring clearance of the Taihang hills and the autumn drives on the Lüliang and Taiyue bases [[bk:senshi-050:368-369; bk:senshi-050:422-423; bk:senshi-050:424-425]]. Inoue Sadae still commanded it in April 1943 [[bk:senshi-050:342-343]]. Army Order No. 8 of 2 February 1942 ordered it raised; formation was complete on 14 April, when it entered 1st Army's order of battle under Imperial Army Order 613 of 10 April [[bk:senshi-050:123; bk:senshi-050:124-125]]."
   },
   {
    "from": "1944-03",
@@ -31,7 +31,7 @@
    "th": "NCH",
    "army": "a1",
    "place": "Lingbao, Henan",
-   "note": "For the Beijing-Hankou operation, 1st Army sent its general Miura with the 59th Brigade (five battalions) and the 3rd Independent Mixed Brigade (three) across the Yellow River from Yuanqu on the night of 9 May; they took Mianchi on 11 May and cut the Longhai railway behind Luoyang [[bk:senshi-050:492-493; bk:guo-zhengmian:p1255; bk:guo-zhengmian:p1256]]. It fought around Lingbao in June. The 59th Brigade kept a bridgehead at Shan County on the south bank [[bk:senshi-050:516-517]]."
+   "note": "For the Beijing-Hankou operation, 1st Army sent its general 三浦忠次郎 with the 59th Brigade (five battalions) and the 3rd Independent Mixed Brigade (three) across the Yellow River from Yuanqu on the night of 9 May; they took Mianchi on 11 May and cut the Longhai railway behind Luoyang [[bk:senshi-050:492-493; bk:guo-zhengmian:p1255; bk:guo-zhengmian:p1256]]. It fought around Lingbao in June. The 59th Brigade kept a bridgehead at Shan County on the south bank [[bk:senshi-050:516-517]]."
   },
   {
    "from": "1944-06",
@@ -46,7 +46,7 @@
    "th": "CCH",
    "army": "a13",
    "place": "Jiading, near Shanghai",
-   "note": "Sent to strengthen the Shanghai defences; on 28 May an imperial order placed it under 13th Army from 10 June [[bk:senshi-050:534-535]]."
+   "note": "Sent to strengthen the Shanghai defences; on 28 May an imperial order placed it under 13th Army from 10 June [[bk:senshi-050:534-535]]. Hata's table gives Jiading as its last location [[bk:hata-jiten:505]], and He Yingqin's surrender list shows it at Shanghai under 13th Army [[bk:he-8years:234]]."
   }
  ],
  "regiments": [
@@ -61,12 +61,12 @@
    "from": "1942-04-01"
   },
   {
-   "name": "Miura Chūjirō",
+   "name": "三浦忠次郎",
    "ja": "三浦忠次郎",
    "from": "1943-10-01"
   }
  ],
- "strengthNote": null,
+ "strengthNote": "Establishment about 11,982 men at formation in April 1942 [[bk:senshi-050:123]]; a 577-man mortar battalion was added in 1945 [[bk:ness-1:124]].",
  "summary": "Converted from the 16th Independent Mixed Brigade, which had inherited men of the old 108th Division, the 69th garrisoned Shanxi for three years. It fought at Lingbao during the 1944 offensive and was moved to the outskirts of Shanghai two months before the end.",
  "story": [
   {
@@ -78,6 +78,11 @@
    "date": "1943",
    "title": "Taihang and Taiyue operations",
    "text": "The division joined 1st Army's sweeps in the spring and autumn."
+  },
+  {
+   "date": "1944-05-09",
+   "title": "Across the Yellow River",
+   "text": "On the night of 9 May the 69th crossed the Yellow River at Yuanqu and took Mianchi on 11 May, cutting the Longhai railway behind Luoyang [[bk:guo-zhengmian:p1256]]."
   },
   {
    "date": "1944-06",
@@ -108,16 +113,26 @@
   "bk:hsu-chang:452",
   "bk:guo-zhengmian:p1255",
   "bk:guo-zhengmian:p1256",
-  "bk:he-8years:178"
+  "bk:he-8years:178",
+  "bk:senshi-050:123",
+  "bk:senshi-050:124-125",
+  "bk:senshi-050:553",
+  "bk:ness-1:124",
+  "bk:he-8years:234",
+  "bk:zh-atlas:252",
+  "bk:hata-jiten:505",
+  "bk:ness-1:122",
+  "bk:peattie-battle:540"
  ],
  "uncertain": [
   "EN says the division moved to Jiading in April 1945; JA says June. JA followed.",
   "EN links the division to the Battle of Changde in late 1943; JA instead records operations in the Taiyue area of Shanxi that autumn, which is far more likely.",
-  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Miura Chūjirō.",
+  "The commander 三浦忠次郎 is named in kanji only, because no source used prints a reading. Hsu and Chang print 'Makio Miura' for a part of the 69th Division [[bk:hsu-chang:452]], which does not settle the reading.",
   "The return to Yuncheng in July 1944 is inferred.",
   "The Lingbao stay of June 1944 is not mentioned in the Peattie chapters on Ichi-Go. Peattie's list of the divisions mobilised for the Henan phase does not name the 69th [[bk:peattie-battle:540]].",
   "Arrival at Shanghai: Senshi has the order of 19 March 1945 for a move in April, and 13th Army command from 10 June [[bk:senshi-050:534-535]]; the stay is dated at 10 June and the departure from Shanxi at April. The dates of the journey are not given.",
-  "He Yingqin lists the 69th Division among the divisions in the Laohekou offensive of March 1945, and Hsu lists part of it under Miura [[bk:he-8years:178; bk:hsu-chang:452]]. Senshi puts the division in southern Shanxi and under orders for Shanghai at that time [[bk:senshi-050:516-517; bk:senshi-050:534-535]], and its commander Miura Chūjirō is attested leading it in 1944 [[bk:senshi-050:492-493]]; the Chinese reading is not followed.",
-  "Dates of the Yellow River crossing: Guo gives the night of 9 May [[bk:guo-zhengmian:p1255]]; the earlier note said only 'June at Lingbao'."
+  "He Yingqin lists the 69th Division among the divisions in the Laohekou offensive of March 1945, and Hsu lists part of it under Miura [[bk:he-8years:178; bk:hsu-chang:452]]. Senshi puts the division in southern Shanxi and under orders for Shanghai at that time [[bk:senshi-050:516-517; bk:senshi-050:534-535]], and its commander 三浦忠次郎 is attested leading it in 1944 [[bk:senshi-050:492-493]]; the Chinese reading is not followed.",
+  "Dates of the Yellow River crossing: Guo gives the night of 9 May [[bk:guo-zhengmian:p1255]]; the earlier note said only 'June at Lingbao'.",
+  "The Chinese atlas map of the west Henan-north Hubei campaign also shows part of the 69th at Shanxian-Lingbao in March-May 1945 [[bk:zh-atlas:252]]. It is not followed: Senshi has the 5th Independent Garrison Unit relieving the division in Shanxi in early April and the division under orders for Shanghai [[bk:senshi-050:553]]."
  ]
 }

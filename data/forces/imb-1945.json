@@ -198,7 +198,7 @@
    "army": "aa3",
    "rows": [
     [
-     "1945-02",
+     "1945-02-26",
      "Manchuria (Kwantung Army), station not given",
      125.32,
      43.88,
@@ -213,7 +213,8 @@
    "src": [
     "bk:ness-1:212",
     "en:Independent Mixed Brigades",
-    "bk:ness-1:212"
+    "bk:ness-1:212",
+    "bk:senshi-073:272"
    ],
    "uncertain": [
     "Ness gives no station; the point is the Kwantung Army's capital and is only a placeholder. The English list wrongly puts it on Taiwan in 1944. The 135th Division (formed from it with the 3rd and 4th Border Garrison Units) belongs to the late-division list."
@@ -228,7 +229,7 @@
    "army": "aa3",
    "rows": [
     [
-     "1945-02",
+     "1945-02-26",
      "Jiamusi",
      130.37,
      46.81,
@@ -242,7 +243,8 @@
    "note": "Five-battalion brigade raised in Manchuria; disbanded in July to form the 134th Division.",
    "src": [
     "bk:ness-1:212",
-    "en:Independent Mixed Brigades"
+    "en:Independent Mixed Brigades",
+    "bk:senshi-073:272"
    ],
    "uncertain": [
     "Jiamusi is from the English list (July 1945); Ness gives no station. The 134th Division belongs to the late-division list."
@@ -257,7 +259,7 @@
    "army": "aa3",
    "rows": [
     [
-     "1945-02",
+     "1945-02-26",
      "Mudanjiang",
      129.6,
      44.58,
@@ -267,13 +269,18 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Five-battalion brigade in eastern Manchuria, under the 3rd Area Army.",
+   "note": "Five-battalion brigade in eastern Manchuria, under the 3rd Area Army. Its commander was Okabe Toru [[bk:senshi-073:506]].",
    "src": [
     "bk:ness-1:212",
     "en:Independent Mixed Brigades",
-    "ja:第3方面軍 (日本軍)"
+    "ja:第3方面軍 (日本軍)",
+    "bk:senshi-073:272",
+    "bk:senshi-073:506",
+    "bk:senshi-073:413"
    ],
-   "uncertain": []
+   "uncertain": [
+    "Senshi Sosho's map of 9 Aug 1945 shows the 79th Mixed Brigade at Fengcheng and Andong, in the left middle position zone of the Third Area Army's southern sector, not at Mudanjiang. Ness's Mudanjiang may be its February raising place; no source gives a move between the two. [[bk:senshi-073:413]]"
+   ]
   },
   {
    "id": "f-imb80",
@@ -284,32 +291,38 @@
    "army": "a4",
    "rows": [
     [
-     "1945-02",
+     "1945-02-26",
      "Hailar",
      119.75,
      49.21,
      "Raised from left-behind elements of the 23rd Division; took over the Hailar fortress"
     ],
     [
-     "1945-08",
-     "Jalainur",
-     117.7,
-     49.45,
-     "Fell back from Hailar when the Soviets attacked on 9 Aug"
+     "1945-08-18",
+     "Hailar",
+     119.75,
+     49.21,
+     "Held the Hailar fortress from 9 Aug; ceased fire on 18 Aug and about 3,800 men were taken with the commander"
     ]
    ],
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Five-battalion brigade holding the Hailar fortress in western Manchuria.",
+   "note": "Five-battalion brigade holding the Hailar fortress in western Manchuria. Its commander was Nomura Tokie. Hailar was held by five district units, with the brigade headquarters in the second; the Manzhouli watch detachment and a detachment at Zhalainuoer belonged to it [[bk:senshi-073:485]] [[bk:senshi-073:444]] [[bk:senshi-073:506]]. It fought from 9 Aug and ceased fire on 18 Aug; Glantz says about 3,800 men were taken with Nomura [[bk:glantz-august-storm:204]].",
    "src": [
     "bk:ness-1:212",
     "en:Independent Mixed Brigades",
     "ja:第119師団 (日本軍)",
-    "ja:第4軍 (日本軍)"
+    "ja:第4軍 (日本軍)",
+    "bk:senshi-073:272",
+    "bk:senshi-073:444",
+    "bk:senshi-073:476",
+    "bk:senshi-073:485",
+    "bk:senshi-073:506",
+    "bk:glantz-august-storm:204"
    ],
    "uncertain": [
-    "Jalainur (Zhalainuoer) is the English list's August station; the 119th Division article says the brigade took over Hailar."
+    "The English list puts the brigade at Jalainur in August; Senshi Sosho and Glantz show it fighting at Hailar to 18 Aug, with only a detachment at Zhalainuoer. [[bk:senshi-073:444]] [[bk:glantz-august-storm:204]]"
    ]
   },
   {
@@ -326,19 +339,29 @@
      121.13,
      41.1,
      "Raised from forces in Manchuria (battalions 775-778)"
+    ],
+    [
+     "1945-08-15",
+     "Mukden",
+     123.43,
+     41.79,
+     "Placed under the 44th Army on 10 Aug; at the end of the war at Beiling, north of Mukden, with the 31st Signal Regiment"
     ]
    ],
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Four-battalion Kwantung Army brigade of July 1945.",
+   "note": "Four-battalion Kwantung Army brigade of July 1945. Its commander in August 1945 was Kuwada Teizo [[bk:senshi-073:506]].",
    "src": [
     "bk:ness-1:221",
     "en:Independent Mixed Brigades",
-    "ja:第3方面軍 (日本軍)"
+    "ja:第3方面軍 (日本軍)",
+    "bk:senshi-073:470",
+    "bk:senshi-073:506",
+    "bk:glantz-august-storm:172"
    ],
    "uncertain": [
-    "Jinzhou is from the English list; no later move recorded."
+    "Jinzhou is from the English list. Senshi Sosho places the brigade in Mukden on 15 Aug 1945, and Glantz has it put under the 44th Army on 10 Aug. [[bk:senshi-073:470]] [[bk:glantz-august-storm:172]]"
    ]
   },
   {
@@ -360,14 +383,17 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Four-battalion Kwantung Army brigade, 4th Army.",
+   "note": "Four-battalion Kwantung Army brigade, 4th Army. Its commander was Ube (宇部四雄) [[bk:senshi-073:506]]. Glantz counts it among the 4th Army brigades extremely short of arms [[bk:glantz-august-storm:188]].",
    "src": [
     "bk:ness-1:221",
     "en:Independent Mixed Brigades",
-    "ja:第4軍 (日本軍)"
+    "ja:第4軍 (日本軍)",
+    "bk:senshi-073:440",
+    "bk:senshi-073:506",
+    "bk:glantz-august-storm:188"
    ],
    "uncertain": [
-    "Harbin from the English list."
+    "Harbin is from the English list and agrees with Senshi Sosho, which shows the 131st at Harbin when the war began. [[bk:senshi-073:440]]"
    ]
   },
   {
@@ -384,19 +410,28 @@
      131.12,
      44.07,
      "Raised from the 1st, 2nd and 10th Border Garrison Units"
+    ],
+    [
+     "1945-08-26",
+     "Dongning",
+     131.12,
+     44.07,
+     "783rd Battalion held the Dongning position until the 3rd Army ceasefire on 26 Aug"
     ]
    ],
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Four-battalion brigade on the eastern Soviet border, 3rd Army.",
+   "note": "Four-battalion brigade on the eastern Soviet border, 3rd Army. The position of its 786th Battalion, the former 4th district of the Dongning border guard, fell on 16 Aug [[bk:senshi-073:481]].",
    "src": [
     "bk:ness-1:221",
     "en:Independent Mixed Brigades",
-    "ja:第3軍 (日本軍)"
+    "ja:第3軍 (日本軍)",
+    "bk:senshi-073:481",
+    "bk:senshi-073:421"
    ],
    "uncertain": [
-    "The English list says it was assigned to the 128th Division in August 1945."
+    "The English list says it was assigned to the 128th Division in August 1945. Senshi Sosho's maps of the 9 Aug dispositions show the 128th Division with the 132nd Brigade attached, which agrees. [[bk:senshi-073:421]]"
    ]
   },
   {
@@ -413,19 +448,30 @@
      124.35,
      43.17,
      "Raised in Manchuria (battalions 787-790)"
+    ],
+    [
+     "1945-08-10",
+     "Hsinking",
+     125.32,
+     43.88,
+     "34th Army's brigade, stranded by the shipping shortage and put under the 30th Army to defend Hsinking"
     ]
    ],
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Four-battalion brigade, 34th Army.",
+   "note": "Four-battalion brigade, 34th Army. It was meant for the 34th Army at Hamhung but never arrived for lack of shipping, and was put under the 30th Army on 10 Aug 1945 [[bk:senshi-073:446]] [[bk:senshi-073:471]]. Its commander was Harada (原田繁吉) [[bk:senshi-073:506]].",
    "src": [
     "bk:ness-1:221",
     "en:Independent Mixed Brigades",
-    "ja:第34軍 (日本軍)"
+    "ja:第34軍 (日本軍)",
+    "bk:senshi-073:446",
+    "bk:senshi-073:471",
+    "bk:senshi-073:506",
+    "bk:senshi-073:413"
    ],
    "uncertain": [
-    "Siping from the English list."
+    "Siping is from the English list. Senshi Sosho shows the brigade at Hsinking on 9 Aug, assigned to the 34th Army but taken under the 30th. [[bk:senshi-073:413]] [[bk:senshi-073:471]]"
    ]
   },
   {
@@ -454,14 +500,16 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Four-battalion brigade, 3rd Area Army.",
+   "note": "Four-battalion brigade, 3rd Area Army. Its commander was Goto (後藤俊蔵) [[bk:senshi-073:506]].",
    "src": [
     "bk:ness-1:221",
     "en:Independent Mixed Brigades",
-    "ja:第3方面軍 (日本軍)"
+    "ja:第3方面軍 (日本軍)",
+    "bk:senshi-073:506",
+    "bk:senshi-073:413"
    ],
    "uncertain": [
-    "English list: Jinzhou in July, Linjiang in August, assigned to the 125th Division."
+    "English list: Jinzhou in July, Linjiang in August, assigned to the 125th Division. Senshi Sosho's map of 9 Aug puts the 134th with the 125th Division near Tonghua, which agrees. [[bk:senshi-073:413]]"
    ]
   },
   {
@@ -475,22 +523,34 @@
     [
      "1945-07-10",
      "Aihui",
-     127.5,
-     50.25,
+     127.48,
+     49.98,
      "Raised from the 5th-7th Border Garrison Units"
+    ],
+    [
+     "1945-08-21",
+     "Sunwu",
+     127.33,
+     49.42,
+     "Fought from Aihun from 11 Aug; ceasefire order reached it on 20 Aug and 1,600 men were disarmed near Sunwu on 21 Aug"
     ]
    ],
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Four-battalion border brigade on the Amur, 4th Army; it had only trench mortars for artillery when the war began.",
+   "note": "Four-battalion border brigade on the Amur, 4th Army; it had only trench mortars for artillery when the war began. Its commander was Hamada Junosuke. It lost about 330 killed and 180 wounded before the ceasefire [[bk:senshi-073:476]] [[bk:senshi-073:506]]. Glantz counts it among the 4th Army brigades extremely short of arms [[bk:glantz-august-storm:188]].",
    "src": [
     "bk:ness-1:221",
     "en:Independent Mixed Brigades",
-    "ja:第4軍 (日本軍)"
+    "ja:第4軍 (日本軍)",
+    "bk:senshi-073:442",
+    "bk:senshi-073:475",
+    "bk:senshi-073:476",
+    "bk:senshi-073:506",
+    "bk:glantz-august-storm:188"
    ],
    "uncertain": [
-    "Aihui from the English list."
+    "Aihui is from the English list and agrees with Senshi Sosho, which shows the brigade's main body at Aihun on 9 Aug. [[bk:senshi-073:442]]"
    ]
   },
   {
@@ -509,24 +569,28 @@
      "Raised from the 5th-7th Border Garrison Units"
     ],
     [
-     "1945-08",
+     "1945-08-12",
      "Qiqihar",
      123.96,
      47.35,
-     "Fell back to Qiqihar in August"
+     "Ordered on 12 Aug to take over the security of Qiqihar, which left the Nenjiang road open"
     ]
    ],
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Four-battalion brigade, 4th Army.",
+   "note": "Four-battalion brigade, 4th Army. Its commander was Tsuchiya Naojiro [[bk:senshi-073:506]]. Glantz counts it among the 4th Army brigades extremely short of arms [[bk:glantz-august-storm:188]].",
    "src": [
     "bk:ness-1:221",
     "en:Independent Mixed Brigades",
-    "ja:第4軍 (日本軍)"
+    "ja:第4軍 (日本軍)",
+    "bk:senshi-073:440",
+    "bk:senshi-073:441",
+    "bk:senshi-073:506",
+    "bk:glantz-august-storm:188"
    ],
    "uncertain": [
-    "Station names (Nencheng, Qiqihar) from the English list."
+    "Nenjiang agrees with Senshi Sosho (9 Aug) and Glantz's Nencheng; Qiqihar comes from the army's order of 12 Aug. [[bk:senshi-073:440]] [[bk:senshi-073:441]]"
    ]
   },
   {
@@ -1082,11 +1146,12 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Four-battalion brigade defending the Hokkaido Pacific coast.",
+   "note": "Four-battalion brigade defending the Hokkaido Pacific coast. Strength 5,666 men: four battalions of 983 each, an artillery unit of 708, engineers of 499 [[bk:ness-1:217]].",
    "src": [
     "bk:ness-1:214",
     "en:Independent Mixed Brigades",
-    "ja:第5方面軍 (日本軍)"
+    "ja:第5方面軍 (日本軍)",
+    "bk:ness-1:217"
    ],
    "uncertain": [
     "English list: Shibetsu Feb 1945, Hayakita 7 May 1945; Japanese wiki puts it at Tomakomai at the surrender. It was attached to the 77th Division from 11 Feb, but kept its identity, so it is not marked converted."
@@ -1145,10 +1210,11 @@
     "bk:ness-1:217",
     "en:Independent Mixed Brigades",
     "ja:第17方面軍 (日本軍)",
-    "ja:関東軍"
+    "ja:関東軍",
+    "bk:macarthur-2b:608"
    ],
    "uncertain": [
-    "Ness says it was raised for Korea and garrisoned Fukue Shima, but the English list and Japanese wiki put it on Jeju under the 17th Area Army. Jeju used."
+    "Ness says it was raised for Korea and garrisoned Fukue Shima, but the English list and Japanese wiki put it on Jeju under the 17th Area Army. The MacArthur Reports also say the 108th was activated in Korea. Jeju used. [[bk:macarthur-2b:608]]"
    ]
   },
   {
@@ -1692,11 +1758,12 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Three-battalion brigade reinforcing the Kurils.",
+   "note": "Three-battalion brigade reinforcing the Kurils. Strength 112 officers and 3,660 men [[bk:ness-1:220]]. Glantz's table of 15 Aug 1945 still has it on Urup [[bk:glantz-august-storm:267]].",
    "src": [
     "bk:ness-1:220",
     "en:Independent Mixed Brigades",
-    "ja:第5方面軍 (日本軍)"
+    "ja:第5方面軍 (日本軍)",
+    "bk:glantz-august-storm:267"
    ],
    "uncertain": [
     "Urup from the English list and the Japanese wiki."

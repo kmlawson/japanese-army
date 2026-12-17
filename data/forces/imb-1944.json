@@ -80,7 +80,8 @@
    "note": "Static garrison brigade of three independent infantry battalions in the northern Nicobar Islands.",
    "src": [
     "bk:ness-1:201",
-    "ja:第29軍 (日本軍)"
+    "ja:第29軍 (日本軍)",
+    "en:Independent Mixed Brigades"
    ],
    "uncertain": [
     "Headquarters place (Car Nicobar) is assumed from the 15th Tank Regiment being there. The English list table wrongly puts the 37th in Malaya in 1945. [[bk:ness-1:201]] [[en:Independent Mixed Brigades]]"
@@ -504,7 +505,9 @@
     "bk:ness-1:206",
     "ja:フィリピンの戦い (1944年-1945年)",
     "en:Battle of Leyte",
-    "bk:hayashi-kogun:122"
+    "bk:hayashi-kogun:122",
+    "ja:レイテ島の戦い",
+    "ja:第14方面軍 (日本軍)"
    ],
    "uncertain": [
     "Army id a35 assumed. [[ja:フィリピンの戦い (1944年-1945年)]]",
@@ -563,7 +566,9 @@
    "src": [
     "bk:ness-1:206",
     "ja:第2軍 (日本軍)",
-    "en:Battle of Leyte"
+    "en:Battle of Leyte",
+    "en:Independent Mixed Brigades",
+    "bk:ness-1:58"
    ],
    "uncertain": [
     "The English table puts the 57th at Jolo; Ness and the JA 2nd Army list put it in Celebes. Manado is assumed as headquarters. Battalions of the 55th and 57th were on Leyte by 25 Oct 1944. [[en:Independent Mixed Brigades]] [[ja:第2軍 (日本軍)]]",
@@ -619,7 +624,8 @@
     "ja:フィリピンの戦い (1944年-1945年)",
     "bk:hayashi-kogun:130",
     "bk:hayashi-kogun:131",
-    "bk:hayashi-kogun:147"
+    "bk:hayashi-kogun:147",
+    "bk:ness-1:239"
    ],
    "uncertain": [
     "Dates of the two later stations are estimates from the Luzon campaign. The end date is the war's end for the remnant. [[ja:ルソン島の戦い]]",
@@ -654,7 +660,7 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Four-battalion brigade shipped from Manchuria to Miyako in the Sakishima Islands; never invaded.",
+   "note": "Four-battalion brigade shipped from Manchuria to Miyako in the Sakishima Islands; never invaded. Initial strength 5,567 men and 1,187 horses; after IGHQ cut the ceilings on 26 July 1944 it was 5 to 10 percent under strength at the end [[bk:ness-1:208]].",
    "src": [
     "bk:ness-1:208",
     "ja:沖縄戦",
@@ -690,7 +696,7 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Four-battalion brigade shipped from Manchuria to Miyako in the Sakishima Islands; never invaded.",
+   "note": "Four-battalion brigade shipped from Manchuria to Miyako in the Sakishima Islands; never invaded. Initial strength 5,567 men and 1,187 horses; after IGHQ cut the ceilings on 26 July 1944 it was 5 to 10 percent under strength at the end [[bk:ness-1:208]].",
    "src": [
     "bk:ness-1:208",
     "ja:沖縄戦",
@@ -730,7 +736,8 @@
    "src": [
     "bk:ness-1:208",
     "ja:ルソン島の戦い",
-    "ja:第10方面軍 (日本軍)"
+    "ja:第10方面軍 (日本軍)",
+    "en:Independent Mixed Brigades"
    ],
    "uncertain": [
     "The English table says it came from China via Taiwan in Aug 1944; Ness says it was raised in the Philippines. Babuyan point and the July 1945 transfer date come from the English table; the headquarters place is assumed. [[en:Independent Mixed Brigades]]"
@@ -1030,7 +1037,7 @@
    "army": "kwantung",
    "rows": [
     [
-     "1944-10",
+     "1944-10-11",
      "Sunwu, Manchuria",
      127.3,
      49.4,
@@ -1044,7 +1051,8 @@
    "src": [
     "bk:ness-1:211",
     "ja:第3方面軍 (日本軍)",
-    "en:Independent Mixed Brigades"
+    "en:Independent Mixed Brigades",
+    "bk:senshi-073:272"
    ],
    "uncertain": [
     "Sunwu comes from the English table. 'into' assumes the 123rd Division force id is f-d123. [[bk:ness-1:211]]"

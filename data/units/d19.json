@@ -24,7 +24,14 @@
    "th": "PHI",
    "army": "aa14",
    "place": "Northern Luzon",
-   "note": "Arrived just before the American landing; some units were diverted to Taiwan. Hayashi has IGHQ placing the 10th, 23rd and 19th Divisions under 14th Area Army in November 1944 [[bk:hayashi-kogun:125]] and the 19th rushed from Ranam to the Philippines in December [[bk:hayashi-kogun:171]]; the division landed on 19 December, about a third of it staying behind on Formosa, and was assembling in the San Fernando area when the Americans came ashore at Lingayen on 9 January 1945 [[bk:hayashi-kogun:130]]. By mid-February it had moved to the Bontoc sector [[bk:hayashi-kogun:131]]."
+   "note": "Arrived just before the American landing; some units were diverted to Taiwan. Hayashi has IGHQ placing the 10th, 23rd and 19th Divisions under 14th Area Army in November 1944 [[bk:hayashi-kogun:125]] and the 19th rushed from Ranam to the Philippines in December [[bk:hayashi-kogun:171]]; the division landed on 19 December, about a third of it staying behind on Formosa, and was assembling in the San Fernando area when the Americans came ashore at Lingayen on 9 January 1945 [[bk:hayashi-kogun:130]]. By mid-February it had moved to the Bontoc sector [[bk:hayashi-kogun:131]]. The main body (73rd, 75th less its 3rd Battalion, 76th less two battalions) reached San Fernando on 27 December, and its third echelon never left Formosa [[bk:macarthur-2b:456]]. IGHQ assigned the division to 14th Area Army on 20 November [[bk:macarthur-2b:416]]."
+  },
+  {
+   "from": "1945-03-05",
+   "th": "PHI",
+   "army": "aa14",
+   "place": "Bontoc",
+   "note": "Order A-516 of 13 February shifted the division, once relieved, to the Bontoc sector to prepare a counterattack toward the Cagayan River; the command change was fixed for 5 March [[bk:macarthur-2b:507]]. Hayashi has the move to the Bontoc sector done by mid-February [[bk:hayashi-kogun:131]]. It held Bontoc, Mankayan and Tacbo until June and was compressed toward Mt. Pulog and Banaue by the end [[bk:macarthur-2b:524;bk:macarthur-2b:527]]."
   }
  ],
  "regiments": [
@@ -60,7 +67,7 @@
    "from": "1942-07-01"
   }
  ],
- "strengthNote": "Over 500 killed and over 900 wounded at Lake Khasan in 1938.",
+ "strengthNote": "At Lake Khasan in 1938 the division put 6,914 men into the fight and lost 526 killed and 914 wounded, 1,440 in all, about a fifth [[bk:senshi-027:412]]. Coox gives 526 killed and 913 wounded from the same staff statistics, and notes that the War Ministry admitted only 158 killed and 644 wounded [[bk:coox-nomonhan:136]]. By 10 August the division had about 3,400 usable infantry left [[bk:senshi-027:394]].",
  "summary": "One of two divisions raised to garrison Korea, filled with conscripts from Japan. It stayed at its border station through the China war, apart from a sharp battle with the Red Army at Lake Khasan in 1938. In December 1944 it was shipped to Luzon and fought in the northern mountains until the end.",
  "story": [
   {
@@ -69,9 +76,24 @@
    "text": "The division was mobilised when Soviet troops occupied Zhanggufeng, then told on 26 July to go back to barracks."
   },
   {
+   "date": "1938-07-17",
+   "title": "Concentrates on the Tumen",
+   "text": "Imperial General Headquarters let the Korea Army gather troops near the border on 16 July. The division moved about 3,200 men with 743 horses to the Hoeryong and Aoji area on 17 to 19 July, around the 75th Infantry under Colonel Sato Kotoku [[bk:senshi-027:346]]."
+  },
+  {
    "date": "1938-07-29",
    "title": "Battle of Lake Khasan",
    "text": "Odaka attacked on his own judgement. The division held the heights against much larger Soviet forces and air power. Hayashi says it took on at least two Soviet infantry divisions [[bk:hayashi-kogun:14]]."
+  },
+  {
+   "date": "1938-07-31",
+   "title": "Night attack on Changkufeng",
+   "text": "On the night of 30 to 31 July the 75th Infantry took the summit of Changkufeng by dawn, and the 76th Infantry's 1st Battalion took Shachaofeng at 06:00. The division lost 4 officers and 41 men killed and 5 officers and 130 wounded in this first action [[bk:senshi-027:360]]. Tokyo then ruled that the force should hold its line and go no further [[bk:senshi-027:366]]."
+  },
+  {
+   "date": "1938-08-10",
+   "title": "Division asks for a halt",
+   "text": "By about 10 August the division was losing about 200 killed and wounded a day, and the 75th Infantry was down to 2 or 3 officers. Its chief of staff, Nakamura Yoshiaki, cabled Korea Army that fighting power was near its limit and diplomacy should end the fight; Korea Army did not pass the request on [[bk:senshi-027:394;bk:senshi-027:399]]."
   },
   {
    "date": "1938-08-11",
@@ -79,9 +101,19 @@
    "text": "Talks in Moscow ended the fighting. The division returned to Ranam."
   },
   {
+   "date": "1938-08-14",
+   "title": "Back across the Tumen",
+   "text": "After the cease-fire took effect at noon on 11 August, the division withdrew to the Korean bank. The main body was across by 13 August and the last patrol by 14 August; the Soviets then occupied all the high ground [[bk:coox-nomonhan:137]]. The 104th Division had been moved up to Hunchun as a reserve [[bk:senshi-027:404-405]]."
+  },
+  {
    "date": "1941-07",
    "title": "Mobilised but kept in Korea",
    "text": "It was brought to war strength during the build-up against the Soviet Union and went on training at Ranam."
+  },
+  {
+   "date": "1941-09",
+   "title": "Forest training for the Barabash attack",
+   "text": "The division had the old task of striking south Ussuri toward Barabash from the Hunchun side, and its plan was the best prepared of any in the build-up. It finished basic forest training in about a month, then the decision not to attack in 1941 came; spring 1942 became the new aim [[bk:senshi-073:47;bk:senshi-073:51]]."
   },
   {
    "date": "1943-05",
@@ -97,6 +129,11 @@
    "date": "1945",
    "title": "Mountain fighting",
    "text": "It took part in the long defence of northern Luzon, short of food, until Japan surrendered. It was in the Bontoc sector by mid-February [[bk:hayashi-kogun:131]]."
+  },
+  {
+   "date": "1945-01-11",
+   "title": "Two battalions taken for Baguio",
+   "text": "About 11 January the Area Army took the 2nd Battalion, 75th Infantry and the 1st Battalion, 73rd Infantry from the division and put them under the 23rd Division to hold Camp One near Baguio [[bk:macarthur-2b:471]]. The division had held Bontoc, Mankayan and Tacbo since early March and withdrew from Tacbo pass on 13 June [[bk:macarthur-2b:527]]."
   }
  ],
  "detached": [],
@@ -113,7 +150,33 @@
   "bk:hayashi-kogun:131",
   "bk:hayashi-kogun:171",
   "bk:hayashi-kogun:228",
-  "bk:dunnigan-encyc:329"
+  "bk:dunnigan-encyc:329",
+  "bk:senshi-027:412",
+  "bk:senshi-027:394",
+  "bk:coox-nomonhan:136",
+  "bk:senshi-027:346",
+  "bk:senshi-027:360",
+  "bk:senshi-027:366",
+  "bk:senshi-027:399",
+  "bk:coox-nomonhan:137",
+  "bk:senshi-027:404-405",
+  "bk:senshi-073:47",
+  "bk:senshi-073:51",
+  "bk:macarthur-2b:471",
+  "bk:macarthur-2b:527",
+  "bk:macarthur-2b:507",
+  "bk:macarthur-2b:524",
+  "bk:macarthur-2b:456",
+  "bk:macarthur-2b:416",
+  "bk:macarthur-2b:586",
+  "bk:hata-jiten:347",
+  "bk:hsu-chang:190",
+  "bk:ness-1:36",
+  "bk:hata-jiten:361",
+  "bk:senshi-027:338",
+  "bk:tm1944:24",
+  "ja:ルソン島の戦い",
+  "bk:ness-1:28"
  ],
  "uncertain": [
   "EN says the division was largely annihilated and stopped functioning; JA says it was still holding out in the mountains at the surrender. JA is followed.",
@@ -123,7 +186,12 @@
   "The exact landing date and place on Luzon are not in the cached pages.",
   "The EN pages spell the first wartime commander's name as Suetaka [[en:Battle of Lake Khasan]]; Odaka is the usual reading of 尾高 and is used here, as on the 3rd and 12th Army pages.",
   "Landing on Luzon: Hayashi gives 19 December 1944, with about a third of the division left on Formosa [[bk:hayashi-kogun:130]]; the stay is dated to that day. The earlier stay start was 'December 1944' and the story gives 22 December for the diversion of elements to Kaohsiung (from JA); a diversion after the main landing would be a second convoy, and no source read settles it. Dunnigan agrees that it moved from Korea to Luzon in late 1944 and was still fighting at the surrender [[bk:dunnigan-encyc:329]], which supports JA over EN's 'annihilated'.",
-  "Hayashi's digest of Kozuki Yoshio gives the 19th Division command from August 1940 [[bk:hayashi-kogun:228]]; the list here has 28 September 1940 (JA)."
+  "Hayashi's digest of Kozuki Yoshio gives the 19th Division command from August 1940 [[bk:hayashi-kogun:228]]; the list here has 28 September 1940 (JA).",
+  "The division is said to have left Korea on 20 November 1944 [[bk:macarthur-2b:586]], the same date IGHQ assigned it to 14th Area Army [[bk:macarthur-2b:416]]; Hayashi has it rushed from Ranam in December [[bk:hayashi-kogun:171]]. The site keeps the Luzon landing date of 19 December from Hayashi; MacArthur has the main body at San Fernando on 27 December [[bk:macarthur-2b:456]]. These may be an assignment date, a departure and two landing echelons.",
+  "Senshi Sosho vol.73 gives March 1914 as the raising of the division at Ranam [[bk:senshi-073:47]]; Hata and the site have 24 December 1915, and Hata's commander table dates the first commander's appointment to 1 April 1916 [[bk:hata-jiten:347]]. The 1914 figure looks like a misprint, but it is not settled.",
+  "Hsu and Chang have a Japanese 19th Division forcing the Chang River on 19 October 1937 and fighting the Chinese 52nd Corps at Anyang [[bk:hsu-chang:190]]. No other source puts the division outside Korea in 1937, so it is not used here.",
+  "Ness says the 74th Infantry went back to the depot in late 1942 and was used to form the 30th Division in April 1944 [[bk:ness-1:36]]; the site and Hata's heading (19D to 30D) give the transfer in May 1943 [[bk:hata-jiten:361]].",
+  "Peattie's Map 2 draws the division at Rashin (Rajin) in July 1937, not Ranam. The map is schematic; Ranam is kept as the headquarters, matching Senshi Sosho and the 1944 handbook [[bk:senshi-027:338;bk:tm1944:24]]."
  ],
  "weak": [
   [

@@ -7,9 +7,9 @@
  "cohort": "detached",
  "home": "Kochi, Shikoku (144th Infantry)",
  "raised": "1941-11-15",
- "ended": "1943-11",
+ "ended": "1943-06",
  "fate": "merged",
- "fateNote": "About 200 survivors rejoined the 55th Division, November 1943",
+ "fateNote": "Deactivated June 1943; remnants sent back to the 55th Division and other theatres",
  "tag": "Guam, Rabaul and the Kokoda Track",
  "stays": [
   {
@@ -18,6 +18,13 @@
    "army": "ihq",
    "place": "Shikoku",
    "note": "Formed from the 55th Division under Imperial GHQ."
+  },
+  {
+   "from": "1941-11-27",
+   "th": "CPA",
+   "army": "ihq",
+   "place": "Hahajima, Bonin Islands",
+   "note": "Units of the detachment embarked, apparently at Sakaide in Shikoku, on 22-24 November and reached the Bonins on 27 November; some touched at Chichijima on the way to Hahajima, where the troops rested and trained. The invasion force sailed for Guam on 4 December [[bk:macarthur-2a:3; bk:macarthur-2a:74]]."
   },
   {
    "from": "1941-12-10",
@@ -46,6 +53,13 @@
    "army": "a18",
    "place": "Kokoda → Buna–Giruwa → Kumusi",
    "note": "Destroyed as a fighting force; remnants broke out in January 1943."
+  },
+  {
+   "from": "1943-03",
+   "th": "NGS",
+   "army": "a18",
+   "place": "Salamaua → Rabaul",
+   "note": "About 3,400 survivors of the Buna and Giruwa fighting, of all units, gathered at the Mambare by 7 February and were moved by sea to Lae and Salamaua, a movement completed in March; between April and June most of those evacuated were shipped to Rabaul [[bk:macarthur-2a:185; bk:macarthur-2a:187]]. The sources do not say where the detachment's own remnant stood in these months."
   }
  ],
  "regiments": [
@@ -115,7 +129,7 @@
   {
    "date": "1942-11",
    "title": "Oivi–Gorari",
-   "text": "Australian troops outflanked the position. Horii drowned while escaping down the Kumusi River."
+   "text": "Australian troops outflanked the position. Horii set out for the coast by canoe on 19 November and drowned off Gona when it capsized [[bk:macarthur-2a:169]]."
   },
   {
    "date": "1943-01-19",
@@ -123,9 +137,9 @@
    "text": "The coastal pocket was abandoned and those still able to move slipped west. The boats left without Oda, and JA says he killed himself on 19 January with a staff officer [[ja:ポートモレスビー作戦]]."
   },
   {
-   "date": "1943-11",
-   "title": "Back to the 55th Division",
-   "text": "About 200 survivors rejoined the parent division, which was in Burma."
+   "date": "1943-06-17",
+   "title": "Deactivated",
+   "text": "Ness gives 17 June 1943 for the deactivation, with the remaining troops returned to the 55th Division in Burma [[bk:ness-1:231]]. The MacArthur Reports say most of the Giruwa evacuees were shipped back to Rabaul between April and June and that the detachment's remnants were then transferred to other theaters [[bk:macarthur-2a:185]]. JA has about 200 survivors rejoining the parent division in November 1943 [[ja:第55師団 (日本軍)]]."
   }
  ],
  "detached": [],
@@ -135,7 +149,7 @@
  },
  "mergeTo": {
   "unit": "d55",
-  "date": "1943-11"
+  "date": "1943-06"
  },
  "sources": [
   "en:South Seas Detachment",
@@ -153,12 +167,27 @@
   "bk:hayashi-kogun:51",
   "bk:hayashi-kogun:55",
   "bk:pacific-companion:121",
-  "bk:pacific-companion:146"
+  "bk:pacific-companion:146",
+  "bk:macarthur-2a:3",
+  "bk:macarthur-2a:74",
+  "bk:macarthur-2a:125",
+  "bk:macarthur-2a:138",
+  "bk:macarthur-2a:165",
+  "bk:macarthur-2a:169",
+  "bk:macarthur-2a:176",
+  "bk:macarthur-2a:185",
+  "bk:macarthur-2a:187",
+  "bk:ness-1:231",
+  "bk:rottman-south:77",
+  "bk:rottman-conquest:83-84",
+  "bk:hayashi-kogun:32",
+  "bk:dunnigan-encyc",
+  "bk:hayashi-kogun:224"
  ],
  "uncertain": [
   "EN says the detachment was diverted from Guam to Wake and lost men there; JA says it captured Guam. JA is followed.",
   "EN also says it rejoined the 55th Division for the New Guinea campaign, which contradicts JA's return in November 1943.",
-  "The cache gives no day for Guam or Rabaul, so only months are shown. Its whereabouts between January and November 1943 are not documented; the last stay is simply extended.",
+  "The earlier file had no day for Guam or Rabaul; both now have days (see the items below). The detachment's end: Ness gives deactivation on 17 June 1943 with the remaining troops returned to the 55th Division in Burma [[bk:ness-1:231]], and the MacArthur Reports say the Giruwa evacuees were shipped to Rabaul between April and June and the detachment's remnants then transferred to other theaters [[bk:macarthur-2a:185]]. JA has about 200 survivors rejoining the 55th Division in November 1943 [[ja:第55師団 (日本軍)]]. June 1943 is used. Where the detachment's own remnant stood from January to June is not documented; the stay at Salamaua and Rabaul follows the Buna survivors as a whole.",
   "The 18th Army assignment is dated from that army's creation in November 1942.",
   "Colonel Yokoyama (15th Independent Engineers) led the detachment after Horii's death on 19 November until Oda took over on 20 December [[ja:ポートモレスビー作戦]] [[en:Battle of Buna–Gona]]; EN calls this a temporary command. JA gives Oda's death as a suicide on 19 January 1943, not 20 January.",
   "Guam date: Morton and Rottman have the landing on 10 December [[bk:morton-strategy:199]]; [[bk:rottman-usmc:266]]; Hayashi gives 11 December [[bk:hayashi-kogun:39]]. The earlier file had only \"December\". The 10th is used.",
@@ -167,13 +196,17 @@
   "Retreat date: Hayashi has the pull-back from the Owen Stanleys beginning on 25 September, the troops reaching Kokoda only at the end of October and Buna at the end of November [[bk:hayashi-kogun:55]]. The story entry gives 24 September from the cached pages; the two differ by a day.",
   "Horii's death: Dunnigan says he drowned crossing a river in late 1942 (entry Horii, Tomitaro, in [[bk:dunnigan-encyc]]), as the story already has. Hayashi's biographical digest says only killed in action, confirmed on 23 November 1942, with posthumous promotion to lieutenant general [[bk:hayashi-kogun:224]]. Hayashi's text calls him Lieutenant General in December 1941 [[bk:hayashi-kogun:32]], while his digest shows major general from 1940 and a posthumous lieutenant general's rank, so his rank is not consistent within the book; Morton calls him major general [[bk:morton-strategy:199]].",
   "Hayashi says the new 18th Army was built around the South Seas and Yamagata detachments [[bk:hayashi-kogun:55]], which supports the November 1942 change of army.",
-  "EN has the detachment diverted from Guam to Wake. Morton, Rottman and Hayashi all say it took Guam and that Wake fell to naval forces on 23 December [[bk:hayashi-kogun:39]]; they support the JA reading already followed."
+  "EN has the detachment diverted from Guam to Wake. Morton, Rottman and Hayashi all say it took Guam and that Wake fell to naval forces on 23 December [[bk:hayashi-kogun:39]]; they support the JA reading already followed.",
+  "MacArthur Reports say Horii set out by canoe on 19 November and drowned off Gona when it capsized [[bk:macarthur-2a:169]]; Rottman has him and his chief of staff drowning while crossing the Kumusi River in late November [[bk:rottman-south:77]]. The story follows the MacArthur Reports. For Oda, MacArthur says he arrived at Giruwa on 19 December [[bk:macarthur-2a:176]] and was killed in the final evacuation [[bk:macarthur-2a:185]]; Rottman has him arriving to take command on 19 December [[bk:rottman-south:77]]; JA has 20 December for the takeover and a suicide on 19 January [[ja:ポートモレスビー作戦]].",
+  "Strength: the MacArthur Reports give 4,886 officers and men at embarkation for Rabaul [[bk:macarthur-2a:125]]; Ness gives 5,586 for the whole detachment with attached units [[bk:ness-1:231]]. By 20 September the 144th Infantry was under half of its original 2,932 [[bk:macarthur-2a:165]].",
+  "Rottman says the detachment assembled in Korea in November 1941 and sailed for Guam on 5 December [[bk:rottman-conquest:83-84]]; the MacArthur Reports have the units embarking at Sakaide, reaching the Bonins on 27 November and sailing on 4 December, with only part of the 47th Antiaircraft Battalion coming from Manchuria [[bk:macarthur-2a:3]]. The MacArthur account is used.",
+  "The 17th Army was activated on 18 May 1942, the date the stay uses; the Imperial Headquarters order of 9 May had already placed the detachment under the 17th Army, then still to be organized [[bk:macarthur-2a:138]]."
  ],
  "weak": [
   [
    "1943-01",
-   "1943-11",
-   "Destroyed as a fighting force in Papua; roughly 200 survivors returned to the 55th Division [[ja:第55師団 (日本軍)]]"
+   "1943-06",
+   "Destroyed as a fighting force in Papua; the survivors were evacuated to Lae and Salamaua and the detachment was deactivated in June 1943 [[bk:macarthur-2a:185; bk:ness-1:231]]"
   ]
  ]
 }

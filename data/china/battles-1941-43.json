@@ -599,16 +599,36 @@
       "a11"
      ],
      "ev": "whubei",
-     "note": "Listed in the 6th War Area order of battle (10th Army Group).",
+     "note": "Listed in the 6th War Area order of battle (10th Army Group). In April 1943 Hsu and Chang list the 94th Corps (Mou Tingfang, printed Mu Ting-fang; 55th, 121st and 35th Provisional Divisions) in Wang Jingjiu's 10th Army Group [[bk:hsu-chang:391]].",
      "src": [
-      "en:Battle of West Hubei"
+      "en:Battle of West Hubei",
+      "bk:hsu-chang:391"
+     ]
+    },
+    {
+     "from": "1943-03-31",
+     "to": "1943-03-31",
+     "place": "Huarong-Gong'an-Songzi, Hubei-Hunan border",
+     "ll": [
+      112.2,
+      29.92
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "At the end of March 1943 the 94th Army was ordered, with the 29th and 20th Group Armies, to hold the Huarong-Gong'an-Songzi area [[bk:senshi-055:368-369]].",
+     "src": [
+      "bk:senshi-055:368-369"
      ]
     }
    ],
-   "note": "",
+   "note": "The army was formed at Wuhan from the 55th and 185th Divisions, with Guo Chan, who had run the Wuhan garrison, as its commander [[bk:guo-zhengmian:p0715]]; in July 1938 Hsu and Chang list it (55th and 185th Divisions) with Guo Chan's Wuhan garrison [[bk:hsu-chang:237]].",
    "src": [
     "en:Battle of Changsha (1941)",
-    "en:Battle of West Hubei"
+    "en:Battle of West Hubei",
+    "bk:hsu-chang:391",
+    "bk:senshi-055:368-369",
+    "bk:guo-zhengmian:p0715",
+    "bk:hsu-chang:237"
    ]
   },
   {
@@ -2087,9 +2107,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "Tao Guang commanded it in 1937, with the 62nd, 63rd and 55th Divisions [[bk:guo-zhengmian:p0551]]. In April 1942 Hsu and Chang list the 28th Corps (62nd and 192nd Divisions) in Shangguan Yunxiang's 32nd Army Group [[bk:hsu-chang:380]].",
    "src": [
-    "en:Zhejiang-Jiangxi campaign"
+    "en:Zhejiang-Jiangxi campaign",
+    "bk:guo-zhengmian:p0551",
+    "bk:hsu-chang:380"
    ]
   },
   {
@@ -2116,9 +2138,10 @@
      ]
     }
    ],
-   "note": "88th Army; recorded here only for the battles in 1941-43 named in the rows.",
+   "note": "88th Army; recorded here only for the battles in 1941-43 named in the rows. In April 1942 Hsu and Chang list the 88th Corps (He Shaozhou, printed Ho Shao-chou; New 21st, New 30th and Provisional 32nd Divisions) in Li Jue's 25th Army Group [[bk:hsu-chang:380]].",
    "src": [
-    "en:Zhejiang-Jiangxi campaign"
+    "en:Zhejiang-Jiangxi campaign",
+    "bk:hsu-chang:380"
    ]
   },
   {
@@ -2145,9 +2168,10 @@
      ]
     }
    ],
-   "note": "21st Army; recorded here only for the battles in 1941-43 named in the rows.",
+   "note": "21st Army; recorded here only for the battles in 1941-43 named in the rows. In April 1942 Hsu and Chang list the 21st Corps (Liu Yuqing, printed Liu Yu-ching) with the 146th, 147th and 148th Divisions in Tang Shizun's 23rd Army Group [[bk:hsu-chang:380]].",
    "src": [
-    "en:Zhejiang-Jiangxi campaign"
+    "en:Zhejiang-Jiangxi campaign",
+    "bk:hsu-chang:380"
    ]
   },
   {
@@ -2319,9 +2343,10 @@
      ]
     }
    ],
-   "note": "75th Division; recorded here only for the battles in 1941-43 named in the rows.",
+   "note": "75th Division; recorded here only for the battles in 1941-43 named in the rows. In May 1938 Hsu and Chang have the 75th Division (Han Wenying, printed Han Wen-ying) as the Amoy-area force under Chen Yi, the Fukien Pacification director [[bk:hsu-chang:246]].",
    "src": [
-    "en:Zhejiang-Jiangxi campaign"
+    "en:Zhejiang-Jiangxi campaign",
+    "bk:hsu-chang:246"
    ]
   },
   {
@@ -2447,10 +2472,31 @@
    "side": "nra",
    "level": "army",
    "parent": "c-ag10",
-   "rows": [],
+   "rows": [
+    {
+     "from": "1943-03-17",
+     "to": "1943-03-31",
+     "place": "Yangtze south bank, Shashi to Huarong",
+     "ll": [
+      112.55,
+      29.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "One of the armies of the Yangtze south-bank garrison that counterattacked at Shashi, Zhuchikou and Huarong from 17 to 31 March 1943, with heavy loss [[bk:senshi-055:368-369]]. The report counts it, with the 53rd Army, in the 20th Group Army [[bk:senshi-055:368-369]].",
+     "src": [
+      "bk:senshi-055:368-369"
+     ]
+    }
+   ],
    "note": "87th Army; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
-    "en:Battle of West Hubei"
+    "en:Battle of West Hubei",
+    "bk:senshi-055:368-369",
+    "bk:hsu-chang:391"
+   ],
+   "uncertain": [
+    "Army group in 1943: the official history's report of March 1943 puts the 87th Army in the 20th Group Army with the 53rd [[bk:senshi-055:368-369]], while Hsu and Chang's April 1943 chart has the 87th Corps (Gao Zhuodong) in Wang Jingjiu's 10th Army Group [[bk:hsu-chang:391]], as on this page. The page is left."
    ]
   },
   {
@@ -2475,9 +2521,10 @@
       "a11"
      ],
      "ev": "whubei",
-     "note": "Listed in the 6th War Area order of battle (29th Army Group).",
+     "note": "Listed in the 6th War Area order of battle (29th Army Group). In April 1943 Hsu and Chang list the 44th Corps (Wang Zejun, printed Wang Tse-chun; 149th, 150th, 161st and 162nd Divisions) in Wang Zanxu's 29th Army Group [[bk:hsu-chang:391]].",
      "src": [
-      "en:Battle of West Hubei"
+      "en:Battle of West Hubei",
+      "bk:hsu-chang:391"
      ]
     },
     {
@@ -2498,12 +2545,29 @@
      "src": [
       "en:Battle of Changde"
      ]
+    },
+    {
+     "from": "1943-03-17",
+     "to": "1943-03-31",
+     "place": "Yangtze south bank, Shashi to Huarong",
+     "ll": [
+      112.55,
+      29.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "The Japanese China Army's report of 12 April 1943 says the 44th, 67th and 87th Armies on the Yangtze south bank made repeated counterattacks from 17 to 31 March at Shashi, Zhuchikou and Huarong, and that at the end of March the 6th War Area ordered the 29th Group Army (44th and 67th Armies and the Temporary 5th Division), the 20th Group Army (87th and 53rd Armies) and the 94th Army to hold the Huarong-Gong'an-Songzi area [[bk:senshi-055:368-369]].",
+     "src": [
+      "bk:senshi-055:368-369"
+     ]
     }
    ],
    "note": "44th Army; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
     "en:Battle of West Hubei",
-    "en:Battle of Changde"
+    "en:Battle of Changde",
+    "bk:hsu-chang:391",
+    "bk:senshi-055:368-369"
    ]
   },
   {
@@ -2532,11 +2596,27 @@
      "src": [
       "en:Battle of West Hubei"
      ]
+    },
+    {
+     "from": "1943-03-17",
+     "to": "1943-03-31",
+     "place": "Yangtze south bank, Shashi to Huarong",
+     "ll": [
+      112.55,
+      29.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "One of the armies of the Yangtze south-bank garrison that counterattacked at Shashi, Zhuchikou and Huarong from 17 to 31 March 1943, with heavy loss; at the end of March the 6th War Area ordered the 29th Group Army (44th and 67th Armies and the Temporary 5th Division), with the 20th Group Army and the 94th Army, to hold the Huarong-Gong'an-Songzi area [[bk:senshi-055:368-369]].",
+     "src": [
+      "bk:senshi-055:368-369"
+     ]
     }
    ],
    "note": "67th Army; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
-    "en:Battle of West Hubei"
+    "en:Battle of West Hubei",
+    "bk:senshi-055:368-369"
    ]
   },
   {
@@ -2627,15 +2707,17 @@
       "a11"
      ],
      "ev": "whubei",
-     "note": "Listed in the 6th War Area order of battle (26th Army Group).",
+     "note": "Listed in the 6th War Area order of battle (26th Army Group). In April 1943 Hsu and Chang list the 66th Corps (commander printed Fang Ching; 185th and 199th Divisions and the 1st Marine Brigade) in the 26th Army Group [[bk:hsu-chang:391]].",
      "src": [
-      "en:Battle of West Hubei"
+      "en:Battle of West Hubei",
+      "bk:hsu-chang:391"
      ]
     }
    ],
    "note": "",
    "src": [
-    "en:Battle of West Hubei"
+    "en:Battle of West Hubei",
+    "bk:hsu-chang:391"
    ]
   },
   {

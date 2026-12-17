@@ -5,7 +5,7 @@
  "callsign": "遠征 Ensei",
  "level": "army",
  "theatre": "MAN",
- "hq": "Xinjing → Zhengjiatun (Liaoyuan) → Mukden",
+ "hq": "Xinjing → Mukden → Zhengjiatun (Liaoyuan) → Mukden",
  "periods": [
   {
    "from": "1941-07-17",
@@ -18,7 +18,7 @@
    "army": "kwantung"
   },
   {
-   "from": "1943-10-29",
+   "from": "1943-10-30",
    "army": "aa3"
   }
  ],
@@ -60,12 +60,22 @@
   {
    "date": "1945-05-30",
    "title": "Renamed the 44th Army",
-   "text": "It became a field army under the 3rd Area Army. The 63rd and 117th Divisions arrived from China to join the 107th. Hayashi dates the renaming of the Kwantung Defence Army as the 44th Army to 5 June 1945, for the defence of west Manchuria, after the 30 May order of battle [[bk:hayashi-kogun:172]]; he gives Hongo Yoshio as commander with headquarters at Liaoyuan and the 63rd, 107th and 117th Divisions [[bk:hayashi-kogun:174]]."
+   "text": "IGHQ's Kwantung Army order of battle of 30 May turned the Kwantung Defence Army into a field army under the 3rd Area Army, and Hata dates the 44th Army to the same day [[bk:hata-jiten:503]]. Hayashi and Glantz put the renaming itself on 5 June [[bk:hayashi-kogun:172; bk:glantz-august-storm:153]]. The 63rd and 117th Divisions came from China to join the 107th, crossing the Manchurian border on 19 and 25 June [[bk:senshi-073:274]]. Hayashi gives Hongo Yoshio as commander with headquarters at Liaoyuan and the 63rd, 107th and 117th Divisions [[bk:hayashi-kogun:174]]."
+  },
+  {
+   "date": "1945-07",
+   "title": "The July plan",
+   "text": "Under the new plan a small force was to watch the border, the 107th Division was to hold prepared positions near Wuchakou and Hsingen (Wangyemiao), and the other divisions were to hold key rail points on the Siping-Taonan and Liaoyuan-Tongliao lines in guerrilla-style positions and strike any enemy that went round them. Tanks were to serve as mobile pillboxes. The 63rd lay along the Liaoyuan-Kailu line and the 107th and 117th on the Taonan-Wuchakou-Arshaan line [[bk:glantz-august-storm:153; bk:glantz-august-storm:155]]."
   },
   {
    "date": "1945-08-09",
    "title": "Withdrawal from the west",
    "text": "The 3rd Area Army pulled its divisions back to fight along the Mukden railway. The 117th was disarmed at Gongzhuling and the 63rd ended near Mukden."
+  },
+  {
+   "date": "1945-08-10",
+   "title": "Orders of 10 August",
+   "text": "On 10 August the 3rd Area Army ordered the 107th and 117th Divisions and the 9th Independent Tank Brigade to Xinjing under the 30th Army, and the 44th Army headquarters and 63rd Division to Mukden. It put the 136th Division, the 130th Independent Mixed Brigade and the 1st Tank Brigade under the 44th Army [[bk:glantz-august-storm:172; bk:senshi-073:414]]. The army headquarters left Zhengjiatun at 2300 on 12 August and opened at Mukden on 13 August, with its units too scattered to gather. Obata Nobuyoshi was chief of staff [[bk:senshi-073:471; bk:senshi-073:506]]."
   },
   {
    "date": "1945-08-29",
@@ -86,11 +96,23 @@
    "title": "At the Soviet invasion",
    "items": [
     "63rd, 107th, 117th Divisions",
-    "9th Independent Tank Brigade"
+    "9th Independent Tank Brigade",
+    "2nd Raiding Unit",
+    "29th Independent Antitank Battalion"
+   ]
+  },
+  {
+   "date": "1945-08-10",
+   "title": "After the 3rd Area Army's orders",
+   "items": [
+    "63rd Division",
+    "136th Division",
+    "130th Independent Mixed Brigade",
+    "1st Independent Tank Brigade"
    ]
   }
  ],
- "strengthNote": null,
+ "strengthNote": "The 107th Division had over 14,000 men in the summer of 1945, but in June IGHQ took half its antitank guns for homeland defence [[bk:glantz-august-storm:156]]. The 63rd and 117th were garrison divisions of two brigades of four battalions each, with only 18 mountain guns between them [[bk:senshi-073:390]].",
  "sources": [
   "ja:第44軍 (日本軍)",
   "ja:第3方面軍 (日本軍)",
@@ -100,12 +122,50 @@
   "ja:関東軍",
   "en:Soviet invasion of Manchuria",
   "bk:hayashi-kogun:172",
-  "bk:hayashi-kogun:174"
+  "bk:hayashi-kogun:174",
+  "bk:senshi-073:367",
+  "bk:senshi-073:471",
+  "bk:senshi-073:248",
+  "bk:glantz-august-storm:153",
+  "bk:hata-jiten:503",
+  "bk:senshi-073:274",
+  "bk:glantz-august-storm:155",
+  "bk:glantz-august-storm:172",
+  "bk:senshi-073:414",
+  "bk:senshi-073:506",
+  "bk:glantz-august-storm:156",
+  "bk:senshi-073:390",
+  "bk:hayashi-kogun:191",
+  "bk:senshi-073:276",
+  "bk:glantz-august-storm:181",
+  "bk:senshi-073:472",
+  "bk:senshi-073:470"
  ],
  "uncertain": [
   "The period runs from the creation of the Kwantung Defence Army; the number 44 dates only from 30 May 1945.",
   "The reading of 木下敏 is uncertain (Hajime or Satoshi).",
   "There is no English page in the cache.",
-  "Hayashi has the renaming on 5 June 1945, not 30 May [[bk:hayashi-kogun:172]]; the 30 May date is that of IGHQ's order of battle for the Kwantung Army, so both dates may be right for different steps."
+  "The renaming is dated 30 May in Hata's table and the order of battle [[bk:hata-jiten:503]] and 5 June in Hayashi's text and diary and in Glantz [[bk:hayashi-kogun:172; bk:hayashi-kogun:191; bk:glantz-august-storm:153]]; Senshi vol. 73 says only late May [[bk:senshi-073:276]]. The site treats 30 May as the order and 5 June as the renaming.",
+  "Hata's table dates the Kwantung Defence Army to 24 July 1941 [[bk:hata-jiten:503]], where the site uses 17 July, the date Yamashita and his chief of staff were appointed.",
+  "The end of the 107th Division is dated differently: disarmed at Yinduer on 27 August in Senshi vol. 73 [[bk:senshi-073:472]], stopped fighting on 29 August here, and surrendered to the Soviet 221st Rifle Division at Chalai, 50 km southwest of Qiqihar, on 30 August in Glantz [[bk:glantz-august-storm:181]]. The division's own entry should decide.",
+  "Headquarters before May 1945: Senshi 73 has the Kwantung Defence Army headquarters at Mukden before it was moved forward to Zhengjiatun under the plans of spring 1945 [[bk:senshi-073:367]], while Hata gives Hsinking as its final location before it became the 44th Army [[bk:hata-jiten:503]]; Senshi was followed. No source read here places it from its formation in July 1941, so the list starts with an unplaced entry."
+ ],
+ "hqs": [
+  {
+   "from": "1941-07-17",
+   "place": null,
+   "note": "The sources used here do not place the Kwantung Defence Army headquarters at its formation or in the years up to 1945. Senshi 73 has it at Mukden before the move of 1945 [[bk:senshi-073:367]], but gives no earlier date."
+  },
+  {
+   "from": "~1945-05",
+   "place": "Zhengjiatun",
+   "note": "Under the plans fixed or ordered by the end of May 1945 the Kwantung Defence Army headquarters was moved forward from Mukden to Zhengjiatun [[bk:senshi-073:367]]. Kogun puts the 44th Army headquarters at Liaoyuan [[bk:hayashi-kogun:174]], which Glantz equates with Shuangliao, the same town as Zhengjiatun [[bk:glantz-august-storm:153]]. The day of the move is not given.",
+   "approx": true
+  },
+  {
+   "from": "1945-08-13",
+   "place": "Mukden",
+   "note": "The 44th Army headquarters left Zhengjiatun at 23:00 on 12 August 1945 on the area army's order and reached Mukden on 13 August, where it opened its headquarters [[bk:senshi-073:470]]. Hata gives Mukden as the final location [[bk:hata-jiten:503]]."
+  }
  ]
 }

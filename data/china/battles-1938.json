@@ -40,7 +40,7 @@
    "zh": "第二十七師",
    "side": "nra",
    "level": "div",
-   "parent": null,
+   "parent": "c-a42",
    "rows": [
     {
      "from": "1938-04-02",
@@ -75,10 +75,12 @@
      ]
     }
    ],
-   "note": "A Chinese division named in the Taierzhuang fighting and again in the rearguard list at Xuzhou; its parent army is not given in the pages read.",
+   "note": "A Chinese division named in the Taierzhuang fighting and again in the rearguard list at Xuzhou. Hsu and Chang's chart for early July 1938 puts it, under Huang Qiaosong, in Feng Anbang's 42nd Corps of Sun Lianzhong's 2nd Army Group [[bk:hsu-chang:238]]. Guo and Huang's order of battle for the Niangziguan line in October 1937 draws it in the same army, with Feng Anbang commanding the division and Huang Qiaosong a brigade [[bk:guo-zhengmian:p0451]].",
    "src": [
     "en:Battle of Taierzhuang",
-    "ja:徐州会戦"
+    "ja:徐州会戦",
+    "bk:hsu-chang:238",
+    "bk:guo-zhengmian:p0451"
    ]
   },
   {
@@ -136,11 +138,45 @@
      "src": [
       "en:Battle of Taierzhuang"
      ]
+    },
+    {
+     "from": "1937-07-01",
+     "to": "1937-07-10",
+     "place": "Xinxiang, northern Henan",
+     "ll": [
+      113.8,
+      35.19
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "The Japanese table of Chinese units in Hebei and Chahar outside the 29th Army for early July 1937 lists the 39th Division, and the accompanying map shows it at Xinxiang [[bk:senshi-086:140]] [[bk:senshi-086:141]]. The window is the table's 'first ten days of July', not a known move.",
+     "src": [
+      "bk:senshi-086:140",
+      "bk:senshi-086:141"
+     ]
+    },
+    {
+     "from": "1937-09-10",
+     "to": "1937-09-24",
+     "place": "Yaoguantun, on the Tianjin-Pukou railway, northern Hebei",
+     "ll": [
+      116.9,
+      38.38
+     ],
+     "q": "sure",
+     "r": 0,
+     "note": "On 10 September the Japanese 10th Division broke the Machang front, and the 59th Army fell back while the 39th Division, under Pang Bingxun, held the east-west line at Yaoguantun to cover it. From 21 September the 10th Division attacked the line; after four days and nights the Japanese broke the positions near the railway on the evening of 24 September, and Cangxian fell [[bk:he-8years:14]].",
+     "src": [
+      "bk:he-8years:14"
+     ]
     }
    ],
    "note": "Northwestern Army division, the only division of Pang Bingxun's 40th Army.",
    "src": [
-    "en:Battle of Taierzhuang"
+    "en:Battle of Taierzhuang",
+    "bk:senshi-086:140",
+    "bk:senshi-086:141",
+    "bk:he-8years:14"
    ]
   },
   {
@@ -203,9 +239,11 @@
      ]
     }
    ],
-   "note": "",
+   "note": "He Yingqin lists Pang Bingxun's 3rd Army Corps in the Fifth War Area in early 1938 [[bk:he-8years:32]]. After 3 February 1938 his troops were ordered to Linyi to attack with Shen Honglie's force in southern Shandong, where they scored many kills and captures at Xintai and Sishui [[bk:he-8years:40]].",
    "src": [
-    "ja:台児荘の戦い"
+    "ja:台児荘の戦い",
+    "bk:he-8years:32",
+    "bk:he-8years:40"
    ]
   },
   {
@@ -290,7 +328,7 @@
    "parent": null,
    "rows": [
     {
-     "from": "1938-04-16",
+     "from": "1938-04-20",
      "to": "1938-05-15",
      "place": "Yuwang Mountain, Grand Canal front north of Xuzhou",
      "ll": [
@@ -303,11 +341,13 @@
       "d10"
      ],
      "ev": "xuzhou",
-     "note": "Fought the 10th Division at Yuwang Mountain for close to a month and lost over half its men before handing over on 15 May. Start date counted back from 'close to a month'. Hsu and Chang say the 46th and 60th Corps arrived at Taierzhuang from Wuhan on 20 April, which may be later than this start date [[bk:hsu-chang:229]].",
+     "note": "Fought the 10th Division at Yuwang Mountain for close to a month and lost over half its men before handing over on 15 May. He Yingqin lists it, under Lu Han, with the Wuhan Garrison Command in early 1938 [[bk:he-8years:34]]. Hsu and Chang say the 46th and 60th Corps arrived at Taierzhuang from Wuhan on 20 April [[bk:hsu-chang:229]], and He has Lu Han's 60th Army reaching the battle area from 20 April [[bk:he-8years:43]], so the start is set at 20 April.",
      "src": [
       "en:Battle of Xuzhou",
       "en:Battle of Taierzhuang",
-      "bk:hsu-chang:229"
+      "bk:hsu-chang:229",
+      "bk:he-8years:34",
+      "bk:he-8years:43"
      ]
     },
     {
@@ -332,7 +372,10 @@
    "src": [
     "en:Battle of Xuzhou",
     "en:Battle of Taierzhuang",
-    "ja:徐州会戦"
+    "ja:徐州会戦",
+    "bk:he-8years:34",
+    "bk:hsu-chang:229",
+    "bk:he-8years:43"
    ]
   },
   {
@@ -426,12 +469,33 @@
       "ja:徐州会戦",
       "en:Battle of Xuzhou"
      ]
+    },
+    {
+     "from": "1938-09-16",
+     "to": "1938-09-29",
+     "place": "Tianjiazhen fortress, Guangji, Hubei",
+     "ll": [
+      115.5,
+      29.85
+     ],
+     "q": "approx",
+     "r": 0,
+     "ev": "wuhan",
+     "note": "Hsu and Chang's chart for early July 1938 puts Li Yannian at the head of the Tienpei fortress, with the 2nd Corps (9th and 57th Divisions) [[bk:hsu-chang:237]] and He Yingqin lists the 2nd Army, under Li Yannian, with the Wuhan Garrison Command in early 1938 [[bk:he-8years:34]]. In the fighting from mid-September the 57th Division and part of the 9th Division of the 2nd Corps, with the fortress artillery, defended Tianjiazhen for 20 days until it fell on 29 September [[bk:hsu-chang:244]].",
+     "src": [
+      "bk:hsu-chang:237",
+      "bk:hsu-chang:244",
+      "bk:he-8years:34"
+     ]
     }
    ],
    "note": "",
    "src": [
     "en:Battle of Xuzhou",
-    "ja:徐州会戦"
+    "ja:徐州会戦",
+    "bk:hsu-chang:237",
+    "bk:hsu-chang:244",
+    "bk:he-8years:34"
    ]
   },
   {
@@ -702,17 +766,21 @@
      "q": "approx",
      "r": 100,
      "ev": "xuzhou",
-     "note": "Assigned to the Longhai group (隴海兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate.",
+     "note": "Assigned to the Longhai group (隴海兵團) when Xuzhou was abandoned on 16 May; the page gives the grouping, not a place, so the position is approximate. He Yingqin lists the 92nd Army (Li Xianzhou) among the 1st War Area's direct units on the Pinghan railway in early 1938 [[bk:he-8years:26]], and Hsu and Chang's chart for early July puts the 92nd Corps (21st and 95th Divisions) in Guan Linzheng's '32nd Army' of the 2nd Army Corps [[bk:hsu-chang:237]].",
      "src": [
       "ja:徐州会戦",
-      "en:Battle of Xuzhou"
+      "en:Battle of Xuzhou",
+      "bk:he-8years:26",
+      "bk:hsu-chang:237"
      ]
     }
    ],
    "note": "",
    "src": [
     "ja:徐州会戦",
-    "en:Battle of Xuzhou"
+    "en:Battle of Xuzhou",
+    "bk:he-8years:26",
+    "bk:hsu-chang:237"
    ]
   },
   {
@@ -760,10 +828,12 @@
      ]
     }
    ],
-   "note": "Han Deqin's army group in northern Jiangsu.",
+   "note": "Han Deqin's army group in northern Jiangsu. Hsu and Chang's chart for early July 1938 shows Han Deqin as deputy commander with the 57th and 89th Corps, Han also commanding the 89th [[bk:hsu-chang:238]]. He Yingqin's early-1938 list for the Fifth War Area names Gu Zhutong as the army group's commander (concurrently) [[bk:he-8years:32]].",
    "src": [
     "ja:徐州会戦",
-    "en:Battle of Xuzhou"
+    "en:Battle of Xuzhou",
+    "bk:hsu-chang:238",
+    "bk:he-8years:32"
    ]
   },
   {
@@ -1053,11 +1123,44 @@
      "src": [
       "ja:徐州会戦"
      ]
+    },
+    {
+     "from": "1937-11-10",
+     "to": "1937-11-11",
+     "place": "Daming, southern Hebei",
+     "ll": [
+      115.15,
+      36.28
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "On 10 November the Japanese pressed Daming and fought a fierce battle with the 38th Division; Daming fell on 11 November and the infantry fell back to the south bank of the Wei River [[bk:he-8years:10]].",
+     "src": [
+      "bk:he-8years:10"
+     ]
+    },
+    {
+     "from": "1938-03-13",
+     "to": "1938-03-19",
+     "place": "Linyi, southern Shandong",
+     "ll": [
+      118.3,
+      35.1
+     ],
+     "q": "approx",
+     "r": 0,
+     "ev": "taierzhuang",
+     "note": "Huang Weigang's division fought the Linyi battles with the 59th Army. Guo and Huang give its strength as about 15,000 before the battle and a little over 3,000 by the end of March, when Zhang Zizhong formed it into one brigade under army command; the 59th Army as a whole had lost over 6,000 men by 19 March [[bk:guo-zhengmian:p0699]].",
+     "src": [
+      "bk:guo-zhengmian:p0699"
+     ]
     }
    ],
    "note": "",
    "src": [
-    "ja:徐州会戦"
+    "ja:徐州会戦",
+    "bk:he-8years:10",
+    "bk:guo-zhengmian:p0699"
    ]
   },
   {
@@ -1099,7 +1202,7 @@
    "zh": "第一八〇師",
    "side": "nra",
    "level": "div",
-   "parent": null,
+   "parent": "c-a59",
    "rows": [
     {
      "from": "1938-05-18",
@@ -1120,12 +1223,31 @@
       "ja:徐州会戦",
       "en:Battle of Xuzhou"
      ]
+    },
+    {
+     "from": "1938-03-13",
+     "to": "1938-03-19",
+     "place": "Linyi, southern Shandong",
+     "ll": [
+      118.3,
+      35.1
+     ],
+     "q": "approx",
+     "r": 0,
+     "ev": "taierzhuang",
+     "note": "The 180th Division of the 59th Army still had over 6,000 men by the end of March and was left as it was [[bk:guo-zhengmian:p0699]]. Hsu and Chang's chart for early July gives its commander as Liu Zhensan, in Zhang Zizhong's 59th Corps, which stood in the 27th Army directly under the Fifth War Area [[bk:hsu-chang:238]].",
+     "src": [
+      "bk:guo-zhengmian:p0699",
+      "bk:hsu-chang:238"
+     ]
     }
    ],
    "note": "",
    "src": [
     "ja:徐州会戦",
-    "en:Battle of Xuzhou"
+    "en:Battle of Xuzhou",
+    "bk:guo-zhengmian:p0699",
+    "bk:hsu-chang:238"
    ]
   },
   {
@@ -1189,9 +1311,26 @@
       "d27"
      ],
      "ev": "wanjialing",
-     "note": "Only one brigade of the 139th Division is named in en Wanjialing's list; no sector given.",
+     "note": "Only one brigade of the 139th Division is named in en Wanjialing's list; no sector given. Hsu and Chang's chart for early July lists the division in Shang Zhen's 32nd Corps of the 20th Army Group [[bk:hsu-chang:237]].",
      "src": [
-      "en:Battle of Wanjialing"
+      "en:Battle of Wanjialing",
+      "bk:hsu-chang:237"
+     ]
+    },
+    {
+     "from": "1937-07-01",
+     "to": "1937-07-10",
+     "place": "Xingtai and Shunde, southern Hebei",
+     "ll": [
+      114.49,
+      37.06
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "The Japanese table of Chinese units in Hebei and Chahar outside the 29th Army for early July 1937 lists the 139th Division, and the accompanying map shows it at Xingtai and Shunde [[bk:senshi-086:140]] [[bk:senshi-086:141]]. The window is the table's 'first ten days of July', not a known move.",
+     "src": [
+      "bk:senshi-086:140",
+      "bk:senshi-086:141"
      ]
     }
    ],
@@ -1199,7 +1338,10 @@
    "src": [
     "en:Battle of Xuzhou",
     "ja:徐州会戦",
-    "en:Battle of Wanjialing"
+    "en:Battle of Wanjialing",
+    "bk:hsu-chang:237",
+    "bk:senshi-086:140",
+    "bk:senshi-086:141"
    ]
   },
   {
@@ -1364,18 +1506,24 @@
       "d5"
      ],
      "ev": "canton",
-     "note": "Listed under Yu Hanmou's 12th Army Group; the main force was in and just east of Guangzhou, with three defensive lines near Daya Bay. Hsu and Chang instead list the 64th Corps with Li Hanhun's 29th Army in Xue Yue's 1st Army Corps at Wuhan in July [[bk:hsu-chang:237]] [[bk:hsu-chang:242]], so the Guangzhou placement is doubtful.",
+     "note": "Listed under Yu Hanmou's 12th Army Group; the main force was in and just east of Guangzhou, with three defensive lines near Daya Bay. Hsu and Chang instead list the 64th Corps with Li Hanhun's 29th Army in Xue Yue's 1st Army Corps at Wuhan in July [[bk:hsu-chang:237]] [[bk:hsu-chang:242]], so the Guangzhou placement is doubtful. He Yingqin lists the 64th Army (Li Hanhun) with Yu Hanmou's 12th Army Group in early 1938 [[bk:he-8years:30]] and, in December 1938, with Deng Longguang as commander in Xia Wei's 16th Army Group of the 4th War Area [[bk:he-8years:65]]; neither list dates a move into Guangzhou in October.",
      "src": [
       "en:Canton Operation",
       "bk:hsu-chang:237",
-      "bk:hsu-chang:242"
+      "bk:hsu-chang:242",
+      "bk:he-8years:30",
+      "bk:he-8years:65"
      ]
     }
    ],
    "note": "",
    "src": [
     "ja:徐州会戦",
-    "en:Canton Operation"
+    "en:Canton Operation",
+    "bk:hsu-chang:237",
+    "bk:hsu-chang:242",
+    "bk:he-8years:30",
+    "bk:he-8years:65"
    ]
   },
   {
@@ -1387,8 +1535,8 @@
    "parent": null,
    "rows": [
     {
-     "from": "1938-05-26",
-     "to": "1938-05-31",
+     "from": "1938-05-19",
+     "to": "1938-05-27",
      "place": "Lanfeng area, eastern Henan",
      "ll": [
       114.7,
@@ -1400,15 +1548,21 @@
       "d14"
      ],
      "ev": "xuzhou",
-     "note": "ja Xuzhou lists it in Xue Yue's 1st Army Corps of the 1st War Area; the 12-division Yudong group surrounded the 14th Division at Lanfeng 26-31 May. It does not say which armies were in that group, so placing this unit at Lanfeng is an inference.",
+     "note": "Song Xilian's army. Hsu and Chang's charts name Song Xilian as commander of the 71st Corps [[bk:hsu-chang:231]]. They have the 71st Corps and the 27th Corps at Lanfeng when Chiang Kai-shek ordered the attack on the Japanese 14th Division at Yifeng, and say the 71st Corps retook Lanfeng on 27 May [[bk:hsu-chang:234]]. He Yingqin has Song's army fighting at Yifeng and Neihuang on 19 and 20 May, losing Lanfeng to a Japanese party that slipped in on 24 May while Song's army was changing places, and retaking it on 27 May [[bk:he-8years:45]]. ja Xuzhou lists the army in Xue Yue's 1st Army Corps of the 1st War Area and has a 12-division Yudong group surrounding the 14th Division at Lanfeng on 26-31 May.",
      "src": [
-      "ja:徐州会戦"
+      "ja:徐州会戦",
+      "bk:hsu-chang:231",
+      "bk:hsu-chang:234",
+      "bk:he-8years:45"
      ]
     }
    ],
    "note": "",
    "src": [
-    "ja:徐州会戦"
+    "ja:徐州会戦",
+    "bk:hsu-chang:231",
+    "bk:hsu-chang:234",
+    "bk:he-8years:45"
    ]
   },
   {
@@ -1520,10 +1674,11 @@
       "d27"
      ],
      "ev": "wanjialing",
-     "note": "en Wanjialing says the 32nd Army under Shang Zhen ambushed the 27th Division at Baisui Street; ja Wuhan lists Shang Zhen's 20th Army Group under Xue Yue. That the 20th Army Group was there is inferred from the two.",
+     "note": "en Wanjialing says the 32nd Army under Shang Zhen ambushed the 27th Division at Baisui Street; ja Wuhan lists Shang Zhen's 20th Army Group under Xue Yue. That the 20th Army Group was there is inferred from the two. Hsu and Chang's chart for early July also puts the 20th Army Group (Shang Zhen, with the 32nd and 18th Corps) in Xue Yue's 1st Army Corps [[bk:hsu-chang:237]].",
      "src": [
       "en:Battle of Wanjialing",
-      "ja:武漢作戦"
+      "ja:武漢作戦",
+      "bk:hsu-chang:237"
      ]
     }
    ],
@@ -1531,7 +1686,8 @@
    "src": [
     "ja:徐州会戦",
     "en:Battle of Wanjialing",
-    "ja:武漢作戦"
+    "ja:武漢作戦",
+    "bk:hsu-chang:237"
    ]
   },
   {
@@ -1636,11 +1792,28 @@
      "src": [
       "bk:hsu-chang:244"
      ]
+    },
+    {
+     "from": "1942-06-18",
+     "to": "1942-06-18",
+     "place": "South bank of the Xin River toward Shangrao and Guangfeng, Jiangxi",
+     "ll": [
+      118.0,
+      28.6
+     ],
+     "q": "approx",
+     "r": 0,
+     "ev": "zhegan",
+     "note": "After Quzhou the 26th, 49th and 74th Armies, which had drawn back to the south bank of the Xin River, were ordered to retake Shangrao and Guangfeng. The counterattack began on 18 June and met the Japanese 22nd and 15th Divisions as they pushed forward; it was beaten off, and the Chinese then fell back to the line of the Xianxia mountains south of Guangfeng and Qianshan and went onto the defensive [[bk:senshi-055:223]].",
+     "src": [
+      "bk:senshi-055:223"
+     ]
     }
    ],
    "note": "",
    "src": [
-    "en:Battle of Wuhan"
+    "en:Battle of Wuhan",
+    "bk:senshi-055:223"
    ]
   },
   {
@@ -1741,15 +1914,19 @@
      "q": "approx",
      "r": 150,
      "ev": "wuhan",
-     "note": "Only listed in ja Wuhan under the Fifth War Area's 4th Corps (Feng Anbang); no place or date is given.",
+     "note": "Only listed in ja Wuhan under the Fifth War Area's 4th Corps (Feng Anbang); no place or date is given. Hsu and Chang's chart for early July instead has the 42nd Corps (Feng Anbang; 27th Division and 44th Separate Brigade) in Sun Lianzhong's 2nd Army Group under the 3rd Army Corps [[bk:hsu-chang:238]], and He Yingqin lists the 42nd Army (Feng Anbang) under the 2nd Army Group among the Military Commission's direct army groups in early 1938 [[bk:he-8years:37]]. The ja page and Hsu and Chang differ on which corps it stood in.",
      "src": [
-      "ja:武漢作戦"
+      "ja:武漢作戦",
+      "bk:hsu-chang:238",
+      "bk:he-8years:37"
      ]
     }
    ],
    "note": "",
    "src": [
-    "ja:武漢作戦"
+    "ja:武漢作戦",
+    "bk:hsu-chang:238",
+    "bk:he-8years:37"
    ]
   },
   {
@@ -1831,17 +2008,21 @@
      "q": "approx",
      "r": 80,
      "ev": "wuhan",
-     "note": "Resisted the Japanese west of Ruichang along the Yangtze after Ruichang fell on 24 August; the page does not give dates. ja Wuhan puts both under Zhang Fakui's 2nd Corps.",
+     "note": "Resisted the Japanese west of Ruichang along the Yangtze after Ruichang fell on 24 August; the page does not give dates. ja Wuhan puts both under Zhang Fakui's 2nd Corps. Hsu and Chang's chart for early July lists a '32nd Army' under Guan Linzheng (52nd and 92nd Corps), beside the 30th and 31st Army Groups, in Zhang Fakui's 2nd Army Corps [[bk:hsu-chang:237]]. The Third War Area's 32nd Army Group in He Yingqin's December 1938 list is a different formation, under Shangguan Yunxiang [[bk:he-8years:63]], so the number may have been carried by two groups.",
      "src": [
       "en:Battle of Wuhan",
-      "ja:武漢作戦"
+      "ja:武漢作戦",
+      "bk:hsu-chang:237",
+      "bk:he-8years:63"
      ]
     }
    ],
    "note": "",
    "src": [
     "en:Battle of Wuhan",
-    "ja:武漢作戦"
+    "ja:武漢作戦",
+    "bk:hsu-chang:237",
+    "bk:he-8years:63"
    ]
   },
   {
@@ -1925,15 +2106,19 @@
      "q": "approx",
      "r": 100,
      "ev": "wuhan",
-     "note": "The 2nd Corps committed it to strengthen the Jiangxi side after Madang and Fujin Mountain fell; fighting lasted to 22 October, when Yangxin and Dazhi were lost. No exact dates are given.",
+     "note": "The 2nd Corps committed it to strengthen the Jiangxi side after Madang and Fujin Mountain fell; fighting lasted to 22 October, when Yangxin and Dazhi were lost. No exact dates are given. Hsu and Chang's chart for early July lists the 54th Army (Huo Kuizhang; 14th and 18th Divisions) as the Tiennan fortress force of the Wuhan garrison [[bk:hsu-chang:237]], and He Yingqin has Huo Kuizhang's 54th Army with the Wuhan Garrison Command in early 1938 [[bk:he-8years:34]].",
      "src": [
-      "en:Battle of Wuhan"
+      "en:Battle of Wuhan",
+      "bk:hsu-chang:237",
+      "bk:he-8years:34"
      ]
     }
    ],
    "note": "",
    "src": [
-    "en:Battle of Wuhan"
+    "en:Battle of Wuhan",
+    "bk:hsu-chang:237",
+    "bk:he-8years:34"
    ]
   },
   {
@@ -1988,9 +2173,11 @@
       "d106"
      ],
      "ev": "wuhan",
-     "note": "The 8th, 64th and 70th Corps of the 1st Army Corps met the Japanese landing at Kutang and Jiujiang and fell back to Nanchangpu and Shaho on 26 July.",
+     "note": "The 8th, 64th and 70th Corps of the 1st Army Corps met the Japanese landing at Kutang and Jiujiang and fell back to Nanchangpu and Shaho on 26 July. Hsu and Chang's chart for early July gives the 8th Army's commander as Li Yutang, with the 3rd and 15th Divisions, in Wu Qiwei's 9th Army Group [[bk:hsu-chang:237]]; in Chart 19 for the Shanghai fighting the 8th Corps was under Huang Jie [[bk:hsu-chang:201]].",
      "src": [
-      "bk:hsu-chang:242"
+      "bk:hsu-chang:242",
+      "bk:hsu-chang:237",
+      "bk:hsu-chang:201"
      ]
     },
     {
@@ -2015,7 +2202,9 @@
    ],
    "note": "",
    "src": [
-    "en:Battle of Wuhan"
+    "en:Battle of Wuhan",
+    "bk:hsu-chang:237",
+    "bk:hsu-chang:201"
    ]
   },
   {
@@ -2173,15 +2362,17 @@
       "d116"
      ],
      "ev": "wuhan",
-     "note": "Third War Area guerrilla operations against the 116th Division from 23 June to the end of December; the Sichuanese 23rd Army Group is named as the main opponent.",
+     "note": "Third War Area guerrilla operations against the 116th Division from 23 June to the end of December; the Sichuanese 23rd Army Group is named as the main opponent. He Yingqin gives Tang Shizun's force the Jiangnan railway and the river banks; in the half year to the end of 1938 the guerrillas of the Third War Area briefly recaptured Fuyang, Liyang, Yixing, Dangtu and Xuancheng [[bk:he-8years:55]].",
      "src": [
-      "en:Battle of Wuhan"
+      "en:Battle of Wuhan",
+      "bk:he-8years:55"
      ]
     }
    ],
    "note": "Sichuan army group in the Third War Area.",
    "src": [
-    "en:Battle of Wuhan"
+    "en:Battle of Wuhan",
+    "bk:he-8years:55"
    ]
   },
   {
@@ -2209,15 +2400,19 @@
       "d27"
      ],
      "ev": "wanjialing",
-     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given.",
+     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given. Hsu and Chang's chart for early July lists the division in Li Hanhun's 64th Corps of Wu Qiwei's 9th Army Group [[bk:hsu-chang:237]]. Guo and Huang name Peng Linsheng as its commander in the east Henan fighting of May 1938 [[bk:guo-zhengmian:p1376]].",
      "src": [
-      "en:Battle of Wanjialing"
+      "en:Battle of Wanjialing",
+      "bk:hsu-chang:237",
+      "bk:guo-zhengmian:p1376"
      ]
     }
    ],
    "note": "",
    "src": [
-    "en:Battle of Wanjialing"
+    "en:Battle of Wanjialing",
+    "bk:hsu-chang:237",
+    "bk:guo-zhengmian:p1376"
    ]
   },
   {
@@ -2245,15 +2440,35 @@
       "d27"
      ],
      "ev": "wanjialing",
-     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given.",
+     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given. Hsu and Chang's chart for early July lists the 91st Division, under Feng Zhanhai, directly under Li Hanhun's 29th Army of Wu Qiwei's 9th Army Group [[bk:hsu-chang:237]].",
      "src": [
-      "en:Battle of Wanjialing"
+      "en:Battle of Wanjialing",
+      "bk:hsu-chang:237"
+     ]
+    },
+    {
+     "from": "1937-07-01",
+     "to": "1937-07-10",
+     "place": "Gaoyi, southern Hebei",
+     "ll": [
+      114.6,
+      37.6
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "The Japanese table of Chinese units in Hebei and Chahar outside the 29th Army for early July 1937 lists the 91st Division, and the accompanying map shows it at Gaoyi [[bk:senshi-086:140]] [[bk:senshi-086:141]]. The window is the table's 'first ten days of July', not a known move.",
+     "src": [
+      "bk:senshi-086:140",
+      "bk:senshi-086:141"
      ]
     }
    ],
    "note": "",
    "src": [
-    "en:Battle of Wanjialing"
+    "en:Battle of Wanjialing",
+    "bk:hsu-chang:237",
+    "bk:senshi-086:140",
+    "bk:senshi-086:141"
    ]
   },
   {
@@ -2317,15 +2532,35 @@
       "d27"
      ],
      "ev": "wanjialing",
-     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given.",
+     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given. Hsu and Chang's chart for early July lists the 142nd Division in Shang Zhen's 32nd Corps of the 20th Army Group [[bk:hsu-chang:237]].",
      "src": [
-      "en:Battle of Wanjialing"
+      "en:Battle of Wanjialing",
+      "bk:hsu-chang:237"
+     ]
+    },
+    {
+     "from": "1937-07-01",
+     "to": "1937-07-10",
+     "place": "Xingtai and Shunde, southern Hebei",
+     "ll": [
+      114.49,
+      37.06
+     ],
+     "q": "approx",
+     "r": 0,
+     "note": "The Japanese table of Chinese units in Hebei and Chahar outside the 29th Army for early July 1937 lists the 142nd Division, and the accompanying map shows it at Xingtai and Shunde [[bk:senshi-086:140]] [[bk:senshi-086:141]]. The window is the table's 'first ten days of July', not a known move.",
+     "src": [
+      "bk:senshi-086:140",
+      "bk:senshi-086:141"
      ]
     }
    ],
    "note": "",
    "src": [
-    "en:Battle of Wanjialing"
+    "en:Battle of Wanjialing",
+    "bk:hsu-chang:237",
+    "bk:senshi-086:140",
+    "bk:senshi-086:141"
    ]
   },
   {
@@ -2389,15 +2624,17 @@
       "d27"
      ],
      "ev": "wanjialing",
-     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given.",
+     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given. Hsu and Chang's chart for early July lists the 19th Division, under Li Jue, in Li Jue's 70th Corps of Wu Qiwei's 9th Army Group [[bk:hsu-chang:237]].",
      "src": [
-      "en:Battle of Wanjialing"
+      "en:Battle of Wanjialing",
+      "bk:hsu-chang:237"
      ]
     }
    ],
    "note": "",
    "src": [
-    "en:Battle of Wanjialing"
+    "en:Battle of Wanjialing",
+    "bk:hsu-chang:237"
    ]
   },
   {
@@ -2461,15 +2698,17 @@
       "d27"
      ],
      "ev": "wanjialing",
-     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given.",
+     "note": "Named in en Wanjialing's list of Chinese forces in the Wanjialing battle; no sector given. Hsu and Chang's chart for early July lists the 60th Division, under Chen Pei, in Huang Wei's 18th Corps of Shang Zhen's 20th Army Group [[bk:hsu-chang:237]].",
      "src": [
-      "en:Battle of Wanjialing"
+      "en:Battle of Wanjialing",
+      "bk:hsu-chang:237"
      ]
     }
    ],
    "note": "",
    "src": [
-    "en:Battle of Wanjialing"
+    "en:Battle of Wanjialing",
+    "bk:hsu-chang:237"
    ]
   },
   {
@@ -2497,15 +2736,17 @@
       "d5"
      ],
      "ev": "canton",
-     "note": "Listed under Yu Hanmou's 12th Army Group; the main force was in and just east of Guangzhou, with three defensive lines near Daya Bay.",
+     "note": "Listed under Yu Hanmou's 12th Army Group; the main force was in and just east of Guangzhou, with three defensive lines near Daya Bay. Hsu and Chang's chart for early May 1938 lists the 63rd Army (Zhang Ruigui; 153rd and 154th Divisions) in the Canton area under Yu Hanmou's 12th Army Group [[bk:hsu-chang:246]].",
      "src": [
-      "en:Canton Operation"
+      "en:Canton Operation",
+      "bk:hsu-chang:246"
      ]
     }
    ],
    "note": "",
    "src": [
-    "en:Canton Operation"
+    "en:Canton Operation",
+    "bk:hsu-chang:246"
    ]
   },
   {
@@ -2533,15 +2774,17 @@
       "d5"
      ],
      "ev": "canton",
-     "note": "Listed under Yu Hanmou's 12th Army Group; the main force was in and just east of Guangzhou, with three defensive lines near Daya Bay.",
+     "note": "Listed under Yu Hanmou's 12th Army Group; the main force was in and just east of Guangzhou, with three defensive lines near Daya Bay. Hsu and Chang's chart for early May 1938 lists the 65th Army (Li Zhenqiu; 156th, 157th and 158th Divisions) in the Canton area under Yu Hanmou's 12th Army Group [[bk:hsu-chang:246]].",
      "src": [
-      "en:Canton Operation"
+      "en:Canton Operation",
+      "bk:hsu-chang:246"
      ]
     }
    ],
    "note": "",
    "src": [
-    "en:Canton Operation"
+    "en:Canton Operation",
+    "bk:hsu-chang:246"
    ]
   },
   {
@@ -2569,15 +2812,17 @@
       "d5"
      ],
      "ev": "canton",
-     "note": "Listed under Yu Hanmou's 12th Army Group; the main force was in and just east of Guangzhou, with three defensive lines near Daya Bay.",
+     "note": "Listed under Yu Hanmou's 12th Army Group; the main force was in and just east of Guangzhou, with three defensive lines near Daya Bay. Hsu and Chang's chart for early May 1938 lists the 62nd Army (Zhang Da; 151st and 152nd Divisions) in the Canton area under Yu Hanmou's 12th Army Group [[bk:hsu-chang:246]].",
      "src": [
-      "en:Canton Operation"
+      "en:Canton Operation",
+      "bk:hsu-chang:246"
      ]
     }
    ],
    "note": "",
    "src": [
-    "en:Canton Operation"
+    "en:Canton Operation",
+    "bk:hsu-chang:246"
    ]
   },
   {
@@ -2605,15 +2850,17 @@
       "d5"
      ],
      "ev": "canton",
-     "note": "The page lists it 'under the 66th Army'; other cached pages put the 66th Army at Xingzi, Jiangxi, until 10 October.",
+     "note": "The page lists it 'under the 66th Army'; other cached pages put the 66th Army at Xingzi, Jiangxi, until 10 October. Hsu and Chang's chart for early July 1938 places the 93rd Division in Gan Liju's 6th Corps, in the Yangtze north bank command of the Wuhan garrison [[bk:hsu-chang:237]].",
      "src": [
-      "en:Canton Operation"
+      "en:Canton Operation",
+      "bk:hsu-chang:237"
      ]
     }
    ],
    "note": "Division listed with the Guangdong defenders.",
    "src": [
-    "en:Canton Operation"
+    "en:Canton Operation",
+    "bk:hsu-chang:237"
    ]
   },
   {
@@ -2671,15 +2918,17 @@
       "a21"
      ],
      "ev": "canton",
-     "note": "Only named in a casualty note: one of its brigades or regiments fought in guerrilla actions during and after the operation.",
+     "note": "Only named in a casualty note: one of its brigades or regiments fought in guerrilla actions during and after the operation. Hsu and Chang's chart for early May 1938 puts the division in the 62nd Army, in the Canton area under Yu Hanmou's 12th Army Group [[bk:hsu-chang:246]].",
      "src": [
-      "en:Canton Operation"
+      "en:Canton Operation",
+      "bk:hsu-chang:246"
      ]
     }
    ],
    "note": "",
    "src": [
-    "en:Canton Operation"
+    "en:Canton Operation",
+    "bk:hsu-chang:246"
    ]
   },
   {
@@ -2704,15 +2953,17 @@
       "a21"
      ],
      "ev": "canton",
-     "note": "Only named in a casualty note: one of its brigades or regiments fought in guerrilla actions during and after the operation.",
+     "note": "Only named in a casualty note: one of its brigades or regiments fought in guerrilla actions during and after the operation. Hsu and Chang's chart for early May 1938 puts the division in the 63rd Army, in the Canton area under Yu Hanmou's 12th Army Group [[bk:hsu-chang:246]].",
      "src": [
-      "en:Canton Operation"
+      "en:Canton Operation",
+      "bk:hsu-chang:246"
      ]
     }
    ],
    "note": "",
    "src": [
-    "en:Canton Operation"
+    "en:Canton Operation",
+    "bk:hsu-chang:246"
    ]
   },
   {
@@ -2737,15 +2988,17 @@
       "a21"
      ],
      "ev": "canton",
-     "note": "Only named in a casualty note: one of its brigades or regiments fought in guerrilla actions during and after the operation.",
+     "note": "Only named in a casualty note: one of its brigades or regiments fought in guerrilla actions during and after the operation. Hsu and Chang's chart for early May 1938 puts the division in the 65th Army, in the Canton area under Yu Hanmou's 12th Army Group [[bk:hsu-chang:246]].",
      "src": [
-      "en:Canton Operation"
+      "en:Canton Operation",
+      "bk:hsu-chang:246"
      ]
     }
    ],
    "note": "",
    "src": [
-    "en:Canton Operation"
+    "en:Canton Operation",
+    "bk:hsu-chang:246"
    ]
   },
   {
@@ -2852,14 +3105,21 @@
       "d6"
      ],
      "ev": "wuhan",
-     "note": "The 57th Division and part of the 9th Division of the 2nd Army Corps, with the fortress artillery, fought for about 20 days at Tianjiazhen until it fell on 29 September.",
+     "note": "The 57th Division and part of the 9th Division of the 2nd Army Corps, with the fortress artillery, fought for about 20 days at Tianjiazhen until it fell on 29 September. Hsu and Chang's chart for early July puts the division, under Shi Zhongcheng, in Li Yannian's 2nd Corps [[bk:hsu-chang:237]], and He Yingqin lists the division, under Shi Zhongcheng, with the Wuhan Garrison Command in early 1938 [[bk:he-8years:34]].",
      "src": [
-      "bk:hsu-chang:244"
+      "bk:hsu-chang:244",
+      "bk:hsu-chang:237",
+      "bk:he-8years:34"
      ]
     }
    ],
    "parent": "c-a74",
-   "note": "Division that defended Changde."
+   "note": "Division that defended Changde.",
+   "src": [
+    "bk:hsu-chang:244",
+    "bk:hsu-chang:237",
+    "bk:he-8years:34"
+   ]
   },
   {
    "id": "c-a48",

@@ -36,12 +36,17 @@
   {
    "date": "1944-03-16",
    "title": "Northern Army converted",
-   "text": "Higuchi stayed in command. The 27th Army was formed under him for the Kurils. Kogun gives the 27th Army, under Terakura Shozo, a core of the 42nd and 91st Divisions [[bk:hayashi-kogun:113]]."
+   "text": "Higuchi stayed in command. The 27th Army was formed under him for the Kurils. Kogun gives the 27th Army, under Terakura Shozo, a core of the 42nd and 91st Divisions [[bk:hayashi-kogun:113]]. Ness adds the 3rd and 4th Amphibious Brigades to the 27th Army and has the 7th Division and the Karafuto Mixed Brigade directly under the area army [[bk:ness-1:38]]."
   },
   {
-   "date": "1945-02",
+   "date": "1945-01-23",
    "title": "Kurils thinned out",
-   "text": "The 27th Army was abolished and its units came directly under the area army. Troops were drawn back to defend Hokkaido. Kogun confirms that the 27th Army headquarters was deactivated when the 11th Area Army was organised, and that Higuchi also became commander of the Northern Army District [[bk:hayashi-kogun:163; bk:hayashi-kogun:224]]."
+   "text": "The 27th Army headquarters moved to Sendai on 23 January and became the headquarters of the 11th Area Army (Army Order 1229, 22 January) [[bk:macarthur-2b:589]]. Its units came directly under the area army, and troops were drawn back to defend Hokkaido. Kogun confirms that the 27th Army headquarters was deactivated when the 11th Area Army was organised, and that Higuchi also became commander of the Northern Army District [[bk:hayashi-kogun:163; bk:hayashi-kogun:224]]."
+  },
+  {
+   "date": "1945-05-09",
+   "title": "Troops drawn south and back",
+   "text": "By early May 1945 IGHQ judged that Kyushu was the likelier landing place. On 1 May the 147th Division went from Hokkaido to the Kanto and the 3rd Amphibious Brigade from the Kurils toward southern Kyushu, suffering heavy losses on the way; the 77th Division followed on 14 May. On 9 May the area army was ordered to concentrate most of its troops on Hokkaido, and the 42nd Division and the Chishima 1st Brigade later moved there from the Kurils [[bk:macarthur-2b:622; bk:macarthur-2b:630]]."
   },
   {
    "date": "1945-08-09",
@@ -51,7 +56,12 @@
   {
    "date": "1945-08-11",
    "title": "Karafuto",
-   "text": "Soviet troops crossed the 50th parallel and fought the 125th Regiment of the 88th Division. They landed at Maoka on 20 August, and many civilians were killed there and on refugee ships; a ceasefire was reached on the 22nd."
+   "text": "Soviet troops crossed the 50th parallel and fought the 125th Regiment of the 88th Division. They landed at Maoka on 20 August, where about 1,000 civilians died, and a ceasefire was reached on the 22nd, the day three evacuation ships were sunk off Hokkaido by an unidentified submarine with an estimated 1,708 casualties [[en:Soviet invasion of South Sakhalin]]."
+  },
+  {
+   "date": "1945-08-16",
+   "title": "Koton falls",
+   "text": "The Soviet assault on the Koton (Haramitog) fortified region opened at 0745 on 11 August. The outpost at Honda fell on 12 August. Japanese counter-attacks on the morning of 16 August were cut down, and the Soviets took Koton the same day. Haramitog Pass fell on 17 August, and on the morning of 18 August Colonel Kobayasi surrendered his remaining 3,000 men. The Soviets reached Toyohara on 25 August [[bk:glantz-august-storm:247; bk:glantz-august-storm:249; bk:glantz-august-storm:254; bk:glantz-august-storm:255]]."
   },
   {
    "date": "1945-08-18",
@@ -60,6 +70,15 @@
   }
  ],
  "orbat": [
+  {
+   "date": "1945-01",
+   "title": "Early 1945",
+   "items": [
+    "Hokkaido: 7th and 77th Divisions, 1st Air Division",
+    "Karafuto Mixed Brigade",
+    "Kurils (27th Army): 42nd, 91st Divisions; 3rd, 4th Amphibious Brigades; 43rd, 69th Independent Mixed Brigades; Chishima 1st Brigade"
+   ]
+  },
   {
    "date": "1945-08",
    "title": "At the Soviet attack",
@@ -75,7 +94,7 @@
    ]
   }
  ],
- "strengthNote": null,
+ "strengthNote": "In August 1945 Glantz counts a little over 80,000 men in the Kurils, 23,000 of them on Shumshu and Paramushiro, and about 19,000 men plus 10,000 reservists on southern Sakhalin, 5,400 of them in the Haramitog fortified region [[bk:glantz-august-storm:267; bk:glantz-august-storm:233; bk:glantz-august-storm:236]].",
  "sources": [
   "ja:第5方面軍 (日本軍)",
   "ja:第27軍 (日本軍)",
@@ -89,13 +108,37 @@
   "bk:hayashi-kogun:174",
   "bk:hayashi-kogun:186",
   "bk:hayashi-kogun:188",
-  "bk:hayashi-kogun:224"
+  "bk:hayashi-kogun:224",
+  "bk:macarthur-2b:589",
+  "bk:ness-1:38",
+  "bk:macarthur-2b:622",
+  "bk:macarthur-2b:630",
+  "bk:glantz-august-storm:247",
+  "bk:glantz-august-storm:249",
+  "bk:glantz-august-storm:254",
+  "bk:glantz-august-storm:255",
+  "bk:glantz-august-storm:233",
+  "bk:glantz-august-storm:236",
+  "bk:glantz-august-storm:267",
+  "bk:macarthur-2b:580",
+  "bk:hata-jiten:327",
+  "bk:hata-jiten:501",
+  "bk:macarthur-2b:608",
+  "bk:hata-jiten:504"
  ],
  "uncertain": [
   "The 47th Division page dates the renaming from Northern Army 18 February 1944; the battle order is dated 16 March.",
   "What orders Sapporo sent to the 88th Division between 16 and 22 August is disputed.",
-  "The loss of civilians on refugee ships is stated from general knowledge.",
-  "Formation date: Kogun's text prints 16 March 1945 for the conversion of the Northern Army [[bk:hayashi-kogun:113]], which is clearly a slip for 1944, while its war diary lists the order among the entries for February 1944 [[bk:hayashi-kogun:188]] and Higuchi's digest says March 1944 [[bk:hayashi-kogun:224]]. 16 March 1944 kept.",
-  "Kogun places the 42nd Division on Shinshiru (Shimushu region, Kurils) and lists the 88th, 91st, 89th and 7th Divisions as here, with the 1st Air Division [[bk:hayashi-kogun:163]]; the August snapshot has the 42nd at Wakkanai. Kogun does not name the 101st and 129th Independent Mixed Brigades. Contradictory evidence on the 42nd."
+  "The English Sakhalin page gives about 1,000 civilian deaths at Maoka and an estimated 1,708 casualties when three evacuation ships were sunk on 22 August by an unidentified submarine, first presumed Soviet; it puts civilian deaths at about 2,000 on the island and about 3,700 with the ships [[en:Soviet invasion of South Sakhalin]].",
+  "Formation dates are three different events: IGHQ ordered the activation of the 5th Area Army and the 27th Army on 18 February 1944 [[bk:hayashi-kogun:188; bk:hata-jiten:501]], gave them their orders of battle on 16 March [[bk:hayashi-kogun:188]], and the MacArthur Reports and Ness say the headquarters were established on 27 March 1944 [[bk:macarthur-2b:580; bk:ness-1:38]]. Hayashi's text prints 16 March 1945, a slip for 1944 [[bk:hayashi-kogun:113]]. The site keeps 16 March, the order of battle; Higuchi is dated from his appointment on 10 March [[bk:hata-jiten:327]].",
+  "Kogun and Ness have the 42nd Division in the Kurils in 1944 [[bk:hayashi-kogun:163; bk:ness-1:38]], and MacArthur's footnote lists it with the 7th Division and the 101st Independent Mixed Brigade on Hokkaido by the summer of 1945 after a transfer from the Kurils [[bk:macarthur-2b:630]]; the August snapshot therefore has it at Wakkanai. The 129th Independent Mixed Brigade was organised on 16 July 1945 in the Kurils (at Urup) and the 101st on Hokkaido [[bk:macarthur-2b:608; bk:macarthur-2b:630; bk:glantz-august-storm:267]].",
+  "Hata places the 7th Division at Obihiro in August 1945 [[bk:hata-jiten:504]], while Glantz's Table 22 puts it at Kushiro and the 101st Independent Mixed Regiment at Tomakomai [[bk:glantz-august-storm:267]]. The site keeps Obihiro."
+ ],
+ "hqs": [
+  {
+   "from": "1944-03-16",
+   "place": "Sapporo",
+   "note": "IGHQ ordered the Fifth Area Army headquarters activated at Sapporo on 18 February 1944, and the army was issued its order of battle on 16 March [[bk:hayashi-kogun:188]]. Hata gives Sapporo as its location at the end of the war [[bk:hata-jiten:501]], and Kogun's August 1945 list has Higuchi's headquarters at Sapporo [[bk:hayashi-kogun:163]]."
+  }
  ]
 }

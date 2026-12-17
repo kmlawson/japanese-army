@@ -30,8 +30,15 @@
    "from": "1945-04-10",
    "th": "NCH",
    "army": "a12",
+   "place": "Xichuan",
+   "note": "Stayed in the Xichuan area on the Henan-Hubei border after the Laohekou operation; the Senshi map of the army's security dispositions for the first ten days of June 1945 shows it at Xichuan [[bk:senshi-050:644-645]]. The start date is inferred from the fall of Laohekou on 8 April."
+  },
+  {
+   "from": "1945-08",
+   "th": "NCH",
+   "army": "a12",
    "place": "Yancheng",
-   "note": "Back in Henan; it was at Yancheng at the surrender. The return date is inferred."
+   "note": "Hata gives its last location in August 1945 as Henan [[bk:hata-jiten:506]], and the Chinese atlas map of the surrender assembly on 13 September shows it at Yancheng with the 12th Army [[bk:zh-atlas:254]]. The month is that of the surrender; the date of the move from Xichuan is not recorded."
   }
  ],
  "regiments": [
@@ -41,12 +48,12 @@
  "regimentNote": "JA says a mortar unit was added in March 1945 [[ja:第115師団 (日本軍)]]. Ness instead says the 115th was reinforced with a mountain artillery battalion in early 1945 and lists an artillery unit added on 1 February 1945 [[bk:ness-1:166-167]]. Ness gives the 85th Brigade (26th-29th Independent Infantry Battalions) and the 86th (30th, 385th-387th), from the 7th Independent Mixed Brigade [[bk:ness-1:167]].",
  "commanders": [
   {
-   "name": "Sugiura Eikichi",
+   "name": "杉浦英吉",
    "ja": "杉浦英吉",
    "from": "1944-07-14"
   }
  ],
- "strengthNote": null,
+ "strengthNote": "Senshi gives the establishment as 13,045 men, with independent infantry battalions of 1,233; artillery was added only in 1945 [[bk:senshi-050:503]].",
  "summary": "One of four divisions raised in China on the same day to replace the 26th and 62nd, which had gone to the Philippines and Okinawa, the 115th was converted from the 7th Independent Mixed Brigade. It held the railway newly captured in Operation Ichi-Go and joined the capture of Laohekou in the spring of 1945.",
  "story": [
   {
@@ -81,17 +88,27 @@
   "bk:guo-zhengmian:p1313",
   "bk:guo-zhengmian:p1314",
   "bk:guo-zhengmian:p1326",
-  "bk:he-8years:178"
+  "bk:he-8years:178",
+  "bk:senshi-050:503",
+  "bk:senshi-050:644-645",
+  "bk:hata-jiten:506",
+  "bk:hata-jiten:352",
+  "bk:zh-atlas:254",
+  "bk:zh-atlas:252",
+  "bk:ness-1:54",
+  "bk:ness-1:167"
  ],
  "uncertain": [
   "The Laohekou operation crossed into northern Hubei (CCH); it is kept in a note because it lasted only weeks and the division returned to Henan.",
-  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Sugiura Eikichi.",
+  "No printed reading of the commander's name (杉浦英吉) was found in Hata or in the English books used here, so it is shown in kanji.",
   "The artillery addition is told differently: JA has a mortar unit in March 1945, Ness a mountain artillery unit from February 1945 [[bk:ness-1:166-167]]. Neither is dated precisely.",
   "Peattie says the 12th Army's Laohekou operation ran 'from early March to early April' with three divisions and a cavalry brigade [[bk:peattie-battle:438]]; EN's 22 March start is kept [[en:Battle of West Henan–North Hubei]].",
   "The Laohekou stay now starts on 11 March 1945: Hayashi names the 110th and 115th Divisions as the core of 12th Army's force in the operation that began that day and ended with Laohekou fully occupied on 8 April [[bk:hayashi-kogun:147]], and Peattie says 'early March' [[bk:peattie-battle:438]]. The earlier start of 22 March from EN is kept as the other reading [[en:Battle of West Henan–North Hubei]].",
   "Dunnigan's '115th Division' that ambushed the Japanese 5th Division at Pingxingguan in September 1937 is the Chinese Eighth Route Army division [[bk:dunnigan-encyc:161]], not this Japanese unit.",
   "Formation dates: the stay keeps 10 July 1944, the date of the army order. Senshi has the formations completing between 10 and 15 August [[bk:senshi-050:502-503]].",
   "Laohekou: He Yingqin gives 1 April for Nanyang and 12 April for Laohekou and 21 March for the start [[bk:he-8years:178]]; Hayashi's 8 April for Laohekou is kept [[bk:hayashi-kogun:147]].",
-  "Parent: Senshi and Guo agree that the 115th was formed on the 7th Independent Mixed Brigade [[bk:senshi-050:502-503; bk:guo-zhengmian:p1297]]."
+  "Parent: Senshi and Guo agree that the 115th was formed on the 7th Independent Mixed Brigade [[bk:senshi-050:502-503; bk:guo-zhengmian:p1297]].",
+  "Raising date: Ness gives 15 July 1944 [[bk:ness-1:54]] and Hata starts the commander on 14 July [[bk:hata-jiten:352]]; the page keeps the army order of 10 July, with completion between 10 and 15 August [[bk:senshi-050:503]].",
+  "Position at the end of the war: Senshi has the division at Xichuan in early June 1945 [[bk:senshi-050:644-645]], while the Chinese atlas map of the spring operation draws it near Suiping and Xiangshan [[bk:zh-atlas:252]] and the surrender map puts it at Yancheng [[bk:zh-atlas:254]]. The page follows Senshi for June and the surrender map for the end."
  ]
 }

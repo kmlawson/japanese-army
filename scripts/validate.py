@@ -35,7 +35,7 @@ for i in ids:
         if not re.match(r"^1[89]\d\d(-\d\d(-\d\d)?)?$", s.get("date", "")): e.append("bad story date " + str(s.get("date")))
         if not s.get("title") or not s.get("text"): e.append("story entry needs title+text")
     for c in u.get("commanders", []):
-        if not re.match(r"^19\d\d(-\d\d(-\d\d)?)?$", c.get("from", "")): e.append("bad commander date")
+        if not re.match(r"^1[89]\d\d(-\d\d(-\d\d)?)?$", c.get("from", "")): e.append("bad commander date")
     for s in u.get("sources", []):
         if s.startswith("bk:"):
             if not (R / "research/booktext" / s.split(":")[1]).is_dir(): e.append("unknown book: " + s)

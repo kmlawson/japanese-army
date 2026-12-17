@@ -10,7 +10,7 @@
   "hukawng",
   "salween"
  ],
- "lead": "In October 1943 Stilwell's American-trained Chinese divisions came down the Hukawng valley from India. The Japanese 18th Division held them back for months, then lost Mogaung and the Myitkyina airfield in May 1944. A mixed garrison held Myitkyina for about 80 days, and its commander, Mizukami, killed himself on 2 or 3 August. In the east, Chinese armies from Yunnan crossed the Salween on 11 May against the 56th Division. The Lameng garrison (Songshan to the Chinese) died on 7 September and the Tengchong garrison on 13 September. The Burma Road and the Ledo Road met on 27 January 1945.",
+ "lead": "In October 1943 Stilwell's American-trained Chinese divisions came down the Hukawng valley from India. The Japanese 18th Division held them back for months, then lost Mogaung and the Myitkyina airfield in May 1944. A mixed garrison held Myitkyina for about 80 days, and its commander, Minakami, killed himself on 2 or 3 August. In the east, Chinese armies from Yunnan crossed the Salween on 11 May against the 56th Division. The Lameng garrison (Songshan to the Chinese) died on 7 September and the Tengchong garrison on 13 September. The Burma Road and the Ledo Road met on 27 January 1945.",
  "why": [
   "Burma Road traffic had stopped in 1942, and supplies reached Chongqing only over the Himalaya by air. The Americans wanted a land road from Ledo in Assam, through the Hukawng valley and Myitkyina, to join the old road at the Chinese border. Stilwell trained and equipped Chinese troops at Ramgarh in India, formed the New 1st Army, and pressed the plan on Chiang Kai-shek. Chiang agreed to send the Yunnan armies only after Roosevelt threatened to cut aid.",
   "The Japanese held the corner of the road with two divisions. The 18th had been posted to the north since 1942 and fought in the Hukawng valley. The 56th held the east bank of the Salween from May 1942, with garrisons on the hilltops at Lameng and Tengchong. The 33rd Army was created in April 1944 to command both. Headquarters in Rangoon was busy with the Imphal offensive and told the 18th Division to hold on until Imphal was won.",
@@ -378,7 +378,7 @@
        25.3
       ]
      ],
-     "label": "Mizukami detachment from Yunnan"
+     "label": "Minakami detachment from Yunnan"
     },
     {
      "p": [
@@ -593,8 +593,8 @@
   {
    "from": "1944-05-18",
    "to": "1944-07-11",
-   "title": "Mizukami takes command, and does not leave",
-   "text": "On 18 May the 33rd Army told the 56th Division to send its main force to Myitkyina. Mizukami Genzo, who commanded the 56th Infantry Group, left Yunnan with a few troops. The division's chief of staff had sent one platoon and an artillery company, instead of two battalions, and Honda let it pass. Mizukami said he did not expect to be seen again. The 53rd Division moved by way of Mogaung to relieve the town in June and was turned back by the army 20 km short. The Allied attack of 13 June was beaten, and Boatner was replaced by Wessels. The Chindits took Mogaung in late June, and the 18th Division broke out of Kamaing. The Companion says Chindit brigades attacked toward Mogaung on 4 June, while the remnants of the other brigades moved toward Myitkyina; Calvert wrote of Mogaung that his men had been \"flogged until they could hardly stand.\"",
+   "title": "Minakami takes command, and does not leave",
+   "text": "On 18 May the 33rd Army told the 56th Division to send its main force to Myitkyina. Minakami Genzo, who commanded the 56th Infantry Group, left Yunnan with a few troops. The division's chief of staff had sent one platoon and an artillery company, instead of two battalions, and Honda let it pass. Minakami said he did not expect to be seen again. The 53rd Division moved by way of Mogaung to relieve the town in June and was turned back by the army 20 km short. The Allied attack of 13 June was beaten, and Boatner was replaced by Wessels. The Chindits took Mogaung in late June, and the 18th Division broke out of Kamaing. The Companion says Chindit brigades attacked toward Mogaung on 4 June, while the remnants of the other brigades moved toward Myitkyina; Calvert wrote of Mogaung that his men had been \"flogged until they could hardly stand.\"",
    "units": [
     "x-114inf",
     "d56",
@@ -616,7 +616,7 @@
    "from": "1944-07-12",
    "to": "1944-08-07",
    "title": "The order to hold to the death and the breakout",
-   "text": "The 33rd Army asked how long the garrison could last. It got two answers: two months, and not long. The army then wired that Major General Mizukami was to defend Myitkyina to the death. By one staff officer's account, Tsuji drafted it and stopped a colleague from changing 'Mizukami' to 'the Mizukami force'. The 56th Division's commander was furious. By late July only 1,200 men were left. Maruyama, who had not seen the order, persuaded Mizukami to cross the Irrawaddy and go to the Mayan hills. They began on the night of 2 and 3 August. Mizukami, after ordering a breakout, killed himself. Raft and boat crossings failed in many cases. The town was taken by 7 August.",
+   "text": "The 33rd Army asked how long the garrison could last. It got two answers: two months, and not long. The army then wired that Major General Minakami was to defend Myitkyina to the death. By one staff officer's account, Tsuji drafted it and stopped a colleague from changing 'Minakami' to 'the Minakami force'. The 56th Division's commander was furious. By late July only 1,200 men were left. Maruyama, who had not seen the order, persuaded Minakami to cross the Irrawaddy and go to the Mayan hills. They began on the night of 2 and 3 August. Minakami, after ordering a breakout, killed himself. Raft and boat crossings failed in many cases. The town was taken by 7 August.",
    "units": [
     "x-114inf",
     "d56"
@@ -713,11 +713,12 @@
    "name": "18th Division (Chrysanthemum)",
    "role": "Delayed Stilwell down the Hukawng valley, then broke out of Kamaing and Mogaung",
    "strength": "31,444 sent to Burma in all",
-   "commander": "Lt. Gen. Tanaka Shinichi to September 1944",
+   "commander": "Lt. Gen. Tanaka Shinichi to 22 September 1944, then Lt. Gen. Naka Eitaro",
    "fate": "Reformed on the Bhamo front; later at Meiktila",
    "src": [
     "ja:第18師団 (日本軍)",
-    "ja:ビルマの戦い"
+    "ja:ビルマの戦い",
+    "bk:hata-jiten:347"
    ]
   },
   {
@@ -725,7 +726,7 @@
    "name": "114th Infantry (Myitkyina garrison)",
    "role": "Held Myitkyina with airfield troops and 56th Division detachments",
    "strength": "About 700 combat men at first; about 2,000 with reinforcements",
-   "commander": "Col. Maruyama Fusayasu; Maj. Gen. Mizukami Genzo in nominal command",
+   "commander": "Col. Maruyama Fusayasu; Maj. Gen. Minakami Genzo in nominal command",
    "fate": "Broke out on 2 and 3 August; the town fell by 7 August",
    "src": [
     "ja:ミイトキーナの戦い",
@@ -774,11 +775,13 @@
    "unit": "d53",
    "name": "53rd Division",
    "role": "Sent to relieve Myitkyina in June; turned back to the Hukawng front by army order",
-   "strength": "Main body",
-   "commander": "Not given",
+   "strength": "Main body; its table gave 14,735 men and 2,590 horses",
+   "commander": "Lt. Gen. Kono Etsujiro to 27 April 1944, then Lt. Gen. 武田馨 to 20 February 1945",
    "fate": "Went on to the Mogaung and Meiktila fights",
    "src": [
-    "ja:ミイトキーナの戦い"
+    "ja:ミイトキーナの戦い",
+    "bk:hata-jiten:349",
+    "bk:ness-1:131"
    ]
   },
   {
@@ -849,7 +852,7 @@
    "title": "Hunger and the death order",
    "text": [
     "The 18th Division's loss in the Hukawng valley came from hunger and malaria as much as from fire. The Japanese division article counts over 3,000 deaths from disease and malnutrition after the division was surrounded and cut off from supply. The English article quotes Ushiyama for about 20,000 combat deaths in the whole north Burma front through the opening of the road.",
-    "At Myitkyina the army message said Mizukami was to hold the town to the death, naming him alone. The Japanese article says the message was written so that men who escaped could not be charged with disobedience. Mizukami obeyed the army's real purpose by ordering the breakout and then killed himself. Maruyama had been told only to hold the area, and he took the survivors east and south. Many drowned crossing the river on rafts made from oil drums."
+    "At Myitkyina the army message said Minakami was to hold the town to the death, naming him alone. The Japanese article says the message was written so that men who escaped could not be charged with disobedience. Minakami obeyed the army's real purpose by ordering the breakout and then killed himself. Maruyama had been told only to hold the area, and he took the survivors east and south. Many drowned crossing the river on rafts made from oil drums."
    ],
    "src": [
     "ja:第18師団 (日本軍)",
@@ -880,11 +883,37 @@
     "en:Siege of Myitkyina",
     "en:Battle of Northern Burma and Western Yunnan"
    ]
+  },
+  {
+   "title": "Odds and losses on the Yunnan front",
+   "text": [
+    "Peattie counts the odds against the 33rd Army at fifteen to one when the offensive began. In the north the Chinese X-Force, the First and Sixth Armies of three divisions each, outnumbered the 18th Division six to one, and thirteen to one once the British airborne force and Merrill's Marauders are counted. In the east the Chinese 11th and 20th Army Groups, fourteen divisions, and the mechanized 200th Division faced the 56th Division.",
+    "On 10 May 1944 the 56th Division had about 11,000 men, six and a half infantry battalions and two of artillery. A battalion and the reconnaissance regiment of the 53rd Division raised it to 16,000. By early July it had lost about 40 percent, some 2,000 killed and 6,000 wounded or sick. For the Dan operation as a whole Peattie gives 18,000 Japanese casualties in the 33rd Army, 9,000 of them in the 56th Division, 6,000 in the 2nd and 3,000 at headquarters, with 7,300 killed. He sets Chinese losses at about 63,000 killed, wounded or missing, read from decoded Chinese messages."
+   ],
+   "src": [
+    "bk:peattie-battle:366-367",
+    "bk:peattie-battle:369",
+    "bk:peattie-battle:372",
+    "bk:peattie-battle:380"
+   ]
+  },
+  {
+   "title": "The last line, 1944 and 1945",
+   "text": [
+    "Before the Chinese attack the Bhamo garrison was 1,180 men: the 2nd Division's reconnaissance regiment less one light armored company, two battalions of the 16th Infantry, a field artillery company and small engineer, mountain gun and signal units. The Chinese took the town on 15 December. A relief force, the Yamazaki Detachment, met the Chinese vanguard at Nanyu on 3 December. Guo puts it at about 3,250 men, made up of two and a half battalions of the 18th Division's 55th Infantry with its gun company, a battalion of infantry and one of artillery from the 56th Division, and a platoon of the 49th. It fell back to Namhkam.",
+    "After replenishment the Namhkam to Wanting area was held by about 9,000 men of the 56th Division, about 1,200 of the 49th Division's 168th Infantry near Hsenwi, about 1,200 of the 18th Division's 55th Infantry near Nampaka, about 1,000 of the 2nd Division's 4th Infantry and about 3,000 army troops near Lashio. In February 1945 about 6,000 men, remnants of these units, held Hsenwi and the hills on the north bank of the Namtu valley under the army's chief of staff."
+   ],
+   "src": [
+    "bk:guo-zhengmian:1217",
+    "bk:guo-zhengmian:1219",
+    "bk:guo-zhengmian:1221",
+    "bk:guo-zhengmian:1234"
+   ]
   }
  ],
  "people": [
   {
-   "name": "Mizukami Genzo",
+   "name": "Minakami Genzo",
    "ja": "水上源蔵",
    "who": "Major general, commander of the 56th Infantry Group. Went to Myitkyina in May 1944 and killed himself on 2 or 3 August after ordering a breakout",
    "src": [
@@ -938,7 +967,7 @@
   {
    "name": "Tsuji Masanobu",
    "ja": "辻政信",
-   "who": "Staff officer of the 33rd Army, named in a later account as the author of the death order for Mizukami",
+   "who": "Staff officer of the 33rd Army, named in a later account as the author of the death order for Minakami",
    "src": [
     "ja:ミイトキーナの戦い",
     "ja:第33軍 (日本軍)"
@@ -946,20 +975,27 @@
   }
  ],
  "differ": [
-  "Date Mizukami died: the English article says 3 August; the Japanese Burma article says 2 August; the Myitkyina article puts the crossing on the night of 2 and 3 August and his death at its start.",
-  "Length of the Myitkyina siege: this project and the English article count 79 days (17 May to 3 August); the Japanese article says 80 days.",
-  "Myitkyina deaths: the Japanese article says 2,100 died; the English article gives 2,979 killed or dead of illness for the 114th Infantry alone, from a Japanese record.",
-  "Prisoners at Myitkyina: 187 in the Japanese article, 182 in the English article.",
-  "Lameng garrison: 1,270 (Japanese Burma article), 1,280 (Lameng article) or about 1,300; Chinese besiegers 41,000 or 48,000 in the same Japanese articles.",
-  "Tengchong garrison: 2,025 in the article text; the article's infobox gives 2,800 for the garrison and 9,168 Chinese dead and 10,200 wounded.",
-  "End of Lameng and Tengchong: the Japanese Burma article says 7 September and 13 September; the Lameng article's lead gives the whole battle as ending on 14 September.",
-  "Chinese losses in Yunnan: 63,000 killed and wounded of 212,500 in the Japanese article; 31,443 killed and 35,948 wounded in the English article's infobox.",
-  "Japanese deaths in north Burma: the English article quotes Ushiyama for about 20,000 combat deaths; the 18th Division article says over 20,000 of its 31,444 died.",
+  "Date Minakami died: the English article says 3 August; the Japanese Burma article says 2 August; the Myitkyina article puts the crossing on the night of 2 and 3 August and his death at its start.",
+  "Length of the Myitkyina siege: this project and the English article count 79 days (17 May to 3 August); the Japanese article says 80. Hayashi and He Yingqin also end it on 3 August [[bk:hayashi-kogun:98]] [[bk:he-8years:183]]. Guo says the town was fully taken on 4 August [[bk:guo-zhengmian:1216]], and Peattie says the defense crumbled by 31 July [[bk:peattie-battle:377-378]], with Maruyama taking the 800-man garrison across the Irrawaddy while Minakami stayed behind [[bk:peattie-battle:378]].",
+  "Myitkyina deaths: the Japanese article says 2,100 died; the English article gives 2,979 killed or dead of illness for the 114th Infantry alone, from a Japanese record. Guo says more than 4,000 Japanese were wiped out at Myitkyina, over 2,300 of them killed outright [[bk:guo-zhengmian:1216]] [[bk:guo-zhengmian:1217]].",
+  "Prisoners at Myitkyina: 187 in the Japanese article, 182 in the English article, 69 taken alive in Guo [[bk:guo-zhengmian:1217]].",
+  "Lameng garrison: 1,270 (Japanese Burma article), 1,280 (Lameng article) or about 1,300; Chinese besiegers 41,000 or 48,000 in the same Japanese articles. Guo gives 1,260 men and 22 guns, about 2,500 counting those who fell back from outposts [[bk:guo-zhengmian:1228]].",
+  "Tengchong garrison: 2,025 in the article text; the article's infobox gives 2,800 for the garrison and 9,168 Chinese dead and 10,200 wounded. Guo also has 2,025 after the 148th's 3rd Battalion left on 27 June [[bk:guo-zhengmian:1230]]. It says Captain Ota led 1,600 survivors after Kurashige and the regiment's field officers were killed on 13 August, and that only 3 officers and 52 men were taken alive [[bk:guo-zhengmian:1231]]. Peattie says about 300 were left on 8 September [[bk:peattie-battle:380]].",
+  "End of Lameng and Tengchong: the Japanese Burma article says 7 September and 13 September; the Lameng article's lead gives the whole battle as ending on 14 September. He Yingqin dates the fall of Songshan to 7 September and Tengchong to 14 September [[bk:he-8years:184]]. Guo also has Tengchong retaken on 14 September [[bk:guo-zhengmian:1231]]. Peattie has the Tengyue garrison, down to about 300 on 8 September, falling on 13 September [[bk:peattie-battle:380]].",
+  "Chinese losses in Yunnan: 63,000 killed and wounded of 212,500 in the Japanese article; 31,443 killed and 35,948 wounded in the English article's infobox. Guo prints the English article's two figures, 31,443 killed and 35,948 wounded, for the whole counteroffensive from October 1943 to March 1945, taken from a Taiwan war history of 1990 [[bk:guo-zhengmian:1238]]. Peattie puts Chinese losses in the Dan operation at about 63,000 killed, wounded or missing, read from decoded Chinese messages [[bk:peattie-battle:380]].",
+  "Japanese deaths in north Burma: the English article quotes Ushiyama for about 20,000 combat deaths; the 18th Division article says over 20,000 of its 31,444 died. Guo gives 41,142 Japanese killed in the whole counteroffensive against the 18th and 56th Divisions, from a Japanese Welfare Ministry survey, including 2,854 from units directly under army command and excluding air units [[bk:guo-zhengmian:1238]].",
   "Who took over the 18th Division and when: the Japanese division article lists Tanaka Shinichi from 18 March 1943; the English article says Mutaguchi was promoted and replaced by Tanaka late in 1943.",
   "The Chinese army in India: Hayashi says a newly raised Chinese First Army of two or three divisions faced the 18th Division from about mid-January 1944. The Chinese atlas says five Chinese divisions were committed in north Burma after two more were flown from China in April. This page names the New 38th and 22nd Divisions.",
   "Chinese strength in Yunnan: Hayashi says about 16 divisions crossed the Salween, and the atlas names two group armies, the 20th as the assault force and the 11th as the holding force. An earlier passage in Hayashi says Chinese forces of no fewer than ten divisions had crossed the Upper Salween before the Japanese offensive into India began.",
-  "Japanese losses in Yunnan: the atlas says the Chinese killed more than 10,000 Japanese in the Tengchong and Longling fighting. The English article's infobox figures and the Japanese garrison counts above are lower for the garrisons alone.",
-  "Who landed at Myitkyina: Hayashi says British and American troops landed by glider on 17 May and the fight lasted two and a half months to 3 August. This page and the English article describe the airfield rush by Chinese regiments with American troops."
+  "Japanese losses in Yunnan: the atlas says the Chinese killed more than 10,000 Japanese in the Tengchong and Longling fighting. The English article's infobox figures and the Japanese garrison counts above are lower for the garrisons alone. Peattie counts 18,000 casualties in the 33rd Army in the Dan operation, 9,000 of them in the 56th Division, 6,000 in the 2nd and 3,000 at headquarters, with 7,300 killed [[bk:peattie-battle:380]].",
+  "Who landed at Myitkyina: Hayashi says British and American troops landed by glider on 17 May and the fight lasted two and a half months to 3 August. This page and the English article describe the airfield rush by Chinese regiments with American troops.",
+  "Date the Chinese crossed the Salween: the atlas and Peattie say 11 May 1944 [[bk:zh-atlas:233]] [[bk:peattie-battle:370]], and Guo says the Yunnan force crossed on the night of 11 May [[bk:guo-zhengmian:1212]]. He Yingqin says before dawn on 10 May [[bk:he-8years:183]].",
+  "Myitkyina garrison at the start: the Japanese article gives about 700 combat troops and 1,430 rear men; Guo says about 1,200 [[bk:guo-zhengmian:1214]]; Peattie says 300 under Maruyama [[bk:peattie-battle:373]]. Minakami's reinforcement: the Japanese article and Peattie say he arrived with one platoon and an artillery company [[bk:peattie-battle:373]]; Guo says a battalion of the 113th Infantry, a field artillery company and the main body of the engineer regiment crossed the Irrawaddy at Waingmaw on 30 May, tripling the garrison to over 4,000 [[bk:guo-zhengmian:1215]].",
+  "When the 33rd Army was formed: this page says 7 April, with its placing under the Burma Area Army on 11 April; Hayashi says IGHQ established it on 11 April [[bk:hayashi-kogun:96]]; Peattie says IGHQ activated it in late April with its headquarters at Maymyo on 30 April [[bk:peattie-battle:365]].",
+  "Kamaing, Mogaung and the 18th Division's breakout: this page has the Chindits taking Mogaung in late June and the 18th breaking out of Kamaing at the same time. Peattie has the Allies occupying Mogaung in late May and the 18th breaking through the Allied ring on 2 July [[bk:peattie-battle:368]]. Peattie also calls Maruyama's regiment the 144th Infantry, where this page and the other sources have the 114th [[bk:peattie-battle:368]].",
+  "The Chinese win at Yupang Ga: the Japanese article gives 24 December 1943; Guo has the Chinese 114th Regiment begin the attack on Yupang at dawn on 24 December and take it on the 28th [[bk:guo-zhengmian:1207]].",
+  "Start of the Dan operation: this page says it began in September. Peattie says Matsuyama began relieving Longling on his own initiative after its garrison radioed on 23 August that it could hold only two more days [[bk:peattie-battle:378]], and that the 33rd Army gave the order for the Dan operation on 30 August [[bk:peattie-battle:379]]; Guo has the 2nd Division ordered up from 30 August [[bk:guo-zhengmian:1233]].",
+  "Losses of the Yamazaki Detachment at Nanyu in December 1944: Guo says the Chinese counted 1,263 bodies, against Japanese statistics of 150 killed and 300 wounded [[bk:guo-zhengmian:1219]]."
  ],
  "sources": [
   "ja:ビルマの戦い",
@@ -975,6 +1011,36 @@
   "bk:drea-imperial:245",
   "bk:hayashi-kogun",
   "bk:zh-atlas",
-  "bk:pacific-companion"
+  "bk:pacific-companion",
+  "bk:peattie-battle",
+  "bk:guo-zhengmian",
+  "bk:he-8years",
+  "bk:hata-jiten",
+  "bk:ness-1",
+  "bk:hayashi-kogun:98",
+  "bk:he-8years:183",
+  "bk:guo-zhengmian:1216",
+  "bk:peattie-battle:377-378",
+  "bk:peattie-battle:378",
+  "bk:guo-zhengmian:1217",
+  "bk:guo-zhengmian:1228",
+  "bk:guo-zhengmian:1230",
+  "bk:guo-zhengmian:1231",
+  "bk:peattie-battle:380",
+  "bk:he-8years:184",
+  "bk:guo-zhengmian:1238",
+  "bk:zh-atlas:233",
+  "bk:peattie-battle:370",
+  "bk:guo-zhengmian:1212",
+  "bk:guo-zhengmian:1214",
+  "bk:peattie-battle:373",
+  "bk:guo-zhengmian:1215",
+  "bk:hayashi-kogun:96",
+  "bk:peattie-battle:365",
+  "bk:peattie-battle:368",
+  "bk:guo-zhengmian:1207",
+  "bk:peattie-battle:379",
+  "bk:guo-zhengmian:1233",
+  "bk:guo-zhengmian:1219"
  ]
 }

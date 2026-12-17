@@ -28,6 +28,14 @@
     "bk:morton-strategy:164",
     "bk:morton-strategy:177",
     "bk:morton-strategy:168"
+   ],
+   "under": [
+    {
+     "from": "1942-01-15",
+     "id": null,
+     "name": "Combined Chiefs of Staff",
+     "note": "Wavell formally took command of the ABDA area on 15 January 1942 [[bk:morton-strategy:168]]. The instructions that set out his task and limits were laid on him by the chiefs in Washington [[bk:morton-strategy:163]], and Combined Chiefs of Staff radios were still going to ABDACOM when it was dissolved on 25 February [[bk:morton-strategy:177]]."
+    }
    ]
   },
   {
@@ -102,7 +110,23 @@
     "bk:pacific-companion:149",
     "bk:pacific-companion:150",
     "bk:pacific-companion:154",
-    "bk:pacific-companion:155"
+    "bk:pacific-companion:155",
+    "bk:pacific-companion:148-149",
+    "bk:pacific-companion:153-154"
+   ],
+   "under": [
+    {
+     "from": "1942-11-01",
+     "id": null,
+     "name": null,
+     "note": "The Companion names Blamey as Commander New Guinea Force and Herring as commander of the 1st Australian Corps [[bk:pacific-companion:148-149]], but does not say which formation commanded the corps. Not known from the sources used."
+    },
+    {
+     "from": "~1945-05-01",
+     "id": null,
+     "name": "Blamey's forward headquarters at Morotai (Allied Land Forces)",
+     "note": "In March 1945 Blamey set up a forward headquarters at Morotai from which he could command the First Army in New Guinea and the 1st Australian Corps under Morshead in Borneo [[bk:pacific-companion:153-154]]."
+    }
    ]
   },
   {
@@ -129,6 +153,13 @@
    "note": "",
    "src": [
     "bk:pacific-companion:154"
+   ],
+   "under": [
+    {
+     "from": "~1945-05-01",
+     "id": "al-au-1corps",
+     "note": "The 1st Corps' operations in Borneo began on 1 May 1945 when the 26th Brigade landed on Tarakan [[bk:pacific-companion:154]]. The page does not name the division the brigade belonged to."
+    }
    ]
   },
   {
@@ -155,7 +186,16 @@
    "note": "",
    "src": [
     "bk:rottman-south:72",
-    "bk:rottman-usmc:294"
+    "bk:rottman-usmc:294",
+    "bk:pacific-companion:153"
+   ],
+   "under": [
+    {
+     "from": "~1944-10-01",
+     "id": null,
+     "name": "First Australian Army (Sturdee)",
+     "note": "From October 1944 troops of the First Australian Army under Sturdee began relieving American divisions, and in Bougainville the 2nd Australian Corps began a slow offensive [[bk:pacific-companion:153]]. Rottman has the 2nd Australian Corps relieving XIV Corps there on 10 December 1944 [[bk:rottman-usmc:294]]."
+    }
    ]
   },
   {
@@ -244,7 +284,22 @@
    "note": "",
    "src": [
     "bk:pacific-companion:150",
-    "bk:rottman-usmc:283"
+    "bk:rottman-usmc:283",
+    "bk:pacific-companion:153"
+   ],
+   "under": [
+    {
+     "from": "1943-12-01",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1944-10-01",
+     "id": null,
+     "name": "First Australian Army (Sturdee)",
+     "note": "From October 1944 troops of the First Australian Army began relieving American divisions, and in New Britain the 5th Division conducted a containment operation [[bk:pacific-companion:153]]."
+    }
    ]
   },
   {
@@ -293,7 +348,22 @@
     "bk:pacific-companion:144",
     "bk:pacific-companion:148",
     "bk:rottman-south:86",
-    "bk:rottman-south:87"
+    "bk:rottman-south:87",
+    "bk:pacific-companion:153"
+   ],
+   "under": [
+    {
+     "from": "1942-02-01",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1944-10-01",
+     "id": null,
+     "name": "First Australian Army (Sturdee)",
+     "note": "From October 1944 troops of the First Australian Army began relieving American divisions, and in New Guinea the 6th Division captured Wewak [[bk:pacific-companion:153]]."
+    }
    ]
   },
   {
@@ -460,6 +530,19 @@
     "bk:rottman-south:85",
     "bk:pacific-companion:150",
     "bk:pacific-companion:154"
+   ],
+   "under": [
+    {
+     "from": "1943-09-04",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1945-06-10",
+     "id": "al-au-1corps",
+     "note": "The 1st Corps' operations in Borneo began on 1 May 1945, and the next landing, on 10 June, was by two brigades of the 9th Division on Labuan and at Brunei [[bk:pacific-companion:154]]."
+    }
    ]
   },
   {
@@ -676,6 +759,19 @@
     "bk:holland-burma44:ch12",
     "bk:holland-burma44:ch22",
     "bk:holland-burma44:ch24"
+   ],
+   "under": [
+    {
+     "from": "1943-11-01",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1944-02-04",
+     "id": "al-in-7div",
+     "note": "The order of battle for the Admin Box fighting of February 1944 lists the 114th Indian Brigade in the 7th Indian Division [[bk:holland-burma44:chOOB]]. The book gives this as one snapshot, so the date is that of the battle."
+    }
    ]
   },
   {
@@ -729,6 +825,19 @@
    "src": [
     "bk:holland-burma44:ch1",
     "bk:pacific-companion:104"
+   ],
+   "under": [
+    {
+     "from": "~1942-12-01",
+     "id": null,
+     "name": "Eastern Army",
+     "note": "The December 1942 Arakan offensive was carried out by the 14th Division, commanded by Eastern Army under Irwin [[bk:pacific-companion:104]]. Irwin had taken direct command of the 14th and 26th Divisions in autumn 1942, as Slim was to raise a new XV Corps [[bk:holland-burma44:ch1]]."
+    },
+    {
+     "from": "1943-04-14",
+     "id": "al-uk-xvcorps",
+     "note": "On 14 April 1943 Irwin formally handed operational control of the Arakan offensive to Slim and XV Corps, bringing the 14th and 26th Divisions under XV Corps again [[bk:holland-burma44:ch1]]. Slim had been called on 5 April to form a corps headquarters [[bk:pacific-companion:104]]."
+    }
    ]
   },
   {
@@ -766,7 +875,21 @@
     "bk:holland-burma44:chOOB",
     "bk:pacific-companion:110",
     "bk:pacific-companion:252",
-    "bk:pacific-companion:109"
+    "bk:pacific-companion:109",
+    "bk:pacific-companion:111"
+   ],
+   "under": [
+    {
+     "from": "~1944-02-04",
+     "id": "al-in-5div",
+     "note": "The order of battle for the Admin Box fighting of February 1944 lists the 161st Indian Brigade in the 5th Indian Division [[bk:holland-burma44:chOOB]]. The book gives this as one snapshot, so the date is that of the battle. The Companion again has it flown to Kohima from the 5th Indian Division at the end of March [[bk:pacific-companion:110]]."
+    },
+    {
+     "from": "1944-04-20",
+     "id": null,
+     "name": null,
+     "note": "The Kohima garrison was relieved on 20 April [[bk:pacific-companion:111]]. Not known from the sources used."
+    }
    ]
   },
   {
@@ -840,6 +963,25 @@
     "bk:hayashi-kogun:96",
     "bk:pacific-companion:117",
     "bk:pacific-companion:116"
+   ],
+   "under": [
+    {
+     "from": "1942-01-01",
+     "id": null,
+     "name": null,
+     "note": "BURCORPS was formed on 19 March 1942 [[bk:pacific-companion:101]], but no page assigns the division to it. Not known from the sources used."
+    },
+    {
+     "from": "~1943-11-16",
+     "id": "al-uk-ivcorps",
+     "note": "The Companion's note on SEAC, which took operational command in November 1943, lists the 17th Indian Division in IV Corps [[bk:pacific-companion:252]]. At the start of Operation U-Go in March 1944 IV Corps is again given as the 17th, 20th and 23rd Divisions, the 254th Armoured Brigade and the 50th Parachute Brigade [[bk:pacific-companion:109]]."
+    },
+    {
+     "from": "1945-02-21",
+     "id": null,
+     "name": null,
+     "note": "The page says the 17th Indian Division reinforced the 7th Division's bridgehead at Nyaungu and attacked Meiktila, without naming a corps [[bk:pacific-companion:117]]. Not known from the sources used."
+    }
    ]
   },
   {
@@ -906,7 +1048,21 @@
     "bk:pacific-companion:109",
     "bk:pacific-companion:116",
     "bk:pacific-companion:115",
-    "bk:pacific-companion:117"
+    "bk:pacific-companion:117",
+    "bk:pacific-companion:252"
+   ],
+   "under": [
+    {
+     "from": "~1944-03-01",
+     "id": "al-uk-ivcorps",
+     "note": "IV Corps at the start of Operation U-Go comprised the 17th, 20th and 23rd Divisions [[bk:pacific-companion:109]]. The 20th is listed in IV Corps 'later' than 1943 [[bk:pacific-companion:252]]."
+    },
+    {
+     "from": "1944-12-01",
+     "id": null,
+     "name": null,
+     "note": "The 20th Indian Division crossed the Chindwin in early December 1944 [[bk:pacific-companion:116]]. The page does not say in so many words which corps held the division. Not known from the sources used."
+    }
    ]
   },
   {
@@ -932,7 +1088,15 @@
    "fate": "ally",
    "note": "",
    "src": [
-    "bk:pacific-companion:109"
+    "bk:pacific-companion:109",
+    "bk:pacific-companion:252"
+   ],
+   "under": [
+    {
+     "from": "~1943-11-16",
+     "id": "al-uk-ivcorps",
+     "note": "The Companion's note on SEAC lists the 23rd Indian Division in IV Corps [[bk:pacific-companion:252]]. It is again in IV Corps in March 1944 [[bk:pacific-companion:109]]."
+    }
    ]
   },
   {
@@ -987,6 +1151,13 @@
    "src": [
     "bk:holland-burma44:chOOB",
     "bk:dunnigan-encyc:283"
+   ],
+   "under": [
+    {
+     "from": "~1944-02-04",
+     "id": "al-uk-xvcorps",
+     "note": "The Admin Box order of battle lists the 25th Indian Division under XV Corps as the division brought up to replace the 5th Division later in February 1944 [[bk:holland-burma44:chOOB]]. The date is that of the battle."
+    }
    ]
   },
   {
@@ -1066,7 +1237,44 @@
     "bk:holland-burma44:ch20",
     "bk:pacific-companion:115",
     "bk:pacific-companion:117",
-    "bk:hayashi-kogun:135"
+    "bk:hayashi-kogun:135",
+    "bk:pacific-companion:252",
+    "bk:pacific-companion:114-115"
+   ],
+   "under": [
+    {
+     "from": "~1942-06-01",
+     "id": "al-uk-xvcorps",
+     "note": "In summer 1942 XV Corps was newly formed with two Indian divisions, the 14th and 26th [[bk:holland-burma44:ch1]]. The book gives the season only."
+    },
+    {
+     "from": "~1942-10-01",
+     "id": null,
+     "name": "Eastern Army",
+     "note": "Irwin, who took over Eastern Army in the autumn of 1942, told Slim he was taking direct command of the 14th and 26th Divisions himself [[bk:holland-burma44:ch1]]. The book gives the season only."
+    },
+    {
+     "from": "1943-04-14",
+     "id": "al-uk-xvcorps",
+     "note": "On 14 April 1943 Irwin handed operational control to Slim and brought both divisions under XV Corps once more [[bk:holland-burma44:ch1]]. The Companion also lists the 26th as the first division of XV Corps [[bk:pacific-companion:252]]."
+    },
+    {
+     "from": "1943-09-01",
+     "id": null,
+     "name": null,
+     "note": "The Companion says the 7th Indian Division had replaced it in XV Corps by early autumn 1943 [[bk:pacific-companion:252]]. Not known from the sources used."
+    },
+    {
+     "from": "1944-02-05",
+     "id": "al-uk-xvcorps",
+     "note": "On the evening of 5 February 1944 Slim placed the whole of the 26th Division under XV Corps [[bk:holland-burma44:chTimeline]]. It is listed under XV Corps in the Admin Box order of battle [[bk:holland-burma44:chOOB]]."
+    },
+    {
+     "from": "1945-01-01",
+     "id": null,
+     "name": null,
+     "note": "The page on the Ramree landing and the Rangoon landing names the division but no corps [[bk:pacific-companion:114-115]]. Not known from the sources used."
+    }
    ]
   },
   {
@@ -1096,6 +1304,19 @@
     "bk:holland-burma44:ch5",
     "bk:holland-burma44:ch22",
     "bk:holland-burma44:chPostscript"
+   ],
+   "under": [
+    {
+     "from": "1943-11-01",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1943-12-01",
+     "id": "al-in-7div",
+     "note": "Men of the 33rd Brigade were patrolling the front east of the Mayu Range at the start of December 1943, which was effectively D-Day for the 7th Indian Division [[bk:holland-burma44:ch5]]. The order of battle of February 1944 lists the brigade in the 7th Division [[bk:holland-burma44:chOOB]]."
+    }
    ]
   },
   {
@@ -1123,6 +1344,13 @@
    "src": [
     "bk:pacific-companion:109",
     "bk:pacific-companion:108"
+   ],
+   "under": [
+    {
+     "from": "~1944-03-01",
+     "id": "al-uk-ivcorps",
+     "note": "IV Corps at the start of Operation U-Go included the 254th Armoured Brigade and the 50th Indian Parachute Brigade [[bk:pacific-companion:109]]."
+    }
    ]
   },
   {
@@ -1193,6 +1421,25 @@
     "bk:pacific-companion:109",
     "bk:pacific-companion:117",
     "bk:pacific-companion:116"
+   ],
+   "under": [
+    {
+     "from": "1943-11-01",
+     "id": null,
+     "name": null,
+     "note": "The Companion lists it in XV Corps 'later in 1943' [[bk:pacific-companion:252]] but gives no date. Not known from the sources used."
+    },
+    {
+     "from": "~1944-01-09",
+     "id": "al-uk-xvcorps",
+     "note": "Christison, commanding XV Corps, ordered the 5th Division to take Razabil on 9 January 1944 [[bk:holland-burma44:chTimeline]]. It is listed under XV Corps in the Admin Box order of battle [[bk:holland-burma44:chOOB]]."
+    },
+    {
+     "from": "1944-03-01",
+     "id": null,
+     "name": null,
+     "note": "The division was flown to Kohima and Imphal at the end of March, but no page names the command it joined [[bk:pacific-companion:110]]. Not known from the sources used."
+    }
    ]
   },
   {
@@ -1248,7 +1495,26 @@
     "bk:pacific-companion:109",
     "bk:pacific-companion:110",
     "bk:pacific-companion:117",
-    "bk:pacific-companion:116"
+    "bk:pacific-companion:116",
+    "bk:pacific-companion:111"
+   ],
+   "under": [
+    {
+     "from": "~1943-09-01",
+     "id": "al-uk-xvcorps",
+     "note": "The Companion says that by early autumn 1943 the 7th Indian Division had replaced the 26th in XV Corps [[bk:pacific-companion:252]]. Christison, commanding XV Corps, ordered the 7th Division to take Buthidaung on 9 January 1944 [[bk:holland-burma44:chTimeline]], and it is listed under XV Corps in February [[bk:holland-burma44:chOOB]]."
+    },
+    {
+     "from": "1944-04-20",
+     "id": null,
+     "name": null,
+     "note": "The division was sent to Kohima after the garrison was relieved on 20 April [[bk:pacific-companion:111]], but the page names no corps. Not known from the sources used."
+    },
+    {
+     "from": "~1945-02-14",
+     "id": "al-uk-ivcorps",
+     "note": "The page names the 7th Indian Division (IV Corps) as the force that crossed at Nyaungu on 14 February 1945 [[bk:pacific-companion:117]]."
+    }
    ]
   },
   {
@@ -1276,7 +1542,21 @@
    "src": [
     "bk:holland-burma44:chOOB",
     "bk:holland-burma44:chTimeline",
-    "bk:holland-burma44:ch24"
+    "bk:holland-burma44:ch24",
+    "bk:holland-burma44:ch12"
+   ],
+   "under": [
+    {
+     "from": "1944-01-01",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1944-02-04",
+     "id": "al-in-7div",
+     "note": "The order of battle for the Admin Box fighting of February 1944 lists the 89th Indian Brigade in the 7th Indian Division [[bk:holland-burma44:chOOB]]. The book gives this as one snapshot, so the date is that of the battle. The book also calls it the 7th Division reserve [[bk:holland-burma44:ch12]]."
+    }
    ]
   },
   {
@@ -1305,6 +1585,13 @@
     "bk:holland-burma44:chOOB",
     "bk:holland-burma44:ch13",
     "bk:holland-burma44:chTimeline"
+   ],
+   "under": [
+    {
+     "from": "~1944-02-04",
+     "id": "al-in-5div",
+     "note": "The order of battle for the Admin Box fighting of February 1944 lists the 9th Indian Brigade in the 5th Indian Division [[bk:holland-burma44:chOOB]]. The book gives this as one snapshot, so the date is that of the battle."
+    }
    ]
   },
   {
@@ -1418,7 +1705,21 @@
     "bk:coox-nomonhan:296",
     "bk:coox-nomonhan:301",
     "bk:coox-nomonhan:589",
-    "bk:coox-nomonhan:588"
+    "bk:coox-nomonhan:588",
+    "bk:coox-nomonhan:587"
+   ],
+   "under": [
+    {
+     "from": "1939-05-11",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1939-08-20",
+     "id": "al-su-1ag",
+     "note": "By daybreak on 20 August 1939 Zhukov had deployed his main forces in three groupings. This unit was in the Northern Force, covering the outermost northern sector; Coox lists it with the force and does not describe the Mongolian chain of command of the First Army Group [[bk:coox-nomonhan:587; bk:coox-nomonhan:589]]."
+    }
    ]
   },
   {
@@ -1479,7 +1780,21 @@
     "bk:coox-nomonhan:505",
     "bk:coox-nomonhan:576",
     "bk:coox-nomonhan:587",
-    "bk:coox-nomonhan:588"
+    "bk:coox-nomonhan:588",
+    "bk:coox-nomonhan:589"
+   ],
+   "under": [
+    {
+     "from": "1939-05-11",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1939-08-20",
+     "id": "al-su-1ag",
+     "note": "By daybreak on 20 August 1939 Zhukov had deployed his main forces in three groupings. This unit was in the Southern Force, screening the claimed border on the far right; Coox lists it with the force and does not describe the Mongolian chain of command of the First Army Group [[bk:coox-nomonhan:587; bk:coox-nomonhan:589]]."
+    }
    ]
   },
   {
@@ -1535,7 +1850,22 @@
     "bk:rottman-conquest:80",
     "bk:rottman-conquest:82",
     "bk:pacific-companion:72",
-    "bk:rottman-conquest:81"
+    "bk:rottman-conquest:81",
+    "bk:morton-strategy:168",
+    "bk:morton-strategy:177"
+   ],
+   "under": [
+    {
+     "from": "1942-01-15",
+     "id": "al-abda-command",
+     "note": "When Wavell took over ABDA he had two Dutch divisions on Java and small Dutch garrisons elsewhere to oppose the Japanese [[bk:morton-strategy:168]]."
+    },
+    {
+     "from": "1942-02-25",
+     "id": null,
+     "name": null,
+     "note": "ABDACOM was dissolved on 25 February and control of the ABDA area passed to the Dutch, so no higher Allied command is named [[bk:morton-strategy:177]]. Not known from the sources used."
+    }
    ]
   },
   {
@@ -1633,6 +1963,25 @@
     "bk:rottman-usmc:305",
     "bk:hayashi-kogun:205",
     "bk:rottman-usmc:108"
+   ],
+   "under": [
+    {
+     "from": "1942-05-01",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "1943-10-12",
+     "id": "al-us-1amphcorps",
+     "note": "The division served under IMAC from 12 October 1943 to 4 January 1944 [[bk:rottman-usmc:292]]. It is listed among the divisions attached to IMAC in the Northern Solomons [[bk:rottman-usmc:108]]."
+    },
+    {
+     "from": "1944-01-04",
+     "id": null,
+     "name": null,
+     "note": "The IMAC period ended on 4 January 1944 [[bk:rottman-usmc:292]]. Not known from the sources used."
+    }
    ]
   },
   {
@@ -1671,6 +2020,25 @@
     "bk:rottman-usmc:279",
     "bk:rottman-usmc:184",
     "bk:morton-strategy:504"
+   ],
+   "under": [
+    {
+     "from": "1942-12-23",
+     "id": "al-us-14corps",
+     "note": "A platoon of the 1st Commando, Fiji Guerrillas, conducted patrols on Guadalcanal attached to XIV Corps from 23 December 1942 to 8 February 1943 [[bk:rottman-usmc:280]]."
+    },
+    {
+     "from": "1943-02-08",
+     "id": null,
+     "name": null,
+     "note": "The XIV Corps attachment ended on 8 February 1943 [[bk:rottman-usmc:280]]. Not known from the sources used."
+    },
+    {
+     "from": "~1943-06-30",
+     "id": null,
+     "name": "New Georgia Occupation Force (Hester)",
+     "note": "The Fijian commandos were part of the New Georgia Occupation Force under Maj. Gen. John Hester, commander of the 43d Division [[bk:morton-strategy:504]]. The page gives no day for their place in the force, so the date is that of the landings."
+    }
    ]
   },
   {
@@ -1699,6 +2067,18 @@
     "bk:morton-strategy:182",
     "bk:morton-strategy:97",
     "bk:rottman-usmc:269"
+   ],
+   "under": [
+    {
+     "from": "~1942-01-02",
+     "id": "al-us-1phcorps",
+     "note": "On Bataan three of the seven recently inducted Philippine Army divisions were in Wainwright's corps on the left, and four were in Parker's corps on the right [[bk:morton-strategy:182]]. The page describes the line at the start of the Bataan fighting in early January 1942 and gives no day."
+    },
+    {
+     "from": "~1942-01-02",
+     "id": "al-us-2phcorps",
+     "note": "Four of the seven Philippine Army divisions were in Parker's corps on the right, the Manila Bay side of the peninsula, and three in Wainwright's corps on the left [[bk:morton-strategy:182]]. The page describes the line at the start of the Bataan fighting in early January 1942 and gives no day. The record covers all seven divisions, so both corps are linked."
+    }
    ]
   },
   {
@@ -1776,7 +2156,16 @@
    "fate": "ally",
    "note": "",
    "src": [
-    "bk:rottman-conquest:72"
+    "bk:rottman-conquest:72",
+    "bk:morton-strategy:196",
+    "bk:morton-strategy:197"
+   ],
+   "under": [
+    {
+     "from": "1942-03-21",
+     "id": "al-us-usfip",
+     "note": "On 4 March 1942 MacArthur split the Visayan-Mindanao Force into a Visayan Force and a Mindanao Force [[bk:morton-strategy:196]]. Wainwright formally took command of US Forces in the Philippines on 21 March and was confirmed as commander of all forces in the Philippine Islands [[bk:morton-strategy:197]]."
+    }
    ]
   },
   {
@@ -1816,6 +2205,13 @@
     "bk:glantz-august-storm:103",
     "bk:senshi-073:513",
     "bk:glantz-august-storm:122"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-1fef",
+     "note": "Vasil'ev's corps was the 1st Far Eastern Front's designated mobile group, held at front level. Dated to the start of the offensive [[bk:glantz-august-storm:23; bk:glantz-august-storm:103; bk:senshi-073:513]]."
+    }
    ]
   },
   {
@@ -1905,7 +2301,21 @@
     "bk:glantz-august-storm:318",
     "bk:glantz-august-storm:289",
     "bk:glantz-august-storm:321",
-    "bk:glantz-august-storm:246"
+    "bk:glantz-august-storm:246",
+    "bk:glantz-august-storm:238",
+    "bk:glantz-august-storm:317"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-08",
+     "id": "al-su-16a",
+     "note": "The 16th Army's 113th Separate Rifle Brigade held defenses at Sovetskaia Gavan in early August 1945 and was part of the army's amphibious assault group [[bk:glantz-august-storm:236; bk:glantz-august-storm:238]]."
+    },
+    {
+     "from": "1945-08-29",
+     "id": "al-su-87rc",
+     "note": "On 29 August 1945 Meretskov ordered the 87th Rifle Corps commander to load the 113th Rifle Brigade (the page does not call it Separate) at Otomari for Kunashir and Shikotan [[bk:glantz-august-storm:317; bk:glantz-august-storm:318]]."
+    }
    ]
   },
   {
@@ -1966,6 +2376,13 @@
     "bk:glantz-august-storm:175",
     "bk:glantz-august-storm:181",
     "bk:glantz-august-storm:158"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-39a",
+     "note": "The 113th Rifle Corps (192nd, 262nd and 338th Rifle Divisions) is listed in the 39th Army's composition on 9 August 1945 [[bk:glantz-august-storm:158]]."
+    }
    ]
   },
   {
@@ -2069,6 +2486,19 @@
     "bk:coox-nomonhan:587",
     "bk:coox-nomonhan:588",
     "bk:senshi-027:685"
+   ],
+   "under": [
+    {
+     "from": "1939-03-01",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1939-08-20",
+     "id": "al-su-1ag",
+     "note": "By daybreak on 20 August 1939 Zhukov had deployed his main forces in three groupings. This unit was in the Southern Force (less two battalions, which served in the Northern Force) of the First Army Group [[bk:coox-nomonhan:587; bk:coox-nomonhan:589]]."
+    }
    ]
   },
   {
@@ -2128,6 +2558,13 @@
     "bk:glantz-august-storm:180",
     "bk:glantz-august-storm:158",
     "bk:glantz-august-storm:181"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-94rc",
+     "note": "The 124th Rifle Division is listed under the 94th Rifle Corps in the 39th Army's composition on 9 August 1945 [[bk:glantz-august-storm:158]]."
+    }
    ]
   },
   {
@@ -2154,6 +2591,14 @@
    "note": "The 126th Mountain Rifle Corps was a reinforcement arriving in the Far East after the war began. On 23 August Vasilevsky planned to send it to the Chuguevka region in the 1st Far Eastern Front's Coastal Region, and the 3rd Mechanized Corps to Voroshilov. [[bk:glantz-august-storm:316]]",
    "src": [
     "bk:glantz-august-storm:316"
+   ],
+   "under": [
+    {
+     "from": "1945-08-23",
+     "id": null,
+     "name": "Far East Command (Vasilevsky)",
+     "note": "Vasilevsky's report of 23 August 1945 says the corps was arriving in the Far East Command and was being sent to the Coastal Region of the 1st Far Eastern Front, near Chuguevka. The page does not say it passed to the front's command [[bk:glantz-august-storm:316]]."
+    }
    ]
   },
   {
@@ -2213,7 +2658,15 @@
     "bk:coox-nomonhan:451",
     "bk:coox-nomonhan:505",
     "bk:coox-nomonhan:588",
-    "bk:coox-nomonhan:589"
+    "bk:coox-nomonhan:589",
+    "bk:coox-nomonhan:247"
+   ],
+   "under": [
+    {
+     "from": "1939-05-28",
+     "id": "al-su-36md",
+     "note": "Coox calls it the 36th Division's 149th Regiment when Remizov took it forward by truck on the evening of 28 May 1939 [[bk:coox-nomonhan:247]]. It is still shown with the 36th Motorized Rifle Division on 20 August [[bk:coox-nomonhan:589]]."
+    }
    ]
   },
   {
@@ -2295,7 +2748,15 @@
     "bk:glantz-august-storm:224",
     "bk:glantz-august-storm:225",
     "bk:glantz-august-storm:227",
-    "bk:glantz-august-storm:228"
+    "bk:glantz-august-storm:228",
+    "bk:senshi-073:442-443"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-2fef",
+     "note": "Purkaev directed Mamonov's army to open the 2nd Far Eastern Front's offensive across the Amur. The page gives the plan for the offensive of 9 August [[bk:glantz-august-storm:210; bk:senshi-073:442-443]]."
+    }
    ]
   },
   {
@@ -2359,6 +2820,13 @@
     "bk:glantz-august-storm:260",
     "bk:glantz-august-storm:309",
     "bk:glantz-august-storm:319"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-08",
+     "id": "al-su-2fef",
+     "note": "In early August 1945 the 2nd Far Eastern Front's 16th Army held northern Sakhalin, and on 10 August Vasilevsky's order to Cheremisov went through Purkaev, the front commander. The date is the evening of 8 August, when the page places the army in its defensive positions [[bk:glantz-august-storm:236; bk:glantz-august-storm:237]]."
+    }
    ]
   },
   {
@@ -2413,7 +2881,15 @@
    "src": [
     "bk:senshi-073:511",
     "bk:glantz-august-storm:157",
-    "bk:senshi-073:146"
+    "bk:senshi-073:146",
+    "bk:glantz-august-storm:1"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-tbf",
+     "note": "Malinovsky ordered the 17th Army, with the 39th and 53rd Armies and the 6th Guards Tank Army, to make the front's main attack. The page gives no date for the assignment, so the start of the offensive is used [[bk:glantz-august-storm:1; bk:glantz-august-storm:157]]."
+    }
    ]
   },
   {
@@ -2454,6 +2930,14 @@
     "bk:coox-nomonhan:589",
     "bk:coox-nomonhan:305",
     "bk:coox-nomonhan:489"
+   ],
+   "under": [
+    {
+     "from": "1939-07-19",
+     "id": null,
+     "name": null,
+     "note": "The directive of 19 July 1939 redesignated the 57th Rifle Corps as the First Army Group under Zhukov and does not mention the Front Group. One reading is that Zhukov reported directly to Moscow, which a Soviet writer claimed; the sources used do not settle it [[bk:coox-nomonhan:489]]."
+    }
    ]
   },
   {
@@ -2493,7 +2977,17 @@
     "bk:glantz-august-storm:121",
     "bk:glantz-august-storm:122",
     "bk:senshi-073:466",
-    "bk:glantz-august-storm:1"
+    "bk:glantz-august-storm:1",
+    "bk:glantz-august-storm:9",
+    "bk:senshi-073:508"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": null,
+     "name": "Far East Command (Vasilevsky)",
+     "note": "Under the Far East Command (Vasilevsky), which gave Meretskov's front its offensive mission. The page describes the command for the offensive of 9 August 1945, not a separate assignment date [[bk:glantz-august-storm:9; bk:senshi-073:508]]. The Far East Command has no record here."
+    }
    ]
   },
   {
@@ -2594,7 +3088,17 @@
     "bk:glantz-august-storm:123",
     "bk:glantz-august-storm:119",
     "bk:glantz-august-storm:122",
-    "bk:glantz-august-storm:204"
+    "bk:glantz-august-storm:204",
+    "bk:glantz-august-storm:9",
+    "bk:glantz-august-storm:38",
+    "bk:glantz-august-storm:121"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-1fef",
+     "note": "Beloborodov's army was one of Meretskov's four armies in the 1st Far Eastern Front's plan, in the supporting attack. Dated to the start of the offensive; the page gives no separate assignment date [[bk:glantz-august-storm:9; bk:glantz-august-storm:38; bk:glantz-august-storm:121]]."
+    }
    ]
   },
   {
@@ -2664,7 +3168,15 @@
     "bk:glantz-august-storm:205",
     "bk:senshi-073:509",
     "bk:glantz-august-storm:193",
-    "bk:glantz-august-storm:194"
+    "bk:glantz-august-storm:194",
+    "bk:glantz-august-storm:192"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-36a",
+     "note": "The 205th Tank Brigade is listed in the 36th Army's composition on 9 August 1945 and formed the nucleus of the army's forward detachment [[bk:glantz-august-storm:192; bk:glantz-august-storm:194]]."
+    }
    ]
   },
   {
@@ -2701,7 +3213,21 @@
    "src": [
     "bk:coox-nomonhan:589",
     "bk:coox-nomonhan:588",
-    "bk:coox-nomonhan:579"
+    "bk:coox-nomonhan:579",
+    "bk:coox-nomonhan:587"
+   ],
+   "under": [
+    {
+     "from": "1939-08-18",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1939-08-20",
+     "id": "al-su-1ag",
+     "note": "By daybreak on 20 August 1939 Zhukov had deployed his main forces in three groupings. This unit was in the mobile reserve controlled by Zhukov southwest of his command post of the First Army Group [[bk:coox-nomonhan:587; bk:coox-nomonhan:589]]."
+    }
    ]
   },
   {
@@ -2768,7 +3294,15 @@
     "bk:senshi-073:481",
     "bk:glantz-august-storm:1",
     "bk:senshi-073:474",
-    "bk:senshi-073:420"
+    "bk:senshi-073:420",
+    "bk:glantz-august-storm:38"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-1fef",
+     "note": "Chistiakov's army was one of Meretskov's four armies, planned to attack on the Tungning axis. Dated to the start of the offensive; the page gives no separate assignment date [[bk:glantz-august-storm:38]]."
+    }
    ]
   },
   {
@@ -2798,7 +3332,16 @@
     "bk:glantz-august-storm:225",
     "bk:glantz-august-storm:207",
     "bk:glantz-august-storm:236",
-    "bk:glantz-august-storm:271"
+    "bk:glantz-august-storm:271",
+    "bk:glantz-august-storm:208"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": null,
+     "name": "Far East Command (Vasilevsky)",
+     "note": "Under the Far East Command (Vasilevsky), which ordered Purkaev's front to launch its supporting attack. The page describes the offensive of August 1945, not a separate assignment date [[bk:glantz-august-storm:208; bk:senshi-073:508]]. The Far East Command has no record here."
+    }
    ]
   },
   {
@@ -2827,6 +3370,13 @@
     "bk:senshi-027:370",
     "bk:coox-nomonhan:135",
     "bk:senshi-027:396"
+   ],
+   "under": [
+    {
+     "from": "~1938-08-01",
+     "id": "al-su-39rc",
+     "note": "Soviet sources name Col. Panfilov as commander of the 2nd Mechanized Brigade of the 39th Corps, which directed the fighting at Lake Khasan [[bk:coox-nomonhan:135]]."
+    }
    ]
   },
   {
@@ -2874,7 +3424,16 @@
     "bk:senshi-073:440",
     "bk:senshi-073:443",
     "bk:senshi-073:445",
-    "bk:senshi-073:475"
+    "bk:senshi-073:475",
+    "bk:glantz-august-storm:207",
+    "bk:senshi-073:442-443"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-2fef",
+     "note": "The 2nd Red Banner Army made the 2nd Far Eastern Front's later assault near Sunwu, from 11 August. The page gives the plan for the offensive, not a separate assignment date [[bk:glantz-august-storm:207; bk:senshi-073:442-443]]."
+    }
    ]
   },
   {
@@ -2930,7 +3489,15 @@
     "bk:glantz-august-storm:196",
     "bk:glantz-august-storm:200",
     "bk:glantz-august-storm:203",
-    "bk:glantz-august-storm:193"
+    "bk:glantz-august-storm:193",
+    "bk:glantz-august-storm:192"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-36a",
+     "note": "The 2nd Rifle Corps (103rd, 275th and 292nd Rifle Divisions) is listed in the 36th Army's composition on 9 August 1945 [[bk:glantz-august-storm:192]]."
+    }
    ]
   },
   {
@@ -2958,7 +3525,21 @@
    "src": [
     "bk:senshi-027:398",
     "bk:senshi-027:369",
-    "bk:coox-nomonhan:135"
+    "bk:coox-nomonhan:135",
+    "bk:senshi-027:397"
+   ],
+   "under": [
+    {
+     "from": "1938-07-31",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used. Before the incident the Japanese thought this division belonged to the neighboring 26th Corps, and the official history guesses that was a misidentification or a change made at the outbreak [[bk:senshi-027:397]]."
+    },
+    {
+     "from": "~1938-08-06",
+     "id": "al-su-39rc",
+     "note": "The Soviet Great Encyclopedia, as quoted by the Japanese official history, says the operation from 6 August 1938 was based on the 39th Rifle Corps with the 32nd and 40th Rifle Divisions, and Coox says Russian sources put the divisions in that corps [[bk:senshi-027:397; bk:coox-nomonhan:135]]."
+    }
    ]
   },
   {
@@ -3005,6 +3586,13 @@
     "bk:glantz-august-storm:317",
     "bk:glantz-august-storm:318",
     "bk:glantz-august-storm:289"
+   ],
+   "under": [
+    {
+     "from": "1945-08-28",
+     "id": "al-su-87rc",
+     "note": "Meretskov's telegram of 28 August 1945 calls it the 87th Rifle Corps' 355th Rifle Division, and on 29 August he ordered the corps commander to load it for Iturup and Urup [[bk:glantz-august-storm:317; bk:glantz-august-storm:318]]."
+    }
    ]
   },
   {
@@ -3085,6 +3673,13 @@
     "bk:glantz-august-storm:146",
     "bk:glantz-august-storm:143",
     "bk:glantz-august-storm:60"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-1fef",
+     "note": "The 1st Far Eastern Front ordered Zakhvataev's army to attack north of Lake Khanka. Its composition is given for 9 August 1945, and the date here is the start of the offensive [[bk:glantz-august-storm:60; bk:glantz-august-storm:65; bk:glantz-august-storm:66]]."
+    }
    ]
   },
   {
@@ -3172,7 +3767,16 @@
     "bk:glantz-august-storm:203",
     "bk:glantz-august-storm:204",
     "bk:glantz-august-storm:205",
-    "bk:glantz-august-storm:191"
+    "bk:glantz-august-storm:191",
+    "bk:glantz-august-storm:190",
+    "bk:glantz-august-storm:192"
+   ],
+   "under": [
+    {
+     "from": "1945-06-28",
+     "id": "al-su-tbf",
+     "note": "Malinovsky's directive of 28 June 1945 ordered Luchinsky's army to attack toward Hailar. This is the first date the page gives, and the 9 August order of battle also lists it in the front [[bk:glantz-august-storm:190; bk:glantz-august-storm:192]]."
+    }
    ]
   },
   {
@@ -3253,7 +3857,27 @@
     "bk:coox-nomonhan:505",
     "bk:coox-nomonhan:589",
     "bk:coox-nomonhan:588",
-    "bk:senshi-027:718"
+    "bk:senshi-027:718",
+    "bk:coox-nomonhan:489",
+    "bk:coox-nomonhan:587"
+   ],
+   "under": [
+    {
+     "from": "~1939-04-01",
+     "id": "al-su-57sc",
+     "note": "Japanese intelligence recalled the 57th Special Corps, formed in early 1938, as built around the 36th Rifle Division, which was brought into the Ulan Bator region and motorized in late 1938. A Japanese intelligence document of spring 1939 shows the motorized division at Sainshanda [[bk:coox-nomonhan:166]]."
+    },
+    {
+     "from": "1939-07-19",
+     "id": null,
+     "name": null,
+     "note": "The corps was redesignated the First Army Group on 19 July 1939. The sources used do not say the division's superior for the weeks before 20 August [[bk:coox-nomonhan:489]]."
+    },
+    {
+     "from": "~1939-08-20",
+     "id": "al-su-1ag",
+     "note": "By daybreak on 20 August 1939 Zhukov had deployed his main forces in three groupings. This unit was in the Central Force of the First Army Group, with the 5th Machine Gun Brigade, in the Remizov sector of Balshagal [[bk:coox-nomonhan:587; bk:coox-nomonhan:589]]."
+    }
    ]
   },
   {
@@ -3334,7 +3958,15 @@
     "bk:glantz-august-storm:179",
     "bk:glantz-august-storm:181",
     "bk:senshi-073:472",
-    "bk:glantz-august-storm:158"
+    "bk:glantz-august-storm:158",
+    "bk:glantz-august-storm:157"
+   ],
+   "under": [
+    {
+     "from": "1945-07-12",
+     "id": "al-su-tbf",
+     "note": "Malinovsky gave Liudnikov his mission at the army headquarters on 12 July 1945, and the army was in the front's main attack group [[bk:glantz-august-storm:157; bk:glantz-august-storm:158]]."
+    }
    ]
   },
   {
@@ -3384,6 +4016,14 @@
     "bk:senshi-027:396",
     "bk:senshi-027:370",
     "bk:coox-nomonhan:136"
+   ],
+   "under": [
+    {
+     "from": "1938-07-31",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used. Shtern took over the corps from Sergeev on 3 August 1938 [[bk:coox-nomonhan:135]]."
+    }
    ]
   },
   {
@@ -3411,7 +4051,21 @@
    "src": [
     "bk:senshi-027:398",
     "bk:senshi-027:371",
-    "bk:coox-nomonhan:135"
+    "bk:coox-nomonhan:135",
+    "bk:senshi-027:397"
+   ],
+   "under": [
+    {
+     "from": "1938-08-01",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1938-08-06",
+     "id": "al-su-39rc",
+     "note": "The Soviet Great Encyclopedia, as quoted by the Japanese official history, says the operation from 6 August 1938 was based on the 39th Rifle Corps with the 32nd and 40th Rifle Divisions, and Coox says Russian sources put the divisions in that corps [[bk:senshi-027:397; bk:coox-nomonhan:135]]."
+    }
    ]
   },
   {
@@ -3456,7 +4110,15 @@
    "note": "Gen I.M. Managarov's 53rd Army was the second-echelon army of the main attack, with two rifle corps. It followed the 6th Guards Tank Army to widen its gains. The sources say little about it after the first days. [[bk:glantz-august-storm:157]] [[bk:senshi-073:511]]",
    "src": [
     "bk:senshi-073:511",
-    "bk:glantz-august-storm:157"
+    "bk:glantz-august-storm:157",
+    "bk:glantz-august-storm:1"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-tbf",
+     "note": "The 53rd Army was in the Trans-Baikal Front's main attack force, in second echelon. The page gives no date for the assignment, so the start of the offensive is used [[bk:glantz-august-storm:1; bk:glantz-august-storm:157]]."
+    }
    ]
   },
   {
@@ -3527,7 +4189,16 @@
     "bk:glantz-august-storm:254",
     "bk:glantz-august-storm:255",
     "bk:glantz-august-storm:309",
-    "bk:glantz-august-storm:319"
+    "bk:glantz-august-storm:319",
+    "bk:glantz-august-storm:236",
+    "bk:glantz-august-storm:237"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-08",
+     "id": "al-su-16a",
+     "note": "The 56th Rifle Corps of the 16th Army held northern Sakhalin in early August 1945 and was given the attack on southern Sakhalin on 10 August [[bk:glantz-august-storm:236; bk:glantz-august-storm:237]]."
+    }
    ]
   },
   {
@@ -3569,6 +4240,13 @@
     "bk:coox-nomonhan:184",
     "bk:coox-nomonhan:579",
     "bk:coox-nomonhan:587"
+   ],
+   "under": [
+    {
+     "from": "~1939-08-20",
+     "id": "al-su-1ag",
+     "note": "By daybreak on 20 August 1939 Zhukov had deployed his main forces in three groupings. This unit was in the Southern Force of the First Army Group [[bk:coox-nomonhan:587; bk:coox-nomonhan:589]]."
+    }
    ]
   },
   {
@@ -3609,6 +4287,25 @@
     "bk:coox-nomonhan:252",
     "bk:coox-nomonhan:166",
     "bk:coox-nomonhan:489"
+   ],
+   "under": [
+    {
+     "from": "1939-05-11",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "1939-07-05",
+     "id": "al-su-fgrp",
+     "note": "The 57th Rifle Corps in Outer Mongolia was one of the forces placed under the Front Group on 5 July 1939 [[bk:coox-nomonhan:489]]."
+    },
+    {
+     "from": "1939-07-19",
+     "id": null,
+     "name": null,
+     "note": "The corps was redesignated the First Army Group on 19 July 1939 (see its record) [[bk:coox-nomonhan:489]]."
+    }
    ]
   },
   {
@@ -3637,6 +4334,14 @@
     "bk:coox-nomonhan:122",
     "bk:coox-nomonhan:128",
     "bk:coox-nomonhan:133"
+   ],
+   "under": [
+    {
+     "from": "1938-07-09",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    }
    ]
   },
   {
@@ -3731,7 +4436,15 @@
     "bk:glantz-august-storm:121",
     "bk:glantz-august-storm:122",
     "bk:senshi-073:474",
-    "bk:glantz-august-storm:13"
+    "bk:glantz-august-storm:13",
+    "bk:glantz-august-storm:38"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-1fef",
+     "note": "Krylov's army made the 1st Far Eastern Front's main attack. Dated to the start of the offensive; the page gives no separate assignment date [[bk:glantz-august-storm:9; bk:glantz-august-storm:38; bk:glantz-august-storm:121]]."
+    }
    ]
   },
   {
@@ -3800,6 +4513,13 @@
     "bk:glantz-august-storm:178",
     "bk:glantz-august-storm:179",
     "bk:glantz-august-storm:158"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-39a",
+     "note": "The 5th Guards Rifle Corps (17th, 19th and 91st Guards Rifle Divisions) is listed in the 39th Army's composition on 9 August 1945 [[bk:glantz-august-storm:158]]."
+    }
    ]
   },
   {
@@ -3836,7 +4556,21 @@
    "src": [
     "bk:coox-nomonhan:522",
     "bk:coox-nomonhan:324",
-    "bk:coox-nomonhan:589"
+    "bk:coox-nomonhan:589",
+    "bk:coox-nomonhan:587"
+   ],
+   "under": [
+    {
+     "from": "1939-07-12",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1939-08-20",
+     "id": "al-su-1ag",
+     "note": "By daybreak on 20 August 1939 Zhukov had deployed his main forces in three groupings. This unit was in the Central Force of the First Army Group [[bk:coox-nomonhan:587; bk:coox-nomonhan:589]]."
+    }
    ]
   },
   {
@@ -3881,7 +4615,21 @@
    "note": "The 5th Separate Rifle Corps of the 2nd Far Eastern Front advanced west from Bikin toward Poli, about 180 km in six days, to help the 15th Army's advance on Harbin. It linked up with the 15th Army near Yilan and passed under its command on 19 August. [[bk:senshi-073:443]][[bk:glantz-august-storm:228]]",
    "src": [
     "bk:senshi-073:443",
-    "bk:glantz-august-storm:228"
+    "bk:glantz-august-storm:228",
+    "bk:senshi-073:442-443",
+    "bk:senshi-073:508"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-2fef",
+     "note": "The Japanese official history lists the 5th Separate Rifle Corps with the 15th Army as the 2nd Far Eastern Front's main attack force, starting at 0100 on 9 August. The date is the start of the offensive [[bk:senshi-073:442-443; bk:senshi-073:508]]."
+    },
+    {
+     "from": "1945-08-19",
+     "id": "al-su-15a",
+     "note": "On 19 August 1945 the corps came under the command of the 15th Army, which had made the front's main attack [[bk:senshi-073:442-443]]. The 15th Army's own account links up with the corps advancing from Poli [[bk:glantz-august-storm:228]]."
+    }
    ]
   },
   {
@@ -3960,7 +4708,15 @@
     "bk:senshi-073:146",
     "bk:senshi-073:471",
     "bk:glantz-august-storm:157",
-    "bk:glantz-august-storm:5"
+    "bk:glantz-august-storm:5",
+    "bk:glantz-august-storm:1"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-tbf",
+     "note": "The 6th Guards Tank Army was in the Trans-Baikal Front's first echelon. The page gives no date for the assignment, so the start of the offensive is used [[bk:glantz-august-storm:1; bk:glantz-august-storm:157; bk:glantz-august-storm:158]]."
+    }
    ]
   },
   {
@@ -4011,6 +4767,19 @@
     "bk:senshi-027:648",
     "bk:coox-nomonhan:579",
     "bk:coox-nomonhan:589"
+   ],
+   "under": [
+    {
+     "from": "1939-05-11",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1939-08-20",
+     "id": "al-su-1ag",
+     "note": "By daybreak on 20 August 1939 Zhukov had deployed his main forces in three groupings. This unit was in the Southern Force (less one battalion, kept in the reserve) of the First Army Group [[bk:coox-nomonhan:587; bk:coox-nomonhan:589]]."
+    }
    ]
   },
   {
@@ -4082,6 +4851,13 @@
     "bk:glantz-august-storm:309",
     "bk:glantz-august-storm:239",
     "bk:glantz-august-storm:240"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-56rc",
+     "note": "The 79th Rifle Division is listed under the 56th Rifle Corps on 9 August 1945 [[bk:glantz-august-storm:239]]."
+    }
    ]
   },
   {
@@ -4152,7 +4928,21 @@
     "bk:coox-nomonhan:589",
     "bk:coox-nomonhan:588",
     "bk:coox-nomonhan:305",
-    "bk:senshi-027:516"
+    "bk:senshi-027:516",
+    "bk:coox-nomonhan:587"
+   ],
+   "under": [
+    {
+     "from": "1939-05-11",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1939-08-20",
+     "id": "al-su-1ag",
+     "note": "By daybreak on 20 August 1939 Zhukov had deployed his main forces in three groupings. This unit was in the Northern Force of the First Army Group [[bk:coox-nomonhan:587; bk:coox-nomonhan:589]]."
+    }
    ]
   },
   {
@@ -4192,7 +4982,21 @@
     "bk:coox-nomonhan:660",
     "bk:coox-nomonhan:589",
     "bk:coox-nomonhan:588",
-    "bk:senshi-027:685"
+    "bk:senshi-027:685",
+    "bk:coox-nomonhan:587"
+   ],
+   "under": [
+    {
+     "from": "1939-07-23",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1939-08-20",
+     "id": "al-su-1ag",
+     "note": "By daybreak on 20 August 1939 Zhukov had deployed his main forces in three groupings. This unit was in the Central Force (the 601st Regiment went with the Northern Force) of the First Army Group [[bk:coox-nomonhan:587; bk:coox-nomonhan:589]]."
+    }
    ]
   },
   {
@@ -4240,7 +5044,16 @@
     "bk:glantz-august-storm:317",
     "bk:glantz-august-storm:309",
     "bk:glantz-august-storm:310",
-    "bk:glantz-august-storm:308"
+    "bk:glantz-august-storm:308",
+    "bk:glantz-august-storm:315",
+    "bk:glantz-august-storm:316"
+   ],
+   "under": [
+    {
+     "from": "1945-08-23",
+     "id": "al-su-1fef",
+     "note": "Vasilevsky's report of 23 August 1945 calls it the 1st Far Eastern Front's 87th Rifle Corps. He proposed that its forces be subordinated through the corps commander to the commander of the 35th Army, whose headquarters would move to southern Sakhalin, but the page shows that only as a proposal. On 28 and 29 August Meretskov, the front commander, still gave the corps its orders directly [[bk:glantz-august-storm:315; bk:glantz-august-storm:316; bk:glantz-august-storm:317]]."
+    }
    ]
   },
   {
@@ -4279,7 +5092,21 @@
     "bk:coox-nomonhan:588",
     "bk:senshi-027:648",
     "bk:coox-nomonhan:252",
-    "bk:coox-nomonhan:587"
+    "bk:coox-nomonhan:587",
+    "bk:coox-nomonhan:589"
+   ],
+   "under": [
+    {
+     "from": "1939-05-11",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1939-08-20",
+     "id": "al-su-1ag",
+     "note": "By daybreak on 20 August 1939 Zhukov had deployed his main forces in three groupings. This unit was in the Southern Force of the First Army Group [[bk:coox-nomonhan:587; bk:coox-nomonhan:589]]."
+    }
    ]
   },
   {
@@ -4359,6 +5186,13 @@
     "bk:glantz-august-storm:181",
     "bk:senshi-073:472",
     "bk:glantz-august-storm:158"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-39a",
+     "note": "The 94th Rifle Corps (124th, 221st and 358th Rifle Divisions) is listed in the 39th Army's composition on 9 August 1945 [[bk:glantz-august-storm:158]]."
+    }
    ]
   },
   {
@@ -4419,7 +5253,21 @@
     "bk:coox-nomonhan:324",
     "bk:coox-nomonhan:589",
     "bk:coox-nomonhan:588",
-    "bk:senshi-027:516"
+    "bk:senshi-027:516",
+    "bk:coox-nomonhan:587"
+   ],
+   "under": [
+    {
+     "from": "1939-05-11",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1939-08-20",
+     "id": "al-su-1ag",
+     "note": "By daybreak on 20 August 1939 Zhukov had deployed his main forces in three groupings. This unit was in the mobile reserve controlled by Zhukov southwest of his command post of the First Army Group [[bk:coox-nomonhan:587; bk:coox-nomonhan:589]]."
+    }
    ]
   },
   {
@@ -5328,6 +6176,14 @@
    "note": "Command created on 5 July 1939 over all Soviet forces in Siberia and the Far East, including the 57th Corps in Mongolia. Voroshilov put G. M. Shtern in charge at Chita. On 19 July Voroshilov redesignated the 57th Corps as the First Army Group under Zhukov, apparently bypassing Shtern. [[bk:coox-nomonhan:489]]",
    "src": [
     "bk:coox-nomonhan:489"
+   ],
+   "under": [
+    {
+     "from": "1939-07-05",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used. Voroshilov issued the directive of 5 July 1939 and Shaposhnikov was to supervise the Front Group's staff [[bk:coox-nomonhan:489]]."
+    }
    ]
   },
   {
@@ -5411,7 +6267,15 @@
     "bk:glantz-august-storm:321",
     "bk:glantz-august-storm:290",
     "bk:glantz-august-storm:272",
-    "bk:glantz-august-storm:277"
+    "bk:glantz-august-storm:277",
+    "bk:glantz-august-storm:315"
+   ],
+   "under": [
+    {
+     "from": "1945-08-15",
+     "id": "al-su-2fef",
+     "note": "Purkaev issued the directive that sent the Kamchatka Defensive Region's commander, Gnechko, to take Shumshir and other islands, at 0740 on 15 August 1945. Vasilevsky's report of 23 August calls it the 2nd Far Eastern Front's Kamchatka Defensive Region. The Pacific Fleet's Military Council had overall conduct of the Kuril operation [[bk:glantz-august-storm:271; bk:glantz-august-storm:315]]."
+    }
    ]
   },
   {
@@ -5457,7 +6321,15 @@
    "src": [
     "bk:glantz-august-storm:170",
     "bk:senshi-050:563",
-    "bk:jowett-allies:89"
+    "bk:jowett-allies:89",
+    "bk:senshi-073:511"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-pliev",
+     "note": "The Japanese official history lists the Mongolian army (an armored brigade and four cavalry divisions among its units) as part of the Soviet-Mongolian cavalry-mechanized group under Pliev at the start of the offensive. The page is a summary of the group, not an order [[bk:senshi-073:511]]."
+    }
    ]
   },
   {
@@ -5679,7 +6551,16 @@
     "bk:jowett-allies:37",
     "bk:jowett-allies:89",
     "bk:senshi-073:451",
-    "bk:senshi-050:563"
+    "bk:senshi-050:563",
+    "bk:glantz-august-storm:1",
+    "bk:senshi-073:509"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": "al-su-tbf",
+     "note": "The single cavalry-mechanized group is counted among Malinovsky's Trans-Baikal Front forces for the attack of 9 August 1945. The page gives no separate assignment date [[bk:glantz-august-storm:1; bk:senshi-073:509]]."
+    }
    ]
   },
   {
@@ -5739,6 +6620,14 @@
     "bk:senshi-073:146",
     "bk:zh-atlas:207",
     "bk:senshi-073:509"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-09",
+     "id": null,
+     "name": "Far East Command (Vasilevsky)",
+     "note": "Under the Far East Command (Vasilevsky), whose final directive of 5 July 1945 gave Malinovsky's front its mission. The date is the start of the offensive, which the page describes as a whole [[bk:glantz-august-storm:157; bk:senshi-073:508]]. The Far East Command has no record here."
+    }
    ]
   },
   {
@@ -5789,7 +6678,22 @@
     "bk:pacific-companion:110",
     "bk:pacific-companion:115",
     "bk:pacific-companion:116",
-    "bk:pacific-companion:117"
+    "bk:pacific-companion:117",
+    "bk:holland-burma44:ch1"
+   ],
+   "under": [
+    {
+     "from": "~1943-10-01",
+     "id": null,
+     "name": "11th Army Group",
+     "note": "Eastern Army, renamed Fourteenth Army when Slim took it over in October 1943, was one of the commands the new 11th Army Group included [[bk:holland-burma44:ch1]] [[bk:holland-burma44:chTimeline]]. The Companion calls the 11th Army Group the link between India Command and SEAC, with Fourteenth Army (formerly Eastern Army) as the main land organization in SEAC [[bk:pacific-companion:252]]. The books give the month only."
+    },
+    {
+     "from": "1944-12-01",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    }
    ]
   },
   {
@@ -6010,7 +6914,15 @@
    "fate": "ally",
    "note": "",
    "src": [
-    "bk:holland-burma44:chTimeline"
+    "bk:holland-burma44:chTimeline",
+    "bk:holland-burma44:chOOB"
+   ],
+   "under": [
+    {
+     "from": "~1944-02-04",
+     "id": "al-in-9bde",
+     "note": "The order of battle for the Admin Box fighting of February 1944 lists the 2nd West Yorkshire Regiment in the 9th Indian Brigade [[bk:holland-burma44:chOOB]]. The book gives this as one snapshot, so the date is that of the battle."
+    }
    ]
   },
   {
@@ -6060,6 +6972,25 @@
     "bk:holland-burma44:ch24",
     "bk:dunnigan-encyc:115",
     "bk:dunnigan-encyc:283"
+   ],
+   "under": [
+    {
+     "from": "1944-01-01",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1944-02-04",
+     "id": "al-uk-xvcorps",
+     "note": "The Admin Box order of battle lists the 36th British Division under XV Corps, brought from Calcutta to Chittagong to replace the 26th Indian Division as the reserve division [[bk:holland-burma44:chOOB]]. The date is that of the battle."
+    },
+    {
+     "from": "1945-02-01",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    }
    ]
   },
   {
@@ -6154,6 +7085,19 @@
     "bk:holland-burma44:ch15",
     "bk:holland-burma44:ch20",
     "bk:pacific-companion:108"
+   ],
+   "under": [
+    {
+     "from": "1943-08-01",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1944-02-04",
+     "id": "al-uk-xvcorps",
+     "note": "The Admin Box order of battle lists the 81st West African Division under XV Corps, with two brigades in the Kaladan Valley supplied by air [[bk:holland-burma44:chOOB]]. The date is that of the battle."
+    }
    ]
   },
   {
@@ -6240,6 +7184,19 @@
     "bk:pacific-companion:111",
     "bk:pacific-companion:112",
     "bk:dunnigan-encyc"
+   ],
+   "under": [
+    {
+     "from": "1943-02-01",
+     "id": null,
+     "name": null,
+     "note": "In the first operation Wingate commanded the brigade itself [[bk:pacific-companion:105]], and no higher command is named. Not known from the sources used."
+    },
+    {
+     "from": "~1944-03-01",
+     "id": "al-uk-chindits",
+     "note": "Dunnigan lists the 77th Brigade among the six Chindit brigades [[bk:dunnigan-encyc:169]]. The Companion says the second Chindit operation, begun in March 1944, included six brigades [[bk:pacific-companion:111]]."
+    }
    ]
   },
   {
@@ -6299,7 +7256,15 @@
    "note": "",
    "src": [
     "bk:dunnigan-encyc:169",
-    "bk:pacific-companion:110"
+    "bk:pacific-companion:110",
+    "bk:pacific-companion:111"
+   ],
+   "under": [
+    {
+     "from": "~1944-03-01",
+     "id": "al-uk-chindits",
+     "note": "Dunnigan lists the 111th Brigade among the six Chindit brigades [[bk:dunnigan-encyc:169]]. The Companion says the second Chindit operation, begun in March 1944, included six brigades [[bk:pacific-companion:111]]."
+    }
    ]
   },
   {
@@ -6326,7 +7291,15 @@
    "note": "",
    "src": [
     "bk:dunnigan-encyc:169",
-    "bk:pacific-companion:110"
+    "bk:pacific-companion:110",
+    "bk:pacific-companion:111"
+   ],
+   "under": [
+    {
+     "from": "~1944-03-01",
+     "id": "al-uk-chindits",
+     "note": "Dunnigan lists the 14th Brigade among the six Chindit brigades [[bk:dunnigan-encyc:169]]. The Companion says the second Chindit operation, begun in March 1944, included six brigades [[bk:pacific-companion:111]]."
+    }
    ]
   },
   {
@@ -6353,7 +7326,15 @@
    "note": "",
    "src": [
     "bk:dunnigan-encyc:169",
-    "bk:pacific-companion:110"
+    "bk:pacific-companion:110",
+    "bk:pacific-companion:111"
+   ],
+   "under": [
+    {
+     "from": "~1944-03-01",
+     "id": "al-uk-chindits",
+     "note": "Dunnigan lists the 16th Brigade among the six Chindit brigades [[bk:dunnigan-encyc:169]]. The Companion says the second Chindit operation, begun in March 1944, included six brigades [[bk:pacific-companion:111]]."
+    }
    ]
   },
   {
@@ -6380,7 +7361,15 @@
    "note": "",
    "src": [
     "bk:dunnigan-encyc:169",
-    "bk:pacific-companion:110"
+    "bk:pacific-companion:110",
+    "bk:pacific-companion:111"
+   ],
+   "under": [
+    {
+     "from": "~1944-03-01",
+     "id": "al-uk-chindits",
+     "note": "Dunnigan lists the 23rd Brigade among the six Chindit brigades [[bk:dunnigan-encyc:169]]. The Companion says the second Chindit operation, begun in March 1944, included six brigades [[bk:pacific-companion:111]]."
+    }
    ]
   },
   {
@@ -6407,7 +7396,15 @@
    "note": "",
    "src": [
     "bk:dunnigan-encyc:169",
-    "bk:pacific-companion:110"
+    "bk:pacific-companion:110",
+    "bk:pacific-companion:111"
+   ],
+   "under": [
+    {
+     "from": "~1944-03-01",
+     "id": "al-uk-chindits",
+     "note": "Dunnigan lists the 3rd West African Brigade among the six Chindit brigades [[bk:dunnigan-encyc:169]]. The Companion says the second Chindit operation, begun in March 1944, included six brigades [[bk:pacific-companion:111]]."
+    }
    ]
   },
   {
@@ -6474,6 +7471,13 @@
     "bk:pacific-companion:110",
     "bk:pacific-companion:116",
     "bk:pacific-companion:117"
+   ],
+   "under": [
+    {
+     "from": "~1943-11-16",
+     "id": "al-uk-14army",
+     "note": "The Companion's note on SEAC, which took operational command on 15-16 November 1943, says IV Corps (23rd, 17th and later 20th Indian Divisions) was under Fourteenth Army in Assam [[bk:pacific-companion:252]]. No day is given for the corps' place."
+    }
    ]
   },
   {
@@ -6500,6 +7504,13 @@
    "note": "",
    "src": [
     "bk:rottman-usmc:155"
+   ],
+   "under": [
+    {
+     "from": "~1945-08-30",
+     "id": "al-us-tfa",
+     "note": "A small battalion-size British landing force was attached to Task Force A at sea and is listed in its order of battle [[bk:rottman-usmc:155]]. The page gives no day for the attachment, so the date is that of the landing."
+    }
    ]
   },
   {
@@ -6553,7 +7564,34 @@
     "bk:holland-burma44:chOOB",
     "bk:holland-burma44:ch20",
     "bk:pacific-companion:113",
-    "bk:pacific-companion:115"
+    "bk:pacific-companion:115",
+    "bk:pacific-companion:252",
+    "bk:pacific-companion:113-115"
+   ],
+   "under": [
+    {
+     "from": "1942-07-01",
+     "id": null,
+     "name": null,
+     "note": "XV Corps was newly raised in summer 1942 with the 14th and 26th Indian Divisions [[bk:holland-burma44:ch1]], but no page names its superior for that period. Not known from the sources used."
+    },
+    {
+     "from": "~1942-10-01",
+     "id": null,
+     "name": "Eastern Army",
+     "note": "Irwin took over Eastern Army in the autumn of 1942, and Slim, who was to raise and train the new XV Corps, said Irwin was now his superior [[bk:holland-burma44:ch1]]. The book gives the season only."
+    },
+    {
+     "from": "~1943-10-01",
+     "id": "al-uk-14army",
+     "note": "Eastern Army became Fourteenth Army in October 1943 [[bk:holland-burma44:ch1]] [[bk:holland-burma44:chTimeline]]. By late 1943 the Companion lists XV Corps under Fourteenth Army [[bk:pacific-companion:252]], and Christison, commanding XV Corps, is named among Fourteenth Army's commanders [[bk:holland-burma44:ch5]]. The books give the month only."
+    },
+    {
+     "from": "1944-12-01",
+     "id": null,
+     "name": "Allied Land Forces South East Asia (ALFSEA)",
+     "note": "XV Corps began its Arakan offensive in December 1944 [[bk:pacific-companion:113-115]]. The page says the offensive was under the direct command of Allied Land Forces South East Asia while Slim and Fourteenth Army focused on central Burma [[bk:pacific-companion:113-115]]."
+    }
    ]
   },
   {
@@ -6619,7 +7657,16 @@
    "src": [
     "bk:rottman-usmc:284",
     "bk:rottman-usmc:285",
-    "bk:rottman-usmc:286"
+    "bk:rottman-usmc:286",
+    "bk:rottman-usmc:282",
+    "bk:rottman-usmc:283"
+   ],
+   "under": [
+    {
+     "from": "~1943-02-21",
+     "id": "al-us-43infdiv",
+     "note": "The 103d Regimental Combat Team was part of the 43d Division's Russells Occupation Force, landing on 21 February 1943, and is listed with the 43d on New Georgia [[bk:rottman-usmc:282; bk:rottman-usmc:283]]."
+    }
    ]
   },
   {
@@ -6659,7 +7706,15 @@
     "bk:rottman-usmc:316",
     "en:Battle of Eniwetok",
     "bk:rottman-usmc:315",
-    "bk:rottman-usmc:317"
+    "bk:rottman-usmc:317",
+    "bk:rottman-usmc:327"
+   ],
+   "under": [
+    {
+     "from": "~1944-02-17",
+     "id": "al-us-27infdiv",
+     "note": "The 106th Infantry Regiment, 27th Infantry Division, took Eniwetok Island with Tactical Group 1 in command of the operation [[bk:rottman-usmc:316]]. Its 106th RCT also landed on Saipan as the division reserve on 20 June 1944 [[bk:rottman-usmc:327]]."
+    }
    ]
   },
   {
@@ -6792,7 +7847,15 @@
     "bk:rottman-usmc:131",
     "bk:rottman-usmc:133",
     "bk:rottman-usmc:134",
-    "bk:rottman-usmc:274"
+    "bk:rottman-usmc:274",
+    "bk:rottman-usmc:195"
+   ],
+   "under": [
+    {
+     "from": "1941-02-01",
+     "id": "al-us-2mardiv",
+     "note": "Battalions consolidated and assigned to the 2d Marine Division. Rottman's 1944-47 list of the division names the 11th Marines, apparently in error. [[bk:rottman-usmc:195; bk:rottman-usmc:133]]"
+    }
    ]
   },
   {
@@ -6841,7 +7904,21 @@
     "en:New Britain campaign",
     "bk:morton-strategy:582",
     "bk:rottman-usmc:306",
-    "bk:rottman-usmc:378"
+    "bk:rottman-usmc:378",
+    "bk:rottman-usmc:290"
+   ],
+   "under": [
+    {
+     "from": "1943-06-30",
+     "id": "al-us-leatherback",
+     "note": "The dismounted 112th Cavalry (two squadrons) was the core of the Woodlark Force, one of two task forces of about regimental size [[bk:morton-strategy:502]]. Rottman lists the 112th Cavalry (first echelon) in the Leatherback Task Force [[bk:rottman-usmc:290]]."
+    },
+    {
+     "from": "1943-12-15",
+     "id": null,
+     "name": "Arawe force (Brig. Gen. Cunningham)",
+     "note": "Arawe was taken by a force built around the 112th Cavalry and the 148th Field Artillery Battalion under Brig. Gen. Julian W. Cunningham, with the assault units assigned to ALAMO Force [[bk:morton-strategy:581]]."
+    }
    ]
   },
   {
@@ -7032,6 +8109,13 @@
    "note": "",
    "src": [
     "bk:rottman-usmc:282"
+   ],
+   "under": [
+    {
+     "from": "~1943-02-21",
+     "id": "al-us-43infdiv",
+     "note": "A detachment (antiaircraft) joined the Russells Occupation Force; Marine units in the landing were attached to the 43d Infantry Division. [[bk:rottman-usmc:282]]"
+    }
    ]
   },
   {
@@ -7059,7 +8143,16 @@
    "src": [
     "bk:rottman-usmc:128",
     "bk:rottman-usmc:273",
-    "bk:rottman-usmc:278"
+    "bk:rottman-usmc:278",
+    "bk:rottman-usmc:199",
+    "bk:rottman-usmc:130"
+   ],
+   "under": [
+    {
+     "from": "1941-03-01",
+     "id": "al-us-1mardiv",
+     "note": "Reactivated as the division artillery regiment; listed in the 1st Marine Division's organization throughout. [[bk:rottman-usmc:199; bk:rottman-usmc:128; bk:rottman-usmc:130]]"
+    }
    ]
   },
   {
@@ -7098,6 +8191,19 @@
     "bk:morton-strategy:581",
     "bk:morton-strategy:582",
     "bk:morton-strategy:502"
+   ],
+   "under": [
+    {
+     "from": "~1943-06-30",
+     "id": "al-us-leatherback",
+     "note": "The only Marine unit in the LEATHERBACK Task Force, a Sixth Army force (Operation CHRONICLE); it landed on Woodlark on 30 Jun 43. [[bk:rottman-usmc:290; bk:morton-strategy:502]]"
+    },
+    {
+     "from": "~1943-12-26",
+     "id": null,
+     "name": null,
+     "note": "Left Woodlark in Dec 43 for the Cape Gloucester assault force, which Morton lists as the 1st Marine Division, the 12th Marine Defense Battalion, an Army engineer brigade and service units. Neither page says which command held the battalion. The date is the Cape Gloucester landing. Not known from the sources used. [[bk:rottman-usmc:290; bk:morton-strategy:581]]"
+    }
    ]
   },
   {
@@ -7123,7 +8229,15 @@
    "fate": "ally",
    "note": "",
    "src": [
-    "bk:rottman-usmc:135"
+    "bk:rottman-usmc:135",
+    "bk:rottman-usmc:200"
+   ],
+   "under": [
+    {
+     "from": "~1942-09-16",
+     "id": "al-us-3mardiv",
+     "note": "Reactivated on 1 Sep 42 at Camp Elliott from the pack howitzer battalions that had been attached to the infantry regiments of the 3d Marine Division. The division itself was activated on 16 Sep 42, and Rottman says the regiment was activated at the same time as the division, so the date given is the division's activation. [[bk:rottman-usmc:200; bk:rottman-usmc:135]]"
+    }
    ]
   },
   {
@@ -7149,7 +8263,15 @@
    "fate": "ally",
    "note": "",
    "src": [
-    "bk:morton-strategy:502"
+    "bk:morton-strategy:502",
+    "bk:rottman-usmc:290"
+   ],
+   "under": [
+    {
+     "from": "1943-06-30",
+     "id": "al-us-leatherback",
+     "note": "The 134th Field Artillery Battalion was part of the Woodlark Force [[bk:morton-strategy:502]]; Rottman lists it in the Leatherback Task Force on Woodlark [[bk:rottman-usmc:290]]."
+    }
    ]
   },
   {
@@ -7243,7 +8365,15 @@
    "note": "",
    "src": [
     "bk:rottman-usmc:137",
-    "bk:rottman-usmc:138"
+    "bk:rottman-usmc:138",
+    "bk:rottman-usmc:200"
+   ],
+   "under": [
+    {
+     "from": "1944-01-10",
+     "id": "al-us-5mardiv",
+     "note": "Reactivated and assigned to the 5th Marine Division. [[bk:rottman-usmc:200]]"
+    }
    ]
   },
   {
@@ -7311,7 +8441,43 @@
     "bk:rottman-usmc:358",
     "en:Battle of Iwo Jima",
     "ja:硫黄島の戦い",
-    "bk:rottman-usmc:350"
+    "bk:rottman-usmc:350",
+    "bk:rottman-usmc:134"
+   ],
+   "under": [
+    {
+     "from": "~1943-01-07",
+     "id": "al-us-americal",
+     "note": "The 147th Infantry (Separate) is listed with the Americal Division's regiments on Guadalcanal, with a note that it was a separate regiment attached from XIV Corps [[bk:rottman-usmc:279; bk:rottman-usmc:280]]."
+    },
+    {
+     "from": "1943-01-25",
+     "id": "al-us-cam-div",
+     "note": "The 147th Infantry (Separate), less its 2d Battalion, formed part of the Army component of the CAM Division, noted there as attached XIV Corps separate regiment [[bk:rottman-usmc:134]]."
+    },
+    {
+     "from": "1943-02-09",
+     "id": null,
+     "name": null,
+     "note": "The CAM Division was dissolved on 9 February 1943 and its units returned to their respective formations [[bk:rottman-usmc:134]]; the page does not say which command took the 147th back."
+    },
+    {
+     "from": "1943-05-19",
+     "id": "al-us-3marbde",
+     "note": "The 147th Infantry (Separate) was attached to the 3d Marine Brigade from 19 May 1943 until the brigade was disbanded on 8 November 1943 [[bk:rottman-usmc:149]]."
+    },
+    {
+     "from": "1943-11-08",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "1945-03-26",
+     "id": null,
+     "name": "Army Garrison Force and Island Command, Iwo Jima",
+     "note": "The rest of the 147th Infantry arrived on Iwo Jima on 21 March 1945 and assumed security duties on 26 March under Commander, Army Garrison Force and Island Command (Task Group 10.16) [[bk:rottman-usmc:350]]."
+    }
    ]
   },
   {
@@ -7348,7 +8514,22 @@
    "src": [
     "bk:morton-strategy:502",
     "bk:morton-strategy:581",
-    "bk:morton-strategy:582"
+    "bk:morton-strategy:582",
+    "bk:rottman-usmc:290"
+   ],
+   "under": [
+    {
+     "from": "1943-06-30",
+     "id": null,
+     "name": "Kiriwina Force",
+     "note": "The 148th Field Artillery Battalion belonged to the Kiriwina Force, one of two task forces of about regimental size for Woodlark and Kiriwina [[bk:morton-strategy:502]]. Rottman's list of the Leatherback Task Force does not include it [[bk:rottman-usmc:290]]."
+    },
+    {
+     "from": "1943-12-15",
+     "id": null,
+     "name": "Arawe force (Brig. Gen. Cunningham)",
+     "note": "Arawe was taken by a force built around the 112th Cavalry and the 148th Field Artillery Battalion under Brig. Gen. Julian W. Cunningham, with the assault units assigned to ALAMO Force [[bk:morton-strategy:581]]."
+    }
    ]
   },
   {
@@ -7485,6 +8666,20 @@
     "bk:morton-strategy:509",
     "bk:morton-strategy:510",
     "bk:morton-strategy:511"
+   ],
+   "under": [
+    {
+     "from": "~1943-07-15",
+     "id": null,
+     "name": "General Harmon, as Halsey's deputy for ground operations",
+     "note": "Griswold formally took over control of ground operations on New Georgia under Harmon at 2400 on 15 July 1943 [[bk:morton-strategy:511]]; Rottman says the Marine units there served under the Army's XIV Corps [[bk:rottman-usmc:283]]. Morton says Halsey made Harmon his deputy for ground operations on New Georgia, as later on Bougainville [[bk:morton-strategy:578]]. The pages do not say that Harmon's own command, the U.S. Army Forces in the South Pacific Area, held this control, so no record is linked. The date is approximate: Morton gives it for Griswold taking over the Occupation Force."
+    },
+    {
+     "from": "1943-12-15",
+     "id": null,
+     "name": "General Harmon, as Halsey's deputy for ground operations",
+     "note": "When XIV Corps took over from I Marine Amphibious Corps on Bougainville on 15 December 1943, Halsey made Harmon his deputy for ground operations there, as on New Georgia [[bk:morton-strategy:578]]."
+    }
    ]
   },
   {
@@ -7537,7 +8732,15 @@
    "fate": "ally",
    "note": "",
    "src": [
-    "bk:rottman-usmc:136"
+    "bk:rottman-usmc:136",
+    "bk:rottman-usmc:201"
+   ],
+   "under": [
+    {
+     "from": "1943-08-09",
+     "id": "al-us-4mardiv",
+     "note": "Assigned to the 4th Marine Division. [[bk:rottman-usmc:201]]"
+    }
    ]
   },
   {
@@ -7574,7 +8777,21 @@
    "src": [
     "bk:morton-strategy:407",
     "bk:morton-strategy:502",
-    "bk:morton-strategy:503"
+    "bk:morton-strategy:503",
+    "bk:rottman-usmc:290"
+   ],
+   "under": [
+    {
+     "from": "1943-02-17",
+     "id": "al-us-6army",
+     "note": "When Krueger took command of Sixth Army on 17 February 1943 Morton lists it as consisting of these units, already in the area, including the 158th Infantry Regiment, at Port Moresby [[bk:morton-strategy:407]]."
+    },
+    {
+     "from": "1943-06-30",
+     "id": null,
+     "name": "Kiriwina Force",
+     "note": "The 158th Infantry (less the 2d Battalion) with the 148th Field Artillery Battalion formed the Kiriwina Force, one of two task forces of about regimental size, one for Woodlark and one for Kiriwina [[bk:morton-strategy:502]]. Rottman calls the Woodlark and Kiriwina operation a Sixth Army operation and names a Leatherback Task Force, but the force he lists under that name does not include the 158th [[bk:rottman-usmc:290]]."
+    }
    ]
   },
   {
@@ -7601,7 +8818,15 @@
    "note": "",
    "src": [
     "bk:rottman-usmc:314",
-    "bk:rottman-usmc:212"
+    "bk:rottman-usmc:212",
+    "bk:rottman-usmc:313"
+   ],
+   "under": [
+    {
+     "from": "~1944-02-01",
+     "id": "al-us-4mardiv",
+     "note": "Listed as the Garrison Force in the Support Group of the 4th Marine Division (Reinforced) for Roi-Namur. [[bk:rottman-usmc:314; bk:rottman-usmc:313]]"
+    }
    ]
   },
   {
@@ -7618,16 +8843,33 @@
      "Guadalcanal (6th Marine Division forming)",
      160.0,
      -9.4,
-     "The regiment was activated in October 1944 with the 6th Marine Division on Guadalcanal; it reached Okinawa only with the landing of 1 April 1945. [[bk:rottman-usmc:139]] Activated Oct 44 from the infantry regimental pack howitzer battalions. Artillery of the 6th Marine Division on Okinawa from the landing on 1 April 1945. [[bk:rottman-usmc:139]]",
+     "The regiment was activated in October 1944 with the 6th Marine Division on Guadalcanal; it reached Okinawa only with the landing of 1 April 1945. [[bk:rottman-usmc:139]] Activated Oct 44 from the infantry regimental pack howitzer battalions. [[bk:rottman-usmc:139]]",
      true,
      "1945-03-14"
+    ],
+    [
+     "1945-04-01",
+     "Okinawa (6th Marine Division)",
+     127.8,
+     26.45,
+     "Artillery of the 6th Marine Division on Okinawa from the landing on 1 April 1945. [[bk:rottman-usmc:139]]",
+     true,
+     "1945-06-21"
     ]
    ],
-   "end": "1945-03-14",
+   "end": "1945-06-21",
    "fate": "ally",
    "note": "",
    "src": [
-    "bk:rottman-usmc:139"
+    "bk:rottman-usmc:139",
+    "bk:rottman-usmc:201"
+   ],
+   "under": [
+    {
+     "from": "1944-10-23",
+     "id": "al-us-6mardiv",
+     "note": "Reactivated on Guadalcanal and assigned to the 6th Marine Division. [[bk:rottman-usmc:201]]"
+    }
    ]
   },
   {
@@ -7685,6 +8927,13 @@
     "bk:morton-strategy:345",
     "bk:rottman-usmc:278",
     "bk:morton-strategy:342"
+   ],
+   "under": [
+    {
+     "from": "1942-10-13",
+     "id": "al-us-americal",
+     "note": "The 164th Infantry, the first Army unit on Guadalcanal, landed on 13 October 1942 ahead of its parent Americal Division [[bk:rottman-usmc:279; bk:morton-strategy:342]]. Rottman adds that the Army units were initially attached to the Advance Echelon, 2d Marine Division, and reverted to Americal control on 9 December 1942 [[bk:rottman-usmc:279]]; he gives no date for the attachment."
+    }
    ]
   },
   {
@@ -7723,7 +8972,16 @@
     "bk:rottman-usmc:305",
     "en:Battle of Makin",
     "en:Battle of Saipan",
-    "bk:morton-strategy:573"
+    "bk:morton-strategy:573",
+    "bk:rottman-usmc:327",
+    "bk:rottman-usmc:372"
+   ],
+   "under": [
+    {
+     "from": "~1943-11-20",
+     "id": "al-us-27infdiv",
+     "note": "The Makin landing was made by the 165th Infantry Regiment (Reinforced) as Northern Landing Force, 27th Infantry Division [[bk:rottman-usmc:300]]. The 165th RCT landed on Saipan on 16 June 1944 and on Okinawa it is listed with the division [[bk:rottman-usmc:327; bk:rottman-usmc:372]]."
+    }
    ]
   },
   {
@@ -7740,12 +8998,21 @@
      "Russell Islands",
      159.1,
      -9.07,
-     "With the 43rd Division in the Russells from 21 February 1943; New Georgia is a separate station from 30 June. [[bk:morton-strategy:390]] 43d Infantry Division; Russells Feb 43, Zanana Beach 2 Jul, Munda; 169th took Baanga 13-20 Aug, 172d landed Arundel 27 Aug, secured 21 Sep 43. Landed with the 43rd Division from 30 June 1943; took Baanga 13–20 August. [[bk:rottman-usmc:282; bk:rottman-usmc:286; bk:rottman-usmc:287]] Morton differs: This entry puts the 169th at New Georgia coordinates from 21 February 1943. Morton puts the 43d Division in the Russell Islands from 21 February and on New Georgia only from 30 June. For Feb to June the position should be the Russells (about 159.1 E, 9.07 S). [[bk:morton-strategy:388; bk:morton-strategy:504]]",
+     "With the 43rd Division in the Russells from 21 February 1943; New Georgia is a separate station from 30 June. [[bk:morton-strategy:390]] 43d Infantry Division; Russells Feb 43, Zanana Beach 2 Jul, Munda; 169th took Baanga 13-20 Aug, 172d landed Arundel 27 Aug, secured 21 Sep 43. [[bk:rottman-usmc:282; bk:rottman-usmc:286; bk:rottman-usmc:287]] Morton differs: This entry puts the 169th at New Georgia coordinates from 21 February 1943. Morton puts the 43d Division in the Russell Islands from 21 February and on New Georgia only from 30 June. For Feb to June the position should be the Russells (about 159.1 E, 9.07 S). [[bk:morton-strategy:388; bk:morton-strategy:504]]",
      true,
      "1943-06-29"
+    ],
+    [
+     "1943-06-30",
+     "New Georgia (Zanana, Munda, Baanga)",
+     157.26,
+     -8.33,
+     "Landed with the 43rd Division from 30 June 1943; took Baanga 13–20 August. [[bk:rottman-usmc:286]]",
+     true,
+     "1943-09-21"
     ]
    ],
-   "end": "1943-06-29",
+   "end": "1943-09-21",
    "fate": "ally",
    "note": "",
    "src": [
@@ -7754,7 +9021,15 @@
     "bk:rottman-usmc:287",
     "bk:morton-strategy:390",
     "bk:morton-strategy:388",
-    "bk:morton-strategy:504"
+    "bk:morton-strategy:504",
+    "bk:rottman-usmc:283"
+   ],
+   "under": [
+    {
+     "from": "~1943-02-22",
+     "id": "al-us-43infdiv",
+     "note": "The 169th Regimental Combat Team came ashore in the Russells on 22 February 1943 with the 43d Division, and is listed with the 43d on New Georgia [[bk:rottman-usmc:282; bk:rottman-usmc:283]]."
+    }
    ]
   },
   {
@@ -7780,12 +9055,21 @@
      "Russell Islands",
      159.1,
      -9.07,
-     "With the 43rd Division in the Russells from 21 February 1943; Rendova and New Georgia are a separate station from 30 June. [[bk:morton-strategy:390]] 43d Infantry Division; Russells Feb 43, Zanana Beach 2 Jul, Munda; 169th took Baanga 13-20 Aug, 172d landed Arundel 27 Aug, secured 21 Sep 43. The specially trained 'Barracudas' (C and G Companies of the 172d) were to cover the main landing at Rendova on D-day, 30 June 1943, but came ashore some miles from their beach. The 120-man Japanese garrison was surprised and the assault force was ashore by 0800. Landed on Rendova on 30 June 1943, then fought on New Georgia; landed on Arundel on 27 August. [[bk:rottman-usmc:282; bk:rottman-usmc:286; bk:rottman-usmc:287; bk:morton-strategy:507; bk:morton-strategy:505]] Morton differs: Same problem as the 169th. Morton says the 172d Regimental Combat Team went to Espiritu Santo in late 1942 and that its C and G Companies landed at Rendova on 30 June 1943. Morton does not place the 172d in the Russells, and this entry's New Georgia position for February to June is not supported. [[bk:morton-strategy:328; bk:morton-strategy:507]]",
-     false,
+     "With the 43rd Division in the Russells from 21 February 1943; Rendova and New Georgia are a separate station from 30 June. [[bk:morton-strategy:390]] 43d Infantry Division; Russells Feb 43, Zanana Beach 2 Jul, Munda; 169th took Baanga 13-20 Aug, 172d landed Arundel 27 Aug, secured 21 Sep 43. [[bk:rottman-usmc:282; bk:rottman-usmc:286; bk:rottman-usmc:287]] Morton differs: Same problem as the 169th. Morton says the 172d Regimental Combat Team went to Espiritu Santo in late 1942 and that its C and G Companies landed at Rendova on 30 June 1943. Morton does not place the 172d in the Russells, and this entry's New Georgia position for February to June is not supported. [[bk:morton-strategy:328; bk:morton-strategy:507]]",
+     true,
      "1943-06-29"
+    ],
+    [
+     "1943-06-30",
+     "Rendova, New Georgia",
+     157.33,
+     -8.53,
+     "The specially trained 'Barracudas' (C and G Companies of the 172d) were to cover the main landing at Rendova on D-day, 30 June 1943, but came ashore some miles from their beach. The 120-man Japanese garrison was surprised and the assault force was ashore by 0800. Landed on Rendova on 30 June 1943, then fought on New Georgia; landed on Arundel on 27 August. [[bk:morton-strategy:507; bk:morton-strategy:505; bk:rottman-usmc:286]]",
+     false,
+     "1943-09-21"
     ]
    ],
-   "end": "1943-06-29",
+   "end": "1943-09-21",
    "fate": "ally",
    "note": "",
    "src": [
@@ -7795,7 +9079,15 @@
     "bk:rottman-usmc:287",
     "bk:morton-strategy:507",
     "bk:morton-strategy:505",
-    "bk:morton-strategy:390"
+    "bk:morton-strategy:390",
+    "bk:rottman-usmc:283"
+   ],
+   "under": [
+    {
+     "from": "~1943-06-21",
+     "id": "al-us-43infdiv",
+     "note": "The 172d is listed among the 43d Infantry Division's regiments on New Georgia (operations from 21 June 1943) [[bk:rottman-usmc:283]]."
+    }
    ]
   },
   {
@@ -7822,6 +9114,19 @@
    "note": "",
    "src": [
     "bk:rottman-usmc:220"
+   ],
+   "under": [
+    {
+     "from": "1943-01-12",
+     "id": "al-us-1mardiv",
+     "note": "Activated and assigned to the 1st Marine Division. [[bk:rottman-usmc:220]]"
+    },
+    {
+     "from": "1944-06-30",
+     "id": null,
+     "name": null,
+     "note": "Regiment deactivated; its engineer and pioneer battalions stayed with the division. [[bk:rottman-usmc:220]]"
+    }
    ]
   },
   {
@@ -7850,7 +9155,25 @@
     "bk:rottman-usmc:278",
     "bk:rottman-usmc:134",
     "bk:morton-strategy:350",
-    "bk:morton-strategy:209"
+    "bk:morton-strategy:209",
+    "bk:rottman-usmc:279"
+   ],
+   "under": [
+    {
+     "from": "~1942-11-12",
+     "id": "al-us-americal",
+     "note": "The 182d Infantry (less its 3d Battalion) is listed as an Americal Division regiment on Guadalcanal, arriving 12 November 1942 [[bk:rottman-usmc:278; bk:rottman-usmc:279]]. Rottman adds that the Army units were initially attached to the Advance Echelon, 2d Marine Division, and reverted to Americal control on 9 December 1942; he gives no date for the attachment [[bk:rottman-usmc:279]]."
+    },
+    {
+     "from": "1943-01-25",
+     "id": "al-us-cam-div",
+     "note": "The 182d Infantry (less its 3d Battalion) formed part of the Army component of the Composite Army-Marine Division with the 147th Infantry (less its 2d Battalion) and Americal artillery [[bk:rottman-usmc:134]]."
+    },
+    {
+     "from": "1943-02-09",
+     "id": "al-us-americal",
+     "note": "The CAM Division was dissolved on 9 February 1943 and its units returned to their respective formations [[bk:rottman-usmc:134]]."
+    }
    ]
   },
   {
@@ -7877,6 +9200,19 @@
    "note": "",
    "src": [
     "bk:rottman-usmc:220"
+   ],
+   "under": [
+    {
+     "from": "1942-09-08",
+     "id": "al-us-2mardiv",
+     "note": "Activated and assigned to the 2d Marine Division. [[bk:rottman-usmc:220]]"
+    },
+    {
+     "from": "1944-08-16",
+     "id": null,
+     "name": null,
+     "note": "Regiment deactivated; its engineer and pioneer battalions stayed with the division. [[bk:rottman-usmc:220]]"
+    }
    ]
   },
   {
@@ -7905,6 +9241,14 @@
     "bk:rottman-usmc:291",
     "bk:rottman-usmc:292",
     "bk:morton-strategy:575"
+   ],
+   "under": [
+    {
+     "from": "~1943-10-27",
+     "id": null,
+     "name": "8th Brigade Group, 3rd New Zealand Division",
+     "note": "The landing force in the Treasury Islands was the 8th Brigade Group, 3rd New Zealand Division, with U.S. Army and Navy attachments from IMAC; the 198th Coast Artillery (Antiaircraft) is listed in the U.S. contingent [[bk:rottman-usmc:291]]."
+    }
    ]
   },
   {
@@ -7931,6 +9275,19 @@
    "note": "",
    "src": [
     "bk:rottman-usmc:220"
+   ],
+   "under": [
+    {
+     "from": "1942-09-16",
+     "id": "al-us-3mardiv",
+     "note": "Activated and assigned to the 3d Marine Division. [[bk:rottman-usmc:220]]"
+    },
+    {
+     "from": "1944-09-07",
+     "id": null,
+     "name": null,
+     "note": "Regiment deactivated; its engineer and pioneer battalions stayed with the division. [[bk:rottman-usmc:220]]"
+    }
    ]
   },
   {
@@ -8003,7 +9360,27 @@
     "bk:rottman-usmc:318",
     "bk:rottman-usmc:123",
     "bk:morton-strategy:575",
-    "bk:morton-strategy:578"
+    "bk:morton-strategy:578",
+    "bk:rottman-usmc:109"
+   ],
+   "under": [
+    {
+     "from": "1942-10-01",
+     "id": null,
+     "name": null,
+     "note": "Established at San Diego as I Marine Amphibious Corps. Not known from the sources used. [[bk:rottman-usmc:107]]"
+    },
+    {
+     "from": "1944-03-25",
+     "id": "al-us-poa",
+     "note": "IMAC was placed under the command of the Pacific Ocean Areas. [[bk:rottman-usmc:108]]"
+    },
+    {
+     "from": "1944-04-15",
+     "id": null,
+     "name": null,
+     "note": "IMAC's tactical elements were redesignated III Amphibious Corps. [[bk:rottman-usmc:108; bk:rottman-usmc:109]]"
+    }
    ]
   },
   {
@@ -8072,7 +9449,20 @@
     "en:Battle of Leyte",
     "en:Battle of Manila (1945)",
     "en:Battle of Luzon",
-    "bk:rottman-usmc:378"
+    "bk:rottman-usmc:378",
+    "bk:rottman-usmc:347"
+   ],
+   "under": [
+    {
+     "from": "~1943-07-01",
+     "id": "al-us-6army",
+     "note": "Morton says the 1st Cavalry Division was assigned to Sixth Army when it arrived in Australia in July 1943 (he gives the month only) [[bk:morton-strategy:407]]."
+    },
+    {
+     "from": "~1944-10-20",
+     "id": "al-us-10corps",
+     "note": "X Corps, with the 1st Cavalry and 24th Infantry Divisions, landed north of XXIV Corps on Leyte on 20 October 1944 [[bk:rottman-usmc:347]]."
+    }
    ]
   },
   {
@@ -8133,6 +9523,13 @@
     "en:Battle of Luzon",
     "ja:ルソン島の戦い",
     "bk:morton-strategy:313"
+   ],
+   "under": [
+    {
+     "from": "1943-02-17",
+     "id": "al-us-6army",
+     "note": "When Krueger took command of Sixth Army on 17 February 1943 Morton lists it as consisting of these units, already in the area, including Headquarters, I Corps, at Rockhampton [[bk:morton-strategy:407]]."
+    }
    ]
   },
   {
@@ -8165,7 +9562,16 @@
     "bk:rottman-usmc:264",
     "bk:rottman-usmc:210",
     "bk:morton-strategy:101",
-    "bk:morton-strategy:133"
+    "bk:morton-strategy:133",
+    "bk:rottman-usmc:265"
+   ],
+   "under": [
+    {
+     "from": "~1941-12-07",
+     "id": null,
+     "name": "Marine Forces, 14th Naval District",
+     "note": "The rear echelon at Pearl Harbor was part of Marine Forces, 14th Naval District. The Wake detachment was under the Officer in Charge, Naval Activities, Wake, a Navy commander subordinate to Hawaiian Sea Frontier. [[bk:rottman-usmc:264; bk:rottman-usmc:265; bk:rottman-usmc:266; bk:rottman-usmc:267]]"
+    }
    ]
   },
   {
@@ -8192,7 +9598,15 @@
    "note": "",
    "src": [
     "bk:rottman-usmc:273",
-    "bk:rottman-usmc:276"
+    "bk:rottman-usmc:276",
+    "bk:rottman-usmc:166"
+   ],
+   "under": [
+    {
+     "from": "1941-03-01",
+     "id": "al-us-1mardiv",
+     "note": "Reactivated on Culebra Island and assigned to the 1st Marine Division. [[bk:rottman-usmc:166]]"
+    }
    ]
   },
   {
@@ -8393,7 +9807,81 @@
     "bk:morton-strategy:305",
     "bk:morton-strategy:319",
     "bk:morton-strategy:320",
-    "bk:morton-strategy:325"
+    "bk:morton-strategy:325",
+    "bk:rottman-usmc:104",
+    "bk:rottman-usmc:106",
+    "bk:rottman-usmc:108"
+   ],
+   "under": [
+    {
+     "from": "1941-06-13",
+     "id": null,
+     "name": "I Corps (Provisional), Atlantic Fleet",
+     "note": "I Corps (Provisional), Atlantic Fleet was composed of the 1st Marine Division, the Army's 1st Division and other units. It was renamed several times (Atlantic Amphibious Force, then Amphibious Corps, Atlantic Fleet on 3 Mar 42). [[bk:rottman-usmc:104]]"
+    },
+    {
+     "from": "1942-05-19",
+     "id": null,
+     "name": null,
+     "note": "The division embarked at Norfolk on 19 May 42 for New Zealand. Not known from the sources used. [[bk:rottman-usmc:129]]"
+    },
+    {
+     "from": "1942-07-18",
+     "id": "al-us-sopacmarprovcorps",
+     "note": "The South Pacific Marine Provisional Corps was set up at Wellington to mount the division for Guadalcanal; the division was one of its units. [[bk:rottman-usmc:106; bk:rottman-usmc:107]]"
+    },
+    {
+     "from": "1942-08-07",
+     "id": null,
+     "name": "Task Force 62 (Amphibious Force, South Pacific Force)",
+     "note": "The provisional corps ceased to exist on landing. The division, as Marine Landing Forces (Task Force 62.8), was subordinate to the Amphibious Force, South Pacific Force (PhibForSoPac). [[bk:rottman-usmc:107; bk:rottman-usmc:273]]"
+    },
+    {
+     "from": "~1942-10-01",
+     "id": "al-us-1amphcorps",
+     "note": "Rottman lists the 1st Marine Division as attached to IMAC for 1942 to 1944. IMAC was formed on 1 Oct 42 and served first as a planning staff. This overlaps the dated entries before and after; Rottman also says the division served under MacArthur's GHQ after Guadalcanal. [[bk:rottman-usmc:108; bk:rottman-usmc:107; bk:rottman-usmc:129]]"
+    },
+    {
+     "from": "1942-12-09",
+     "id": "al-us-14corps",
+     "note": "All Marine forces on Guadalcanal fell under the Commanding General, Guadalcanal (Americal Division), whose command became XIV Corps on 2 Jan 43. Most of the 1st Marine Division left on 22 Dec. [[bk:rottman-usmc:279; bk:rottman-usmc:129]]"
+    },
+    {
+     "from": "~1942-12-22",
+     "id": "al-us-ghqswpa",
+     "note": "Rottman says that up to the end of the New Britain campaign in Apr 44 the division served under MacArthur's GHQ, Southwest Pacific Area, but dates no change. The date given is when the division left Guadalcanal for Australia. [[bk:rottman-usmc:129]]"
+    },
+    {
+     "from": "1943-12-26",
+     "id": "al-us-6army",
+     "note": "Landed at Cape Gloucester, New Britain, under the Sixth Army. [[bk:rottman-usmc:129]]"
+    },
+    {
+     "from": "~1944-05",
+     "id": "al-us-3amphcorps",
+     "note": "After moving to Pavuvu, the division was placed under the Commander in Chief, Pacific Ocean Areas, and attached to IIIAC. Rottman gives no day; the 40th Infantry Division relieved it between 23 Apr and 4 May 44. [[bk:rottman-usmc:129; bk:rottman-usmc:109]]"
+    },
+    {
+     "from": "1945-04-30",
+     "id": "al-us-24corps",
+     "note": "Attached to XXIV Corps on Okinawa from 30 Apr to 7 May 45. [[bk:rottman-usmc:129]]"
+    },
+    {
+     "from": "1945-05-07",
+     "id": "al-us-3amphcorps",
+     "note": "Back under IIIAC, which fought the Okinawa operation subordinate to Tenth Army with the 1st and 6th Marine Divisions. [[bk:rottman-usmc:129; bk:rottman-usmc:109]]"
+    },
+    {
+     "from": "1945-09-30",
+     "id": "al-us-3amphcorps",
+     "note": "Deployed to North China under IIIAC to disarm Japanese forces. [[bk:rottman-usmc:130; bk:rottman-usmc:109]]"
+    },
+    {
+     "from": "1946-06-10",
+     "id": null,
+     "name": "Marine Forces, China",
+     "note": "IIIAC was redesignated Marine Forces, China, and the division headquarters doubled as its headquarters. [[bk:rottman-usmc:130; bk:rottman-usmc:109]]"
+    }
    ]
   },
   {
@@ -8467,6 +9955,19 @@
     "bk:rottman-usmc:299",
     "bk:rottman-usmc:300",
     "bk:morton-strategy:575"
+   ],
+   "under": [
+    {
+     "from": "1943-04-01",
+     "id": "al-us-1amphcorps",
+     "note": "Activated from the IMAC Parachute Group and attached to IMAC. [[bk:rottman-usmc:178; bk:rottman-usmc:108]]"
+    },
+    {
+     "from": "1944-02-29",
+     "id": null,
+     "name": null,
+     "note": "Deactivated at San Diego. [[bk:rottman-usmc:178; bk:rottman-usmc:179]]"
+    }
    ]
   },
   {
@@ -8495,7 +9996,38 @@
     "bk:rottman-usmc:276",
     "bk:rottman-usmc:277",
     "bk:rottman-usmc:274",
-    "bk:rottman-usmc:278"
+    "bk:rottman-usmc:278",
+    "bk:rottman-usmc:179",
+    "bk:rottman-usmc:130",
+    "bk:rottman-usmc:178"
+   ],
+   "under": [
+    {
+     "from": "1941-08-15",
+     "id": "al-us-1mardiv",
+     "note": "Activated at Quantico on 15 Aug 41 and listed in the 1st Marine Division's 1941-42 organization. [[bk:rottman-usmc:179; bk:rottman-usmc:130]]"
+    },
+    {
+     "from": "1942-08-07",
+     "id": "al-us-1mardiv",
+     "note": "Landed at Gavutu-Tanambogo with the 1st Marine Division and took part in the Guadalcanal campaign from 7 Aug to 18 Sep 42. [[bk:rottman-usmc:274; bk:rottman-usmc:276]]"
+    },
+    {
+     "from": "1943-01",
+     "id": "al-us-1amphcorps",
+     "note": "Parachute battalions were transferred from the divisions to IMAC in Jan 43. [[bk:rottman-usmc:178]]"
+    },
+    {
+     "from": "1943-04-01",
+     "id": "al-us-1para",
+     "note": "Part of the 1st Marine Parachute Regiment from its activation. [[bk:rottman-usmc:178; bk:rottman-usmc:179]]"
+    },
+    {
+     "from": "1944-02-29",
+     "id": null,
+     "name": null,
+     "note": "Deactivated at San Diego. [[bk:rottman-usmc:179]]"
+    }
    ]
   },
   {
@@ -8512,19 +10044,42 @@
      "Bataan, main battle position west of Mt Natib",
      120.38,
      14.66,
-     "Morton says the Japanese attacked the first Bataan line on 9 January. MacArthur ordered the withdrawal to the reserve line on 24 January and it was occupied on 26 January. The earlier reading ran the corps on one site from 1 January to 9 April; the reserve-line row follows. [[bk:morton-strategy:183; bk:morton-strategy:184]] On the left of the Bataan line: three Philippine Army divisions, the 26th Cavalry (Philippine Scouts) and other troops, 22,500 men in all; Parker's corps on the right had four Philippine Army divisions and a Scout regiment, 25,000 men, with the Philippine Division in reserve. Held the left (west) side of the Bataan line with three Philippine Army divisions and the 26th Cavalry (PS), 22,500 men; withdrew to the reserve line by 24-26 January. Maj. Gen. Wainwright; three Philippine Army divisions, the 26th Cavalry (Philippine Scouts) and other troops, 22,500 men Three Philippine Army divisions, the 26th Cavalry (PS) and others, 22,500 men, held the west half of the line; outflanked 15-24 Jan and fell back to the reserve line. Corps pulled back along the coast after a Japanese block on the road on 21 Jan; line occupied 26 Jan. MacArthur ordered the withdrawal to the reserve line on 24 January 1942 and it was occupied on 26 January. From it, MacArthur wrote, there would be no further retreat. Wainwright commanded the corps until 12 March, then Brig. Gen. Albert M. Jones. [[bk:morton-strategy:182; bk:morton-strategy:184; bk:morton-strategy:183; bk:morton-strategy:196]] Morton: Wainwright's corps held the west side of Bataan with three Philippine Army divisions, the 26th Cavalry (Philippine Scouts) and others, 22,500 men. Wainwright left it in March to command Luzon Force, and Brig. Gen. Albert M. Jones took over. [[bk:morton-strategy:182; bk:morton-strategy:183; bk:morton-strategy:184; bk:morton-strategy:196]]",
+     "Morton says the Japanese attacked the first Bataan line on 9 January. MacArthur ordered the withdrawal to the reserve line on 24 January and it was occupied on 26 January. The earlier reading ran the corps on one site from 1 January to 9 April; the reserve-line row follows. [[bk:morton-strategy:183; bk:morton-strategy:184]] On the left of the Bataan line: three Philippine Army divisions, the 26th Cavalry (Philippine Scouts) and other troops, 22,500 men in all; Parker's corps on the right had four Philippine Army divisions and a Scout regiment, 25,000 men, with the Philippine Division in reserve. Held the left (west) side of the Bataan line with three Philippine Army divisions and the 26th Cavalry (PS), 22,500 men; withdrew to the reserve line by 24-26 January. Maj. Gen. Wainwright; three Philippine Army divisions, the 26th Cavalry (Philippine Scouts) and other troops, 22,500 men Three Philippine Army divisions, the 26th Cavalry (PS) and others, 22,500 men, held the west half of the line; outflanked 15-24 Jan and fell back to the reserve line. Corps pulled back along the coast after a Japanese block on the road on 21 Jan; line occupied 26 Jan. [[bk:morton-strategy:182; bk:morton-strategy:184; bk:morton-strategy:183]] Morton: Wainwright's corps held the west side of Bataan with three Philippine Army divisions, the 26th Cavalry (Philippine Scouts) and others, 22,500 men. Wainwright left it in March to command Luzon Force, and Brig. Gen. Albert M. Jones took over. [[bk:morton-strategy:182; bk:morton-strategy:183; bk:morton-strategy:184; bk:morton-strategy:196]]",
      true,
      "1942-01-25"
+    ],
+    [
+     "1942-01-26",
+     "Bataan, western end of the reserve line",
+     120.4,
+     14.6,
+     "MacArthur ordered the withdrawal to the reserve line on 24 January 1942 and it was occupied on 26 January. From it, MacArthur wrote, there would be no further retreat. Wainwright commanded the corps until 12 March, then Brig. Gen. Albert M. Jones. [[bk:morton-strategy:184; bk:morton-strategy:196]]",
+     true,
+     "1942-04-09"
     ]
    ],
-   "end": "1942-01-25",
+   "end": "1942-04-09",
    "fate": "ally",
    "note": "Start follows USAFFE field orders of 6-7 Jan 42; Luzon Force (King) took over from 11 Mar.",
    "src": [
     "bk:morton-strategy:182",
     "bk:morton-strategy:184",
     "bk:morton-strategy:183",
-    "bk:morton-strategy:196"
+    "bk:morton-strategy:196",
+    "bk:morton-strategy:197",
+    "bk:morton-strategy:195"
+   ],
+   "under": [
+    {
+     "from": "~1942-01-09",
+     "id": "al-us-usaffe",
+     "note": "Morton says that before the Luzon Force was created the direction of the fighting on Bataan by the two corps had been provided by USAFFE [[bk:morton-strategy:196]]. He names the two corps on the line when the Japanese attacked on 9 January [[bk:morton-strategy:182; bk:morton-strategy:183]]; he gives no start date for the arrangement."
+    },
+    {
+     "from": "~1942-03-12",
+     "id": "al-us-luzonforce",
+     "note": "MacArthur set up the Luzon Force under Wainwright, to take effect the day after his departure; in effect an army headquarters directing two corps, with Brig. Gen. Albert M. Jones taking over I Corps [[bk:morton-strategy:196; bk:morton-strategy:197]]. MacArthur left on the evening of 11 March [[bk:morton-strategy:195]]. The date is approximate, as Morton gives only the rule and not the date the arrangement took effect."
+    }
    ]
   },
   {
@@ -8582,6 +10137,19 @@
     "bk:rottman-usmc:109",
     "en:Battle of Guam (1944)",
     "bk:rottman-usmc:139"
+   ],
+   "under": [
+    {
+     "from": "1944-04-19",
+     "id": "al-us-3amphcorps",
+     "note": "Formed on Guadalcanal under IIIAC auspices with the 4th and 22d Marines and subordinate to IIIAC at Guam. Rottman also says it was VAC's floating reserve at Saipan and landed on Guam 'under VAC', which disagrees with his IIIAC statements. [[bk:rottman-usmc:150; bk:rottman-usmc:109]]"
+    },
+    {
+     "from": "1944-09-07",
+     "id": null,
+     "name": null,
+     "note": "Reorganized and redesignated the 6th Marine Division. [[bk:rottman-usmc:150; bk:rottman-usmc:139]]"
+    }
    ]
   },
   {
@@ -8643,7 +10211,55 @@
     "bk:rottman-usmc:181",
     "bk:rottman-usmc:287",
     "bk:rottman-usmc:288",
-    "bk:morton-strategy:293"
+    "bk:morton-strategy:293",
+    "bk:rottman-usmc:180",
+    "bk:rottman-usmc:107",
+    "bk:rottman-usmc:273",
+    "bk:rottman-usmc:169"
+   ],
+   "under": [
+    {
+     "from": "~1942-02-16",
+     "id": null,
+     "name": "Amphibious Force, Atlantic Fleet (PhibForLantFlt)",
+     "note": "Redesignated a raider battalion on 16 Feb 42 and attached to PhibForLantFlt; Rottman gives no day for the attachment. [[bk:rottman-usmc:180; bk:rottman-usmc:181]]"
+    },
+    {
+     "from": "1942-04-28",
+     "id": "al-us-3marbde",
+     "note": "Attached to the 3d Marine Brigade, FMF in the Samoas from 28 Apr to 5 Jul 42. [[bk:rottman-usmc:150]]"
+    },
+    {
+     "from": "1942-07-05",
+     "id": null,
+     "name": null,
+     "note": "Left the brigade. Not known from the sources used. [[bk:rottman-usmc:150]]"
+    },
+    {
+     "from": "1942-07-18",
+     "id": "al-us-sopacmarprovcorps",
+     "note": "A unit of the South Pacific Marine Provisional Corps. [[bk:rottman-usmc:107]]"
+    },
+    {
+     "from": "1942-08-07",
+     "id": "al-us-1mardiv",
+     "note": "Landed at Tulagi with the 1st Marine Division; it took part in the Guadalcanal campaign from 7 Aug to 16 Oct 42. [[bk:rottman-usmc:273; bk:rottman-usmc:276]]"
+    },
+    {
+     "from": "~1942-10-01",
+     "id": "al-us-1amphcorps",
+     "note": "Rottman says the raider battalions were attached to IMAC upon its formation in Oct 42. The battalion's Guadalcanal service with the division ran to 16 Oct. [[bk:rottman-usmc:180; bk:rottman-usmc:276]]"
+    },
+    {
+     "from": "~1943-03",
+     "id": "al-us-1raiderreg",
+     "note": "The 1st Marine Raider Regiment was activated in Mar 43 to control the four raider battalions. [[bk:rottman-usmc:180]]"
+    },
+    {
+     "from": "1944-02-01",
+     "id": "al-us-4mar",
+     "note": "Redesignated 1st Battalion, 4th Marines. [[bk:rottman-usmc:181; bk:rottman-usmc:169]]"
+    }
    ]
   },
   {
@@ -8670,7 +10286,23 @@
    "note": "",
    "src": [
     "bk:dunnigan-encyc",
-    "bk:rottman-usmc:280"
+    "bk:rottman-usmc:280",
+    "bk:rottman-usmc:181",
+    "bk:rottman-usmc:278",
+    "bk:rottman-usmc:276"
+   ],
+   "under": [
+    {
+     "from": "1942-09-03",
+     "id": "al-us-1mardiv",
+     "note": "Provisional battalion of the combat-depleted 1st Raider and 1st Parachute Battalions, under the commander of the 1st Raider Battalion, within the 1st Marine Division at Guadalcanal. It fought at Tasimboko and Bloody Ridge. [[bk:rottman-usmc:181; bk:rottman-usmc:278; bk:rottman-usmc:276]]"
+    },
+    {
+     "from": "1942-09-17",
+     "id": null,
+     "name": null,
+     "note": "Provisional battalion ended; the companies kept their original designations. [[bk:rottman-usmc:181]]"
+    }
    ]
   },
   {
@@ -8704,7 +10336,27 @@
     "bk:rottman-usmc:182",
     "bk:morton-strategy:504",
     "bk:morton-strategy:506",
-    "bk:morton-strategy:507"
+    "bk:morton-strategy:507",
+    "bk:rottman-usmc:285",
+    "bk:rottman-usmc:169"
+   ],
+   "under": [
+    {
+     "from": "~1943-03-15",
+     "id": "al-us-1amphcorps",
+     "note": "Activated in Mar 43 to control the four raider battalions and attached to IMAC; the date is the first commander's. [[bk:rottman-usmc:180; bk:rottman-usmc:182]]"
+    },
+    {
+     "from": "~1943-07-05",
+     "id": "al-us-43infdiv",
+     "note": "Commanded the Northern Landing Group on New Georgia, part of the Munda-Bairoko Occupation Force under the Commanding General, New Georgia Occupation Force and 43d Infantry Division; the date is the landing. [[bk:rottman-usmc:286; bk:rottman-usmc:285]]"
+    },
+    {
+     "from": "1944-02-01",
+     "id": null,
+     "name": null,
+     "note": "The regiment's assets were used to reconstitute the 4th Marines on this date, a separate regiment, so the regiment itself ends here. Not known from the sources used for any higher command. [[bk:rottman-usmc:169]]"
+    }
    ]
   },
   {
@@ -8760,7 +10412,26 @@
    "src": [
     "bk:rottman-usmc:134",
     "bk:rottman-usmc:135",
-    "bk:rottman-usmc:294"
+    "bk:rottman-usmc:294",
+    "bk:rottman-usmc:174"
+   ],
+   "under": [
+    {
+     "from": "1942-09-16",
+     "id": "al-us-3mardiv",
+     "note": "Assigned to the 3d Marine Division on its activation. [[bk:rottman-usmc:174]]"
+    },
+    {
+     "from": "1943-01",
+     "id": null,
+     "name": null,
+     "note": "Served as a separate regiment from Jan to Jun 43. Not known from the sources used. [[bk:rottman-usmc:174]]"
+    },
+    {
+     "from": "~1943-06",
+     "id": "al-us-3mardiv",
+     "note": "Again assigned to the 3d Marine Division; Rottman gives only the end of the Jan to Jun 43 separate period. [[bk:rottman-usmc:174]]"
+    }
    ]
   },
   {
@@ -8864,7 +10535,46 @@
     "bk:rottman-usmc:150",
     "en:Battle of Guam (1944)",
     "en:Battle of Okinawa",
-    "bk:rottman-usmc:111"
+    "bk:rottman-usmc:111",
+    "bk:rottman-usmc:174"
+   ],
+   "under": [
+    {
+     "from": "1942-06-01",
+     "id": "al-us-defforcesamoa",
+     "note": "Organized as a reinforced regiment and assigned to Defense Force, Samoan Group. [[bk:rottman-usmc:174]]"
+    },
+    {
+     "from": "1942-07-29",
+     "id": "al-us-3marbde",
+     "note": "Attached to the Defense Force's 3d Marine Brigade from 29 Jul 42 to 23 May 43. [[bk:rottman-usmc:174; bk:rottman-usmc:149]]"
+    },
+    {
+     "from": "1943-05-23",
+     "id": "al-us-defforcesamoa",
+     "note": "Relieved from the brigade and remained at Apia directly under Defense Force control until mid-Nov 43. Another page says it was detached from the Defense Force on 31 Oct 43. [[bk:rottman-usmc:149; bk:rottman-usmc:174]]"
+    },
+    {
+     "from": "1943-11",
+     "id": "al-us-tg1vac",
+     "note": "Reassigned to Tactical Group 1, VAC in mid-Nov 43; the group was formed around it on 1 Nov 43. [[bk:rottman-usmc:174; bk:rottman-usmc:152]]"
+    },
+    {
+     "from": "1944-03-22",
+     "id": null,
+     "name": null,
+     "note": "Tactical Group 1 was disbanded and the regiment moved to Guadalcanal. Not known from the sources used. [[bk:rottman-usmc:153]]"
+    },
+    {
+     "from": "1944-04-19",
+     "id": "al-us-1provmarbde",
+     "note": "Reassigned to the 1st Provisional Marine Brigade. [[bk:rottman-usmc:174; bk:rottman-usmc:150]]"
+    },
+    {
+     "from": "1944-09-07",
+     "id": "al-us-6mardiv",
+     "note": "Reassigned to the 6th Marine Division. [[bk:rottman-usmc:174; bk:rottman-usmc:139]]"
+    }
    ]
   },
   {
@@ -8892,7 +10602,21 @@
    "src": [
     "bk:rottman-usmc:136",
     "bk:rottman-usmc:313",
-    "bk:rottman-usmc:315"
+    "bk:rottman-usmc:315",
+    "bk:rottman-usmc:175",
+    "bk:rottman-usmc:135"
+   ],
+   "under": [
+    {
+     "from": "1942-07-22",
+     "id": "al-us-3mardiv",
+     "note": "Activated and assigned to the 3d Marine Division. Another page says it was not assigned until Sep 42. [[bk:rottman-usmc:175; bk:rottman-usmc:136; bk:rottman-usmc:135]]"
+    },
+    {
+     "from": "1943-02-15",
+     "id": "al-us-4mardiv",
+     "note": "Reassigned to the 4th Marine Division, replaced in the 3d by the 3d Marines. [[bk:rottman-usmc:175; bk:rottman-usmc:135]]"
+    }
    ]
   },
   {
@@ -8947,6 +10671,18 @@
     "bk:hayashi-kogun:213",
     "bk:rottman-usmc:129",
     "bk:rottman-usmc:130"
+   ],
+   "under": [
+    {
+     "from": "1944-10-20",
+     "id": "al-us-6army",
+     "note": "XXIV Corps (VAC Artillery, 7th and 96th Infantry Divisions, 20th Armored Group) landed on Leyte's east coast under Sixth Army [[bk:rottman-usmc:347]]."
+    },
+    {
+     "from": "~1945-03-26",
+     "id": "al-us-10army",
+     "note": "For Okinawa, IIIAC was subordinate to Tenth Army along with the Army's XXIV Corps (Southern Landing Force); the operation began on 24 March 1945 and Kerama Retto fell to its 77th Division from 26 March [[bk:rottman-usmc:358]]. The date is approximate, taken from the first landings."
+    }
    ]
   },
   {
@@ -8982,7 +10718,22 @@
    "note": "Corps Artillery of the Army corps that later fought on Okinawa.",
    "src": [
     "en:Battle of Saipan",
-    "en:Battle of Tinian"
+    "en:Battle of Tinian",
+    "bk:rottman-usmc:347",
+    "bk:rottman-usmc:111"
+   ],
+   "under": [
+    {
+     "from": "~1944-06-15",
+     "id": "al-us-5amphcorps",
+     "note": "XXIV Corps Artillery was cross-attached to V Amphibious Corps for the Marianas operation [[bk:rottman-usmc:347; bk:rottman-usmc:111]]. The date is the start of the operation, 15 June 1944."
+    },
+    {
+     "from": "1944-08-02",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    }
    ]
   },
   {
@@ -9042,6 +10793,18 @@
     "bk:rottman-usmc:348",
     "en:Battle of Leyte",
     "en:Battle of Mindanao"
+   ],
+   "under": [
+    {
+     "from": "~1943-05-01",
+     "id": "al-us-6army",
+     "note": "Morton says the 24th Infantry Division was assigned to Sixth Army when it arrived in Australia in May 1943 (he gives the month only) [[bk:morton-strategy:407]]."
+    },
+    {
+     "from": "~1944-10-20",
+     "id": "al-us-10corps",
+     "note": "X Corps, with the 1st Cavalry and 24th Infantry Divisions, landed north of XXIV Corps on Leyte on 20 October 1944 [[bk:rottman-usmc:347]]."
+    }
    ]
   },
   {
@@ -9096,7 +10859,15 @@
    "src": [
     "bk:rottman-usmc:136",
     "bk:rottman-usmc:313",
-    "bk:rottman-usmc:315"
+    "bk:rottman-usmc:315",
+    "bk:rottman-usmc:175"
+   ],
+   "under": [
+    {
+     "from": "1943-03-26",
+     "id": "al-us-4mardiv",
+     "note": "Activated from three separate battalions and assigned to the 4th Marine Division. [[bk:rottman-usmc:175]]"
+    }
    ]
   },
   {
@@ -9155,6 +10926,13 @@
     "bk:morton-strategy:510",
     "bk:morton-strategy:560",
     "bk:morton-strategy:562"
+   ],
+   "under": [
+    {
+     "from": "~1943-01-07",
+     "id": "al-us-14corps",
+     "note": "The 25th Division is listed under XIV Corps Infantry on Guadalcanal, with 12,629 men on 7 January 1943 [[bk:rottman-usmc:279]]."
+    }
    ]
   },
   {
@@ -9182,7 +10960,15 @@
    "src": [
     "bk:rottman-usmc:136",
     "bk:rottman-usmc:313",
-    "bk:rottman-usmc:315"
+    "bk:rottman-usmc:315",
+    "bk:rottman-usmc:176"
+   ],
+   "under": [
+    {
+     "from": "1943-05-01",
+     "id": "al-us-4mardiv",
+     "note": "Activated and assigned to the 4th Marine Division. [[bk:rottman-usmc:176]]"
+    }
    ]
   },
   {
@@ -9208,7 +10994,39 @@
    "fate": "ally",
    "note": "",
    "src": [
-    "bk:rottman-usmc:138"
+    "bk:rottman-usmc:138",
+    "bk:rottman-usmc:176",
+    "bk:rottman-usmc:150",
+    "bk:rottman-usmc:139"
+   ],
+   "under": [
+    {
+     "from": "1944-01-10",
+     "id": "al-us-5mardiv",
+     "note": "Activated and assigned to the 5th Marine Division. [[bk:rottman-usmc:176]]"
+    },
+    {
+     "from": "1944-07-22",
+     "id": "al-us-1provmarbde",
+     "note": "Sailed as a reserve for the 1st Provisional Marine Brigade at Guam and was detached from the division between Jul and Aug 44. [[bk:rottman-usmc:138; bk:rottman-usmc:150; bk:rottman-usmc:176]]"
+    },
+    {
+     "from": "1944-07-31",
+     "id": null,
+     "name": null,
+     "note": "Not needed on Guam, it landed at Hilo at the end of the month. Not known from the sources used. Rottman does not date its return to the division. [[bk:rottman-usmc:138; bk:rottman-usmc:150]]"
+    },
+    {
+     "from": "~1945-02-19",
+     "id": "al-us-5mardiv",
+     "note": "Rottman lists the regiment in the 5th Marine Division's organization for 1944 to 1946; the date is the Iwo Jima landing. [[bk:rottman-usmc:138; bk:rottman-usmc:139]]"
+    },
+    {
+     "from": "1945-10-19",
+     "id": null,
+     "name": "Fleet Marine Force, Pacific",
+     "note": "Detached from the division and attached to FMFPac for island occupation duty. [[bk:rottman-usmc:176]]"
+    }
    ]
   },
   {
@@ -9305,7 +11123,37 @@
     "bk:rottman-usmc:318",
     "bk:morton-strategy:207",
     "bk:morton-strategy:573",
-    "bk:morton-strategy:489"
+    "bk:morton-strategy:489",
+    "bk:rottman-usmc:111"
+   ],
+   "under": [
+    {
+     "from": "~1943-11-20",
+     "id": "al-us-5amphcorps",
+     "note": "Rottman lists the 27th Infantry Division among the divisions attached to V Amphibious Corps for Makin and Saipan (1943-44); its 165th Infantry (Reinforced) was the Northern Landing Force on Makin [[bk:rottman-usmc:110; bk:rottman-usmc:111; bk:rottman-usmc:300]]. The date is the Makin landing."
+    },
+    {
+     "from": "1943-11-24",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1944-06-16",
+     "id": "al-us-5amphcorps",
+     "note": "The 27th Division came ashore on Saipan between 16 and 20 June 1944 under V Amphibious Corps as Expeditionary Troops Reserve (Task Group 56.3) [[bk:rottman-usmc:319; bk:rottman-usmc:327]]."
+    },
+    {
+     "from": "1944-07-10",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1945-04-09",
+     "id": "al-us-24corps",
+     "note": "The 27th Division, held in floating reserve until it landed on 9 April 1945, was assigned to XXIV Corps [[bk:rottman-usmc:372; bk:hayashi-kogun:213]]."
+    }
    ]
   },
   {
@@ -9331,7 +11179,15 @@
    "fate": "ally",
    "note": "",
    "src": [
-    "bk:rottman-usmc:138"
+    "bk:rottman-usmc:138",
+    "bk:rottman-usmc:176"
+   ],
+   "under": [
+    {
+     "from": "1944-01-10",
+     "id": "al-us-5mardiv",
+     "note": "Activated and assigned to the 5th Marine Division. [[bk:rottman-usmc:176]]"
+    }
    ]
   },
   {
@@ -9357,7 +11213,15 @@
    "fate": "ally",
    "note": "",
    "src": [
-    "bk:rottman-usmc:138"
+    "bk:rottman-usmc:138",
+    "bk:rottman-usmc:177"
+   ],
+   "under": [
+    {
+     "from": "1944-02-08",
+     "id": "al-us-5mardiv",
+     "note": "Activated and assigned to the 5th Marine Division. [[bk:rottman-usmc:177]]"
+    }
    ]
   },
   {
@@ -9384,7 +11248,27 @@
    "note": "",
    "src": [
     "bk:rottman-usmc:139",
-    "bk:rottman-usmc:186"
+    "bk:rottman-usmc:186",
+    "bk:rottman-usmc:177",
+    "bk:rottman-usmc:150"
+   ],
+   "under": [
+    {
+     "from": "1944-05-01",
+     "id": null,
+     "name": null,
+     "note": "Activated as a separate reinforced regiment; its 1st Battalion was attached to the 4th Marine Division from May 44. Not known from the sources used for the regiment as a whole. [[bk:rottman-usmc:177]]"
+    },
+    {
+     "from": "~1944-08-25",
+     "id": "al-us-1provmarbde",
+     "note": "The 29th Marines and other units were attached to the 1st Provisional Marine Brigade in late Aug 44; Rottman gives no day. [[bk:rottman-usmc:150]]"
+    },
+    {
+     "from": "1944-09-10",
+     "id": "al-us-6mardiv",
+     "note": "Reassigned to the 6th Marine Division with the 1st Battalion on 10 Sep 44. The division itself was activated on 7 Sep 44, and another page lists the 29th Marines among its units. [[bk:rottman-usmc:177; bk:rottman-usmc:139]]"
+    }
    ]
   },
   {
@@ -9442,6 +11326,13 @@
     "bk:morton-strategy:581",
     "en:Battle of Leyte",
     "bk:morton-strategy:503"
+   ],
+   "under": [
+    {
+     "from": "1943-02-17",
+     "id": "al-us-6army",
+     "note": "When Krueger took command of Sixth Army on 17 February 1943 Morton lists it as consisting of these units, already in the area, including the 2d Engineer Special Brigade, in Australia [[bk:morton-strategy:407]]."
+    }
    ]
   },
   {
@@ -9486,7 +11377,26 @@
     "bk:rottman-usmc:183",
     "bk:rottman-usmc:133",
     "bk:morton-strategy:319",
-    "bk:morton-strategy:320"
+    "bk:morton-strategy:320",
+    "bk:rottman-usmc:167",
+    "bk:rottman-usmc:129"
+   ],
+   "under": [
+    {
+     "from": "1941-02-01",
+     "id": "al-us-2mardiv",
+     "note": "Reactivated by splitting the 6th Marines and assigned to the 2d Marine Division. [[bk:rottman-usmc:167]]"
+    },
+    {
+     "from": "1942-07-26",
+     "id": "al-us-1mardiv",
+     "note": "Detached from its division in Jun 42, the regiment met the 1st Marine Division near Fiji on 26 Jul 42. A footnote dates its attachment to the 1st Marine Division from 26 Jul 42 to 4 Jan 43, while the regiment's own history gives Aug 42 to Jan 43; it landed on Guadalcanal and Tulagi under the division on 7 Aug. [[bk:rottman-usmc:131; bk:rottman-usmc:167; bk:rottman-usmc:273; bk:rottman-usmc:278]]"
+    },
+    {
+     "from": "1943-01-04",
+     "id": "al-us-2mardiv",
+     "note": "The Advance Echelon, 2d Marine Division, assumed command of the earlier arriving divisional elements on Guadalcanal. [[bk:rottman-usmc:129; bk:rottman-usmc:133]]"
+    }
    ]
   },
   {
@@ -9515,7 +11425,27 @@
     "bk:rottman-usmc:105",
     "bk:rottman-usmc:147",
     "bk:rottman-usmc:148",
-    "bk:morton-strategy:207"
+    "bk:morton-strategy:207",
+    "bk:rottman-usmc:106"
+   ],
+   "under": [
+    {
+     "from": "1941-12-24",
+     "id": null,
+     "name": null,
+     "note": "Formed around the 8th Marines by the 2d Marine Division; the pages used name no superior until 29 Apr 42. [[bk:rottman-usmc:147]]"
+    },
+    {
+     "from": "1942-04-29",
+     "id": "al-us-defforcesamoa",
+     "note": "The brigade and MAG-13 were placed under Defense Force, Samoan Group. [[bk:rottman-usmc:147; bk:rottman-usmc:106]]"
+    },
+    {
+     "from": "1943-03-31",
+     "id": null,
+     "name": null,
+     "note": "Brigade deactivated. [[bk:rottman-usmc:148]]"
+    }
    ]
   },
   {
@@ -9648,7 +11578,50 @@
     "bk:rottman-usmc:109",
     "bk:rottman-usmc:378",
     "bk:morton-strategy:573",
-    "bk:morton-strategy:569"
+    "bk:morton-strategy:569",
+    "bk:rottman-usmc:129",
+    "bk:rottman-usmc:279",
+    "bk:rottman-usmc:111"
+   ],
+   "under": [
+    {
+     "from": "1943-01-04",
+     "id": "al-us-14corps",
+     "note": "The Advance Echelon, headquarters of the division, assumed command of the earlier arriving divisional elements on Guadalcanal. All Marine forces there were under the Commanding General, Guadalcanal, then XIV Corps, which formed the Composite Army-Marine Division on 25 Jan 43. The echelon rejoined the rest of the division by 9 Feb. [[bk:rottman-usmc:129; bk:rottman-usmc:279; bk:rottman-usmc:134; bk:rottman-usmc:131]]"
+    },
+    {
+     "from": "1943-03-01",
+     "id": null,
+     "name": null,
+     "note": "The division reassembled at Wellington for rest and retraining. Not known from the sources used. [[bk:rottman-usmc:131]]"
+    },
+    {
+     "from": "~1943-11-20",
+     "id": "al-us-5amphcorps",
+     "note": "Rottman lists the division as attached to V Amphibious Corps from 1943 to 1946. The date given is the Tarawa assault, the first operation named. [[bk:rottman-usmc:111; bk:rottman-usmc:132]]"
+    },
+    {
+     "from": "~1945-04-01",
+     "id": "al-us-3amphcorps",
+     "note": "Designated IIIAC's floating reserve for the Okinawa assault, under Tenth Army. [[bk:rottman-usmc:132; bk:rottman-usmc:109]]"
+    },
+    {
+     "from": "1945-04-11",
+     "id": null,
+     "name": null,
+     "note": "Released from the Okinawa operation and returned to Saipan as an area reserve. Not known from the sources used. [[bk:rottman-usmc:109; bk:rottman-usmc:132]]"
+    },
+    {
+     "from": "1945-09-16",
+     "id": "al-us-5amphcorps",
+     "note": "Landed at Nagasaki with V Amphibious Corps for the occupation; the headquarters landed on 16 Sep and the main body on 23 Sep. [[bk:rottman-usmc:111; bk:rottman-usmc:132]]"
+    },
+    {
+     "from": "1945-12-31",
+     "id": null,
+     "name": null,
+     "note": "V Amphibious Corps was relieved of occupation duty on this date. Not known from the sources used. The division stayed until 15 Jul 46. [[bk:rottman-usmc:111; bk:rottman-usmc:132]]"
+    }
    ]
   },
   {
@@ -9676,7 +11649,33 @@
    "src": [
     "bk:rottman-usmc:292",
     "bk:rottman-usmc:293",
-    "bk:morton-strategy:575"
+    "bk:morton-strategy:575",
+    "bk:rottman-usmc:179",
+    "bk:rottman-usmc:132",
+    "bk:rottman-usmc:178"
+   ],
+   "under": [
+    {
+     "from": "1941-10-01",
+     "id": "al-us-2mardiv",
+     "note": "Activated at San Diego on 1 Oct 41 and listed in the 2d Marine Division's 1941-42 organization. [[bk:rottman-usmc:179; bk:rottman-usmc:132]]"
+    },
+    {
+     "from": "1943-01",
+     "id": "al-us-1amphcorps",
+     "note": "Parachute battalions were transferred from the divisions to IMAC in Jan 43. [[bk:rottman-usmc:178]]"
+    },
+    {
+     "from": "1943-04-01",
+     "id": "al-us-1para",
+     "note": "Part of the 1st Marine Parachute Regiment from its activation; the battalion made the Choiseul diversion in Oct 43 as part of it. [[bk:rottman-usmc:178; bk:rottman-usmc:292]]"
+    },
+    {
+     "from": "1944-02-29",
+     "id": null,
+     "name": null,
+     "note": "Deactivated at San Diego. [[bk:rottman-usmc:179]]"
+    }
    ]
   },
   {
@@ -9693,19 +11692,43 @@
      "Bataan, main battle position east of Mt Natib",
      120.55,
      14.72,
-     "as for I Corps. Parker's corps held the first line until the withdrawal of 24-26 January; the reserve-line row follows. [[bk:morton-strategy:183; bk:morton-strategy:184]] Held the right (Manila Bay) side of the Bataan line with four Philippine Army divisions and a Philippine Scout regiment (25,000 men); withdrew to the reserve line by 24-26 January. Maj. Gen. Parker; four Philippine Army divisions and a Philippine Scout regiment, 25,000 men; the Philippine Division was in reserve Four Philippine Army divisions and a Philippine Scout regiment, about 25,000 men, held the east half of the line. Held the right (Manila Bay) side of the Bataan line when the Japanese attack opened on 9 Jan; withdrew to the reserve line by 26 Jan. Parker's corps occupied the Manila Bay end of the reserve line on 26 January 1942 after the withdrawal ordered on 24 January. The reserve line ran across the waist of the peninsula. [[bk:morton-strategy:182; bk:morton-strategy:184; en:Philippines campaign (1941–1942)]] Morton: Parker's corps held the Manila Bay side with four Philippine Army divisions and a Scout regiment, 25,000 men. Mt Natib separated it from Wainwright's corps. [[bk:morton-strategy:182; bk:morton-strategy:183; bk:morton-strategy:184]]",
+     "as for I Corps. Parker's corps held the first line until the withdrawal of 24-26 January; the reserve-line row follows. [[bk:morton-strategy:183; bk:morton-strategy:184]] Held the right (Manila Bay) side of the Bataan line with four Philippine Army divisions and a Philippine Scout regiment (25,000 men); withdrew to the reserve line by 24-26 January. Maj. Gen. Parker; four Philippine Army divisions and a Philippine Scout regiment, 25,000 men; the Philippine Division was in reserve Four Philippine Army divisions and a Philippine Scout regiment, about 25,000 men, held the east half of the line. Held the right (Manila Bay) side of the Bataan line when the Japanese attack opened on 9 Jan; withdrew to the reserve line by 26 Jan. [[bk:morton-strategy:182; bk:morton-strategy:184; en:Philippines campaign (1941–1942)]] Morton: Parker's corps held the Manila Bay side with four Philippine Army divisions and a Scout regiment, 25,000 men. Mt Natib separated it from Wainwright's corps. [[bk:morton-strategy:182; bk:morton-strategy:183; bk:morton-strategy:184]]",
      true,
      "1942-01-25"
+    ],
+    [
+     "1942-01-26",
+     "Bataan, eastern (Manila Bay) end of the reserve line",
+     120.55,
+     14.58,
+     "Parker's corps occupied the Manila Bay end of the reserve line on 26 January 1942 after the withdrawal ordered on 24 January. The reserve line ran across the waist of the peninsula. [[bk:morton-strategy:184]]",
+     true,
+     "1942-04-09"
     ]
    ],
-   "end": "1942-01-25",
+   "end": "1942-04-09",
    "fate": "ally",
    "note": "",
    "src": [
     "bk:morton-strategy:182",
     "bk:morton-strategy:184",
     "en:Philippines campaign (1941–1942)",
-    "bk:morton-strategy:183"
+    "bk:morton-strategy:183",
+    "bk:morton-strategy:196",
+    "bk:morton-strategy:197",
+    "bk:morton-strategy:195"
+   ],
+   "under": [
+    {
+     "from": "~1942-01-09",
+     "id": "al-us-usaffe",
+     "note": "Morton says that before the Luzon Force was created the direction of the fighting on Bataan by the two corps had been provided by USAFFE [[bk:morton-strategy:196]]. He names the two corps on the line when the Japanese attacked on 9 January [[bk:morton-strategy:182; bk:morton-strategy:183]]; he gives no start date for the arrangement."
+    },
+    {
+     "from": "~1942-03-12",
+     "id": "al-us-luzonforce",
+     "note": "MacArthur set up the Luzon Force under Wainwright, to take effect the day after his departure; in effect an army headquarters directing two corps (Jones's I Corps and Parker's II Corps) [[bk:morton-strategy:196; bk:morton-strategy:197]]. MacArthur left on the evening of 11 March [[bk:morton-strategy:195]]. The date is approximate, as Morton gives only the rule and not the date the arrangement took effect."
+    }
    ]
   },
   {
@@ -9770,7 +11793,55 @@
     "bk:rottman-usmc:286",
     "bk:rottman-usmc:287",
     "bk:rottman-usmc:181",
-    "bk:morton-strategy:436"
+    "bk:morton-strategy:436",
+    "bk:rottman-usmc:180",
+    "bk:rottman-usmc:298"
+   ],
+   "under": [
+    {
+     "from": "~1942-02-19",
+     "id": null,
+     "name": "Amphibious Force, Pacific Fleet (PhibForPacFlt)",
+     "note": "Redesignated a raider battalion on 19 Feb 42 and attached to PhibForPacFlt; Rottman gives no day for the attachment. [[bk:rottman-usmc:180; bk:rottman-usmc:181]]"
+    },
+    {
+     "from": "~1942-08-17",
+     "id": null,
+     "name": "Task Group 7.15",
+     "note": "Made the Makin raid as Task Unit 7.15.3 of Task Group 7.15; the date is the landing. [[bk:rottman-usmc:281]]"
+    },
+    {
+     "from": "~1942-10-01",
+     "id": "al-us-1amphcorps",
+     "note": "Attached to IMAC upon its formation in Oct 42. [[bk:rottman-usmc:180]]"
+    },
+    {
+     "from": "~1942-11-04",
+     "id": null,
+     "name": "Aola Bay Landing Force (Army-led, command group from the 147th Infantry)",
+     "note": "Companies took part in the Aola Bay landing, an Army-led operation; the date is the landing. [[bk:rottman-usmc:275; bk:rottman-usmc:276]]"
+    },
+    {
+     "from": "~1943-03",
+     "id": "al-us-1raiderreg",
+     "note": "The 1st Marine Raider Regiment was activated in Mar 43 to control the four raider battalions; the 2d Battalion served with it in the Northern Landing Group on New Georgia from 5 Jul 43. [[bk:rottman-usmc:180; bk:rottman-usmc:286]]"
+    },
+    {
+     "from": "1943-09-12",
+     "id": "al-us-2raiderreg",
+     "note": "Attached to the 2d Marine Raider Regiment (Provisional), formed to control the 2d and 3d Raider Battalions for the Bougainville operation. [[bk:rottman-usmc:180; bk:rottman-usmc:181]]"
+    },
+    {
+     "from": "~1943-11-01",
+     "id": "al-us-3mar",
+     "note": "Initially attached to the 3d Marines for the Bougainville landing. [[bk:rottman-usmc:298]]"
+    },
+    {
+     "from": "1944-01-31",
+     "id": null,
+     "name": null,
+     "note": "Deactivated on Guadalcanal; its personnel filled the 4th Marines. [[bk:rottman-usmc:181]]"
+    }
    ]
   },
   {
@@ -9802,7 +11873,26 @@
     "bk:rottman-usmc:182",
     "bk:rottman-usmc:296",
     "bk:rottman-usmc:294",
-    "bk:rottman-usmc:198"
+    "bk:rottman-usmc:198",
+    "bk:rottman-usmc:298"
+   ],
+   "under": [
+    {
+     "from": "1943-09-12",
+     "id": "al-us-1amphcorps",
+     "note": "Formed to control the 1st Regiment's 2d and 3d Raider Battalions for IMAC's Bougainville operation; Rottman also lists the 1st and 2d Marine Raider Regiments among the units attached to IMAC in 1943-44. [[bk:rottman-usmc:180; bk:rottman-usmc:182; bk:rottman-usmc:108]]"
+    },
+    {
+     "from": "~1943-11-01",
+     "id": "al-us-3mar",
+     "note": "Attached to the 3d Marines for the Bougainville landing. [[bk:rottman-usmc:298; bk:rottman-usmc:294]]"
+    },
+    {
+     "from": "1944-01-26",
+     "id": null,
+     "name": null,
+     "note": "Regiment disbanded on Guadalcanal. [[bk:rottman-usmc:181]]"
+    }
    ]
   },
   {
@@ -9876,7 +11966,26 @@
     "en:Battle of Angaur",
     "bk:rottman-usmc:342",
     "bk:rottman-usmc:343",
-    "en:Battle of Peleliu"
+    "en:Battle of Peleliu",
+    "bk:rottman-usmc:346",
+    "bk:rottman-usmc:109"
+   ],
+   "under": [
+    {
+     "from": "~1944-09-17",
+     "id": "al-us-81infdiv",
+     "note": "The 321st Regimental Combat Team landed with the 81st Division on Angaur (17 September 1944) [[bk:rottman-usmc:346; bk:rottman-usmc:342]]."
+    },
+    {
+     "from": "1944-09-22",
+     "id": "al-us-3amphcorps",
+     "note": "Rottman says the 321st was detached from the 81st Division to relieve the 1st Marines on 22 September 1944, and lists it with the 1st Marine Division as attached to III Amphibious Corps on Peleliu [[bk:rottman-usmc:346; bk:rottman-usmc:109]]. He does not name a division commander over it for those weeks."
+    },
+    {
+     "from": "1944-10-20",
+     "id": "al-us-81infdiv",
+     "note": "The 321st returned to the control of the 81st Division on 20 October 1944 [[bk:rottman-usmc:346]]."
+    }
    ]
   },
   {
@@ -10013,6 +12122,18 @@
     "bk:rottman-usmc:125",
     "bk:morton-strategy:367",
     "bk:morton-strategy:255"
+   ],
+   "under": [
+    {
+     "from": "1943-02-17",
+     "id": "al-us-6army",
+     "note": "When Krueger took command of Sixth Army on 17 February 1943 Morton lists it as consisting of these units, already in the area, including the 32d Division, in Australia near Brisbane [[bk:morton-strategy:407]]."
+    },
+    {
+     "from": "1945-10-14",
+     "id": "al-us-5amphcorps",
+     "note": "The 32d Infantry Division (14 October 1945 to 28 February 1946) took part in the occupation of Kyushu by V Amphibious Corps [[bk:rottman-usmc:378; bk:rottman-usmc:111]]."
+    }
    ]
   },
   {
@@ -10104,7 +12225,15 @@
     "bk:rottman-usmc:288",
     "bk:rottman-usmc:289",
     "bk:rottman-usmc:290",
-    "bk:morton-strategy:562"
+    "bk:morton-strategy:562",
+    "bk:rottman-usmc:279"
+   ],
+   "under": [
+    {
+     "from": "~1943-01-07",
+     "id": "al-us-25infdiv",
+     "note": "The 35th Infantry is listed with the 25th Division on Guadalcanal [[bk:rottman-usmc:279]]; the Vella Lavella force of August 1943 was a regimental combat team of the 25th Division under Brig. Gen. McClure [[bk:morton-strategy:562]]."
+    }
    ]
   },
   {
@@ -10203,7 +12332,20 @@
     "ja:ルソン島の戦い",
     "bk:morton-strategy:577",
     "bk:morton-strategy:510",
-    "bk:morton-strategy:219"
+    "bk:morton-strategy:219",
+    "bk:morton-strategy:511"
+   ],
+   "under": [
+    {
+     "from": "~1943-07-15",
+     "id": "al-us-14corps",
+     "note": "Rottman says the 37th Division served under XIV Corps on New Georgia [[bk:rottman-usmc:283]]; Griswold took over the Occupation Force on 15 July [[bk:morton-strategy:511]]. The date is approximate."
+    },
+    {
+     "from": "1943-12-15",
+     "id": "al-us-14corps",
+     "note": "XIV Corps relieved IMAC on Bougainville on 15 December 1943 and controlled the Americal and 37th Infantry Divisions [[bk:rottman-usmc:294]]."
+    }
    ]
   },
   {
@@ -10362,7 +12504,42 @@
     "bk:hayashi-kogun:141",
     "en:Battle of Okinawa",
     "bk:rottman-usmc:130",
-    "bk:rottman-usmc:110"
+    "bk:rottman-usmc:110",
+    "bk:rottman-usmc:107"
+   ],
+   "under": [
+    {
+     "from": "~1944-04-15",
+     "id": "al-us-3fleet",
+     "note": "Formed by redesignating IMAC. Rottman says III Amphibious Corps served as the landing force for the Third Fleet from Mar/Apr 44 without giving a day, so the date is the redesignation. For Guam he describes it as the Southern Troops and Landing Force of the Marianas Expeditionary Force. [[bk:rottman-usmc:109; bk:rottman-usmc:107]]"
+    },
+    {
+     "from": "~1945-04-01",
+     "id": "al-us-10army",
+     "note": "Made the Okinawa assault subordinate to Tenth Army. Geiger took command of Tenth Army from 18 to 23 Jun 45 while keeping IIIAC. [[bk:rottman-usmc:109]]"
+    },
+    {
+     "from": "~1945-07",
+     "id": null,
+     "name": null,
+     "note": "Rottman dates the Okinawa operation Apr to Jul 45, then names a superior only for North China in Sep 45. Not known from the sources used. [[bk:rottman-usmc:109]]"
+    },
+    {
+     "from": "1945-09",
+     "id": "al-us-usfct",
+     "note": "Deployed to North China and initially served under the Commanding General, U.S. Army Forces in China. The file carries that command as U.S. Forces, China Theater. [[bk:rottman-usmc:109]]"
+    },
+    {
+     "from": "1946-05-01",
+     "id": "al-us-7fleet",
+     "note": "Made subordinate to the Seventh Fleet. [[bk:rottman-usmc:109]]"
+    },
+    {
+     "from": "1946-06-10",
+     "id": null,
+     "name": null,
+     "note": "Redesignated Marine Forces, China. [[bk:rottman-usmc:109]]"
+    }
    ]
   },
   {
@@ -10411,7 +12588,39 @@
     "bk:rottman-usmc:271",
     "bk:rottman-usmc:272",
     "bk:rottman-usmc:274",
-    "bk:rottman-usmc:277"
+    "bk:rottman-usmc:277",
+    "bk:rottman-usmc:107",
+    "bk:rottman-usmc:273",
+    "bk:rottman-usmc:279"
+   ],
+   "under": [
+    {
+     "from": "~1941-12-07",
+     "id": null,
+     "name": "Marine Forces, 14th Naval District",
+     "note": "At Marine Barracks, Navy Yard, Pearl Harbor. [[bk:rottman-usmc:264; bk:rottman-usmc:265]]"
+    },
+    {
+     "from": "~1942-06-04",
+     "id": null,
+     "name": "Midway Local Defenses (a Navy captain, subordinate to Hawaiian Sea Frontier)",
+     "note": "Antiaircraft and special weapons elements took part in the defense of Midway. [[bk:rottman-usmc:271; bk:rottman-usmc:272]]"
+    },
+    {
+     "from": "1942-07-18",
+     "id": "al-us-sopacmarprovcorps",
+     "note": "A unit of the South Pacific Marine Provisional Corps. [[bk:rottman-usmc:107]]"
+    },
+    {
+     "from": "~1942-08-07",
+     "id": "al-us-1mardiv",
+     "note": "A detachment of its antiaircraft elements landed with the Tulagi Group of the 1st Marine Division. [[bk:rottman-usmc:274; bk:rottman-usmc:273]]"
+    },
+    {
+     "from": "1942-12-09",
+     "id": "al-us-14corps",
+     "note": "All Marine forces on Guadalcanal fell under the Commanding General, Guadalcanal, whose command became XIV Corps on 2 Jan 43. [[bk:rottman-usmc:279]]"
+    }
    ]
   },
   {
@@ -10525,7 +12734,32 @@
    "src": [
     "bk:rottman-usmc:134",
     "bk:rottman-usmc:135",
-    "bk:rottman-usmc:148"
+    "bk:rottman-usmc:148",
+    "bk:rottman-usmc:167"
+   ],
+   "under": [
+    {
+     "from": "1942-06-16",
+     "id": null,
+     "name": null,
+     "note": "Reactivated at New River as a separate reinforced regiment. Not known from the sources used. [[bk:rottman-usmc:167]]"
+    },
+    {
+     "from": "1942-09-14",
+     "id": "al-us-2marbde",
+     "note": "Arrived at Tutuila and was assigned to the 2d Marine Brigade, Reinforced. [[bk:rottman-usmc:167; bk:rottman-usmc:148]]"
+    },
+    {
+     "from": "1943-03-31",
+     "id": null,
+     "name": "Fleet Marine Force (separate regiment)",
+     "note": "Detached from the brigade and reassigned to the FMF when the brigade was deactivated on this date. [[bk:rottman-usmc:167; bk:rottman-usmc:148]]"
+    },
+    {
+     "from": "1943-06-06",
+     "id": "al-us-3mardiv",
+     "note": "Reassigned to the 3d Marine Division, replacing the 23d Marines. Rottman gives Feb 43 for the reassignment elsewhere and May 43 for the rejoining. [[bk:rottman-usmc:167; bk:rottman-usmc:135; bk:rottman-usmc:148]]"
+    }
    ]
   },
   {
@@ -10555,6 +12789,25 @@
     "bk:rottman-usmc:105",
     "bk:rottman-usmc:106",
     "bk:morton-strategy:305"
+   ],
+   "under": [
+    {
+     "from": "1942-03-21",
+     "id": null,
+     "name": null,
+     "note": "Formed around the 7th Marines by the 1st Marine Division; the pages used name no superior before Sep 42. [[bk:rottman-usmc:149]]"
+    },
+    {
+     "from": "1942-09",
+     "id": "al-us-defforcesamoa",
+     "note": "Placed under Defense Force, Samoan Group. [[bk:rottman-usmc:149; bk:rottman-usmc:106]]"
+    },
+    {
+     "from": "1943-11-08",
+     "id": null,
+     "name": null,
+     "note": "Brigade disbanded. [[bk:rottman-usmc:149]]"
+    }
    ]
   },
   {
@@ -10676,7 +12929,44 @@
     "bk:rottman-usmc:136",
     "bk:morton-strategy:575",
     "bk:morton-strategy:576",
-    "bk:morton-strategy:578"
+    "bk:morton-strategy:578",
+    "bk:rottman-usmc:108",
+    "bk:rottman-usmc:111"
+   ],
+   "under": [
+    {
+     "from": "~1943-06",
+     "id": "al-us-1amphcorps",
+     "note": "Moved to Guadalcanal between Jun and Aug 43 for training under IMAC; Rottman lists it as attached to IMAC 1943 to 1944, and IMAC had direct control of it during the Bougainville operation. [[bk:rottman-usmc:135; bk:rottman-usmc:108]]"
+    },
+    {
+     "from": "1944-01",
+     "id": null,
+     "name": null,
+     "note": "Returned to Guadalcanal for rest. Not known from the sources used. IMAC planned a Kavieng landing with it, canceled in Mar 44. [[bk:rottman-usmc:135; bk:rottman-usmc:108]]"
+    },
+    {
+     "from": "1944-07-21",
+     "id": "al-us-3amphcorps",
+     "note": "Assaulted Guam under IIIAC (IMAC redesignated IIIAC on 15 Apr 44). [[bk:rottman-usmc:135; bk:rottman-usmc:109]]"
+    },
+    {
+     "from": "1944-09-01",
+     "id": null,
+     "name": "Island Command, Guam",
+     "note": "From 1 Sep 44 the division was made responsible for the defense of Guam under the Island Command, a garrison command that has no record here. It left Guam in Feb 45. [[bk:rottman-usmc:135]]"
+    },
+    {
+     "from": "1945-02-24",
+     "id": "al-us-5amphcorps",
+     "note": "Landed on Iwo Jima as reinforcement for V Amphibious Corps and fought there to 16 Mar. [[bk:rottman-usmc:135; bk:rottman-usmc:111]]"
+    },
+    {
+     "from": "1945-03-16",
+     "id": null,
+     "name": null,
+     "note": "The Iwo Jima operation ended. The division returned to Guam in Apr and was retasked as the FMFPac reserve; no higher command is named for the period. It was deactivated on 28 Dec 45. [[bk:rottman-usmc:135]]"
+    }
    ]
   },
   {
@@ -10725,7 +13015,44 @@
     "bk:rottman-usmc:286",
     "bk:rottman-usmc:287",
     "bk:rottman-usmc:181",
-    "bk:rottman-usmc:299"
+    "bk:rottman-usmc:299",
+    "bk:rottman-usmc:180",
+    "bk:rottman-usmc:298",
+    "bk:rottman-usmc:295",
+    "bk:rottman-usmc:169"
+   ],
+   "under": [
+    {
+     "from": "1942-09-20",
+     "id": null,
+     "name": null,
+     "note": "Activated in Samoa from volunteers of the 3d Marine Brigade and cadres of the 1st and 2d Raider Battalions. Not known from the sources used. [[bk:rottman-usmc:181]]"
+    },
+    {
+     "from": "~1943-02-21",
+     "id": "al-us-43infdiv",
+     "note": "Marine units in the Russells landing were attached to the 43d Infantry Division; the battalion was in its Russells Occupation Force (the Pavuvu landing). The date is the landing. [[bk:rottman-usmc:282]]"
+    },
+    {
+     "from": "~1943-03",
+     "id": "al-us-1raiderreg",
+     "note": "The 1st Marine Raider Regiment was activated in Mar 43 to control the four raider battalions; the 3d Battalion served with it in the Northern Landing Group on New Georgia from 5 Jul 43. [[bk:rottman-usmc:180; bk:rottman-usmc:286]]"
+    },
+    {
+     "from": "1943-09-12",
+     "id": "al-us-2raiderreg",
+     "note": "Attached to the 2d Marine Raider Regiment (Provisional) for the Bougainville operation. [[bk:rottman-usmc:180; bk:rottman-usmc:181]]"
+    },
+    {
+     "from": "~1943-11-01",
+     "id": "al-us-9mar",
+     "note": "Initially attached to the 9th Marines for the Bougainville landing. [[bk:rottman-usmc:298; bk:rottman-usmc:295]]"
+    },
+    {
+     "from": "1944-02-01",
+     "id": "al-us-4mar",
+     "note": "Redesignated 3d Battalion, 4th Marines. [[bk:rottman-usmc:181; bk:rottman-usmc:169]]"
+    }
    ]
   },
   {
@@ -10752,6 +13079,13 @@
    "note": "",
    "src": [
     "bk:morton-strategy:407"
+   ],
+   "under": [
+    {
+     "from": "1943-02-17",
+     "id": "al-us-6army",
+     "note": "When Krueger took command of Sixth Army on 17 February 1943 Morton lists it as consisting of these units, already in the area, including the 40th Antiaircraft Brigade, in New Guinea [[bk:morton-strategy:407]]."
+    }
    ]
   },
   {
@@ -10827,6 +13161,13 @@
    "note": "",
    "src": [
     "bk:morton-strategy:407"
+   ],
+   "under": [
+    {
+     "from": "1943-02-17",
+     "id": "al-us-6army",
+     "note": "When Krueger took command of Sixth Army on 17 February 1943 Morton lists it as consisting of these units, already in the area, including the 41st Antiaircraft Brigade, in Queensland [[bk:morton-strategy:407]]."
+    }
    ]
   },
   {
@@ -10918,6 +13259,13 @@
     "en:Battle of Mindanao",
     "bk:morton-strategy:203",
     "bk:morton-strategy:255"
+   ],
+   "under": [
+    {
+     "from": "1943-02-17",
+     "id": "al-us-6army",
+     "note": "When Krueger took command of Sixth Army on 17 February 1943 Morton lists it as consisting of these units, already in the area, including the 41st Division, in the Dobodura area [[bk:morton-strategy:407]]."
+    }
    ]
   },
   {
@@ -10997,6 +13345,13 @@
     "bk:morton-strategy:510",
     "bk:morton-strategy:511",
     "bk:morton-strategy:559"
+   ],
+   "under": [
+    {
+     "from": "~1943-07-15",
+     "id": "al-us-14corps",
+     "note": "Rottman says the New Georgia units, with the 43d Division among them, served under the Army's XIV Corps [[bk:rottman-usmc:283]]. Morton says Griswold took over the New Georgia Occupation Force at 2400 on 15 July 1943 and that Hester kept command of the 43d Division [[bk:morton-strategy:511]]. Neither page dates XIV Corps' control of the division, so the date is approximate."
+    }
    ]
   },
   {
@@ -11093,7 +13448,68 @@
     "bk:rottman-usmc:169",
     "bk:morton-strategy:101",
     "bk:morton-strategy:266",
-    "bk:morton-strategy:268"
+    "bk:morton-strategy:268",
+    "bk:rottman-usmc:154"
+   ],
+   "under": [
+    {
+     "from": "1941-12-08",
+     "id": "al-us-usaffe",
+     "note": "On Luzon the 1,719 Marines of Marine Forces, 16th Naval District fell under the Asiatic Fleet but were under the operational control of USAFFE. When the regiment moved to Corregidor on 26-28 Dec it was, on another page, placed under USAFFE command. [[bk:rottman-usmc:268; bk:rottman-usmc:168]]"
+    },
+    {
+     "from": "~1941-12-29",
+     "id": "al-us-harbordef",
+     "note": "On Corregidor the 4th Marines and all other units were subordinate to Harbor Defenses of Manila and Subic Bay; Rottman gives the move as 26-28 Dec and the beach-defense assignment as 29 Dec, with no day for the subordination. He also says the 16th Naval District Marines were placed under Luzon Force on 11 Mar 42 and under USFIP on 20 Mar 42; the Harbor Defenses entry is kept as the immediate superior on the island. [[bk:rottman-usmc:269; bk:rottman-usmc:268]]"
+    },
+    {
+     "from": "1942-05-06",
+     "id": null,
+     "name": null,
+     "note": "Surrendered on Corregidor. [[bk:rottman-usmc:169]]"
+    },
+    {
+     "from": "1944-02-01",
+     "id": null,
+     "name": null,
+     "note": "Reconstituted as a separate reinforced regiment from the 1st Marine Raider Regiment. Not known from the sources used. [[bk:rottman-usmc:169]]"
+    },
+    {
+     "from": "1944-02-22",
+     "id": "al-us-tg-a-imac",
+     "note": "Attached to Task Group A, IMAC for the Emirau occupation. It was briefly attached to the 3d Marine Division for the planned Kavieng assault, with no date given. [[bk:rottman-usmc:169; bk:rottman-usmc:154]]"
+    },
+    {
+     "from": "1944-04-19",
+     "id": "al-us-1provmarbde",
+     "note": "Attached to the 1st Provisional Marine Brigade. [[bk:rottman-usmc:169; bk:rottman-usmc:150]]"
+    },
+    {
+     "from": "1944-09-08",
+     "id": "al-us-6mardiv",
+     "note": "Assigned to the 6th Marine Division. Rottman's table gives 7 Sep 44 as the division's activation. [[bk:rottman-usmc:169; bk:rottman-usmc:139]]"
+    },
+    {
+     "from": "1945-08-20",
+     "id": "al-us-tfa",
+     "note": "Attached to Task Force A (Third Fleet Landing Force) for the landing in Japan. [[bk:rottman-usmc:169; bk:rottman-usmc:155]]"
+    },
+    {
+     "from": "1945-09-08",
+     "id": "al-us-8army",
+     "note": "After Task Force 31 was dissolved on 8 Sep the 4th Marines fell under Eighth Army control; Task Force A, which had been subordinate to Eighth Army ashore, was dissolved on 20 Sep. [[bk:rottman-usmc:155]]"
+    },
+    {
+     "from": "1945-09-21",
+     "id": "al-us-2mardiv",
+     "note": "Attached to the 2d Marine Division. [[bk:rottman-usmc:169]]"
+    },
+    {
+     "from": "1945-11-20",
+     "id": null,
+     "name": "Fleet Marine Force, Pacific",
+     "note": "Reattached to FMFPac, relieved from the administrative control of the 6th Marine Division. [[bk:rottman-usmc:169]]"
+    }
    ]
   },
   {
@@ -11210,7 +13626,31 @@
     "ja:硫黄島の戦い",
     "bk:dunnigan-encyc:293",
     "bk:hayashi-kogun:138",
-    "bk:morton-strategy:524"
+    "bk:morton-strategy:524",
+    "bk:rottman-usmc:111"
+   ],
+   "under": [
+    {
+     "from": "1944-02-01",
+     "id": "al-us-5amphcorps",
+     "note": "Assaulted Roi-Namur under VAC's Northern Troops and Landing Forces. Rottman lists it as attached to VAC 1944 to 1945. [[bk:rottman-usmc:136; bk:rottman-usmc:111]]"
+    },
+    {
+     "from": "1944-06-15",
+     "id": "al-us-5amphcorps",
+     "note": "Assaulted Saipan under VAC's Northern Troops and Landing Forces. [[bk:rottman-usmc:136]]"
+    },
+    {
+     "from": "1945-02-19",
+     "id": "al-us-5amphcorps",
+     "note": "Assaulted Iwo Jima as part of V Amphibious Corps. [[bk:rottman-usmc:137; bk:rottman-usmc:111]]"
+    },
+    {
+     "from": "1945-03-16",
+     "id": null,
+     "name": null,
+     "note": "The Iwo Jima fighting ended. Not known from the sources used. The division was deactivated on 28 Nov 45. [[bk:rottman-usmc:137]]"
+    }
    ]
   },
   {
@@ -11249,7 +13689,40 @@
     "bk:rottman-usmc:285",
     "bk:rottman-usmc:288",
     "bk:rottman-usmc:287",
-    "bk:morton-strategy:506"
+    "bk:morton-strategy:506",
+    "bk:rottman-usmc:181",
+    "bk:rottman-usmc:180",
+    "bk:rottman-usmc:283",
+    "bk:rottman-usmc:286",
+    "bk:rottman-usmc:169"
+   ],
+   "under": [
+    {
+     "from": "1942-10-23",
+     "id": null,
+     "name": null,
+     "note": "Activated at Camp Linda Vista. Not known from the sources used. [[bk:rottman-usmc:181]]"
+    },
+    {
+     "from": "~1943-03",
+     "id": "al-us-1raiderreg",
+     "note": "The 1st Marine Raider Regiment was activated in Mar 43 to control the four raider battalions. [[bk:rottman-usmc:180]]"
+    },
+    {
+     "from": "~1943-06-21",
+     "id": "al-us-43infdiv",
+     "note": "Landed at Segi Point and Wickham Anchorage with the Army's Eastern Landing Force; Marine units on New Georgia were attached to the 43d Infantry Division (New Georgia Occupation Force). [[bk:rottman-usmc:283; bk:rottman-usmc:284]]"
+    },
+    {
+     "from": "1943-07-18",
+     "id": "al-us-1raiderreg",
+     "note": "Arrived to join the Northern Landing Group, commanded by the 1st Marine Raider Regiment's commander. [[bk:rottman-usmc:286; bk:rottman-usmc:287]]"
+    },
+    {
+     "from": "1944-02-01",
+     "id": "al-us-4mar",
+     "note": "Redesignated 2d Battalion, 4th Marines. [[bk:rottman-usmc:181; bk:rottman-usmc:169]]"
+    }
    ]
   },
   {
@@ -11301,6 +13774,13 @@
     "ja:ルソン島の戦い",
     "bk:morton-strategy:533",
     "bk:morton-strategy:563"
+   ],
+   "under": [
+    {
+     "from": "1943-02-17",
+     "id": "al-us-6army",
+     "note": "When Krueger took command of Sixth Army on 17 February 1943 Morton lists it as consisting of these units, already in the area, including the 503d Parachute Infantry Regiment, near Brisbane [[bk:morton-strategy:407]]."
+    }
    ]
   },
   {
@@ -11562,7 +14042,27 @@
     "bk:rottman-usmc:378",
     "bk:rottman-usmc:379",
     "bk:morton-strategy:489",
-    "bk:morton-strategy:571"
+    "bk:morton-strategy:571",
+    "bk:rottman-usmc:107"
+   ],
+   "under": [
+    {
+     "from": "1943-08-25",
+     "id": "al-us-5fleet",
+     "note": "Formed from PhibCorpsPacFlt as the amphibious landing force for the Fifth Fleet. [[bk:rottman-usmc:110; bk:rottman-usmc:107]]"
+    },
+    {
+     "from": "1945-12-31",
+     "id": null,
+     "name": null,
+     "note": "Relieved of occupation duty in Japan by the Eighth Army. Not known from the sources used. [[bk:rottman-usmc:111]]"
+    },
+    {
+     "from": "1946-02-15",
+     "id": null,
+     "name": null,
+     "note": "Corps deactivated. [[bk:rottman-usmc:111]]"
+    }
    ]
   },
   {
@@ -11599,7 +14099,15 @@
    "src": [
     "bk:rottman-usmc:278",
     "bk:rottman-usmc:213",
-    "bk:morton-strategy:441"
+    "bk:morton-strategy:441",
+    "bk:rottman-usmc:106"
+   ],
+   "under": [
+    {
+     "from": "~1942-10-02",
+     "id": "al-us-defforcesamoa",
+     "note": "Listed among the units assigned to Defense Force, Samoan Group; Defense Force, Funafuti was organized by the Defense Force in late Sep 42 around the battalion. The date is the Funafuti occupation. [[bk:rottman-usmc:106; bk:rottman-usmc:213]]"
+    }
    ]
   },
   {
@@ -11710,7 +14218,15 @@
     "bk:rottman-usmc:276",
     "bk:rottman-usmc:128",
     "bk:rottman-usmc:309",
-    "bk:rottman-usmc:310"
+    "bk:rottman-usmc:310",
+    "bk:rottman-usmc:170"
+   ],
+   "under": [
+    {
+     "from": "1941-02-01",
+     "id": "al-us-1mardiv",
+     "note": "Assigned to the 1st Marine Division when the 1st Marine Brigade was redesignated. [[bk:rottman-usmc:170]]"
+    }
    ]
   },
   {
@@ -11780,7 +14296,39 @@
     "bk:hayashi-kogun:138",
     "bk:rottman-usmc:378",
     "bk:rottman-usmc:137",
-    "bk:morton-strategy:569"
+    "bk:morton-strategy:569",
+    "bk:rottman-usmc:139",
+    "bk:rottman-usmc:111"
+   ],
+   "under": [
+    {
+     "from": "1944-01-21",
+     "id": null,
+     "name": null,
+     "note": "Activated at Camp Pendleton. The division trained under the Troop Training Unit, Amphibious Training Command, Pacific Fleet, which is not recorded as a superior. Not known from the sources used. [[bk:rottman-usmc:138; bk:rottman-usmc:139]]"
+    },
+    {
+     "from": "1945-02-19",
+     "id": "al-us-5amphcorps",
+     "note": "Assaulted Iwo Jima; it fought there as part of VAC until 27 Mar. [[bk:rottman-usmc:138; bk:rottman-usmc:111]]"
+    },
+    {
+     "from": "1945-03-27",
+     "id": null,
+     "name": null,
+     "note": "Returned to Camp Tarawa, Hawaii. Not known from the sources used. [[bk:rottman-usmc:138]]"
+    },
+    {
+     "from": "1945-09-22",
+     "id": "al-us-5amphcorps",
+     "note": "Landed at Nagasaki for occupation duty under VAC. [[bk:rottman-usmc:138; bk:rottman-usmc:111]]"
+    },
+    {
+     "from": "1945-12-15",
+     "id": null,
+     "name": "Marine Training and Replacement Command",
+     "note": "Withdrawn from Japan and placed under the control of the Marine Training and Replacement Command. [[bk:rottman-usmc:138]]"
+    }
    ]
   },
   {
@@ -11807,6 +14355,13 @@
    "note": "",
    "src": [
     "bk:rottman-usmc:108"
+   ],
+   "under": [
+    {
+     "from": "~1943-10-01",
+     "id": "al-us-1amphcorps",
+     "note": "Rottman says the 68th Antiaircraft Artillery Brigade briefly served under IMAC control in 1943 (Northern Solomons); he gives only the year [[bk:rottman-usmc:108]]. The month is the record's own start."
+    }
    ]
   },
   {
@@ -11901,7 +14456,17 @@
     "ja:ルソン島の戦い",
     "bk:rottman-usmc:252",
     "bk:rottman-usmc:379",
-    "bk:morton-strategy:579"
+    "bk:morton-strategy:579",
+    "bk:morton-strategy:408",
+    "bk:morton-strategy:403",
+    "bk:pacific-companion:152"
+   ],
+   "under": [
+    {
+     "from": "~1943-02-17",
+     "id": "al-us-ghqswpa",
+     "note": "Morton says ALAMO Force, created for CARTWHEEL and virtually identical with Sixth Army, operated under GHQ rather than under Allied Land Forces [[bk:morton-strategy:408]], and that Fifth Air Force and Sixth Army reported to USAFFE only in matters of administration and supply [[bk:morton-strategy:403]]. MacArthur later dissolved Alamo Force and gave orders directly to Sixth Army [[bk:pacific-companion:152]]. Morton does not date the arrangement; the start is Sixth Army's formation date, 17 February 1943 [[bk:morton-strategy:407]]."
+    }
    ]
   },
   {
@@ -11943,6 +14508,14 @@
     "bk:hayashi-kogun:55",
     "bk:rottman-usmc:211",
     "bk:morton-strategy:281"
+   ],
+   "under": [
+    {
+     "from": "~1942-06-04",
+     "id": null,
+     "name": "Midway Local Defenses (a Navy captain, subordinate to Hawaiian Sea Frontier)",
+     "note": "Manned the Sand Island and Eastern Island defenses in the Battle of Midway with elements of the 3d Defense Battalion and the 2d Raider Battalion; the date is the first Japanese air attack. [[bk:rottman-usmc:271; bk:rottman-usmc:272]]"
+    }
    ]
   },
   {
@@ -12006,7 +14579,43 @@
    "src": [
     "bk:rottman-usmc:131",
     "bk:rottman-usmc:133",
-    "bk:rottman-usmc:134"
+    "bk:rottman-usmc:134",
+    "bk:rottman-usmc:171",
+    "bk:rottman-usmc:146",
+    "bk:rottman-usmc:129"
+   ],
+   "under": [
+    {
+     "from": "1941-02-01",
+     "id": "al-us-2mardiv",
+     "note": "Assigned to the 2d Marine Division when the 2d Marine Brigade was redesignated. [[bk:rottman-usmc:171]]"
+    },
+    {
+     "from": "1941-06-16",
+     "id": null,
+     "name": "1st Marine Brigade (Provisional)",
+     "note": "Attached to the 1st Marine Brigade (Provisional) for Iceland; the brigade was placed under the Army's Iceland Base Command on 22 Sep 41. [[bk:rottman-usmc:171; bk:rottman-usmc:146]]"
+    },
+    {
+     "from": "~1942-03",
+     "id": "al-us-2mardiv",
+     "note": "Redeployed from Iceland in Feb and Mar 42 and rejoined the division; Rottman gives no day. [[bk:rottman-usmc:171; bk:rottman-usmc:146]]"
+    },
+    {
+     "from": "1943-01-04",
+     "id": "al-us-2mardiv",
+     "note": "Arrived on Guadalcanal with the Advance Echelon, 2d Marine Division, which assumed command there. [[bk:rottman-usmc:129; bk:rottman-usmc:131]]"
+    },
+    {
+     "from": "1943-01-25",
+     "id": "al-us-cam-div",
+     "note": "Formed the Marine component of the Composite Army-Marine Division set up by XIV Corps; the two divisions had operated that way from 16 Jan. [[bk:rottman-usmc:134]]"
+    },
+    {
+     "from": "1943-02-09",
+     "id": "al-us-2mardiv",
+     "note": "The Composite Army-Marine Division was dissolved and its units returned to their divisions. [[bk:rottman-usmc:134]]"
+    }
    ]
   },
   {
@@ -12072,7 +14681,21 @@
     "bk:rottman-usmc:358",
     "en:Battle of Okinawa",
     "ja:沖縄戦",
-    "bk:rottman-usmc:155"
+    "bk:rottman-usmc:155",
+    "bk:rottman-usmc:150",
+    "bk:rottman-usmc:109"
+   ],
+   "under": [
+    {
+     "from": "1944-09-07",
+     "id": "al-us-3amphcorps",
+     "note": "Activated on Guadalcanal from the 1st Provisional Marine Brigade, which had been formed under IIIAC. Rottman lists the division as attached to IIIAC 1944 to 1946. [[bk:rottman-usmc:139; bk:rottman-usmc:150; bk:rottman-usmc:109]]"
+    },
+    {
+     "from": "1945-04-01",
+     "id": "al-us-3amphcorps",
+     "note": "Rendezvoused with IIIAC at Ulithi and assaulted Okinawa, under Tenth Army, with the 1st Marine Division. [[bk:rottman-usmc:139; bk:rottman-usmc:109]]"
+    }
    ]
   },
   {
@@ -12177,7 +14800,26 @@
     "bk:rottman-usmc:359",
     "bk:rottman-usmc:375",
     "bk:rottman-usmc:376",
-    "bk:rottman-usmc:372"
+    "bk:rottman-usmc:372",
+    "bk:rottman-usmc:110"
+   ],
+   "under": [
+    {
+     "from": "~1944-07-21",
+     "id": "al-us-3amphcorps",
+     "note": "Rottman lists the 77th Infantry Division among the divisions attached to III Amphibious Corps for Guam, 1944 [[bk:rottman-usmc:109; bk:rottman-usmc:110]]. The date is the landing."
+    },
+    {
+     "from": "1944-08-11",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1945-03-26",
+     "id": "al-us-24corps",
+     "note": "XXIV Corps' Southern Landing Force included the 77th Division (Western Islands Landing Force), which took Kerama Retto on 26-29 March 1945 [[bk:rottman-usmc:358; bk:rottman-usmc:372]]."
+    }
    ]
   },
   {
@@ -12424,7 +15066,36 @@
     "bk:morton-strategy:430",
     "bk:morton-strategy:432",
     "bk:morton-strategy:433",
-    "bk:morton-strategy:461"
+    "bk:morton-strategy:461",
+    "bk:rottman-usmc:111"
+   ],
+   "under": [
+    {
+     "from": "~1943-05-07",
+     "id": "al-us-northpacificforce",
+     "note": "Morton says Kinkaid, as commander of the North Pacific, was to command the whole Attu operation, with Rockwell in charge of the amphibious phase and command passing ashore to the 7th Division's commander, Maj. Gen. Albert E. Brown [[bk:morton-strategy:430]]. The joint directive set 7 May 1943 as the date of the assault, so the date is approximate."
+    },
+    {
+     "from": "~1944-01-31",
+     "id": "al-us-5amphcorps",
+     "note": "The 7th Infantry Division (Southern Troops and Landing Forces, Task Group 56.1), attached to V Amphibious Corps, seized Kwajalein, Ebeye and adjacent islands [[bk:rottman-usmc:312; bk:rottman-usmc:111]]. The date is the start of the Kwajalein operation."
+    },
+    {
+     "from": "1944-10-20",
+     "id": "al-us-24corps",
+     "note": "XXIV Corps landed on Leyte's east coast with the 7th and 96th Infantry Divisions [[bk:rottman-usmc:347]]."
+    },
+    {
+     "from": "1944-12-26",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1945-04-01",
+     "id": "al-us-24corps",
+     "note": "The 7th Division landed on Okinawa on 1 April 1945 as part of XXIV Corps (Southern Landing Force) [[bk:rottman-usmc:372; bk:rottman-usmc:358]]."
+    }
    ]
   },
   {
@@ -12477,7 +15148,42 @@
     "bk:rottman-usmc:133",
     "bk:rottman-usmc:306",
     "bk:rottman-usmc:152",
-    "bk:morton-strategy:305"
+    "bk:morton-strategy:305",
+    "bk:rottman-usmc:172",
+    "bk:rottman-usmc:130"
+   ],
+   "under": [
+    {
+     "from": "1941-01-01",
+     "id": null,
+     "name": "1st Marine Brigade, FMF",
+     "note": "Reactivated on 1 Jan 1941 by splitting the 5th Marines and assigned to the 1st Marine Brigade. [[bk:rottman-usmc:172]]"
+    },
+    {
+     "from": "1941-02-01",
+     "id": "al-us-1mardiv",
+     "note": "Reassigned to the 1st Marine Division when the brigade was redesignated. [[bk:rottman-usmc:172]]"
+    },
+    {
+     "from": "1942-03-21",
+     "id": "al-us-3marbde",
+     "note": "Attached to the 3d Marine Brigade, FMF, formed around it; it deployed to Western Samoa. [[bk:rottman-usmc:172; bk:rottman-usmc:149]]"
+    },
+    {
+     "from": "1942-09-18",
+     "id": "al-us-1mardiv",
+     "note": "Reassigned to the 1st Marine Division, which it rejoined on Guadalcanal on 18 Sep 42. [[bk:rottman-usmc:172; bk:rottman-usmc:149; bk:rottman-usmc:129]]"
+    },
+    {
+     "from": "1943-01-04",
+     "id": "al-us-2mardiv",
+     "note": "Remained on Guadalcanal until 5 Feb 43 under the Advance Echelon, 2d Marine Division, which took over the Marine forces there on 4 Jan 43. [[bk:rottman-usmc:129]]"
+    },
+    {
+     "from": "~1943-02-05",
+     "id": "al-us-1mardiv",
+     "note": "Rottman lists the regiment in the 1st Marine Division's organization from 1942 to 1944 but gives no date for its return to division control; the date is the day it left Guadalcanal. [[bk:rottman-usmc:130; bk:rottman-usmc:129]]"
+    }
    ]
   },
   {
@@ -12520,7 +15226,26 @@
     "bk:hayashi-kogun:120",
     "en:Battle of Angaur",
     "en:Battle of Peleliu",
-    "bk:rottman-usmc:358"
+    "bk:rottman-usmc:358",
+    "bk:rottman-usmc:110"
+   ],
+   "under": [
+    {
+     "from": "~1944-09-17",
+     "id": "al-us-3amphcorps",
+     "note": "III Amphibious Corps included the 81st Infantry Division (Task Unit 36.1.2) for Angaur and Peleliu [[bk:rottman-usmc:342; bk:rottman-usmc:109; bk:rottman-usmc:110]]. The date is the Angaur landing."
+    },
+    {
+     "from": "1944-11-28",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1945-03-26",
+     "id": "al-us-pacfleet",
+     "note": "For Okinawa the 81st Division was held at New Caledonia as area reserve under CINCPAC [[bk:rottman-usmc:358]]. The date is the start of the operation."
+    }
    ]
   },
   {
@@ -12628,7 +15353,21 @@
    "src": [
     "bk:rottman-usmc:213",
     "bk:morton-strategy:569",
-    "bk:morton-strategy:571"
+    "bk:morton-strategy:571",
+    "bk:rottman-usmc:106"
+   ],
+   "under": [
+    {
+     "from": "~1942-05-29",
+     "id": "al-us-defforcesamoa",
+     "note": "Listed among the units assigned to Defense Force, Samoan Group. Defense Force, Wallis Island was formed by the Defense Force on 25 May 42 under the command of the 8th Defense Battalion; the date is the arrival on Wallis. [[bk:rottman-usmc:106; bk:rottman-usmc:213]]"
+    },
+    {
+     "from": "1943-11",
+     "id": null,
+     "name": null,
+     "note": "The battalion left Wallis for the Gilberts. Not known from the sources used. [[bk:rottman-usmc:213]]"
+    }
    ]
   },
   {
@@ -12719,7 +15458,40 @@
     "bk:rottman-usmc:132",
     "en:Battle of Tinian",
     "bk:rottman-usmc:359",
-    "bk:rottman-usmc:130"
+    "bk:rottman-usmc:130",
+    "bk:rottman-usmc:173"
+   ],
+   "under": [
+    {
+     "from": "1941-02-01",
+     "id": "al-us-2mardiv",
+     "note": "Assigned to the 2d Marine Division when the 2d Marine Brigade was redesignated. [[bk:rottman-usmc:173]]"
+    },
+    {
+     "from": "1941-12-24",
+     "id": "al-us-2marbde",
+     "note": "Attached to the 2d Marine Brigade, Reinforced, formed around it, and deployed to American Samoa. [[bk:rottman-usmc:173; bk:rottman-usmc:147]]"
+    },
+    {
+     "from": "1942-11-08",
+     "id": "al-us-1mardiv",
+     "note": "Arrived on Guadalcanal and was attached to the 1st Marine Division, though it stayed assigned to the 2d Marine Division. [[bk:rottman-usmc:173; bk:rottman-usmc:129; bk:rottman-usmc:277]]"
+    },
+    {
+     "from": "1943-01-04",
+     "id": "al-us-2mardiv",
+     "note": "Reassigned to the Advance Echelon, 2d Marine Division, which assumed command on Guadalcanal. [[bk:rottman-usmc:277; bk:rottman-usmc:129]]"
+    },
+    {
+     "from": "1945-06-15",
+     "id": "al-us-1mardiv",
+     "note": "Landed on islands near Okinawa in early June, then reinforced the 1st Marine Division on 15 Jun and fought under its command to the end of the campaign, while remaining assigned to the 2d Marine Division. [[bk:rottman-usmc:132; bk:rottman-usmc:130; bk:rottman-usmc:173]]"
+    },
+    {
+     "from": "~1945-06-21",
+     "id": "al-us-2mardiv",
+     "note": "Date is the end of the Okinawa campaign (21 Jun); Rottman says only that all divisional elements reassembled on Saipan between Jun and Jul 45. [[bk:rottman-usmc:132; bk:rottman-usmc:129]]"
+    }
    ]
   },
   {
@@ -12787,6 +15559,24 @@
     "bk:rottman-usmc:358",
     "en:Battle of Okinawa",
     "ja:沖縄戦"
+   ],
+   "under": [
+    {
+     "from": "1944-10-20",
+     "id": "al-us-24corps",
+     "note": "XXIV Corps landed on Leyte's east coast with the 7th and 96th Infantry Divisions [[bk:rottman-usmc:347]]."
+    },
+    {
+     "from": "1944-12-26",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "~1945-04-01",
+     "id": "al-us-24corps",
+     "note": "The 96th Division landed on Okinawa on 1 April 1945 as part of XXIV Corps (Southern Landing Force) [[bk:rottman-usmc:372; bk:rottman-usmc:358]]."
+    }
    ]
   },
   {
@@ -12813,6 +15603,13 @@
    "note": "",
    "src": [
     "bk:morton-strategy:407"
+   ],
+   "under": [
+    {
+     "from": "1943-02-17",
+     "id": "al-us-6army",
+     "note": "When Krueger took command of Sixth Army on 17 February 1943 Morton lists it as consisting of these units, already in the area, including the 98th Field Artillery Battalion (Pack), at Port Moresby [[bk:morton-strategy:407]]."
+    }
    ]
   },
   {
@@ -12850,7 +15647,35 @@
     "bk:rottman-usmc:276",
     "bk:rottman-usmc:286",
     "bk:rottman-usmc:287",
-    "bk:rottman-usmc:288"
+    "bk:rottman-usmc:288",
+    "bk:rottman-usmc:279",
+    "bk:rottman-usmc:277",
+    "bk:rottman-usmc:285",
+    "bk:rottman-usmc:283"
+   ],
+   "under": [
+    {
+     "from": "~1942-12-01",
+     "id": null,
+     "name": "Aola Bay Landing Force (Army-led, command group from the 147th Infantry)",
+     "note": "Its 155mm gun element replaced the 5th Defense Battalion's Detachment B in the Aola Bay and Koli Point force in early Dec 42. [[bk:rottman-usmc:276]]"
+    },
+    {
+     "from": "1942-12-09",
+     "id": "al-us-14corps",
+     "note": "All Marine forces on Guadalcanal fell under the Commanding General, Guadalcanal, whose command became XIV Corps on 2 Jan 43. [[bk:rottman-usmc:279]]"
+    },
+    {
+     "from": "1943-02-09",
+     "id": null,
+     "name": null,
+     "note": "The Guadalcanal campaign participation list for the battalion ends on 8 Feb 43. Not known from the sources used. [[bk:rottman-usmc:277]]"
+    },
+    {
+     "from": "~1943-06-30",
+     "id": "al-us-43infdiv",
+     "note": "Took part in the Rendova landing and the Munda campaign with the 43d Infantry Division (New Georgia Occupation Force); it landed on New Georgia on 14 Jul. [[bk:rottman-usmc:285; bk:rottman-usmc:288; bk:rottman-usmc:283]]"
+    }
    ]
   },
   {
@@ -12877,7 +15702,29 @@
    "note": "",
    "src": [
     "bk:rottman-usmc:134",
-    "bk:rottman-usmc:294"
+    "bk:rottman-usmc:294",
+    "bk:rottman-usmc:173",
+    "bk:rottman-usmc:133",
+    "bk:rottman-usmc:105",
+    "bk:rottman-usmc:131"
+   ],
+   "under": [
+    {
+     "from": "1942-02-12",
+     "id": "al-us-2mardiv",
+     "note": "Reactivated on 12 Feb 42 and attached to the 2d Marine Division. [[bk:rottman-usmc:173; bk:rottman-usmc:133]]"
+    },
+    {
+     "from": "1942-08-03",
+     "id": null,
+     "name": "Amphibious Corps, Pacific Fleet",
+     "note": "Detached from the 2d Marine Division and reassigned to PhibCorpsPacFlt, then reorganized as a separate regiment on 1 Jan 43. [[bk:rottman-usmc:173; bk:rottman-usmc:105]]"
+    },
+    {
+     "from": "1943-09-16",
+     "id": "al-us-3mardiv",
+     "note": "Reassigned to the 3d Marine Division at Camp Pendleton on 16 Sep 43; the 2d Marine Division history and the Pacific Fleet amphibious corps page also give Sep 43. Rottman's division tables disagree: one says the regiment was reassigned to the 3d Marine Division on 3 Aug 42 and another that it joined the division's Advance Echelon in Sep 42. The 16 Sep 43 date is used because it matches the regiment's own history and its separate-regiment period under Amphibious Corps, Pacific Fleet from Aug 42. [[bk:rottman-usmc:173; bk:rottman-usmc:134; bk:rottman-usmc:131; bk:rottman-usmc:133; bk:rottman-usmc:105]]"
+    }
    ]
   },
   {
@@ -12905,6 +15752,19 @@
    "src": [
     "bk:rottman-usmc:151",
     "bk:rottman-usmc:152"
+   ],
+   "under": [
+    {
+     "from": "1943-12-28",
+     "id": "al-us-1mardiv",
+     "note": "Formed by the division under its Assistant Division Commander to secure the Cape Gloucester beachhead. [[bk:rottman-usmc:151; bk:rottman-usmc:152]]"
+    },
+    {
+     "from": "1944-03",
+     "id": null,
+     "name": null,
+     "note": "Dissolved at the campaign's end in early Mar 44. [[bk:rottman-usmc:152]]"
+    }
    ]
   },
   {
@@ -12955,6 +15815,14 @@
     "bk:morton-strategy:424",
     "bk:morton-strategy:427",
     "bk:morton-strategy:428"
+   ],
+   "under": [
+    {
+     "from": "~1942-06-03",
+     "id": null,
+     "name": "Western Defense Command",
+     "note": "At the time of Midway the Army troops in Alaska were assigned to the Alaskan Defense Command under Maj. Gen. Simon B. Buckner, which was a part of Lt. Gen. DeWitt's Western Defense Command [[bk:morton-strategy:421]]."
+    }
    ]
   },
   {
@@ -13036,6 +15904,24 @@
     "bk:morton-strategy:348",
     "bk:morton-strategy:224",
     "bk:morton-strategy:578"
+   ],
+   "under": [
+    {
+     "from": "~1943-01-07",
+     "id": "al-us-14corps",
+     "note": "On 2 January 1943 the command of the Commanding General, Guadalcanal (built on the Americal staff) was redesignated XIV Corps; the Americal Division is listed under XIV Corps Infantry in the table giving its strength on 7 January 1943 [[bk:rottman-usmc:279]]."
+    },
+    {
+     "from": "1943-02-09",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    },
+    {
+     "from": "1943-12-25",
+     "id": "al-us-14corps",
+     "note": "XIV Corps relieved IMAC on Bougainville on 15 December 1943 and controlled the Americal and 37th Infantry Divisions; the Americal began relieving the 3d Marine Division on 25 December [[bk:rottman-usmc:294]]."
+    }
    ]
   },
   {
@@ -13263,6 +16149,13 @@
     "bk:rottman-usmc:133",
     "bk:rottman-usmc:134",
     "bk:rottman-usmc:279"
+   ],
+   "under": [
+    {
+     "from": "1943-01-25",
+     "id": "al-us-14corps",
+     "note": "The CAM Division was a provisional, joint force formed by XIV Corps on 25 January 1943 [[bk:rottman-usmc:133; bk:rottman-usmc:134]]."
+    }
    ]
   },
   {
@@ -13332,8 +16225,17 @@
      "Nouméa, New Caledonia (Ghormley aboard USS Argonne)",
      166.45,
      -22.27,
-     "Morton says Harmon's Army headquarters opened at Nouméa on 29 July 1942 and that Ghormley 'soon' moved his own headquarters, aboard the Argonne, to Nouméa. The move date is not given, so the start is only approximate. Morton confirms Halsey took over from Ghormley on 18 October. An earlier Auckland row and a Halsey row are added. [[bk:morton-strategy:261; bk:morton-strategy:343]] Ghormley's headquarters moved from New Zealand to Nouméa (aboard USS Argonne); the headquarters of Army forces under Maj Gen Harmon (USAFISPA) opened there 29 Jul 42; Harmon had no operational control of his forces. Nimitz assumed command of Pacific Ocean Areas 8 May 42. On 18 October 1942 Vice Adm. Halsey reached Nouméa and took over the South Pacific from Ghormley. He was promoted full admiral soon after and set up his headquarters ashore at Nouméa, close to Harmon and McCain. In March 1943 he was named commander of the new Third Fleet. The boundary with MacArthur's area had moved west to longitude 159 east on 1 August 1942. Halsey reached Noumea on 18 October 1942 and took over the South Pacific Area from Ghormley, who had come under heavy criticism during the crisis. He remained Commander South Pacific through the New Georgia and Bougainville operations, and in the summer of 1943 made General Harmon his deputy for ground operations. The end date only marks the end of the period Morton covers. [[bk:morton-strategy:256; bk:morton-strategy:257; bk:morton-strategy:261; bk:morton-strategy:343; bk:morton-strategy:344; bk:morton-strategy:356; bk:morton-strategy:313; bk:morton-strategy:403; bk:morton-strategy:510; bk:morton-strategy:578; bk:morton-strategy:579]] Harmon's headquarters (Army forces in the South Pacific) opened at Noumea on 29 July 1942. Admiral McCain was already there. See the flag on Ghormley's own move. [[bk:morton-strategy:261]] Morton differs: Morton says General Harmon's Army headquarters opened at Noumea on 29 July 1942 and that Admiral Ghormley 'soon' moved his own headquarters aboard USS Argonne to Noumea. He gives no date for Ghormley's move, so 29 July is the Army date and Ghormley may have arrived later. Morton also says Halsey reached Noumea on 18 October 1942 to take over (this entry end date). [[bk:morton-strategy:261; bk:morton-strategy:343]]",
+     "Morton says Harmon's Army headquarters opened at Nouméa on 29 July 1942 and that Ghormley 'soon' moved his own headquarters, aboard the Argonne, to Nouméa. The move date is not given, so the start is only approximate. Morton confirms Halsey took over from Ghormley on 18 October. An earlier Auckland row and a Halsey row are added. [[bk:morton-strategy:261; bk:morton-strategy:343]] Ghormley's headquarters moved from New Zealand to Nouméa (aboard USS Argonne); the headquarters of Army forces under Maj Gen Harmon (USAFISPA) opened there 29 Jul 42; Harmon had no operational control of his forces. Nimitz assumed command of Pacific Ocean Areas 8 May 42. [[bk:morton-strategy:256; bk:morton-strategy:257; bk:morton-strategy:261]] Harmon's headquarters (Army forces in the South Pacific) opened at Noumea on 29 July 1942. Admiral McCain was already there. See the flag on Ghormley's own move. [[bk:morton-strategy:261]] Morton differs: Morton says General Harmon's Army headquarters opened at Noumea on 29 July 1942 and that Admiral Ghormley 'soon' moved his own headquarters aboard USS Argonne to Noumea. He gives no date for Ghormley's move, so 29 July is the Army date and Ghormley may have arrived later. Morton also says Halsey reached Noumea on 18 October 1942 to take over (this entry end date). [[bk:morton-strategy:261; bk:morton-strategy:343]]",
      true,
+     "1942-10-18"
+    ],
+    [
+     "1942-10-18",
+     "Nouméa, New Caledonia",
+     166.45,
+     -22.27,
+     "On 18 October 1942 Vice Adm. Halsey reached Nouméa and took over the South Pacific from Ghormley. He was promoted full admiral soon after and set up his headquarters ashore at Nouméa, close to Harmon and McCain. In March 1943 he was named commander of the new Third Fleet. The boundary with MacArthur's area had moved west to longitude 159 east on 1 August 1942. Halsey reached Noumea on 18 October 1942 and took over the South Pacific Area from Ghormley, who had come under heavy criticism during the crisis. He remained Commander South Pacific through the New Georgia and Bougainville operations, and in the summer of 1943 made General Harmon his deputy for ground operations. The end date only marks the end of the period Morton covers. [[bk:morton-strategy:343; bk:morton-strategy:344; bk:morton-strategy:356; bk:morton-strategy:313; bk:morton-strategy:403; bk:morton-strategy:510; bk:morton-strategy:578; bk:morton-strategy:579]]",
+     false,
      "1943-12-31"
     ]
    ],
@@ -13380,7 +16282,15 @@
    "src": [
     "bk:rottman-usmc:213",
     "bk:morton-strategy:441",
-    "bk:morton-strategy:291"
+    "bk:morton-strategy:291",
+    "bk:rottman-usmc:106"
+   ],
+   "under": [
+    {
+     "from": "1942-10-02",
+     "id": "al-us-defforcesamoa",
+     "note": "The Funafuti force was organized by the Defense Force, Samoan Group, in late September 1942 and occupied Fongafale on 2 October [[bk:rottman-usmc:213; bk:rottman-usmc:106]]."
+    }
    ]
   },
   {
@@ -13408,6 +16318,13 @@
    "src": [
     "bk:rottman-usmc:105",
     "bk:rottman-usmc:213"
+   ],
+   "under": [
+    {
+     "from": "1942-05-25",
+     "id": "al-us-defforcesamoa",
+     "note": "The Wallis force was formed at Apia by the Defense Force, Samoan Group, on 25 May 1942 [[bk:rottman-usmc:213]]."
+    }
    ]
   },
   {
@@ -13435,6 +16352,13 @@
    "src": [
     "bk:rottman-usmc:105",
     "bk:rottman-usmc:106"
+   ],
+   "under": [
+    {
+     "from": "~1942-03-24",
+     "id": "al-us-comsopac",
+     "note": "Rottman says the Defense Force, Samoan Group, though located in the Central Pacific Area, was initially under Commander, South Pacific, as there was no Commander, Central Pacific until 5 August 1943 [[bk:rottman-usmc:105]]. He does not date the subordination or say when it changed; the date is that on which the force was established in California."
+    }
    ]
   },
   {
@@ -13645,6 +16569,13 @@
     "bk:morton-strategy:266",
     "bk:morton-strategy:267",
     "bk:morton-strategy:268"
+   ],
+   "under": [
+    {
+     "from": "~1941-12-08",
+     "id": "al-us-usaffe",
+     "note": "The Harbor Defenses of Manila and Subic Bay, 10,260 men on Corregidor and the Manila Bay forts, were directly under Headquarters, USAFFE [[bk:rottman-usmc:270]]. The page gives no date; the campaign credit period begins 8 December 1941."
+    }
    ]
   },
   {
@@ -13703,6 +16634,13 @@
     "bk:morton-strategy:402",
     "bk:morton-strategy:502",
     "bk:morton-strategy:503"
+   ],
+   "under": [
+    {
+     "from": "1943-06-22",
+     "id": "al-us-6army",
+     "note": "Rottman calls the occupation of Woodlark and Kiriwina (22 June to 7 December 1943) a Sixth Army operation under the Leatherback Task Force [[bk:rottman-usmc:290]]."
+    }
    ]
   },
   {
@@ -13719,7 +16657,7 @@
      "Bataan",
      120.42,
      14.45,
-     "Morton says Luzon Force was created by MacArthur just before he left on 11 March, to take effect the day after his departure, with Wainwright in command. Before that, USAFFE itself directed the two Bataan corps. The earlier reading started Luzon Force on 7 January. General King commanded it at the surrender (8-9 April). [[bk:morton-strategy:195; bk:morton-strategy:196; bk:morton-strategy:265]] About 80,000 poorly armed and supplied troops; about 75,000 surrender 9 Apr 1942; 10,260 hold on Corregidor. Philippine Army about 120,000 plus 12,000 Philippine Scouts and 10,500 US at the outset. Created by MacArthur in March 1942 (four commands: Luzon Force under Wainwright, Visayan Force under Chynoweth, Mindanao under Sharp, Harbor Defenses under Moore); in effect an army headquarters directing two corps (I Corps under Brig Gen Albert Jones, II Corps under Parker) - until then USAFFE directed Bataan. All forces on Bataan surrendered 9 Apr 42 (over 12,000 US and 63,000 Filipino). Created by MacArthur to take effect the day after he left, 12 March 1942, with Wainwright in command. It was in effect an army headquarters directing I and II Corps. Brig. Gen. Albert M. Jones took I Corps. Maj. Gen. Edward King commanded Luzon Force at the end; it disintegrated on 8 April and Bataan was surrendered the next day. [[bk:rottman-conquest:60; bk:rottman-conquest:67; bk:rottman-conquest:71; bk:morton-strategy:196; bk:rottman-usmc:268; bk:rottman-usmc:269; bk:morton-strategy:265]]",
+     "Morton says Luzon Force was created by MacArthur just before he left on 11 March, to take effect the day after his departure, with Wainwright in command. Before that, USAFFE itself directed the two Bataan corps. The earlier reading started Luzon Force on 7 January. General King commanded it at the surrender (8-9 April). [[bk:morton-strategy:195; bk:morton-strategy:196; bk:morton-strategy:265]] About 80,000 poorly armed and supplied troops; about 75,000 surrender 9 Apr 1942; 10,260 hold on Corregidor. Philippine Army about 120,000 plus 12,000 Philippine Scouts and 10,500 US at the outset. Created by MacArthur in March 1942 (four commands: Luzon Force under Wainwright, Visayan Force under Chynoweth, Mindanao under Sharp, Harbor Defenses under Moore); in effect an army headquarters directing two corps (I Corps under Brig Gen Albert Jones, II Corps under Parker) - until then USAFFE directed Bataan. All forces on Bataan surrendered 9 Apr 42 (over 12,000 US and 63,000 Filipino). [[bk:rottman-conquest:60; bk:rottman-conquest:67; bk:rottman-conquest:71; bk:morton-strategy:196; bk:rottman-usmc:268; bk:rottman-usmc:269]] Created by MacArthur to take effect the day after he left, 12 March 1942, with Wainwright in command. It was in effect an army headquarters directing I and II Corps. Brig. Gen. Albert M. Jones took I Corps. Maj. Gen. Edward King commanded Luzon Force at the end; it disintegrated on 8 April and Bataan was surrendered the next day. [[bk:morton-strategy:196; bk:morton-strategy:265]]",
      false,
      "1942-04-09"
     ]
@@ -13735,7 +16673,21 @@
     "bk:rottman-usmc:268",
     "bk:rottman-usmc:269",
     "bk:morton-strategy:265",
-    "bk:morton-strategy:195"
+    "bk:morton-strategy:195",
+    "bk:morton-strategy:197"
+   ],
+   "under": [
+    {
+     "from": "~1942-03-12",
+     "id": "al-us-usaffe",
+     "note": "MacArthur organized his forces into four major commands (Luzon, Visayan, Mindanao and the Manila Bay harbor defenses), with the direction of operations handled in his own headquarters [[bk:morton-strategy:196]]. The arrangements were to take effect the day after his departure, which was the 11th [[bk:morton-strategy:195]]. The date is approximate."
+    },
+    {
+     "from": "1942-03-21",
+     "id": null,
+     "name": null,
+     "note": "Wainwright assumed command of all forces in the Philippines on 21 March 1942 [[bk:morton-strategy:197]]; the page does not say how the Luzon Force stood to the new headquarters."
+    }
    ]
   },
   {
@@ -13860,7 +16812,7 @@
      "Myitkyina airfield and town",
      97.4,
      25.38,
-     "The atlas map of north Burma shows a Sino-American mixed assault detachment (the label reads 'Zhong-Mei hunhe tuji zhidui') in the Sumprabum area at the northern edge of the Chinese advance Three Galahad battalions and two Chinese regiments with Kachin guerrillas crossed the Kumon mountains, setting out 28-30 April; the Japanese 2nd Battalion met them at Ritpong on 5 May; Merrill had a heart attack and Col. Hunter took over. With the Chinese 150th Regiment seized the airfield on 17 May, then fought the siege; 3rd Battalion took the northern airfield 26 July; town cleared when Mizukami ordered it abandoned on 3 August. The unit lost about 80 percent as casualties. [[bk:zh-atlas:230; ja:ミイトキーナの戦い; en:Siege of Myitkyina; bk:peattie-battle:367]]",
+     "The atlas map of north Burma shows a Sino-American mixed assault detachment (the label reads 'Zhong-Mei hunhe tuji zhidui') in the Sumprabum area at the northern edge of the Chinese advance Three Galahad battalions and two Chinese regiments with Kachin guerrillas crossed the Kumon mountains, setting out 28-30 April; the Japanese 2nd Battalion met them at Ritpong on 5 May; Merrill had a heart attack and Col. Hunter took over. With the Chinese 150th Regiment seized the airfield on 17 May, then fought the siege; 3rd Battalion took the northern airfield 26 July; town cleared when Minakami ordered it abandoned on 3 August. The unit lost about 80 percent as casualties. [[bk:zh-atlas:230; ja:ミイトキーナの戦い; en:Siege of Myitkyina; bk:peattie-battle:367]]",
      false,
      "1945-03-31"
     ]
@@ -13903,6 +16855,19 @@
     "bk:morton-strategy:195",
     "bk:morton-strategy:196",
     "bk:morton-strategy:266"
+   ],
+   "under": [
+    {
+     "from": "1942-03-04",
+     "id": "al-us-usaffe",
+     "note": "On 4 March 1942 MacArthur split the Visayan-Mindanao Force; Sharp remained in command of Mindanao, and direction of operations was to be handled in MacArthur's own headquarters [[bk:morton-strategy:196]]."
+    },
+    {
+     "from": "1942-03-21",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    }
    ]
   },
   {
@@ -14235,6 +17200,20 @@
    "src": [
     "bk:rottman-usmc:106",
     "bk:rottman-usmc:107"
+   ],
+   "under": [
+    {
+     "from": "1942-07-18",
+     "id": null,
+     "name": "Amphibious Force, South Pacific Force (PhibForSoPac, Task Force 62)",
+     "note": "Established at Wellington by authority of the Commander, Amphibious Force, South Pacific Force, as a Navy task force designation; it doubled as Marine Landing Forces (Task Force 62.8) and was subordinate to PhibForSoPac. [[bk:rottman-usmc:106; bk:rottman-usmc:107]]"
+    },
+    {
+     "from": "1942-08-07",
+     "id": null,
+     "name": null,
+     "note": "The corps ceased to exist on landing at Guadalcanal and Tulagi. [[bk:rottman-usmc:107]]"
+    }
    ]
   },
   {
@@ -14680,7 +17659,7 @@
      "Nouméa, New Caledonia",
      166.45,
      -22.27,
-     "Task Force 6184 (Morton's number) was about 15,000 men under Brig. Gen. Alexander Patch, built from the 26th and 33d National Guard Divisions in two weeks. It sailed from New York on 23 January 1942 in seven transports, reached Melbourne on 26 February, left on 6 March for Nouméa and entered the harbor six days later. About 4,000 air and service troops stayed in Australia. In mid-April it received the 164th Infantry and in May the Americal Division was formed from it. [[bk:morton-strategy:210; bk:morton-strategy:212]] The earlier reading put the force at Nouméa from 23 January and read 26 February as a Panama date. Morton says it reached Melbourne on 26 February and Nouméa on about 12 March. [[bk:morton-strategy:210; bk:morton-strategy:212]]",
+     "Task Force 6184 (Morton's number) was about 15,000 men under Brig. Gen. Alexander Patch, built from the 26th and 33d National Guard Divisions in two weeks. It sailed from New York on 23 January 1942 in seven transports, reached Melbourne on 26 February, left on 6 March for Nouméa and entered the harbor six days later. About 4,000 air and service troops stayed in Australia. In mid-April it received the 164th Infantry and in May the Americal Division was formed from it. [[bk:morton-strategy:210; bk:morton-strategy:212]] The earlier reading put the force at Nouméa from 23 January and read 26 February as a Panama date. Morton says it reached Melbourne on 26 February and Nouméa on about 12 March. [[bk:morton-strategy:210; bk:morton-strategy:212]] The seven transports entered Noumea harbor six days after sailing from Melbourne on 6 March 1942. General Patch had arrived on the 5th. In mid-April the force received a third regiment, the 164th, and in May it became the Americal Division (the exact day is not in Morton). [[bk:morton-strategy:212]]",
      false,
      "1942-05-26"
     ]
@@ -14967,9 +17946,18 @@
      "Manila",
      120.98,
      14.6,
-     "Morton says MacArthur declared Manila an open city and moved his headquarters to Corregidor just after Christmas Day 1941 (his text reads 'next day' after 25 December). The earlier reading kept USAFFE at Manila and Corregidor as one row. A Corregidor row follows. [[bk:morton-strategy:160]] Established 26 Jul 41 under LtGen MacArthur, who was recalled to active duty and given command of all US Army forces in the Philippines the day the oil embargo was imposed; the Philippine Army was called into US service by executive order. MacArthur left Corregidor in March 1942; Wainwright assumed command 11 Mar 42, and USAFFE became US Forces in the Philippines (USFIP) 20 Mar. USAFFE was set up on 26 Jul 41 under Lt Gen MacArthur; Manila as its seat is inferred from the Philippine Department headquarters. MacArthur invoked Orange 3 on 24 Dec, declared Manila open and moved headquarters to Corregidor; the day of the move is not given in the sources used. After Manila was declared an open city, MacArthur moved his headquarters to Corregidor just after Christmas 1941. When he left for Australia on 11 March 1942 he took the headquarters and its main staff with him. A small advance echelon under Col. Lewis Beebe stayed on Corregidor to handle supply until Wainwright took command on 21 March. [[bk:morton-strategy:97; bk:rottman-usmc:270; bk:rottman-usmc:268; en:Philippines campaign (1941–1942); bk:morton-strategy:181; bk:morton-strategy:160; bk:morton-strategy:195; bk:morton-strategy:196; bk:morton-strategy:197]] Morton: on 26 July 1941, the day the oil embargo was imposed, MacArthur was recalled to active duty and given command of all US Army Forces in the Far East; the Philippine Army was called into US service by executive order. [[bk:morton-strategy:97]] Morton differs: The old note says Wainwright assumed command on 11 March 1942. Morton says MacArthur left on the evening of 11 March, Luzon Force took effect on 12 March, and Wainwright took command of all forces (USFIP) on 21 March. Morton also gives the move to Corregidor as the day after Christmas Day; other accounts say 24 December. [[bk:morton-strategy:160; bk:morton-strategy:195; bk:morton-strategy:196; bk:morton-strategy:197]]",
+     "Morton says MacArthur declared Manila an open city and moved his headquarters to Corregidor just after Christmas Day 1941 (his text reads 'next day' after 25 December). The earlier reading kept USAFFE at Manila and Corregidor as one row. A Corregidor row follows. [[bk:morton-strategy:160]] Established 26 Jul 41 under LtGen MacArthur, who was recalled to active duty and given command of all US Army forces in the Philippines the day the oil embargo was imposed; the Philippine Army was called into US service by executive order. MacArthur left Corregidor in March 1942; Wainwright assumed command 11 Mar 42, and USAFFE became US Forces in the Philippines (USFIP) 20 Mar. USAFFE was set up on 26 Jul 41 under Lt Gen MacArthur; Manila as its seat is inferred from the Philippine Department headquarters. MacArthur invoked Orange 3 on 24 Dec, declared Manila open and moved headquarters to Corregidor; the day of the move is not given in the sources used. [[bk:morton-strategy:97; bk:rottman-usmc:270; bk:rottman-usmc:268; en:Philippines campaign (1941–1942); bk:morton-strategy:181]] Morton: on 26 July 1941, the day the oil embargo was imposed, MacArthur was recalled to active duty and given command of all US Army Forces in the Far East; the Philippine Army was called into US service by executive order. [[bk:morton-strategy:97]] Morton differs: The old note says Wainwright assumed command on 11 March 1942. Morton says MacArthur left on the evening of 11 March, Luzon Force took effect on 12 March, and Wainwright took command of all forces (USFIP) on 21 March. Morton also gives the move to Corregidor as the day after Christmas Day; other accounts say 24 December. [[bk:morton-strategy:160; bk:morton-strategy:195; bk:morton-strategy:196; bk:morton-strategy:197]]",
      false,
      "1941-12-26"
+    ],
+    [
+     "1941-12-26",
+     "Corregidor (Malinta Tunnel)",
+     120.575,
+     14.385,
+     "After Manila was declared an open city, MacArthur moved his headquarters to Corregidor just after Christmas 1941. When he left for Australia on 11 March 1942 he took the headquarters and its main staff with him. A small advance echelon under Col. Lewis Beebe stayed on Corregidor to handle supply until Wainwright took command on 21 March. [[bk:morton-strategy:160; bk:morton-strategy:195; bk:morton-strategy:196; bk:morton-strategy:197]]",
+     true,
+     "1942-03-21"
     ],
     [
      "1943-02-01",
@@ -15036,6 +18024,13 @@
     "bk:morton-strategy:153",
     "bk:morton-strategy:210",
     "bk:morton-strategy:253"
+   ],
+   "under": [
+    {
+     "from": "1942-04-18",
+     "id": "al-us-ghqswpa",
+     "note": "Morton says the three commands Allied Land, Air and Naval Forces, together with the existing American commands USAFIA, USAFFE and Wainwright's USFIP, made up MacArthur's whole force when he set up GHQ on 18 April 1942 [[bk:morton-strategy:253]]."
+    }
    ]
   },
   {
@@ -15076,6 +18071,13 @@
     "bk:morton-strategy:510",
     "bk:morton-strategy:578",
     "bk:morton-strategy:262"
+   ],
+   "under": [
+    {
+     "from": "~1942-07-26",
+     "id": "al-us-comsopac",
+     "note": "Harmon, the Army commander in the South Pacific, reached Suva on 26 July 1942. Morton says he had no operational control over his forces and that his instructions were to assist COMSOPAC (Admiral Ghormley); such command as he later got came by delegation from COMSOPAC for limited periods and specific purposes [[bk:morton-strategy:261]]. The page does not give the date he took over, so the date is approximate."
+    }
    ]
   },
   {
@@ -15104,6 +18106,13 @@
     "bk:morton-strategy:253",
     "bk:morton-strategy:313",
     "bk:morton-strategy:403"
+   ],
+   "under": [
+    {
+     "from": "~1943-02-01",
+     "id": "al-us-usaffe",
+     "note": "The Army's Services of Supply continued as the logistical agency for Army forces under USAFFE, which was re-established in February 1943 with MacArthur in command [[bk:morton-strategy:403]]."
+    }
    ]
   },
   {
@@ -15163,7 +18172,15 @@
     "en:Philippines campaign (1941–1942)",
     "bk:morton-strategy:197",
     "bk:morton-strategy:264",
-    "bk:morton-strategy:268"
+    "bk:morton-strategy:268",
+    "bk:morton-strategy:253"
+   ],
+   "under": [
+    {
+     "from": "1942-04-18",
+     "id": "al-us-ghqswpa",
+     "note": "Morton says the three commands Allied Land, Air and Naval Forces, together with the existing American commands USAFIA, USAFFE and Wainwright's USFIP, made up MacArthur's whole force when he set up GHQ on 18 April 1942 [[bk:morton-strategy:253]]."
+    }
    ]
   },
   {
@@ -15220,6 +18237,19 @@
     "bk:morton-strategy:196",
     "bk:morton-strategy:214",
     "bk:morton-strategy:266"
+   ],
+   "under": [
+    {
+     "from": "1942-03-04",
+     "id": "al-us-usaffe",
+     "note": "On 4 March 1942 MacArthur split the Visayan-Mindanao Force and created a separate Visayan Force under Brig. Gen. Chynoweth; direction of operations was to be handled in MacArthur's own headquarters [[bk:morton-strategy:196]]."
+    },
+    {
+     "from": "1942-03-21",
+     "id": null,
+     "name": null,
+     "note": "Not known from the sources used."
+    }
    ]
   },
   {

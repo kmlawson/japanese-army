@@ -20,6 +20,26 @@
  ],
  "commanders": [
   {
+   "name": "Honjo Shigeru",
+   "ja": "本庄繁",
+   "from": "1931-08-01"
+  },
+  {
+   "name": "Muto Nobuyoshi",
+   "ja": "武藤信義",
+   "from": "1932-08-08"
+  },
+  {
+   "name": "Hishikari Takashi",
+   "ja": "菱刈隆",
+   "from": "1933-07-29"
+  },
+  {
+   "name": "Minami Jiro",
+   "ja": "南次郎",
+   "from": "1934-12-10"
+  },
+  {
    "name": "Ueda Kenkichi",
    "ja": "植田謙吉",
    "from": "1936-03-06"
@@ -39,9 +59,59 @@
  "summary": "The Kwantung Army garrisoned the puppet state of Manchukuo and faced the Soviet Far East along a frontier of several thousand kilometres. It lost a costly border war at Nomonhan in 1939 and was swollen to more than 700,000 men by the 1941 Kantokuen mobilisation, but the war with the USSR it prepared for was not ordered. From 1943 its trained divisions were sent one after another to the Pacific, Taiwan, Okinawa, China and Japan, and were replaced on paper by units raised from reservists and settlers. The Soviet offensive of 9 August 1945 broke it in little more than a week, and several hundred thousand of its men went into Soviet captivity. Its Unit 731 carried out lethal experiments on prisoners and prepared biological weapons that were used in China.",
  "story": [
   {
+   "date": "1919-04-12",
+   "title": "Army created at Port Arthur",
+   "text": "The Kwantung Army headquarters was set up at Port Arthur by army order on 12 April 1919, when the Kwantung governor-generalship was replaced by a civil governor. Lt Gen Tachibana Koichiro was the first commander. In peacetime it had one division, rotated from Japan every two years, and six independent garrison battalions to guard the South Manchurian Railway [[bk:senshi-027:13; bk:hata-jiten:321; bk:coox-nomonhan:8]]."
+  },
+  {
+   "date": "1928-06-04",
+   "title": "Zhang Zuolin killed",
+   "text": "Kwantung Army staff officers, led by Col Komoto Daisaku, blew up the train of the Manchurian warlord Zhang Zuolin near Mukden. They hoped to force Tokyo to let the army occupy Manchuria, but the plot gave no pretext, and Komoto was later suspended and retired [[bk:peattie-battle:65; bk:drea-imperial:165-166]]."
+  },
+  {
+   "date": "1931-09-18",
+   "title": "Mukden Incident",
+   "text": "Kwantung Army officers acting on their own bombed the South Manchurian Railway near Mukden and blamed the Chinese garrison [[bk:jowett-1:4]]. The army then had only about 10,400 men: one infantry division (the 2nd) and six battalions of the Independent Garrison Unit. Although Tokyo decided on 19 September to localise the affair, the army overran southern and central Manchuria within weeks, took Jinzhou on 3 January 1932 and Harbin in early February, and held most principal cities within five months [[bk:hayashi-kogun:4; bk:drea-imperial:169; bk:drea-imperial:171; bk:hsu-chang:156]]."
+  },
+  {
+   "date": "1932-03-01",
+   "title": "Manchukuo and the defence protocol",
+   "text": "Manchukuo was proclaimed on 1 March 1932 and Pu Yi installed on 9 March. On 15 September Japan recognised it and signed a protocol under which Japanese troops were stationed there for joint defence; the Kwantung commander Muto Nobuyoshi signed for Japan as ambassador. A supplementary defence agreement put both armies under the Japanese commander [[bk:senshi-027:100; bk:senshi-027:102-103]]."
+  },
+  {
+   "date": "1933-02-23",
+   "title": "Jehol and the Great Wall",
+   "text": "Two Japanese divisions invaded Jehol in February 1933 and routed Zhang Xueliang's troops; the Kwantung Army had cleared the province by 4 March and reached the Great Wall [[bk:peattie-battle:69; bk:coox-nomonhan:67; bk:jowett-allies:25]]. The Tangku truce of 31 May ended the fighting and created a demilitarised zone south of the wall [[bk:hsu-chang:53-54; bk:li-north-china:27]]."
+  },
+  {
+   "date": "1935-12",
+   "title": "Soviet build-up",
+   "text": "Japanese General Staff estimates show the Soviet Far East rising from 6 rifle divisions at the time of the Mukden Incident (September 1931) to 14 by the end of 1935, 16 a year later and 20 by the end of 1937. Japan's divisions in Manchuria and Korea went from 3 to 5, 5 and 7 over the same dates. Soviet first-line aircraft grew from about 200 in 1932 to 950 in 1935, against 100 and 220 for Japan [[bk:senshi-027:194-195]]. Soviet fortification of the border began in 1932 or 1933 [[bk:senshi-027:200-201; bk:senshi-086:12-13]]."
+  },
+  {
+   "date": "1936-03-06",
+   "title": "New command after the February mutiny",
+   "text": "General Ueda Kenkichi replaced General Minami Jiro after the 26 February mutiny in Tokyo. Itagaki Seishiro was chief of staff from 23 March 1936 and Tojo Hideki from 1 March 1937 [[bk:hata-jiten:321; bk:coox-nomonhan:98]]."
+  },
+  {
+   "date": "1936-11",
+   "title": "Suiyuan defeat",
+   "text": "The Kwantung Army armed and advised an Inner Mongolian force under Prince Teh (De Wang) that attacked Suiyuan in November 1936. General Fu Zuoyi's troops defeated it and drove it out, which gave China new confidence to resist. Tokyo denied any involvement [[bk:hayashi-kogun:9; bk:peattie-battle:74]]."
+  },
+  {
    "date": "1937-07",
    "title": "War in north China",
    "text": "After the Marco Polo Bridge clash the army sent the 1st and 11th Independent Mixed Brigades to the Beiping-Tianjin area. In August its chief of staff, Tojo Hideki, led an expeditionary force into Chahar."
+  },
+  {
+   "date": "1937-08-14",
+   "title": "Chahar force",
+   "text": "With General Staff approval the army activated a Chahar expeditionary headquarters under its chief of staff Tojo on 14 August. It took Zhangjiakou on 27 August, Datong on 13 September, Suiyuan on 14 October and Baotou on 17 October. Tojo returned to Xinjing on 22 September. On 30 September the new 26th Division was ordered formed, to hold Inner Mongolia once the Kwantung troops were withdrawn [[bk:peattie-battle:163; bk:senshi-086:316-317; bk:senshi-086:449; bk:senshi-089:9]]."
+  },
+  {
+   "date": "1938-01-13",
+   "title": "Third Army formed",
+   "text": "Imperial order 46 of 13 January created the 3rd Army, built on the 8th and 12th Divisions, under the Kwantung Army. On 14 February the 7th Division was also sent to Manchuria [[bk:senshi-086:488-489]]."
   },
   {
    "date": "1938-07",
@@ -49,9 +119,49 @@
    "text": "Fighting broke out on the border where Manchuria, Korea and the USSR meet. The battle was fought by the 19th Division of the Korea Army, not by the Kwantung Army."
   },
   {
+   "date": "1938-07-15",
+   "title": "Fourth Army formed, 23rd Division sent",
+   "text": "The 4th Army (Nakajima Kesago, headquarters at Sunwu) was formed under the Kwantung Army on 15 July. On 11 July the Cavalry Group had been moved to the North China Area Army and the new 23rd Division sent to Manchuria [[bk:senshi-089:107; bk:senshi-027:294]]."
+  },
+  {
+   "date": "1938-10-08",
+   "title": "Hunchun area taken over",
+   "text": "Imperial HQ army order 215 of 30 September moved the peacetime defence of the Hunchun area, next to the Changkufeng ground, from the Korea Army to the Kwantung Army, effective 8 October [[bk:senshi-027:415-416]]."
+  },
+  {
+   "date": "1939-04-25",
+   "title": "Border dispute rules",
+   "text": "Under Chief of Staff Isogai Rensuke, in post since June 1938 [[bk:hata-jiten:321]], the operations staff drafted, and Ueda approved on 25 April, an outline for border disputes (Kwanto-gun order 1488): neither invade nor be invaded, answer violations at once and in force, and let area commanders define unclear frontiers themselves. Tokyo gave no formal reply, and the staff later cited it at Nomonhan [[bk:senshi-027:424-425]]."
+  },
+  {
    "date": "1939-05",
    "title": "Nomonhan",
    "text": "A border dispute on the Khalkha River grew into a campaign that lasted until mid-September. A Soviet offensive from 20 August encircled and shattered the 23rd Division. Army medical returns list 19,714 killed, wounded, missing and sick, while Ness gives about 17,000 casualties [[bk:ness-1:34]]."
+  },
+  {
+   "date": "1939-06-27",
+   "title": "Tamsag raid",
+   "text": "The army's 2nd Air Group bombed the Soviet-Mongolian airfields at Tamsag Bulag and Sanbeise on 27 June. The plan had been kept from Imperial HQ, which wired that the raid contradicted agreed policy [[bk:senshi-027:481; bk:senshi-027:483-485]]. On 29 June Imperial HQ ordered the army to confine ground action to the frontier east of Buir Nur and to make no air attacks on enemy bases [[bk:senshi-027:487]]."
+  },
+  {
+   "date": "1939-07-03",
+   "title": "Left-bank offensive fails",
+   "text": "On the night of 2 to 3 July the 23rd Division's infantry group under Kobayashi crossed the Khalkha River to the left bank, while Yasuoka Masaomi's tank detachment attacked on the right bank. From about 7 a.m. on 3 July Soviet armour met the infantry on the Bain-Tsagan plateau, and a division order at 4 p.m. that day withdrew it to the right bank [[bk:senshi-027:512-513; bk:senshi-027:520-521]]. The Yasuoka detachment was dissolved on 10 July and its tank regiments pulled back behind the front [[bk:senshi-027:548-549]]."
+  },
+  {
+   "date": "1939-07-24",
+   "title": "Artillery offensive called off",
+   "text": "A heavy artillery group under the army artillery commander, Uchiyama Eitaro, was formed on 6 July with guns brought from Japan [[bk:senshi-027:552]]. It fired the big preparation of 23 July, but the assault gained little. At 2 p.m. on 24 July the Kwantung Army ordered the 23rd Division to stop attacking and dig in on the right bank, and the 1st Tank Group went home [[bk:senshi-027:585]]."
+  },
+  {
+   "date": "1939-08-04",
+   "title": "Sixth Army formed",
+   "text": "The 6th Army was formed on 4 August with its headquarters at Hailar to take charge of the western front [[bk:senshi-089:302; bk:senshi-027:294]]. Army Order 334 gave it the 23rd Division and the 8th Border Garrison Unit under Lt. Gen. Ogisu, so that the Nomonhan fight no longer had to be run from Xinjing through a chain of ad hoc groups [[bk:senshi-027:597; bk:coox-nomonhan:568]]."
+  },
+  {
+   "date": "1939-09-03",
+   "title": "Counter-offensive called off",
+   "text": "The army planned a counter-offensive with the 2nd, 4th, 7th and 23rd Divisions abreast, and on 29 August IGHQ promised the 5th and 14th Divisions as well. IGHQ orders of 30 August and 3 September halted it, and operations ceased at 2 a.m. on 16 September [[bk:senshi-027:716; bk:senshi-027:718; bk:senshi-027:720; bk:senshi-027:729]]."
   },
   {
    "date": "1939-09-07",
@@ -59,9 +169,39 @@
    "text": "General Ueda and his chief of staff Isogai were removed over the handling of Nomonhan. Umezu took over and the ceasefire was agreed on 15 September."
   },
   {
+   "date": "1939-09-07",
+   "title": "Chiefs of staff",
+   "text": "After Nomonhan the chiefs of staff were Iimura Jo (September 1939 to October 1940), Kimura Heitaro (to April 1941), Yoshimoto Teiichi (to August 1942), Kasahara Yukio (to April 1945) and Hata Hikosaburo to the end [[bk:senshi-073:502; bk:hata-jiten:321]]. From 1 October 1942 the commander was titled commander-in-chief and the chief of staff general chief of staff [[bk:senshi-073:501]]."
+  },
+  {
+   "date": "1940-04",
+   "title": "Rebuilding after Nomonhan",
+   "text": "The 9th to 13th Border Garrison Units were formed in April 1940 [[bk:ness-1:256]]. The Mechanized Brigade was broken up and two tank groups were raised, at Dongning and Dong'an [[bk:ness-1:289]], and from 1940 the Aihun, Heihe and other northern fortresses were given solid field positions [[bk:senshi-027:224]]."
+  },
+  {
    "date": "1941-07",
    "title": "Kantokuen",
    "text": "Under cover of \"special manoeuvres\" the army was reinforced from a base of roughly 280,000 to 400,000 men (depending on the source) to more than 700,000 for a possible attack on the USSR [[ja:関東軍特種演習; bk:ness-1:40]]. The operation was dropped on 9 August, but much of the added strength stayed."
+  },
+  {
+   "date": "1941-08-09",
+   "title": "Northern attack put off",
+   "text": "On 9 August the Army High Command gave up armed action against the USSR for 1941 and fixed the guard at 16 divisions in Korea and Manchuria [[bk:senshi-073:67]]. Kantokuen had mobilised 629 units and about 500,000 men, but only two divisions (the 51st and 57th) and a few army units added real fighting power [[bk:senshi-073:20; bk:senshi-073:23; bk:senshi-073:26]]."
+  },
+  {
+   "date": "1941-09-18",
+   "title": "Units drawn south",
+   "text": "Daikairei 542 took the 51st Division and many Kantokuen units out of the army for South China, Taiwan and northern Indochina, and more followed after the Southern Army was organised in November. The 20th Army was set up under the Kwantung Army the next day. Kantokuen thus supplied some of the first forces for the southern war [[bk:senshi-073:79; bk:senshi-073:23]]."
+  },
+  {
+   "date": "1942-06-09",
+   "title": "Northern readiness put off",
+   "text": "Tanaka Shinichi's memo of 16 March 1942 dropped the aim of being ready to strike north in spring 1942. The army's operations preparation outline of 9 June settled the unpaid Kantokuen accounts, returned preparations to the peacetime budget and set the target for a simultaneous east and north offensive at about 1944 [[bk:senshi-073:96; bk:senshi-073:103; bk:senshi-073:104]]."
+  },
+  {
+   "date": "1942-07-04",
+   "title": "Area armies and the Mechanized Army",
+   "text": "IGHQ added a level of command. The 1st Area Army (Yamashita Tomoyuki, Mudanjiang) took the 2nd, 3rd and 20th Armies, with the 5th in support, and the 2nd Area Army (Anami Korechika, Qiqihar) the 4th and 6th. A Mechanized Army (Lt. Gen. Yoshida, Siping) and a 2nd Army (Kozuki Yoshio, Yanji, built on the new 71st Division) were also activated [[bk:hayashi-kogun:46; bk:senshi-073:106-107]]."
   },
   {
    "date": "1942-10-01",
@@ -69,14 +209,39 @@
    "text": "The command was given the same standing as the China Expeditionary Army and the Southern Army. Its forces had been regrouped under area armies, beginning with the 1st Area Army in July."
   },
   {
+   "date": "1943-10-22",
+   "title": "First units sent south",
+   "text": "In October 1943 IGHQ ordered the 2nd Area Army and 2nd Army headquarters to the Gohoku area north of Australia, and on 30 October it set up the 3rd Area Army headquarters in their place and dissolved the Mechanized Army headquarters. In November the army raised the 2nd and 3rd South Seas Detachments and the 1st Sea Mobile Brigade, which went to the Inner South Seas [[bk:hayashi-kogun:77; bk:senshi-073:248-249]]."
+  },
+  {
    "date": "1944-02",
    "title": "The drain southward",
    "text": "The 14th and 29th Divisions left for the central Pacific early in the year, and the 1st, 8th, 9th, 10th, 23rd, 24th and 28th followed to the Philippines, Okinawa and Taiwan. By 1945 almost none of the pre-war divisions was left. Kogun counts eleven divisions pulled out by early 1945, the first leaving in February 1944, and names the 1st, 8th, 9th, 12th, 14th, 28th, 29th, 71st, 23rd, 24th and the 2nd Tank Division [[bk:hayashi-kogun:171]]. IGHQ ordered the 14th and 29th south in February [[bk:hayashi-kogun:188]]."
   },
   {
+   "date": "1944-02-21",
+   "title": "Expeditionary units",
+   "text": "IGHQ ordered eight divisions to give up an infantry group headquarters, a battalion from each infantry regiment, an artillery battalion and an engineer company as \"expeditionary units\". They went to Saipan, Guam, Truk, Yap and other central Pacific islands in March and April, and more were converted from garrison battalions in April [[bk:ness-1:233; bk:ness-1:237-238]]."
+  },
+  {
+   "date": "1944-09-18",
+   "title": "Switch to defence",
+   "text": "Imperial order 1130 told the army to defend Manchukuo and the Kwantung territory, to give priority to avoiding war, and to fight a delaying battle in prepared border zones with the mountain belt of south Manchuria and north Korea as the last position. It cancelled the 1943 offensive plan [[bk:senshi-073:280-281]]. The old divisions still in Manchuria were the 11th, 12th, 23rd, 25th, 57th and 71st and the 1st Tank Division, with about 19 Soviet rifle divisions in the Far East at the time [[bk:senshi-073:345]]."
+  },
+  {
+   "date": "1944-10-11",
+   "title": "New divisions raised to fill the gap",
+   "text": "To replace the divisions sent away the army raised new ones: the 107th, 108th, 111th and 112th in the summer, then the 119th, the 73rd Independent Mixed Brigade and the 1st Independent Tank Brigade on 11 October. A large part of their men came from existing units in Manchuria, such as border garrison units and the remnants of departed divisions, so the gain was smaller than it looked [[bk:ness-1:52; bk:senshi-073:272-273]]."
+  },
+  {
    "date": "1945-01-16",
    "title": "Border garrisons reorganised",
    "text": "IGHQ ordered the frontier garrisons turned into eight divisions (121st to 128th) with four mixed brigades, and sent the 11th, 25th, 57th and 1st Tank Divisions to Japan along with about a third of the war material and many staff officers. The 111th and 121st went to southern Korea [[bk:hayashi-kogun:171]]."
+  },
+  {
+   "date": "1945-03-31",
+   "title": "Nearly stripped",
+   "text": "From January 1944 to March 1945 transfers took 19 infantry divisions, 2 tank divisions and over 700 aircraft from the army, nearly 90 percent of its peak strength [[bk:peattie-battle:561-562]]. By August it was fighting with 24 divisions raised or brought in since June 1944, a mobile brigade, nine independent mixed brigades and two tank brigades, and only about 100 operational aircraft [[bk:senshi-073:346-347]]."
   },
   {
    "date": "1945-05-05",
@@ -89,9 +254,24 @@
    "text": "IGHQ's order of battle of 30 May told Yamada to defend south of the Xinjing-Tumen railway and east of the Dalian-Xinjing line by protracted operations, a basic change from the old offensive plan. Third Area Army headquarters moved back to Mukden, the 30th Army was set up in the south, and on 5 June the Kwantung Defence Army became the 44th Army. A redoubt line was planned from Hoeryong via Antu and Tonghua to Yingkou [[bk:hayashi-kogun:172-173]]."
   },
   {
+   "date": "1945-05-30",
+   "title": "Reinforcements and the Korea Army",
+   "text": "On 30 May the Korea Army's 79th Division, 101st Mixed Regiment and the Yonghung Bay and Rajin garrisons passed to the army, and the Korea Army commander was to take its orders for north Korea while the 17th Area Army stayed in central and south Korea against the Americans [[bk:senshi-073:274-275; bk:senshi-073:373-374]]. The China divisions crossed the border between 19 June and 21 July, and the 34th Army headquarters came under the army on 18 June [[bk:senshi-073:274-275; bk:senshi-073:446]]. At the end of May the army held 16 divisions and 4 brigades [[bk:senshi-073:377]]."
+  },
+  {
    "date": "1945-07",
    "title": "Root-and-branch call-up",
    "text": "About 250,000 Japanese residents were drafted to fill new divisions. Nominal strength rose to roughly 700,000, but weapons, training and transport were badly short. Kogun says IGHQ ordered on 10 July that about 250,000 of some 400,000 reservists be formed into eight divisions (134th to 139th, 148th, 149th) and seven mixed brigades, leaving about 150,000 for transport and similar work, and that this cut fire power by half to two-thirds [[bk:hayashi-kogun:171]]."
+  },
+  {
+   "date": "1945-07-05",
+   "title": "Final plan",
+   "text": "The final plan was fixed on 5 July: hold the frontier zone, then trade space for time, and at worst hold the area east of the Dalian-Xinjing line and south of the Xinjing-Tumen line, gathering the main force in the Tonghua and Linjiang mountains [[bk:senshi-073:369]]. Third Area Army staff doubted that a redoubt for several hundred thousand troops and over a million civilians could work, and preferred to hold Xinjing and Mukden [[bk:senshi-073:339; bk:senshi-073:393]]."
+  },
+  {
+   "date": "1945-07-10",
+   "title": "Last brigades raised",
+   "text": "On 10 July the army officially activated its last independent mixed brigades, the 130th to 136th, drawn from men and units already in Manchuria; the 74th Line of Communication Garrison Unit and six border garrison units were abolished to fill them. The same day it grouped its remaining tanks as the 9th Independent Tank Brigade with the new 51st and 52nd Tank Regiments, which was destroyed within about a month. The 15th Border Garrison Unit was activated on 26 July [[bk:ness-1:220-221; bk:ness-1:312; bk:ness-1:256]]."
   },
   {
    "date": "1945-08-09",
@@ -99,23 +279,104 @@
    "text": "Three Soviet fronts attacked from the west, north and east. The army withdrew toward the southeast and its headquarters set out for Tonghua, leaving many settlers without protection; large numbers died, including those killed at Gegenmiao. Kogun says the army had expected the attack in September or later and was in the middle of redeploying; its headquarters stood at Xinjing under Yamada [[bk:hayashi-kogun:173]]. On 9 August IGHQ gave the 17th Area Army in Korea to the Kwantung Army, effective 6 a.m. on 10 August [[bk:hayashi-kogun:174]]."
   },
   {
+   "date": "1945-08-09",
+   "title": "Hata orders resistance",
+   "text": "Yamada had flown to Dalian on 8 August for a ceremony, so chief of staff Hata Hikosaburo took the first decisions. By about 16:00 on 9 August he had ordered every front to destroy the invaders, put the wartime defence regulations into force and scrapped the border guard outline that had restrained local fighting, without waiting for Tokyo. Yamada flew back, reached headquarters about 13:00 and approved the orders [[bk:senshi-073:334-335; bk:senshi-073:395-397]]."
+  },
+  {
+   "date": "1945-08-10",
+   "title": "Third Area Army defies the Tonghua plan",
+   "text": "On 10 August the Third Area Army commander, Ushiroku Jun, saw at least two armoured divisions coming from the west and decided to fight a decisive battle along the Dalian-Xinjing line to shield the settlers, against headquarters' Tonghua scheme. Kwantung headquarters did not approve but tolerated the moves. Ushiroku gave the plan up on 13 August and began shifting toward the Tonghua hills, but the war ended before the move was done [[bk:senshi-073:414-416]]."
+  },
+  {
    "date": "1945-08-16",
    "title": "Ceasefire and captivity",
    "text": "Yamada decided on the night of 16 August to stop fighting, though some units fought on until late in the month. The survivors were disarmed and most were shipped to labour camps in Siberia and elsewhere in the USSR, where many died."
+  },
+  {
+   "date": "1945-08-19",
+   "title": "Talks at Jalikovo",
+   "text": "The army chose Hata as its delegate. On 19 August he met Vasilevsky, Malinovsky and Meretskov at the headquarters of the 1st Far East Front at Jalikovo, near Voroshilov. The terms covered disarmament, officers keeping their swords and dissolving headquarters after units were disarmed, but Soviet units ignored them, cut communications and soon began forming work battalions [[bk:senshi-073:466]]."
+  },
+  {
+   "date": "1945-09-05",
+   "title": "Headquarters disarmed",
+   "text": "On 5 September General Kavalerov of the Transbaikal Military District ordered Yamada and Hata to disband the headquarters, and about 20 Soviet soldiers seized its records. The two generals were flown by way of Harbin to Khabarovsk [[bk:senshi-073:469]]."
+  },
+  {
+   "date": "1949-12-25",
+   "title": "Khabarovsk trial",
+   "text": "Yamada was among twelve men tried at Khabarovsk from 25 to 30 December 1949 in the Soviet trial for preparing bacteriological warfare, with Unit 731 staff [[bk:zh-atlas:264; bk:senshi-073:489]]."
+  },
+  {
+   "date": "1956-12-26",
+   "title": "Last convicts return",
+   "text": "The Soviet Union handed 969 war crime suspects connected with China to the Communist government in July 1950. After relations were restored in 1956, the last Japanese convicts came home to Maizuru on 26 December 1956 [[bk:senshi-073:490]]."
   }
  ],
  "orbat": [
   {
+   "date": "1931-09",
+   "title": "At the Mukden Incident",
+   "items": [
+    "2nd Division (Tamon Jiro), headquarters at Liaoyang, about 4,500 men in Manchuria",
+    "Independent Garrison Unit (Mori Muraji): six battalions along the South Manchurian Railway",
+    "Kwantung military police unit and Port Arthur Heavy Artillery Battalion",
+    "About 10,400 men in all"
+   ]
+  },
+  {
+   "date": "1934-04",
+   "title": "After concentrated stationing began",
+   "items": [
+    "3rd, 7th and 16th Divisions",
+    "1st Independent Mixed Brigade",
+    "Cavalry group",
+    "1st to 3rd Independent Garrison Units"
+   ]
+  },
+  {
+   "date": "1938-07",
+   "title": "End of July 1938, after the China reinforcements",
+   "items": [
+    "In Manchuria: 1st, 2nd, 4th, 7th, 8th, 12th and 23rd Divisions; 1st Independent Mixed Brigade; three independent garrison units; 104th Division as Imperial HQ reserve",
+    "Korea Army: 19th Division",
+    "Cavalry Group already sent to North China (11 July)"
+   ]
+  },
+  {
+   "date": "1941-08",
+   "title": "Kantokuen peak, early August 1941",
+   "items": [
+    "3rd Army: 8th, 9th, 12th, 57th Divisions; 1st Tank Group; 1st, 2nd, 10th, 11th Border Garrison Units",
+    "4th Army: 1st Division; 8th Independent Garrison Unit; 5th, 6th, 7th, 13th Border Garrison Units",
+    "5th Army: 11th, 24th, 25th Divisions; 2nd Tank Group; 6th Independent Garrison Unit; 3rd, 4th, 12th Border Garrison Units",
+    "6th Army: 23rd Division; 8th Border Garrison Unit",
+    "Kwantung Defence Army: 1st, 2nd, 3rd, 5th, 9th Independent Garrison Units",
+    "Direct: 10th, 14th, 28th, 51st Divisions"
+   ]
+  },
+  {
    "date": "1941-12",
    "title": "At the outbreak of the Pacific War",
    "items": [
-    "3rd Army: 9th, 12th, 57th Divisions",
-    "4th Army: 1st Division",
+    "3rd Army: 9th, 12th Divisions",
+    "4th Army: 1st, 14th, 57th Divisions",
     "5th Army: 11th, 24th Divisions",
-    "6th Army: 14th, 23rd Divisions",
+    "6th Army: 23rd Division",
     "20th Army: 8th, 25th Divisions",
     "Kwantung Defence Army: independent garrison units",
-    "Direct: 10th, 28th Divisions"
+    "Direct: 10th, 28th, 29th Divisions"
+   ]
+  },
+  {
+   "date": "1942-08",
+   "title": "After the area armies were formed, end of August 1942",
+   "items": [
+    "Direct: 10th and 29th Divisions; 7th Independent Garrison Unit; two mobile regiments",
+    "1st Area Army (Mudanjiang): 28th Division direct; 2nd Army (71st Division, 9th Border Garrison Unit); 3rd Army (9th, 12th); 5th Army (11th, 24th); 20th Army (8th, 25th)",
+    "2nd Area Army (Qiqihar): 14th Division direct; 4th Army (1st, 57th); 6th Army (23rd)",
+    "Mechanized Army (Siping): three tank groups becoming the 1st and 2nd Tank Divisions"
    ]
   },
   {
@@ -124,6 +385,18 @@
    "items": [
     "1st Area Army: 3rd, 5th, 20th Armies",
     "3rd Area Army: 4th, 6th Armies, Kwantung Defence Army"
+   ]
+  },
+  {
+   "date": "1945-07-31",
+   "title": "New brigades and the tank brigade",
+   "items": [
+    "3rd Army: 132nd Independent Mixed Brigade",
+    "5th Army: 15th Border Garrison Unit",
+    "4th Army: 80th, 131st, 135th and 136th Independent Mixed Brigades",
+    "34th Army: 133rd Independent Mixed Brigade, later put under the 30th Army",
+    "3rd Area Army direct: 130th and 134th Independent Mixed Brigades",
+    "44th Army: 9th Independent Tank Brigade"
    ]
   },
   {
@@ -138,7 +411,7 @@
    ]
   }
  ],
- "strengthNote": "English page: about 300,000 (1940), 763,000 (1941), 713,000 (1945). Japanese page: more than 740,000 after the 1941 mobilisation; nominal 780,000 in August 1945. Kogun's table gives Manchuria 13 divisions and 700,000 men in 1941, 14 and 700,000 in 1942, 14 and 600,000 in 1943, 9 and 460,000 in 1944, and 24 divisions and 780,000 in 1945 [[bk:hayashi-kogun:173]].",
+ "strengthNote": "English page: about 300,000 (1940), 763,000 (1941), 713,000 (1945). Japanese page: more than 740,000 after the 1941 mobilisation; nominal 780,000 in August 1945. Kogun's table gives Manchuria 13 divisions and 700,000 men in 1941, 14 and 700,000 in 1942, 14 and 600,000 in 1943, 9 and 460,000 in 1944, and 24 divisions and 780,000 in 1945 [[bk:hayashi-kogun:173]]. For 1938 Senshi gives nine Japanese divisions in Manchuria and Korea against 24 Soviet, 340 aircraft against 2,000 and 170 tanks against 1,900 [[bk:senshi-027:194-195]]; Coox's table of Japanese staff estimates gives the Kwantung Army 220,000 men and 7 divisions in 1938 and 270,000 and 9 in 1939, against 450,000 and 570,000 in the Soviet Far Eastern Army [[bk:coox-nomonhan:84]].",
  "sources": [
   "ja:関東軍",
   "ja:関東軍特種演習",
@@ -163,7 +436,122 @@
   "bk:hayashi-kogun:173-174",
   "bk:hayashi-kogun:174",
   "bk:hayashi-kogun:188",
-  "bk:hayashi-kogun:239"
+  "bk:hayashi-kogun:239",
+  "bk:senshi-086:488-489",
+  "bk:senshi-089:107",
+  "bk:senshi-089:108",
+  "bk:senshi-089:302",
+  "bk:senshi-027:194-195",
+  "bk:senshi-027:294",
+  "bk:senshi-027:415-416",
+  "bk:senshi-027:424-425",
+  "bk:senshi-027:481",
+  "bk:senshi-027:483-485",
+  "bk:senshi-027:487",
+  "bk:senshi-027:512-513",
+  "bk:senshi-027:520-521",
+  "bk:senshi-027:548-549",
+  "bk:senshi-027:552",
+  "bk:senshi-027:585",
+  "bk:coox-nomonhan:84",
+  "bk:drea-imperial:201",
+  "bk:hata-jiten:321",
+  "bk:ness-1:11",
+  "bk:macarthur-2a:55",
+  "bk:ness-1:40-41",
+  "bk:senshi-073:23",
+  "bk:senshi-073:110",
+  "bk:senshi-027:597",
+  "bk:coox-nomonhan:568",
+  "bk:senshi-027:716",
+  "bk:senshi-027:718",
+  "bk:senshi-027:720",
+  "bk:senshi-027:729",
+  "bk:senshi-073:501",
+  "bk:senshi-073:502",
+  "bk:ness-1:256",
+  "bk:ness-1:289",
+  "bk:senshi-027:224",
+  "bk:senshi-073:20",
+  "bk:senshi-073:26",
+  "bk:senshi-073:67",
+  "bk:senshi-073:79",
+  "bk:senshi-073:103",
+  "bk:senshi-073:104",
+  "bk:senshi-073:96",
+  "bk:hayashi-kogun:46",
+  "bk:senshi-073:106-107",
+  "bk:hayashi-kogun:77",
+  "bk:senshi-073:248-249",
+  "bk:ness-1:233",
+  "bk:ness-1:237-238",
+  "bk:senshi-073:280-281",
+  "bk:senshi-073:345",
+  "bk:ness-1:52",
+  "bk:senshi-073:272-273",
+  "bk:peattie-battle:561-562",
+  "bk:senshi-073:346-347",
+  "bk:senshi-073:274-275",
+  "bk:senshi-073:373-374",
+  "bk:senshi-073:377",
+  "bk:senshi-073:446",
+  "bk:senshi-073:339",
+  "bk:senshi-073:369",
+  "bk:senshi-073:393",
+  "bk:senshi-073:106",
+  "bk:hata-jiten:684",
+  "bk:senshi-073:76",
+  "bk:senshi-073:326-327",
+  "bk:senshi-073:383-384",
+  "bk:senshi-073:276-277",
+  "bk:ness-1:220-221",
+  "bk:ness-1:312",
+  "bk:senshi-073:334-335",
+  "bk:senshi-073:395-397",
+  "bk:senshi-073:414-416",
+  "bk:senshi-073:466",
+  "bk:senshi-073:469",
+  "bk:senshi-073:489",
+  "bk:senshi-073:490",
+  "bk:senshi-073:389-391",
+  "bk:senshi-073:352",
+  "bk:senshi-073:471",
+  "bk:zh-atlas:264",
+  "bk:senshi-027:13",
+  "bk:senshi-027:100",
+  "bk:senshi-027:102-103",
+  "bk:coox-nomonhan:8",
+  "bk:coox-nomonhan:98",
+  "bk:hayashi-kogun:4",
+  "bk:hayashi-kogun:9",
+  "bk:peattie-battle:65",
+  "bk:peattie-battle:69",
+  "bk:peattie-battle:74",
+  "bk:peattie-battle:163",
+  "bk:senshi-086:12-13",
+  "bk:senshi-086:449",
+  "bk:senshi-089:9",
+  "bk:drea-imperial:165-166",
+  "bk:drea-imperial:169",
+  "bk:drea-imperial:171",
+  "bk:jowett-1:4",
+  "bk:hsu-chang:53-54",
+  "bk:hsu-chang:156",
+  "bk:coox-nomonhan:26",
+  "bk:coox-nomonhan:67",
+  "bk:jowett-allies:25",
+  "bk:li-north-china:27",
+  "bk:senshi-027:200-201",
+  "bk:senshi-086:316-317",
+  "bk:coox-nomonhan:33",
+  "bk:coox-nomonhan:14",
+  "bk:hata-jiten:393",
+  "bk:hayashi-kogun:8",
+  "bk:best-vol2:223",
+  "bk:guo-zhengmian:145-146",
+  "bk:coox-nomonhan:65",
+  "bk:hayashi-kogun:175",
+  "bk:senshi-073:457"
  ],
  "uncertain": [
   "The army dates from April 1919; the period here starts in January 1937 only because that is where the dataset starts.",
@@ -174,11 +562,40 @@
   "The 1943-12 snapshot is taken from the area army lists, which are dated only to 1943.",
   "Strength before Kantokuen: the Japanese page gives about 280,000 [[ja:関東軍特種演習]], Ness gives 400,000 [[bk:ness-1:40]] and the English page about 300,000 in 1940 [[en:Kwantung Army]]. Strength after: Ness says 700,000, the English page 763,000 for 1941 and the Japanese page more than 740,000. The story line follows the Japanese page and shows Ness's figure beside it.",
   "Nomonhan losses: Ness has about 17,000 casualties [[bk:ness-1:34]]; the 19,714 here is the 6th Army medical figure and includes the sick.",
-  "Division assignments in December 1941: the 1941-12 snapshot puts the 14th Division in the 6th Army and the 57th in the 3rd [[ja:第6軍 (日本軍)]]. Ness's table and Rottman put both, with the 1st, in the 4th Army [[bk:ness-1:43; bk:rottman-conquest:9]], and Jowett agrees [[bk:jowett-1:15]]. Ness's early-August 1941 list has the 57th in the 3rd Army and the 14th directly under the Kwantung Army [[bk:ness-1:40-41]], so the 57th may have moved by December. The Japanese 57th Division page says it went from the 3rd to the 4th Army without a date [[ja:第57師団 (日本軍)]].",
-  "Ness shows the 2nd Area Army, not the 3rd, over the 4th and 6th Armies in mid-1942, with the 14th Division directly under it [[bk:ness-1:46]]. The 1943-12 snapshot below is from the Japanese area army pages.",
+  "Division assignments in December 1941: the Japanese 6th Army page puts the 14th Division in the 6th Army and the 57th in the 3rd [[ja:第6軍 (日本軍)]], but the MacArthur Reports chart gives the 4th Army three divisions and the 6th one [[bk:macarthur-2a:55]], and Ness, Rottman and Jowett name the 1st, 14th and 57th in the 4th Army [[bk:ness-1:43; bk:rottman-conquest:9; bk:jowett-1:15]]; the snapshot follows them. Ness's early-August 1941 list has the 57th in the 3rd Army and the 14th directly under the Kwantung Army [[bk:ness-1:40-41]], so the 57th moved to the 4th Army by December. The Japanese 57th Division page says it went from the 3rd to the 4th Army without a date [[ja:第57師団 (日本軍)]].",
+  "The 2nd Area Army (Anami, Qiqihar) commanded the 4th and 6th Armies from July 1942 and the 14th Division directly, as Ness and Senshi 73 agree [[bk:ness-1:46; bk:senshi-073:106; bk:senshi-073:110]]. Its headquarters went to the Gohoku area on IGHQ orders of 22 October 1943 and the 3rd Area Army was set up in its place on 30 October [[bk:hayashi-kogun:77; bk:senshi-073:248-249]]; the 1943-12 snapshot is from the Japanese area army pages.",
   "Divisions sent south: Kogun's list of eleven omits the 10th Division, which the story line names, and adds the 12th, 71st and 2nd Tank Division [[bk:hayashi-kogun:171]]. Not settled which list is complete; Kogun also puts the 10th Division on Luzon [[bk:hayashi-kogun:130]].",
   "Strength: Kogun's table gives 700,000 men in 1941 and 1942 [[bk:hayashi-kogun:173]], close to Ness's 700,000 after Kantokuen and to the English 763,000 for 1941 and the Japanese 740,000; its 780,000 for 1945 matches the Japanese page's nominal figure. Kogun does not give the pre-Kantokuen base.",
   "Kogun gives the headquarters at Hsinking (Xinjing) at the time of the Soviet attack [[bk:hayashi-kogun:173]] and Umezu as commander-in-chief from October 1942 when the army was raised to a general army [[bk:hayashi-kogun:239]]; its digest also has Umezu at the Kwantung Army from September 1939 and Yamada from July 1944 [[bk:hayashi-kogun:239]].",
-  "Kogun's August 1945 list puts the 34th Army (Kushibuchi Senichi, headquarters at Hamhung in North Korea; 59th and 137th Divisions) beside the 3rd Area Army in its listing, with the 4th Army (Uemura Mikio; 119th, 123rd, 149th Divisions) in the north [[bk:hayashi-kogun:173-174]]; the snapshot here places the 34th Army directly under the Kwantung Army."
+  "Kogun's August 1945 list puts the 34th Army (Kushibuchi Senichi, headquarters at Hamhung in North Korea; 59th and 137th Divisions) beside the 3rd Area Army in its listing, with the 4th Army (Uemura Mikio; 119th, 123rd, 149th Divisions) in the north [[bk:hayashi-kogun:173-174]]; the snapshot here places the 34th Army directly under the Kwantung Army.",
+  "Divisions in Manchuria in 1938: Coox's table gives the Kwantung Army seven infantry divisions in 1938 and nine in 1939 [[bk:coox-nomonhan:84]], Drea eight divisions in 1938 [[bk:drea-imperial:201]], and Senshi nine divisions against the USSR at the end of July 1938 counting Korea's 19th and the 104th in reserve [[bk:senshi-089:108]]. The counts use different definitions and none was chosen.",
+  "Mid-1938 order of battle: Ness lists six Kwantung Army divisions (1, 2, 4, 8, 12, 26) plus the Cavalry Group and 3rd Cavalry Brigade, puts the 7th Division at home and omits the 23rd [[bk:ness-1:11]]. Senshi puts the 1st, 2nd, 4th, 7th, 8th, 12th and 23rd Divisions in Manchuria at the end of July, sends the 7th there in February 1938 and places the 26th in North China [[bk:senshi-089:108; bk:senshi-086:488-489]]. The lists may be for different dates in 1938; Senshi was followed.",
+  "Fourth Army: Senshi has the formation order on 15 July 1938 with headquarters at Sunwu, and the Sixth Army order on 4 August 1939 with headquarters at Hailar [[bk:senshi-027:294]]. These are order dates; when each headquarters began work is not given.",
+  "Scale of Kantokuen: Hata says the army was 14 divisions (about 350,000, counting two Korean divisions) when the German-Soviet war began, with a plan to reach 850,000 that was stopped after about 350,000 of the 500,000 extra men had been moved [[bk:hata-jiten:684]]; Senshi 73 says it added about 500,000 men and 150,000 horses, mostly by bringing peacetime-strength units to war establishment [[bk:senshi-073:26]], and gives the wintering strength after the 9 August decision as about 650,000 in Manchuria, 80,000 to 100,000 in Korea and 120,000 in North China [[bk:senshi-073:76]]. These do not match the 400,000 to 700,000 on this page exactly; the wintering figure's digits are doubtful.",
+  "Soviet Far East strength in June 1945: Senshi 73 gives about 1.3 million men, 5,400 aircraft and 3,000 tanks at the end of June in the IGHQ reinforcement figures [[bk:senshi-073:326-327]], and about 1.6 million men, 5,600 aircraft and about 3,000 tanks for the end of June in the note at the start of the chapter on the Soviet entry [[bk:senshi-073:383-384]]. The two counts are not reconciled.",
+  "Command of the 34th Army in 1945: Senshi 73's command table shows the 34th Army headquarters ordered in mid-June and coming under the Kwantung Army on 18 June, and then, at the end of July, passing to Korea Army command in north Korea [[bk:senshi-073:276-277; bk:senshi-073:446]]. The 1945-08 snapshot shows it under the Kwantung Army, the June position, and the table also puts the 4th Army directly under the Kwantung Army from late May.",
+  "Senshi Sosho puts Kwantung ground forces at about 750,000 men at the outbreak, with about half the troops almost untrained and equipment very weak [[bk:senshi-073:352]]; this is a third figure beside the Japanese page's nominal 780,000 and the English page's 713,000.",
+  "Senshi Sosho's end-July order of battle lists the 34th Army (59th and 137th Divisions, 133rd Independent Mixed Brigade) with the 3rd Area Army [[bk:senshi-073:389-391]], but its account of Korea says that at the outbreak the 34th Army was placed under the 17th Area Army, which passed to the Kwantung Army on 10 August [[bk:senshi-073:446]]. The 133rd Brigade, stranded by a shipping shortage, was put under the 30th Army [[bk:senshi-073:471]].",
+  "Headquarters before Xinjing: Kogun puts it at Port Arthur at the Mukden Incident [[bk:hayashi-kogun:4]] and Coox has Honjo leaving Port Arthur for Mukden on 19 September 1931 [[bk:coox-nomonhan:33]], yet Coox says the army had 'moved from Port Arthur to Mukden' by the Zhang Zuolin crisis of June 1928 [[bk:coox-nomonhan:14]], perhaps a temporary move. No note dates the move to Xinjing for the army itself; Hata dates only the Kwantung Kempei's move there to 30 October 1932 [[bk:hata-jiten:393]].",
+  "Number of divisions in 1931-36: Kogun's table gives 2 (1931) and 4 (1932-35) [[bk:hayashi-kogun:8]]; Coox's Table 7.1 gives 1 (1931), 4 (1932) and 3 (1933-36) [[bk:coox-nomonhan:84]]; Senshi 86 names three divisions in April 1934 [[bk:senshi-086:12-13]]. Manpower agrees in both tables (64,900 in 1931, 94,100, 114,100, 144,100 and 164,100 to 1935; Coox adds 194,100 for 1936 and 200,000 for 1937).",
+  "Soviet rifle divisions in the Far East at the time of the Mukden Incident: six in Senshi 27 and Coox (Japanese staff estimates) [[bk:senshi-027:194-195; bk:coox-nomonhan:84]], four in Barnhart's figure [[bk:best-vol2:223]] and three against Japan's three in Guo [[bk:guo-zhengmian:145-146]]. The US military attache in Moscow thought the Japanese estimates 'excessive' [[bk:coox-nomonhan:84]].",
+  "Headquarters in August 1945: Kogun has it move to Tunghua on 12 August [[bk:hayashi-kogun:175]] and Senshi 73 has it at Tonghua on 14 August and back at Xinjing about 16:00 that day [[bk:senshi-073:457]]. The sources used here give no other day for it leaving Xinjing."
+ ],
+ "hqs": [
+  {
+   "from": "1937-01",
+   "place": "Changchun",
+   "note": "The Kwantung Army headquarters stood at Hsinking (Xinjing, now Changchun), where it had followed the Manchukuo government from Mukden in June 1932 [[bk:coox-nomonhan:65]]. Kogun has it still there when the war began in August 1945 [[bk:hayashi-kogun:173]]."
+  },
+  {
+   "from": "1945-08-12",
+   "place": "Tonghua",
+   "note": "Kogun says the headquarters left Hsinking and moved to Tunghua on 12 August 1945 [[bk:hayashi-kogun:175]]. Senshi 73 has it at Tonghua on 14 August [[bk:senshi-073:457]]."
+  },
+  {
+   "from": "1945-08-14",
+   "place": "Changchun",
+   "note": "On 14 August Yamada and his chief of staff Hata Hikosaburo returned from Tonghua to Xinjing, arriving about 16:00 [[bk:senshi-073:457]]. The Soviets disarmed the headquarters there on 5 September [[bk:senshi-073:469]]."
+  }
  ]
 }

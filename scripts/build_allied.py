@@ -114,7 +114,7 @@ for cid, g in sorted(G.items()):
         if 150 < lo < 180 and re.search(r'Hawai|Oahu|Maui|Pearl Harbor|Midway|Samoa|Wallis|Kahului|Camp Tarawa|Hilo|Adak|Tutuila|Upolu|Bora Bora|Tonga', r['place']) and not re.search(r'Kiska|Attu', r['place']): lo = 360 - lo
         if not (60 <= lo <= 240 and -48 <= la <= 58): dropped += 1; continue   # off the map (America, Europe, the Middle East)
         rows.append({'f': ymd(r['from']), 't': ymd(r['to'], True) if r.get('to') else '', 'pl': r['place'], 'll': [round(lo, 3), round(la, 3)], 'q': r.get('q', 'approx'),
-                     'r': r.get('r') or 0, 'n': [clean(r['note'])] if r.get('note') else [], 'src': fix_src(r.get('src', []))})
+                     'r': r.get('r') or 0, 'n': [clean(r['note'])] if r.get('note') else [], 'src': fix_src(r.get('src', [])), 'fx': r['_f'].startswith(('morton-', 'fix-'))})
     rows.sort(key=lambda x: (x['f'], QR.get(x['q'], 1), x['r']))
     import datetime
     for i, r in enumerate(rows):
@@ -126,7 +126,7 @@ for cid, g in sorted(G.items()):
         m = None
         for k in kept:
             ov = min(k['t'], r['t']) >= max(k['f'], r['f'])
-            if ov and dist(k['ll'], r['ll']) < 150: m = k; break
+            if ov and dist(k['ll'], r['ll']) < 150 and not ((r['fx'] or k['fx']) and r['f'] > k['f']): m = k; break   # a later row from a fact-check file is a successor, kept apart: its correction cuts the row it would merge into
         if m:
             if QR.get(r['q'], 1) < QR.get(m['q'], 1) or (r['q'] == m['q'] and r['r'] and (not m['r'] or r['r'] < m['r'])):
                 m.update(pl=r['pl'], ll=r['ll'], q=r['q'], r=r['r'])
@@ -187,9 +187,27 @@ for f in sorted(glob.glob(os.path.join(R, 'research/allied/morton-*.json')) + gl
             applied[kind] += 1
 for u in out:
     u['rows'].sort(key=lambda r: r[0])
+    # a correction can move a row onto another row's start at the same place: keep one, with both notes and the later end
+    dd = []
+    for r in u['rows']:
+        m = next((k for k in dd if k[0] == r[0] and dist([k[2], k[3]], [r[2], r[3]]) < 150), None)
+        if not m: dd.append(r); continue
+        if r[4] and r[4] not in m[4]: m[4] = (m[4] + ' ' + r[4]).strip()
+        m[5] = m[5] and r[5]; m[6] = max(m[6], r[6])
+    u['rows'] = dd
     if u['rows']: u['end'] = max(r[6] for r in u['rows'])
 out = [u for u in out if u['rows']]
 if applied['confirm'] + applied['correct'] + applied['drop'] + applied['flag'] or missed: print('fact-checks applied:', applied, '; not matched:', missed[:20])
+# command links (research/survey/ALLIED-CMD.md) live in data/allied/under.json so that this merge does not wipe them
+_uf = os.path.join(R, 'data/allied/under.json')
+if os.path.exists(_uf):
+    _U = json.load(open(_uf)); _ids = {u['id'] for u in out}
+    for u in out:
+        if u['id'] in _U.get('under', {}): u['under'] = _U['under'][u['id']]
+        for t in _U.get('src', {}).get(u['id'], []):
+            if t not in u['src']: u['src'].append(t)
+    _miss = [k for k in _U.get('under', {}) if k not in _ids]
+    if _miss: print('under.json: no record for', _miss)
 json.dump({'group': 'Allied forces', 'forces': out}, open(os.path.join(R, 'data/allied/allied.json'), 'w'), ensure_ascii=False, indent=1)
 print(len(out), 'Allied formations,', sum(len(x['rows']) for x in out), 'stations;', dropped, 'rows off the map left out')
 import collections; print(collections.Counter(x['nation'] for x in out)); print(collections.Counter(x['sh'] for x in out).most_common(8))

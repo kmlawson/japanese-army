@@ -49,12 +49,12 @@
  "regimentNote": null,
  "commanders": [
   {
-   "name": "Kitagawa Kazuo",
+   "name": "北川一夫",
    "ja": "北川一夫",
    "from": "1944-07-14"
   },
   {
-   "name": "Nakajima Kichisaburō",
+   "name": "中島吉三郎",
    "ja": "中島吉三郎",
    "from": "1944-11-02"
   }
@@ -68,11 +68,6 @@
    "text": "The 46th Independent Mixed Brigade supplied the core. Survivors of sunken convoys bound for the south filled the ranks, and indigenous Taiwanese served in the 249th Infantry."
   },
   {
-   "date": "1945-02",
-   "title": "A brigade splits off",
-   "text": "The 102nd Independent Mixed Brigade was detached to guard the coast south of Hualien."
-  },
-  {
    "date": "1944-09",
    "title": "Taiwan Army becomes 10th Area Army",
    "text": "The division now stood under the new area army, one of the divisions on Taiwan for a possible American landing."
@@ -81,6 +76,11 @@
    "date": "1945-01",
    "title": "Under 40th Army",
    "text": "The 40th Army took over part of the island's defence, and EN places the division under it until May."
+  },
+  {
+   "date": "1945-02",
+   "title": "A brigade splits off",
+   "text": "The 102nd Independent Mixed Brigade was detached to guard the coast south of Hualien."
   }
  ],
  "detached": [],
@@ -89,13 +89,19 @@
   "ja:第66師団 (日本軍)",
   "ja:台湾軍 (日本軍)",
   "ja:第10方面軍 (日本軍)",
-  "bk:hayashi-kogun:140"
+  "bk:hayashi-kogun:140",
+  "bk:ness-1:63-64",
+  "bk:ness-1:167-168",
+  "bk:hata-jiten:350",
+  "bk:hata-jiten:505",
+  "bk:zh-atlas:254"
  ],
  "uncertain": [
   "EN says the division also came under 40th Army while that army was on Taiwan (January-May 1945); JA mentions only 10th Area Army. The stays follow EN [[en:66th Division (Imperial Japanese Army)]]; Ness also lists the 66th in the 40th Army order of battle [[bk:ness-1:63-64]]. The June 1945 return to 10th Area Army is inferred from EN's May end date.",
   "EN describes the 249th Infantry as mainly indigenous; JA says only that indigenous men were included.",
-  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Kitagawa Kazuo, Nakajima Kichisaburō.",
+  "Kitagawa (北川一夫) and Nakajima (中島吉三郎) are named in kanji only, because no source used prints a reading for either.",
   "Ness describes the division as a China-type triangular division with an added anti-tank battalion, and says IGHQ cut 784 men from its infantry regiments on activation [[bk:ness-1:167-168]].",
-  "Hayashi lists the 66th with the 10th and 50th as the divisions on Formosa in January 1945, and says the new 40th Army (set up on 8 January 1945 at Kagi) was given the 9th and 71st Divisions [[bk:hayashi-kogun:140]]. That leaves the 66th outside 40th Army, against EN and Ness [[en:66th Division (Imperial Japanese Army)]]; [[bk:ness-1:63-64]]. The stays keep EN and Ness and record both readings."
+  "Hayashi lists the 66th with the 10th and 50th as the divisions on Formosa in January 1945, and says the new 40th Army (set up on 8 January 1945 at Kagi) was given the 9th and 71st Divisions [[bk:hayashi-kogun:140]]. That leaves the 66th outside 40th Army, against EN and Ness [[en:66th Division (Imperial Japanese Army)]]; [[bk:ness-1:63-64]]. The stays keep EN and Ness and record both readings.",
+  "Hata's table of units at the end of the war puts the 66th at Hualien port in August 1945 [[bk:hata-jiten:505]]. The Chinese atlas groups the Taiwan divisions at Tamsui and Taipei [[bk:zh-atlas:254]], and the page has Taipei and Keelung. No two sources agree on one place, so the stays stay as they are."
  ]
 }

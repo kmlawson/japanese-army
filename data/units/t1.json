@@ -31,7 +31,7 @@
    "th": "JPN",
    "army": "a36",
    "place": "Sano and Tochigi, Tochigi",
-   "note": "Counter-attack reserve against a landing near Tokyo. Hayashi dates the order bringing the division home from Manchuria to 16 January 1945 [[bk:hayashi-kogun:171]] and lists it near Tochigi in the 36th Army of the Twelfth Area Army in the decisive-battle order [[bk:hayashi-kogun:164]]."
+   "note": "Counter-attack reserve against a landing near Tokyo. Hayashi dates the order bringing the division home from Manchuria to 16 January 1945 [[bk:hayashi-kogun:171]] and lists it near Tochigi in the 36th Army of the Twelfth Area Army in the decisive-battle order [[bk:hayashi-kogun:164]]. Senshi 073 lists it among the units sent home on 15 March 1945, to the East District Army and later the 12th Area Army [[bk:senshi-073:268]]."
   }
  ],
  "regiments": [
@@ -54,13 +54,13 @@
    "from": "1945-06-15"
   }
  ],
- "strengthNote": null,
+ "strengthNote": "Authorised strength was 13,821 in 1942 [[bk:ness-1:296]]. In March 1945 it was authorised 10,034 and had 10,033, still on its 1942 organisation on paper, though each tank regiment had only three cars and eight trucks and the transport unit 61 trucks. At the surrender each of the two tank regiments had 30 Type 95 light, 35 Type 97 medium and 12 improved Type 97 tanks [[bk:ness-1:298]]. Its motorised infantry regiment had 27 towed 47 mm guns, with an antitank battalion of 18 [[bk:drea-service:7]].",
  "summary": "The 1st Tank Division trained in eastern Manchuria for a war with the Soviet Union that its own tanks never fought. It was stripped in 1944 to feed other fronts, and its detached regiments saw the combat: at Saipan and Guam, in Hunan and on Iwo Jima. What remained returned to Japan in March 1945 to defend Tokyo.",
  "story": [
   {
    "date": "1942-06-24",
    "title": "Formed in Manchuria",
-   "text": "The 1st Tank Group at Ning'an became a division with four tank regiments, motorised infantry and artillery, under the new Mechanised Army [[bk:ness-1:297]]."
+   "text": "The 1st Tank Group at Ning'an became a division with four tank regiments, motorised infantry and artillery, under the new Mechanised Army [[bk:ness-1:297]]. The 1st Tank Brigade had the 1st and 5th Tank Regiments and the 2nd Tank Brigade the 3rd and 9th [[bk:ness-1:294]]. Ness gives its authorised strength as 13,821 [[bk:ness-1:296]]."
   },
   {
    "date": "1944-04",
@@ -95,14 +95,22 @@
   "bk:hayashi-kogun:171",
   "bk:hayashi-kogun:164",
   "bk:hayashi-kogun:156",
-  "bk:dunnigan-encyc:332"
+  "bk:dunnigan-encyc:332",
+  "bk:senshi-073:268",
+  "bk:ness-1:294",
+  "bk:ness-1:296",
+  "bk:ness-1:65",
+  "bk:drea-service:7",
+  "bk:hayashi-kogun:45",
+  "bk:ness-1:184"
  ],
  "uncertain": [
   "There is no code for the Mechanised Army (Kikōgun), the division's first parent, so Kwantung Army is used for the first stay. Ness says it was disbanded in November 1943 and the division went to 3rd Army [[bk:ness-1:297]]; that stay is added from Ness.",
   "The 9th Regiment's transfer is dated April 1944 by JA [[ja:戦車第1師団 (日本軍)]], March by EN [[en:1st Tank Division (Imperial Japanese Army)]] and February 1944 by Ness [[bk:ness-1:297]]. April is used.",
   "EN says three regiments took part in Ichi-Go and that the 1st Tank Regiment came from the 3rd Tank Division; JA has only the 3rd Regiment in China and the 1st Regiment in this division from the start. JA followed.",
   "The 3rd Regiment's move to China is dated April 1944 by Ness [[bk:ness-1:298]]; the story uses May. The month of the 26th Tank Regiment's departure is approximate; JA gives only 1944.",
-  "Hayashi gives two dates for the order to bring the 1st Tank Division home from Manchuria: 16 January 1945, together with the 11th, 25th and 57th Divisions [[bk:hayashi-kogun:171]], and March 1945 [[bk:hayashi-kogun:156]]. The stay starts in March 1945 as before; the arrival date itself is not given by either passage.",
-  "Dunnigan and Nofi say the division was activated in August 1942 from the 1st Tank Group and the 1st Cavalry Brigade Group [[bk:dunnigan-encyc:332]]; this page keeps 24 June 1942 and the 1st Tank Group alone. The two books also differ on its fate: Dunnigan has it disbanded at the end of the war, this page has it demobilised at Tochigi."
+  "Hayashi gives two dates for the order to bring the 1st Tank Division home from Manchuria: 16 January 1945, together with the 11th, 25th and 57th Divisions [[bk:hayashi-kogun:171]], and March 1945 [[bk:hayashi-kogun:156]]. The stay starts in March 1945 as before; the arrival date itself is not given by either passage. Ness says April in one place [[bk:ness-1:65]] and March in another [[bk:ness-1:184]], and Senshi 073 gives 15 March for the 1st Tank Division [[bk:senshi-073:268]]; these are order dates, and no source gives the division's arrival.",
+  "Dunnigan and Nofi say the division was activated in August 1942 from the 1st Tank Group and the 1st Cavalry Brigade Group [[bk:dunnigan-encyc:332]]; this page keeps 24 June 1942 and the 1st Tank Group alone. The two books also differ on its fate: Dunnigan has it disbanded at the end of the war, this page has it demobilised at Tochigi.",
+  "Hayashi's mid-1942 redeployment plan puts the 1st Armoured Division at Mudanjiang and the 2nd at Poli [[bk:hayashi-kogun:45]]; the stay keeps Ning'an, the 1st Tank Group's station."
  ]
 }

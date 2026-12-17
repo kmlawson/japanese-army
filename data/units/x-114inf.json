@@ -17,7 +17,7 @@
    "th": "BUR",
    "army": "a33",
    "place": "Myitkyina",
-   "note": "The 114th Infantry, under the 56th Infantry Group (Mizukami), held the town with a battalion of the 56th Division, about 3,000 men [[en:Siege of Myitkyina]]. Mizukami ordered a breakout on 3 August and killed himself. Hayashi says the Allied landing at Myitkyina came by glider on 17 May, that the siege lasted about two and a half months, and that by 3 August most of the trapped Japanese had been killed or wounded and the town fell; the Area Army ordered the newly arrived 49th Division forward to relieve it, but road damage and glider-borne interception left it too slow [[bk:hayashi-kogun:98]]."
+   "note": "The 114th Infantry, under the 56th Infantry Group (Minakami), held the town with a battalion of the 56th Division, about 3,000 men [[en:Siege of Myitkyina]]. Minakami ordered a breakout on 3 August and killed himself. Hayashi says the Allied landing at Myitkyina came by glider on 17 May, that the siege lasted about two and a half months, and that by 3 August most of the trapped Japanese had been killed or wounded and the town fell; the Area Army ordered the newly arrived 49th Division forward to relieve it, but road damage and glider-borne interception left it too slow [[bk:hayashi-kogun:98]]."
   }
  ],
  "regiments": [
@@ -26,7 +26,7 @@
  "regimentNote": "The regiment also sent troops to the Lameng (Songshan) garrison, which fell on 7 September 1944 [[ja:第18師団 (日本軍)]].",
  "commanders": [
   {
-   "name": "Mizukami Genzō",
+   "name": "Minakami Genzō",
    "ja": "水上源蔵",
    "from": "1944-05"
   }
@@ -35,13 +35,18 @@
  "summary": "The 114th Infantry of the 18th Division was cut off at Myitkyina when Stilwell's forces took the airfield in May 1944. With a battalion of the 56th Division it held out for 79 days and was nearly destroyed.",
  "story": [
   {
+   "date": "1944-05",
+   "title": "Minakami takes command",
+   "text": "The garrison had been about 300 men under Colonel Maruyama Fusayasu of the 18th Division. Minakami, who had commanded the 56th Infantry Group since June 1943 [[bk:hata-jiten:140]], was named garrison commander and entered the town with one infantry platoon and an artillery company, and the Burma Area Army sent the 53rd Division in as reinforcement [[bk:peattie-battle:373]]."
+  },
+  {
    "date": "1944-05-17",
    "title": "Siege begins",
    "text": "Chinese and American forces took the airfield and the Japanese fell back into the town, which was held until August."
   },
   {
    "date": "1944-08-03",
-   "title": "Mizukami ends the siege",
+   "title": "Minakami ends the siege",
    "text": "The commander ordered the survivors to break out and took his own life."
   }
  ],
@@ -55,12 +60,17 @@
   "en:Siege of Myitkyina",
   "ja:第18師団 (日本軍)",
   "en:Battle of Northern Burma and Western Yunnan",
-  "bk:hayashi-kogun:98"
+  "bk:hayashi-kogun:98",
+  "bk:hata-jiten:140",
+  "bk:peattie-battle:373",
+  "bk:peattie-battle:378",
+  "en:56th Division (Imperial Japanese Army)"
  ],
  "uncertain": [
   "EN credits the 114th Infantry to the 56th Division at Myitkyina [[en:56th Division (Imperial Japanese Army)]]; JA and the Siege page say it belonged to the 18th Division and was only under the 56th Infantry Group [[ja:第18師団 (日本軍)]]; [[en:Siege of Myitkyina]].",
   "The date the regiment shut itself in Myitkyina is taken as the start of the siege on 17 May. Where it sat in early 1944 is not in the sources used, so the detachment starts on that date. Only the part of the regiment at Myitkyina is drawn; other elements fought elsewhere (the regiment as a whole continued to exist, with a colonel in command in 1945 [[ja:第18師団 (日本軍)]]).",
   "Losses: the 2,979 killed and 1,821 wounded are the JACAR-based figures in the EN siege article; the 600 who escaped come from a US CBI history cited there [[en:Siege of Myitkyina]]. JA says the regiment lost over 2,000 men [[ja:第18師団 (日本軍)]].",
-  "Hayashi's account of the end of the siege is consistent with the 3 August date used here: 'the greater part of the trapped Japanese had been killed or wounded' by 3 August [[bk:hayashi-kogun:98]]. He does not give a figure for the garrison or name the regiment."
+  "Hayashi's account of the end of the siege is consistent with the 3 August date used here: 'the greater part of the trapped Japanese had been killed or wounded' by 3 August [[bk:hayashi-kogun:98]]. He does not give a figure for the garrison or name the regiment.",
+  "Date of death: Hata gives Minakami's death at Myitkyina as 4 August 1944 [[bk:hata-jiten:140]]; the site uses the 3 August of the siege accounts, which Hayashi supports ('by 3 August') [[bk:hayashi-kogun:98]]. Peattie says he stayed to defend the town to the last and killed himself, without a date [[bk:peattie-battle:378]]. The name is also read Mizukami in other sources; Hata's furigana and Peattie give Minakami."
  ]
 }

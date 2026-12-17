@@ -31,14 +31,28 @@
    "th": "CCH",
    "army": "a11",
    "place": "Yangtze → Ruichang → Wuchang",
-   "note": "South-bank advance on Wuhan; renamed Formosa Mixed Brigade in November."
+   "note": "South-bank advance on Wuhan as the Hata Detachment, in the 11th Army's order of battle from 4 July [[bk:senshi-089:114-115]]. Iida Shojiro took over on 11 November and the force became the Iida Detachment [[bk:senshi-089:304-305]]."
   },
   {
-   "from": "1939-02",
+   "from": "1938-11-19",
+   "th": "SCH",
+   "army": "a21",
+   "place": "Guangzhou",
+   "note": "Put into the 21st Army's order of battle on 19 November 1938, it came from central China and landed at Guangzhou on 7 December [[bk:senshi-089:300-301; bk:senshi-089:338-339]]."
+  },
+  {
+   "from": "1939-02-10",
    "th": "SCH",
    "army": "a21",
    "place": "Hainan and Guangdong",
-   "note": "Moved to the south China command; fought in southern Guangxi from late 1939."
+   "note": "Landed on the north-east tip of Hainan on 10 February 1939 as the Taiwan Mixed Brigade and took Haikou and Qiongshan the same day [[bk:senshi-089:338-339]]. In late July a Hainan Force relieved it and it went back to Guangzhou to guard the area around Foshan [[bk:senshi-089:340-341]]. It fought in southern Guangxi from late 1939."
+  },
+  {
+   "from": "1939-07",
+   "th": "SCH",
+   "army": "a21",
+   "place": "Guangzhou → Foshan",
+   "note": "A Hainan Force formed by the 21st Army relieved the brigade in late July 1939, and it returned to Guangzhou to guard the area around Foshan [[bk:senshi-089:340-341]]."
   },
   {
    "from": "1939-11-15",
@@ -66,7 +80,7 @@
   "Formosa Infantry Regiment 1",
   "Formosa Infantry Regiment 2"
  ],
- "regimentNote": "The 47th Infantry, from the 6th Division, was added when the brigade became the 48th Division.",
+ "regimentNote": "The 47th Infantry, from the 6th Division, was added when the brigade became the 48th Division. In 1937 it received a mountain artillery battalion and a transport company [[bk:ness-1:191]].",
  "commanders": [
   {
    "name": "Shigeto Chiaki",
@@ -81,7 +95,7 @@
   {
    "name": "Iida Shojiro",
    "ja": "飯田祥二郎",
-   "from": "1938-11-09"
+   "from": "1938-11-11"
   },
   {
    "name": "Shiota Sadaichi",
@@ -118,9 +132,9 @@
    "text": "With the 9th Division it followed the south bank of the Yangtze to the approaches of Wuchang."
   },
   {
-   "date": "1938-11-09",
-   "title": "Formosa Mixed Brigade",
-   "text": "Iida Shojiro took command and the detachment received a permanent brigade title."
+   "date": "1938-11-11",
+   "title": "Iida Detachment",
+   "text": "Iida Shojiro took over from Hata Juichi and the force became the Iida Detachment. It passed to the 21st Army on 19 November, landed at Guangzhou on 7 December and was renamed the Taiwan Mixed Brigade on 31 January 1939 [[bk:senshi-089:338-339]]."
   },
   {
    "date": "1939-12",
@@ -150,16 +164,23 @@
   "en:Battle of South Guangxi",
   "bk:zh-atlas:131",
   "bk:hayashi-kogun:13",
-  "bk:hayashi-kogun:225"
+  "bk:hayashi-kogun:225",
+  "bk:senshi-089:114-115",
+  "bk:senshi-089:300-301",
+  "bk:senshi-089:304-305",
+  "bk:senshi-089:338-339",
+  "bk:senshi-089:340-341",
+  "bk:ness-1:191",
+  "en:Twenty-Second Army (Japan)"
  ],
  "uncertain": [
-  "The move to south China is dated 1939-02 (Hainan landing) from general knowledge, not the cache; the cache only shows the brigade under the 21st Army by the end of 1939.",
+  "The move to south China: the official history has the detachment in the 21st Army from 19 November 1938 and at Guangzhou from 7 December, before the Hainan landing of 10 February 1939 [[bk:senshi-089:300-301; bk:senshi-089:338-339]].",
   "The 48th Division page gives both 22 October 1940 (upgrade on Hainan) and 30 November 1940 (order to form); the later date is used.",
   "The given name Chiaki and the start of Shiota's command (shown in post at the end of 1939) are not dated in the cache.",
   "The assignment to the 11th Army is dated from that army's creation in July 1938.",
   "EN 'Battle of Wuhan' calls it the 'Namita' detachment, a misreading of Hata (波田).",
   "The last stay is coded to the 22nd Army up to 30 November 1940. The JA 48th Division page says the 22nd Army was abolished before the formation order [[ja:第48師団 (日本軍)]], and EN gives its end as 9 November [[en:Twenty-Second Army (Japan)]], so the final weeks are probably not under that army.",
   "The old stay name 'Nanjing campaign' is dropped: no cached page puts the Shigeto Detachment at Nanjing. The Guangxi stays follow [[ja:第21軍 (日本軍)]] and [[en:Battle of South Guangxi]]; the date of the return to Hainan is a guess, and JA says Guangdong while the 48th Division page says Hainan [[ja:第48師団 (日本軍)]].",
-  "Hayashi's biography of Iida Shojiro puts his command of the Formosa Mixed Brigade from October 1938 [[bk:hayashi-kogun:225]]; the commander list above has 9 November 1938. The month of change is therefore uncertain."
+  "Hayashi's biography of Iida Shojiro puts his command of the Formosa Mixed Brigade from October 1938 [[bk:hayashi-kogun:225]]; the official history has Iida taking over the Hata Detachment on 11 November [[bk:senshi-089:304-305]], which is used."
  ]
 }

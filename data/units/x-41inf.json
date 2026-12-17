@@ -61,6 +61,21 @@
  "regimentNote": null,
  "commanders": [
   {
+   "name": "山田鉄二郎",
+   "ja": "山田鉄二郎",
+   "from": "1937-03-01"
+  },
+  {
+   "name": "納見敏郎",
+   "ja": "納見敏郎",
+   "from": "1938-07-15"
+  },
+  {
+   "name": "岡部貫一",
+   "ja": "岡部貫一",
+   "from": "1940-08-01"
+  },
+  {
    "name": "Yazawa Kiyomi",
    "ja": "矢沢清美",
    "from": "1942-02-08"
@@ -74,6 +89,31 @@
  "strengthNote": "Sources differ on the Kawamura Detachment (HQ 9th Infantry Brigade and the 41st Infantry): 4,160 in EN [[en:5th Division (Imperial Japanese Army)]], 2,667 in Rottman [[bk:rottman-conquest:69]]. EN cites Milner for about 900 men gathered at the coast under Yazawa after the Kumusi crossing, and about 1,200 are said to have crossed the river [[en:Kokoda Track campaign]]. About 80 men were left on Leyte by mid-June 1945.",
  "summary": "Taken from the 5th Division after Singapore, the regiment never went back. It fought in the Philippines and was then wrecked in Papua. Rebuilt as part of the 30th Division, it was sent to Leyte and died there.",
  "story": [
+  {
+   "date": "1941-10-11",
+   "title": "With the 5th Division to Malaya",
+   "text": "Left Ningpo on 10 October 1941 and trained at the Kiangwan barracks in Shanghai until 14 November for the Malaya landings [[bk:macarthur-2a:9]]. Elements of the regiment left Shanghai on 18 November in the Ryujo Maru for the assembly point at Samah on Hainan, and others sailed from Woosung on 21-22 November. The Malaya landing forces left Samah on 4 December [[bk:macarthur-2a:3;bk:macarthur-2a:4]]. Landed at Singora, Thailand, on 8 December 1941 [[bk:macarthur-2a:9]]. The regiment formed the Okabe Force under the 9th Infantry Brigade commander, Major General Kawamura Saburo, who had been newly appointed that October [[bk:macarthur-2a:9;bk:senshi-001:294]]. Until the split in 1942 the regiment's position is drawn with the 5th Division."
+  },
+  {
+   "date": "1941-12-08",
+   "title": "Railway dash from Singora",
+   "text": "The 1st Battalion, less two companies, with a rapid-fire gun company, took Singora station and left by captured train at about 05:20 on 8 December. Thai resistance stopped it, and it reached Hat Yai at about 18:00. Blown bridges forced it to march on foot, and it crossed the border on 10 December [[bk:senshi-001:294]]."
+  },
+  {
+   "date": "1941-12-11",
+   "title": "Jitra",
+   "text": "Major General Kawamura went forward at about 13:35 on 11 December and decided to relieve the Saeki detachment east of the road with the main body of the 41st Infantry, while the 11th Infantry attacked west of it, both by night. While this was being prepared the British began to withdraw all along the line at about 17:30 on 12 December. The Japanese counted 27 killed and 83 wounded and took 51 guns, 50 machine guns, and 210 armored cars and other vehicles [[bk:senshi-001:294]]."
+  },
+  {
+   "date": "1941-12-12",
+   "title": "Down the railway toward Alor Star",
+   "text": "Stopped by blown bridges, the 1st Battalion went on south along the track on foot. It attacked and took a station that the official history calls Keteri on 11 December, and at about 08:30 on 12 December it took the area of Aro station and pursued the retreating British toward Alor Star [[bk:senshi-001:296-297]]."
+  },
+  {
+   "date": "1941-12-29",
+   "title": "Gopeng and the Kampar river",
+   "text": "On 29 December the regiment (the Okabe unit) beat down resistance south of Gopeng and reached a point north of Kampong Kuala Dipang by about 20:00. On 30 December British troops on the heights south of the Kampar river stopped it for the whole day [[bk:senshi-001:358-359]]."
+  },
   {
    "date": "1942-04-16",
    "title": "Panay",
@@ -132,7 +172,19 @@
   "ja:ポートモレスビー作戦",
   "en:Kokoda Track campaign",
   "ja:第30師団 (日本軍)",
-  "en:30th Division (Imperial Japanese Army)"
+  "en:30th Division (Imperial Japanese Army)",
+  "bk:hata-jiten:359",
+  "bk:macarthur-2a:9",
+  "bk:macarthur-2a:3",
+  "bk:macarthur-2a:4",
+  "bk:senshi-001:294",
+  "bk:zh-atlas:189",
+  "bk:senshi-050:124-125",
+  "bk:rottman-conquest:69",
+  "bk:rottman-conquest:72",
+  "ja:レイテ島の戦い",
+  "bk:senshi-001:296-297",
+  "bk:senshi-001:358-359"
  ],
  "uncertain": [
   "The 30th Division was ordered formed on 1943-05-14, but the regiment's own page dates the transfer to August 1943; the latter is used.",
@@ -144,7 +196,9 @@
   "Landing dates: the regiment is shown on Panay from 16 April and Cagayan from 3 May, not from March, because it was still in Malaya or at sea in March [[en:5th Division (Imperial Japanese Army)]]. The stay at Davao begins on 28 June, the arrival date in the stay note. The cache is silent on the survivors between February and August 1943; the last Papua stay is an assumption.",
   "EN's 5th Division page puts the Yazawa Detachment 'in Cagayan on north coast of Luzon'; Cagayan de Oro on Mindanao is used because the Kawamura Detachment landed on Mindanao's north coast on 3 May [[en:5th Division (Imperial Japanese Army); bk:rottman-conquest:72]].",
   "JA lists Sumitani's death as 17 June 1945 in the commander table and as a suicide about 15 July in the text [[ja:歩兵第41連隊]]; the story uses the hearsay date.",
-  "The 41st landed on Leyte on 20 October (EN) or after sailing on 24 October (JA) [[en:30th Division (Imperial Japanese Army); ja:レイテ島の戦い]]; 26 October is the order to Jaro."
+  "The 41st landed on Leyte on 20 October (EN) or after sailing on 24 October (JA) [[en:30th Division (Imperial Japanese Army); ja:レイテ島の戦い]]; 26 October is the order to Jaro.",
+  "The zh atlas map of the May-June 1942 fighting in central Hebei shows a \"41st Infantry Regiment\" at Hengshui [[bk:zh-atlas:189]], but this regiment was then on Mindanao or at Davao. The label may refer to a regiment of the 41st Division, which moved to the Jizhong plain in April 1942 [[bk:senshi-050:124-125]]. It is not used here.",
+  "MacArthur has elements of the regiment leaving Shanghai on 18 November in the Ryujo Maru and other elements sailing from Woosung on 21-22 November [[bk:macarthur-2a:3]], which fits a soldier's register entry of 22 November [[bk:macarthur-2a:9]]. The stay uses 18 November, the first sailing."
  ],
  "weak": [
   [

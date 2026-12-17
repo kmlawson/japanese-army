@@ -34,9 +34,19 @@
    "text": "The army headquarters was completed on 8 April 1945 and placed under the 17th Area Army [[ja:第58軍 (日本軍)]]. Hata dates its commander's appointment to 7 April [[bk:hata-jiten:361]]."
   },
   {
+   "date": "1945-06",
+   "title": "Artillery regiment added",
+   "text": "The 6th Independent Field Artillery Regiment, one of the homeland regiments raised in February 1945, went to the army in June 1945 [[bk:ness-1:318]]."
+  },
+  {
    "date": "1945-08",
    "title": "Garrison at the surrender",
    "text": "Hayashi lists the 96th, 111th and 121st Divisions under Nagatsu on Jeju at the surrender [[bk:hayashi-kogun:172]]."
+  },
+  {
+   "date": "1945-08",
+   "title": "The rest of Korea",
+   "text": "Hayashi lists the 150th and 160th Divisions on the southwest coast, the 120th near Taegu and the 320th near Jeonju separately from the 58th Army on Jeju [[bk:hayashi-kogun:172]]."
   }
  ],
  "orbat": [
@@ -48,7 +58,8 @@
     "111th Division",
     "121st Division",
     "108th Independent Mixed Brigade",
-    "12th Artillery Command"
+    "12th Artillery Command",
+    "6th Independent Field Artillery Regiment (from June 1945)"
    ]
   }
  ],
@@ -57,9 +68,22 @@
   "ja:第58軍 (日本軍)",
   "ja:第17方面軍 (日本軍)",
   "bk:hayashi-kogun:172",
-  "bk:hata-jiten:361"
+  "bk:hata-jiten:361",
+  "bk:ness-1:318",
+  "bk:hata-jiten:503",
+  "bk:hata-jiten:340",
+  "bk:hayashi-kogun:190"
  ],
  "uncertain": [
-  "Hayashi's chronology lists the 58th among six army headquarters activated in the homeland on 15 April 1945, while his text and the Japanese article place it on Jeju from 8 April [[bk:hayashi-kogun:172]]; [[ja:第58軍 (日本軍)]]."
+  "Hayashi's chronology lists the 58th among six army headquarters activated in the homeland on 15 April 1945, while his text and the Japanese article place it on Jeju from 8 April [[bk:hayashi-kogun:172]]; [[ja:第58軍 (日本軍)]].",
+  "Hata's table of end-of-war units dates the raising of the 58th Army to 18 June 1945 [[bk:hata-jiten:503]], against 8 April here and 15 April in Hayashi's chronology [[bk:hayashi-kogun:190]]; its commander table opens on 7 April [[bk:hata-jiten:340]]."
+ ],
+ "hqs": [
+  {
+   "from": "~1945-04",
+   "place": "Jeju",
+   "note": "The army headquarters was placed on Jeju island [[ja:第58軍 (日本軍)]]; Kogun has the 58th Army under Nagatsu on Cheju-do at the surrender [[bk:hayashi-kogun:172]], and Hata gives Jeju island as its location [[bk:hata-jiten:503]]. The sources read here do not date the arrival; the army was completed on 8 April 1945.",
+   "approx": true
+  }
  ]
 }

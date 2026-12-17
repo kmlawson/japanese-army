@@ -5,7 +5,7 @@
  "callsign": "光 Hikari",
  "level": "army",
  "theatre": "MAN",
- "hq": "Bei'an → Sunwu → Harbin; Qiqihar (1945, per Hayashi)",
+ "hq": "Bei'an → Sunwu → Qiqihar (from May 1945) → Harbin (12 August 1945) → Pingfang (by 16 August 1945)",
  "periods": [
   {
    "from": "1938-07-15",
@@ -22,8 +22,12 @@
    "army": "aa2"
   },
   {
-   "from": "1943-10-29",
+   "from": "1943-10-30",
    "army": "aa3"
+  },
+  {
+   "from": "1945-05",
+   "army": "kwantung"
   }
  ],
  "commanders": [
@@ -74,17 +78,32 @@
   {
    "date": "1941-07",
    "title": "Kantokuen",
-   "text": "Planners argued over whether the army should cross the Amur at once or wait until the attack in the east had succeeded. Defence came first in the final version."
+   "text": "Planners argued over whether the army should cross the Amur at once or wait until the attack in the east had succeeded. Defence came first in the final version. In the August 1941 order of battle the army, on the Sunwu front, had the 1st Division, the 5th, 6th, 7th and 13th Border Garrison Units and heavy artillery for river defence and a crossing attack [[bk:senshi-073:25]]."
+  },
+  {
+   "date": "1945-05",
+   "title": "Headquarters to Qiqihar",
+   "text": "The Kwantung Army pulled the 3rd Area Army headquarters back from Qiqihar to Mukden and put the 4th Army directly under itself. The 4th Army headquarters moved from Sunwu to Qiqihar and took over the north and west, including the Harbin area [[bk:senshi-073:367; bk:senshi-073:440; bk:hayashi-kogun:172]]."
   },
   {
    "date": "1945-08-09",
    "title": "Hailar",
-   "text": "The 119th Division withdrew toward the Khingan passes, leaving the 80th Independent Mixed Brigade in the Hailar forts. The last 3,827 defenders surrendered on 18 August. Hayashi has the army under Uemura Mikio with headquarters at Qiqihar (Tsitsihar), the 119th, 123rd and 149th Divisions, and its main task the defence of the wide northern and western fronts, delaying the Soviets around Heiho, Aigun and Hailar [[bk:hayashi-kogun:172; bk:hayashi-kogun:174; bk:hayashi-kogun:175]]."
+   "text": "The 119th Division withdrew toward the Khingan passes, leaving the 80th Independent Mixed Brigade in the Hailar forts. Surrounded from 13 August, the brigade held out alone and ceased fire on 18 August [[bk:senshi-073:476]]. The last 3,827 defenders surrendered on 18 August; Glantz gives about 3,800 men, including the commander, General Nomura [[bk:glantz-august-storm:204]]. Hayashi's final order of battle has the army under Uemura Mikio with headquarters at Qiqihar (Tsitsihar), where it stood before the move to Harbin on 12 August [[bk:senshi-073:441]], with the 119th, 123rd and 149th Divisions, and its main task the defence of the wide northern and western fronts, delaying the Soviets around Heiho, Aigun and Hailar [[bk:hayashi-kogun:172; bk:hayashi-kogun:174; bk:hayashi-kogun:175]]."
+  },
+  {
+   "date": "1945-08-11",
+   "title": "Sunwu and Aihun",
+   "text": "The Soviet 2nd Red Banner Army attacked the Sunwu, Aihun and Heihe positions at dawn on 11 August. The 123rd Division held east of the Sunwu position and the 135th Independent Mixed Brigade west of it, and Aihun was surrounded by 14-15 August [[bk:senshi-073:444; bk:senshi-073:445]]."
+  },
+  {
+   "date": "1945-08-12",
+   "title": "Headquarters to Harbin",
+   "text": "On the night of 10 August the Kwantung Army ordered the army to move to Harbin and defend it, and the headquarters moved on 12 August. The 149th Division was brought back to Harbin and the 136th Brigade given the guard of Qiqihar, which left the Nenjiang road open to the Soviet 2nd Red Banner Army. On 16 August the headquarters was at Pingfang, about 20 km south of Harbin, preparing a move toward Meihekou that the ceasefire order of that night cancelled [[bk:senshi-073:441; bk:senshi-073:475]]."
   },
   {
    "date": "1945-08-16",
    "title": "Disarmed",
-   "text": "Most of the army laid down its weapons on 16-17 August."
+   "text": "The army's units laid down their arms one by one. The 123rd Division at Sunwu kept fighting until the ceasefire, its commander negotiated with the Soviets on 16 August and it was disarmed by noon on 17 August. The 119th Division was caught at Pokotu, where Soviet troops reported about 4,900 prisoners, mostly of that division, on 17 August, and the 80th Brigade ceased fire at Hailar on 18 August. The 135th Brigade, cut off near Aihun, was disarmed on 21 August with about 330 killed and 180 wounded [[bk:senshi-073:475; bk:senshi-073:476; bk:glantz-august-storm:204]]."
   }
  ],
  "orbat": [
@@ -92,7 +111,7 @@
    "date": "1941-12",
    "title": "Amur frontier",
    "items": [
-    "1st Division",
+    "1st, 57th Divisions",
     "5th, 6th, 7th, 13th Border Garrison Units"
    ]
   },
@@ -128,16 +147,69 @@
   "bk:hayashi-kogun:171",
   "bk:hayashi-kogun:172",
   "bk:hayashi-kogun:174",
-  "bk:hayashi-kogun:175"
+  "bk:hayashi-kogun:175",
+  "bk:senshi-073:367",
+  "bk:senshi-073:441",
+  "bk:senshi-073:475",
+  "bk:glantz-august-storm:187",
+  "bk:senshi-073:276",
+  "bk:senshi-073:248",
+  "bk:senshi-073:86",
+  "bk:senshi-073:25",
+  "bk:glantz-august-storm:204",
+  "bk:senshi-073:476",
+  "bk:senshi-073:440",
+  "bk:senshi-073:444",
+  "bk:senshi-073:445",
+  "bk:hata-jiten:502",
+  "bk:senshi-027:294",
+  "bk:senshi-073:474-475",
+  "bk:coox-nomonhan:567"
  ],
  "uncertain": [
   "The romanisation of 鷲津鈆平 is unconfirmed.",
-  "The final headquarters at Harbin was not checked against a second source.",
+  "Senshi vol. 73 places the headquarters at Harbin from 12 August 1945 and at Pingfang on 16 August [[bk:senshi-073:441; bk:senshi-073:475]]; Hata's final location for the army is Harbin [[bk:hata-jiten:502]].",
   "There is no English page in the cache.",
-  "Ness shows the 2nd Area Army over the 4th and 6th Armies from its activation on 4 July 1942 until the 3rd Area Army replaced it [[bk:ness-1:46]]. The Japanese pages cited here give only the Kwantung Army and, later, the 3rd Area Army, so the aa2 interval rests on Ness alone.",
-  "The Japanese page names the Kwantung Army as the last superior [[ja:第4軍 (日本軍)]], and the Kwantung page lists the army directly under it in August 1945 [[ja:関東軍]]. The date of its return from the 3rd Area Army is not given, so parents ends with the 3rd Area Army.",
-  "Ness and Jowett put the 14th and 57th Divisions in the 4th Army on 7 December 1941 [[bk:ness-1:43; bk:jowett-1:15]]. The site puts the 14th in the 6th Army and the 57th in the 3rd [[ja:第6軍 (日本軍); ja:第14師団 (日本軍)]], and the dates of any later move are not given.",
-  "Hayashi puts the army's headquarters at Qiqihar (Tsitsihar) in 1945, after the Third Area Army pulled back from there to Mukden [[bk:hayashi-kogun:172; bk:hayashi-kogun:174]]; this conflicts with the Harbin end-point from the Japanese page, which had not been checked. Both are kept in the headquarters field.",
-  "Hayashi names the 11th, 25th, 57th and 1st Tank Divisions as the four to be sent to the homeland from Manchuria under the January 1945 plan [[bk:hayashi-kogun:171]]; the 57th appears in this army's 1943 list."
+  "Ness shows the 2nd Area Army over the 4th and 6th Armies from its activation on 4 July 1942 until the 3rd Area Army replaced it [[bk:ness-1:46]]; Senshi vol. 73's command table agrees for autumn 1942 [[bk:senshi-073:276]]. The same table puts the 4th Army directly under the Kwantung Army from late May 1945, and Glantz agrees [[bk:glantz-august-storm:187]]; the parents list therefore ends with the Kwantung Army, dated May.",
+  "Ness and Jowett put the 14th and 57th Divisions in the 4th Army on 7 December 1941 [[bk:ness-1:43; bk:jowett-1:15]]. Senshi vol. 73's December 1941 table lists the 1st and 57th under the 4th Army, so the 57th is now in the orbat, and puts the 14th directly under the Kwantung Army [[bk:senshi-073:86]]; the site keeps the 14th in the 6th Army. The dates of any later move are not given.",
+  "Hayashi puts the army's headquarters at Qiqihar (Tsitsihar) in 1945 [[bk:hayashi-kogun:172; bk:hayashi-kogun:174]]; Senshi vol. 73 shows that this was true from May to 12 August, after which the headquarters moved to Harbin and then Pingfang.",
+  "Hayashi names the 11th, 25th, 57th and 1st Tank Divisions as the four to be sent to the homeland from Manchuria under the January 1945 plan [[bk:hayashi-kogun:171]]; the 57th appears in this army's 1943 list.",
+  "Senshi vol. 27 says the order forming the army (15 July 1938) put its headquarters at Sunwu [[bk:senshi-027:294]]; the Japanese wiki page cited here has Bei'an first [[ja:第4軍 (日本軍)]]. The site keeps Bei'an then Sunwu.",
+  "Headquarters: Senshi 27 puts it at Sunwu when the army was formed in July 1938 [[bk:senshi-027:294]], while Coox places the 4th Army at Peian (Bei'an) in 1939 [[bk:coox-nomonhan:567]]; the sources used here do not say when it went back to Sunwu, where Senshi 73 has it before the move of spring 1945 [[bk:senshi-073:367]]. In August 1945 Hata gives Harbin as the 4th Army's final location [[bk:hata-jiten:502]], while Senshi 73 has it at Harbin from 11 August and then at Pingfang, 20 km south of Harbin, by 16 August [[bk:senshi-073:475]]; Senshi was followed."
+ ],
+ "hqs": [
+  {
+   "from": "1938-07-15",
+   "place": "Sunwu",
+   "note": "The order forming the 4th Army was issued on 15 July 1938, with its headquarters at Sunwu [[bk:senshi-027:294]]."
+  },
+  {
+   "from": "~1939-08",
+   "place": "Bei'an",
+   "note": "Coox places the 4th Army 'in the north at Peian' (Bei'an) when the 6th Army was formed in August 1939 [[bk:coox-nomonhan:567]]. The sources used here do not date its arrival or departure.",
+   "approx": true
+  },
+  {
+   "from": "1939-09",
+   "place": null,
+   "note": "The sources used here do not place the headquarters from then until the spring 1945 plan, when Senshi 73 has it at Sunwu before the move to Qiqihar [[bk:senshi-073:367]]; no earlier date is given for its return to Sunwu."
+  },
+  {
+   "from": "~1945-05",
+   "place": "Qiqihar",
+   "note": "The 4th Army headquarters was put directly under the Kwantung Army and moved from Sunwu to Qiqihar under plans fixed or ordered by the end of May 1945 [[bk:senshi-073:367]]. Kogun lists the army at Tsitsihar in its August 1945 order of battle [[bk:hayashi-kogun:174]]. The day of the move is not given.",
+   "approx": true
+  },
+  {
+   "from": "1945-08-11",
+   "place": "Harbin",
+   "note": "On the Kwantung Army's order of 10 August the headquarters moved to Harbin on 11 August and began directing the army from there on 12 August [[bk:senshi-073:474-475]]. Hata gives Harbin as the final location [[bk:hata-jiten:502]]."
+  },
+  {
+   "from": "~1945-08-16",
+   "place": "Pingfang",
+   "note": "By 16 August the headquarters, while preparing a move to Meihekou, decided to stay for the time being at Pingfang, about 20 km south of Harbin; the move was cancelled that night [[bk:senshi-073:475]]. The day it went to Pingfang is not given.",
+   "approx": true
+  }
  ]
 }

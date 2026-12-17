@@ -36,11 +36,12 @@
      ],
      "q": "approx",
      "r": 100,
-     "note": "The winter-1944 chart lists the 17th Army Group (Ma Hongkui) under the 8th War Area with the 11th Army (16th Division, 6th and 31st Provisional Divisions, two cavalry brigades) and the 81st Army (35th Division and 60th Division). The 81st Army was back at Zhongwei by the end of 1943. [[bk:hsu-chang:444-445]] [[zh:抗日战争第八战区]] [[zh:国民革命军第八十一军]]",
+     "note": "The winter-1944 chart lists the 17th Army Group (Ma Hongkui) under the 8th War Area with the 11th Army (168th Division, 6th and 31st Provisional Divisions, two cavalry brigades) and the 81st Army (35th Division and 60th Division). The 81st Army was back at Zhongwei by the end of 1943. [[bk:hsu-chang:444-445]] [[zh:抗日战争第八战区]] [[zh:国民革命军第八十一军]] He Yingqin's report prints the 11th Army under Ma Dunjing with the 168th Division (Ma Guangzong); Hsu and Chang's chart prints that division as the 16th [[bk:he-8years:184-185]].",
      "src": [
       "bk:hsu-chang:444-445",
       "zh:抗日战争第八战区",
-      "zh:国民革命军第八十一军"
+      "zh:国民革命军第八十一军",
+      "bk:he-8years:184-185"
      ]
     }
    ],
@@ -48,7 +49,8 @@
    "src": [
     "bk:hsu-chang:219",
     "bk:hsu-chang:444-445",
-    "zh:抗日战争第八战区"
+    "zh:抗日战争第八战区",
+    "bk:he-8years:184-185"
    ]
   },
   {
@@ -145,6 +147,39 @@
    "level": "army",
    "parent": "c-ag7",
    "rows": [
+    {
+     "from": "1937-11",
+     "to": "1937-11",
+     "place": "Zhongyang, western Shanxi",
+     "ll": [
+      111.21,
+      37.27
+     ],
+     "q": "approx",
+     "r": 20,
+     "note": "After breaking out of Taiyuan the army gathered at Zhongyang, in Guo's picture of the Chinese retreat; its 101st Division had reached the Dongmingu area by 12 Nov [[bk:guo-zhengmian:p0445]].",
+     "src": [
+      "bk:guo-zhengmian:p0445"
+     ]
+    },
+    {
+     "from": "1938-05-28",
+     "to": "1938-06-07",
+     "place": "Pianguan, northern Shanxi",
+     "ll": [
+      111.53,
+      39.46
+     ],
+     "q": "approx",
+     "r": 25,
+     "vs": [
+      "mongolia"
+     ],
+     "note": "Fu Zuoyi's army went north and retook Pianguan, Qingshuihe and Horinger. On 28 May the Japanese advanced in three columns and met north-east of Pianguan on 4 June; Fu's army and part of He Zhuguo's cavalry army met them head on, left Pianguan at dawn on 5 June, and on 6 June Fu, He Zhuguo and Men Bingyue attacked. The Japanese gave way on the evening of 7 June and the Chinese reoccupied the town [[bk:he-8years:74]].",
+     "src": [
+      "bk:he-8years:74"
+     ]
+    },
     {
      "from": "1940-01-01",
      "to": "1940-02-03",
@@ -269,7 +304,9 @@
    "src": [
     "bk:hsu-chang:444",
     "bk:hsu-chang:361",
-    "bk:senshi-090:94-95"
+    "bk:senshi-090:94-95",
+    "bk:guo-zhengmian:p0445",
+    "bk:he-8years:74"
    ]
   },
   {
@@ -744,17 +781,19 @@
      ],
      "q": "approx",
      "r": 200,
-     "note": "Formed in July 1942 in the Hexi Corridor so that central-army troops could take the corridor over from the Qinghai Ma cavalry and prepare to enter Xinjiang; commanded first by Han Xihou, then from June 1943 by Zhou Shimian, with the 10th Cavalry Division and Provisional 58th Division. The winter-1944 chart puts it under the 3rd Army Group (Zhao Shoushan). It became part of the New 2nd Army in June 1945. [[zh:国民革命军第九十一军]] [[bk:hsu-chang:445]]",
+     "note": "Formed in July 1942 in the Hexi Corridor so that central-army troops could take the corridor over from the Qinghai Ma cavalry and prepare to enter Xinjiang; commanded first by Han Xihou, then from June 1943 by Zhou Shimian, with the 10th Cavalry Division and Provisional 58th Division. The winter-1944 chart puts it under the 3rd Army Group (Zhao Shoushan). It became part of the New 2nd Army in June 1945. [[zh:国民革命军第九十一军]] [[bk:hsu-chang:445]] He Yingqin's winter-1944 chart names Wang Jin as commander of the army, with the Provisional 58th Division, the 10th Cavalry Division and the New 4th Division under Zhao Shoushan's 3rd Army Group [[bk:he-8years:185]].",
      "src": [
       "zh:国民革命军第九十一军",
-      "bk:hsu-chang:445"
+      "bk:hsu-chang:445",
+      "bk:he-8years:185"
      ]
     }
    ],
    "note": "Central-army garrison army of the Hexi Corridor.",
    "src": [
     "zh:国民革命军第九十一军",
-    "bk:hsu-chang:445"
+    "bk:hsu-chang:445",
+    "bk:he-8years:185"
    ]
   },
   {

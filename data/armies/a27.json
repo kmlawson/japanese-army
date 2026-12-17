@@ -73,10 +73,27 @@
   "bk:hayashi-kogun:113",
   "bk:hayashi-kogun:163",
   "bk:hayashi-kogun:188",
-  "bk:dunnigan-encyc (entries Aleutian Islands Campaign; Kurile Islands)"
+  "bk:dunnigan-encyc (entries Aleutian Islands Campaign; Kurile Islands)",
+  "bk:hata-jiten:502",
+  "bk:macarthur-2b:589",
+  "bk:dunnigan-encyc (entries Aleutian Islands Campaign",
+  "Kurile Islands)"
  ],
  "uncertain": [
   "English calls the amphibious brigades marine battalions.",
   "Hayashi's text puts the renaming of the Northern Army as the 5th Area Army and the assignment of the 27th Army to the Kurils on 16 March, but prints the year as 1945 [[bk:hayashi-kogun:113]]; his own chronology places both orders of battle in March 1944 [[bk:hayashi-kogun:188]], which fits the 16 March 1944 start here, so 1945 looks like a misprint."
+ ],
+ "hqs": [
+  {
+   "from": "~1944-03",
+   "place": null,
+   "note": "IGHQ ordered the 27th Army headquarters activated on 18 February 1944 [[bk:hayashi-kogun:188]] and Hata gives Etorofu island in the Kurils as its final location [[bk:hata-jiten:502]]; the Japanese army page names Rubetsu village on the island [[ja:第27軍 (日本軍)]]. The gazetteer does not have Rubetsu, so the sources used here do not fix the headquarters on the map. The sources do not date its arrival; the order of battle was issued on 16 March 1944.",
+   "approx": true
+  },
+  {
+   "from": "1945-01-23",
+   "place": "Sendai",
+   "note": "The headquarters was transferred to Sendai from 23 January 1945 (Army Order 1229, 22 January) and was later reorganized as headquarters of the 11th Area Army [[bk:macarthur-2b:589]]."
+  }
  ]
 }

@@ -731,14 +731,16 @@
    "unit": "d2",
    "name": "2nd Division (Sendai)",
    "role": "Mukden, Kirin, Qiqihar, Harbin; the Chinese atlas says its 29th Regiment attacked Shenyang at 00:50 on 19 September and its main body arrived from Liaoyang at 04:45",
-   "strength": "4,350 men in September 1931 on Ness's count",
+   "strength": "4,350 men in September 1931 on Ness's count. Coox's table gives 243 officers and 4,107 other ranks, also 4,350, and says a third of the division had been left in Japan",
    "commander": "Tamon Jiro",
    "fate": "Took Kirin, Qiqihar and Harbin. See the unit page for its later service",
    "src": [
     "bk:ness-1:27",
     "ja:満州事変",
     "en:Japanese invasion of Manchuria",
-    "bk:zh-atlas:12"
+    "bk:zh-atlas:12",
+    "bk:coox-nomonhan:26",
+    "bk:coox-nomonhan:27"
    ]
   },
   {
@@ -746,11 +748,12 @@
    "name": "Independent Garrison Unit",
    "role": "Railway guard. One platoon set the charge and its battalions attacked the barracks",
    "strength": "About 4,000 men in six battalions with 24 companies",
-   "commander": "Not given",
+   "commander": "Lt. Gen. Mori Muraji (Coox)",
    "fate": "Not given",
    "src": [
     "bk:ness-1:27",
-    "ja:満州事変"
+    "ja:満州事変",
+    "bk:coox-nomonhan:26"
    ]
   },
   {
@@ -769,12 +772,13 @@
    "unit": null,
    "name": "39th Mixed Brigade (Korea Army)",
    "role": "Crossed the Yalu on its own authority on 21 September",
-   "strength": "Not given",
-   "commander": "Not given",
+   "strength": "2,900 men at first, later built up to 4,000 with artillery",
+   "commander": "Maj. Gen. Kamura Tatsujiro",
    "fate": "Came under the Kwantung Army",
    "src": [
     "ja:満州事変",
-    "bk:drea-imperial:169"
+    "bk:drea-imperial:169",
+    "bk:coox-nomonhan:38"
    ]
   },
   {
@@ -873,6 +877,31 @@
    "src": [
     "en:Japanese invasion of Manchuria"
    ]
+  },
+  {
+   "title": "How the plot came out",
+   "text": [
+    "The Japanese account blamed Chinese soldiers for the blast. After the Pacific War the plotters told another story. Coox reports that Captain Kawashima said the plotters first considered blowing up the express train, and that Major Hanaya said army engineers chose a stretch of track that could be broken without derailing a passing train. Lt. Kawamoto set the charge himself, about half a mile south of the Chinese barracks. Hanaya said he had saved a Chinese officer to fire into the air as the provocation [[bk:coox-nomonhan:31]].",
+    "Captain Katakura of the Kwantung Army staff, who was not in the plot, told Coox that the captured Chinese order dated 19 September was a forgery. He and Captain Imada singed the date before the paper was shown to Honjo and later to the Lytton Commission [[bk:coox-nomonhan:32]].",
+    "Lt. Col. Shimamoto's 2nd Independent Garrison Battalion took the Beidaying barracks by dawn with about 500 men against 7,000 to 10,000 Chinese, at a cost of two Japanese privates killed and 22 wounded. The Japanese claimed to have buried 320 Chinese. The 2nd Division's 29th Infantry held Mukden by 1 p.m. on the 19th, and about 75 Chinese policemen were killed in the streets. A task force under Maj. Gen. Hasebe Shogo took Changchun, held by about 10,000 Chinese with 40 guns, by 3 p.m. at a cost of 67 killed and 88 wounded [[bk:coox-nomonhan:31]] [[bk:coox-nomonhan:32]]."
+   ],
+   "src": [
+    "bk:coox-nomonhan:31",
+    "bk:coox-nomonhan:32"
+   ]
+  },
+  {
+   "title": "Cost and reinforcement",
+   "text": [
+    "Coox counts the whole campaign, Shanghai in 1932 included, at about 3,000 Japanese killed, 7,500 wounded and 2,500 frostbitten, out of about 150,000 men engaged [[bk:coox-nomonhan:55]]. The attack on Qiqihar from 17 to 19 November was made by 5,900 men, the 2nd Division with a Korea Army regiment and two air squadrons, at 20 degrees below zero Fahrenheit. Secret records give 400 killed, 278 wounded and 996 frostbitten [[bk:coox-nomonhan:41]].",
+    "On the reinforcements Coox says a mixed brigade was promised on 11 November and transfer orders for another mixed brigade, a tank unit, a 15 cm howitzer battalion and a 10 cm gun battery went out on 17 December. Ten days later the Korea Army was told to rush the 20th Division and a mixed brigade of the 19th. Araki said on 21 February 1932 that 11,600 reinforcements had been sent [[bk:coox-nomonhan:42]] [[bk:coox-nomonhan:43]]."
+   ],
+   "src": [
+    "bk:coox-nomonhan:55",
+    "bk:coox-nomonhan:41",
+    "bk:coox-nomonhan:42",
+    "bk:coox-nomonhan:43"
+   ]
   }
  ],
  "people": [
@@ -937,6 +966,15 @@
     "ja:満州事変",
     "en:Japanese invasion of Manchuria"
    ]
+  },
+  {
+   "name": "Miyake Mitsuharu",
+   "ja": "三宅光治",
+   "who": "Chief of staff of the Kwantung Army from August 1931. He was not told of the plot beforehand",
+   "src": [
+    "bk:coox-nomonhan:25",
+    "bk:coox-nomonhan:26"
+   ]
   }
  ],
  "differ": [
@@ -949,7 +987,11 @@
   "The turn back at Jinzhou in November: the English article says War Minister Minami cancelled it over the League's neutral-zone proposal. The Japanese article says the army lacked the strength and withdrew on orders of 27 November.",
   "Founding of Manchukuo: this page gives 18 February 1932, when the Northeast Administrative Committee declared independence. The Chinese atlas dates the state's establishment to 1 March 1932, and says Japan recognized it on 15 September 1932 and that in April 1934 it was renamed an empire with Pu Yi as emperor [[bk:zh-atlas:12]].",
   "Chinese garrison at Shenyang: the atlas says more than 9,000 Northeast Army, police and gendarmes were in the city and did not resist, and that the Japanese held it within about five and a half hours of 00:50. The Japanese article puts about 7,000 Chinese in the Beidaying barracks.",
-  "Fall of Harbin: the atlas says the afternoon of 5 February 1932, which agrees with the Japanese article and not with the English article's 4 February."
+  "Fall of Harbin: the atlas says the afternoon of 5 February 1932, which agrees with the Japanese article and not with the English article's 4 February.",
+  "Kwantung Army strength: Coox adds up to about 10,400, the 2nd Division's 4,350, about 2,000 in the heavy artillery, military police, a 24 cm battery and armored trains, and about 4,000 in the six garrison battalions [[bk:coox-nomonhan:26]] [[bk:coox-nomonhan:27]]. Hayashi gives the same total [[bk:hayashi-kogun:4]].",
+  "Qiqihar attack: the Japanese article gives 3,500 men, Coox 5,900 and Guo says Japanese sources give 5,900 engaged with 1,181 casualties including frostbite (another account 1,378), against Coox's 400 killed, 278 wounded and 996 frostbitten [[bk:coox-nomonhan:41]] [[bk:guo-zhengmian:113]].",
+  "Cabinet and the Yalu crossing: Coox says that on 22 September the cabinet neither approved nor disapproved, accepted the fait accompli and agreed to provide funds, a day earlier than the Japanese article's 23 September [[bk:coox-nomonhan:38]].",
+  "Fall of the Wakatsuki cabinet: the Japanese article says 11 December; Coox says it fell on 13 December, when Inukai took over [[bk:coox-nomonhan:42]]."
  ],
  "sources": [
   "ja:満州事変",
@@ -967,6 +1009,19 @@
   "bk:jowett-allies:19",
   "bk:jowett-allies:8",
   "bk:jowett-allies:22",
-  "bk:zh-atlas"
+  "bk:zh-atlas",
+  "bk:hayashi-kogun:4",
+  "bk:guo-zhengmian:113",
+  "bk:coox-nomonhan",
+  "bk:coox-nomonhan:31",
+  "bk:coox-nomonhan:32",
+  "bk:coox-nomonhan:55",
+  "bk:coox-nomonhan:41",
+  "bk:coox-nomonhan:42",
+  "bk:coox-nomonhan:43",
+  "bk:zh-atlas:12",
+  "bk:coox-nomonhan:26",
+  "bk:coox-nomonhan:27",
+  "bk:coox-nomonhan:38"
  ]
 }

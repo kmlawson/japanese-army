@@ -1022,12 +1022,14 @@
     "d110",
     "t3"
    ],
-   "text": "On 14 April the 12th Army under Uchiyama Eitaro began crossing the Yellow River by train. It had the 37th, 62nd and 110th Divisions, the 7th Independent Mixed Brigade and the 3rd Tank Division. A company of the 227th Infantry crossed the new river at Zhongmu on the night of 17 April and took Zhengzhou on the 19th. The main body attacked Chinese 85th Army positions on the 20th, and the 225th Infantry destroyed the 23rd Division at Mixian. Chiang Kai-shek ordered Xuchang held on 26 April. The 37th Division attacked on the 30th and took it the next day. The New 29th Division's commander Lu Gongliang died there. Senshi Sosho puts Chinese losses in this battle at 2,432 killed and 858 captured against 50 Japanese dead. Hsu and Chang have the Japanese 37th Division and the 7th Brigade crossing at Zhongmu before dawn on 18 April, and say Zhengzhou (Zheng County) fell on 22 April, Xuchang on 1 May, and Mi County on 24 April. The Chinese 85th Corps held Mangshantou, and the 28th Army Group fought around Xuchang and Weishi [[bk:hsu-chang:418]] [[bk:hsu-chang:419]].",
+   "text": "On 14 April the 12th Army under Uchiyama Eitaro began crossing the Yellow River. It had the 37th, 62nd and 110th Divisions, the 7th Independent Mixed Brigade and the 3rd Tank Division. A company of the 227th Infantry crossed the new river at Zhongmu on the night of 17 April against about 3,000 men of the Chinese Provisional 27th Division [[bk:peattie-battle:331]] [[bk:guo-zhengmian:1252]] and took Zhengzhou on the 19th. The main body attacked Chinese 85th Army positions on the 20th, and the 225th Infantry destroyed the 23rd Division at Mixian. The 37th Division took Xuchang on 1 May, and the New 29th Division's commander Lu Gongliang died there. Senshi Sosho puts Chinese losses at 2,432 killed and 858 captured against 50 Japanese dead. Hsu and Chang say Zhengzhou fell on 22 April and Mi County on 24 April [[bk:hsu-chang:418]] [[bk:hsu-chang:419]].",
    "src": [
     "ja:大陸打通作戦",
     "en:Operation Ichi-Go",
     "bk:hsu-chang:418",
-    "bk:hsu-chang:419"
+    "bk:hsu-chang:419",
+    "bk:peattie-battle:331",
+    "bk:guo-zhengmian:1252"
    ]
   },
   {
@@ -1273,33 +1275,36 @@
    "name": "6th Area Army, 20th Army and 34th Army",
    "role": "The 6th Area Army was organized on 23 August 1944 to run the Hunan-Guangxi operation; the 20th Army, brought from Manchuria, joined it on 27 September and led the January 1945 drive on the Canton-Hankou railway; the 34th Army was built around the 39th Division",
    "strength": "Not given",
-   "commander": "Gen. Okabe Naosaburo (6th Area Army); Lt. Gen. Banzai Kazuyoshi (20th Army); Lt. Gen. Sano Tadayoshi (34th Army)",
+   "commander": "Gen. Okamura Yasuji from 25 August 1944 and Gen. Okabe Naosaburo from 22 November (6th Area Army); Lt. Gen. Banzai Kazuyoshi (20th Army); Lt. Gen. Sano Tadayoshi (34th Army)",
    "fate": "The 20th and 23rd Armies met on 27 January 1945, reopening the railway",
    "src": [
-    "bk:hayashi-kogun:89"
+    "bk:hayashi-kogun:90",
+    "bk:hata-jiten:327"
    ]
   },
   {
    "unit": null,
    "name": "12th Army (North China)",
    "role": "Henan phase: Zhengzhou, Xuchang, Luoyang",
-   "strength": "Four divisions, a tank division and brigades",
+   "strength": "The 37th, 62nd and 110th Divisions and the 3rd Tank Division, put under the army from 5 April 1944, with brigades",
    "commander": "Uchiyama Eitaro",
    "fate": "Stayed in Henan; Laohekou offensive in 1945",
    "src": [
-    "ja:大陸打通作戦"
+    "ja:大陸打通作戦",
+    "bk:senshi-050:494"
    ]
   },
   {
    "unit": "d37",
    "name": "37th Division",
    "role": "Zhengzhou, Xuchang and Lushi; then Hunan and Nanning; met the Indochina force",
-   "strength": "One regiment advanced 500 km in 20 days",
+   "strength": "12,943 men at the start; one regiment advanced 500 km in 20 days; more than 2,700 killed in the Hunan and Guangxi advance and about 400 in the operation before it",
    "commander": "Not given",
-   "fate": "Surrendered in Thailand",
+   "fate": "Entered Indochina on 25 January 1945 as the main force of the new 38th Army; surrendered in Thailand",
    "src": [
     "ja:大陸打通作戦",
-    "en:Operation Ichi-Go"
+    "en:Operation Ichi-Go",
+    "bk:peattie-battle:331"
    ]
   },
   {
@@ -1307,10 +1312,12 @@
    "name": "62nd Division",
    "role": "Henan operation; held back at Xuchang to meet the Chinese relief force",
    "strength": "Not given",
-   "commander": "Not given",
-   "fate": "Left for Okinawa in August; destroyed there",
+   "commander": "Lt. Gen. Hongo Yoshio",
+   "fate": "Put under the 32nd Army by an order of 24 July 1944, moved toward Shanghai and sailed for Okinawa on 16 August; destroyed there",
    "src": [
-    "ja:大陸打通作戦"
+    "ja:大陸打通作戦",
+    "bk:hata-jiten:350",
+    "bk:senshi-050:502-503"
    ]
   },
   {
@@ -1318,21 +1325,25 @@
    "name": "110th Division",
    "role": "Henan operation, then Luoyang garrison",
    "strength": "Not given",
-   "commander": "Not given",
+   "commander": "Lt. Gen. Hayashi Yoshitaro; Kimura Tsunehiro from 18 July 1944",
    "fate": "At Luoyang at the surrender",
    "src": [
-    "ja:大陸打通作戦"
+    "ja:大陸打通作戦",
+    "bk:hata-jiten:351"
    ]
   },
   {
    "unit": "d63",
    "name": "63rd Division",
-   "role": "First attack on Luoyang with the 9th Independent Infantry Brigade",
+   "role": "First attack on Luoyang with the 9th Independent Infantry Brigade; the commander took most of the 67th Brigade from the Beijing area to Luoyang, and security around Beijing worsened until the units returned",
    "strength": "Not given",
-   "commander": "Not given",
+   "commander": "Lt. Gen. 野副昌徳",
    "fate": "Went to Manchuria in 1945",
    "src": [
-    "ja:大陸打通作戦"
+    "ja:大陸打通作戦",
+    "bk:senshi-050:515",
+    "bk:senshi-050:497",
+    "bk:hata-jiten:350"
    ]
   },
   {
@@ -1375,10 +1386,11 @@
    "name": "27th Division",
    "role": "Crossed the Yellow River on 24 April, reached Queshan on 9 May; later Suichuan",
    "strength": "Not given",
-   "commander": "Not given",
+   "commander": "Lt. Gen. Ochiai Jinkuro (acting from 30 May 1944, lieutenant general from 27 June)",
    "fate": "Near Nanchang at the surrender",
    "src": [
-    "ja:大陸打通作戦"
+    "ja:大陸打通作戦",
+    "bk:hata-jiten:348"
    ]
   },
   {
@@ -1397,11 +1409,12 @@
    "name": "58th Division",
    "role": "Changsha, third attack on Hengyang, Guilin on 10 November",
    "strength": "Not given",
-   "commander": "Not given",
+   "commander": "Lt. Gen. Mori Suehiro from 1 March 1944",
    "fate": "Rearguard in Guangxi after the surrender",
    "src": [
     "ja:大陸打通作戦",
-    "ja:衡陽の戦い"
+    "ja:衡陽の戦い",
+    "bk:hata-jiten:350"
    ]
   },
   {
@@ -1409,11 +1422,12 @@
    "name": "68th Division",
    "role": "Hengyang from the south from 22 or 26 June",
    "strength": "With the 116th, about 30,000 at the start",
-   "commander": "Sakuma Tamehito; Tsutsumi Mikio from 11 July",
+   "commander": "佐久間為人; Tsutsumi Mikio, appointed 1 July 1944 and in command at the second attack from 11 July",
    "fate": "Surrendered at Changning",
    "src": [
     "ja:衡陽の戦い",
-    "en:Battle of Hengyang"
+    "en:Battle of Hengyang",
+    "bk:hata-jiten:350"
    ]
   },
   {
@@ -1433,10 +1447,11 @@
    "name": "40th Division",
    "role": "Northwest side at Hengyang; the southern railway in 1945",
    "strength": "Not given",
-   "commander": "Not given",
+   "commander": "Lt. Gen. Aoki Seiichi; Miyagawa Seizo from 3 August 1944",
    "fate": "Guarded Guangdong in 1945",
    "src": [
-    "ja:大陸打通作戦"
+    "ja:大陸打通作戦",
+    "bk:hata-jiten:349"
    ]
   },
   {
@@ -1599,12 +1614,15 @@
    "title": "What the airfields were worth",
    "text": [
     "Ichi-Go took the American fields at Guilin and Liuzhou, but the Americans had blown them up in October and withdrawn. The B-29s at Chengdu were moved to the Marianas, from which they could reach Japan from Saipan and Tinian as well [[ja:大陸打通作戦]] [[en:Operation Ichi-Go]]. The army then made the Laohekou attack in 1945 to take the fields that had been built further inland, and the attack on Zhijiang, which the Chinese won [[ja:大陸打通作戦]].",
-    "The Japanese air force in China had about 250 aircraft and fell to 150 by July 1944, while the Allied total rose from 520 in May to 750 in July. A fighter group with the new Type 4 fighter flew from September for a month and gave local relief [[ja:大陸打通作戦]]. The English article says the operation made the Japanese hold a longer front and thinned their lines, leaving them open to later counterattack."
+    "The Japanese air force in China had about 250 aircraft and fell to 150 by July 1944, while the Allied total rose from 520 in May to 750 in July. A fighter group with the new Type 4 fighter flew from September for a month and gave local relief [[ja:大陸打通作戦]]. The English article says the operation made the Japanese hold a longer front and thinned their lines, leaving them open to later counterattack.",
+    "A Chinese history of the Nationalist front counts the cost to China over the eight months as 700,000 square kilometers of land, 160 cities, 7 important air bases and 36 military airfields, and says Japan still failed in its main strategic aim [[bk:guo-zhengmian:57]]. Peattie lists the bases taken as Hengyang, Guilin, Liuzhou, Nanning, Suichuan and Nanxiong, and puts Chinese losses in the two southern offensives at about 750,000 [[bk:peattie-battle:401]]."
    ],
    "src": [
     "ja:大陸打通作戦",
     "en:Operation Ichi-Go",
-    "en:Battle of Guilin–Liuzhou"
+    "en:Battle of Guilin–Liuzhou",
+    "bk:guo-zhengmian:57",
+    "bk:peattie-battle:401"
    ]
   },
   {
@@ -1681,27 +1699,43 @@
     "ja:大陸打通作戦",
     "en:Battle of Guilin–Liuzhou"
    ]
+  },
+  {
+   "name": "Okabe Naosaburo",
+   "ja": "岡部直三郎",
+   "who": "Took over the 6th Area Army from Okamura on 22 November 1944, during the Guangxi campaign",
+   "src": [
+    "bk:hata-jiten:327"
+   ]
   }
  ],
  "differ": [
   "Dates: the English article gives 19 April to 31 December 1944; the Japanese article 17 April to 10 December 1944 in the text (January 1945 in its box); Drea mid-April 1944 to early February 1945. This page runs from 17 April 1944 to 30 January 1945, the day Suichuan fell.",
   "Force: both articles give about 500,000 men and about 800 tanks. The Japanese article says 17 infantry divisions, one tank division and six brigades; Drea says twenty divisions. Aircraft: 200 bombers (English article), 240 aircraft (Drea), under 250 aircraft (Japanese article).",
-  "Hengyang defenders: about 17,000 (Japanese article) or 16,275 (English article, citing a Hengyang historian). Start: Chinese accounts date the first fighting to 23 June (the Lei River), the Japanese article's attack to 26 June, and the Japanese article on Hengyang bombing to 22 June. The events list says 47 days; the Japanese article says 40.",
+  "Hengyang defenders: about 17,000 (Japanese article), 16,275 (English article, citing a Hengyang historian) or about 18,000 (van de Ven) [[bk:vandeven-war:186]]. Start: Chinese accounts date the first fighting to 23 June (the Lei River), the Japanese article's attack to 26 June, and the Japanese article on Hengyang bombing to 22 June. The events list says 47 days; the Japanese article says 40.",
   "Hengyang losses: Japanese casualties 19,380 (Japanese article) or 19,000 (a Japanese source in the English article); the 10th Army's own report says more than 25,000, and a postwar Chinese claim says 48,000 to 60,000. Chinese losses: over 7,000, two thirds of the army (Japanese article), or over 11,000 dead (the 10th Army's report).",
   "Changsha 1944: Japanese article, the 4th Army's three divisions, attack from 16 June; English article, three understrength divisions under Zhang Deneng and three days, 10,000 men against 30,000. Both give 18 June for the fall. The English article says 200,000 Japanese in the Hunan phase; the Japanese article 360,000 in the 11th Army.",
   "Henan losses: Senshi Sosho puts Chinese losses to Luoyang at about 37,500 killed and 15,000 captured (English article); the Japanese article gives 32,390 bodies and 7,800 prisoners for the whole Beijing to Hankou operation. Tang Enbo reported 58,036 casualties in two army groups alone.",
   "Chinese losses overall: 750,000 casualties (Cox and the Japanese article); 500,000 to 600,000 (a Western estimate); the Chinese Ministry reported 366,354 combat casualties in 1944 and 210,734 after the war. Chinese strength is 1,000,000 (Japanese article, Western claim) against 300,000, 286,000 and at least 100,000 in the three regions (Chinese claim).",
   "Who went to Hengyang in July: the Japanese article says China Expeditionary Army sent its chief of staff, Matsui Takuro, to the 11th Army; the English article says it sent its director of operations to Changsha.",
   "Japanese dead: 100,000 from combat and illness (Japanese and English articles); the Japanese article names only 11,742 as killed in action.",
-  "Start of the Henan phase and the 23rd Army: Hayashi says IGHQ decided on Operation 1 on 24 January 1944, that the Peiping-Hankow (Henan) operation began on 18 April and that the north and central China fronts linked on 9 May [[bk:hayashi-kogun:88]]. This page starts on 17 April, with the first company crossing at Zhongmu. Hayashi also says the 11th Army began its advance on 27 May and the 23rd Army on 27 June [[bk:hayashi-kogun:88]], whereas this page has the 23rd Army moving from Guangdong from 16 September. Hayashi names the 23rd Army's commander Tanaka Kyuichi, the same man this page calls Tanaka Hisakazu after the English article.",
-  "The command structure after Hengyang: Hayashi says the 6th Area Army was organized on 23 August 1944 under General Okabe Naosaburo, with the 11th Army (Yokoyama; 3rd, 13th, 34th, 40th, 58th and 116th Divisions), the 23rd Army (22nd and 104th Divisions), the 34th Army (Sano Tadayoshi, around the 39th Division) and the 27th, 64th and 68th Divisions under direct control; the 20th Army (Banzai Kazuyoshi, brought from Manchuria on 27 September) took the 27th, 64th, 68th and 116th Divisions [[bk:hayashi-kogun:89]]. The page's force rows list the 6th Area Army only under the China Expeditionary Army and have no row for the 20th or 34th Army.",
-  "Late phases: Hayashi says Kweilin and Liuchow were taken on 10 November, Nanning on 24 November, Tushan (Dushan) on 2 December, that part of the Southern Army crossed the Indochina frontier on 28 November, and that contact was made on 10 December; the 23rd Army began the winter operation on 14 January 1945, the 20th Army on 15 January, the two met between Lokhong and Shaochow on 27 January, and Suichuan fell on the night of 28 January [[bk:hayashi-kogun:89]]. This page's end date is 30 January.",
+  "Start of the Henan phase and the 23rd Army: Hayashi says IGHQ decided on Operation 1 on 24 January 1944, that the Peiping-Hankow (Henan) operation began on 18 April and that the north and central China fronts linked on 9 May [[bk:hayashi-kogun:89]]. This page starts on 17 April, with the first company crossing at Zhongmu. Hayashi also says the 11th Army began its advance on 27 May and the 23rd Army on 27 June [[bk:hayashi-kogun:89]], whereas this page has the 23rd Army moving from Guangdong from 16 September. Hayashi names the 23rd Army's commander Tanaka Kyuichi, the same man this page calls Tanaka Hisakazu after the English article.",
+  "The command structure after Hengyang: Hayashi says the 6th Area Army was organized on 23 August 1944 under General Okabe Naosaburo, with the 11th Army (Yokoyama; 3rd, 13th, 34th, 40th, 58th and 116th Divisions), the 23rd Army (22nd and 104th Divisions), the 34th Army (Sano Tadayoshi, around the 39th Division) and the 27th, 64th and 68th Divisions under direct control; the 20th Army (Banzai Kazuyoshi, brought from Manchuria on 27 September) took the 27th, 64th, 68th and 116th Divisions [[bk:hayashi-kogun:90]]. The page's force rows list the 6th Area Army only under the China Expeditionary Army and have no row for the 20th or 34th Army.",
+  "Late phases: Hayashi says Kweilin and Liuchow were taken on 10 November, Nanning on 24 November, Tushan (Dushan) on 2 December, that part of the Southern Army crossed the Indochina frontier on 28 November, and that contact was made on 10 December; the 23rd Army began the winter operation on 14 January 1945, the 20th Army on 15 January, the two met between Lokhong and Shaochow on 27 January, and Suichuan fell on the night of 28 January [[bk:hayashi-kogun:90]]. This page's end date is 30 January.",
   "After Ichi-Go: Hayashi says Japanese forces in China at the end of 1944 were 25 infantry divisions, one tank division, 10 independent mixed brigades and 11 independent infantry brigades, and that on 18 April 1945 the China Expeditionary Army was ordered to move the 3rd, 13th, 27th and 34th Divisions, 'the pick of the Japanese forces in China', to the lower Yangtze around Shanghai and Hangzhou, with the 6th Army headquarters brought from Manchuria [[bk:hayashi-kogun:145]], [[bk:hayashi-kogun:146]]. The page's force rows give the final locations of those divisions (Zhenjiang, Nanjing, Nanchang, Jiujiang) without the order.",
   "Zhengzhou: the Japanese article has the 227th Infantry taking Zhengzhou on 19 April [[ja:大陸打通作戦]], while the Chinese official history has Zheng County fall on 22 April after the first crossing at Zhongmu before dawn on 18 April [[bk:hsu-chang:418]] [[bk:hsu-chang:419]].",
   "Start of the Hunan phase: the Chinese official history gives 26 May for the Japanese start in three columns, one day before the Japanese 27 May [[bk:hsu-chang:424]].",
   "The Hengyang siege: the Chinese official history says the 10th Corps held for 48 days and that the Japanese reached the city on 23 June [[bk:hsu-chang:425]] [[bk:hsu-chang:426]], which sits between the Japanese article's 40 days and the events list's 47 days.",
-  "The fall of Guilin: the Chinese official history says 11 November, after the first Japanese attacks from 29 October. This page follows the Japanese article's 10 November [[bk:hsu-chang:431]] [[ja:大陸打通作戦]].",
-  "Japanese command: the Chinese official history says the 6th Area Army was commanded by Okamura, with the 11th, 23rd and 34th Armies by early September and the 20th Army added later [[bk:hsu-chang:429]]. Hayashi names Okabe Naosaburo as its commander [[bk:hayashi-kogun:89]]."
+  "The fall of Guilin: the Chinese official history says 11 November, after the first Japanese attacks from 29 October. This page follows the Japanese article's 10 November [[bk:hsu-chang:431]] [[ja:大陸打通作戦]]. Its Map 41 marks Guilin '1011', which in the map's month-day style would read 11 October, and He Yingqin's report as printed also gives October [[bk:hsu-chang:Map 41]] [[bk:he-8years:185]].",
+  "Japanese command: the Chinese official history says the 6th Area Army was commanded by Okamura, with the 11th, 23rd and 34th Armies by early September and the 20th Army added later [[bk:hsu-chang:429]]. Hayashi names Okabe Naosaburo as its commander [[bk:hayashi-kogun:90]].",
+  "Size of the Chinese First War Zone: the English article gives 43 divisions. The Japanese plan counted about 40 [[bk:senshi-050:489]], while Uchiyama's report of 11 June also says 43, six tenths of them badly hurt [[bk:senshi-050:496]].",
+  "Dates of the Henan phase: the official history has the 37th Division and the 7th Independent Mixed Brigade attacking at dawn on 18 April, the 110th Division taking part of a Chinese position on 19 April and the 12th Army's main force attacking at dawn on 20 April [[bk:senshi-050:496]], and Guo has the first crossing on the night of 17 April [[bk:guo-zhengmian:1252]]. Peattie's notes date the operation 18 April to 12 June 1944 in one place [[bk:peattie-battle:540]] but cite the 37th Division's own lessons paper for 6 April to 13 June [[bk:peattie-battle:544]].",
+  "Order of the 11th Army's attack on 27 May: He Yingqin says about seven divisions in the first line, with the 13th and 34th on the right, the 3rd, 68th and 116th in the center and the 40th and 58th on the left [[bk:he-8years:136]]. Guo has five divisions in three columns, the 3rd and 13th in the east, the 116th and 68th in the center and the 40th with part of the 17th Independent Mixed Brigade in the west [[bk:guo-zhengmian:1264]]. This page follows the Japanese article.",
+  "Campaign losses in Hunan: He Yingqin says the Changsha to Hengyang fighting of about two and a half months cost the Chinese 90,500 killed and wounded and the Japanese more than 66,000 [[bk:he-8years:139]], against the 19,380 Japanese and 7,000 Chinese dead and wounded at Hengyang in the Japanese article.",
+  "The fall of Nanning: He Yingqin's report, as printed, has Guilin and Liuzhou falling on 10 and 11 October and Nanning on the 22nd [[bk:he-8years:185]]. The Chinese atlas map shows Nanning on 24 November and Guilin and Liuzhou on 11 November [[bk:zh-atlas:241]], and Hayashi has Nanning on 24 November [[bk:hayashi-kogun:90]]. This page follows the 24 November date.",
+  "37th Division dead in the Hunan and Guangxi advance: Peattie's text says more than 2,700 killed in the Shokei offensive [[bk:peattie-battle:331]]. One footnote gives 1,722 and 637 for the two phases, another cites Fujita's estimate of 1,776 and 992 [[bk:peattie-battle:540]].",
+  "End of the operation: Peattie says Ichi-Go ended in early February 1945, with Chinese losses of about 750,000 in the Keikan and Shokei offensives [[bk:peattie-battle:401]]. This page ends on 30 January, the day Suichuan fell.",
+  "The 6th Area Army's commander: Hata's table has Okamura from 25 August and Okabe from 22 November 1944 [[bk:hata-jiten:327]]. Hayashi names Okabe at the formation [[bk:hayashi-kogun:90]]. This page follows Hata."
  ],
  "sources": [
   "ja:大陸打通作戦",
@@ -1717,6 +1751,50 @@
   "ja:第104師団 (日本軍)",
   "ja:第37師団 (日本軍)",
   "bk:hayashi-kogun",
-  "bk:hsu-chang"
+  "bk:hsu-chang",
+  "bk:senshi-050",
+  "bk:peattie-battle",
+  "bk:guo-zhengmian",
+  "bk:he-8years",
+  "bk:hata-jiten",
+  "bk:zh-atlas",
+  "bk:drea-imperial:243",
+  "bk:drea-imperial:244",
+  "bk:hsu-chang:416",
+  "bk:hsu-chang:417",
+  "bk:hsu-chang:418",
+  "bk:peattie-battle:331",
+  "bk:guo-zhengmian:1252",
+  "bk:hsu-chang:419",
+  "bk:hsu-chang:420",
+  "bk:hsu-chang:421",
+  "bk:hsu-chang:424",
+  "bk:hsu-chang:425",
+  "bk:hsu-chang:426",
+  "bk:hsu-chang:429",
+  "bk:hsu-chang:430",
+  "bk:hsu-chang:431",
+  "bk:hsu-chang:432",
+  "bk:drea-service:11",
+  "bk:guo-zhengmian:57",
+  "bk:peattie-battle:401",
+  "bk:hayashi-kogun:88",
+  "bk:hayashi-kogun:89",
+  "bk:hayashi-kogun:145",
+  "bk:hayashi-kogun:146",
+  "bk:senshi-050:489",
+  "bk:senshi-050:496",
+  "bk:peattie-battle:540",
+  "bk:peattie-battle:544",
+  "bk:he-8years:136",
+  "bk:guo-zhengmian:1264",
+  "bk:he-8years:139",
+  "bk:he-8years:185",
+  "bk:zh-atlas:241",
+  "bk:hayashi-kogun:90",
+  "bk:hata-jiten:327",
+  "bk:vandeven-war",
+  "bk:vandeven-war:186",
+  "bk:hsu-chang:Map 41"
  ]
 }

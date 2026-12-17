@@ -31,7 +31,7 @@
    "th": "PHI",
    "army": "aa14",
    "place": "Luzon",
-   "note": "Ordered to 14th Area Army on 24 July [[bk:ness-1:52]]; Ness says it sailed from Pusan in mid-September [[bk:ness-1:300]], while the Japanese and English pages give July or early August. Dunnigan and Nofi say it was moved to the Philippines in mid-1944 and was virtually destroyed on Luzon in early 1945 [[bk:dunnigan-encyc:332]].",
+   "note": "Ordered to 14th Area Army on 24 July [[bk:ness-1:52; bk:senshi-073:266-267]]; Ness says it sailed from Pusan in mid-September [[bk:ness-1:300]], while the Japanese and English pages give July or early August. Dunnigan and Nofi say it was moved to the Philippines in mid-1944 and was virtually destroyed on Luzon in early 1945 [[bk:dunnigan-encyc:332]].",
    "dep": "1944-09"
   },
   {
@@ -42,11 +42,18 @@
    "note": "The main body was dug in around San Jose and Lupao on the central plain; the Gekihei Group's Shigemi Detachment was sent to the Lingayen sector and destroyed at San Manuel on 27 January. The 2nd Mobile Infantry Regiment was attached to the Kembu Group at Clark Field [[ja:ルソン島の戦い; en:2nd Tank Division (Imperial Japanese Army)]]."
   },
   {
-   "from": "1945-02-20",
+   "from": "1945-02-13",
+   "th": "PHI",
+   "army": "aa14",
+   "place": "Dupax",
+   "note": "On 4 February the Area Army ordered the division to break off at San Jose and withdraw through Balete Pass to Dupax; the order reached it on 6 February [[bk:macarthur-2b:482]]. The Ida Detachment (6th Tank Regiment) was shot up at Munoz, and the 10th Tank Regiment and other elements at Lupao and San Isidro destroyed their vehicles and went over the hills [[bk:macarthur-2b:479; bk:macarthur-2b:482]]. The survivors assembled at Dupax under the Bambang Branch of Area Army headquarters [[bk:macarthur-2b:506]]; a map of 13 February puts the division near Dupax [[bk:macarthur-2b:505]], and in mid-February it was reorganised as a standard infantry division [[bk:macarthur-2b:512]]."
+  },
+  {
+   "from": "1945-03-04",
    "th": "PHI",
    "army": "aa14",
    "place": "Balete",
-   "note": "Fell back north and fought as infantry at Salacsac Pass against the US 32nd Division from March to June; it lost nearly all its tanks in early 1945 [[ja:ルソン島の戦い]]."
+   "note": "Left Dupax on the evening of 4 March for Salacsac Pass with orders to hold without withdrawing; by 10 March most of the division held the 2nd Pass, and it fell back to the 1st Pass on 25 March [[bk:macarthur-2b:514-515]]. It fought as infantry against the US 32nd Division until late May, when it withdrew north of Imugan [[bk:macarthur-2b:519]]. From 4 June it fell back unpressed to Pingkian, was at Salinas on 12 June and was ordered on 19 June to the Antipolo area, arriving early in July [[bk:macarthur-2b:523; bk:macarthur-2b:526]]. It had lost nearly all its tanks by early 1945 [[ja:ルソン島の戦い]]."
   }
  ],
  "regiments": [
@@ -69,7 +76,7 @@
    "from": "1943-12-27"
   }
  ],
- "strengthNote": "About 220 tanks on Luzon in January 1945; 222 recorded destroyed by 5 March [[en:2nd Tank Division (Imperial Japanese Army)]].",
+ "strengthNote": "About 220 tanks on Luzon in January 1945; 222 recorded destroyed by 5 March [[en:2nd Tank Division (Imperial Japanese Army)]]. MacArthur's Reports count about 200 tanks at the Lingayen landing, of which 180 had been lost by early February, with about 2,000 division troops killed, so that it had ceased to exist as an armoured force [[bk:macarthur-2b:482-483]]. By 31 March, reorganised into three infantry battalions and about one artillery battalion, it numbered about 4,300 men [[bk:macarthur-2b:515]]. Ness gives the authorised strength of an armoured division in 1942 as 13,821 men [[bk:ness-1:296]]; on 21 July 1944 IGHQ cut it to save shipping, setting the division headquarters at 100 men, each tank regiment at 800 and the infantry regiment at 1,500 [[bk:ness-1:298-299]].",
  "summary": "Formed in Manchuria to fight the Red Army, the 2nd was sent to Luzon in 1944 and was split up on arrival, so it fought mostly as separate regiments and groups. It was used largely from dug-in positions and lost almost every tank within two months. Units it had left behind fought on Shumshu and Okinawa.",
  "story": [
   {
@@ -98,6 +105,21 @@
    "text": "Yamashita chose not to risk the division in one large counter-attack. Its roughly 220 tanks were mostly dug in around San Jose, and EN says 108 were lost in just over a week [[en:2nd Tank Division (Imperial Japanese Army)]]."
   },
   {
+   "date": "1945-01-28",
+   "title": "San Manuel falls",
+   "text": "The Shigemi Detachment had dug the 7th Tank Regiment in around San Manuel as fixed pillboxes. The decisive US attack came on 24 January and the last counter-attack ended on 27 and 28 January; only seven tanks and about 400 men escaped [[bk:macarthur-2b:477-478]]."
+  },
+  {
+   "date": "1945-02-06",
+   "title": "Out of San Jose",
+   "text": "Ordered on 4 February to break off, the division withdrew toward Dupax. The Ida Detachment, built on the 6th Tank Regiment, was attacked in force at Munoz from 1 February and its commander, Colonel Ida, was killed; other tank units at Lupao and San Isidro blew up their vehicles and took to the hills [[bk:macarthur-2b:479; bk:macarthur-2b:482]]."
+  },
+  {
+   "date": "1945-03-04",
+   "title": "To Salacsac Pass",
+   "text": "Reorganised as infantry, the division left Dupax on 4 March to hold Salacsac Pass without withdrawing. By 31 March its 6th and 10th Tank Regiments and antitank unit had become three infantry battalions with about one artillery battalion, about 4,300 men in all [[bk:macarthur-2b:514-515]]."
+  },
+  {
    "date": "1945-03-05",
    "title": "The tanks are gone",
    "text": "By this date 203 medium and 19 light tanks had been destroyed. Survivors fought on foot, including the engineers at the Salacsac Pass, and the chief of staff was killed in April."
@@ -116,7 +138,22 @@
   "bk:ness-1:61",
   "ja:ルソン島の戦い",
   "bk:dunnigan-encyc:332",
-  "bk:hayashi-kogun:233"
+  "bk:hayashi-kogun:233",
+  "bk:senshi-073:266-267",
+  "bk:macarthur-2b:482",
+  "bk:macarthur-2b:479",
+  "bk:macarthur-2b:506",
+  "bk:macarthur-2b:505",
+  "bk:macarthur-2b:512",
+  "bk:macarthur-2b:514-515",
+  "bk:macarthur-2b:519",
+  "bk:macarthur-2b:523",
+  "bk:macarthur-2b:526",
+  "bk:macarthur-2b:482-483",
+  "bk:macarthur-2b:515",
+  "bk:ness-1:296",
+  "bk:ness-1:298-299",
+  "bk:macarthur-2b:477-478"
  ],
  "uncertain": [
   "The move to the Philippines is dated July 1944 by JA [[ja:戦車第2師団 (日本軍)]] and by Ness's order of 24 July [[bk:ness-1:52]], and early August by EN [[en:2nd Tank Division (Imperial Japanese Army)]]. July is used for the stay; Ness has the sailing in mid-September [[bk:ness-1:300]].",
@@ -124,9 +161,10 @@
   "EN says the division was later rebuilt in Japan as a training unit and fought on Leyte and Mindanao; JA has neither, and both claims are left out.",
   "JA forms the division at Boli; EN has it stationed at Mudanjiang.",
   "There is no code for the Mechanised Army (Kikōgun), the division's first parent, so Kwantung Army is used for the first stay. Ness says the division went to 5th Army in November 1943 [[bk:ness-1:297]].",
-  "The 10 January start of the central Luzon stay (originally drawn at Lingayen, where only the Shigemi Detachment went) and the Balete date (20 February) are approximate; Salacsac Pass is shown at the Balete point.",
+  "The 10 January start of the central Luzon stay (originally drawn at Lingayen, where only the Shigemi Detachment went) is approximate. Salacsac Pass is shown at the Balete point; the division left Dupax for the pass on 4 March [[bk:macarthur-2b:514-515]].",
   "Dunnigan and Nofi date the formation to August 1942, from the 2nd Tank Group and the 2nd Cavalry Brigade Group [[bk:dunnigan-encyc:332]]; this page uses 24 June 1942 and the 2nd Tank Group alone.",
-  "Hayashi's biographical digest gives Okada Tasuku's command of the 2nd Tank Division as beginning in September 1942, and has him later commanding the Thirteenth Area Army and Tokai District Army from February 1945 [[bk:hayashi-kogun:233]]. This agrees with the commander entry above."
+  "Hayashi's biographical digest gives Okada Tasuku's command of the 2nd Tank Division as beginning in September 1942, and has him later commanding the Thirteenth Area Army and Tokai District Army from February 1945 [[bk:hayashi-kogun:233]]. This agrees with the commander entry above.",
+  "Tank numbers at the Lingayen landing: EN gives about 220 [[en:2nd Tank Division (Imperial Japanese Army)]]; MacArthur's Reports give about 200, of which 180 were lost [[bk:macarthur-2b:482-483]]. Both are shown."
  ],
  "weak": [
   [

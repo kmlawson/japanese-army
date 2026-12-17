@@ -43,14 +43,34 @@
  "summary": "The Korea Army garrisoned the colony with two standing divisions, the 19th in the north and the 20th at Seoul. It enforced Japanese rule and held the short Korean border with the USSR. The 20th Division was sent to north China in 1937, and the 19th fought the Red Army at Changkufeng in 1938. Both regular divisions eventually left for the southern fronts, after which the command mostly trained and shipped replacements. In February 1945 it was split into the 17th Area Army for field operations and the Korea Army District for administration.",
  "story": [
   {
+   "date": "1931-09-21",
+   "title": "Across the Yalu without orders",
+   "text": "During the Mukden Incident the Korea Army, under Hayashi Senjuro, sent reinforcements across the Yalu into Manchuria on its own authority. Hirohito approved it after the fact the next day, with a warning to his chief aide to restrain the army [[bk:drea-imperial:169]]."
+  },
+  {
    "date": "1937-07",
    "title": "20th Division to north China",
    "text": "Days after the Marco Polo Bridge clash the 20th Division was ordered to the Beiping-Tianjin area to reinforce the China Garrison Army."
   },
   {
+   "date": "1938-07-16",
+   "title": "Concentration at the border, then restraint",
+   "text": "On 16 July Imperial General Headquarters let the Korea Army gather units near the border, and the 19th Division moved up to the Hoeryong area on 17 to 19 July with the 75th Infantry Regiment as its core [[bk:senshi-027:346-347]]. Tokyo meant only a limited blow by this one division, with no aircraft or tanks and no crossing of the frontier [[bk:senshi-027:341-343]]. The General Staff cancelled the planned imperial sanction for force on 20 July and ordered the units back to their stations on 26 July [[bk:senshi-027:349-354]]."
+  },
+  {
    "date": "1938-07-31",
    "title": "Changkufeng",
    "text": "The 75th Regiment of the 19th Division took the disputed hill in a night attack. The Japanese held it under heavy Soviet attack until a truce in August, losing 526 killed and 913 wounded."
+  },
+  {
+   "date": "1938-08-11",
+   "title": "Ceasefire and withdrawal",
+   "text": "A ceasefire agreed in Moscow at midnight on 10 to 11 August took effect at noon on the 11th, with both sides holding their lines. By then the 19th Division was losing about 200 men a day and had about 3,400 usable infantry. It was ordered back across the Tumen on 11 and 12 August [[bk:senshi-027:394-396; bk:senshi-027:405-408]]."
+  },
+  {
+   "date": "1938-10-08",
+   "title": "Hunchun passes to the Kwantung Army",
+   "text": "Army Order 215 of 30 September moved the peacetime defence of the Hunchun area, at the corner where Korea, Manchuria and the USSR meet, from the Korea Army to the Kwantung Army, effective 8 October [[bk:senshi-027:415-416]]."
   },
   {
    "date": "1941-07",
@@ -61,6 +81,11 @@
    "date": "1943-01",
    "title": "20th Division to New Guinea",
    "text": "Kogun records that IGHQ pulled divisions out of Korea to meet the American counter-offensive: in January 1943 the 20th Division was sent from Seoul to New Guinea, and in December 1944 the 19th Division was rushed from Ranan to the Philippines [[bk:hayashi-kogun:171]]."
+  },
+  {
+   "date": "1944-11-20",
+   "title": "19th Division to the Philippines",
+   "text": "The 19th Division was transferred from the Korea Army to the Fourteenth Area Army in the Philippines on 20 November 1944. After that the army's main strength was three depot divisions [[bk:macarthur-2b:586]]."
   },
   {
    "date": "1945-02-06",
@@ -74,12 +99,12 @@
    "title": "Under the General Defence Command",
    "items": [
     "19th Division",
-    "Depot division of the 20th Division",
+    "20th Division",
     "Fortress commands at Rajin, Yonghung Bay, Yeosu and Chinhae Bay"
    ]
   }
  ],
- "strengthNote": "Kogun's table gives Korea 2 divisions and 46,000 men in 1941, 1 and 42,000 in 1942, 2 and 59,000 in 1943, none and 68,000 in 1944, and 7 divisions and 260,000 in 1945; the 1945 divisions were meant to meet the Americans in the south [[bk:hayashi-kogun:173]].",
+ "strengthNote": "Kogun's table gives Korea 2 divisions and 46,000 men in 1941, 1 and 42,000 in 1942, 2 and 59,000 in 1943, none and 68,000 in 1944, and 7 divisions and 260,000 in 1945; the 1945 divisions were meant to meet the Americans in the south [[bk:hayashi-kogun:173]]. In January 1937 two divisions were permanently stationed in Korea [[bk:peattie-battle:115]].",
  "sources": [
   "ja:朝鮮軍 (日本軍)",
   "ja:防衛総司令部",
@@ -89,13 +114,37 @@
   "bk:hayashi-kogun:171",
   "bk:hayashi-kogun:173",
   "bk:hayashi-kogun:226",
-  "bk:hayashi-kogun:228"
+  "bk:hayashi-kogun:228",
+  "bk:drea-imperial:169",
+  "bk:senshi-027:341-343",
+  "bk:senshi-027:346-347",
+  "bk:senshi-027:349-354",
+  "bk:senshi-027:394-396",
+  "bk:senshi-027:405-408",
+  "bk:senshi-027:415-416",
+  "bk:macarthur-2b:586",
+  "bk:peattie-battle:115",
+  "bk:hata-jiten:332",
+  "bk:ness-1:21",
+  "bk:macarthur-2a:55",
+  "bk:senshi-086:109",
+  "bk:senshi-089:6",
+  "bk:coox-nomonhan:121"
  ],
  "uncertain": [
   "The English page dates Itagaki's command from 1939; the Japanese list gives 7 July 1941, which is used here.",
   "The English page repeats a story of a Japanese nuclear programme in Korea. It is not supported by the Japanese page and is left out.",
   "The army was raised as the Korea Garrison Army in the 1900s; the period starts at January 1937 only because the dataset does.",
   "Itagaki's command: Kogun's digest gives July 1941 for the Korea Army and February 1945 for the 17th Area Army, concurrently commanding the Korea District Army [[bk:hayashi-kogun:226]], supporting the Japanese list over the English 1939. Koiso is dated December 1935 in the same book [[bk:hayashi-kogun:228]].",
-  "Kogun says that 'for a while in 1944 there were actually no divisions in Korea' [[bk:hayashi-kogun:171]], after the 20th Division went south in January 1943 and before the 19th left in December 1944 [[bk:hayashi-kogun:171]]; its table shows 1 division in 1942 and 2 in 1943 [[bk:hayashi-kogun:173]]. The 1941 orbat above shows the 19th and a depot division only; the dates of the depot division's change are not given."
+  "Kogun says that 'for a while in 1944 there were actually no divisions in Korea' [[bk:hayashi-kogun:171]], after the 20th Division went south in January 1943 and before the 19th left in December 1944 [[bk:hayashi-kogun:171]]; its table shows 1 division in 1942 and 2 in 1943 [[bk:hayashi-kogun:173]]. The 1941 orbat above lists the 19th and 20th Divisions, as Ness and MacArthur's report do [[bk:ness-1:21; bk:macarthur-2a:55]]; how Kogun's counts of one division in 1942 and two in 1943 fit the 20th Division's departure in January 1943 is not settled.",
+  "Hata dates the renaming of the Korea Army as the Korea Military District to 1 February 1945, with Itagaki in command to that date and Kozuki Yoshio as district commander from 7 April [[bk:hata-jiten:332]]. The 6 February used here for the end of the army is the date the 17th Area Army was activated and took over its missions [[bk:macarthur-2b:586]]."
+ ],
+ "hqs": [
+  {
+   "from": "~1937-07",
+   "place": "Seoul",
+   "note": "The Korea Army headquarters is listed at Keijo (Seoul) in the army disposition at the start of July 1937 [[bk:senshi-086:109]]. A General Staff officer touring commands in early 1938 called at Ryuzan (Yongsan), the Korea Army [[bk:senshi-089:6]], and the headquarters was still at Seoul in July 1938 [[bk:coox-nomonhan:121]].",
+   "approx": true
+  }
  ]
 }

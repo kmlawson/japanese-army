@@ -51,9 +51,11 @@
      ],
      "q": "approx",
      "r": 80,
-     "note": "Still listed under the Fifth War Area in 1944, now commanded by Li Pinxian; the sector is inferred from the earlier years.",
+     "note": "The winter 1944 orders of battle place it in the Tenth War Area, not the Fifth: Li Pinxian commanded both, with the 7th Army (Xu Qiming), 48th Army (Su Zuxin) and 84th Army (Zhang Guangwei) [[bk:hsu-chang:446]] [[bk:hsu-chang:447]] [[bk:he-8years:p0189]]. The sector is still inferred from the earlier years.",
      "src": [
-      "zh:第五戰區"
+      "bk:hsu-chang:446",
+      "bk:hsu-chang:447",
+      "bk:he-8years:p0189"
      ]
     }
    ],
@@ -62,7 +64,10 @@
     "bk:hsu-chang:291",
     "bk:hsu-chang:301",
     "bk:hsu-chang:489",
-    "zh:第五戰區"
+    "zh:第五戰區",
+    "bk:he-8years:p0189",
+    "bk:hsu-chang:446",
+    "bk:hsu-chang:447"
    ]
   },
   {
@@ -234,7 +239,7 @@
     },
     {
      "from": "1940-06-01",
-     "to": "1941-01-23",
+     "to": "1940-11-23",
      "place": "Zaoyang to Tanghe, Hubei-Henan border",
      "ll": [
       112.7,
@@ -272,17 +277,68 @@
      ],
      "q": "approx",
      "r": 80,
-     "note": "In the Sixth War Area (59th and 77th Corps) in the winter 1944 order of battle; the sector is not named.",
+     "note": "In the Sixth War Area in the winter 1944 order of battle, under Feng Zhian, with the 59th Army (Liu Zhensan) and 77th Army (He Jifeng); the sector is not named [[bk:hsu-chang:443]] [[bk:he-8years:p0180]].",
      "src": [
       "bk:hsu-chang:443",
-      "bk:he-8years:p0178"
+      "bk:he-8years:p0180"
+     ]
+    },
+    {
+     "from": "1943-04-25",
+     "to": "1943-05-04",
+     "place": "Sanyoudong to Chuantouwan line, west and south-west of Yichang",
+     "ll": [
+      111.3,
+      30.6
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Feng Zhian's army group (59th and 77th Corps among five) is shown in the Sixth War Area; the 77th and 59th Corps, with the 75th, were to defend prepared positions from Sanyoudong to Chuantouwan before the May 1943 offensive [[bk:hsu-chang:391]] [[bk:hsu-chang:392]].",
+     "src": [
+      "bk:hsu-chang:391",
+      "bk:hsu-chang:392"
+     ]
+    },
+    {
+     "from": "1940-11-24",
+     "to": "1940-11-30",
+     "place": "South of Yuan'an, Nanzhang and Yicheng, Hubei",
+     "ll": [
+      112.0,
+      31.6
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "In the November 1940 central Hubei battle Feng Zhian's group fell back on prepared positions south of Yuan'an, Nanzhang and Yicheng and waited for the Japanese to come in [[bk:he-8years:p0108]].",
+     "src": [
+      "bk:he-8years:p0108"
+     ]
+    },
+    {
+     "from": "1940-12-01",
+     "to": "1941-01-23",
+     "place": "Zaoyang to Tanghe, Hubei-Henan border",
+     "ll": [
+      112.7,
+      32.4
+     ],
+     "q": "approx",
+     "r": 70,
+     "note": "Between the Zaoyang battle and the January 1941 southern Henan battle, where Japanese columns struck the 33rd and 29th Army Groups; the sector is inferred.",
+     "src": [
+      "bk:hsu-chang:345"
      ]
     }
    ],
    "note": "Zhang Zizhong's army group (59th, 77th Corps), later Feng Zhian's, on the Han River line.",
    "src": [
     "bk:hsu-chang:336",
-    "bk:hsu-chang:345"
+    "bk:hsu-chang:345",
+    "bk:he-8years:p0108",
+    "bk:he-8years:p0180",
+    "bk:hsu-chang:391",
+    "bk:hsu-chang:392",
+    "bk:hsu-chang:443"
    ]
   },
   {
@@ -324,13 +380,45 @@
      "src": [
       "bk:hsu-chang:392"
      ]
+    },
+    {
+     "from": "1940-11-24",
+     "to": "1940-11-30",
+     "place": "Dahong Mountains, Majiaji and Changshoudian, Hubei",
+     "ll": [
+      112.8,
+      31.5
+     ],
+     "q": "approx",
+     "r": 50,
+     "note": "In the November 1940 central Hubei battle Wang Zanxu's group drew the Japanese toward the Dahong Mountains and Majiaji, closed the ring on 27 November, and on 28 and 29 November retook Majiaji and Changshoudian; the old line was restored by the evening of 30 November [[bk:he-8years:p0108]].",
+     "src": [
+      "bk:he-8years:p0108"
+     ]
+    },
+    {
+     "from": "1941-09-28",
+     "to": "1941-10-02",
+     "place": "Yangzi, Huangjiaji and Zaoshi, Han-Yi road, Hubei",
+     "ll": [
+      112.63,
+      31.29
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "In the support attack of late September 1941 the army group hit Yangzi on 28 September, entered the Paomazhai strongpoint on 2 October in close fighting in which the Japanese used gas, and cut the Han-Yi road and destroyed 14 bridges [[bk:he-8years:p0121]].",
+     "src": [
+      "bk:he-8years:p0121"
+     ]
     }
    ],
    "note": "Sichuan army group of Wang Zanxu (44th and 67th Corps).",
    "src": [
     "bk:hsu-chang:301",
     "bk:hsu-chang:302",
-    "bk:hsu-chang:327"
+    "bk:hsu-chang:327",
+    "bk:he-8years:p0108",
+    "bk:he-8years:p0121"
    ]
   },
   {
@@ -397,20 +485,24 @@
      ],
      "q": "approx",
      "r": 70,
-     "note": "Listed under the Fifth War Area through 1944-45 and fighting near Xiangyang in April 1945; no source gives a month-by-month sector.",
+     "note": "Listed under the Fifth War Area through 1944-45 as Sun Zhen's group with the 45th and 47th Armies [[bk:hsu-chang:442]] [[bk:he-8years:p0177]], and fighting near Xiangyang in April 1945 [[bk:hsu-chang:455]]; no source gives a month-by-month sector.",
      "src": [
       "zh:第五戰區",
-      "bk:hsu-chang:455"
+      "bk:hsu-chang:455",
+      "bk:hsu-chang:442",
+      "bk:he-8years:p0177"
      ]
     }
    ],
-   "note": "Sichuan army group of Sun Zhen (41st, 45th, later 47th Corps) in the Suixian-Zaoyang area.",
+   "note": "Sichuan army group of Sun Zhen in the Suixian-Zaoyang area: the 41st and 45th Corps in 1939, the 45th and 47th Armies in the winter 1944 order of battle [[bk:hsu-chang:301]] [[bk:hsu-chang:442]] [[bk:he-8years:p0177]].",
    "src": [
     "bk:hsu-chang:301",
     "bk:hsu-chang:327",
     "bk:hsu-chang:336",
     "bk:hsu-chang:340",
-    "zh:第五戰區"
+    "zh:第五戰區",
+    "bk:he-8years:p0177",
+    "bk:hsu-chang:442"
    ]
   },
   {
@@ -431,17 +523,24 @@
      ],
      "q": "approx",
      "r": 70,
-     "note": "With the 22nd Army Group in the winter 1944 order of battle; it advanced from Zihe-shi toward Xiangyang in April 1945.",
+     "note": "In the winter 1944 orders of battle it stands directly under the Fifth War Area (Zeng Suyuan; Provisional 1st Division), not in the 22nd Army Group [[bk:hsu-chang:442]] [[bk:he-8years:p0177]] [[bk:he-8years:p0178]]. In April 1945 the 22nd Army Group used the 124th Division for frontal resistance at Zihe-shi, and on 13 April the main force of the 41st Army joined other divisions there to pursue the Japanese toward Xiangyang [[bk:hsu-chang:455]].",
      "src": [
       "zh:第五戰區",
+      "bk:hsu-chang:442",
+      "bk:he-8years:p0177",
+      "bk:he-8years:p0178",
       "bk:hsu-chang:455"
      ]
     }
    ],
-   "note": "Corps (122nd-124th Divisions) of the 22nd Army Group.",
+   "note": "Corps that stood with the 22nd Army Group in 1939, with the 124th Division (the 1939 chart notes that the 122nd Division was what remained of the former 41st Corps) [[bk:hsu-chang:301]]. The winter 1944 lists carry it directly under the Fifth War Area with the Provisional 1st Division [[bk:hsu-chang:442]] [[bk:he-8years:p0177]] [[bk:he-8years:p0178]].",
    "src": [
     "zh:第五戰區",
-    "bk:hsu-chang:455"
+    "bk:hsu-chang:455",
+    "bk:he-8years:p0177",
+    "bk:he-8years:p0178",
+    "bk:hsu-chang:301",
+    "bk:hsu-chang:442"
    ]
   },
   {
@@ -477,9 +576,10 @@
      ],
      "q": "approx",
      "r": 70,
-     "note": "In the winter 1944 order of battle under the 22nd Army Group.",
+     "note": "In the winter 1944 order of battle under the 22nd Army Group: the 45th Army (Chen Dingxun) with the 125th and 127th Divisions [[bk:hsu-chang:442]] [[bk:he-8years:p0177]].",
      "src": [
       "bk:hsu-chang:442",
+      "bk:he-8years:p0177",
       "zh:第五戰區"
      ]
     }
@@ -487,7 +587,9 @@
    "note": "Corps of the 22nd Army Group (125th and 127th Divisions).",
    "src": [
     "bk:hsu-chang:336",
-    "zh:第五戰區"
+    "zh:第五戰區",
+    "bk:he-8years:p0177",
+    "bk:hsu-chang:442"
    ]
   },
   {
@@ -508,9 +610,10 @@
      ],
      "q": "approx",
      "r": 70,
-     "note": "Listed under the 22nd Army Group in the winter 1944 order of battle.",
+     "note": "Listed under the 22nd Army Group in the winter 1944 order of battle: the 47th Army (Li Zongfang) with the 104th and 178th Divisions [[bk:hsu-chang:442]] [[bk:he-8years:p0177]].",
      "src": [
       "bk:hsu-chang:442",
+      "bk:he-8years:p0177",
       "zh:第五戰區"
      ]
     }
@@ -518,7 +621,8 @@
    "note": "Corps (104th and 178th Divisions) of the 22nd Army Group.",
    "src": [
     "bk:hsu-chang:442",
-    "zh:第五戰區"
+    "zh:第五戰區",
+    "bk:he-8years:p0177"
    ]
   },
   {
@@ -539,17 +643,19 @@
      ],
      "q": "approx",
      "r": 60,
-     "note": "Listed directly under the Fifth War Area; one of its units gave up Zihe-shi near Xiangyang on 8 April 1945.",
+     "note": "Listed directly under the Fifth War Area; its defenders held Xiangyang and Fancheng, which fell on 29 and 30 March 1945, and broke out [[bk:hsu-chang:454]]. One of its units gave up Zihe-shi near Xiangyang on 8 April [[bk:hsu-chang:455]].",
      "src": [
       "zh:第五戰區",
-      "bk:hsu-chang:455"
+      "bk:hsu-chang:455",
+      "bk:hsu-chang:454"
      ]
     }
    ],
    "note": "Corps (181st Division, 28th Provisional Division) listed under the Fifth War Area in 1945.",
    "src": [
     "zh:第五戰區",
-    "bk:hsu-chang:455"
+    "bk:hsu-chang:455",
+    "bk:hsu-chang:454"
    ]
   },
   {
@@ -586,10 +692,27 @@
      ],
      "q": "approx",
      "r": 80,
-     "note": "Listed under the Fifth War Area in the winter 1944 order of battle; the sector is not named, so it is placed near the war-area headquarters.",
+     "note": "Listed under the Fifth War Area in the winter 1944 order of battle as Liu Ruming's group with the 55th Army (Cao Fulin) and 68th Army (Liu Ruzhen) [[bk:hsu-chang:442]] [[bk:he-8years:p0176]] [[bk:he-8years:p0177]]; the sector is not named, so it is placed near the war-area headquarters.",
      "src": [
       "bk:hsu-chang:442",
-      "zh:第五戰區"
+      "zh:第五戰區",
+      "bk:he-8years:p0176",
+      "bk:he-8years:p0177"
+     ]
+    },
+    {
+     "from": "1941-01-27",
+     "to": "1941-01-29",
+     "place": "Xianghe Pass, Tanghe and Biyang, southern Henan",
+     "ll": [
+      113.2,
+      32.9
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "In the southern Henan battle Sun Lianzhong's group sent its Liu army against the Japanese tail south of Xianghe Pass and its Cao army from Tanghe toward Biyang [[bk:he-8years:p0130]].",
+     "src": [
+      "bk:he-8years:p0130"
      ]
     }
    ],
@@ -598,7 +721,10 @@
     "bk:hsu-chang:336",
     "bk:senshi-090:188-189",
     "bk:hsu-chang:442",
-    "zh:第五戰區"
+    "zh:第五戰區",
+    "bk:he-8years:p0130",
+    "bk:he-8years:p0176",
+    "bk:he-8years:p0177"
    ]
   },
   {
@@ -619,17 +745,19 @@
      ],
      "q": "approx",
      "r": 80,
-     "note": "Listed under the 2nd Army Group; sector inferred from its later fighting.",
+     "note": "Listed under the 2nd Army Group (Cao Fulin commanding) [[bk:hsu-chang:442]] [[bk:he-8years:p0176]]; sector inferred from its later fighting.",
      "src": [
       "bk:hsu-chang:442",
-      "zh:第五戰區"
+      "zh:第五戰區",
+      "bk:he-8years:p0176"
      ]
     }
    ],
    "note": "Corps (22nd, 29th, 74th, 81st Divisions) of the 2nd Army Group.",
    "src": [
     "bk:hsu-chang:442",
-    "zh:第五戰區"
+    "zh:第五戰區",
+    "bk:he-8years:p0176"
    ]
   },
   {
@@ -650,17 +778,19 @@
      ],
      "q": "approx",
      "r": 80,
-     "note": "Listed under the 2nd Army Group; sector inferred.",
+     "note": "Listed under the 2nd Army Group (Liu Ruzhen commanding) [[bk:hsu-chang:442]] [[bk:he-8years:p0177]]; sector inferred.",
      "src": [
       "bk:hsu-chang:442",
-      "zh:第五戰區"
+      "zh:第五戰區",
+      "bk:he-8years:p0177"
      ]
     }
    ],
    "note": "Liu Ruming's former corps (119th, 143rd, 36th Provisional Divisions) in the 2nd Army Group.",
    "src": [
     "bk:hsu-chang:442",
-    "zh:第五戰區"
+    "zh:第五戰區",
+    "bk:he-8years:p0177"
    ]
   },
   {
@@ -701,13 +831,29 @@
      "src": [
       "bk:hsu-chang:345"
      ]
+    },
+    {
+     "from": "1941-01-27",
+     "to": "1941-01-29",
+     "place": "Shangcai and Xianghe Pass, southern Henan",
+     "ll": [
+      113.85,
+      33.19
+     ],
+     "q": "approx",
+     "r": 60,
+     "note": "In the southern Henan battle Tang Enbo's group moved its Li army to the Shangcai area and its Zhang army to Xianghe Pass; on 29 January the Zhang army struck the Japanese left south of Wuyang and the Li army the right near Runan [[bk:he-8years:p0130]].",
+     "src": [
+      "bk:he-8years:p0130"
+     ]
     }
    ],
    "note": "Tang Enbo's central army, a mobile reserve behind the southern Henan front.",
    "src": [
     "bk:hsu-chang:302",
     "bk:hsu-chang:345",
-    "bk:senshi-090:188-189"
+    "bk:senshi-090:188-189",
+    "bk:he-8years:p0130"
    ]
   },
   {
@@ -822,11 +968,11 @@
      ],
      "q": "approx",
      "r": 50,
-     "note": "Listed under the Sixth War Area (30th and 39th Corps) in the winter 1944 order of battle.",
+     "note": "Listed under the Sixth War Area in the winter 1944 order of battle, under Wu Qiwei, with the 30th and 39th Armies and the Navy's 2nd Squadron attached [[bk:hsu-chang:443]] [[bk:he-8years:p0178]] [[bk:he-8years:p0179]].",
      "src": [
       "bk:hsu-chang:443",
-      "bk:he-8years:p0176",
-      "bk:he-8years:p0178"
+      "bk:he-8years:p0178",
+      "bk:he-8years:p0179"
      ]
     }
    ],
@@ -836,7 +982,9 @@
     "bk:hsu-chang:393",
     "bk:hsu-chang:443",
     "bk:senshi-090:348-349",
-    "zh:第六戰區"
+    "zh:第六戰區",
+    "bk:he-8years:p0178",
+    "bk:he-8years:p0179"
    ]
   },
   {
@@ -887,10 +1035,25 @@
      ],
      "q": "approx",
      "r": 80,
-     "note": "Winter 1944 order of battle lists it with the 66th and 92nd Corps; the sector is not named.",
+     "note": "Winter 1944 order of battle lists Wang Jingjiu's army group with the 66th Army (Song Ruike) and 92nd Army (Hou Jingru); the sector is not named [[bk:hsu-chang:443]] [[bk:he-8years:p0179]].",
      "src": [
       "bk:hsu-chang:443",
-      "bk:he-8years:p0178"
+      "bk:he-8years:p0179"
+     ]
+    },
+    {
+     "from": "1945-04-09",
+     "to": "1945-06-02",
+     "place": "Ningxiang to Yiyang, Hunan (West Hunan battle)",
+     "ll": [
+      112.35,
+      28.37
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "In the West Hunan battle of 9 April to 2 June 1945 Wang Jingjiu's army group held the line at Ningxiang and Yiyang, while Wang Yaowu's 4th Front Army held the west and Tang Enbo's 3rd Front Army struck the Japanese flank [[bk:he-8years:p0204]].",
+     "src": [
+      "bk:he-8years:p0204"
      ]
     }
    ],
@@ -898,7 +1061,9 @@
    "src": [
     "bk:hsu-chang:392",
     "bk:hsu-chang:443",
-    "bk:he-8years:p0178"
+    "bk:he-8years:p0178",
+    "bk:he-8years:p0179",
+    "bk:he-8years:p0204"
    ]
   },
   {
@@ -907,7 +1072,7 @@
    "zh": "第七十五軍",
    "side": "nra",
    "level": "army",
-   "parent": "c-wa6",
+   "parent": "c-ag26",
    "rows": [
     {
      "from": "1943-04-25",
@@ -919,15 +1084,17 @@
      ],
      "q": "approx",
      "r": 40,
-     "note": "Assigned the defence of prepared positions from Sanyoudong to Chuantouwan (with the 75th, 77th and 59th Corps) before the May 1943 offensive.",
+     "note": "Assigned the defence of prepared positions from Sanyoudong to Chuantouwan (with the 77th and 59th Corps) before the May 1943 offensive [[bk:hsu-chang:392]]. The chart of the Chinese chain of command puts it in Zhou Ai's 26th Army Group, with the 6th and 16th Divisions and the 4th Reserve Division [[bk:hsu-chang:391]].",
      "src": [
+      "bk:hsu-chang:391",
       "bk:hsu-chang:392"
      ]
     }
    ],
    "note": "Central-army corps (6th, 16th Divisions and a reserve division) in the Sixth War Area.",
    "src": [
-    "bk:hsu-chang:392"
+    "bk:hsu-chang:392",
+    "bk:hsu-chang:391"
    ]
   },
   {
@@ -936,7 +1103,7 @@
    "zh": "第七十七軍",
    "side": "nra",
    "level": "army",
-   "parent": "c-wa6",
+   "parent": "c-ag33",
    "rows": [
     {
      "from": "1943-04-25",
@@ -963,16 +1130,19 @@
      ],
      "q": "approx",
      "r": 80,
-     "note": "Listed with the 33rd Army Group in the winter 1944 order of battle; the sector is not named.",
+     "note": "Listed with the 33rd Army Group in the winter 1944 order of battle as the 77th Army under He Jifeng, with the 37th, 132nd and 179th Divisions; the sector is not named [[bk:hsu-chang:443]] [[bk:he-8years:p0180]].",
      "src": [
       "bk:hsu-chang:443",
-      "bk:he-8years:p0178"
+      "bk:he-8years:p0180"
      ]
     }
    ],
    "note": "Northwest-army corps (37th, 132nd, 179th Divisions) in the Sixth War Area.",
    "src": [
-    "bk:hsu-chang:392"
+    "bk:hsu-chang:392",
+    "bk:he-8years:p0180",
+    "bk:hsu-chang:391",
+    "bk:hsu-chang:443"
    ]
   },
   {
@@ -981,7 +1151,7 @@
    "zh": "第五十九軍",
    "side": "nra",
    "level": "army",
-   "parent": "c-wa6",
+   "parent": "c-ag33",
    "rows": [
     {
      "from": "1943-04-25",
@@ -1008,16 +1178,19 @@
      ],
      "q": "approx",
      "r": 80,
-     "note": "Listed with the 33rd Army Group in the winter 1944 order of battle; the sector is not named.",
+     "note": "Listed with the 33rd Army Group in the winter 1944 order of battle as the 59th Army under Liu Zhensan, with the 38th, 180th and Provisional 53rd Divisions; the sector is not named [[bk:hsu-chang:443]] [[bk:he-8years:p0180]].",
      "src": [
       "bk:hsu-chang:443",
-      "bk:he-8years:p0178"
+      "bk:he-8years:p0180"
      ]
     }
    ],
    "note": "Northwest-army corps (38th and 180th Divisions) in the Sixth War Area.",
    "src": [
-    "bk:hsu-chang:392"
+    "bk:hsu-chang:392",
+    "bk:he-8years:p0180",
+    "bk:hsu-chang:391",
+    "bk:hsu-chang:443"
    ]
   },
   {
@@ -1026,7 +1199,7 @@
    "zh": "第十八軍",
    "side": "nra",
    "level": "army",
-   "parent": "c-wa6",
+   "parent": "c-rdfuy",
    "rows": [
     {
      "from": "1943-04-25",
@@ -1038,7 +1211,7 @@
      ],
      "q": "approx",
      "r": 60,
-     "note": "The 1943 chain of command places the 18th Corps with the Pa-Yi (Badong-Yichang) fortress under the Sixth War Area.",
+     "note": "The 1943 chain of command places the 18th Corps (Fang Tian) with the Pa-Yi (Badong-Yichang) fortress inside Wu Qiwei's River Defense Force, under the Sixth War Area [[bk:hsu-chang:391]].",
      "src": [
       "bk:hsu-chang:391"
      ]
@@ -1070,14 +1243,33 @@
      "note": "Winter 1944 order of battle lists its 32nd Corps (139th and 141st Divisions) here; the sector is not named.",
      "src": [
       "bk:hsu-chang:443",
-      "bk:he-8years:p0178"
+      "bk:he-8years:p0179"
+     ]
+    },
+    {
+     "from": "1943-04-25",
+     "to": "1943-05-04",
+     "place": "Sanyoudong to Chuantouwan line, west and south-west of Yichang",
+     "ll": [
+      111.3,
+      30.6
+     ],
+     "q": "approx",
+     "r": 40,
+     "note": "Zhou Ai's army group (75th and 66th Corps) is shown in the Sixth War Area; its 75th Corps was to defend prepared positions from Sanyoudong to Chuantouwan before the May 1943 offensive [[bk:hsu-chang:391]] [[bk:hsu-chang:392]].",
+     "src": [
+      "bk:hsu-chang:391",
+      "bk:hsu-chang:392"
      ]
     }
    ],
    "note": "Song Kentang's army group (32nd Corps) in western Hubei.",
    "src": [
     "bk:hsu-chang:443",
-    "bk:he-8years:p0178"
+    "bk:he-8years:p0178",
+    "bk:he-8years:p0179",
+    "bk:hsu-chang:391",
+    "bk:hsu-chang:392"
    ]
   },
   {
@@ -1101,13 +1293,14 @@
      "note": "Listed under the 26th Army Group in the winter 1944 order of battle.",
      "src": [
       "bk:hsu-chang:443",
-      "bk:he-8years:p0178"
+      "bk:he-8years:p0179"
      ]
     }
    ],
    "note": "Corps (139th and 141st Divisions) of the 26th Army Group.",
    "src": [
-    "bk:hsu-chang:443"
+    "bk:hsu-chang:443",
+    "bk:he-8years:p0179"
    ]
   },
   {
@@ -1128,16 +1321,17 @@
      ],
      "q": "approx",
      "r": 50,
-     "note": "Listed under the River Defense Force in the winter 1944 order of battle.",
+     "note": "Listed under the River Defense Force in the winter 1944 order of battle: the 30th Army under Lu Chongyi, with the 27th, 30th and 31st Divisions [[bk:hsu-chang:443]] [[bk:he-8years:p0178]].",
      "src": [
       "bk:hsu-chang:443",
-      "bk:he-8years:p0176"
+      "bk:he-8years:p0178"
      ]
     }
    ],
    "note": "Corps (27th, 30th, 31st Divisions) of the Upper Yangtze River Defense Force.",
    "src": [
-    "bk:hsu-chang:443"
+    "bk:hsu-chang:443",
+    "bk:he-8years:p0178"
    ]
   },
   {
@@ -1158,25 +1352,28 @@
      ],
      "q": "approx",
      "r": 50,
-     "note": "Listed under the River Defense Force in the winter 1944 order of battle.",
+     "note": "Listed under the River Defense Force in the winter 1944 order of battle: the 39th Army under Liu Shangzhi, with the 56th Division and the Provisional 51st Division [[bk:hsu-chang:443]] [[bk:he-8years:p0178]].",
      "src": [
       "bk:hsu-chang:443",
-      "bk:he-8years:p0176"
+      "bk:he-8years:p0178"
      ]
     }
    ],
    "note": "Corps (56th Division, 51st Provisional Division) of the Upper Yangtze River Defense Force.",
    "src": [
-    "bk:hsu-chang:443"
+    "bk:hsu-chang:443",
+    "bk:he-8years:p0178"
    ]
   }
  ],
  "open": [
   "The 1943 Sixth War Area chart names the 26th and 29th Army Group sectors but lists some corps (75th, 66th) under confusing headings; only the Yichang-to-Shipai line for the 75th, 77th and 59th Corps is used.",
   "Hsu and Chang call the force on the Han in 1939 the 'Right Army Group' and 'Left Army Group'; we identify these with the 33rd/29th and 11th/22nd Army Groups from the order of battle, but the text never names them.",
-  "The 'winter 1944' order of battle (Hsu and Chang 438-443, He Yingqin) gives each war area's formations but no sectors, so the 1944-45 rows are broad. The Fifth War Area list there (2nd and 22nd Army Groups) omits the 21st Army Group and the 31st Army Group, which Chinese Wikipedia keeps under the 21st in 1944.",
+  "The 'winter 1944' order of battle (Hsu and Chang 438-447, He Yingqin) gives each war area's formations but no sectors, so the 1944-45 rows are broad. The Fifth War Area list there (2nd and 22nd Army Groups) omits the 21st Army Group, which both books place in the Tenth War Area, and the 31st Army Group, which Chinese Wikipedia keeps under the 21st in 1944.",
   "Japanese history puts Liu Ruming's three divisions at a place the text renders as Mi-yuan north; we read it as Biyang. Not confirmed.",
   "No source read gives the Han River line sectors of the 22nd and 33rd Army Groups for 1941-43; those bridging rows are inferred from the battles on either side.",
-  "Hsu and Chang's order of battle for January 1939 (p.291) lists no Sixth War Area; Chinese Wikipedia has it re-formed in October 1939 and again on 1 July 1940."
+  "Hsu and Chang's order of battle for January 1939 (p.291) lists no Sixth War Area; Chinese Wikipedia has it re-formed in October 1939 and again on 1 July 1940.",
+  "The 41st Army: Hsu and Chang (p.442) and He Yingqin (pp.177-178) list it directly under the Fifth War Area in winter 1944, but Hsu p.455 has the 22nd Army Group directing the 124th Division at Zihe-shi in April 1945, and the 1939 chart (Hsu p.301) has the 41st Corps in the 22nd Army Group with the 124th Division. The site keeps the 22nd Army Group as its parent.",
+  "The 10th Army Group also served in the Third War Area before 1943: He Yingqin (p.53) gives Liu Jianxu as its commander in 1938, and Hsu and Chang (p.380) show Wang Jingjiu commanding it there in April 1942. The site's 10th Army Group rows start only with its 1943 move to the Sixth War Area, so the Third War Area years are not shown."
  ]
 }

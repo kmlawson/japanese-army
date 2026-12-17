@@ -9,7 +9,7 @@
  "periods": [
   {
    "from": "1937-10-20",
-   "to": "1938-02-14"
+   "to": "1938-02-18"
   }
  ],
  "parents": [
@@ -35,17 +35,22 @@
   {
    "date": "1937-10-20",
    "title": "Formed",
-   "text": "The army was built from the 6th Division in north China, the 18th and 114th from Japan, and the Kunisaki Detachment from the 5th Division."
+   "text": "The army was built from the 6th Division in north China, the 18th and 114th from Japan, and the Kunisaki Detachment from the 5th Division. The orders of 20 October set up the army headquarters with those three divisions and two reserve infantry brigades, and Yanagawa's chief of staff was Tanabe Moritake [[bk:senshi-086:390; bk:senshi-086:391; bk:hata-jiten:335]]."
   },
   {
    "date": "1937-11-05",
    "title": "Jinshanwei landing",
-   "text": "It came ashore against light resistance south of Shanghai. Chinese forces began a general retreat to avoid being cut off."
+   "text": "It came ashore against light resistance south of Shanghai. The 6th Division, with the Kunisaki Detachment, landed west of Jinshanwei and the 18th Division main body east of it, while a left detachment under 手塚省三 landed on the 6th Division's left. Chinese forces began a general retreat to avoid being cut off. The 114th Division, the second echelon, began landing about 10 November [[bk:senshi-086:400; bk:senshi-086:401; bk:senshi-086:402]]."
   },
   {
    "date": "1937-11-07",
    "title": "Under the area army",
    "text": "The Central China Area Army was formed to direct this army together with the Shanghai Expeditionary Army."
+  },
+  {
+   "date": "1937-11-15",
+   "title": "Decision to pursue",
+   "text": "On the night of 15 November the army staff conference, with Yanagawa present, decided to pursue to Nanjing on the army's own initiative, judging that the city could be taken in about 20 days [[bk:senshi-086:418; bk:senshi-086:419]]."
   },
   {
    "date": "1937-11-19",
@@ -63,9 +68,14 @@
    "text": "The 6th and 114th Divisions stormed Yuhuatai and reached the Zhonghua Gate. The city fell the next day and the army's troops joined in the massacre."
   },
   {
-   "date": "1938-02-14",
+   "date": "1937-12-24",
+   "title": "Hangzhou taken",
+   "text": "Under an Imperial order of 7 December the area army put the 101st Division under the 10th Army, and the 18th and 101st Divisions went against Hangzhou, which was occupied on the morning of 24 December. The army then made Hangzhou its headquarters, with the 18th Division around the city, the 114th at Huzhou and the 6th along the road from Taiping to Wuhu and Ningguo [[bk:senshi-086:431; bk:senshi-086:432]]."
+  },
+  {
+   "date": "1938-02-18",
    "title": "Abolished",
-   "text": "The 114th Division went to north China on 10 February and the army was closed four days later."
+   "text": "The 114th Division went to north China on 10 February. An Imperial order of 14 February dissolved the army, and at noon on 18 February its order of battle gave way to that of the Central China Expeditionary Army [[bk:senshi-086:488]]."
   }
  ],
  "orbat": [
@@ -77,7 +87,20 @@
     "18th Division",
     "114th Division",
     "Kunisaki Detachment (41st Regiment, 5th Division)",
-    "6th Heavy Field Artillery Brigade"
+    "6th Heavy Field Artillery Brigade",
+    "1st and 2nd Reserve Infantry Brigades",
+    "2nd Independent Mountain Artillery Regiment"
+   ]
+  },
+  {
+   "date": "1937-12",
+   "title": "Hangzhou garrison",
+   "items": [
+    "18th Division (Hangzhou)",
+    "114th Division (Huzhou)",
+    "6th Division (Taiping-Wuhu-Ningguo road)",
+    "1st Reserve Infantry Brigade (Shanghai-Songjiang-Jiaxing road)",
+    "2nd Reserve Infantry Brigade (Nanxun-Pingwang-Jiaxing-Changan-Linping road)"
    ]
   },
   {
@@ -99,13 +122,47 @@
   "en:Battle of Shanghai",
   "bk:hayashi-kogun:10",
   "bk:senshi-086:388",
-  "bk:senshi-086:389"
+  "bk:senshi-086:389",
+  "bk:hata-jiten:335",
+  "bk:hata-jiten:502",
+  "bk:senshi-086:390",
+  "bk:senshi-086:391",
+  "bk:senshi-086:400",
+  "bk:senshi-086:401",
+  "bk:senshi-086:402",
+  "bk:senshi-086:418",
+  "bk:senshi-086:419",
+  "bk:senshi-086:431",
+  "bk:senshi-086:432",
+  "bk:senshi-086:488",
+  "bk:peattie-battle:175",
+  "bk:peattie-battle:176",
+  "bk:senshi-089:17"
  ],
  "uncertain": [
-  "The English page dates Yanagawa's appointment 20 October 1937; the Japanese list gives the 14th.",
+  "The English page dates Yanagawa's appointment 20 October 1937; Hata's commander table gives 14 October [[bk:hata-jiten:335]]. The army itself was set up by the orders of 20 October [[bk:senshi-086:390]], so the two dates are an appointment and a formation, not a conflict.",
   "The date of the Huzhou and Guangde entry is approximate.",
-  "The final headquarters at Hangzhou is from general knowledge.",
   "Hayashi says IGHQ was established on 17 November 1937, with Nanjing as the final objective, and that Nanjing was captured on 13 December 1937 [[bk:hayashi-kogun:10]], matching the fall date used here.",
-  "The 10th Army's headquarters (the 'No. 7 army headquarters') was mobilised by the order of 12 October 1937 along with the 114th Division, and the 6th and 18th Divisions were chosen on 9 October to land with part of the 5th Division as its guide force [[bk:senshi-086:388; bk:senshi-086:389]]."
+  "The 10th Army's headquarters (the 'No. 7 army headquarters') was mobilised by the order of 12 October 1937 along with the 114th Division, and the 6th and 18th Divisions were chosen on 9 October to land with part of the 5th Division as its guide force [[bk:senshi-086:388; bk:senshi-086:389]].",
+  "Peattie, following Hattori, puts the 16th Division in the 10th Army from its activation [[bk:peattie-battle:176]] and in one passage dates the landing at Hangzhou Bay 9 November [[bk:peattie-battle:175]], though a later passage has the landing early on 5 November [[bk:peattie-battle:176]]; the official history has the 10th Army ashore on 5 November and the 16th Division as a separate landing at Baimaokou under the Shanghai Expeditionary Army [[bk:senshi-086:390; bk:senshi-086:400; bk:senshi-086:402]]. The site follows the official history.",
+  "Hata's commander table closes Yanagawa's command on 15 February 1938 and his unit table abolishes the army on 18 February [[bk:hata-jiten:335; bk:hata-jiten:502]]; the official history dissolves its order of battle at noon on 18 February under an order of 14 February [[bk:senshi-086:488]]. The period here ends on 18 February."
+ ],
+ "hqs": [
+  {
+   "from": "1937-10-20",
+   "place": null,
+   "note": "The sources used here do not place the army headquarters between its formation under the orders of 20 October 1937 [[bk:senshi-086:390]] and the fall of Hangzhou in December."
+  },
+  {
+   "from": "1937-12",
+   "place": "Hangzhou",
+   "approx": true,
+   "note": "The area army's order of 15 December told the 10th Army to place its headquarters near Hangzhou once it took the city. After the city fell on 24 December the army put its headquarters there and gave its garrison order of 26 December [[bk:senshi-086:431]]. The end-of-December disposition still shows it at Hangzhou [[bk:senshi-089:17]]."
+  },
+  {
+   "from": "1938-01",
+   "place": null,
+   "note": "The sources used here do not place the army headquarters after the end-of-December 1937 position and before the army was abolished in February 1938."
+  }
  ]
 }

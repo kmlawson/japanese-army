@@ -25,7 +25,7 @@
    "from": "1944-08-25"
   },
   {
-   "name": "Okabe Naozaburo",
+   "name": "Okabe Naosaburo",
    "ja": "岡部直三郎",
    "from": "1944-11-22"
   }
@@ -37,6 +37,11 @@
    "date": "1944-08-25",
    "title": "Formed at Hankou",
    "text": "Okamura was moved from north China to command it, with the 11th and 34th Armies. The 20th Army headquarters joined in October. Kogun dates the creation to 23 August and says the first order of battle held the 11th Army (3rd, 13th, 34th, 40th, 58th and 116th Divisions), the 23rd Army (22nd and 104th), the 34th Army (39th Division) and the 27th, 64th and 68th Divisions directly, with the 20th Army joining on 27 September [[bk:hayashi-kogun:89-90; bk:hayashi-kogun:189]]."
+  },
+  {
+   "date": "1944-08-25",
+   "title": "Chiefs of staff",
+   "text": "Miyazaki Shuichi was chief of staff from the start to 14 December 1944. Karakawa Yasuo held the post until 23 April 1945, and 中山貞武 served from then [[bk:hata-jiten:327]]. Kogun also names Miyazaki as chief of staff in August 1944 [[bk:hayashi-kogun:230]]."
   },
   {
    "date": "1944-09",
@@ -76,7 +81,7 @@
   {
    "date": "1945-08",
    "title": "Surrender",
-   "text": "Okabe surrendered at Hankou. He was held for trial as a war criminal and died in custody in 1946."
+   "text": "Okabe surrendered at Hankou. He was held for trial as a war criminal and died of illness in a Shanghai prison on 23 November 1946 [[bk:hata-jiten:37]]."
   }
  ],
  "orbat": [
@@ -111,7 +116,7 @@
    ]
   }
  ],
- "strengthNote": null,
+ "strengthNote": "About 290,000 men surrendered in the area army's zone, out of about 1.28 million in the China Theater [[bk:he-8years:199-200]].",
  "sources": [
   "ja:第6方面軍 (日本軍)",
   "ja:第11軍 (日本軍)",
@@ -125,15 +130,31 @@
   "bk:hayashi-kogun:89-90",
   "bk:hayashi-kogun:90",
   "bk:hayashi-kogun:189",
-  "bk:hayashi-kogun:233"
+  "bk:hayashi-kogun:233",
+  "bk:hata-jiten:327",
+  "bk:hata-jiten:37",
+  "bk:hayashi-kogun:230",
+  "bk:he-8years:199-200",
+  "bk:hata-jiten:501",
+  "bk:ness-1:53",
+  "bk:guo-zhengmian:1279"
  ],
  "uncertain": [
   "The English page says the area army saw no significant combat; the Japanese page and the campaign pages contradict this.",
   "The numbering of the direct infantry brigades differs between the Japanese lists.",
-  "Okabe's death in custody in 1946 is from general knowledge.",
-  "Commander at formation: Kogun's text names Okabe Naosaburo as commander of the new area army [[bk:hayashi-kogun:89]], while its biographical digest says Okamura commanded the Sixth Area Army from August 1944 [[bk:hayashi-kogun:233]] and Kogun puts Okamura at the head of the China Expeditionary Army from November 1944. The story follows the Japanese page: Okamura first, Okabe from 22 November. Contradictory evidence inside one book.",
+  "Commander at formation: Kogun's text names Okabe Naosaburo as commander of the new area army [[bk:hayashi-kogun:89]], while its biographical digest says Okamura commanded the Sixth Area Army from August 1944 [[bk:hayashi-kogun:233]] and Kogun puts Okamura at the head of the China Expeditionary Army from November 1944. The story follows the Japanese page: Okamura first, Okabe from 22 November. Contradictory evidence inside one book. Hata's table of commanders prints Okamura from 25 August to 22 November 1944 and Okabe from 22 November [[bk:hata-jiten:327]].",
   "Creation date: 23 August 1944 in Kogun's text and war diary [[bk:hayashi-kogun:89; bk:hayashi-kogun:189]], 25 August on the Japanese page (used).",
   "The 20th Army: Kogun dates its joining to 27 September 1944, with its move from Manchuria to the Hengyang area on the same day [[bk:hayashi-kogun:90; bk:hayashi-kogun:189]], where the story says October. The 23rd and 34th Armies were in the first order of battle in Kogun, but the September snapshot calls the 23rd Army only cooperating and shows the 34th without divisions; contradictory evidence.",
-  "Kogun's dates for the 11th Army: it moved on 27 May, took Changsha on 18 June and Hengyang on 8 August, and went on again about 28 August; Lingling airfield fell on 6 September and Guilin and Liuzhou on 10 November [[bk:hayashi-kogun:88-89]]. Kogun does not say that the area army halted the advance for supplies."
+  "Kogun's dates for the 11th Army: it moved on 27 May, took Changsha on 18 June and Hengyang on 8 August, and went on again about 28 August; Lingling airfield fell on 6 September and Guilin and Liuzhou on 10 November [[bk:hayashi-kogun:88-89]]. Kogun does not say that the area army halted the advance for supplies.",
+  "Creation date: Hata's unit table has the area army raised on 22 August 1944 [[bk:hata-jiten:501]], and Ness has it organised on 23 August [[bk:ness-1:53]], as Kogun's order does [[bk:hayashi-kogun:189]]; the 25 August used here is the day Okamura took command in Hata's staff table [[bk:hata-jiten:327]].",
+  "Guo says the 6th Area Army headquarters was set at Hengyang, and that the army began to exercise command on 10 September 1944 [[bk:guo-zhengmian:1279]]. Kogun's chronology gives Hankow for the order of 23 August [[bk:hayashi-kogun:189]], and Hata gives Hankou as the final station [[bk:hata-jiten:501]]. The list follows Kogun and Hata."
+ ],
+ "hqs": [
+  {
+   "from": "~1944-08-23",
+   "place": "Hankou",
+   "approx": true,
+   "note": "Imperial Headquarters ordered the area army headquarters formed on 23 August 1944, with the station given as Hankow [[bk:hayashi-kogun:189]]. Hata gives Hankou as its final station [[bk:hata-jiten:501]]. The date is that of the order, not of the day the headquarters opened."
+  }
  ]
 }

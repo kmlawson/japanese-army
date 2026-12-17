@@ -4,6 +4,7 @@
  "level":"general" (China Exp. Army, Southern Exp. Army Group, Kwantung Army) | "area" | "army" | "district",
  "theatre":"BUR",                       // main theatre code
  "hq":"Bangkok → Rangoon → Maymyo",
+ "hqs":[{"from":"1941-11","place":"Bangkok","approx":true,"note":"… [[bk:…]]"},{"from":"1942-06","place":null,"note":"No source used places it."}],  // headquarters stations for the map; place is one gazetteer name; null = period no source places (draws nothing); approx when the date comes only from a snapshot map or table; see research/survey/HQ.md
  "periods":[{"from":"1941-11-06","to":"1945-08"}],   // activation(s) within 1937-45; more than one if re-raised
  "parents":[{"from":"1941-11-06","army":"southern"}, …],   // superior HQ over time, ids as in SCHEMA.md
  "commanders":[{"name":"Iida Shojiro","ja":"飯田祥二郎","from":"1941-11-05"}],   // surname first; include chiefs of staff only in prose if notable

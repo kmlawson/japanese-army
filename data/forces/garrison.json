@@ -27,13 +27,15 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Oldest garrison command, successor of the South Manchurian Railway guard.",
+   "note": "Oldest garrison command, successor of the South Manchurian Railway guard. A Kwantung Army draft plan of 31 July 1939 assigned its 6th Battalion at Mukden to the 23rd Division for the Nomonhan front [[bk:coox-nomonhan:564]].",
    "src": [
     "bk:ness-1:241",
     "bk:ness-1:244",
     "ja:第44軍 (日本軍)",
     "ja:第3方面軍 (日本軍)",
-    "bk:hayashi-kogun:4"
+    "bk:hayashi-kogun:4",
+    "bk:coox-nomonhan:564",
+    "bk:ness-1:245"
    ],
    "uncertain": [
     "Ness says the 1st IGU was eventually redesignated the 101st; the 101st Garrison Unit of Aug 1944 is listed separately as a new formation. [[bk:ness-1:244]] [[bk:ness-1:245]]",
@@ -72,7 +74,8 @@
    "src": [
     "bk:ness-1:241",
     "bk:ness-1:244",
-    "ja:第44軍 (日本軍)"
+    "ja:第44軍 (日本軍)",
+    "ja:第3方面軍 (日本軍)"
    ],
    "uncertain": [
     "Exact 1944 date not given; the 8th Expeditionary Unit is built by another builder. [[bk:ness-1:244]]",
@@ -182,11 +185,14 @@
    "end": "1944-04-04",
    "fate": "converted",
    "into": "f-eu11",
-   "note": "Railway guard command; converted into the 11th Expeditionary Unit in 1944.",
+   "note": "Railway guard command; converted into the 11th Expeditionary Unit in 1944. Commanders: Ando Rikichi from April 1936 and Osako Michisada from August 1939 [[bk:hata-jiten:4]] [[bk:hata-jiten:32]].",
    "src": [
     "bk:ness-1:241",
     "bk:ness-1:244",
-    "ja:第44軍 (日本軍)"
+    "ja:第44軍 (日本軍)",
+    "bk:hata-jiten:4",
+    "bk:hata-jiten:32",
+    "bk:ness-1:237"
    ],
    "uncertain": [
     "The conversion date is taken from the 11th Expeditionary Unit's formation date in the lists page. [[bk:ness-1:237]]",
@@ -365,7 +371,9 @@
     "bk:ness-1:242",
     "bk:ness-1:57",
     "ja:第14方面軍 (日本軍)",
-    "en:Fourteenth Area Army"
+    "en:Fourteenth Area Army",
+    "bk:ness-1:128",
+    "bk:ness-1:200"
    ],
    "uncertain": [
     "The Mindanao row is inferred: the 30th IMB became the 100th Division at Davao, but no source gives the IGU's own station. [[bk:ness-1:128]]",
@@ -404,7 +412,9 @@
    "src": [
     "bk:ness-1:242",
     "bk:ness-1:57",
-    "ja:第14方面軍 (日本軍)"
+    "ja:第14方面軍 (日本軍)",
+    "bk:ness-1:159",
+    "bk:ness-1:200"
    ],
    "uncertain": [
     "Only 'Philippines' is given for the raising; Luzon is a placeholder. [[bk:ness-1:242]]",
@@ -442,7 +452,8 @@
    "src": [
     "bk:ness-1:242",
     "bk:ness-1:114",
-    "ja:第94師団 (日本軍)"
+    "ja:第94師団 (日本軍)",
+    "bk:ness-1:130"
    ],
    "uncertain": [
     "Ness's table dates the 94th Division Oct 1943; this page and the Japanese page say Oct 1944. [[bk:ness-1:130]] [[ja:第94師団 (日本軍)]]",
@@ -593,7 +604,9 @@
    "src": [
     "bk:ness-1:242",
     "bk:ness-1:243",
-    "bk:ness-1:57"
+    "bk:ness-1:57",
+    "bk:ness-1:200",
+    "ja:第14方面軍 (日本軍)"
    ],
    "uncertain": [
     "Ness and the JA 14th Area Army page date the conversion only to November 1943; 16 November is the date of the central Pacific order, not shown for the Philippine units. [[bk:ness-1:200]][[ja:第14方面軍 (日本軍)]]"
@@ -629,7 +642,8 @@
    "src": [
     "bk:ness-1:243",
     "bk:ness-1:114",
-    "ja:第94師団 (日本軍)"
+    "ja:第94師団 (日本軍)",
+    "bk:ness-1:130"
    ],
    "uncertain": [
     "Strength not given. When and whether it moved from Singapore to Kuala Lumpur is not stated; the Japanese page only says both units were at Kuala Lumpur. [[ja:第94師団 (日本軍)]]",
@@ -936,7 +950,8 @@
     "bk:ness-1:244",
     "bk:ness-1:242",
     "bk:hayashi-kogun:163",
-    "bk:dunnigan-encyc"
+    "bk:dunnigan-encyc",
+    "bk:ness-1:237"
    ],
    "uncertain": [
     "Ness says only 'northern Kuril Islands'; Shumshu is taken from the 91st Division's station. [[bk:ness-1:244]]",
@@ -968,7 +983,8 @@
    "src": [
     "bk:ness-1:243",
     "bk:ness-1:244",
-    "bk:ness-1:242"
+    "bk:ness-1:242",
+    "bk:ness-1:229"
    ],
    "uncertain": [
     "Matsuwa is not in the gazetteer; coordinates are approximate.",
@@ -999,7 +1015,8 @@
    "src": [
     "bk:ness-1:243",
     "bk:ness-1:244",
-    "bk:ness-1:242"
+    "bk:ness-1:242",
+    "bk:ness-1:229"
    ],
    "uncertain": [
     "Spread over two islands; the row is at Etorofu (point not in the gazetteer, approximate).",
@@ -1025,7 +1042,7 @@
    "end": "1944-05-16",
    "fate": "converted",
    "into": "d107",
-   "note": "Named garrison unit on the Mongolian border; it was the nucleus of the 107th Division.",
+   "note": "Named garrison unit on the Mongolian border; it was the nucleus of the 107th Division. Its artillery unit had two battalions with five batteries [[bk:ness-1:243]].",
    "src": [
     "bk:ness-1:243",
     "bk:ness-1:154",
@@ -1833,7 +1850,9 @@
    "src": [
     "ja:麗水臨時要塞",
     "ja:第17方面軍 (日本軍)",
-    "bk:ness-1:340-341"
+    "bk:ness-1:340-341",
+    "bk:macarthur-2b:462-463",
+    "bk:hayashi-kogun:172"
    ],
    "uncertain": [
     "The MacArthur reports' surrender map marks the 320th Division at the Yeosu fortress; Hayashi puts the 320th near Jeonju [[bk:macarthur-2b:462-463]]; [[bk:hayashi-kogun:172]]."

@@ -8,19 +8,19 @@
  "hq": "Qiqihar → Mukden",
  "periods": [
   {
-   "from": "1943-10-29",
+   "from": "1943-10-30",
    "to": "1945-08"
   }
  ],
  "parents": [
   {
-   "from": "1943-10-29",
+   "from": "1943-10-30",
    "army": "kwantung"
   }
  ],
  "commanders": [
   {
-   "name": "Okabe Naozaburo",
+   "name": "Okabe Naosaburo",
    "ja": "岡部直三郎",
    "from": "1943-10-29"
   },
@@ -34,24 +34,39 @@
  "summary": "The 3rd Area Army was formed in October 1943, taking the place of the 2nd Area Army, which had been sent to New Guinea. It held the north and west of Manchuria with the 4th and 6th Armies and the Kwantung Defence Army. In 1945 it was given the south and west, with two newly organised armies in front of Mukden and Xinjing. When the Soviet attack came, Ushiroku did not follow the Kwantung Army's plan for a withdrawal to the mountains. He wanted a battle along the railway from Mukden, and the orders and counter-orders added to the confusion.",
  "story": [
   {
-   "date": "1943-10-29",
+   "date": "1943-10-30",
    "title": "Formed",
-   "text": "The headquarters took over the north and west when the 2nd Area Army left for the south."
+   "text": "The headquarters took over the north and west when the 2nd Area Army left for the south. IGHQ ordered the 2nd Area Army and 2nd Army moved on 22 October and decreed the new headquarters at Qiqihar (Tsitsihar) on 26 October [[bk:hayashi-kogun:187]]. The official history of the Kwantung Army dates the new headquarters to 30 October [[bk:senshi-073:248]]. Okabe's appointment is dated 29 October [[bk:hata-jiten:327]]."
   },
   {
    "date": "1944-02",
    "title": "Divisions leave",
-   "text": "During 1944 the 14th Division went to Palau and the 28th to the Miyako islands. The 1st followed to the Philippines in the autumn, arriving in November [[bk:ness-1:58]]. The 6th Army headquarters left for China in January 1945."
+   "text": "During 1944 the 14th Division went to Palau [[bk:hayashi-kogun:106]] and the 28th to the Miyako islands [[bk:hata-jiten:504]]. The 1st followed to the Philippines in the autumn, arriving in November [[bk:ness-1:58]]. The 6th Army headquarters was ordered from Manchuria to the Shanghai area on 26 January 1945 [[bk:hayashi-kogun:190]]."
+  },
+  {
+   "date": "1944-03",
+   "title": "Okabe's defensive plan",
+   "text": "In spring 1944 Okabe urged, through his operations chief Lt Col Suehiro Isamu, that the offensive plan be dropped and that, in a defensive war, North Manchuria be given up and the fight taken inside Manchuria [[bk:senshi-073:258]]."
+  },
+  {
+   "date": "1944-10-11",
+   "title": "Remnants reformed",
+   "text": "The 119th Division was formed from the 8th Border Garrison Unit at Hailar and the remnant of the 23rd Division, the 73rd Independent Mixed Brigade from the remnant of the 1st Division, and the 1st Independent Tank Brigade from remnants of the 2nd Tank Division. In spring 1945 the 119th stood in this area army with the 4th Army in the north and west [[bk:senshi-073:272]]."
   },
   {
    "date": "1945-05-30",
    "title": "Headquarters pulled back",
-   "text": "After IGHQ's order of battle of 30 May, Yamada drew the 3rd Area Army headquarters back from Qiqihar to the Mukden area and gave the northern and western fronts to the 4th Army. The 30th Army headquarters was set up to build positions in southern Manchuria, and on 5 June the Kwantung Defence Army was renamed the 44th Army and given western Manchuria [[bk:hayashi-kogun:172]]."
+   "text": "After IGHQ's order of battle of 30 May, Yamada drew the 3rd Area Army headquarters back from Qiqihar to the Mukden area and gave the northern and western fronts to the 4th Army. The 4th Army headquarters moved from Sunwu to Qiqihar and came directly under the Kwantung Army [[bk:senshi-073:276; bk:senshi-073:367]]. The 30th Army headquarters was set up to build positions in southern Manchuria, and on 5 June the Kwantung Defence Army was renamed the 44th Army and given western Manchuria [[bk:hayashi-kogun:172]]."
   },
   {
    "date": "1945-08-10",
    "title": "Ushiroku against the plan",
-   "text": "He ordered the 44th Army and other forces to gather along the Mukden railway for a counter-attack. The Kwantung Army objected, and the surrender came before any such battle was fought."
+   "text": "He ordered the 107th and 117th Divisions and the 9th Independent Tank Brigade to Xinjing under the 30th Army, and the 44th Army headquarters and 63rd Division to Mukden. He also put the 136th Division, the 130th Independent Mixed Brigade and the 1st Tank Brigade under the 44th Army, to gather along the Mukden railway for a counter-attack [[bk:glantz-august-storm:172; bk:senshi-073:414]]. The Kwantung Army objected, and the surrender came before any such battle was fought. The 107th Division was cut off and lost about 1,000 men to Soviet tanks on its way back, the only unit of the area army with losses from enemy fire [[bk:senshi-073:417]]."
+  },
+  {
+   "date": "1945-08-20",
+   "title": "Generals taken away",
+   "text": "By 14 August the area army had decided to fall back toward Tonghua, and its rear organs began to move; a telephone report that evening that a ceasefire would begin at 2100 proved false [[bk:senshi-073:469]]. On 17 August the staff asked the Kwantung Army to disarm the hastily called-up local reservists. A Soviet envoy came to Mukden on 19 August, and on the 20th Ushiroku and 16 other generals were called to the airfield and flown to Chita [[bk:senshi-073:469]]."
   }
  ],
  "orbat": [
@@ -71,7 +86,8 @@
    "items": [
     "30th Army: 39th, 125th, 138th, 148th Divisions",
     "44th Army: 63rd, 107th, 117th Divisions",
-    "Direct: 108th, 136th Divisions; 79th, 130th, 134th Independent Mixed Brigades; 1st Independent Tank Brigade"
+    "Direct: 108th, 136th Divisions; 79th, 130th, 134th Independent Mixed Brigades; 1st Independent Tank Brigade",
+    "34th Army (Hamhung): 59th, 137th Divisions; from 10 August under the 17th Area Army"
    ]
   }
  ],
@@ -86,13 +102,45 @@
   "bk:hayashi-kogun:172",
   "bk:hayashi-kogun:174",
   "bk:hayashi-kogun:187",
-  "bk:hayashi-kogun:239"
+  "bk:hayashi-kogun:239",
+  "bk:senshi-073:248",
+  "bk:hata-jiten:327",
+  "bk:senshi-073:276",
+  "bk:senshi-073:367",
+  "bk:glantz-august-storm:172",
+  "bk:senshi-073:414",
+  "bk:senshi-073:417",
+  "bk:senshi-073:469",
+  "bk:senshi-073:258",
+  "bk:senshi-073:272",
+  "bk:senshi-073:389",
+  "bk:hata-jiten:501",
+  "bk:hata-jiten:504",
+  "bk:hayashi-kogun:106",
+  "bk:hayashi-kogun:190",
+  "bk:senshi-073:248-249"
  ],
  "uncertain": [
-  "The Qiqihar headquarters is from general knowledge, as are the destinations of some departing divisions.",
+  "The destinations of the 14th, 28th and 1st Divisions and of the 6th Army headquarters are from Hayashi, Hata and Ness [[bk:hayashi-kogun:106; bk:hata-jiten:504; bk:ness-1:58; bk:hayashi-kogun:190]].",
   "The 28th Division appears in the 1943 lists of both the 1st and the 3rd Area Armies.",
   "Kogun confirms the Qiqihar (Tsitsihar) headquarters in the 1943 order [[bk:hayashi-kogun:187]] and its move to Mukden in 1945 [[bk:hayashi-kogun:172]].",
   "Kogun lists Iida Shojiro's 30th Army at Xinjing with the 39th, 125th, 138th and 148th Divisions, Hongo Yoshio's 44th Army at Liaoyuan with the 63rd, 107th and 117th, and the 108th and 136th directly under the area army, as in the August snapshot [[bk:hayashi-kogun:174]]. It also says the 28th Division went from Manchuria to northern Kyushu in July 1944 and was held in IGHQ reserve [[bk:hayashi-kogun:113]]; the story line sends it to the Miyako islands, which may have been a later move.",
-  "Ushiroku's command is dated August 1944 in Kogun's digest [[bk:hayashi-kogun:239]]. Kogun's chronology puts the IGHQ order creating the area army at Qiqihar in the autumn of 1943 [[bk:hayashi-kogun:187]]."
+  "Ushiroku's command is dated August 1944 in Kogun's digest [[bk:hayashi-kogun:239]]. Kogun's chronology puts the IGHQ order creating the area army at Qiqihar in the autumn of 1943 [[bk:hayashi-kogun:187]].",
+  "Formation dates differ by event: IGHQ ordered the 2nd Area Army moved on 22 October 1943 and decreed the Qiqihar headquarters on 26 October [[bk:hayashi-kogun:187]]; Okabe's appointment is dated 29 October [[bk:hata-jiten:327]]; Senshi vol. 73 and Hata's unit table date the formation to 30 October [[bk:senshi-073:248; bk:hata-jiten:501]]. The site uses 30 October for the formation.",
+  "Senshi vol. 73's operations map of the Kwantung Army plan (appendix map 8, part 2) puts the 3rd Area Army at Fengtian (Mukden) with positions at Fushun, Benxi, Andong and Liaoyang, and shows the 108th Division at Chifeng and Chengde with a note that it was placed under the North China Area Army by a large order just before the war; Hayashi's final order of battle and the end-July order in Senshi vol. 73 list the 108th directly under the area army [[bk:hayashi-kogun:174; bk:senshi-073:389]].",
+  "Headquarters: Kogun gives 26 October 1943 for the decree creating the 3rd Area Army headquarters at Tsitsihar [[bk:hayashi-kogun:187]] and Senshi 73 gives 30 October for its setting up [[bk:senshi-073:248-249]]. The day it left Qiqihar for Mukden in May 1945 is not given in either."
+ ],
+ "hqs": [
+  {
+   "from": "1943-10-30",
+   "place": "Qiqihar",
+   "note": "IGHQ decreed the Third Area Army headquarters, stationed at Tsitsihar (Qiqihar), on 26 October 1943 [[bk:hayashi-kogun:187]]. Senshi 73 dates its setting up to 30 October [[bk:senshi-073:248-249]]; this date is the setting up and the 26th is the decree."
+  },
+  {
+   "from": "~1945-05",
+   "place": "Mukden",
+   "note": "Under the plans fixed or ordered by the end of May 1945 the headquarters was moved back from Qiqihar to Mukden [[bk:senshi-073:367]]. Kogun says Yamada pulled it back from Tsitsihar to the vicinity of Mukden [[bk:hayashi-kogun:172]]. It was at Mukden at the end of the war [[bk:hayashi-kogun:174; bk:hata-jiten:501]]. The day of the move is not given.",
+   "approx": true
+  }
  ]
 }

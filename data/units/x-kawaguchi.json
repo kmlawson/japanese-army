@@ -14,51 +14,58 @@
  "stays": [
   {
    "from": "1941-11",
+   "th": "SCH",
+   "army": "southern",
+   "place": "Humen, Guangdong",
+   "note": "Taken from the 18th Division, temporarily detached from 25th Army, to take British Borneo [[bk:macarthur-2a:71]]. It stayed in the Canton area until it left Humen for Cam Ranh Bay on 3 December [[bk:senshi-001:16-17]]."
+  },
+  {
+   "from": "1941-12-03",
    "th": "IDC",
    "army": "southern",
    "place": "Cam Ranh Bay",
-   "note": "Taken from the 18th Division to prepare the Borneo landings."
+   "note": "Left Humen on 3 December [[bk:senshi-001:16-17]] and embarked at Cam Ranh Bay on 13 December for British Borneo [[bk:macarthur-2a:75]]."
   },
   {
    "from": "1941-12-16",
    "th": "MAL",
    "army": "southern",
    "place": "Miri → Kuching, Borneo",
-   "note": "Seized the oilfields and airfields of Sarawak: Miri on 16 December, Kuching on the 25th and Brunei on the 31st, with about three infantry battalions [[bk:hayashi-kogun:38]]; then Ledo in Dutch Borneo."
+   "note": "Seized the oilfields and airfields of Sarawak: Miri on 16 December, Kuching on the 25th and Brunei on the 31st, with about three infantry battalions [[bk:hayashi-kogun:38]]; then Ledo on 27 January, Pontianak on 29 January and Tawau on 2 February [[bk:senshi-001:642-643]]."
   },
   {
    "from": "1942-04-10",
    "th": "PHI",
    "army": "a14",
    "place": "Cebu → Cotabato, Mindanao",
-   "note": "Helped clear the central and southern Philippines."
+   "note": "Helped clear the central and southern Philippines. MacArthur's Reports date the landing on Cebu to 10 April and the island's capture to 19 April, and the landing on Mindanao to 29 April [[bk:macarthur-2a:76-77; bk:macarthur-2a:118]]; they list the detachment among the reinforcements sent to the 14th Army [[bk:macarthur-2a:111]]."
   },
   {
    "from": "1942-06",
    "th": "CPA",
    "army": "a17",
    "place": "Palau",
-   "note": "Held in reserve for the 17th Army's New Guinea plans."
+   "note": "Held in reserve for the 17th Army's New Guinea plans. MacArthur's Reports have the 35th Brigade at Palau in August [[bk:macarthur-2a:148]]."
   },
   {
    "from": "1942-08-31",
    "th": "NGS",
    "army": "a17",
    "place": "Guadalcanal",
-   "note": "Landed by destroyer between 27 August and 4 September, over 6,000 men [[bk:rottman-usmc:280]]; beaten at Edson's Ridge in September; survivors left in February 1943."
+   "note": "Landed by destroyer and barge between 27 August and 4 September [[bk:rottman-usmc:280]], about 5,200 men with the rest of the Ichiki Detachment in MacArthur's count [[bk:macarthur-2a:149]] and over 6,000 in Rottman's; beaten at Edson's Ridge in September; survivors left in February 1943."
   },
   {
    "from": "1943-02",
    "th": "NGS",
    "army": "a17",
    "place": "Bougainville",
-   "note": "Survivors left Guadalcanal and were pulled back north, probably to the Shortland and Buin area, before the unit passed to the 31st Division."
+   "note": "Survivors left Guadalcanal and were pulled back north, probably to the Shortland and Buin area, before the unit passed to the 31st Division. Hayashi says the Guadalcanal evacuation of 1 to 8 February 1943 went by destroyer to Bougainville [[bk:hayashi-kogun:65]]."
   }
  ],
  "regiments": [
   "124th Infantry (Fukuoka)"
  ],
- "regimentNote": null,
+ "regimentNote": "The 124th Infantry's commander from December 1940, Colonel Oka Akinosuke (岡明之助), was killed on Guadalcanal in February 1943 and promoted major general [[bk:hata-jiten:36]].",
  "commanders": [
   {
    "name": "Kawaguchi Kiyotake",
@@ -71,7 +78,7 @@
    "from": "1942-10-23"
   }
  ],
- "strengthNote": "9,208 men served under the detachment on Guadalcanal, counting attached units. By 20 November 1942 there were 4,944, of whom 2,900 were fit. At Edson's Ridge the EN infobox gives 700-800 Japanese dead or missing, while the same article's text says about 830 were lost [[en:Battle of Edson's Ridge]]. Other counts of the Edson's Ridge force: Rottman has over 6,000 men built round the 124th Infantry [[bk:rottman-usmc:280]]; Hayashi has the bulk landed by 4 September, including three battalions of the Aoba Detachment, and about five infantry battalions in the attack of the 13th [[bk:hayashi-kogun:59]]; Dunnigan says only about 1,700 attacked on time because half the assault force lost its way, and that the Japanese lost about half their force against 840 Marines [[bk:dunnigan-encyc]], entry Bloody Ridge, Battle of.",
+ "strengthNote": "9,208 men served under the detachment on Guadalcanal, counting attached units. By 20 November 1942 there were 4,944, of whom 2,900 were fit. At Edson's Ridge the EN infobox gives 700-800 Japanese dead or missing, while the same article's text says about 830 were lost [[en:Battle of Edson's Ridge]]. Other counts of the Edson's Ridge force: Rottman has over 6,000 men built round the 124th Infantry [[bk:rottman-usmc:280]]; Hayashi has the bulk landed by 4 September, including three battalions of the Aoba Detachment, and about five infantry battalions in the attack of the 13th [[bk:hayashi-kogun:59]]; Dunnigan says only about 1,700 attacked on time because half the assault force lost its way, and that the Japanese lost about half their force against 840 Marines [[bk:dunnigan-encyc]], entry Bloody Ridge, Battle of. When it was reinforced in May 1942 for the 17th Army it had 3,913 men in three infantry battalions with their support companies [[bk:ness-1:230]].",
  "summary": "This brigade group never returned to the 18th Division. It took the oilfields of British Borneo and helped finish the Philippines campaign. Its defeat at Edson's Ridge forced Japan to treat Guadalcanal as a major battle, and its regiment was later rebuilt in the 31st Division.",
  "story": [
   {
@@ -102,7 +109,7 @@
   {
    "date": "1942-09-12",
    "title": "Edson's Ridge",
-   "text": "Two nights of attacks on the ridge south of Henderson Field failed. EN gives 700 to 800 Japanese killed or missing in its infobox and about 830 lost in its text [[en:Battle of Edson's Ridge]]. Rottman dates the fighting 12 to 14 September and says the force was destroyed as a fighting force [[bk:rottman-usmc:280]]; Hayashi and Dunnigan name the night of 13 September [[bk:hayashi-kogun:59]]. Dunnigan counts 12 separate attacks that night."
+   "text": "Two nights of attacks on the ridge south of Henderson Field failed. EN gives 700 to 800 Japanese killed or missing in its infobox and about 830 lost in its text [[en:Battle of Edson's Ridge]]. Rottman dates the fighting 12 to 14 September and says the force was destroyed as a fighting force [[bk:rottman-usmc:280]]; Hayashi and Dunnigan name the night of 13 September [[bk:hayashi-kogun:59]]. Dunnigan counts 12 separate attacks that night. MacArthur's Reports date the start of the offensive to 20:00 on 13 September [[bk:macarthur-2a:149]], and Hayashi's chronology also names 13 September [[bk:hayashi-kogun:185]]."
   },
   {
    "date": "1942-10-23",
@@ -118,7 +125,7 @@
  "detached": [],
  "splitFrom": {
   "unit": "d18",
-  "date": "1941-11"
+  "date": "1941-12-03"
  },
  "mergeTo": {
   "unit": "d31",
@@ -139,19 +146,46 @@
   "bk:hayashi-kogun:227",
   "bk:rottman-usmc:280",
   "bk:rottman-usmc:281",
-  "bk:dunnigan-encyc"
+  "bk:dunnigan-encyc",
+  "bk:macarthur-2a:71",
+  "bk:senshi-001:16-17",
+  "bk:macarthur-2a:75",
+  "bk:senshi-001:642-643",
+  "bk:macarthur-2a:76-77",
+  "bk:macarthur-2a:118",
+  "bk:macarthur-2a:111",
+  "bk:macarthur-2a:148",
+  "bk:macarthur-2a:149",
+  "bk:hayashi-kogun:185",
+  "bk:hata-jiten:36",
+  "bk:ness-1:230",
+  "bk:senshi-001:82-83",
+  "bk:rottman-south:57",
+  "bk:rottman-conquest:73-75",
+  "bk:rottman-conquest:69",
+  "bk:macarthur-2a:139",
+  "bk:rottman-south:11",
+  "bk:ness-1:47",
+  "bk:rottman-south:62",
+  "bk:ness-1:47-48",
+  "bk:macarthur-2a:197",
+  "bk:hayashi-kogun:65"
  ],
  "uncertain": [
   "The journey from the Solomons between the February 1943 evacuation and the 31st Division's formation is not described in the cache.",
   "'June 1942' for Palau follows EN's 'by June'.",
   "The Sarawak fighting is coded MAL (north Borneo) although the detachment also entered Dutch Borneo in January 1942.",
   "Kawaguchi was relieved on 23 October 1942 and replaced by Colonel Shoji [[en:Battle for Henderson Field]]. EN names Shoji as his replacement for the attack; it does not say he took over the whole brigade group, so the later command is uncertain.",
-  "The Bougainville stay from February 1943 is inferred: the cache says only that survivors left Guadalcanal that month. Bougainville is chosen to match the Ichiki survivors' destination, general knowledge, not a cited page.",
-  "Before the war: Hayashi's dispositions table puts the Kawaguchi Detachment \"in South China\" at the opening of the war [[bk:hayashi-kogun:35]]; the cached pages give Cam Ranh Bay in Indochina from November. The two are not reconciled; the stay is kept as it was.",
+  "The Bougainville stay from February 1943 is inferred for this unit: the cache says only that survivors left Guadalcanal that month. Hayashi says the Guadalcanal evacuation of 1 to 8 February 1943 went by destroyer to Bougainville [[bk:hayashi-kogun:65]], whereas Rottman has the remnants of the 124th Infantry rebuilt on Truk [[bk:rottman-south:11]]. No source follows the brigade itself.",
+  "Before the war: Hayashi's dispositions table puts the Kawaguchi Detachment \"in South China\" at the opening of the war [[bk:hayashi-kogun:35]]. The official history has it leaving Humen near Canton for Cam Ranh Bay on 3 December [[bk:senshi-001:16-17]], so the first stay is now placed at Humen and Cam Ranh Bay follows from 3 December. A table of the November plan in the same history names Indochina beside the detachment [[bk:senshi-001:82-83]]; that is taken to give its assembly area for the operation.",
   "The barge group: this page says much of one battalion was scattered by aircraft. Hayashi says the rest of the Ichiki Detachment and part of the Kawaguchi Detachment were attacked by American aircraft on 28 August and \"never heard from again\" [[bk:hayashi-kogun:59]], which is a harsher account; the scale of the loss is unsettled.",
-  "Landing dates on Guadalcanal: this page uses 31 August; Rottman gives arrivals from 27 August to 4 September [[bk:rottman-usmc:280]], and Hayashi has the bulk landed by 4 September [[bk:hayashi-kogun:59]].",
+  "Landing dates on Guadalcanal: this page uses 31 August; Rottman gives arrivals from 27 August to 4 September [[bk:rottman-usmc:280]], and Hayashi has the bulk landed by 4 September [[bk:hayashi-kogun:59]]. MacArthur's Reports give 30 August to 7 September [[bk:macarthur-2a:149]].",
   "Kawaguchi commanded the 35th Infantry Brigade from December 1940 according to Hayashi's digest [[bk:hayashi-kogun:227]], earlier than the November 1941 start of the detachment used here. He was recalled in March 1945 to command the Tsushima Fortress.",
-  "Rottman counts the Ichiki and Kawaguchi forces as defeated remnants that were not reinforced until October [[bk:rottman-usmc:281]]; the 9,208 figure above includes later attachments."
+  "Rottman counts the Ichiki and Kawaguchi forces as defeated remnants that were not reinforced until October [[bk:rottman-usmc:281]]; the 9,208 figure above includes later attachments. Rottman's own table of the detachment in September 1942 totals 9,700 men [[bk:rottman-south:57]].",
+  "Borneo dates: Hayashi has Kuching on 25 December [[bk:hayashi-kogun:38]]; MacArthur's Reports say 23 December in the text and label 24 December on Plate 15 [[bk:macarthur-2a:75; bk:macarthur-2a:76-77]]; Rottman has the 124th's first two battalions landing there on 22 December and the force leaving Cam Ranh Bay on 12 December [[bk:rottman-conquest:73-75]], against 13 December in MacArthur. The site keeps Hayashi's 25 December.",
+  "Rottman lists the Kawaguchi Detachment (3,622 men) among the forces attached for the final assault on Bataan on 3 April 1942 [[bk:rottman-conquest:69]], a week before the Cebu landing; MacArthur's Reports have it moving from Borneo to Cebu [[bk:macarthur-2a:118]], and the Cebu stay is kept.",
+  "Palau or Davao in July 1942: a footnote in MacArthur's Reports gives the 17th Army's order of battle on 1 July with the Kawaguchi Detachment at Davao [[bk:macarthur-2a:139]], while the text a few pages on has the 35th Brigade at Palau [[bk:macarthur-2a:148]], as Rottman does [[bk:rottman-south:11]]. Ness and Rottman date the activation of the 17th Army and its control of the detachment to 18 May [[bk:ness-1:47]]; the stay under the 17th Army begins in June with the move to Palau.",
+  "After Guadalcanal: Rottman says the Kawaguchi Detachment ceased to exist on 23 October 1942, when Kawaguchi was relieved, and was absorbed into the 2nd Division [[bk:rottman-south:62]]; Ness's command list of 16 November 1942 still shows the 35th Infantry Brigade (less the 144th Regiment) under the 17th Army [[bk:ness-1:47-48]]. Rottman also has the remnants of the 124th rebuilt on Truk [[bk:rottman-south:11]], where this page infers Bougainville; MacArthur's Reports say only that the 35th Brigade went to other theatres [[bk:macarthur-2a:197]]."
  ],
  "weak": [
   [

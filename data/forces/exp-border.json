@@ -28,11 +28,12 @@
    "end": "1944-05",
    "fate": "converted",
    "into": "x-imb47",
-   "note": "Brigade-size copy of the 25th Division's infantry group; became the 47th IMB at Saipan.",
+   "note": "Brigade-size copy of the 25th Division's infantry group; became the 47th IMB at Saipan. It took the 3rd Independent Mountain Artillery Regiment, reduced to one battalion, and twelve 15 cm howitzers, and on Saipan was reinforced by a field artillery battalion [[bk:ness-1:235]].",
    "src": [
     "bk:ness-1:233",
     "bk:rottman-usmc:327",
-    "bk:hayashi-kogun:106"
+    "bk:hayashi-kogun:106",
+    "bk:ness-1:235"
    ],
    "uncertain": [
     "Ness says Ponape then diverted to Saipan; no arrival date given [[bk:ness-1:233]]. Row placed at Saipan.",
@@ -69,7 +70,8 @@
    "note": "Brigade-size copy of the 9th Division's infantry group; folded into the 51st IMB.",
    "src": [
     "bk:ness-1:233",
-    "bk:hayashi-kogun:105"
+    "bk:hayashi-kogun:105",
+    "bk:ness-1:204"
    ],
    "uncertain": [
     "Ness's table says the 2nd EU became the 51st IMB, and the same for the 8th EU at Truk [[bk:ness-1:233]]; the 51st IMB list row names only the 8th EU [[bk:ness-1:204]]. Fate and date approximate.",
@@ -103,9 +105,10 @@
    "end": "1944-05",
    "fate": "converted",
    "into": "f-imr11",
-   "note": "Brigade-size copy of the 8th Division's infantry group; became the 11th IMR.",
+   "note": "Brigade-size copy of the 8th Division's infantry group; became the 11th IMR. Its parts were the 1st Battalion of the 5th and of the 17th Infantry, the 3rd Battalion of the 31st Infantry, the 3rd Battalion of the 8th Field Artillery and an engineer company of the 8th Engineers, under the 8th Infantry Group headquarters [[bk:ness-1:238]].",
    "src": [
-    "bk:ness-1:233"
+    "bk:ness-1:233",
+    "bk:ness-1:238"
    ],
    "uncertain": [
     "Ness gives Eniwetok then diverted to Puluwat, no date [[bk:ness-1:233]]. Row at Puluwat."
@@ -174,10 +177,11 @@
    "end": "1944-05",
    "fate": "converted",
    "into": "f-imr9",
-   "note": "Copy of the 71st Division's infantry group; became the 9th IMR.",
+   "note": "Copy of the 71st Division's infantry group; became the 9th IMR. It numbered 2,065 men: a headquarters, two infantry battalions, a mountain artillery battalion, an antiaircraft battery and an engineer company [[bk:ness-1:236]].",
    "src": [
     "bk:ness-1:233",
-    "bk:rottman-usmc:327"
+    "bk:rottman-usmc:327",
+    "bk:ness-1:236"
    ],
    "uncertain": [
     "Rottman calls the Pagan force \"9th Independent Mixed Brigade (Brigade on Pagan; formerly 5th Expeditionary Unit)\" and lists a 3rd Battalion of it among the Saipan defenders [[bk:rottman-usmc:327]]. Ness and the other sources call it the 9th Independent Mixed Regiment. The unit title differs between books (brigade against regiment); the identity as the 5th Expeditionary Unit agrees. The detail of a battalion on Saipan is not otherwise supported."
@@ -298,27 +302,28 @@
    "army": "a31",
    "rows": [
     [
-     "1944-04-01",
-     "Manchuria",
-     125.3,
-     44.0,
-     "Ordered formed from Independent Garrison Infantry Bns 12, 14, 28 (8th Independent Garrison Command)"
-    ],
-    [
      "~1944-04",
      "Yap",
      138.1,
      9.5,
      "Sent to Yap"
+    ],
+    [
+     "1944-04-01",
+     "Manchuria",
+     125.3,
+     44.0,
+     "Ordered formed from Independent Garrison Infantry Bns 12, 14, 28 (8th Independent Garrison Command)"
     ]
    ],
    "end": "1944-05",
    "fate": "merged",
    "into": "f-imb49",
-   "note": "Three garrison battalions without artillery; split among the 47th, 49th and 50th IMBs.",
+   "note": "Three garrison battalions without artillery; split among the 47th, 49th and 50th IMBs. IGHQ set its strength at 126 officers and 4,002 enlisted men [[bk:ness-1:238]].",
    "src": [
     "bk:ness-1:237",
-    "bk:ness-1:241"
+    "bk:ness-1:241",
+    "bk:ness-1:238"
    ],
    "uncertain": [
     "Split three ways [[bk:ness-1:237]]; into points to the 49th IMB (Yap). Dates estimated."
@@ -358,10 +363,13 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Three garrison battalions; the only expeditionary unit to last to the end of the war, on Halmahera.",
+   "note": "Three garrison battalions; the only expeditionary unit to last to the end of the war, on Halmahera. IGHQ set its strength at 126 officers and 4,002 enlisted men [[bk:ness-1:238]].",
    "src": [
     "bk:ness-1:237",
-    "bk:ness-1:244"
+    "bk:ness-1:244",
+    "bk:ness-1:238",
+    "en:32nd Division",
+    "bk:ness-1:239"
    ],
    "uncertain": [
     "Ness says only 'Philippines, ended on Halmahera' [[bk:ness-1:237]]. Dates estimated; the cached 32nd Division page says convoys were diverted to Halmahera in late April-May 1944 [[en:32nd Division]]. Army id approximate.",
@@ -394,10 +402,11 @@
    "end": "1944-04",
    "fate": "merged",
    "into": "f-kgu1",
-   "note": "Three garrison battalions sent to the Kurils, absorbed into the 1st Kuriles Garrison Unit.",
+   "note": "Three garrison battalions sent to the Kurils, absorbed into the 1st Kuriles Garrison Unit. IGHQ set its strength at 126 officers and 4,002 enlisted men [[bk:ness-1:238]].",
    "src": [
     "bk:ness-1:237",
-    "bk:ness-1:244"
+    "bk:ness-1:244",
+    "bk:ness-1:238"
    ],
    "uncertain": [
     "Kuril station not named; northern Kuril point is a guess. The 1st Kuriles Garrison Unit became the 91st Division on 12 Apr 1944 [[bk:ness-1:244]]; the into id is the garrison-unit force id, which another builder may name differently."
@@ -433,7 +442,8 @@
    "note": "Full units of the 47th Division sent to Luzon; became the 58th IMB on arrival.",
    "src": [
     "bk:ness-1:238",
-    "bk:hayashi-kogun:130"
+    "bk:hayashi-kogun:130",
+    "ja:第47師団 (日本軍)"
    ],
    "uncertain": [
     "Mobilization base not named; 47th Division home point approximate (Ness gives only 'Japan'). Arrival date estimated.",
@@ -758,22 +768,26 @@
    "rows": [
     [
      "1938-03",
-     "Manchurian-Soviet border",
-     133.7,
-     45.9,
+     "Hutou, Ussuri",
+     133.66,
+     45.99,
      "Raised by the Kwantung Army as a border covering force (Large: three sectors, heavy guns, 2,108 men)"
     ]
    ],
    "end": "1945-07",
    "fate": "merged",
    "into": "f-bg3",
-   "note": "Kwantung Army border garrison on the Soviet frontier. Merged with the 3rd; cadre made the 15th Border Garrison.",
+   "note": "Kwantung Army border garrison on the Soviet frontier. Merged with the 3rd; cadre made the 15th Border Garrison. The Hutou fortress it manned was begun in 1933 opposite the Soviet Iman fortifications; it was one of two works rated special, with concrete up to 3 m thick, and the unit is given about 7,000 men [[bk:glantz-august-storm:127]].",
    "src": [
     "bk:ness-1:259",
-    "bk:ness-1:260"
+    "bk:ness-1:260",
+    "bk:glantz-august-storm:127",
+    "bk:senshi-073:273",
+    "bk:glantz-august-storm:129"
    ],
    "uncertain": [
-    "Hutou (Ussuri) is a guess from the heavy guns (two 300mm, two 240mm howitzers) [[bk:ness-1:259]]; Ness names no location."
+    "Ness names no location; Glantz and Senshi Sosho place the 4th Border Guard Unit at Hutou [[bk:glantz-august-storm:127]][[bk:senshi-073:273]], which fits the heavy guns (two 300mm, two 240mm howitzers) [[bk:ness-1:259]]. Glantz's figure of about 7,000 men is far above Ness's 2,108 for the 1938 Large type; the two may count different things.",
+    "Glantz says the 4th Border Guard Unit's men became cadre and fillers for the new 122nd Division in February 1945 [[bk:glantz-august-storm:129]], while Senshi Sosho has its main force at Hutou used to raise the 135th Division and the 15th Border Guard Unit formed from its local detachment in July [[bk:senshi-073:273]]."
    ]
   },
   {

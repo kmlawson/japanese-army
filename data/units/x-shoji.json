@@ -37,7 +37,7 @@
  "regiments": [
   "230th Infantry (Shizuoka)"
  ],
- "regimentNote": "The regiment's 3rd Battalion went to Palembang with the 38th Division's main body.",
+ "regimentNote": "The regiment's 3rd Battalion went to Palembang with the 38th Division's main body. Hata's regimental table has Shoji commanding the 230th Infantry from 1 April 1941 to 23 March 1943 [[bk:hata-jiten:365]].",
  "commanders": [
   {
    "name": "Shoji Toshinari",
@@ -49,14 +49,14 @@
  "summary": "The 230th Infantry landed on its own in Java and captured the airfield at Kalijati, helping to force the Dutch surrender. In October 1942 it reached Guadalcanal ahead of its division and was worn away in the failed offensive.",
  "story": [
   {
-   "date": "1942-03-01",
-   "title": "Kalijati",
-   "text": "The detachment landed at Eretan and took the air base the same day."
-  },
-  {
    "date": "1942-03",
    "title": "Bandung",
    "text": "It entered the city after the Dutch accepted surrender terms."
+  },
+  {
+   "date": "1942-03-01",
+   "title": "Kalijati",
+   "text": "The detachment landed at Eretan and took the air base the same day."
   },
   {
    "date": "1942-10-24",
@@ -85,12 +85,18 @@
   "en:Battle for Henderson Field",
   "en:Guadalcanal campaign",
   "bk:rottman-usmc:281",
-  "bk:hayashi-kogun:59"
+  "bk:hayashi-kogun:59",
+  "bk:hata-jiten:365",
+  "bk:rottman-conquest:81",
+  "bk:rottman-south:62",
+  "bk:rottman-conquest:82-83"
  ],
  "uncertain": [
   "The expected arc ended the detachment in Java. The regiment page shows it landing on Guadalcanal under the 2nd Division before the 38th Division arrived, so the merge is placed in November 1942. This is an inference.",
   "Its return from Java before October 1942 is not dated in the cache.",
   "Rottman confirms that the 230th Infantry was detached from the 38th Division and came in with the 2nd (Sendai) Division on 10 and 14 October, while the 228th and 229th Infantry arrived 26 October to 2 November [[bk:rottman-usmc:281]]. Rottman also records a November patrol by the 2nd Raider Battalion that killed 488 men of the 230th and a battalion of the 228th [[bk:rottman-usmc:281]].",
-  "Hayashi says Kawaguchi's offensive on Guadalcanal began in September and treats the October offensive as the second major effort; he does not mention Shoji [[bk:hayashi-kogun:59]]."
+  "Hayashi says Kawaguchi's offensive on Guadalcanal began in September and treats the October offensive as the second major effort; he does not mention Shoji [[bk:hayashi-kogun:59]].",
+  "Rottman's Conquest volume prints the commander's name as Shoji Toshishige [[bk:rottman-conquest:81]] and his South volume as Toshinari [[bk:rottman-south:62]]; Hata's table gives the kanji 東海林俊成 without a reading [[bk:hata-jiten:365]]. Toshinari is used.",
+  "Rottman has the Shoji Detachment going from Java to Sumatra to rejoin the 38th Division after the campaign [[bk:rottman-conquest:82-83]]; no other page says so, and the stays go straight from Java to Rabaul. He also dates its assignment to 16th Army to 16 January [[bk:rottman-conquest:81]], three days before the 19 January used here."
  ]
 }

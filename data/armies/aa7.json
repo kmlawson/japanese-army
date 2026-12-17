@@ -8,13 +8,13 @@
  "hq": "Singapore",
  "periods": [
   {
-   "from": "1944-03-22",
+   "from": "1944-03-17",
    "to": "1945-09"
   }
  ],
  "parents": [
   {
-   "from": "1944-03-22",
+   "from": "1944-03-17",
    "army": "southern"
   }
  ],
@@ -34,14 +34,29 @@
  "summary": "Formed in Singapore to unite operations and military government in Malaya, Sumatra, Java and, for a time, Borneo. It controlled the 16th, 25th and 29th Armies. No Allied invasion reached its area apart from Borneo, which had already left its command. It surrendered in Singapore in September 1945.",
  "story": [
   {
-   "date": "1944-03-27",
+   "date": "1944-03-17",
    "title": "Takes over the western Indies",
-   "text": "The 16th, 25th and 29th Armies and the Borneo Garrison Army are placed under Doihara. Kogun dates the activation at Singapore to 17 March under 'Dohihara', built around the 16th, 25th and 29th Armies, and adds that IGHQ expected the whole Southern Army headquarters to move to Manila [[bk:hayashi-kogun:129]]. Dunnigan has Doihara in command in Malaya from March 1944 to April 1945 [[bk:dunnigan-encyc:209]]."
+   "text": "IGHQ orders the activation of the area army at Singapore on 17 March [[bk:hata-jiten:501]], and Doihara takes command on 22 March [[bk:hata-jiten:327]]. The 16th, 25th and 29th Armies and the Borneo Garrison Army are placed under it. Kogun dates the activation to 17 March under 'Dohihara', built around the 16th, 25th and 29th Armies, and adds that IGHQ expected the whole Southern Army headquarters to move to Manila [[bk:hayashi-kogun:129]]. Dunnigan has Doihara in command in Malaya from March 1944 to April 1945 [[bk:dunnigan-encyc:209]]."
+  },
+  {
+   "date": "1944-03-22",
+   "title": "Chiefs of staff",
+   "text": "Shimizu Noritsune was chief of staff from 22 March to 27 June 1944. Ayabe Kitsuju took over on 27 June and kept the post to the end of the war [[bk:hata-jiten:327]]. He had been deputy chief of staff of Southern Army since October 1943 and was attached to the area army headquarters in April 1944 [[bk:hayashi-kogun:222; bk:hata-jiten:9]]. Shimizu went on to command the 5th Army in June 1944 [[bk:hata-jiten:71]]."
   },
   {
    "date": "1944-04-25",
    "title": "Singapore Defence Command",
    "text": "A separate headquarters is ordered for the fortress; it is complete in October."
+  },
+  {
+   "date": "1945-01",
+   "title": "Mortars from the Bandung arsenal",
+   "text": "Short of infantry mortars, the area army had the former Dutch arsenal at Bandung put back to work. Among its products were 250 81 mm mortars and 28,000 rounds, but the Japanese rated only 18 of the mortars good for use. Between January and July 1945 it also made 45 improvised 94 mm trench mortars. All of these appear to have stayed on Java [[bk:ness-2:69-70]]."
+  },
+  {
+   "date": "1945-04-07",
+   "title": "Itagaki takes over",
+   "text": "Itagaki Seishiro replaced Doihara on 7 April 1945 [[bk:hata-jiten:327]]. He had also commanded the 17th Area Army in Korea since February [[bk:hata-jiten:19]]. Doihara became Inspector General of Military Training, then commanded the 12th Area Army in August and the 1st General Army in September 1945 [[bk:hayashi-kogun:222]]. Itagaki was ordered arrested in April 1946 and retired from the army in May. He was executed on 23 December 1948 as a class A war criminal, as was Doihara [[bk:hata-jiten:19; bk:hayashi-kogun:222]]."
   },
   {
    "date": "1945-05",
@@ -78,7 +93,7 @@
    ]
   }
  ],
- "strengthNote": null,
+ "strengthNote": "In early September 1944 the MacArthur Reports' Plate 81 shows the area army with 2 divisions and 9 brigades [[bk:macarthur-2a:336]].",
  "sources": [
   "ja:第7方面軍 (日本軍)",
   "en:Seventh Area Army",
@@ -87,13 +102,28 @@
   "bk:hayashi-kogun:188",
   "bk:hayashi-kogun:226",
   "bk:dunnigan-encyc:209",
-  "bk:dunnigan-encyc:291"
+  "bk:dunnigan-encyc:291",
+  "bk:hata-jiten:501",
+  "bk:hata-jiten:327",
+  "bk:hayashi-kogun:222",
+  "bk:hata-jiten:9",
+  "bk:hata-jiten:71",
+  "bk:ness-2:69-70",
+  "bk:hata-jiten:19",
+  "bk:macarthur-2a:336"
  ],
  "uncertain": [
-  "Formation is 22 March 1944 in Japanese and 19 March in English.",
+  "The English article gives 19 March 1944 for the formation and the Japanese page 22 March; the site uses 17 March (see the formation note below).",
   "The Japanese page gives 11 September 1945 for the surrender; the ceremony is usually dated 12 September, so only the month is used.",
-  "Formation date: 17 March 1944 in Kogun [[bk:hayashi-kogun:129]], 19 March in English, 22 March in Japanese (used); the war diary lists the order under March 1944 [[bk:hayashi-kogun:188]]. Contradictory evidence.",
+  "Formation date: Hata's unit table [[bk:hata-jiten:501]] and Kogun [[bk:hayashi-kogun:129]] both give 17 March 1944, the date of the IGHQ activation order, and the site uses it for the start; the war diary lists the order under March 1944 [[bk:hayashi-kogun:188]]. The 22 March date of the Japanese page matches Doihara's appointment in Hata's commander table [[bk:hata-jiten:327]], and the English page has 19 March.",
   "Kogun's end-of-war list gives the 94th Division to the 29th Army, the 48th to the 16th and the Guards Division to the 25th Army [[bk:hayashi-kogun:136]]; the August snapshot shows the 46th Division and the 26th Independent Mixed Brigade instead. Both are 'etc.' lists and may be partial.",
-  "Itagaki's date: Kogun's digest has him at the 7th Area Army from April 1945 [[bk:hayashi-kogun:226]], Dunnigan only 'early 1945' [[bk:dunnigan-encyc:291]]."
+  "Itagaki's date: Hata gives 7 April 1945 [[bk:hata-jiten:327]]; Kogun's digest has April 1945 [[bk:hayashi-kogun:226]] and Dunnigan only 'early 1945' [[bk:dunnigan-encyc:291]]. 7 April is kept."
+ ],
+ "hqs": [
+  {
+   "from": "1944-03-17",
+   "place": "Singapore",
+   "note": "Kogun has the Seventh Area Army activated at Singapore on 17 March 1944 [[bk:hayashi-kogun:129]], and Hata gives the same date for its formation [[bk:hata-jiten:501]]. Kogun still has its headquarters at Singapore at the end of the war [[bk:hayashi-kogun:136]], and Hata gives Shonan (Singapore) as its last location [[bk:hata-jiten:501]]."
+  }
  ]
 }

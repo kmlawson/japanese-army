@@ -138,7 +138,8 @@
     "bk:ness-1:222",
     "bk:ness-1:223",
     "ja:第117師団 (日本軍)",
-    "bk:ness-1:167"
+    "bk:ness-1:167",
+    "ja:支那派遣軍"
    ],
    "uncertain": [
     "Ness gives only the army, not the town, so the point is the army area; station within it is estimated.",
@@ -509,7 +510,14 @@
      "Sorong, New Guinea",
      131.25,
      -0.87,
-     "Three Biak relief landings cancelled; moved to the Vogelkop"
+     "Three Biak relief landings cancelled; moved to the Vogelkop. The Kon convoy to Biak, with only about 600 men of the brigade aboard, left Sorong at midnight on 7 June [[bk:macarthur-2a:289]], was attacked on 8 June and turned back without landing on 9 June [[bk:macarthur-2a:291]]"
+    ],
+    [
+     "1944-06-02",
+     "Davao, Mindanao",
+     125.61,
+     7.07,
+     "First Kon convoy for Biak left Davao under Rear Adm. Sakonju; recalled 3 June, resumed 4 June [[bk:macarthur-2a:289]]"
     ],
     [
      "~1944-07",
@@ -527,6 +535,11 @@
      "~1944-07",
      "1945-08",
      "Isolated at Salawati; hunger and disease"
+    ],
+    [
+     "1944-07-30",
+     "1944-07-30",
+     "At Sorong with no landing craft and a few hundred effective men when the Allies landed at Sansapor"
     ]
    ],
    "note": "Amphibious brigade of about 5,500 men meant for counter-landings; never made one. Isolated in western New Guinea, many died of disease and hunger.",
@@ -535,12 +548,17 @@
     "bk:ness-1:225",
     "ja:海上機動旅団",
     "bk:dunnigan-encyc",
-    "bk:rottman-usmc:317"
+    "bk:rottman-usmc:317",
+    "bk:macarthur-2a:288",
+    "bk:macarthur-2a:289",
+    "bk:macarthur-2a:291",
+    "bk:macarthur-2a:303"
    ],
    "uncertain": [
     "Ness: formed from the 29th Infantry Group HQ and the 70th and 150th LoC Garrison Units, assigned to Southern Army 1944-04-11; JA: 29th Infantry Group HQ plus part of the 5th Independent Garrison Unit [[ja:海上機動旅団]]. Order was 1943-11-16; formation month estimated. The HQ is shown; a detachment of about 180 stayed at Zamboanga and was wiped out in March 1945. Dates of the Sorong and Salawati moves are estimated. The 1st Amphibious Brigade is already a unit (x-amph1).",
     "JA names the 2nd Army as the final superior; Ness says only that the brigade was assigned to Southern Army on 11 April 1944. Ness says it finished the war at Sorong, JA says Salawati; this page shows Sorong then Salawati. [[ja:海上機動旅団]][[bk:ness-1:225]]",
-    "Dunnigan gives a generic amphibious brigade as 3,200 men in three battalions of 1,035 (entry Japanese Army, Notable Separate Brigades and Groups in [[bk:dunnigan-encyc]]); Rottman gives the 1st Amphibious Brigade at Eniwetok as 2,586 men with three mobile battalions and brigade companies [[bk:rottman-usmc:317]]. The 5,500 figure above is Ness's and counts attached units; the sources do not agree on what an amphibious brigade held."
+    "Dunnigan gives a generic amphibious brigade as 3,200 men in three battalions of 1,035 (entry Japanese Army, Notable Separate Brigades and Groups in [[bk:dunnigan-encyc]]); Rottman gives the 1st Amphibious Brigade at Eniwetok as 2,586 men with three mobile battalions and brigade companies [[bk:rottman-usmc:317]]. The 5,500 figure above is Ness's and counts attached units; the sources do not agree on what an amphibious brigade held.",
+    "MacArthur gives the authorised strength of an amphibious brigade as 5,400: three infantry battalions, a machine cannon unit, a tank unit and service elements [[bk:macarthur-2a:288]]; Ness's 5,500 is close. The same book has the brigade at Sorong on 30 July 1944, 65 miles from Sansapor [[bk:macarthur-2a:303]], so the move to Salawati after that is an estimate."
    ]
   },
   {
@@ -581,11 +599,13 @@
     "bk:ness-1:225",
     "bk:ness-1:220",
     "ja:海上機動旅団",
-    "bk:rottman-usmc:379"
+    "bk:rottman-usmc:379",
+    "bk:macarthur-2b:622"
    ],
    "uncertain": [
     "Ness says raised May 1944; JA says completed 1944-03-26 at Shumshu. Ness has it sent to Kyushu on 1 May 1945; JA has the HQ ship sunk 1945-04-19 and the rebuild at Aomori before Kagoshima. Aomori date and the f-imb125 id are assumed.",
-    "Rottman lists the 125th IMB on the Satsuma Peninsula under the 40th Army [[bk:rottman-usmc:379]], consistent with the successor id."
+    "Rottman lists the 125th IMB on the Satsuma Peninsula under the 40th Army [[bk:rottman-usmc:379]], consistent with the successor id.",
+    "Ness and MacArthur both date the order or move of the 3rd Amphibious Brigade from the Kuriles toward southern Kyushu to 1 May 1945, with heavy losses in transit [[bk:ness-1:225]][[bk:macarthur-2b:622]]; the Aomori row is earlier (April), from JA. The two may refer to the first echelon and the main body."
    ]
   },
   {
@@ -659,7 +679,8 @@
    "note": "Regiment first meant for the Bonins but sent to New Ireland; remnants went into the 40th IMB.",
    "src": [
     "bk:ness-1:226",
-    "ja:硫黄島の戦い"
+    "ja:硫黄島の戦い",
+    "bk:ness-1:202"
    ],
    "uncertain": [
     "Tokyo is a placeholder for the unknown raising place. 2nd Battalion destroyed in the Admiralties (Feb-Mar 1944) [[bk:ness-1:226]]. 40th IMB formed 1944-06-26 [[bk:ness-1:202]]; the id f-imb40 is assumed."
@@ -721,7 +742,8 @@
    "note": "Mixed regiment used for the occupation of French Indochina and then Borneo; split into two garrison battalions.",
    "src": [
     "bk:ness-1:225",
-    "bk:ness-1:226"
+    "bk:ness-1:226",
+    "bk:ness-1:242"
    ],
    "uncertain": [
     "Saigon is used as an estimate for Indochina and the Borneo point is only the island centre; neither station is named. It became the 40th and 41st Independent Garrison Infantry Battalions in July 1942; but p.242 credits the 5th IMR with those two battalions in Borneo, an inconsistency in Ness [[bk:ness-1:242]]."
@@ -837,12 +859,14 @@
      "Cut off by blockade; hunger"
     ]
    ],
-   "note": "Pagan garrison regiment; never invaded, starved by blockade.",
+   "note": "Pagan garrison regiment; never invaded, starved by blockade. Three infantry battalions, an artillery unit with 75 mm mountain guns and an AA battery, the last the Korea Army's 42nd Independent AA Battery [[bk:ness-1:228]] [[bk:ness-1:365]].",
    "src": [
     "bk:ness-1:227",
     "ja:第71師団 (日本軍)",
     "en:71st Division (Imperial Japanese Army)",
-    "bk:rottman-usmc:327"
+    "bk:rottman-usmc:327",
+    "bk:ness-1:228",
+    "bk:ness-1:365"
    ],
    "uncertain": [
     "Became the 9th IMR in May-June 1944 (Ness May; JA June). Returned to Japan in October 1945 per JA.",
@@ -881,7 +905,8 @@
     "bk:ness-1:239",
     "ja:グアムの戦い (1944年)",
     "ja:第11師団 (日本軍)",
-    "bk:rottman-usmc:342"
+    "bk:rottman-usmc:342",
+    "ja:第31軍 (日本軍)"
    ],
    "uncertain": [
     "Became the 10th IMR in May-June 1944. Organized resistance ended about 10 August 1944; JA lists a remnant at Rota at the end of the war [[ja:第31軍 (日本軍)]]. About 1,668 men at the battle per JA.",
@@ -925,7 +950,8 @@
    "src": [
     "bk:ness-1:227",
     "bk:ness-1:239",
-    "ja:第8師団 (日本軍)"
+    "ja:第8師団 (日本軍)",
+    "ja:第31軍 (日本軍)"
    ],
    "uncertain": [
     "JA 8th Division page says the main body moved to Truk in September 1944, but the 31st Army list gives the final position as Enderby Island [[ja:第31軍 (日本軍)]]. Arrival month on Puluwat estimated."
@@ -1054,7 +1080,8 @@
     "bk:ness-1:203",
     "ja:沖縄戦",
     "bk:rottman-usmc:374",
-    "bk:hayashi-kogun:140"
+    "bk:hayashi-kogun:140",
+    "bk:pacific-companion"
    ],
    "uncertain": [
     "Ness gives June 1944 (p.229) and September 1944 (p.203) for the flight; JA says July. Moved posts seven times by December 1944 [[ja:沖縄戦]]. End date of mid-June 1945 is an estimate. Shuri is only a marker for the Naha-Shuri sector.",
@@ -1657,7 +1684,7 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Korean garrison regiment of the 17th Area Army.",
+   "note": "Korean garrison regiment of the 17th Area Army. Strength 3,442 men; it stayed in Korea to the end of the war [[bk:ness-1:230]].",
    "src": [
     "bk:ness-1:230",
     "ja:第17方面軍 (日本軍)"
@@ -1685,7 +1712,7 @@
    "end": "1945-08",
    "fate": "surrendered",
    "into": null,
-   "note": "Korean garrison regiment of the 17th Area Army.",
+   "note": "Korean garrison regiment of the 17th Area Army. Strength 3,442 men; it stayed in Korea to the end of the war [[bk:ness-1:230]].",
    "src": [
     "bk:ness-1:230",
     "ja:第17方面軍 (日本軍)"

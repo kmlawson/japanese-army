@@ -17,21 +17,21 @@
    "th": "KOR",
    "army": "aa17",
    "place": "Ranam, northern Korea",
-   "note": "Formed from the depots of the 19th and 20th Divisions. Hayashi says it was built around the remainder of the 19th Division as the first step in strengthening Korea, which was then divided into five divisional districts [[bk:hayashi-kogun:172]]."
+   "note": "Formed from the depots of the 19th and 20th Divisions. Hayashi says it was built around the remainder of the 19th Division as the first step in strengthening Korea, which was then divided into five divisional districts [[bk:hayashi-kogun:172]]. MacArthur's Reports say the 79th Division (in Korea) was activated for subsequent assignment to the 17th Area Army on 28 February 1945 [[bk:macarthur-2b:591]]."
   },
   {
    "from": "1945-05-30",
    "th": "KOR",
    "army": "kwantung",
    "place": "Ranam, northern Korea",
-   "note": "Transferred to the Kwantung Army."
+   "note": "Transferred from the Korea Army to the Kwantung Army by an order dated 30 May 1945, together with the 101st Mixed Regiment and the Yonghung Bay and Rajin fortress units [[bk:senshi-073:274-275]]."
   },
   {
    "from": "1945-07",
    "th": "MAN",
    "army": "a3",
    "place": "Tumen, on the Korean border",
-   "note": "Fortifying its sector when the Soviet Union attacked. Hayashi puts it in the Third Army (headquarters moved to Yanji, new positions along the Hsinking-Tumen railway) with the 112th, 127th and 128th Divisions [[bk:hayashi-kogun:174]]."
+   "note": "Fortifying its sector when the Soviet Union attacked. Hayashi puts it in the Third Army (headquarters moved to Yanji, new positions along the Hsinking-Tumen railway) with the 112th, 127th and 128th Divisions [[bk:hayashi-kogun:174]]. Senshi 073's sector map for 9 August shows the 289th Infantry at Tumen, the 290th just south of it and the 291st near Hunyung on the Tumen River [[bk:senshi-073:430]]; the 31 July order of battle gives 3rd Army as the 79th, 112th, 127th and 128th Divisions and the 132nd Independent Mixed Brigade [[bk:senshi-073:389-391]]."
   }
  ],
  "regiments": [
@@ -42,7 +42,7 @@
  "regimentNote": null,
  "commanders": [
   {
-   "name": "Ōta Sadamasa",
+   "name": "太田貞昌",
    "ja": "太田貞昌",
    "from": "1945-02-20"
   }
@@ -63,7 +63,7 @@
   {
    "date": "1945-08",
    "title": "Soviet offensive",
-   "text": "The 3rd Battalion of the 291st Infantry took heavy losses. Most other units had not been fully engaged before the fighting stopped."
+   "text": "The only part of the division reported in action was a force built on the 1st Battalion of the 291st Infantry, which lost 140 killed and wounded on the heights south of Hunyung [[bk:senshi-073:429]]. The rest had not been fully engaged before the fighting stopped."
   }
  ],
  "detached": [],
@@ -75,14 +75,22 @@
   "bk:hayashi-kogun:171",
   "bk:hayashi-kogun:172",
   "bk:hayashi-kogun:174",
-  "bk:dunnigan-encyc:331"
+  "bk:dunnigan-encyc:331",
+  "bk:senshi-073:274-275",
+  "bk:senshi-073:430",
+  "bk:senshi-073:389-391",
+  "bk:senshi-073:429",
+  "bk:macarthur-2b:591",
+  "bk:ness-1:180",
+  "bk:senshi-073:377"
  ],
  "uncertain": [
-  "The first higher command (17th Area Army) is inferred: it replaced the Korea Army on 6 February 1945.",
-  "The 30 May 1945 transfer to the Kwantung Army is from EN; JA gives only July, with 3rd Army.",
-  "Romanised reading of commander name(s) not found in the cached English pages, supplied from general knowledge: Ōta Sadamasa.",
+  "The first higher command is the 17th Area Army: MacArthur's Reports say the 79th was activated for it on 28 February 1945 [[bk:macarthur-2b:591]], and Senshi 073 has it passing in May from the 17th Area Army, formerly the Korea Army, to the Kwantung Army [[bk:senshi-073:274-275;bk:senshi-073:377]].",
+  "The 30 May 1945 transfer to the Kwantung Army is in EN and confirmed by Senshi 073 [[bk:senshi-073:274-275]]; JA gives only July, with 3rd Army.",
+  "The commander 太田貞昌 is named in kanji only, because no source used prints a reading.",
   "Ness says the division was activated in February 1945 from the 19th Depot Division alone, authorised at 18,471 men [[bk:ness-1:180]]. EN and JA name the depots of both the 19th and 20th Divisions [[en:79th Division (Imperial Japanese Army)]].",
   "The summary's remark that the 19th and 20th Divisions had gone to New Guinea and the Philippines is now supported: 20th Division Seoul to New Guinea in January 1943 and 19th Division Ranan to the Philippines in December 1944 [[bk:hayashi-kogun:171]]. The Dunnigan entry's 'Formed on Luzon in 1944', lightly engaged in January 1945 and retiring into the eastern mountains, is rejected as a confusion with the 19th Division: Hayashi has the 79th activated in Korea from the 19th's remainder and in the Third Army in Manchuria at the surrender [[bk:dunnigan-encyc:331; bk:hayashi-kogun:172; bk:hayashi-kogun:174]].",
-  "Hayashi, like Ness, says the 79th was built around the 19th Division's remainder alone [[bk:hayashi-kogun:172; bk:ness-1:180]], where EN and JA name the depots of both the 19th and 20th Divisions; Hayashi does not name an area army for it."
+  "Hayashi, like Ness, says the 79th was built around the 19th Division's remainder alone [[bk:hayashi-kogun:172; bk:ness-1:180]], where EN and JA name the depots of both the 19th and 20th Divisions; Hayashi does not name an area army for it.",
+  "The battalion hit in August 1945: EN and JA name the 3rd Battalion of the 291st Infantry [[en:79th Division (Imperial Japanese Army)]]; Senshi 073 names the 1st Battalion, with 140 casualties [[bk:senshi-073:429]]. Senshi is followed."
  ]
 }

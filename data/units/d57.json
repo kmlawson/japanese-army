@@ -29,9 +29,9 @@
   {
    "from": "1941-08-01",
    "th": "MAN",
-   "army": "a3",
-   "place": "Eastern Manchuria",
-   "note": "Sent for the build-up against the Soviet Union and kept there."
+   "army": "a4",
+   "place": "Northern Manchuria (Sunwu and Heihe front)",
+   "note": "Sent for the build-up against the Soviet Union and kept there. The order of battle drawn up after the Kantokuen mobilisation listed it under 3rd Army, but it was in fact placed on the north front [[bk:senshi-073:25]], and the table for the start of the southern operations has it in 4th Army with the 1st Division [[bk:senshi-073:86-87]]."
   },
   {
    "from": "1942-01",
@@ -45,14 +45,14 @@
    "th": "JPN",
    "army": "a36",
    "place": "Fukuoka, Kyushu",
-   "note": "Left Manchuria in March and reached Fukuoka on 18 April, formally bound for 36th Army."
+   "note": "Left Manchuria in March and reached Fukuoka on 18 April, formally bound for 36th Army. Willoughby's 25 April estimate, drawn from ULTRA, already placed it in northern Kyushu [[bk:drea-service:155]], and MacArthur's Reports say it was meant for 36th Army [[bk:macarthur-2b:621]]."
   },
   {
    "from": "1945-05-10",
    "th": "JPN",
    "army": "aa16",
    "place": "Fukuoka, Kyushu",
-   "note": "Placed under 16th Area Army. The planned move to the Tokyo area was cancelled the same day. Hayashi lists the 57th (Fukuoka) among the divisions directly under 16th Area Army just before the surrender [[bk:hayashi-kogun:167]]."
+   "note": "Placed under 16th Area Army. The planned move to the Tokyo area was cancelled the same day. Hayashi lists the 57th (Fukuoka) among the divisions directly under 16th Area Army just before the surrender [[bk:hayashi-kogun:167]]. In July 1945 MacArthur's Reports list it with the 4th Tank Brigade as the mobile reserve on the Hakata plain, in the northern Kyushu order of battle [[bk:macarthur-2b:655]]."
   }
  ],
  "regiments": [
@@ -60,7 +60,7 @@
   "117th Infantry (Akita)",
   "132nd Infantry (Akita)"
  ],
- "regimentNote": null,
+ "regimentNote": "The 52nd, 117th and 132nd Infantry came to the 57th from the 108th Division [[bk:hata-jiten:359;bk:hata-jiten:362;bk:hata-jiten:363]].",
  "commanders": [
   {
    "name": "Ito Tomotake",
@@ -83,13 +83,13 @@
    "from": "1945-03-23"
   }
  ],
- "strengthNote": null,
+ "strengthNote": "Ness gives an infantry regiment's authorised strength as 4,487 in early 1942 and 3,788 after later cuts, the July 1944 cut removing a rifle company from each battalion; he says the division may have used the C2 organisation, which is not clear [[bk:ness-1:149;bk:ness-1:150]]. In 1945 its transport regiment had 119 trucks and the division still had the 37 mm anti-tank gun [[bk:drea-service:10;bk:drea-service:6]].",
  "summary": "The 57th was sent to Manchuria in the summer of 1941 for a war with the Soviet Union that was called off. It stayed on the Amur until March 1945, then came home to defend Kyushu, and was disbanded without having fought.",
  "story": [
   {
    "date": "1941-08",
    "title": "Manchurian build-up",
-   "text": "The division moved to Manchuria with several hundred thousand other reinforcements. The plan was dropped, but it stayed."
+   "text": "The 57th and the 51st were the only two divisions added in the Kantokuen decision of 5 July [[bk:senshi-073:20]]; the 57th left for Manchuria at full war strength in 1941 [[bk:ness-1:88]]. The plan for war was dropped, but the division stayed."
   },
   {
    "date": "1945-03",
@@ -111,14 +111,37 @@
   "ja:第56軍 (日本軍)",
   "ja:第3方面軍 (日本軍)",
   "bk:hayashi-kogun:167",
-  "bk:dunnigan-encyc:331"
+  "bk:dunnigan-encyc:331",
+  "bk:senshi-073:25",
+  "bk:senshi-073:86-87",
+  "bk:senshi-073:20",
+  "bk:senshi-073:268",
+  "bk:ness-1:88",
+  "bk:ness-1:149",
+  "bk:ness-1:150",
+  "bk:ness-1:40",
+  "bk:ness-1:43",
+  "bk:ness-1:46",
+  "bk:ness-1:184",
+  "bk:ness-1:65",
+  "bk:drea-service:10",
+  "bk:drea-service:6",
+  "bk:drea-service:155",
+  "bk:hata-jiten:359",
+  "bk:hata-jiten:362",
+  "bk:hata-jiten:363",
+  "bk:macarthur-2b:621",
+  "bk:macarthur-2b:655",
+  "bk:hayashi-kogun:156",
+  "bk:hayashi-kogun:171"
  ],
  "uncertain": [
-  "The transfer from 3rd to 4th Army is undated. EN implies soon after August 1941, but the JA Kwantung Army page still lists the division in 3rd Army in December 1941; January 1942 is an estimate.",
+  "Our sources do not date the 57th's arrival at Shenwutun; January 1942 is an estimate. Senshi 073 puts it on the north front from the build-up [[bk:senshi-073:25]] and in 4th Army at the start of the southern operations [[bk:senshi-073:86-87]], and Ness's December 1941 and mid-1942 tables agree [[bk:ness-1:43;bk:ness-1:46]]. Ness's August 1941 table lists it in 3rd Army [[bk:ness-1:40]], and the JA Kwantung Army page still lists it there in December 1941 [[ja:関東軍]]; those follow the plan, which Senshi says was not carried out.",
   "The final command is the 16th Area Army in both division pages and the JA area army page, but the JA 56th Army page lists the division under that army.",
   "JA infobox dates raising to 16 July 1940; EN and other JA pages say 10 July.",
   "Between arrival on 18 April and 10 May 1945 the division was formally bound for 36th Army [[en:57th Division (Imperial Japanese Army)]]; the stays show 36th Army until 16th Area Army took over on 10 May.",
-  "The scale of the 1941 reinforcement is from general knowledge.",
-  "Dunnigan says the 57th served in Manchuria throughout the war [[bk:dunnigan-encyc:331]]; Hayashi has it at Fukuoka under 16th Area Army at the end [[bk:hayashi-kogun:167]], as this page does. Dunnigan's entry is a simplification."
+  "The scale of the 1941 reinforcement: Senshi 073 says that, beyond the two divisions (the 51st and 57th) newly added to the Kwantung Army, the build-up consisted of bringing the existing Korea and Manchuria units to war strength and adding army troops, and that the troops actually mobilised were about 70 per cent of the full plan for 25 divisions [[bk:senshi-073:20]]. No source used gives the number of men moved.",
+  "Dunnigan says the 57th served in Manchuria throughout the war [[bk:dunnigan-encyc:331]]; Hayashi has it at Fukuoka under 16th Area Army at the end [[bk:hayashi-kogun:167]], as this page does. Dunnigan's entry is a simplification.",
+  "Order home: Hayashi has IGHQ naming the 57th on 16 January 1945 [[bk:hayashi-kogun:171]] and ordering it in March [[bk:hayashi-kogun:156]]; Ness says March in one place and April in another [[bk:ness-1:184;bk:ness-1:65]]; Senshi 073's table dates it 31 March 1945, listing the East District Army and later the 16th Area Army [[bk:senshi-073:268]], while MacArthur and EN have it bound for 36th Army [[bk:macarthur-2b:621]]. These are order dates, not the arrival at Fukuoka on 18 April; the stays keep 36th Army until 10 May."
  ]
 }

@@ -91,6 +91,26 @@
   "regimentNote": "70th Infantry (Sasayama) passed to the 25th Division when the division became triangular.",
   "commanders": [
     {
+      "name": "Abe Nobuyuki",
+      "ja": "阿部信行",
+      "from": "1930-12-22"
+    },
+    {
+      "name": "Terauchi Hisaichi",
+      "ja": "寺内寿一",
+      "from": "1932-01-09"
+    },
+    {
+      "name": "Higashikuni Naruhiko (Prince)",
+      "ja": "東久邇宮稔彦王",
+      "from": "1934-08-01"
+    },
+    {
+      "name": "Tatekawa Yoshitsugu",
+      "ja": "建川美次",
+      "from": "1935-12-02"
+    },
+    {
       "name": "Imai Kiyoshi",
       "ja": "今井清",
       "from": "1936-08"
@@ -131,7 +151,7 @@
       "from": "1944-12"
     }
   ],
-  "strengthNote": null,
+  "strengthNote": "About 10,957 men went to the Philippines, which was the division's strength in the 14th Army campaign table [[bk:macarthur-2a:119-122]].",
   "summary": "The Osaka division guarded Manchuria until 1940 and then joined 11th Army in Hubei. In spring 1942 it supplied the fresh troops that broke the Bataan line and landed on Corregidor. After a year at home it garrisoned Sumatra and ended the war in northern Thailand without another major battle.",
   "story": [
     {
@@ -140,14 +160,39 @@
       "text": "Units took up garrison posts at places such as Liaoyang and Jiamusi."
     },
     {
+      "date": "1938-08",
+      "title": "Diversion during Lake Khasan",
+      "text": "During the Lake Khasan fighting Kwantung Army moved divisions toward the border as a diversion, and its plan put the main body of the 4th Division, then at Jiamusi, near Boli [[bk:senshi-027:403-404]]."
+    },
+    {
       "date": "1939-03-01",
       "title": "Kinya arsenal explosion",
       "text": "Troops left at the home depot were rushed to Hirakata when the army powder magazine there blew up."
     },
     {
+      "date": "1939-07-16",
+      "title": "Readiness order before Nomonhan",
+      "text": "Kwantung Army Order 69 of 16 July 1939 told the 4th Division, with the 3rd and 5th Armies, to raise its readiness; the division headquarters moved from Jiamusi toward Boli, with parts at Hegang and Yilan [[bk:senshi-027:578-579]]."
+    },
+    {
+      "date": "1939-08-27",
+      "title": "Reserve for the Nomonhan counter-offensive",
+      "text": "Kwantung Army's late-August plan for a counter-offensive put the 2nd, 4th, 23rd and 7th Divisions abreast, and the main body of the 4th Division was among the reinforcements sent forward [[bk:senshi-027:716-717]]. Imperial General Headquarters cancelled the offensive on 3 September [[bk:senshi-027:718-719]]. The army's loss table for the whole affair shows the 4th Division with 9,841 men sortied and only 3 killed, 6 wounded and 2 missing, with 187 sick [[bk:senshi-027:713]]."
+    },
+    {
       "date": "1940-07-01",
       "title": "Joins 11th Army",
       "text": "The division moved to central China and spent the next year in sweeps north of the Yangtze and in South Henan."
+    },
+    {
+      "date": "1941-01-24",
+      "title": "Southern Henan",
+      "text": "A detachment of the division, the Okutsu Detachment, took part with the 3rd Division in the southern Henan (Yunan) operation of 24 January to 12 February 1941 [[bk:senshi-090:354-355]]."
+    },
+    {
+      "date": "1941-07-27",
+      "title": "Kantokuen reserve plan",
+      "text": "Under the 27 July 1941 contingency plan for a war with the Soviet Union, the 4th and 6th Divisions were to be pulled out of Central China and sent to north Manchuria, the 4th by early September and the 6th by late September. GHQ cancelled the plan on 9 August [[bk:senshi-090:400-401]]."
     },
     {
       "date": "1941-09",
@@ -160,6 +205,11 @@
       "text": "Imperial General Headquarters took the division from the Hubei front and sent it to assemble at Shanghai for tropical training and the southern operations [[bk:senshi-090:454-455]]."
     },
     {
+      "date": "1942-02-10",
+      "title": "Ordered to the Philippines",
+      "text": "On 10 February 1942 Imperial General Headquarters ordered the division, then at Shanghai, to the Philippines under 14th Army [[bk:macarthur-2a:111]]. It arrived in stages from late February to March, and its first elements reached the front on 13 March [[bk:macarthur-2a:112]]. It went with only 10,957 men, in three-company battalions, without anti-tank guns and with two of its four hospitals missing [[bk:rottman-conquest:68]]."
+    },
+    {
       "date": "1942-04-03",
       "title": "Breaking Bataan",
       "text": "After a massive bombardment it attacked at Mount Samat beside the 65th Brigade. The peninsula surrendered on 9 April."
@@ -167,12 +217,17 @@
     {
       "date": "1942-05-05",
       "title": "Corregidor",
-      "text": "The 61st Infantry landed at night on the island's tail with tank support. The fortress surrendered the next day."
+      "text": "The 61st Infantry landed at night on the island's tail with tank support. The fortress surrendered the next day. The current carried the first wave east of its planned beach [[bk:macarthur-2a:119]]. Colonel Sato Gempachi led the 61st Infantry and Major General Taniguchi Kureo the 4th Infantry Group on the right flank [[bk:rottman-conquest:72]]."
     },
     {
       "date": "1942-07",
       "title": "Home",
       "text": "The division returned to Osaka and was stood down."
+    },
+    {
+      "date": "1942-07",
+      "title": "Return decided",
+      "text": "Imperial General Headquarters had already planned in the spring to send the 4th Division home from the south [[bk:ness-1:46; bk:hayashi-kogun:45]]."
     },
     {
       "date": "1943-10-10",
@@ -188,6 +243,11 @@
       "date": "1945-01-14",
       "title": "To 15th Army",
       "text": "Assigned to 15th Army and sent to Thailand, where its headquarters ended the war at Lampang."
+    },
+    {
+      "date": "1945-07-07",
+      "title": "In 18th Area Army",
+      "text": "On 7 July 1945 the 15th Army left the Burma Area Army and came under the new 18th Area Army in Thailand. Ness lists the 4th and 56th Divisions in it [[bk:ness-1:63]]."
     }
   ],
   "detached": [],
@@ -215,7 +275,33 @@
     "bk:senshi-090:410-411",
     "bk:senshi-090:454-455",
     "bk:hsu-chang:334",
-    "bk:hsu-chang:346"
+    "bk:hsu-chang:346",
+    "bk:hata-jiten:344",
+    "bk:senshi-027:403-404",
+    "bk:senshi-027:578-579",
+    "bk:senshi-027:716-717",
+    "bk:senshi-027:718-719",
+    "bk:senshi-027:713",
+    "bk:senshi-090:354-355",
+    "bk:senshi-090:400-401",
+    "bk:macarthur-2a:111",
+    "bk:macarthur-2a:112",
+    "bk:macarthur-2a:119",
+    "bk:macarthur-2a:119-122",
+    "bk:rottman-conquest:68",
+    "bk:rottman-conquest:72",
+    "bk:ness-1:46",
+    "bk:ness-1:63",
+    "bk:ness-1:28",
+    "bk:hayashi-kogun:45",
+    "bk:hata-jiten:343-344",
+    "bk:drea-imperial:56",
+    "bk:peattie-battle:225",
+    "bk:peattie-battle:226",
+    "bk:senshi-090:352-353",
+    "bk:senshi-090:362-363",
+    "bk:senshi-090:408-409",
+    "bk:senshi-090:472-473"
   ],
   "uncertain": [
     "Move to Manchuria: EN dates the assignment to 10 February 1937 but has the division leaving Osaka in September 1937. JA says February and the 61st Infantry page April 1937, which is used.",
@@ -228,7 +314,8 @@
     "Corregidor: the story entry has the surrender on 6 May, which agrees with Rottman's span of the defence, 26 December 1941 to 6 May 1942 [[bk:rottman-usmc:269]]; Hayashi gives 7 May for the fall of Corregidor [[bk:hayashi-kogun:38]].",
     "Sumatra and Thailand dates: Dunnigan has the division sent to Sumatra in September 1943 and moved to Bangkok in April 1945 [[bk:dunnigan-encyc:329]]; the stays here have it sailing on 10 October 1943 (in Sumatra from November) and passing to 15th Army on 14 January 1945 [[ja:第4師団 (日本軍)]]. Hayashi's chronology lists the 4th Division as ordered mobilised in September 1943 [[bk:hayashi-kogun:187]], which fits the 'remobilised in September' reading.",
     "Commanders: Hayashi's biographies agree with Yamashita Tomoyuki from September 1939 and Kitano Kenzo from July 1940 [[bk:hayashi-kogun:240; bk:hayashi-kogun:228]].",
-    "Arrival in China: Hsu and Chang's order-of-battle chart lists the 4th Division under Kitano Kenzo among the forces at Zaoyang-Yichang in mid-April 1940, 'transferred from Manchuria in May and June', and puts part of it in southern Henan in January-February 1940 [[bk:hsu-chang:334]]; [[bk:hsu-chang:346]]. The Japanese official history has the division mobilised at Jiamusi under Yamashita Tomoyuki, attached to 11th Army on 1 July 1940 and arriving near Anlu in mid-July [[bk:senshi-090:214-215]], which agrees with the stays and commander list here; the Chinese dating (and Kitano's earlier command) is not followed."
+    "Arrival in China: Hsu and Chang's order-of-battle chart lists the 4th Division under Kitano Kenzo among the forces at Zaoyang-Yichang in mid-April 1940, 'transferred from Manchuria in May and June', and puts part of it in southern Henan in January-February 1940 [[bk:hsu-chang:334]]; [[bk:hsu-chang:346]]. The Japanese official history has the division mobilised at Jiamusi under Yamashita Tomoyuki, attached to 11th Army on 1 July 1940 and arriving near Anlu in mid-July [[bk:senshi-090:214-215]], which agrees with the stays and commander list here; the Chinese dating (and Kitano's earlier command) is not followed.",
+    "Raising date: Hata's table dates the first commander from 14 May 1888 [[bk:hata-jiten:343-344]], which is the date kept. Ness's Table 1.1 gives 14 May 1881 for the 1st to 6th Divisions [[bk:ness-1:28]], and Drea has the garrisons given division numbers in 1887 [[bk:drea-imperial:56]]."
   ],
   "weak": [
     [

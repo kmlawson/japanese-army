@@ -30,6 +30,25 @@
      ]
     },
     {
+     "from": "1937-07-22",
+     "to": "1937-07-25",
+     "place": "Beiping, with part of the division moving out toward Zhuozhou",
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d20"
+     ],
+     "ev": "beiping",
+     "note": "Under the 19 July Tianjin agreement part of the division began moving out of Beiping toward Zhuozhou from 22 July; on 24 July the rest stayed on the excuse of a shortage of trains, and units of the 132nd Division entered Beiping [[bk:senshi-086:213]].",
+     "src": [
+      "bk:senshi-086:213"
+     ]
+    },
+    {
      "from": "1937-07-26",
      "to": "1937-07-28",
      "place": "Beiping outskirts and Fengtai",
@@ -48,12 +67,34 @@
       "en:Battle of Beiping–Tianjin",
       "en:Marco Polo Bridge incident"
      ]
+    },
+    {
+     "from": "1937-07-29",
+     "to": "1937-07-29",
+     "place": "Changxindian and the road to Baoding, southwest of Beiping",
+     "ll": [
+      116.2,
+      39.84
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d20"
+     ],
+     "ev": "beiping",
+     "note": "On the night of 28 July Song Zheyuan and Feng Zhi'an left Beiping by way of Mentougou and fell back through Changxindian toward Baoding; the Chinese at Babaoshan had already withdrawn by 29 July [[bk:senshi-086:226]].",
+     "src": [
+      "bk:senshi-086:226"
+     ]
     }
    ],
-   "note": "Feng Zhi'an's division of the 29th Army; its 219th Regiment held Wanping at the Marco Polo Bridge.",
+   "note": "Feng Zhi'an's division of the 29th Army; its 219th Regiment held Wanping at the Marco Polo Bridge. In early July 1937 the Japanese order of battle put it at Xiyuan near Beiping with about 15,750 men [[bk:senshi-086:141]].",
    "src": [
     "en:Battle of Beiping–Tianjin",
-    "en:Marco Polo Bridge incident"
+    "en:Marco Polo Bridge incident",
+    "bk:senshi-086:141",
+    "bk:senshi-086:213",
+    "bk:senshi-086:226"
    ]
   },
   {
@@ -212,9 +253,10 @@
       "d5"
      ],
      "ev": "chahar",
-     "note": "Deployed at Huailai in the rear of the 13th Army; brought up to the Huanglaoyuan fighting from 16 August.",
+     "note": "Deployed at Huailai in the rear of the 13th Army; brought up to the Huanglaoyuan fighting from 16 August. Hsu and Chang's chart for the Peiping-Suiyuan Railway operations in August 1937 puts the division, under Li Xianzhou, in Gao Guizi's 17th Corps [[bk:hsu-chang:182]].",
      "src": [
-      "en:Operation Chahar"
+      "en:Operation Chahar",
+      "bk:hsu-chang:182"
      ]
     },
     {
@@ -240,7 +282,8 @@
    "note": "Li Xianzhou's division of the 17th Army (Shaanxi troops).",
    "src": [
     "en:Battle of Pingxingguan",
-    "en:Operation Chahar"
+    "en:Operation Chahar",
+    "bk:hsu-chang:182"
    ]
   },
   {
@@ -269,11 +312,31 @@
      "src": [
       "en:Operation Chahar"
      ]
+    },
+    {
+     "from": "1937-09-25",
+     "to": "1937-09-25",
+     "place": "Pingxingguan, west of the pass, northern Shanxi",
+     "ll": [
+      113.93,
+      39.33
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "On 25 September a Japanese night attack surprised the Central Army's 71st and 84th Divisions and drove them from their positions west of the pass [[bk:peattie-battle:165]].",
+     "src": [
+      "bk:peattie-battle:165"
+     ]
     }
    ],
    "note": "Gao Guizi's division of the 17th Army, from Shaanxi.",
    "src": [
-    "en:Operation Chahar"
+    "en:Operation Chahar",
+    "bk:peattie-battle:165"
    ]
   },
   {
@@ -335,12 +398,36 @@
       "en:Operation Chahar",
       "zh:抗日战争第二战区"
      ]
+    },
+    {
+     "from": "1937-10-02",
+     "to": "1937-11-02",
+     "place": "Yunzhongshan, left flank at Xinkou",
+     "ll": [
+      112.9,
+      38.7
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "The 10th Division stood in Li Mo'an's 14th Army on the left of the Xinkou line [[bk:guo-zhengmian:p0447]]; Hsu and Chang list it in the same corps [[bk:hsu-chang:196]]. The army left the line of its own accord on the night of 2 November [[bk:he-8years:p0037]].",
+     "src": [
+      "bk:guo-zhengmian:p0447",
+      "bk:hsu-chang:196",
+      "bk:he-8years:p0037"
+     ]
     }
    ],
    "note": "Central Army division said by the Chahar page to belong to Wei Lihuang's 14th Army Group.",
    "src": [
     "en:Operation Chahar",
-    "zh:抗日战争第二战区"
+    "zh:抗日战争第二战区",
+    "bk:guo-zhengmian:p0447",
+    "bk:hsu-chang:196",
+    "bk:he-8years:p0037"
    ]
   },
   {
@@ -370,12 +457,36 @@
       "en:Operation Chahar",
       "zh:抗日战争第二战区"
      ]
+    },
+    {
+     "from": "1937-10-02",
+     "to": "1937-11-02",
+     "place": "Yunzhongshan, left flank at Xinkou",
+     "ll": [
+      112.9,
+      38.7
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "The 83rd Division stood in Li Mo'an's 14th Army on the left of the Xinkou line [[bk:guo-zhengmian:p0447]]; Hsu and Chang list it in the same corps [[bk:hsu-chang:196]]. The army left the line of its own accord on the night of 2 November [[bk:he-8years:p0037]].",
+     "src": [
+      "bk:guo-zhengmian:p0447",
+      "bk:hsu-chang:196",
+      "bk:he-8years:p0037"
+     ]
     }
    ],
    "note": "Central Army division said by the Chahar page to belong to Wei Lihuang's 14th Army Group.",
    "src": [
     "en:Operation Chahar",
-    "zh:抗日战争第二战区"
+    "zh:抗日战争第二战区",
+    "bk:guo-zhengmian:p0447",
+    "bk:hsu-chang:196",
+    "bk:he-8years:p0037"
    ]
   },
   {
@@ -405,12 +516,36 @@
       "en:Operation Chahar",
       "zh:抗日战争第二战区"
      ]
+    },
+    {
+     "from": "1937-10-02",
+     "to": "1937-11-02",
+     "place": "Yunzhongshan, left flank at Xinkou",
+     "ll": [
+      112.9,
+      38.7
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "The 85th Division stood in Li Mo'an's 14th Army on the left of the Xinkou line [[bk:guo-zhengmian:p0447]]; Hsu and Chang list it in the same corps [[bk:hsu-chang:196]]. The army left the line of its own accord on the night of 2 November [[bk:he-8years:p0037]].",
+     "src": [
+      "bk:guo-zhengmian:p0447",
+      "bk:hsu-chang:196",
+      "bk:he-8years:p0037"
+     ]
     }
    ],
    "note": "Central Army division said by the Chahar page to belong to Wei Lihuang's 14th Army Group.",
    "src": [
     "en:Operation Chahar",
-    "zh:抗日战争第二战区"
+    "zh:抗日战争第二战区",
+    "bk:guo-zhengmian:p0447",
+    "bk:hsu-chang:196",
+    "bk:he-8years:p0037"
    ]
   },
   {
@@ -438,11 +573,36 @@
      "src": [
       "en:Operation Chahar"
      ]
+    },
+    {
+     "from": "1937-10-02",
+     "to": "1937-11-02",
+     "place": "Xinkou, centre of the line",
+     "ll": [
+      112.7,
+      38.6
+     ],
+     "q": "approx",
+     "r": 0,
+     "vs": [
+      "d5"
+     ],
+     "ev": "taiyuan",
+     "note": "The 72nd Division (Duan Shuhua) stood in Wang Jingguo's 19th Army, the centre group at Xinkou [[bk:guo-zhengmian:p0448]]; Hsu and Chang list the 19th Corps with the 72nd Division in Wei Lihuang's 14th Army Group [[bk:hsu-chang:196]]. The line was given up on the night of 2 November [[bk:he-8years:p0037]].",
+     "src": [
+      "bk:guo-zhengmian:p0448",
+      "bk:hsu-chang:196",
+      "bk:he-8years:p0037"
+     ]
     }
    ],
-   "note": "Chen Changjie's division, listed in Fu Zuoyi's 7th Army Group.",
+   "note": "Fu Zuoyi's 7th Army Group grouped it temporarily with the 7th Separate Brigade and the 200th and 211th Brigades in August 1937 [[bk:hsu-chang:182]]. At Xinkou it stood in the 19th Army.",
    "src": [
-    "en:Operation Chahar"
+    "en:Operation Chahar",
+    "bk:guo-zhengmian:p0448",
+    "bk:hsu-chang:196",
+    "bk:he-8years:p0037",
+    "bk:hsu-chang:182"
    ]
   },
   {
@@ -472,9 +632,10 @@
      ]
     }
    ],
-   "note": "Ma Yanshou's brigade of the 7th Army Group (a brigade; listed here as a division-level row).",
+   "note": "Ma Yanshou's brigade of the 7th Army Group (a brigade; listed here as a division-level row). Hsu and Chang list it, with the 72nd Division and the 200th and 211th Brigades, in Fu Zuoyi's temporary grouping of August 1937 [[bk:hsu-chang:182]].",
    "src": [
-    "en:Operation Chahar"
+    "en:Operation Chahar",
+    "bk:hsu-chang:182"
    ]
   },
   {
@@ -502,9 +663,10 @@
      ]
     }
    ],
-   "note": "Brigade of Fu Zuoyi's 7th Army Group (a brigade; listed here as a division-level row).",
+   "note": "Brigade of Fu Zuoyi's 7th Army Group (a brigade; listed here as a division-level row). Liu Tanfu commanded it [[bk:hsu-chang:182]].",
    "src": [
-    "en:Operation Chahar"
+    "en:Operation Chahar",
+    "bk:hsu-chang:182"
    ]
   },
   {
@@ -532,9 +694,10 @@
      ]
     }
    ],
-   "note": "Brigade of Fu Zuoyi's 7th Army Group (a brigade; listed here as a division-level row).",
+   "note": "Brigade of Fu Zuoyi's 7th Army Group (a brigade; listed here as a division-level row). Sun Lanfeng commanded it [[bk:hsu-chang:182]].",
    "src": [
-    "en:Operation Chahar"
+    "en:Operation Chahar",
+    "bk:hsu-chang:182"
    ]
   },
   {
@@ -769,9 +932,10 @@
       "d5"
      ],
      "ev": "taiyuan",
-     "note": "Agreed the ambush with the Eighth Route Army and attacked withdrawing Japanese near Dongpaochi; the Dongpaochi fight lasted to 27 September.",
+     "note": "Agreed the ambush with the Eighth Route Army and attacked withdrawing Japanese near Dongpaochi; the Dongpaochi fight lasted to 27 September. Peattie has the 71st Division counterattacking the Japanese west of the pass on 24 September, and the 71st and 84th Divisions driven from their positions there by a Japanese night attack on 25 September [[bk:peattie-battle:165]].",
      "src": [
-      "en:Battle of Pingxingguan"
+      "en:Battle of Pingxingguan",
+      "bk:peattie-battle:165"
      ]
     },
     {
@@ -797,7 +961,8 @@
    "note": "Guo Zongfen's Shanxi division, listed with the 34th Army in zh.",
    "src": [
     "en:Battle of Pingxingguan",
-    "en:Battle of Xinkou"
+    "en:Battle of Xinkou",
+    "bk:peattie-battle:165"
    ]
   },
   {
@@ -1234,17 +1399,19 @@
       "d20"
      ],
      "ev": "taiyuan",
-     "note": "zh says it fell back to Niangziguan after Shijiazhuang fell (10 October per en:Battle of Taiyuan); end date not given.",
+     "note": "From 6 October Feng Qinzai's troops, with those of Sun Lianzhong and Zeng Wanzhong, began moving into the Taihang mountain passes on the Niangziguan front [[bk:he-8years:p0037]]. zh says it fell back to Niangziguan after Shijiazhuang fell (10 October per en:Battle of Taiyuan); end date not given.",
      "src": [
       "zh:抗日战争第二战区",
-      "en:Battle of Taiyuan"
+      "en:Battle of Taiyuan",
+      "bk:he-8years:p0037"
      ]
     }
    ],
    "note": "Formed September 1937 from Feng Qinzai's 27th Route Army (42nd and 169th Divisions, per zh).",
    "src": [
     "en:Battle of Taiyuan",
-    "zh:抗日战争第二战区"
+    "zh:抗日战争第二战区",
+    "bk:he-8years:p0037"
    ]
   },
   {

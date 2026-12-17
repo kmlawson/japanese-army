@@ -41,11 +41,18 @@
    "note": "In January the division lay north of Taiyuan on the Tongpu railway. It began the advance on 12 February from Taiyuan and Qingyuan, took Fenyang about 17 February and Lishi on 24 February, reaching the Yellow River on 7 March, then security duty across the province; on 10 March it was told to guard the Taiyuan plain and the Lishi area [[bk:senshi-086:488-489;bk:senshi-086:492-493]]. The atlas map of the February-April 1938 north-west Shanxi operations has the 109th advancing from Fenyang to Lishi towards the Yellow River, with 1st Army headquarters at Taiyuan [[bk:zh-atlas:067]]; in April its headquarters is at Taiyuan, with two battalions at Yuci and a regiment at Taigu [[bk:zh-atlas:069]]. Anami took command in November 1938 [[bk:hayashi-kogun:221]]."
   },
   {
+   "from": "1939-07-05",
+   "th": "NCH",
+   "army": "a1",
+   "place": "Changzhi",
+   "note": "In the Jin-Dong operation of July 1939 the division, with the 108th and the 4th Independent Mixed Brigade, formed the northern group that attacked from 5 July against Chinese forces around Lu'an (Changzhi), which it took in mid-July [[bk:senshi-089:426-427; bk:senshi-089:428-429]]. In mid-September it handed the Lucheng-Licheng area to the 20th Division, and on 7 October it attacked Yincheng near Lu'an with about three battalions [[bk:senshi-089:432-433]]."
+  },
+  {
    "from": "1939-11",
    "th": "JPN",
    "army": "district",
    "place": "Kanazawa",
-   "note": "Returned for demobilisation."
+   "note": "Ordered home on 19 September 1939, but still in action near Lu'an in October [[bk:senshi-089:422-423; bk:senshi-089:432-433]]. Returned for demobilisation."
   }
  ],
  "regiments": [
@@ -54,7 +61,7 @@
   "119th Infantry (Tsuruga)",
   "136th Infantry (Sabae)"
  ],
- "regimentNote": null,
+ "regimentNote": "The 31st Brigade held the 69th and 107th Infantry and the 118th Brigade the 119th and 136th [[bk:senshi-086:292-293]]. Ness says the special divisions' regiments were authorised an extra machine-gun company and an anti-tank company, lifting authorised regiment strength to 3,525 [[bk:ness-1:82]]. After the division was disbanded the 69th and 107th Infantry passed to the 52nd Division, the 119th to the 53rd and the 136th to the 43rd [[bk:hata-jiten:360; bk:hata-jiten:362; bk:hata-jiten:363]].",
  "commanders": [
   {
    "name": "Yamaoka Shigeatsu",
@@ -86,9 +93,29 @@
    "text": "The division reached the city from the east as other forces attacked from the north. It reported only 93 casualties."
   },
   {
+   "date": "1937-12-26",
+   "title": "Brigade crosses the Yellow River",
+   "text": "While the rest of the division went to Shanxi, its 118th Brigade stayed with 2nd Army. It crossed the Yellow River with the 10th Division on the night of 23 December, Jinan fell on 26 December, and it took Boshan. It was ordered back to the division in January and left Jinan between 25 and 29 January 1938 [[bk:senshi-089:14-15; bk:senshi-089:16]]."
+  },
+  {
    "date": "1938-11-04",
    "title": "Ambush at Wutai",
    "text": "The Eighth Route Army attacked one of its battalions in the mountains. The division reported about 200 killed and wounded."
+  },
+  {
+   "date": "1939-03-05",
+   "title": "Jingle",
+   "text": "In the northern Shanxi sweep of 1-22 March 1939 the division took Jingle on 5 March [[bk:senshi-089:412-413]]."
+  },
+  {
+   "date": "1939-05-11",
+   "title": "Wutai operation",
+   "text": "A detachment of about four battalions took part in the sweep of the Wutai Mountains from 6 May 1939, and the Wutai area was occupied on 11 May. The division's operational area passed to the new 36th Division on 22 May [[bk:senshi-089:412-413; bk:senshi-089:414-415]]."
+  },
+  {
+   "date": "1939-10-07",
+   "title": "Last sweep at Yincheng",
+   "text": "Its last major action was the attack on Yincheng near Lu'an on 7-10 October 1939, with the 20th Division attacking at Shizhe [[bk:senshi-089:432-433]]."
   },
   {
    "date": "1939-11",
@@ -114,7 +141,27 @@
   "bk:senshi-086:366-367",
   "bk:senshi-086:370-371",
   "bk:senshi-086:438-439",
-  "bk:senshi-086:492-493"
+  "bk:senshi-086:492-493",
+  "bk:senshi-086:292-293",
+  "bk:senshi-086:288-289",
+  "bk:senshi-086:522-523",
+  "bk:senshi-089:14-15",
+  "bk:senshi-089:16",
+  "bk:senshi-089:412-413",
+  "bk:senshi-089:414-415",
+  "bk:senshi-089:422-423",
+  "bk:senshi-089:426-427",
+  "bk:senshi-089:428-429",
+  "bk:senshi-089:432-433",
+  "bk:ness-1:28",
+  "bk:ness-1:82",
+  "bk:hata-jiten:360",
+  "bk:hata-jiten:362",
+  "bk:hata-jiten:363",
+  "bk:senshi-086:442-443",
+  "bk:senshi-086:368-369",
+  "bk:senshi-086:372-373",
+  "bk:senshi-086:488-489"
  ],
  "uncertain": [
   "JA says it was first under the North China Area Army and last under 1st Army; the date of the change is not given and February 1938 is a placeholder tied to the Linfen operation.",
@@ -124,6 +171,8 @@
   "The February 1938 stay is tied to the Linfen operation, but the Chinese atlas shows the 109th that spring in the Fenyang-Lishi drive and around Taiyuan, not at Linfen [[bk:zh-atlas:067; bk:zh-atlas:069]]. It confirms 1st Army as the higher command on the map of February-April 1938 [[bk:zh-atlas:067]]. The Linfen link is therefore weaker than the stay text says, but no source gives a better date for the move from the North China Area Army to 1st Army.",
   "Hayashi's biographical digest gives Anami as commander of the 109th Division in China from November 1938 [[bk:hayashi-kogun:221]], agreeing with the commander list.",
   "Higher command: the official history lists the division under the Area Army on 31 August, under 2nd Army from 11 September and under 1st Army from 27 October [[bk:senshi-086:290-291;bk:senshi-086:332-333;bk:senshi-086:370-371]]. The earlier version of this page showed it under the Area Army throughout October; Peattie's Area Army listing is correct only for the end of August.",
-  "The Niangziguan attack: the earlier version of this page had the division's arrival on 27 October allowing a two-pronged attack; the official history says only a detachment (31st Brigade) had joined the 20th Division by 21 October and the main body reached Yuanshi on 29 October [[bk:senshi-086:368-369;bk:senshi-086:370-371]]."
+  "The Niangziguan attack: the earlier version of this page had the division's arrival on 27 October allowing a two-pronged attack; the official history says only a detachment (31st Brigade) had joined the 20th Division by 21 October and the main body reached Yuanshi on 29 October [[bk:senshi-086:368-369;bk:senshi-086:370-371]].",
+  "Departure: Senshi says the 109th was ordered home on 19 September 1939 [[bk:senshi-089:422-423]] and Ness says it was demobilised in September [[bk:ness-1:88]], yet the official history has it attacking at Yincheng on 7-10 October [[bk:senshi-089:432-433]]. The page keeps November for the departure and 24 December for the end of the unit.",
+  "Dates of raising: Hata gives 24 August 1937 for the order. The official history has the General Staff deciding on 21 August, the cabinet approving on 24 August and mobilisation day one on 26 August in one place [[bk:senshi-086:288-289]] and on 30 August in its chronology [[bk:senshi-086:522-523]]; Ness gives 11 September [[bk:ness-1:28]]. The page keeps 24 August as the date of the order."
  ]
 }

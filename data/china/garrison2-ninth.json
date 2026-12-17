@@ -743,24 +743,30 @@
    "rows": [
     {
      "from": "1942-08-15",
-     "to": "1943-05-04",
-     "place": "9th War Area, central Hunan",
+     "to": "1943-04-20",
+     "place": "Lichuan and Nanfeng, eastern Jiangxi (9th War Area)",
      "ll": [
-      113.0,
-      27.9
+      116.7,
+      27.25
      ],
      "q": "approx",
      "r": 120,
-     "note": "Moved back to the 9th War Area direction in mid-August 1942 after the Zhejiang-Jiangxi battle, cited by the Japanese staff as the reason Chinese activity dropped off; its station is not given.",
+     "note": "Taken out of the 3rd War Area after the Zhejiang-Jiangxi battle and moved to the Lichuan and Nanfeng area from the end of the middle ten days of August 1942 [[bk:senshi-055:250-251]]; Chinese radio traffic of 20 July already had its combat units ordered to Nanfeng for reorganization [[bk:senshi-055:206-207]]. The Japanese staff cited the move as the reason Chinese activity dropped off [[bk:senshi-055:198-199]]. Hsu and Chang's chart of the western Hubei battle puts it in the 33rd Army Group there in late April 1943 [[bk:hsu-chang:391]]; the date of that move is not given.",
      "src": [
-      "bk:senshi-055:198-199"
+      "bk:senshi-055:198-199",
+      "bk:senshi-055:250-251",
+      "bk:senshi-055:206-207",
+      "bk:hsu-chang:391"
      ]
     }
    ],
    "note": "Wang Yaowu's elite army.",
    "src": [
     "bk:senshi-055:198-199",
-    "bk:hsu-chang:382"
+    "bk:hsu-chang:382",
+    "bk:senshi-055:250-251",
+    "bk:senshi-055:206-207",
+    "bk:hsu-chang:391"
    ]
   },
   {
@@ -894,6 +900,7 @@
   "The Japanese 1942-43 intelligence pages (senshi-055) are too badly scanned to give a clean list of Chinese armies by place, and only the Zhejiang-Jiangxi pages were usable.",
   "The 73rd Army's war area and army group in 1943-44 differs between Chinese Wikipedia (29th Army Group, then the 24th) and the war-area charts.",
   "The 58th Army's station in winter 1943-44 differs between Chinese Wikipedia (Jinggang Mountains) and Guo (Fenyi, Zhangshu).",
-  "Where the 74th Army stood between August 1942 and May 1943 is unknown; its row is a wide approximation."
+  "Where the 74th Army stood between August 1942 and May 1943 is unknown; its row is a wide approximation.",
+  "When the 74th Army left Lichuan and Nanfeng for western Hubei is not stated: Senshi Sosho 55 has it there from August 1942, and Hsu and Chang's chart of the western Hubei battle has it in the 33rd Army Group in late April 1943."
  ]
 }

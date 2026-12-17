@@ -7,7 +7,7 @@
  "cohort": "detached",
  "home": "Fukuyama (41st Infantry)",
  "raised": "1937-10",
- "ended": "1938-04",
+ "ended": "1938-05",
  "fate": "merged",
  "fateNote": "Returned to the 5th Division, spring 1938",
  "tag": "Crossed the Yangtze to close the trap at Nanjing",
@@ -17,7 +17,7 @@
    "th": "NCH",
    "army": "a10",
    "place": "Tanggu",
-   "note": "Taken from the 5th Division in north China and shipped south."
+   "note": "Taken from the 5th Division in north China and shipped south. It was attached to the 10th Army by order of 20 October 1937, made up of the 9th Brigade less the 11th Infantry, most of the 3rd Independent Mountain Artillery Regiment, and engineers [[bk:senshi-086:391]]."
   },
   {
    "from": "1937-11-05",
@@ -27,21 +27,21 @@
    "note": "Landed near Jinshanwei with the 10th Army, behind the Chinese front at Shanghai."
   },
   {
-   "from": "1937-12-14",
+   "from": "1937-12-13",
    "th": "CCH",
    "army": "a10",
    "place": "Pukou",
-   "note": "Crossed the Yangtze and took Pukou opposite Nanjing."
+   "note": "Crossed the Yangtze at Cihu on 11 December to cut the escape north, and took Pukou opposite Nanjing on 13 December [[bk:senshi-086:424-425; bk:senshi-086:428-429]]."
   },
   {
-   "from": "1938-02-14",
+   "from": "1938-01-14",
    "th": "NCH",
    "army": "nca",
-   "place": "Pukou → Linyi",
-   "note": "Moved north to rejoin the 5th Division when 10th Army was abolished; the 41st Infantry was at Xuzhou by May.",
+   "place": "Qingdao → Tancheng",
+   "note": "Ordered back to the North China Area Army on 31 December 1937 to land at Qingdao. The navy took the town on 10 January and the detachment (the 9th Brigade of the 5th Division) landed its leading echelon on 14 January and returned to the 5th Division [[bk:senshi-086:442-443]]. In April and May 1938 a Kunisaki Detachment of the 5th Division took part in the southern Shandong operations and attacked Beilaogou, near Tancheng, from 10 May [[bk:senshi-089:54; bk:senshi-089:60]]; the 41st Infantry was at Xuzhou by May.",
    "at": [
-    "1938-02-14",
-    "1938-03-15"
+    "1938-01-14",
+    "1938-05-10"
    ]
   }
  ],
@@ -65,9 +65,19 @@
    "text": "The detachment landed near Jinshanwei with the 10th Army, behind the Chinese front at Shanghai."
   },
   {
+   "date": "1937-12-11",
+   "title": "Crosses at Cihu",
+   "text": "The detachment crossed the Yangtze at Cihu to cut the Chinese escape north of Nanjing [[bk:senshi-086:424-425]]."
+  },
+  {
    "date": "1937-12-13",
    "title": "Pukou",
    "text": "It occupied Pukou less than a day after the Chinese commander, Tang Shengzhi, crossed the Yangtze and escaped through the town [[en:Battle of Nanking]]."
+  },
+  {
+   "date": "1938-01-14",
+   "title": "Lands at Qingdao",
+   "text": "Ordered back to North China at the end of December, it landed at Qingdao on 14 January 1938, four days after the navy took the town, and rejoined the 5th Division [[bk:senshi-086:442-443]]."
   }
  ],
  "detached": [],
@@ -77,7 +87,7 @@
  },
  "mergeTo": {
   "unit": "d5",
-  "date": "1938-04"
+  "date": "1938-05"
  },
  "sources": [
   "ja:第10軍 (日本軍)",
@@ -85,14 +95,20 @@
   "en:Battle of Nanking",
   "en:Tenth Army (Japan)",
   "bk:hayashi-kogun:142",
-  "bk:rottman-usmc:374"
+  "bk:rottman-usmc:374",
+  "bk:senshi-086:391",
+  "bk:senshi-086:424-425",
+  "bk:senshi-086:428-429",
+  "bk:senshi-086:442-443",
+  "bk:senshi-089:54",
+  "bk:senshi-089:60"
  ],
  "uncertain": [
   "The landing day is that of the 10th Army as a whole.",
-  "The return to the 5th Division is dated from the abolition of the 10th Army on 14 February 1938; the regiment was at Xuzhou by May.",
+  "The return to the 5th Division follows the Senshi Sosho: ordered back to the North China Area Army on 31 December 1937 and landed at Qingdao on 14 January 1938 [[bk:senshi-086:442-443]]. The name Kunisaki Detachment is still used for a 5th Division group until mid-May 1938 [[bk:senshi-089:60]], so the end date is the last mention.",
   "The 41st Infantry's page says the regiment pursued towards Nanjing but did not attack the city itself.",
   "The Pukou date and the escape of the Chinese commander come from the EN Nanking article alone [[en:Battle of Nanking]]. The JA 10th Army and 41st Infantry pages do not mention Pukou.",
-  "The move north is inferred: JA lists the detachment under 10th Army in February 1938 and the 41st Infantry at Xuzhou in May [[ja:第10軍 (日本軍); ja:歩兵第41連隊]]. The Linyi arrival date is a guess; the detachment is merged into the 5th Division in April 1938.",
+  "Place on the move north: Senshi gives Qingdao for the landing and Tancheng for the May fighting at Beilaogou [[bk:senshi-086:442-443; bk:senshi-089:60]]; in April the detachment appears coming from the Donghai-Haizhou side [[bk:senshi-089:54]]. Linyi, used before, was an inference and is dropped. The route between January and May is not described.",
   "Name clash: Hayashi describes a \"Kunisaki Detachment\" holding the north of Okinawa against the US Marine divisions in April 1945 [[bk:hayashi-kogun:142]]. That is a different formation from this 1937 detachment; it is probably the Kunigami Detachment (the 2nd Infantry Unit), which Rottman lists with the 44th Independent Mixed Brigade, its 1st Battalion on Ie Shima and its 2nd on the Motobu Peninsula [[bk:rottman-usmc:374]]. The identification with Kunigami is an inference, not stated in either book. It is not drawn on this detachment's ribbon."
  ]
 }

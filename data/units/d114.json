@@ -55,18 +55,25 @@
    "note": "Removed from 10th Army by order on 10 February and attached to the North China Area Army, which told it on 12 February to wait in the Beijing-Tianjin region, north of the Baoding-Cangzhou line, for Imperial HQ's use. It left on 12 February by way of Shanghai, Dagu and Beijing and reached Baoding at the end of the month [[bk:senshi-086:484-485;bk:senshi-086:486-487]]."
   },
   {
-   "from": "1938-04",
+   "from": "1938-04-08",
    "th": "NCH",
    "army": "nca",
    "place": "Shandong",
-   "note": "Moved on to Shandong and the Xuzhou campaign, then security duty. The month is an assumption from the start of the Xuzhou campaign; the official history volume reaches only February [[bk:senshi-086:486-487]]."
+   "note": "Moved on to Shandong and the Xuzhou campaign. Its main body was attached to 2nd Army on 8 April, with about four battalions going to the 10th Division [[bk:senshi-089:53]]; it relieved the 10th Division's front from 13 May [[bk:senshi-089:64]]."
+  },
+  {
+   "from": "1938-05-21",
+   "th": "NCH",
+   "army": "nca",
+   "place": "Xuzhou",
+   "note": "The Oku Detachment, drawn from several regiments, crossed the Grand Canal on 18 May and reached Daquan on 20 May; by the evening of 21 May the main body had massed near Xuzhou, where the division agreed with the 13th Division, already in the city, on garrison duty [[bk:senshi-089:65]]."
   },
   {
    "from": "1938-11",
    "th": "NCH",
    "army": "a12",
    "place": "Shandong",
-   "note": "One of the two divisions first assigned to 12th Army."
+   "note": "One of the two divisions first assigned to 12th Army. In early 1939 it held Taierzhuang and Linyi [[bk:senshi-089:416]]; the 32nd Division took over its area from mid-May 1939 [[bk:senshi-089:408]]. It was ordered home to Japan on 22 July 1939 [[bk:senshi-089:408]]."
   }
  ],
  "regiments": [
@@ -75,7 +82,7 @@
   "115th Infantry (Takasaki)",
   "150th Infantry (Matsumoto)"
  ],
- "regimentNote": null,
+ "regimentNote": "In May 1938 it had two brigades: the 127th (66th and 102nd Infantry) and the 128th (115th and 150th) [[bk:senshi-089:65]].",
  "commanders": [
   {
    "name": "Suematsu Shigeharu",
@@ -92,19 +99,19 @@
  "summary": "A reserve division from the northern Kanto that landed at Hangzhou Bay in November 1937 and fought its way to Nanjing. It moved to North China in early 1938 for the Xuzhou campaign and did garrison duty there until it was disbanded. A second 114th Division, raised in Shanxi in July 1944, is a separate unit (d114b).",
  "story": [
   {
-   "date": "1937-11-10",
-   "title": "Hangzhou Bay",
-   "text": "The division left Osaka on 30 October. Faulty landing craft stretched the unloading to five days."
-  },
-  {
    "date": "1937-11",
    "title": "South-west of Lake Tai",
    "text": "Sichuanese troops with hidden mountain guns ambushed it in a narrow valley and caused heavy losses before withdrawing."
   },
   {
+   "date": "1937-11-10",
+   "title": "Hangzhou Bay",
+   "text": "The division left Osaka on 30 October. Faulty landing craft stretched the unloading to five days."
+  },
+  {
    "date": "1937-12-10",
    "title": "Nanjing",
-   "text": "With the 6th Division it stormed the heights guarding the southern gates in the night attack of 10 December [[bk:peattie-battle:178]]. On 13 December its chief of staff ordered two-storey buildings in the south-east sector burned to clear resistance during the street fighting [[bk:peattie-battle:179]]."
+   "text": "With the 6th Division it stormed the heights guarding the southern gates in the night attack of 10 December [[bk:peattie-battle:178]]. On 13 December its chief of staff ordered two-storey buildings in the south-east sector burned to clear resistance during the street fighting [[bk:peattie-battle:179]]. Guo's Chinese history of the front-line battles claims that on 13 December the division bayoneted 1,354 prisoners taken at Yuhuatai; this comes from that one account alone [[bk:guo-zhengmian:p0585]]."
   },
   {
    "date": "1938-02-12",
@@ -112,9 +119,14 @@
    "text": "Transferred to the North China Area Army and held near Baoding as a reserve at first; it later fought in the Xuzhou campaign and then guarded occupied territory [[bk:senshi-086:486-487]]."
   },
   {
+   "date": "1938-05-21",
+   "title": "Xuzhou",
+   "text": "After taking over the 10th Division's front, the Oku Detachment crossed the Grand Canal and rushed to Xuzhou, which the division garrisoned with the 13th Division from 21 May [[bk:senshi-089:65]]."
+  },
+  {
    "date": "1939-07-22",
    "title": "Disbanded",
-   "text": "The order came in July. Its commander, Numata, died on 12 August while the division was winding up."
+   "text": "The division was ordered home to Japan on 22 July [[bk:senshi-089:408]]. Its commander, Numata, died on 12 August while the division was winding up."
   }
  ],
  "detached": [],
@@ -136,7 +148,19 @@
   "bk:senshi-086:422-423",
   "bk:senshi-086:430-431",
   "bk:senshi-086:484-485",
-  "bk:guo-zhengmian:p0529"
+  "bk:guo-zhengmian:p0529",
+  "bk:senshi-086:390-391",
+  "bk:senshi-086:420-421",
+  "bk:senshi-086:424-425",
+  "bk:senshi-086:486-487",
+  "bk:senshi-089:53",
+  "bk:senshi-089:64",
+  "bk:senshi-089:65",
+  "bk:senshi-089:416",
+  "bk:senshi-089:408",
+  "bk:guo-zhengmian:p0585",
+  "bk:hata-jiten:352",
+  "bk:hata-jiten:506"
  ],
  "uncertain": [
   "JA gives abolition on 22 July 1939 [[ja:第114師団 (日本軍)]]; EN says the division returned to Japan in September 1939 [[en:114th Division (Imperial Japanese Army)]], so `ended` is the order date and the actual return came later.",
@@ -148,6 +172,7 @@
   "Ness says the 114th was demobilised in August 1939 [[bk:ness-1:88]]; EN says September and JA's order is 22 July. The unit file keeps the order date.",
   "The Chinese atlas shows the 114th Division on the north shore of Hangzhou Bay with the 18th Division and the Kunizaki Detachment [[bk:zh-atlas:076]]; this agrees with the Tenth Army landing, and the atlas map gives no date.",
   "Landing: the earlier version of this page dated the landing to 5 November over five days; the official history has the first-wave landing (6th, 18th) on 5 November and the 114th ashore only from about 10 November after delays [[bk:senshi-086:390-391;bk:senshi-086:402-403]].",
-  "Move north: the earlier version of this page had the division in Shandong from 10 February; the official history has it at Baoding at the end of February [[bk:senshi-086:486-487]]. Its Shandong and Xuzhou stay now starts in April, an assumed month."
+  "Move north: the earlier version of this page had the division in Shandong from 10 February; the official history has it at Baoding at the end of February [[bk:senshi-086:486-487]]. Its main body was attached to 2nd Army on 8 April [[bk:senshi-089:53]], which starts the Shandong stay.",
+  "Hata's tables give 12 August 1939 as the end of Numata's term, mark it with the death sign, and note demobilisation in September [[bk:hata-jiten:352]]; his unit table gives 22 October 1937 for raising [[bk:hata-jiten:506]]. The site keeps the Senshi 089 home order of 22 July 1939 [[bk:senshi-089:408]] and the 12 October 1937 mobilisation order [[bk:senshi-086:388-389]]."
  ]
 }

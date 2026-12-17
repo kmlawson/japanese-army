@@ -379,7 +379,8 @@
     "bk:ness-1:426",
     "en:Hainan Island Operation",
     "ja:第五艦隊 (日本海軍)",
-    "ja:大田実"
+    "ja:大田実",
+    "bk:ness-1:391"
    ],
    "uncertain": [
     "No source names the town where the base force had its headquarters, so every row is placed at the middle of the island. [[ja:海軍根拠地隊]]",
@@ -525,7 +526,8 @@
     "ja:大田実",
     "ja:第五艦隊 (日本海軍)",
     "en:Hainan Island Operation",
-    "bk:ness-1:426"
+    "bk:ness-1:426",
+    "bk:ness-1:401"
    ],
    "uncertain": [
     "Date of the Sanya landing: 11 February in the English page, operation begun 12 February and the occupation on 14 February in the Japanese page. [[en:Hainan Island Operation]];[[ja:第五艦隊 (日本海軍)]]",
@@ -878,7 +880,8 @@
     "en:Battle of Shanghai",
     "bk:ness-1:390",
     "ja:支那方面艦隊",
-    "ja:ミリ環礁"
+    "ja:ミリ環礁",
+    "ja:日本海軍空挺部隊"
    ],
    "uncertain": [
     "Strength before the 1937 battle is given as about 2,400 in Shanghai on one page and as 2,200 (plus 300 from Hankou and 1,200 sent from Kure and Sasebo) on another. [[ja:上海海軍特別陸戦隊]][[ja:第二次上海事変]]",
@@ -950,7 +953,8 @@
     "ja:上海海軍特別陸戦隊",
     "ja:第二次上海事変",
     "bk:ness-1:410",
-    "ja:支那方面艦隊"
+    "ja:支那方面艦隊",
+    "en:Special Naval Landing Forces"
    ],
    "uncertain": [
     "The Hankou garrison between August 1937 and November 1939 is not described in the cached pages; the 1939 row rests on the base force becoming the Hankou Area Special Base Force. [[ja:支那方面艦隊]]",
@@ -1430,7 +1434,8 @@
     "ja:海軍根拠地隊",
     "ja:遣支艦隊",
     "ja:支那方面艦隊",
-    "bk:ness-1:410"
+    "bk:ness-1:410",
+    "bk:ness-1:398"
    ],
    "uncertain": [
     "The China Area Fleet page names the Yokosuka 2nd SNLF and the 1st Defense Unit as the units merged in 1939; the Yokosuka 2nd SNLF later took part in the Borneo landings. [[ja:支那方面艦隊]][[bk:ness-1:398]]"
@@ -1530,7 +1535,8 @@
     "ja:海軍根拠地隊",
     "ja:遣支艦隊",
     "ja:支那方面艦隊",
-    "ja:香港の戦い"
+    "ja:香港の戦い",
+    "bk:ness-1:410"
    ],
    "uncertain": [
     "Ness does not list Canton or Hong Kong among the China coast special base forces. [[bk:ness-1:410]]"
@@ -3163,7 +3169,7 @@
    "commanders": [
     [
      "1941-11-20",
-     "Rear Admiral Irifune Naozaburo (入船直三郎)",
+     "Rear Admiral Irifune Naosaburo (入船直三郎)",
      ""
     ],
     [
@@ -3202,7 +3208,8 @@
     "ja:南遣艦隊",
     "bk:rottman-conquest:72",
     "ja:ダバオ誤報事件",
-    "ja:スールー諸島の戦い"
+    "ja:スールー諸島の戦い",
+    "ja:フィリピンの戦い (1941年-1942年)"
    ],
    "uncertain": [
     "Rottman says the 32d Naval Base Force landed on the north coast of Mindanao on 2 March 1942 and gives no place; Cagayan is a guess. [[bk:rottman-conquest:72]]",
@@ -3401,11 +3408,12 @@
    "note": "Corregidor fortress, 1945.",
    "src": [
     "ja:ルソン島の戦い",
-    "bk:dunnigan-encyc:182"
+    "bk:dunnigan-encyc:182",
+    "bk:edgerton-warriors:293"
    ],
    "uncertain": [
     "The Japanese Luzon page gives no date for the force's formation or arrival, so the first row is approximate; it also gives the Corregidor garrison as 1,500 army and 3,000 navy, while Edgerton gives a 5,000-man garrison. [[ja:ルソン島の戦い]][[bk:edgerton-warriors:293]]",
-    "The island point and the Bataan landing point are map placements from general knowledge. The 'end' date is the Kembu and Nagayoshi groups' surrender in early September. [[ja:ルソン島の戦い]]",
+    "The Corregidor point is the one the site gazetteer and the Luzon battle page use for the island. The Bataan point is an approximate position on the peninsula, not a place named in the Japanese Luzon page. The 'end' date is the Kembu and Nagayoshi groups' surrender in early September. [[ja:ルソン島の戦い]]",
     "Dunnigan says the Japanese had built the garrison up to some 6,000 men by 1945 and that nearly all were killed; the Japanese Luzon page gives 4,500 and Edgerton 5,000. [[bk:dunnigan-encyc:182]]"
    ],
    "kind": "navy",
@@ -3433,7 +3441,7 @@
      120.4,
      15.2,
      "Lieutenant General Tsukada dissolves the Kembu Group and decides on guerrilla war; the navy troops still under control number about 2,400",
-     false
+     true
     ],
     [
      "1945-06",
@@ -3471,7 +3479,7 @@
     "ja:ルソン島の戦い"
    ],
    "uncertain": [
-    "The Japanese Luzon page gives no date for the flotilla's ground force joining the Kembu Group or for its place, so the first row is approximate; the Clark point and the mountain point are map placements from general knowledge. The 'end' date is the Kembu Group's surrender in early September. [[ja:ルソン島の戦い]]"
+    "The Japanese Luzon page gives no date for the flotilla's ground force joining the Kembu Group or for its place, so the first row is approximate. The Clark point is the Clark Field point used on the Luzon battle page; the mountain point is an approximate position west of the airfields, where the page puts the Kembu Group's mountain positions. The 'end' date is the Kembu Group's surrender in early September. [[ja:ルソン島の戦い]]"
    ],
    "kind": "navy",
    "into": ""
@@ -3556,7 +3564,8 @@
     "bk:ness-1:391",
     "bk:ness-1:397",
     "bk:ness-1:398",
-    "bk:ness-1:417"
+    "bk:ness-1:417",
+    "ja:海軍根拠地隊"
    ],
    "uncertain": [
     "The English Ambon page names its commander as Kunito Hatakeyama; the base-force list has a Hatakeyama Koichiro commanding the 24th Special Base Force. [[en:Battle of Ambon]][[ja:海軍根拠地隊]]",
@@ -3646,7 +3655,8 @@
     "en:Battle of Balikpapan (1942)",
     "bk:ness-1:397",
     "bk:ness-1:417",
-    "bk:morton-strategy:167"
+    "bk:morton-strategy:167",
+    "bk:ness-1:391"
    ],
    "uncertain": [
     "Ness says the first-generation SNLFs of 1937 were deactivated after a few months, so the 1941 unit with this name may be a new raising. [[bk:ness-1:391]]",
@@ -3711,7 +3721,9 @@
     "bk:rottman-conquest:77",
     "bk:ness-1:397",
     "bk:ness-1:398",
-    "en:Battle of Manado"
+    "en:Battle of Manado",
+    "bk:ness-1:391",
+    "ja:海軍根拠地隊"
    ],
    "uncertain": [
     "Ness says the first-generation SNLFs of 1937 were deactivated after a few months, so the 1941 unit with this name may be a new raising. [[bk:ness-1:391]]",
@@ -3793,7 +3805,8 @@
     "bk:ness-1:397",
     "bk:ness-1:417",
     "ja:海軍根拠地隊",
-    "en:Battle of Manado"
+    "en:Battle of Manado",
+    "bk:ness-1:398"
    ],
    "uncertain": [
     "The Kendari and Makassar dates are those of the Celebes landings generally; Ness and Rottman give the units there only as the Sasebo Combined SNLF. [[bk:ness-1:398]][[bk:rottman-conquest:77]]",

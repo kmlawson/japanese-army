@@ -42,6 +42,11 @@
    "date": "1945-07-07",
    "title": "Raised to area army",
    "text": "The 15th Army, driven out of Burma, comes under its command. Kogun's list of deployments at the end of the war names Nakamura Akito as commander and shows the 15th Army (Katamura Shihachi), badly mauled at Imphal, under him [[bk:hayashi-kogun:136]]."
+  },
+  {
+   "date": "1945-07-14",
+   "title": "Chiefs of staff",
+   "text": "Hanaya Tadashi was chief of staff of the 39th Army and then of the 18th Area Army, which Hata dates from 14 July 1945 [[bk:hata-jiten:116; bk:hata-jiten:329]]. The vice chief was Hamada Hitoshi [[bk:hata-jiten:116; bk:hata-jiten:329]]."
   }
  ],
  "orbat": [
@@ -64,12 +69,29 @@
   "bk:ness-1:63",
   "bk:hayashi-kogun:136",
   "bk:hayashi-kogun:186",
-  "bk:hayashi-kogun:187"
+  "bk:hayashi-kogun:187",
+  "bk:hata-jiten:116",
+  "bk:hata-jiten:329",
+  "bk:hata-jiten:501",
+  "bk:hata-jiten:503"
  ],
  "uncertain": [
   "The period covers its predecessors: Thailand Garrison Army to 14 December 1944, then 39th Army to 7 July 1945.",
   "English lists only the 15th Army's headquarters relationship; its divisions are taken from the Japanese page.",
   "Ness lists the 18th Area Army on 7 July 1945 as the 15th Army (4th and 56th Divisions) plus the 15th, 22nd, 37th and 53rd Divisions [[bk:ness-1:63]]. The site gives the 37th to the 38th Army and the 53rd to the Burma Area Army, and Ness elsewhere puts the 22nd in Indochina [[bk:ness-1:63]]. The Japanese page list is used [[ja:第18方面軍 (日本軍)]].",
-  "Kogun's war diary lists the renaming of the Thailand Occupation Army headquarters as the 39th Army, and of the Indochina Occupation Army as the 38th Army, among the December 1943 entries [[bk:hayashi-kogun:187]]; the Japanese page used here dates the 39th Army to 14 December 1944. Contradictory evidence; the 38th Army renaming may be the 1943 event."
+  "Kogun's war diary lists the renaming of the Thailand Occupation Army headquarters as the 39th Army, and of the Indochina Occupation Army as the 38th Army, among the December 1943 entries [[bk:hayashi-kogun:187]]; the Japanese page used here dates the 39th Army to 14 December 1944. Contradictory evidence; the 38th Army renaming may be the 1943 event.",
+  "Hata dates the 18th Area Army from 7 July 1945 in his unit table and 14 July in the headquarters table, where he also starts Nakamura Aketo and Hanaya Tadashi [[bk:hata-jiten:501; bk:hata-jiten:329]]; Ness has 7 July [[bk:ness-1:63]]. Hata's three Bangkok commands are the Thailand Garrison Army (4 January 1943), the 39th Army (11 December 1944) and the area army [[bk:hata-jiten:503]]; the site gives 14 December 1944 for the 39th Army and keeps the lineage dates."
+ ],
+ "hqs": [
+  {
+   "from": "1943-01-04",
+   "place": null,
+   "note": "The Thailand Garrison Army was ordered on 4 January 1943 [[bk:hayashi-kogun:186]]; the sources used here do not place its headquarters before its last station."
+  },
+  {
+   "from": "1944-12-11",
+   "place": "Bangkok",
+   "note": "Hata gives Bangkok as the last station of the Thailand Garrison Army, abolished 11 December 1944, of the 39th Army that followed it, and of the 18th Area Army raised in July 1945 [[bk:hata-jiten:503; bk:hata-jiten:501]]."
+  }
  ]
 }

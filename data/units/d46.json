@@ -31,7 +31,14 @@
    "th": "DEI",
    "army": "a19",
    "place": "Sumbawa and Sumba",
-   "note": "The 147th Infantry arrived and headquarters was set up on Sumbawa. The 145th Infantry never came. Hayashi names the 5th, 46th and 48th Divisions as the core of the 19th Army under Second Area Army [[bk:hayashi-kogun:78]]."
+   "note": "The 147th Infantry arrived and headquarters was set up on Sumbawa. The 145th Infantry never came. Hayashi names the 5th, 46th and 48th Divisions as the core of the 19th Army under Second Area Army [[bk:hayashi-kogun:78]]. MacArthur's Reports say the 19th Army's Banda-Flores sector was reinforced in February 1944 by the 46th Division (less the 145th Infantry) on Soemba [[bk:macarthur-2a:252]], and their Plate 64 shows the division at Flores on 21 April 1944 [[bk:macarthur-2a:254]]."
+  },
+  {
+   "from": "1945-01",
+   "th": "DEI",
+   "army": "a19",
+   "place": "Flores, Lesser Sundas",
+   "note": "Ness has the division moving from Soemba to Flores in January 1945 and then to Singapore [[bk:ness-1:144]]."
   },
   {
    "from": "1945-04",
@@ -73,6 +80,11 @@
    "text": "The division was assigned to the defence of the Indies; its artillery regiment stayed in Japan."
   },
   {
+   "date": "1943-11",
+   "title": "Made an island-defence division",
+   "text": "War Office order A-106 of November 1943 converted the 46th, with the 14th and 29th Divisions, to the ocean type in place of three China divisions that could not be spared. Unlike the others, all three of its regiments were island-defence type, with no amphibious regiment and no sea transport unit [[bk:ness-1:142]]."
+  },
+  {
    "date": "1944-06",
    "title": "A regiment goes to Iwo Jima",
    "text": "With no way to reach the division, the 145th Infantry joined the Iwo Jima garrison. It was annihilated in early 1945."
@@ -91,13 +103,23 @@
   "ja:第7方面軍 (日本軍)",
   "bk:ness-1:38",
   "bk:hayashi-kogun:78",
-  "bk:dunnigan-encyc:330"
+  "bk:dunnigan-encyc:330",
+  "bk:hata-jiten:504",
+  "bk:morton-strategy:555",
+  "bk:ness-1:144",
+  "bk:macarthur-2a:252",
+  "bk:macarthur-2a:254",
+  "bk:ness-1:142",
+  "bk:ness-1:51"
  ],
  "uncertain": [
   "EN lands the 123rd Infantry on Sumba in late November 1943; JA says Sumbawa, before or about two months ahead of the 147th.",
-  "The transfer from 16th to 19th Army is undated (\"soon\" in EN); February 1944 is a guess.",
+  "The transfer from 16th to 19th Army is undated (\"soon\" in EN); February 1944 is a guess. Morton lists the 46th Division among the reinforcements sent from Japan to the 2nd Area Army's zone in the last months of 1943 [[bk:morton-strategy:555]], and Hayashi lists it in the 19th Army [[bk:hayashi-kogun:78]]; neither dates the transfer.",
   "Formal transfer to the Seventh Area Army followed the end of 19th Army (28 February or 1 March 1945).",
-  "Ness's table gives 4 May 1943 for the raising [[bk:ness-1:38]]; JA and EN give 14 May, the date of the order for the 42nd, 43rd, 46th and 47th [[ja:第46師団 (日本軍); en:46th Division (Imperial Japanese Army)]]. The cause of the difference is unclear; 14 May is used.",
-  "Detached regiment: Dunnigan says the 143rd Infantry went to the Bonin Islands [[bk:dunnigan-encyc:330]], whereas EN/JA (used here) name the 145th Infantry, which went to Iwo Jima; the 145th is kept. Dunnigan also puts the move to the Lesser Sundas in early 1944, against the October-November 1943 sailing here."
+  "Ness's table gives 4 May 1943 for the raising [[bk:ness-1:38]] and Hata's table of end-of-war units gives the same day [[bk:hata-jiten:504]]; JA and EN give 14 May, the date of the order for the 42nd, 43rd, 46th and 47th [[ja:第46師団 (日本軍); en:46th Division (Imperial Japanese Army)]]. 14 May is used: a raising on 4 May would come ten days before that order, and the two tables may not be independent. The cause of the difference is not clear.",
+  "Detached regiment: Dunnigan says the 143rd Infantry went to the Bonin Islands [[bk:dunnigan-encyc:330]], whereas EN/JA (used here) name the 145th Infantry, which went to Iwo Jima; the 145th is kept. Dunnigan also puts the move to the Lesser Sundas in early 1944, against the October-November 1943 sailing here. Ness also names the 145th, shipped to Iwo Jima and destroyed there [[bk:ness-1:144]].",
+  "Where the division sat: EN and JA name Sumbawa and Sumba. Ness has it on Soemba from October 1943 and on Flores from January 1945 [[bk:ness-1:144]]. MacArthur's text has it on Soemba from February 1944 [[bk:macarthur-2a:252]], and Plate 64 shows it at Flores on 21 April 1944 [[bk:macarthur-2a:254]]. Neither book names Sumbawa.",
+  "Order A-106: Ness dates the War Office order to 16 November 1943 on one page [[bk:ness-1:142]] and 18 November on another [[bk:ness-1:51]].",
+  "End of the war: Hata's table of end-of-war units gives Taiping, Malaya, as the division's last location [[bk:hata-jiten:504]]; EN and JA, used here, say Kluang."
  ]
 }

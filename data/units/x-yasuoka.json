@@ -6,18 +6,18 @@
  "kind": "detachment",
  "cohort": "detached",
  "home": "Manchuria (Kwantung Army)",
- "raised": "1939-06",
+ "raised": "1939-06-19",
  "ended": "1939-07",
  "fate": "dissolved",
- "fateNote": "Dissolved after 9 July 1939",
+ "fateNote": "Deactivation ordered 9 July 1939 but put off; tank regiments released 26 July and back at Kungchuling on 1 August",
  "tag": "Japan's armoured gamble at Nomonhan",
  "stays": [
   {
-   "from": "1939-06",
+   "from": "1939-06-20",
    "th": "MAN",
    "army": "kwantung",
-   "place": "Nomonhan / Khalkhin Gol",
-   "note": "Tank force attached to the 23rd Division for the July offensive."
+   "place": "Gongzhuling → Arxan → Handagai → Khalkhin Gol",
+   "note": "Formed from the two tank regiments at Kungchuling. Went by rail to Arshaan and by road to Handagai, then north to the 23rd Division, which was ordered on 25 June to take command. Fought on the east bank of the Halha and Holsten. Released from the front on 26 July and back at Kungchuling on 1 August."
   }
  ],
  "regiments": [
@@ -25,7 +25,7 @@
   "4th Tank Regiment",
   "64th Infantry (23rd Division), part"
  ],
- "regimentNote": "Also had a battalion of the 28th Infantry, the 24th Engineer Regiment and a battalion of the 13th Field Artillery.",
+ "regimentNote": "Also had the 2nd Battalion of the 28th Infantry, the 24th Engineer Regiment, the 1st Independent Field Artillery Regiment, a battalion of the 13th Field Artillery and the 3rd Motor Transport Regiment of about 120 trucks. Komatsubara attached the 64th Infantry, less its 3rd Battalion, to it in the last days of June [[bk:coox-nomonhan:353]] [[bk:coox-nomonhan:365]].",
  "commanders": [
   {
    "name": "Yasuoka Masaomi",
@@ -33,18 +33,43 @@
    "from": "1939-06"
   }
  ],
- "strengthNote": "Lost over half its armour in the July attack.",
- "summary": "The Kwantung Army's two tank regiments were meant to work with infantry, guns and engineers on the east bank of the Khalkhin Gol. The other arms could not keep pace, so the tanks went in largely alone. The attack failed at heavy cost and the detachment was dissolved within days [[bk:ness-1:289]].",
+ "strengthNote": "Of 73 light and medium tanks committed in July, 13 were wrecked beyond repair and 41 to 44 (about 60 percent) were put out of action at some time. Men lost to 10 July came to 139, about 14 percent, with 15 of the 170 tank commanders killed [[bk:coox-nomonhan:425]].",
+ "summary": "The Kwantung Army's two tank regiments were meant to work with infantry, guns and engineers on the east bank of the Khalkhin Gol. The other arms could not keep pace, so the tanks went in largely alone. The attack failed at heavy cost [[bk:ness-1:289]]. The army ordered the detachment deactivated on 9 July, put the order off when Yasuoka protested, and released the tanks on 26 July [[bk:coox-nomonhan:419]] [[bk:coox-nomonhan:424]].",
  "story": [
+  {
+   "date": "1939-06-20",
+   "title": "Born in one night",
+   "text": "Tsuji recast a plan to attach the two Kungchuling tank regiments to a division into an all-motorized detachment after Noguchi objected that infantry without trucks would slow the armor. In Noguchi's words it was born in one night. The alert order went out on the evening of 19 June and the trains left Kungchuling at 9 a.m. on the 20th [[bk:coox-nomonhan:353]] [[bk:coox-nomonhan:354]]."
+  },
+  {
+   "date": "1939-06-24",
+   "title": "Mud on the road to Handagai",
+   "text": "Heavy rain from 23 June turned the track from Arshaan into a quagmire. Trucks advanced as little as a kilometer a day and tanks had to tow them. The Halha crossing chosen for the tanks proved too wide and deep to ford [[bk:coox-nomonhan:355]] [[bk:coox-nomonhan:356]]."
+  },
   {
    "date": "1939-07-02",
    "title": "Night attack",
-   "text": "Tanks advanced in the dark to avoid Soviet guns on the high west bank. They could not reach the Kawatama Bridge and lost more than half their armour [[en:Battles of Khalkhin Gol]]. Ness says the infantry and artillery could not be synchronised with them and the tanks fought alone [[bk:ness-1:289]]."
+   "text": "Yasuoka decided on his own to attack the Halha-Holsten confluence on the evening of 2 July, not the next morning as the 23rd Division had ordered, because air reports suggested the Soviets were pulling back [[bk:coox-nomonhan:367]]. His commanders lost touch with each other and with higher headquarters in the dark [[bk:coox-nomonhan:380]]. Ness says the infantry and artillery could not be synchronised with the tanks and the tanks fought alone [[bk:ness-1:289]]."
+  },
+  {
+   "date": "1939-07-07",
+   "title": "Dusk assault",
+   "text": "After a 30-minute barrage Yasuoka launched a dusk assault on 7 July with Kobayashi's infantry in front and the tanks held back. By the 8th the infantry held only the front edge of Heights 733, though the commanders believed all objectives taken [[bk:coox-nomonhan:447]] [[bk:coox-nomonhan:450]]."
   },
   {
    "date": "1939-07-09",
-   "title": "Dissolved",
-   "text": "EN says a Soviet counter-attack on 9 July threw back what was left. The detachment was then dissolved and Yasuoka relieved [[en:Battles of Khalkhin Gol]]."
+   "title": "Deactivation ordered",
+   "text": "The Kwantung Army ordered the detachment deactivated at 6 a.m. on 10 July, the draft going out from Hsinking at 2:10 p.m. on the 9th [[bk:coox-nomonhan:419]]. The telegram reached Yasuoka through the 23rd Division, which left him humiliated [[bk:coox-nomonhan:420]]. He protested on the 10th, and Hsinking said the timing would be set later [[bk:coox-nomonhan:421]]."
+  },
+  {
+   "date": "1939-07-26",
+   "title": "Released",
+   "text": "The tank regiments stayed near the front and were kept out of the 23-25 July offensive. Komatsubara released them at 9 p.m. on 26 July. They reached Hailar two nights later [[bk:coox-nomonhan:424]]."
+  },
+  {
+   "date": "1939-08-01",
+   "title": "Back at Kungchuling",
+   "text": "The detachment went home by flatcar. Yasuoka learned there of a routine transfer to command the 3rd Depot Division at Nagoya [[bk:coox-nomonhan:424]]."
   }
  ],
  "detached": [],
@@ -55,13 +80,31 @@
   "ja:第23師団 (日本軍)",
   "bk:hayashi-kogun:14",
   "bk:hayashi-kogun:15",
-  "bk:hayashi-kogun:25"
+  "bk:hayashi-kogun:25",
+  "bk:coox-nomonhan:353",
+  "bk:coox-nomonhan:354",
+  "bk:coox-nomonhan:355",
+  "bk:coox-nomonhan:356",
+  "bk:coox-nomonhan:365",
+  "bk:coox-nomonhan:367",
+  "bk:coox-nomonhan:380",
+  "bk:coox-nomonhan:419",
+  "bk:coox-nomonhan:420",
+  "bk:coox-nomonhan:421",
+  "bk:coox-nomonhan:424",
+  "bk:coox-nomonhan:425",
+  "bk:coox-nomonhan:447",
+  "bk:coox-nomonhan:450",
+  "bk:coox-nomonhan:260",
+  "bk:hata-jiten:147",
+  "bk:ness-1:289"
  ],
  "uncertain": [
-  "The start month is inferred from the preparations for the 2 July attack.",
-  "JA describes the 64th Infantry as combined with the tank units; EN lists only part of it.",
-  "The 9 July date, the dissolution and Yasuoka's relief come from EN alone (it cites Drea). JA only says the detachment suffered heavy losses in the early July attack [[ja:第23師団 (日本軍)]].",
+  "The raised date is the alert order of 19 June; the trains left Kungchuling on 20 June [[bk:coox-nomonhan:353]] [[bk:coox-nomonhan:354]].",
+  "JA describes the 64th Infantry as combined with the tank units; EN lists only part of it. Coox says the 1st and 2nd Battalions were attached to Yasuoka and the 3rd kept as division reserve [[bk:coox-nomonhan:365]].",
+  "EN (citing Drea) says a Soviet counter-attack on 9 July threw back what was left, and that the detachment was then dissolved and Yasuoka relieved. Coox does not mention the counter-attack. He shows the 9 July order put off, the tank regiments released on 26 July, and Yasuoka moved routinely to the 3rd Depot Division in August [[bk:coox-nomonhan:419]] [[bk:coox-nomonhan:424]]. JA only says the detachment suffered heavy losses in the early July attack [[ja:第23師団 (日本軍)]].",
   "Context from Hayashi: the Komatsubara Force built on the 23rd Division lost 11,124 killed or wounded in the whole campaign, and casualties from 1 July to 16 September reached 73 per cent of the force engaged, most of them in the Soviet August offensive [[bk:hayashi-kogun:15]]. He gives the Soviet side as three infantry divisions and five mechanized brigades with about 430 tanks [[bk:hayashi-kogun:14]]. He does not mention the Yasuoka Detachment by name.",
-  "Hayashi says Japanese tank units were stepped up from about 1937 and that no armoured division existed before the Pacific War, in spite of the lessons of Nomonhan [[bk:hayashi-kogun:25]]; this fits the loss of the improvised tank group as a one-off force."
+  "Hayashi says Japanese tank units were stepped up from about 1937 and that no armoured division existed before the Pacific War, in spite of the lessons of Nomonhan [[bk:hayashi-kogun:25]]; this fits the loss of the improvised tank group as a one-off force.",
+  "Hata and Coox call Yasuoka's parent organisation the 1st Tank Group (Dai-ichi Sensha-dan) [[bk:coox-nomonhan:260]]; the site's 'Tank Corps' translates the same word. Hata has Yasuoka commanding the 1st Independent Mixed Brigade from March 1938 and the 1st Tank Group from August 1938 [[bk:hata-jiten:147]]."
  ]
 }

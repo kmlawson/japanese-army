@@ -10,11 +10,39 @@
    "army": "mongolia",
    "rows": [
     [
+     "1937-08-27",
+     "Zhangjiakou",
+     114.88,
+     40.81,
+     "Kwantung Army's 2nd Mixed Brigade, with the Chahar force, broke the Great Wall line at Shenweitai on 20 Aug and took Zhangjiakou on 27 Aug"
+    ],
+    [
+     "1937-09-13",
+     "Datong",
+     113.29,
+     40.09,
+     "Took Datong on 13 Sept in the Chahar-Suiyuan advance"
+    ],
+    [
+     "1937-10-06",
+     "Guoxian",
+     112.77,
+     38.9,
+     "Closed on the north gate of Guoxian on 6 Oct while the 15th Mixed Brigade attacked Yuanping, in the advance on Taiyuan"
+    ],
+    [
      "1938-02",
      "Zhangjiakou",
      114.88,
      40.81,
      "Activated (organized late 1937); served with the Mongolia Garrison Army"
+    ],
+    [
+     "1940-02-03",
+     "Wuyuan",
+     108.27,
+     41.09,
+     "Tsujimura Detachment, with the Cavalry Group, assembled near Wuyuan after the winter advance from Baotou"
     ],
     [
      "1945-08",
@@ -34,11 +62,18 @@
     "bk:ness-1:198",
     "ja:駐蒙軍",
     "ja:北支那方面軍",
-    "bk:rottman-usmc:357"
+    "bk:rottman-usmc:357",
+    "bk:guo-zhengmian:350",
+    "bk:senshi-086:315",
+    "bk:guo-zhengmian:398",
+    "bk:senshi-090:96",
+    "bk:he-8years:109"
    ],
    "uncertain": [
     "Brigade headquarters town is not named in the sources; Zhangjiakou (Mongolia Garrison Army headquarters) is used as the point [[ja:駐蒙軍]].",
-    "Name clash: Rottman lists a \"2d Mixed Brigade\" (with the 313th Independent Infantry Battalion, about 5,200 men) as part of the 109th Division on Iwo Jima [[bk:rottman-usmc:357]]. That is the separate 2nd Mixed Brigade raised for the Ogasawara group in 1944, not this Mongolia Garrison Army brigade, which stayed at Zhangjiakou."
+    "Name clash: Rottman lists a \"2d Mixed Brigade\" (with the 313th Independent Infantry Battalion, about 5,200 men) as part of the 109th Division on Iwo Jima [[bk:rottman-usmc:357]]. That is the separate 2nd Mixed Brigade raised for the Ogasawara group in 1944, not this Mongolia Garrison Army brigade, which stayed at Zhangjiakou.",
+    "The Chahar and Shanxi operations of 1937 name the Kwantung Army's '2nd Mixed Brigade', before the late-1937 organisation and February 1938 activation that Ness gives; the rows above assume it is the same brigade that later served the Mongolia Garrison Army. [[bk:guo-zhengmian:350]] [[bk:ness-1:196]]",
+    "He Yingqin's report lists the 2nd, 4th and 9th Independent Mixed Brigades among the Japanese forces massed against the Zhongtiao Mountains in May 1941; no Japanese source in the notes puts the 2nd outside the Mongolia Garrison Army, so the station is left. [[bk:he-8years:109]]"
    ]
   },
   {
@@ -121,7 +156,8 @@
     "ja:第1軍 (日本軍)",
     "bk:dunnigan-encyc",
     "bk:hayashi-kogun:30",
-    "bk:hayashi-kogun:140"
+    "bk:hayashi-kogun:140",
+    "bk:hayashi-kogun:213"
    ],
    "uncertain": [
     "Station before 1943 inferred from the 1st Army order of battle; exact HQ town not given.",
@@ -207,7 +243,8 @@
     "bk:ness-1:197",
     "ja:第62師団 (日本軍)",
     "ja:第63師団 (日本軍)",
-    "en:Independent Mixed Brigades"
+    "en:Independent Mixed Brigades",
+    "ja:第12軍 (日本軍)"
    ],
    "uncertain": [
     "Ness gives no fate. JA says part went to the 62nd and part to the 63rd Division; 'into' names only d62 [[ja:第62師団 (日本軍)]] [[ja:第63師団 (日本軍)]].",
@@ -831,7 +868,8 @@
     "bk:ness-1:199",
     "bk:ness-1:197",
     "ja:第11軍 (日本軍)",
-    "ja:第6方面軍 (日本軍)"
+    "ja:第6方面軍 (日本軍)",
+    "en:Independent Mixed Brigades"
    ],
    "uncertain": [
     "Ness says only 'China'. JA lists it under the 11th Army at the end; Hankou is a guess for its headquarters. The EN table puts it at Guangzhou in 1941, which does not fit its 1942 raising [[en:Independent Mixed Brigades]]."
@@ -918,7 +956,8 @@
     "ja:ビルマの戦い",
     "en:Battle of Meiktila and Mandalay",
     "bk:hayashi-kogun:93",
-    "bk:hayashi-kogun:99"
+    "bk:hayashi-kogun:99",
+    "en:Independent Mixed Brigades"
    ],
    "uncertain": [
     "Ness gives only 'Burma'; the 1944-45 stations are guesses from the Burma Area Army order of battle. The EN table says Myitkyina 1944 [[en:Independent Mixed Brigades]].",
@@ -1185,7 +1224,8 @@
     "bk:ness-1:200",
     "bk:ness-1:201",
     "bk:ness-1:159",
-    "ja:第102師団 (日本軍)"
+    "ja:第102師団 (日本軍)",
+    "en:Independent Mixed Brigades"
    ],
    "uncertain": [
     "JA gives Cebu as the 102nd Division headquarters (June 1944); the EN table gives Bohol (a ship record). The brigade headquarters before June 1944 is not stated. [[ja:第102師団 (日本軍)]][[en:Independent Mixed Brigades]]"
@@ -1222,7 +1262,8 @@
     "bk:ness-1:200",
     "bk:ness-1:201",
     "bk:ness-1:159",
-    "ja:第103師団 (日本軍)"
+    "ja:第103師団 (日本軍)",
+    "bk:ness-1:160"
    ],
    "uncertain": [
     "Ness gives Baguio for the successor 103rd Division; the brigade's own headquarters is not stated. [[bk:ness-1:160]]"

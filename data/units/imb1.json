@@ -6,7 +6,7 @@
  "kind": "brigade",
  "cohort": "detached",
  "home": "Manchuria (Kwantung Army)",
- "raised": "1934",
+ "raised": "1934-03",
  "ended": "1937-12",
  "fate": "dissolved",
  "fateNote": "Left the Chahar and Shanxi fighting in late 1937; later fate unclear",
@@ -16,22 +16,22 @@
    "from": "1937-01",
    "th": "MAN",
    "army": "kwantung",
-   "place": "Manchuria",
-   "note": "Experimental all-arms formation with tanks and motorised infantry."
+   "place": "Gongzhuling, central Manchuria",
+   "note": "Experimental all-arms formation with tanks and motorised infantry, kept at Gongzhuling as the Kwantung Army's mobile reaction force for north China [[bk:peattie-battle:109; bk:senshi-086:190-191]]."
   },
   {
-   "from": "1937-07-20",
+   "from": "1937-07-16",
    "th": "NCH",
    "army": "garrison",
    "place": "Beiping–Tianjin",
-   "note": "Sent from Manchuria to the China Garrison Army area with the 11th Brigade: left Gongzhuling on 13 July and was due to assemble at Shunyi, north-east of Beiping, by about 17 July [[bk:senshi-086:168-169]]; it was around Tongzhou in the following weeks [[bk:senshi-086:178-179]]. The arrival date used is an estimate."
+   "note": "Sent from Manchuria to the China Garrison Army area with the 11th Brigade. It left Gongzhuling on the night of 11 July on the Kwantung Army's order, reached Chengde on 13 July and Miyun on 16 July by way of Gubeikou [[bk:senshi-086:190-191]]; the plan of 11 to 13 July had it gathering at Shunyi about 17 July [[bk:senshi-086:168-169]], and it was around Tongzhou in the following weeks [[bk:senshi-086:178-179]]. On 28 July it took Shahezhen, and from 29 July the 11th Brigade's commander directed both brigades toward the Yongding River [[bk:senshi-086:226-227]]."
   },
   {
    "from": "1937-08-18",
    "th": "NCH",
    "army": "kwantung",
    "place": "Beiping → Zhangjiakou",
-   "note": "Ordered back to the Kwantung Army's command on 16 August, it left Tongzhou on 18 August and was gathered near Wanquan by 25 August as part of the Chahar Expeditionary Force under Tōjō [[bk:senshi-086:242-243; bk:guo-zhengmian:p0336]]. Zhangjiakou fell on 27 August [[en:Operation Chahar]]. Hayashi's biographical digest refers to a Kwantung Army 'North China Detachment' staff in the Chahar operation from August to October 1937 [[bk:hayashi-kogun:222]]. A detachment built on the brigade's 3rd Infantry Battalion (the Kawamura detachment) covered the right flank of the Tianzhen attack and took a position there on 6 September [[bk:senshi-086:316-317]].",
+   "note": "Ordered back to the Kwantung Army's command on 16 August, it left Tongzhou on 18 August and was gathered near Wanquan by 25 August as part of the Chahar Expeditionary Force under Tōjō [[bk:senshi-086:242-243; bk:guo-zhengmian:p0336]]. Zhangjiakou fell on 27 August [[en:Operation Chahar]]. Hayashi's biographical digest refers to a Kwantung Army 'North China Detachment' staff in the Chahar operation from August to October 1937 [[bk:hayashi-kogun:222]]. A detachment built on the brigade's 3rd Infantry Battalion (the Kawamura detachment) covered the right flank of the Tianzhen attack and took a position there on 6 September [[bk:senshi-086:316-317]]. The brigade took Chaigoubu on 29 August [[bk:senshi-086:244]].",
    "at": [
     "1937-08-18",
     "1937-08-27"
@@ -62,7 +62,7 @@
   "1st Independent Artillery Battalion",
   "1st Independent Engineer Company"
  ],
- "regimentNote": null,
+ "regimentNote": "When the brigade went to north China on the order of 11 July 1937 it took Independent Infantry Regiment 1 under Colonel Hasegawa, two light tank companies, a light armoured car company, the 1st Independent Field Artillery Battalion and the 1st Independent Engineer Company [[bk:senshi-086:190-191]]. Hata describes the 1934 brigade as one independent infantry regiment, the 3rd and 4th Tank Battalions, and field artillery and engineer battalions [[bk:hata-jiten:738]].",
  "commanders": [
   {
    "name": "Sakai Koji",
@@ -74,9 +74,19 @@
  "summary": "An experiment in mechanised warfare, the brigade combined tanks, motorised infantry, guns and engineers. It was rushed from Manchuria into north China in July 1937, returned to the Kwantung Army for the Chahar and northern Shanxi fighting, and then took Suiyuan and Baotou in October. The sources do not show what became of it afterwards.",
  "story": [
   {
+   "date": "1935-11-12",
+   "title": "Backing the north China autonomy drive",
+   "text": "On 12 November the Kwantung Army ordered the brigade to gather an infantry regiment, a light-tank company, a heavy field artillery battalion and an engineer company near Shanhaiguan by 15 November, as backing for the north China autonomy drive [[bk:senshi-086:52-53]]."
+  },
+  {
    "date": "1937-07",
    "title": "Into north China",
    "text": "After Marco Polo Bridge the Kwantung Army lent its two independent mixed brigades to the China Garrison Army."
+  },
+  {
+   "date": "1937-07-28",
+   "title": "North of Beiping",
+   "text": "On 28 July the brigade took Shahezhen while the 11th Brigade took Qinghezhen. From 29 July the 11th Brigade's commander directed both toward the Yongding, and on 30 and 31 July the 1st Brigade moved up to the river's right bank [[bk:senshi-086:226-227; bk:senshi-086:228-229]]. The Garrison Army commander, Katsuki, later wrote that the brigades attacking from the north were not very active and were poorly coordinated [[bk:senshi-086:228-229]]."
   },
   {
    "date": "1937-08-18",
@@ -112,18 +122,33 @@
   "bk:guo-zhengmian:p0353",
   "bk:guo-zhengmian:p0391",
   "bk:guo-zhengmian:p0410",
-  "bk:guo-zhengmian:p0455"
+  "bk:guo-zhengmian:p0455",
+  "bk:peattie-battle:109",
+  "bk:senshi-086:190-191",
+  "bk:senshi-086:226-227",
+  "bk:senshi-086:244",
+  "bk:hata-jiten:738",
+  "bk:senshi-086:52-53",
+  "bk:senshi-086:228-229",
+  "bk:hata-jiten:67",
+  "bk:hata-jiten:72",
+  "bk:peattie-battle:164",
+  "bk:he-8years:36",
+  "bk:he-8years:38"
  ],
  "uncertain": [
-  "The raising year 1934 is from general knowledge, not the cache.",
+  "Raised in March 1934 directly under the Kwantung Army commander, the first independent mixed brigade and Japan's first mechanised unit [[bk:hata-jiten:738]]; Ness also has 1934 [[bk:ness-1:196-197]].",
   "End date: the EN brigade list says disbanded in 1937, while the EN unit page has Yasuoka commanding in 1938-39 and the tanks removed in 1938 [[en:1st Independent Mixed Brigade]]. 1937-12 is a placeholder for 'late 1937', and 'dissolved' is the least bad fate code, not a sourced fact.",
   "The EN page runs this brigade together with later units of the same number: one in north China under the North China Area Army, and one on Chichijima in 1944. Neither is followed here.",
-  "Ness describes a 1st IMB formed in 1934 on the pattern of the 21st, and later a China-type 1st IMB of independent battalions 72-76 [[bk:ness-1:196-197]]. The second is a different formation and is not followed here.",
-  "The arrival at Beiping-Tianjin on 20 July is an estimate; the brigade was operating at Zhangbei by 18 August [[en:Operation Chahar]]. Datong on 13 September is general knowledge. Ness describes a 1st Independent Mixed Brigade of independent battalions surviving in north China to 1945; that is a different formation and is not followed [[bk:ness-1:196-197]].",
+  "Ness describes a 1st IMB formed in 1934 on the pattern of the 21st, and later a China-type 1st IMB of independent battalions 72-76 [[bk:ness-1:196-197]]. The second is a different formation and is not followed here. The arrival on the Beiping approaches is taken from Senshi (Miyun, 16 July) [[bk:senshi-086:190-191]]; the 20 July once used was an estimate.",
+  "The brigade was operating at Zhangbei by 18 August 1937 [[en:Operation Chahar]].",
   "Role in the Taiyuan campaign: the earlier reading lists the whole brigade among the forces at Taiyuan [[en:Battle of Taiyuan]]. Senshi and Guo show only a mechanised infantry regiment sent to Xinkou, while the main body went to Suiyuan [[bk:senshi-086:370-371; bk:senshi-086:374-375; bk:guo-zhengmian:p0391; bk:guo-zhengmian:p0410]]; the stay now follows the main body.",
-  "Datong: the earlier note gave 13 September from general knowledge; Guo and Senshi confirm that it entered Datong on 13 September without a fight [[bk:guo-zhengmian:p0353; bk:senshi-086:316-317]].",
+  "Datong: Guo and Senshi confirm that it entered Datong on 13 September without a fight [[bk:guo-zhengmian:p0353; bk:senshi-086:316-317]].",
   "Entry into Guisui: Guo has the brigade entering on 12 October [[bk:guo-zhengmian:p0455]]; Senshi has Suiyuan and Huacheng taken on 14 October [[bk:senshi-086:374-375]]. The stay spans both.",
   "Commander: Sakai Kōji is confirmed by Guo and by Senshi's reference to the 'Sakai force' [[bk:guo-zhengmian:p0295; bk:senshi-086:242-243]].",
-  "End of service: no book read here dates the brigade's return to Manchuria or its dissolution; 1937-12 stays a placeholder."
+  "End of service: no book read here dates the brigade's return to Manchuria or its dissolution; 1937-12 stays a placeholder.",
+  "Command: Hata dates Sakai Koji's command of the brigade to March 1937 and names Shinozuka Yoshio as commander from March 1936 [[bk:hata-jiten:67; bk:hata-jiten:72]]; the site keeps July 1937, the first date Senshi shows him in command [[bk:senshi-086:190-191]]. Hata is one rank B source and Senshi gives no start date, so the site value is left.",
+  "End of the brigade: Hata says it became the 1st Tank Group [[bk:hata-jiten:738]], and Peattie says it was disbanded in 1938 [[bk:peattie-battle:164]]. These do not fix a date and may describe the same event, so the placeholder of December 1937 stays.",
+  "The September and October 1937 route in He Yingqin's report differs: he has the Sakai brigade moving on Huailai and Zhuolu while the Honma brigade went to Datong [[bk:he-8years:36]], and Baotou falling on 16 October [[bk:he-8years:38]]. Senshi and Guo, used above, have this brigade entering Datong on 13 September and taking Baotou on 17 October [[bk:senshi-086:316-317; bk:senshi-086:374-375]]."
  ]
 }

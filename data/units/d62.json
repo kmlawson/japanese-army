@@ -24,7 +24,7 @@
    "th": "NCH",
    "army": "a12",
    "place": "Henan",
-   "note": "Fought in the Beijing-Hankou phase of Operation Ichi-Go; withdrawn from the front in July. The Henan phase is dated 18 April to 12 June 1944 in one account, and the 62nd is named with the 37th, 110th and 3rd Tank Divisions and three brigades as the forces mobilised [[bk:peattie-battle:540]]. An imperial order of 31 March placed it under 12th Army, effective 5 April, and it gathered south of Xinxiang in mid-April [[bk:senshi-050:494-495]]. On 19 April it attacked the Mangshantou positions with the 110th Division and the 9th Independent Infantry Brigade [[bk:hsu-chang:419]], then pushed down the railway towards Zhengzhou from 20 April [[bk:guo-zhengmian:p1252]]. On 27 April it was told to seize the Yingqiao area south-west of Xuchang and on the night of 29 April it attacked across the Ying River [[bk:guo-zhengmian:p1253]]. The new Beijing-Hankou railway security fell to it and the 7th Independent Mixed Brigade [[bk:senshi-050:498-499]]. Early in July it handed Xiangcheng and Lushan to the 3rd Tank Division and gathered at Xinzheng and Kaifeng [[bk:senshi-050:502-503]]."
+   "note": "Fought in the Beijing-Hankou phase of Operation Ichi-Go; withdrawn from the front in July. The Henan phase is dated 18 April to 12 June 1944 in one account, and the 62nd is named with the 37th, 110th and 3rd Tank Divisions and three brigades as the forces mobilised [[bk:peattie-battle:540]]. An imperial order of 31 March placed it under 12th Army, effective 5 April, and it gathered south of Xinxiang in mid-April [[bk:senshi-050:494-495]]. On 19 April it attacked the Mangshantou positions with the 110th Division and the 9th Independent Infantry Brigade [[bk:hsu-chang:419]], then pushed down the railway towards Zhengzhou from 20 April [[bk:guo-zhengmian:p1252]]. On 27 April it was told to seize the Yingqiao area south-west of Xuchang and on the night of 29 April it attacked across the Ying River [[bk:guo-zhengmian:p1253]]. The new Beijing-Hankou railway security fell to it and the 7th Independent Mixed Brigade [[bk:senshi-050:498-499]]. Early in July it handed Xiangcheng and Lushan to the 3rd Tank Division and gathered at Xinzheng and Kaifeng [[bk:senshi-050:502-503]]. From 27 May 12th Army had it holding the Linru-Xiangcheng-Yancheng side [[bk:senshi-050:496-497]]."
   },
   {
    "from": "1944-08-10",
@@ -67,9 +67,14 @@
    "text": "The 4th Independent Mixed Brigade and part of the 6th were merged at Taiyuan to garrison the east of the province."
   },
   {
+   "date": "1943-10-03",
+   "title": "Taiyue sweep",
+   "text": "With the 37th and 69th Divisions it closed the ring on the Taiyue base in south-east Shanxi from Zhangzi and Qinxian, advancing slowly south by a rolling method [[bk:senshi-050:424-425]]."
+  },
+  {
    "date": "1944-04",
    "title": "Operation Ichi-Go in Henan",
-   "text": "Under 12th Army it crossed the Yellow River and stood by to block Chinese relief forces while the 37th Division took Xuchang. It is described as a garrison division of eight independent battalions that fought well in this phase [[bk:peattie-battle:439]]."
+   "text": "Under 12th Army it crossed the Yellow River and stood by to block Chinese relief forces while the 37th Division took Xuchang. It is described as a garrison division of eight independent battalions that fought well in this phase [[bk:peattie-battle:439]]. On 27 May the North China Area Army told the 12th Army to guard its newly taken ground, with the 62nd Division on the Linru-Jiaxian-Xiangcheng side [[bk:senshi-050:496-497]]. In early July the division handed its guard duty around Lushan and Xiangcheng to the 3rd Tank Division and gathered near Xinxiang and Kaifeng [[bk:senshi-050:502-503]]."
   },
   {
    "date": "1944-08-19",
@@ -82,14 +87,14 @@
    "text": "When the 9th Division left for Taiwan, the 62nd gave up nearly finished coastal defences to fill the gap. In February 1945 the positions were changed again, and morale fell because the finished works were abandoned. They were kept as decoys [[en:62nd Division (Imperial Japanese Army)]]."
   },
   {
-   "date": "1945-04-01",
-   "title": "First in the path of the landings",
-   "text": "The division was holding the approaches to Shuri when American forces came ashore. The 12th Independent Infantry Battalion fought a delaying action as they moved south."
-  },
-  {
    "date": "1945-04",
    "title": "Kakazu and Maeda",
    "text": "The 13th Independent Infantry Battalion was the core of the defence on Kakazu Ridge, and the division also fought hard for Maeda. It began to fall back on 23 April."
+  },
+  {
+   "date": "1945-04-01",
+   "title": "First in the path of the landings",
+   "text": "The division was holding the approaches to Shuri when American forces came ashore. The 12th Independent Infantry Battalion fought a delaying action as they moved south."
   },
   {
    "date": "1945-05",
@@ -125,7 +130,14 @@
   "bk:hsu-chang:419",
   "bk:guo-zhengmian:p1252",
   "bk:guo-zhengmian:p1253",
-  "bk:guo-zhengmian:p1249"
+  "bk:guo-zhengmian:p1249",
+  "bk:senshi-050:496-497",
+  "bk:peattie-battle:540",
+  "bk:ness-1:126",
+  "bk:peattie-battle:439",
+  "bk:ness-1:127",
+  "bk:peattie-battle:22",
+  "bk:hata-jiten:505"
  ],
  "uncertain": [
   "EN places the division under direct China Expeditionary Army and then imperial command between July and August 1944; treated as transit and not given its own stay.",
@@ -146,5 +158,117 @@
    "1945-06-22",
    "Mauled at Maeda and Kakazu, then driven back to Kunishi and Mabuni; the divisional commander killed himself on 22 June [[ja:第62師団 (日本軍); bk:ness-1:127]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "63rd Infantry Brigade",
+   "ja": "歩兵第63旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1943-06-30",
+   "to": null,
+   "note": "Part of the division when its formation was complete on 30 June 1943; the army order of 1 May 1943 formed the 62nd and 63rd Divisions [[bk:senshi-050:342-343]]. Headquarters under Maj. Gen. Nakajima Tokutaro; took over the old 4th Independent Mixed Brigade's guard zone on 30 June [[bk:senshi-050:342-343]]. Components 11th-14th battalions [[bk:ness-1:127]]."
+  },
+  {
+   "name": "64th Infantry Brigade",
+   "ja": "歩兵第64旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1943-06-30",
+   "to": null,
+   "note": "Part of the division when its formation was complete on 30 June 1943; the army order of 1 May 1943 formed the 62nd and 63rd Divisions [[bk:senshi-050:342-343]]. Headquarters under Maj. Gen. Okumura Hanji; moved from Shandong and took over the 36th Division's zone on 20 July [[bk:senshi-050:342-343]]. Components 15th and 21st-23rd battalions [[bk:ness-1:127]]."
+  },
+  {
+   "name": "11th Independent Infantry Battalion",
+   "ja": "独立歩兵第11大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1943-06-30",
+   "to": null,
+   "note": "Part of the division when its formation was complete on 30 June 1943; the army order of 1 May 1943 formed the 62nd and 63rd Divisions [[bk:senshi-050:342-343]]. In the 63rd Brigade [[bk:senshi-050:342-343]] [[bk:ness-1:127]]; among the eight battalions Hata lists for the division at its last station, Okinawa [[bk:hata-jiten:505]]."
+  },
+  {
+   "name": "12th Independent Infantry Battalion",
+   "ja": "独立歩兵第12大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1943-06-30",
+   "to": null,
+   "note": "Part of the division when its formation was complete on 30 June 1943; the army order of 1 May 1943 formed the 62nd and 63rd Divisions [[bk:senshi-050:342-343]]. In the 63rd Brigade [[bk:senshi-050:342-343]] [[bk:ness-1:127]]; among the eight battalions Hata lists for the division at its last station, Okinawa [[bk:hata-jiten:505]]."
+  },
+  {
+   "name": "13th Independent Infantry Battalion",
+   "ja": "独立歩兵第13大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1943-06-30",
+   "to": null,
+   "note": "Part of the division when its formation was complete on 30 June 1943; the army order of 1 May 1943 formed the 62nd and 63rd Divisions [[bk:senshi-050:342-343]]. In the 63rd Brigade [[bk:senshi-050:342-343]] [[bk:ness-1:127]]; among the eight battalions Hata lists for the division at its last station, Okinawa [[bk:hata-jiten:505]]."
+  },
+  {
+   "name": "14th Independent Infantry Battalion",
+   "ja": "独立歩兵第14大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1943-06-30",
+   "to": null,
+   "note": "Part of the division when its formation was complete on 30 June 1943; the army order of 1 May 1943 formed the 62nd and 63rd Divisions [[bk:senshi-050:342-343]]. In the 63rd Brigade [[bk:senshi-050:342-343]] [[bk:ness-1:127]]; among the eight battalions Hata lists for the division at its last station, Okinawa [[bk:hata-jiten:505]]."
+  },
+  {
+   "name": "15th Independent Infantry Battalion",
+   "ja": "独立歩兵第15大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1943-06-30",
+   "to": null,
+   "note": "Part of the division when its formation was complete on 30 June 1943; the army order of 1 May 1943 formed the 62nd and 63rd Divisions [[bk:senshi-050:342-343]]. In the 64th Brigade [[bk:senshi-050:342-343]] [[bk:ness-1:127]]; among the eight battalions Hata lists for the division at its last station, Okinawa [[bk:hata-jiten:505]]."
+  },
+  {
+   "name": "21st Independent Infantry Battalion",
+   "ja": "独立歩兵第21大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1943-06-30",
+   "to": null,
+   "note": "Part of the division when its formation was complete on 30 June 1943; the army order of 1 May 1943 formed the 62nd and 63rd Divisions [[bk:senshi-050:342-343]]. In the 64th Brigade [[bk:senshi-050:342-343]] [[bk:ness-1:127]]; among the eight battalions Hata lists for the division at its last station, Okinawa [[bk:hata-jiten:505]]."
+  },
+  {
+   "name": "22nd Independent Infantry Battalion",
+   "ja": "独立歩兵第22大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1943-06-30",
+   "to": null,
+   "note": "Part of the division when its formation was complete on 30 June 1943; the army order of 1 May 1943 formed the 62nd and 63rd Divisions [[bk:senshi-050:342-343]]. In the 64th Brigade [[bk:senshi-050:342-343]] [[bk:ness-1:127]]; among the eight battalions Hata lists for the division at its last station, Okinawa [[bk:hata-jiten:505]]."
+  },
+  {
+   "name": "23rd Independent Infantry Battalion",
+   "ja": "独立歩兵第23大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1943-06-30",
+   "to": null,
+   "note": "Part of the division when its formation was complete on 30 June 1943; the army order of 1 May 1943 formed the 62nd and 63rd Divisions [[bk:senshi-050:342-343]]. In the 64th Brigade [[bk:senshi-050:342-343]] [[bk:ness-1:127]]; among the eight battalions Hata lists for the division at its last station, Okinawa [[bk:hata-jiten:505]]."
+  },
+  {
+   "name": "273rd Independent Infantry Battalion",
+   "ja": "独立歩兵第273大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1945-04",
+   "to": null,
+   "note": "Rottman's order of battle for the Okinawa campaign puts it in the 63rd Brigade [[bk:rottman-usmc:374]]; Hayashi's quotation of Appleman says the division had two more battalions by April 1945 [[bk:hayashi-kogun:213]]. Hata does not list it [[bk:hata-jiten:505]]. No page read says when it joined.",
+   "approx": true
+  },
+  {
+   "name": "272nd Independent Infantry Battalion",
+   "ja": "独立歩兵第272大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1945-04",
+   "to": null,
+   "note": "Rottman's order of battle for the Okinawa campaign puts it in the 64th Brigade [[bk:rottman-usmc:374]]; see the 273rd. Hata does not list it [[bk:hata-jiten:505]]. No page read says when it joined.",
+   "approx": true
+  }
  ]
 }

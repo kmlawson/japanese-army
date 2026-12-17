@@ -35,6 +35,24 @@ Driniumor 142.5 -3.2;Prince Alexander 143.2 -3.6;Sarmi 138.75 -1.85;Biak 136.0 -
 Saipan 145.75 15.18;Tinian 145.63 15.0;Guam 144.78 13.45;Truk 151.8 7.4;Palau 134.5 7.4;Peleliu 134.24 7.0;Chichijima 142.2 27.08;Hahajima 142.16 26.65;Iwo Jima 141.32 24.78;Kwajalein 167.6 9.0;Eniwetok 162.3 11.4;Tarawa 173.0 1.4;Makin 172.95 3.1;Midway convoy 157.0 22.0
 Attu 173.0 52.85;Kiska 177.5 52.0;Shumshu 156.3 50.7;Simushir 152.0 47.0;Kuril 152.0 47.0;Karafuto 142.7 47.3
 Anyang 114.35 36.1;Handan 114.5 36.6;Dezhou 116.3 37.45;Cangzhou 116.85 38.3;Lanfeng 114.8 34.85;Bengbu 117.38 32.92;Jiangyin 120.27 31.9;Jinshanwei 121.34 30.73;Mufushan 118.8 32.2;Miluo 113.05 28.85
+Hulin 132.96 45.765;Batangas 121.058 13.757;Bontoc 120.977 17.087
+Wuchakou 120.308 46.741;Solun 121.283 46.6;Dupax 121.106 16.308
+Tancheng 118.338 34.615
+Xichuan 111.481 33.135;Xixiakou 111.479 33.308;Nanzhao 112.434 33.487;Xingtai 114.493 37.062
+Humen 113.67 22.82;Haizhou 119.13 34.58
+Shangqiu 115.656 34.414;Amami Oshima 129.333 28.25
+Cabanatuan 120.966 15.486;Carranglan 121.064 15.961;Kasibu 121.296 16.317;Yongcheng 116.364 33.936
+Suxian 116.98 33.64;Huangchuan 115.043 32.139;Shishou 112.4 29.72;Changyang 111.16 30.5;Shimen 111.37 29.58;Yingtian 112.9 28.84
+Mengcheng 116.566 33.266;Zhengyangguan 116.533 32.483;Macheng 115.022 31.18;Huangpi 114.378 30.885;Shashi 112.245 30.307;Cili 111.131 29.426;Jianli 112.897 29.812;Linxiang 113.44 29.481;Ningxiang 112.56 28.258;Xiangxiang 112.533 27.733
+Zhongshan 113.379 22.523;Siem Reap 103.861 13.362
+Cap Saint-Jacques (Vung Tau) 107.08 10.35
+Malaybalay 125.128 8.158;Surigao 125.495 9.789;Cauayan 121.772 16.935;Puncan 120.991 15.907;Bagabag 121.254 16.607;Antipolo 121.123 14.626;Naga 123.181 13.619;Los Banos 121.242 14.17
+Liangxiang 116.133 39.736;Zhuozhou 116.005 39.484;Quwo 111.509 35.691;Aitape 142.349 -3.137
+Sapporo 141.35 43.067;Ijuin 130.4 31.617
+Sanya 109.509 18.254;Magong 119.586 23.565
+Yanji 129.502 42.888;Makassar 119.432 -5.149;Bauang 120.333 16.531;San Fernando, Pampanga 120.684 15.034;Bambang 121.107 16.387
+Dalat 108.442 11.946;Taiping 100.733 4.85;Ipoh 101.083 4.584;Bukittinggi 100.371 -0.309;Menado 124.849 1.482
+Dunhua 128.229 43.37;Hengdaohezi 129.069 44.808;Tonghua 125.926 41.72;Zhengjiatun 123.501 43.511;Pingfang 126.632 45.596
 `.trim().split(/[;\n]/).reduce((o,s)=>{const m=/^(.*) (-?[\d.]+) (-?[\d.]+)$/.exec(s.trim());if(!m)throw Error('gazetteer: '+s);o[m[1]]=[+m[2],+m[3]];return o},{});
 const keys=Object.keys(G).sort((a,b)=>b.length-a.length),esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const rx=keys.map(k=>[k,new RegExp('(^|[^\\p{L}])'+esc(k)+'($|[^\\p{L}])','iu')]);

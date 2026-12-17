@@ -6,14 +6,14 @@
  "kind": "division",
  "cohort": "new39",
  "home": "Dongning, Manchuria",
- "raised": "1940-07-10",
+ "raised": "1940-07-29",
  "ended": "1945-08",
  "fate": "demobilised",
  "fateNote": "In reserve at Kobayashi, Miyazaki, when the war ended; never in combat.",
  "tag": "Five years of waiting: never fired a shot in battle",
  "stays": [
   {
-   "from": "1940-07-10",
+   "from": "1940-07-29",
    "th": "MAN",
    "army": "a5",
    "place": "Dongning → Linkou",
@@ -38,7 +38,7 @@
    "th": "JPN",
    "army": "aa16",
    "place": "Kobayashi, Miyazaki",
-   "note": "Brought to southern Kyushu as a mobile reserve against invasion; worked with 57th Army. Hayashi's final order of battle for Kyushu lists the 25th Division at Kobayashi 'under direct command of the Sixteenth Area Army', with the 57th and 216th Divisions, and not among the 57th Army's divisions [[bk:hayashi-kogun:165; bk:hayashi-kogun:167]]."
+   "note": "Brought to southern Kyushu as a mobile reserve against invasion; worked with 57th Army. Hayashi's final order of battle for Kyushu lists the 25th Division at Kobayashi 'under direct command of the Sixteenth Area Army', with the 57th and 216th Divisions, and not among the 57th Army's divisions [[bk:hayashi-kogun:165; bk:hayashi-kogun:167]]. Senshi lists the move as ordered on 15 March 1945 [[bk:senshi-073:268-269]]; MacArthur's Reports have it in Kyushu by mid-May [[bk:macarthur-2b:621]], and Drea says Allied intelligence confirmed its arrival in central Kyushu in May [[bk:drea-service:156]]. At the end of July MacArthur lists it among the reserves at Kirishima [[bk:macarthur-2b:654]]."
   }
  ],
  "regiments": [
@@ -46,7 +46,7 @@
   "40th Infantry (Tottori)",
   "70th Infantry (Sasayama)"
  ],
- "regimentNote": null,
+ "regimentNote": "The three regiments came from three older divisions when the 25th was formed: the 14th Infantry from the 12th Division, the 40th from the 10th and the 70th from the 4th [[bk:ness-1:36; bk:hata-jiten:357; bk:hata-jiten:359; bk:hata-jiten:361]].",
  "commanders": [
   {
    "name": "Kuwabara Shirō",
@@ -64,11 +64,11 @@
    "from": "1943-10-29"
   }
  ],
- "strengthNote": null,
- "summary": "The 25th was one of the Kwantung Army's frontier divisions, posted around Linkou from 1940. It stayed in Manchuria while others were sent to the Pacific, and in March 1945 it returned to Kyushu to meet the expected American landings. The war ended before it fought.",
+ "strengthNote": "Its infantry regiments were the heavy all-pack type: authorised 5,059 men each in late 1942, then cut by 153 in July 1943 and by 931 in all before the division left Manchuria [[bk:ness-1:171]]. In mid-July 1944 the fourth rifle company was taken from each of its infantry battalions, saving 570 men per regiment [[bk:ness-1:160]]. In August 1945 it still had the 37 mm antitank gun [[bk:drea-service:6]].",
+ "summary": "The 25th was one of the Kwantung Army's frontier divisions, posted around Linkou from 1940. It stayed in Manchuria while others were sent to the Pacific, and in spring 1945 it was sent back to Kyushu to meet the expected American landings. The war ended before it fought.",
  "story": [
   {
-   "date": "1940-07-10",
+   "date": "1940-07-29",
    "title": "Formed at Dongning",
    "text": "The division was assembled on the Soviet border from existing regiments and settled at Linkou."
   },
@@ -85,7 +85,7 @@
   {
    "date": "1945-03",
    "title": "Recalled to Kyushu",
-   "text": "The division was chosen for homeland defence and moved to Kobayashi in Miyazaki prefecture."
+   "text": "The division was chosen for homeland defence and moved to Kobayashi in Miyazaki prefecture. The order was dated 15 March, and the division was in Kyushu by mid-May [[bk:senshi-073:268-269; bk:macarthur-2b:621]]."
   },
   {
    "date": "1945-08",
@@ -104,13 +104,28 @@
   "bk:hayashi-kogun:165",
   "bk:hayashi-kogun:167",
   "bk:hayashi-kogun:221",
-  "bk:dunnigan-encyc:329"
+  "bk:dunnigan-encyc:329",
+  "bk:senshi-073:268-269",
+  "bk:macarthur-2b:621",
+  "bk:drea-service:156",
+  "bk:macarthur-2b:654",
+  "bk:ness-1:36",
+  "bk:hata-jiten:357",
+  "bk:hata-jiten:359",
+  "bk:hata-jiten:361",
+  "bk:ness-1:171",
+  "bk:ness-1:160",
+  "bk:drea-service:6",
+  "bk:ness-1:38",
+  "bk:hata-jiten:504"
  ],
  "uncertain": [
   "The division's own pages mention only 5th Army in Manchuria; Kwantung Army and 20th Army pages list it under 20th Army from late 1941.",
   "Its assignment between 20th Army's departure (October 1944) and March 1945 is not stated; First Area Army, 20th Army's parent, is inferred.",
   "In Kyushu 16th Area Army lists it as directly controlled, while the 57th Army page includes it in its operational order of battle. Hayashi's list agrees with the area-army reading: the 25th appears under direct command of 16th Area Army, while the 57th Army's divisions are the 86th, 154th, 156th, 212th and others [[bk:hayashi-kogun:165; bk:hayashi-kogun:167]].",
   "Dunnigan says the 25th was 'in Manchuria for the entire war' [[bk:dunnigan-encyc:329]]; Hayashi and JA put it in Kyushu from March 1945 [[bk:hayashi-kogun:167; ja:第25師団 (日本軍)]], which is followed.",
-  "Akashiba Yaezo: Hayashi's digest dates his command of the 25th Division to October 1942 (after a post as Director of the Military Academy from October 1941), and his move to the 1st Guards Division to October 1943 [[bk:hayashi-kogun:221]]. The commander list here has him from 15 October 1941 [[ja:第25師団 (日本軍)]]. The October 1943 handover agrees; the start is a year apart and is not resolved. He was 53rd Army commander at the end [[bk:hayashi-kogun:165]]."
+  "Akashiba Yaezo: Hayashi's digest dates his command of the 25th Division to October 1942 (after a post as Director of the Military Academy from October 1941), and his move to the 1st Guards Division to October 1943 [[bk:hayashi-kogun:221]]. The commander list here has him from 15 October 1941 [[ja:第25師団 (日本軍)]]. The October 1943 handover agrees; the start is a year apart and is not resolved. He was 53rd Army commander at the end [[bk:hayashi-kogun:165]].",
+  "Raising date: Ness [[bk:ness-1:38]] and Hata [[bk:hata-jiten:504]] both give 29 July 1940, which is used; 10 July is the 28th Division's date.",
+  "Final position in Kyushu: MacArthur's Reports list the 25th among the reserves at Kirishima in the 57th Army area [[bk:macarthur-2b:654]]; Hayashi has it at Kobayashi directly under 16th Area Army [[bk:hayashi-kogun:167]]; Hata gives Miyakonojo [[bk:hata-jiten:504]]. All three are in the same part of southern Miyazaki, and Kobayashi is kept."
  ]
 }

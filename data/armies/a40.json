@@ -79,7 +79,8 @@
   "bk:hayashi-kogun:140",
   "bk:hayashi-kogun:167",
   "bk:hayashi-kogun:190",
-  "bk:hayashi-kogun:231"
+  "bk:hayashi-kogun:231",
+  "bk:hata-jiten:503"
  ],
  "uncertain": [
   "Theatre is JPN for its final role; until May 1945 it was in FOR.",
@@ -87,5 +88,19 @@
   "The Japanese page text dates the formation as complete on 8 January 1945 and the infobox says 12 January; the period starts on 8 January and the commanders on 12 January [[ja:第40軍 (日本軍)]].",
   "Hayashi lists the 77th and 206th Divisions as well as the 146th and 303rd under the 40th Army at Ijuin [[bk:hayashi-kogun:167]]; the 125th Independent Mixed Brigade and 4th Artillery Command of the 1945-08 entry are not in his list.",
   "Hayashi's biography of Nakazawa has the headquarters moving to southern Kyushu in early June 1945 [[bk:hayashi-kogun:231]], against 14 May for the order here; his chronology says 'ordered' in May [[bk:hayashi-kogun:190]]."
+ ],
+ "hqs": [
+  {
+   "from": "~1945",
+   "place": "Chiayi",
+   "note": "IGHQ created the 40th Army headquarters on 8 January 1945, and it was set up at Kagi (Chiayi) in southern Formosa early in 1945 [[bk:hayashi-kogun:140]].",
+   "approx": true
+  },
+  {
+   "from": "~1945-06",
+   "place": "Ijuin",
+   "note": "The headquarters was ordered from Formosa to southern Kyushu on 14 May 1945 [[bk:hayashi-kogun:190]] and moved there in early June [[bk:hayashi-kogun:231]]. Kogun's end-of-war list has it at Ijuin [[bk:hayashi-kogun:167]], and Hata gives Ijuin as its location [[bk:hata-jiten:503]]; the sources used here do not date its arrival at Ijuin itself.",
+   "approx": true
+  }
  ]
 }

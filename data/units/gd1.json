@@ -29,7 +29,7 @@
  "regimentNote": "The 1st and 2nd Guards Infantry had served in Guangxi and Indochina with the Guards Mixed Brigade.",
  "commanders": [
   {
-   "name": "Toyoshima Fusataro",
+   "name": "Teshima Fusataro",
    "ja": "豊島房太郎",
    "from": "1943-06-10"
   },
@@ -83,7 +83,9 @@
   "bk:hayashi-kogun:230",
   "bk:hayashi-kogun:237",
   "bk:dunnigan-encyc:328",
-  "bk:dunnigan-encyc:359"
+  "bk:dunnigan-encyc:359",
+  "bk:hata-jiten:503",
+  "bk:senshi-001:128-129"
  ],
  "uncertain": [
   "JA names Imperial GHQ as the final higher command, so \"ihq\" is used for the whole period.",
@@ -93,6 +95,48 @@
   "Ness dates the reorganisation that made the 1st and 2nd Guards Divisions to 14 May 1943 [[bk:ness-1:130]]; Rottman says June 1943 [[bk:rottman-south:18-19]], and the Japanese article is used for `raised` [[ja:近衛師団]].",
   "Higher command: Hayashi's list of August 1945 puts the 1st Imperial Guard Division at Tokyo under the Tokyo Defense Army (Iimura Jo) within the First General Army [[bk:hayashi-kogun:164]]; the stay keeps Imperial GHQ from the JA page.",
   "Hayashi's chronology dates the order to organise the division to May 1943 [[bk:hayashi-kogun:186]], which fits Ness's 14 May and a June activation. Dunnigan has it formed in June 1943 from an independent Guards Brigade created in 1941, the garrison of Tokyo to the end [[bk:dunnigan-encyc:328]], which is the EN reading of the origin.",
-  "Commanders: Hayashi's biographies agree with Akashiba Yaezo from October 1943 and with Mori Takeshi from April 1945 [[bk:hayashi-kogun:221; bk:hayashi-kogun:230]]. They say Toyoshima (Teshima) Fusataro went to the Imperial Guard Division in January 1942 and then to Second Army in October 1943 [[bk:hayashi-kogun:237]], which sits badly with his June 1943 start here and with Nishimura and Muto leading the original division in 1942 (see the 2nd Guards file). Kuribayashi Tadamichi commanded the 2nd Imperial Guard Depot Division from June 1943 [[bk:hayashi-kogun:229]]; Dunnigan instead gives him the 1st Imperial Guards Division in 1943-44 [[bk:dunnigan-encyc:359]]."
+  "Commanders: Hayashi's biographies agree with Akashiba Yaezo from October 1943 and with Mori Takeshi from April 1945 [[bk:hayashi-kogun:221; bk:hayashi-kogun:230]]. They say Teshima (Teshima) Fusataro went to the Imperial Guard Division in January 1942 and then to Second Army in October 1943 [[bk:hayashi-kogun:237]], which sits badly with his June 1943 start here and with Nishimura and Muto leading the original division in 1942 (see the 2nd Guards file). Kuribayashi Tadamichi commanded the 2nd Imperial Guard Depot Division from June 1943 [[bk:hayashi-kogun:229]]; Dunnigan instead gives him the 1st Imperial Guards Division in 1943-44 [[bk:dunnigan-encyc:359]]."
+ ],
+ "roster": [
+  {
+   "name": "1st Guards Infantry",
+   "ja": "近衛歩兵第1連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1943-05-14",
+   "to": null,
+   "note": "Ness dates the reorganisation that made the 1st and 2nd Guards Divisions to 14 May 1943 [[bk:ness-1:130]]; the site's raising date is 1 June 1943 (order and activation are different events). It came from the Guards Brigade; it had been taken out of the old Guards Division's order of battle and sent home by the order of 30 November 1940 [[bk:senshi-001:128-129]]. Listed in Hata's table of August 1945 [[bk:hata-jiten:503]].",
+   "approx": true
+  },
+  {
+   "name": "2nd Guards Infantry",
+   "ja": "近衛歩兵第2連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1943-05-14",
+   "to": null,
+   "note": "Ness dates the reorganisation that made the 1st and 2nd Guards Divisions to 14 May 1943 [[bk:ness-1:130]]; the site's raising date is 1 June 1943 (order and activation are different events). It was dropped from the Indochina Expeditionary Army's order of battle and returned home by the order of 13 January 1941 [[bk:senshi-001:128-129]]; Ness has the Guards Brigade back in Japan in mid-1941 [[bk:ness-1:130]]. Listed in Hata's table of August 1945 [[bk:hata-jiten:503]].",
+   "approx": true
+  },
+  {
+   "name": "6th Guards Infantry",
+   "ja": "近衛歩兵第6連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1943-05-14",
+   "to": null,
+   "note": "Ness dates the reorganisation that made the 1st and 2nd Guards Divisions to 14 May 1943 [[bk:ness-1:130]]; the site's raising date is 1 June 1943 (order and activation are different events). One of the two infantry regiments newly activated then, with the 7th [[bk:ness-1:130]]; listed in Hata's table of August 1945 [[bk:hata-jiten:503]].",
+   "approx": true
+  },
+  {
+   "name": "7th Guards Infantry",
+   "ja": "近衛歩兵第7連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1943-05-14",
+   "to": null,
+   "note": "Ness dates the reorganisation that made the 1st and 2nd Guards Divisions to 14 May 1943 [[bk:ness-1:130]]; the site's raising date is 1 June 1943 (order and activation are different events). The second of the two newly activated regiments [[bk:ness-1:130]]; listed in Hata's table of August 1945 [[bk:hata-jiten:503]].",
+   "approx": true
+  }
  ]
 }

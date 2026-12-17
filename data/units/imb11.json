@@ -24,10 +24,10 @@
    "th": "NCH",
    "army": "garrison",
    "place": "Beiping–Tianjin → Nankou",
-   "note": "Cleared the Beiping–Tianjin area, then attacked Nankou on 8 August.",
+   "note": "Alerted on 8 July, stood down on 10 July and ordered again on 11 July; the main body reached Gaoliying north of Beiping about 20 July [[bk:senshi-086:190-191]]. On 28 July it took Qinghezhen, and from 29 July it also directed the 1st Brigade toward the Yongding [[bk:senshi-086:226-227]]. Ordered on 6 August to prepare an attack at Nankou and on 8 August to begin it on 11 August, it advanced along the Beiping-Suiyuan railway from 11 August with aircraft, artillery and tanks [[bk:senshi-086:236-237; bk:guo-zhengmian:p0344]]. The 5th Division came up on 16 August and the brigade fought under it; the Great Wall line broke about 23 August and the brigade took Yanqing on 27 August [[bk:senshi-086:242-243]].",
    "at": [
     "1937-07-12",
-    "1937-08-08"
+    "1937-08-11"
    ]
   },
   {
@@ -44,7 +44,7 @@
   "11th Independent Field Artillery Regiment",
   "12th Independent Mountain Artillery Regiment"
  ],
- "regimentNote": null,
+ "regimentNote": "In July 1937 the 11th Independent Infantry Regiment was commanded by Colonel Mugikura Shunzaburo and the 12th by Colonel Nara Akira [[bk:senshi-086:190-191]].",
  "commanders": [
   {
    "name": "Suzuki Shigeyasu",
@@ -56,19 +56,29 @@
  "summary": "Raised for the Kwantung Army, the brigade policed Jehol from Chengde. In 1937 it made the first assaults on Nankou and Juyong Pass. It was then rebuilt as the 26th Division, Japan's first three-regiment division.",
  "story": [
   {
+   "date": "1935-06-07",
+   "title": "To Gubeikou",
+   "text": "During the Tianjin demands of June 1935 the Kwantung Army sent the brigade's main body to Gubeikou [[bk:senshi-086:38-39]]."
+  },
+  {
+   "date": "1935-12-08",
+   "title": "Chahar East incident",
+   "text": "When Li Shouxin's Mongol army moved into the Chahar East counties from 8 December 1935, the Kwantung Army sent a detachment of the brigade under Colonel Matsui Takuro, commander of the 12th Independent Infantry, from the Jinzhou and Chengde area to Duolun. The move was not authorised and caused friction with Tokyo [[bk:senshi-086:62-63]]."
+  },
+  {
    "date": "1937-07",
    "title": "Sent south",
    "text": "It joined the China Garrison Army with the 1st Independent Mixed Brigade."
   },
   {
-   "date": "1937-08-08",
+   "date": "1937-08-11",
    "title": "Nankou",
-   "text": "Its first attack failed against terrain and stubborn defence. A new attack on 11 August, with tanks and aircraft, took the railway station."
+   "text": "The brigade began its attack on 11 August with aircraft, artillery and tanks and met hard resistance. The 5th Division joined on 16 August, and the Great Wall line broke at Juyongguan about 23 August [[bk:senshi-086:236-237; bk:senshi-086:242-243]]."
   },
   {
    "date": "1937-09-30",
    "title": "Becomes the 26th Division",
-   "text": "The brigade was reorganised as a division to garrison the Datong area."
+   "text": "The brigade was reorganised as a division by Army Order Rikko 24 of 30 September, under the army expansion plan that had meant to station it in Manchuria. The first formation was complete on 25 October and it reached full division strength on 19 November; its commander, Ushiroku Jun, reached Datong on 12 October [[bk:senshi-086:372-373]]."
   }
  ],
  "detached": [],
@@ -81,11 +91,26 @@
   "ja:独立混成第11旅団",
   "ja:第26師団 (日本軍)",
   "en:Operation Chahar",
-  "en:26th Division (Imperial Japanese Army)"
+  "en:26th Division (Imperial Japanese Army)",
+  "bk:senshi-086:190-191",
+  "bk:senshi-086:226-227",
+  "bk:senshi-086:236-237",
+  "bk:guo-zhengmian:p0344",
+  "bk:senshi-086:242-243",
+  "bk:senshi-086:38-39",
+  "bk:senshi-086:62-63",
+  "bk:senshi-086:372-373",
+  "bk:senshi-086:168-169",
+  "bk:hsu-chang:181",
+  "bk:ness-1:196-197",
+  "bk:ness-1:315"
  ],
  "uncertain": [
   "Higher command between 31 August and 30 September 1937 is inferred from the abolition of the China Garrison Army.",
   "A second 11th Independent Mixed Brigade, raised in Zhejiang in January 1939, became the 60th Division and is a different unit.",
-  "The move from Chengde is dated 12 July by estimate; the Nankou attack began on 8 August [[en:Operation Chahar]]."
+  "The move from Chengde is dated 12 July by estimate (the brigade left Gubeikou that day according to the plan); the main body reached Gaoliying about 20 July [[bk:senshi-086:168-169; bk:senshi-086:190-191]]. The Nankou attack was ordered on 8 August and began on 11 August [[bk:senshi-086:236-237]].",
+  "Higher command after 31 August: Hsu and Chang have the brigade attached to the garrison force at the end of July and returning to the Kwantung Army's Chahar Expeditionary Force in early September [[bk:hsu-chang:181]], which would make the army Kwantung rather than North China Area Army. One rank B source against an inference; the page keeps North China Area Army.",
+  "Date of the end: 30 September is the date of the order forming the 26th Division. The first formation was complete on 25 October and full strength came on 19 November [[bk:senshi-086:372-373]].",
+  "The 11th Independent Field Artillery Regiment: Ness lists it in the 1934 brigade [[bk:ness-1:196-197]] but also says the regiment was raised in September 1937 for China [[bk:ness-1:315]]. Senshi names its commander in the July 1937 brigade order [[bk:senshi-086:190-191]]. The regiment list is left as it is."
  ]
 }

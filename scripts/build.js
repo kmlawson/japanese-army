@@ -35,6 +35,10 @@ for(const[a,b]of[['x-formosa','d48'],['x-cgb','d27'],['imb11','d26']])U[a].g41=U
 const bp=require('../data/books-patch.js');for(const[k,L]of[['units',units],['armies',armies]])for(const id in bp[k]){const o=L.find(x=>x.id===id),q=bp[k][id];if(!o){warn.push('books-patch: no '+id);continue}if(q.strength)o.strengthNote=(o.strengthNote?o.strengthNote+' ':'')+q.strength;if(q.differ)o.uncertain=(o.uncertain||[]).concat(q.differ);o.sources=(o.sources||[]).concat(q.src||[])}
 // map positions
 for(const u of units)for(const s of u.stays){s.pts=route(s.place);if(!s.pts.length)warn.push('no map point: '+u.id+' '+s.place)}
+/* army headquarters stations (hqs): a null place is a period no source places, and draws nothing */
+/* regiment rosters: every entry cited; detachment places must be map points */
+for(const u of units)for(const r of u.roster||[]){if(!/\[\[/.test(r.note||''))warn.push('roster entry without cite: '+u.id+' '+r.name);for(const x of r.detached||[])if(x.place){x.pts=route(x.place);if(x.pts.length!==1)warn.push('roster detachment place: '+u.id+' '+r.name+' '+x.place)}}
+for(const a of armies){let last='';for(const h of a.hqs||[]){if(/^~/.test(h.from||'')){h.from=h.from.slice(1);h.approx=true}if(!/^1[89]\d\d(-\d\d(-\d\d)?)?$/.test(h.from||'')||h.from<last)warn.push('bad hq date: '+a.id+' '+h.from);last=h.from||last;if(h.place&&!/\[\[/.test(h.note||''))warn.push('hq without cite: '+a.id+' '+h.from);if(h.place){h.pts=route(h.place);if(h.pts.length!==1)warn.push('hq place must be one map point: '+a.id+' '+h.place)}}}
 for(const e of events){e.at=evloc[e.id];if(!e.at)warn.push('no map point for event '+e.id)}
 const locAt=(u,t)=>{const r=u.runs.find(r=>t>=r.t0&&t<=r.t1);return r||null};
 // cross-checks
@@ -94,7 +98,7 @@ for(const[dir,f]of FDIRS.flatMap(d=>fs.readdirSync(path.join(R,d)).filter(f=>f.e
   for(const x of g.forces||[]){if(FID.has(x.id)){fbad.push(f+': duplicate id '+x.id);continue}FID.add(x.id);
     const rows=(x.rows||[]).filter(r=>r&&r[0]&&typeof r[2]==='number'&&typeof r[3]==='number').map(r=>({t:day(String(r[0]).replace('~','')),est:String(r[0])[0]==='~',d:String(r[0]).replace('~',''),pl:r[1],at:[r[2],r[3]],n:r[4]||'',ap:!!r[5],...(r[6]?{e:day(String(r[6]))}:{})}));
     if(!rows.length){fbad.push(f+': no usable row for '+x.id);continue}if(rows.some((r,i)=>i&&r.t<rows[i-1].t))fbad.push(f+': rows out of order in '+x.id);
-    forces.push({id:x.id,name:x.name,ja:x.ja||'',sh:x.sh||null,kind:x.kind||'imb',army:x.army||null,rows,end:x.end||'1945-08',fate:x.fate||'surrendered',into:x.into||null,weak:x.weak||[],note:x.note||'',src:x.src||[],uncertain:x.uncertain||[],group:g.group||f,...(x.kind==='ally'?{nation:x.nation,natl:x.natl,level:x.level}:{}),
+    forces.push({id:x.id,name:x.name,ja:x.ja||'',sh:x.sh||null,kind:x.kind||'imb',army:x.army||null,rows,end:x.end||'1945-08',fate:x.fate||'surrendered',into:x.into||null,weak:x.weak||[],note:x.note||'',src:x.src||[],uncertain:x.uncertain||[],group:g.group||f,...(x.kind==='ally'?{nation:x.nation,natl:x.natl,level:x.level,...(x.under?{under:x.under}:{})}:{}),
       ...(x.kind==='navy'?{nk:x.nk||'base',summary:x.summary||'',strength:x.strength||'',commanders:x.commanders||[],with:x.with||[],events:x.events||[]}:{}),
       /* stations a builder had to guess (no headquarters town in the sources) are drawn hollow */
       approx:x.approx!=null?!!x.approx:/(town|station|location|sector|headquarters|HQ)[^.;|]{0,40}(not (given|named|known|in the cached)|is a guess|are guesses|estimated|is an estimate|inferred)|placeholder|region (marker|estimate)|is a guess|are guesses|only (says|gives) ['"‘]/i.test((x.uncertain||[]).join(' | '))})}}

@@ -52,7 +52,7 @@
    "th": "NGS",
    "army": "a18",
    "place": "Kumusi → Lae–Salamaua → Rabaul",
-   "note": "Withdrew along the coast until the regiment was struck off."
+   "note": "Withdrew along the coast. On the night of 19-20 January only about 250 men, Yamagata's staff and casualties, left Giruwa by landing craft [[bk:macarthur-2a:185]]. About 3,400 survivors of the Buna fighting, of all units, gathered at the Mambare by 7 February and were moved by sea to Lae and Salamaua, a movement completed in March; between April and June most of those evacuated were shipped to Rabaul, where the brigade was deactivated [[bk:macarthur-2a:185; bk:macarthur-2a:187]]."
   }
  ],
  "regiments": [
@@ -60,6 +60,11 @@
  ],
  "regimentNote": "The regiment's 2nd Battalion garrisoned Wake from October 1942.",
  "commanders": [
+  {
+   "name": "Nishimura Takuma",
+   "ja": "西村琢磨",
+   "from": "1941-06"
+  },
   {
    "name": "Yamagata Tsuyuo",
    "ja": "山県栗花生",
@@ -82,12 +87,12 @@
   {
    "date": "1942-12-02",
    "title": "Landing near the Kumusi",
-   "text": "Yamagata's first wave came ashore near the Kumusi mouth under air attack and moved east to join the 18th Army troops round Gona. JA says its 3rd Battalion was wiped out by 10 December [[ja:歩兵第170連隊]]. Rottman says only 500 men of that battalion got ashore [[bk:rottman-south:77]]."
+   "text": "Yamagata's first wave came ashore near the Kumusi mouth under air attack and moved east to join the 18th Army troops round Gona. JA says its 3rd Battalion was wiped out by 10 December [[ja:歩兵第170連隊]]. Rottman says only 500 men of that battalion got ashore [[bk:rottman-south:77]]. The MacArthur Reports have the destroyer run of 30 November-1 December carrying the brigade headquarters and 720 men of the 3rd Battalion, of whom only 425 got ashore, scattered between the Kumusi and Gona [[bk:macarthur-2a:179]]."
   },
   {
-   "date": "1942-12-19",
+   "date": "1942-12-14",
    "title": "Second wave and the end at Sanananda",
-   "text": "The 1st Battalion landed in December and was annihilated at Sanananda by 21 January 1943 [[bk:rottman-south:77-80]]. JA has it landing on 13 December and the brigade ordered back to the Kumusi on 20 January [[ja:歩兵第170連隊]]."
+   "text": "The 1st Battalion, with a company of the 3rd Battalion, the regimental gun company and the 25th Field Machine Gun Company, 870 men in all, left Rabaul on 12 December and was put ashore at the Mambare mouth before dawn on 14 December, 40 miles short of the planned landing point at the Kumusi mouth [[bk:macarthur-2a:179]]. It was annihilated at Sanananda by 21 January 1943 [[bk:rottman-south:77-80]]. JA has the landing on 13 December and the brigade ordered back to the Kumusi on 20 January [[ja:歩兵第170連隊]]. Rottman has the 870 arriving on 19 December [[bk:rottman-south:77]]."
   },
   {
    "date": "1943-06-12",
@@ -111,7 +116,16 @@
   "bk:rottman-south:77-80",
   "bk:rottman-conquest:16",
   "bk:ness-1:198-199",
-  "bk:hayashi-kogun:32"
+  "bk:hayashi-kogun:32",
+  "bk:hata-jiten:109",
+  "bk:senshi-001:24",
+  "bk:senshi-001:62",
+  "bk:senshi-001:126",
+  "bk:senshi-001:398",
+  "bk:ness-1:199",
+  "bk:macarthur-2a:179",
+  "bk:macarthur-2a:185",
+  "bk:macarthur-2a:187"
  ],
  "uncertain": [
   "The brigade's raising is dated differently: January 1941 [[bk:rottman-conquest:16]], February-March 1941 [[bk:ness-1:198-199]], and a temporary formation order of 13 January 1941 with the brigade title only from July 1941 [[ja:歩兵第170連隊]]. The 13 January date is used for `raised`; July is used for the brigade name.",
@@ -121,7 +135,11 @@
   "Higher command from November 1941 is inferred from the creation of the Southern Army; JA shows it leaving that army on 1942-09-14 for Imperial Headquarters, then joining 17th Army on 1942-11-03 and 18th Army later in November [[ja:歩兵第170連隊]].",
   "The destruction of the first battalion is told differently: JA has the 3rd Battalion lost by 10 December; Rottman has 500 men of it landing on 2 December and the 1st Battalion annihilated by 21 January [[bk:rottman-south:77-80]].",
   "Yamagata's start date is not in the sources used. The JA regiment page gives 1943-06-12 for the regiment; EN gives July 1943 for the brigade.",
-  "The Southern Army assignment from November 1941, inferred above from the creation of that army, is confirmed by Hayashi's order of battle for the start of the war [[bk:hayashi-kogun:32]]."
+  "The Southern Army assignment from November 1941, inferred above from the creation of that army, is confirmed by Hayashi's order of battle for the start of the war [[bk:hayashi-kogun:32]].",
+  "Hata has Nishimura Takuma commanding the Indochina Expeditionary Army from September 1940 and then the 21st Independent Mixed Brigade and the Guards Division in June 1941 [[bk:hata-jiten:109]]; the commander list takes his brigade command from June 1941. Senshi 1 shows Yamagata Tsuyuo in command of the brigade at Hanoi and Haiphong on 6 December 1941 [[bk:senshi-001:126]], so his start of 1942 above is too late; it is left until a start date is known.",
+  "End of the brigade: Ness has it disbanded in June 1943 [[bk:ness-1:199]] and the JA regiment page orders the regiment disbanded on 12 June [[ja:歩兵第170連隊]]; Rottman and EN give July 1943 [[bk:rottman-conquest:16]]. The MacArthur Reports say only that it was deactivated at Rabaul after the April-June shipments [[bk:macarthur-2a:185]]. July is kept.",
+  "Ness has the regiment's 2nd Battalion sent to Wake in November 1942 [[bk:ness-1:199]], against October in the regiment note above.",
+  "Senshi 1 says the southern Indochina entry of July 1941 was made by a newly formed 25th Army (Iida Shojiro) with the Guards Division and this brigade as its core [[bk:senshi-001:24]], and puts the brigade in northern Indochina in August 1941 [[bk:senshi-001:62]] and January 1942 [[bk:senshi-001:398]]. The stays keep the assignments they have. Rottman's stop in Malaya in early 1942 [[bk:rottman-conquest:16]] is not supported by Senshi's January 1942 order of battle."
  ],
  "weak": [
   [

@@ -27,11 +27,18 @@
    "note": "One of the strongest divisions on the eastern Soviet border."
   },
   {
-   "from": "1944-12",
+   "from": "1944-12-22",
    "th": "FOR",
    "army": "aa10",
    "place": "Hsinchu, western Taiwan",
-   "note": "Ordered out in November and shipped through Pusan. Three transports were sunk on the way. Dunnigan dates the transfer to January 1945 and says it saw no combat [[bk:dunnigan-encyc:329]]."
+   "note": "Ordered to Taiwan on 22 December 1944 and shipped through Pusan [[bk:senshi-073:268]]. Three transports were sunk on the way. Dunnigan dates the transfer to January 1945 and says it saw no combat [[bk:dunnigan-encyc:329]]."
+  },
+  {
+   "from": "1945-01-08",
+   "th": "FOR",
+   "army": "a40",
+   "place": "Hsinchu, western Taiwan",
+   "note": "Under 40th Army on Taiwan with the 9th, 50th and 71st Divisions, within 10th Area Army [[bk:macarthur-2b:584;bk:ness-1:63]]. It saw no combat."
   }
  ],
  "regiments": [
@@ -77,9 +84,14 @@
    "from": "1943-10"
   }
  ],
- "strengthNote": null,
+ "strengthNote": "By mid-April 1944 the twelve old divisions left in Manchuria, the 12th among them, had only the strength of about nine; some had infantry companies with one officer and artillery units with no guns [[bk:senshi-073:278]]. Ness says the division gave an expeditionary unit to the Pacific in February 1944, one battalion from each infantry and artillery regiment with an engineer company and a signal unit [[bk:ness-1:171]].",
  "summary": "The northern Kyushu division went to Manchuria in 1936 and stayed for more than eight years, heavily equipped for a war with the Soviet Union that did not come in its time. It was shipped to Taiwan at the end of 1944. The Americans landed on Okinawa instead, and it surrendered without a battle.",
  "story": [
+  {
+   "date": "1925",
+   "title": "Chosen as a landing division",
+   "text": "The General Staff named the 5th, 11th and 12th Divisions as the army's landing-warfare divisions, partly because all three lay close to Ujina, the army's main embarkation port [[bk:senshi-027:21;bk:drea-service:18]]. They were given lighter mountain guns [[bk:peattie-battle:504]]. Ness says training for the role lapsed by the early 1930s [[bk:ness-1:44]]."
+  },
   {
    "date": "1932-02",
    "title": "Shanghai",
@@ -91,9 +103,19 @@
    "text": "The division moved to Harbin, then Mishan, and in 1937 to Dongning on the eastern border."
   },
   {
+   "date": "1937-09",
+   "title": "Kurume depot raises the 18th Division",
+   "text": "Drea says the 18th Division was mobilised in September 1937 to replace the deployed 5th and 12th and keep an amphibious capability. A cadre from the 12th trained its recalled reservists, and it made its first landings near Shanghai two months later [[bk:drea-service:20]]."
+  },
+  {
    "date": "1938-01",
    "title": "3rd Army",
    "text": "It came under the newly formed 3rd Army and shifted between several posts around Dongning."
+  },
+  {
+   "date": "1939-02-07",
+   "title": "Cadre for the 37th Division",
+   "text": "The 37th Division was activated provisionally on 7 February 1939 in the lineage of the 12th Division, with a cadre of over 600 officers and 1,500 NCOs drawn from the 12th and 6th Divisions and northern Kyushu conscripts [[bk:peattie-battle:329;bk:peattie-battle:337]]."
   },
   {
    "date": "1940-07",
@@ -116,7 +138,7 @@
    "text": "The 4th Expeditionary Unit, with three infantry battalions and the infantry group headquarters, left for the Carolines."
   },
   {
-   "date": "1944-11",
+   "date": "1944-12-22",
    "title": "Ordered to Taiwan",
    "text": "Much reduced and with few horses, the division sailed by way of Pusan and lost three ships to submarines. Men left at Dongning formed the core of the 120th Division."
   },
@@ -143,14 +165,36 @@
   "bk:hayashi-kogun:239",
   "bk:hayashi-kogun:140",
   "bk:hayashi-kogun:227",
-  "bk:dunnigan-encyc:329"
+  "bk:dunnigan-encyc:329",
+  "bk:senshi-073:268",
+  "bk:macarthur-2b:584",
+  "bk:ness-1:63",
+  "bk:senshi-027:21",
+  "bk:drea-service:18",
+  "bk:peattie-battle:504",
+  "bk:ness-1:44",
+  "bk:drea-service:20",
+  "bk:peattie-battle:329",
+  "bk:peattie-battle:337",
+  "bk:senshi-073:278",
+  "bk:ness-1:171",
+  "bk:hata-jiten:504",
+  "bk:zh-atlas:254",
+  "bk:he-8years:37",
+  "bk:he-8years:45",
+  "bk:he-8years:140",
+  "bk:peattie-battle:149",
+  "bk:senshi-086:108"
  ],
  "uncertain": [
   "EN's infobox places the division under the Central China Expeditionary Army in 1937-40. JA and the army pages show it in Manchuria throughout.",
   "EN implies a permanent move only from July 1940; JA has it in Manchuria from April 1936.",
-  "The 120th Division page dates the transfer to Taiwan to July 1944; the 12th Division page says November and Kantokuen's page December. Arrival in December is inferred.",
-  "EN adds a spell under 40th Army in early 1945, which JA does not mention.",
+  "The 120th Division page dates the transfer to Taiwan to July 1944, the 12th Division page says November and Kantokuen's page December. Senshi Sosho gives the order as 22 December 1944 [[bk:senshi-073:268]], which the stay now uses. The arrival date is still not known.",
+  "EN adds a spell under 40th Army in early 1945, which JA does not mention. MacArthur Reports list the division in 40th Army on Formosa in January 1945 [[bk:macarthur-2b:584]], and Ness agrees [[bk:ness-1:63]]; a stay was added from the army's start on 8 January.",
   "Date of the move to Taiwan: Dunnigan says the division was transferred in January 1945 [[bk:dunnigan-encyc:329]]; the 120th Division page says July 1944, the 12th Division page November and Kantokuen December (see above). Hayashi's account of the Taiwan garrison in early 1945 lists five divisions (9th and 71st newly assigned to the Fortieth Army, with the 10th, 50th and 66th) and does not name the 12th [[bk:hayashi-kogun:140]]. Not resolved; December 1944 is kept as inferred.",
-  "Hayashi's biographical digest of Kawabe Masakazu gives the 12th Division command from March 1940, the same month as the commander list here [[bk:hayashi-kogun:227]]."
+  "Hayashi's biographical digest of Kawabe Masakazu gives the 12th Division command from March 1940, the same month as the commander list here [[bk:hayashi-kogun:227]].",
+  "Last station on Taiwan: the site has Hsinchu. Hata's table gives Tainan as its last location in August 1945 [[bk:hata-jiten:504]], while the PRC atlas lists it among the divisions assembling at Tamsui and Taipei [[bk:zh-atlas:254]]. These disagree, so Hsinchu is kept.",
+  "He Yingqin has the 12th Division at Xinkou in October 1937 [[bk:he-8years:37]], at Nanjing in December 1937 [[bk:he-8years:45]] and in Burma in 1942 [[bk:he-8years:140]], and Peattie has the 12th from Kurume reaching Shanghai on 1 September 1937 [[bk:peattie-battle:149]]. Senshi Sosho [[bk:senshi-086:108]], Drea [[bk:drea-service:20]] and Peattie's own Map 2 put it at Dongning in Manchuria through 1937 and 1945, so these are not used.",
+  "The expeditionary unit to the Carolines: the story says it left in April 1944; Ness gives February 1944 for the order to the 12th and four other divisions to form expeditionary units [[bk:ness-1:171]]. Order and sailing may differ."
  ]
 }

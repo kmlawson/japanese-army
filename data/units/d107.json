@@ -9,8 +9,8 @@
  "raised": "1944-05-16",
  "ended": "1945-08",
  "fate": "surrendered",
- "fateNote": "Stopped fighting on 29 August 1945, two weeks after the surrender",
- "tag": "Fought on in Inner Mongolia until 29 August 1945",
+ "fateNote": "Disarmed at Inder on 27 August 1945, twelve days after the surrender",
+ "tag": "Fought on in Inner Mongolia until late August 1945",
  "stays": [
   {
    "from": "1944-05-16",
@@ -23,8 +23,20 @@
    "from": "1945-05-30",
    "th": "MAN",
    "army": "a44",
-   "place": "Arxan → Inder (Jalaid Banner)",
-   "note": "Under 44th Army from 30 May 1945. In August it was ordered back towards Changchun after the Soviet attack, was cut off, and retreated into the mountains. Hayashi's August 1945 order of battle lists it with the 63rd and 117th Divisions under 44th Army (Lieutenant General Hongo Yoshio, headquarters Liaoyuan), a force charged with the defence of western Manchuria alongside 30th Army [[bk:hayashi-kogun:174]]."
+   "place": "Wuchakou",
+   "note": "Under 44th Army from 30 May 1945. On the eve of the Soviet attack headquarters were at Wuchakou; the 90th Infantry held Handagai, the Iruse strong point and the Halung-Arshaan region, the 177th Infantry and the 3rd Battalion of the 90th the Wuchakou fortified region, and the 178th Infantry Solun and Wangyemiao [[bk:glantz-august-storm:154; bk:glantz-august-storm:156]]. Hayashi's August 1945 order of battle lists it with the 63rd and 117th Divisions under 44th Army (Lieutenant General Hongo Yoshio, headquarters Liaoyuan), a force charged with the defence of western Manchuria alongside 30th Army [[bk:hayashi-kogun:174]]."
+  },
+  {
+   "from": "1945-08-10",
+   "th": "MAN",
+   "army": "a44",
+   "place": "Wuchakou → Solun → Inder (Jalaid Banner)",
+   "at": [
+    "1945-08-10",
+    "1945-08-12",
+    "1945-08-27"
+   ],
+   "note": "Third Area Army ordered 44th Army on 10 August to fall back on Xinjing; the 107th was to check the enemy and wreck the Baicheng-Arshaan railway first, but its telephone lines were cut that night [[bk:glantz-august-storm:172-173]]. The main body set out on 12 August, met Soviet tank units on the way and lost about 1,000 men, the only unit under Third Area Army to take losses from enemy fire; radio contact with the army was lost [[bk:senshi-073:417]]. After Solun it was scattered by repeated armoured attacks and was disarmed at Inder on 27 August [[bk:senshi-073:471-472]]."
   }
  ],
  "regiments": [
@@ -40,8 +52,8 @@
    "from": "1944-05-19"
   }
  ],
- "strengthNote": null,
- "summary": "The 107th replaced divisions sent south from Manchuria and guarded the remote Arxan sector near the Mongolian border. Ordered to retreat after the Soviet attack, it was surrounded, broke out into the mountains and lost contact with headquarters. It went on fighting until staff officers found it at the end of August 1945.",
+ "strengthNote": "Over 14,000 men in August 1945 but short of heavy weapons: in June IGHQ took half of its antitank guns for the homeland and cut the artillery regiment's equipment [[bk:glantz-august-storm:156]]. Ness gives authorised and actual strengths for the three infantry regiments as 3,654, 3,599 and 3,478 against 2,260, 2,599 and 2,249 [[bk:ness-1:156]]. Postwar Japanese records rate its fighting power at about 60 percent of the 12th Division [[bk:senshi-073:352]].",
+ "summary": "The 107th replaced divisions sent south from Manchuria and guarded the remote Arxan sector near the Mongolian border. Ordered to retreat after the Soviet attack, it was surrounded, broke out into the mountains and lost contact with headquarters. It was out of touch until late August and was disarmed at Yinduer on 27 August 1945.",
  "story": [
   {
    "date": "1944-05-16",
@@ -49,9 +61,14 @@
    "text": "The local garrison and the 7th Independent Mixed Regiment became a three-regiment division."
   },
   {
+   "date": "1945-08-09",
+   "title": "The Soviet attack at Arshaan",
+   "text": "The 44th Army heard of the attack at 0200. At 0500 the division's chief of staff reported about a Soviet rifle division with tanks at Arshaan and scores of tanks crossing south of Sankuoshan to get behind it [[bk:glantz-august-storm:170]]. The Soviet 124th Rifle Division took the Halung-Arshaan fortified region over the next six days, while the 107th fought on in the Wuchakou region and along the railway toward Solun [[bk:glantz-august-storm:172-173; bk:glantz-august-storm:181]]."
+  },
+  {
    "date": "1945-08-14",
    "title": "Cut off on the retreat",
-   "text": "Falling back on orders from the Kwantung Army, it ran into Soviet armour and was surrounded the next day. It suffered heavily before slipping away to the north."
+   "text": "Third Area Army ordered the 44th Army on 10 August to fall back on Xinjing. The main body of the division set out on 12 August, ran into Soviet tank units and lost about 1,000 men [[bk:senshi-073:417]]. Remnants of the 90th and 177th Infantry withdrew north into the mountains on 15 August to carry on as guerrillas [[bk:glantz-august-storm:179]]."
   },
   {
    "date": "1945-08-18",
@@ -59,9 +76,9 @@
    "text": "Headquarters picked up a radio report that the war was over. The commander later wrote that he told his men but suspected a trick, and the division carried on."
   },
   {
-   "date": "1945-08-29",
-   "title": "Found and stopped",
-   "text": "Kwantung Army staff officers, sent at Soviet request, located the division after a two-day search. About 1,500 men had died in the fighting, and some 2,000 more died in Soviet captivity."
+   "date": "1945-08-27",
+   "title": "Found and disarmed",
+   "text": "With radio contact lost since 11 August, the Kwantung Army sent staff officers by air with Soviet consent, and Soviet forces disarmed the division at Inder on 27 August [[bk:senshi-073:471-472]]. Glantz, citing the division's own history, has General Abe surrendering to the Soviet 221st Rifle Division at Chalai on 30 August [[bk:glantz-august-storm:181]]. About 1,500 men had died in the fighting, and some 2,000 more died in Soviet captivity."
   }
  ],
  "detached": [],
@@ -70,12 +87,31 @@
   "ja:第107師団 (日本軍)",
   "ja:第44軍 (日本軍)",
   "ja:第3方面軍 (日本軍)",
-  "bk:hayashi-kogun:174"
+  "bk:hayashi-kogun:174",
+  "bk:glantz-august-storm:154",
+  "bk:glantz-august-storm:156",
+  "bk:glantz-august-storm:172-173",
+  "bk:senshi-073:417",
+  "bk:senshi-073:471-472",
+  "bk:ness-1:156",
+  "bk:senshi-073:352",
+  "bk:glantz-august-storm:170",
+  "bk:glantz-august-storm:181",
+  "bk:glantz-august-storm:179",
+  "bk:hata-jiten:506",
+  "bk:ness-1:154",
+  "bk:hata-jiten:351",
+  "bk:senshi-073:272",
+  "bk:glantz-august-storm:153"
  ],
  "uncertain": [
-  "JA gives 29 August for the end of fighting, after an attack on the Soviets on 25 August [[ja:第107師団 (日本軍)]]; EN says contact was re-established on 25 August and the formal surrender came on 27 August [[en:107th Division (Imperial Japanese Army)]]. JA is followed.",
+  "The end of the fighting is dated differently: Senshi has the division disarmed at Yinduer on 27 August [[bk:senshi-073:471-472]], the used date; JA has it stopping on 29 August after an attack on the Soviets on 25 August [[ja:第107師団 (日本軍)]]; EN has contact re-established on 25 August and a formal surrender on 27 August [[en:107th Division (Imperial Japanese Army)]]; Glantz has Abe surrendering at Chalai on 30 August [[bk:glantz-august-storm:181]].",
   "EN has the division under 44th Army from the start [[en:107th Division (Imperial Japanese Army)]], but that army was created only on 30 May 1945 from the Kwantung Defence Army [[ja:第44軍 (日本軍)]]; the earlier command is simplified to Kwantung Army.",
-  "Hayashi puts 44th Army headquarters at Liaoyuan and lists the 107th with the 63rd and 117th under it [[bk:hayashi-kogun:174]]; the stay keeps the division's own Arxan and Inder positions from JA, which Hayashi does not give."
+  "Hayashi puts 44th Army headquarters at Liaoyuan and lists the 107th with the 63rd and 117th under it [[bk:hayashi-kogun:174]]; the stay keeps the division's own Arxan and Inder positions from JA, which Hayashi does not give.",
+  "Date of raising: Hata gives 16 May 1944 [[bk:hata-jiten:506]] and Ness has May 1944 [[bk:ness-1:154]]; Hata gives its commander from 19 May [[bk:hata-jiten:351]]. Senshi's list of new units dates the division, the Mobile 1st Brigade and others to 13 June 1944 [[bk:senshi-073:272]], while elsewhere calling the 107th the oldest of the new divisions, formed in May 1944 [[bk:senshi-073:352]]. 16 May is kept; 13 June may be the date of a Kwantung Army order or of completed formation.",
+  "Losses: JA and EN give about 1,500 dead in the fighting [[ja:第107師団 (日本軍); en:107th Division (Imperial Japanese Army)]]; Senshi says about 1,000 men were lost, the only Third Area Army unit to take losses from enemy fire [[bk:senshi-073:417]]. The two are not reconciled.",
+  "Date of 44th Army: Glantz gives 5 June 1945 as the formation date under Third Area Army [[bk:glantz-august-storm:153]], and JA gives 30 May [[ja:第44軍 (日本軍)]]; 30 May may be the order and 5 June the activation. The stay keeps 30 May.",
+  "The route in the final stay is drawn from three fixed points: the headquarters at Wuchakou on 10 August, the withdrawal through Solun with the main body leaving on 12 August, and Inder on 27 August. The middle date is the day the division set out, not a recorded arrival, and the division broke up and moved in groups [[bk:senshi-073:417; bk:senshi-073:471-472]]."
  ],
  "weak": [
   [

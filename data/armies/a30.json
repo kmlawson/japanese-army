@@ -5,7 +5,7 @@
  "callsign": "敏 Bin",
  "level": "army",
  "theatre": "MAN",
- "hq": "Xinjing (Changchun)",
+ "hq": "Xinjing (Changchun) → Gongzhuling (19 August 1945)",
  "periods": [
   {
    "from": "1945-07-30",
@@ -31,7 +31,7 @@
   {
    "date": "1945-07-30",
    "title": "Formed",
-   "text": "The army was set up under the 3rd Area Army as the Kwantung Army reorganised for a withdrawal to the southeast."
+   "text": "The army was set up under the 3rd Area Army as the Kwantung Army reorganised for a withdrawal to the southeast. Hata dates the raising of the army to 30 July [[bk:hata-jiten:502]]; Senshi Sosho says the headquarters was formed on 31 July at Yanji (Jiandao), with the Third Army commander responsible for the formation [[bk:senshi-073:418]]. Iida was the commander and Maj Gen Kato (加藤道雄) the chief of staff [[bk:senshi-073:418]]."
   },
   {
    "date": "1945-08-09",
@@ -39,9 +39,19 @@
    "text": "The Soviet attack found the divisions still filling up and short of weapons. The army gathered what it could around the capital. Hayashi's final order of battle puts it under the Third Area Army with headquarters at Hsinking, Iida commanding, and the 39th, 125th, 138th and 148th Divisions [[bk:hayashi-kogun:174]]."
   },
   {
+   "date": "1945-08-10",
+   "title": "The plan for Xinjing",
+   "text": "On 10 August the army was told to hold the Xinjing and Siping area. The 148th Division, the 133rd Independent Mixed Brigade (the 34th Army's, stranded by shipping), the 35th Tank Regiment and the 231st Infantry were to defend Xinjing, the 39th Division main body and the 9th Tank Brigade the heights east of Siping, and the 125th Division Meihekou. The commander and chief of staff had flown to Meihekou on 9 August, and on 12 August the headquarters opened in the Kwantung Army's building at Xinjing, with no radios, using public telephones. The 107th Division and 117th Division were added by order of 12 August, and the 125th passed to the Kwantung Army on 11 August [[bk:senshi-073:418; bk:senshi-073:471; bk:glantz-august-storm:172]]."
+  },
+  {
    "date": "1945-08-16",
    "title": "Ceasefire",
-   "text": "The Kwantung Army stopped fighting before Soviet columns reached the city. The 39th Division surrendered near Siping without having fought."
+   "text": "The Kwantung Army stopped fighting before Soviet columns reached the city. The 39th Division was disarmed at Siping on 28 August [[bk:senshi-073:471]]."
+  },
+  {
+   "date": "1945-08-19",
+   "title": "Fanjiatun and disarmament",
+   "text": "The 148th Division had changed the Xinjing defence on 13 August, and the Manchukuo Imperial Guard took this for disarming; a clash followed that spread to the officer academy. On 19 August the head of the Soviet armour met the 231st Infantry at Fanjiatun, 30 km south of Xinjing, with about a dozen casualties, and the regiment was disarmed. Xinjing units were disarmed on 19 August, Gongzhuling units on 20 August and the 39th Division at Siping on 28 August [[bk:senshi-073:471]]."
   }
  ],
  "orbat": [
@@ -50,6 +60,15 @@
    "title": "At the Soviet invasion",
    "items": [
     "39th, 125th, 138th, 148th Divisions"
+   ]
+  },
+  {
+   "date": "1945-08-12",
+   "title": "After the orders of 10-12 August",
+   "items": [
+    "39th, 125th, 138th, 148th Divisions (the 125th passed to the Kwantung Army on 11 August)",
+    "133rd Independent Mixed Brigade, from the 34th Army",
+    "107th, 117th Divisions and 9th Independent Tank Brigade, from the 44th Army"
    ]
   }
  ],
@@ -61,12 +80,36 @@
   "en:Thirtieth Army (Japan)",
   "en:Soviet invasion of Manchuria",
   "bk:hayashi-kogun:172",
-  "bk:hayashi-kogun:174"
+  "bk:hayashi-kogun:174",
+  "bk:senshi-073:471",
+  "bk:hata-jiten:502",
+  "bk:senshi-073:418",
+  "bk:glantz-august-storm:172",
+  "bk:senshi-073:367",
+  "bk:hayashi-kogun:171"
  ],
  "uncertain": [
   "The English page gives the callsign a different reading (Hashi).",
   "Commander's appointment (25 July) is earlier than the formal activation (30 July).",
-  "Hayashi's account of the Kwantung Army's 30 May 1945 reorganisation says the 30th Army headquarters was 'set up' to build positions in southern Manchuria at about the same time as the 44th Army renaming on 5 June [[bk:hayashi-kogun:172]], well before the 30 July activation date used here. The two may be an earlier staff nucleus and the formal activation; the books do not decide.",
-  "Hayashi's chronology of 1945 transfers: 8 divisions (134th-139th, 148th, 149th) were mobilised from some 250,000 reservists under the 10 July order [[bk:hayashi-kogun:171]], which fits the late-formed 138th and 148th Divisions here."
+  "Hayashi's account of the Kwantung Army's 30 May 1945 reorganisation says the 30th Army headquarters was 'set up' to build positions in southern Manchuria [[bk:hayashi-kogun:172]]. Senshi vol. 73 says that in May the Kwantung Army proposed adding an army headquarters under the 3rd Area Army to build positions [[bk:senshi-073:367]], and that the headquarters was formed on 31 July [[bk:senshi-073:418]]; the May steps were therefore a plan and the July dates the formation.",
+  "Hayashi's chronology of 1945 transfers: 8 divisions (134th-139th, 148th, 149th) were mobilised from some 250,000 reservists under the 10 July order [[bk:hayashi-kogun:171]], which fits the late-formed 138th and 148th Divisions here.",
+  "Headquarters: Hata gives Hsinking (Changchun) as the 30th Army's final location [[bk:hata-jiten:502]], while Senshi 73 has it formed in the Jiandao district on 31 July, at Xinjing from 12 August and at Gongzhuling on the night of 19 August [[bk:senshi-073:418; bk:senshi-073:471]]; Senshi was followed. Senshi names the district, not a town, for the formation."
+ ],
+ "hqs": [
+  {
+   "from": "1945-07-31",
+   "place": null,
+   "note": "Senshi 73 says the 30th Army headquarters was formed on 31 July 1945 in the Jiandao district, with the 3rd Army commander in charge of forming it, and that its senior staff officer reached Jiandao on 8 August [[bk:senshi-073:418]]. The source names the district, not a town."
+  },
+  {
+   "from": "1945-08-12",
+   "place": "Changchun",
+   "note": "The commander and chief of staff went forward to Xinjing early on 12 August and the headquarters began directing the army that day from the Kwantung Army headquarters building there [[bk:senshi-073:418]]."
+  },
+  {
+   "from": "1945-08-19",
+   "place": "Gongzhuling",
+   "note": "The 30th Army headquarters reached Gongzhuling on the night of 19 August 1945 [[bk:senshi-073:471]]."
+  }
  ]
 }

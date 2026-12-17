@@ -26,7 +26,7 @@
   }
  ],
  "tag": "Took over Shandong in 1945 against a possible American landing",
- "summary": "The 43rd Army was formed in March 1945 to hold Shandong after the 12th Army had moved its weight to Henan. Its main task was to prepare for an American landing on the peninsula, above all near Qingdao. It also had to fight Communist forces that by then controlled most of the countryside. One of its divisions, the 59th, was taken away for Korea during the summer. It surrendered to the Nationalist government, while Communist troops pressed on its garrisons.",
+ "summary": "The 43rd Army was formed in March 1945 to hold Shandong after the 12th Army had moved its weight to Henan. Its main task was to prepare for an American landing on the peninsula, above all near Qingdao. It also had to deal with Communist base areas on the coast. One of its divisions, the 59th, was taken away for Korea during the summer. It surrendered to the Nationalist government.",
  "story": [
   {
    "date": "1945-03-10",
@@ -34,14 +34,29 @@
    "text": "The army was set up at Jinan and placed under the North China Area Army on 22 March."
   },
   {
+   "date": "1945-04-25",
+   "title": "Landing defences and the Shu No. 1 sweep",
+   "text": "The army judged that the main American landing would come at Qingdao and pushed on with defences there, while fortifying the Jinan area against a joint American and Chinese offensive. From 25 April to 26 May it ran the Shu No. 1 sweep to secure each division's area. Afterward the 5th Independent Mixed Brigade held the Qingdao area, the 1st Independent Infantry Brigade the Rizhao coast, and part of the 12th Independent Garrison Unit the Haiyang coast about 100 km northeast of Qingdao. Rizhao and Haiyang were Communist base areas, so the work on their defences was slow [[bk:senshi-050:554-555]]."
+  },
+  {
    "date": "1945-05",
    "title": "Coast and countryside",
-   "text": "Sweeps went on inland while defences were built along the coast. The 59th Division was withdrawn at the end of May and left a gap that was not filled."
+   "text": "Sweeps went on inland while defences were built along the coast. The 59th Division was ordered to the Kwantung Army on 30 May [[bk:senshi-050:646-647]] and left a gap that was not filled."
+  },
+  {
+   "date": "1945-06-17",
+   "title": "47th Division joins",
+   "text": "The 12th Independent Garrison Unit came under the army on 10 June [[bk:senshi-050:548-549]], and the 47th Division was added on 17 June [[bk:senshi-050:646-647]]. Hayashi lists the 47th as the only division under the army at the end of the war [[bk:hayashi-kogun:149]]."
   },
   {
    "date": "1945-08",
    "title": "Surrender",
    "text": "The army gave up its arms to Nationalist forces in Shandong."
+  },
+  {
+   "date": "1945-09",
+   "title": "Surrender arrangements",
+   "text": "Li Yannian was named to receive the surrender in the Jinan, Qingdao and Dezhou area. The army under Hosokawa Tadayasu, with the 47th Division and the 9th and 11th Independent Garrison Units, was to concentrate at Jinan, where the surrender was held [[bk:he-8years:235]]."
   }
  ],
  "orbat": [
@@ -62,11 +77,35 @@
   "ja:第59師団 (日本軍)",
   "ja:北支那方面軍",
   "bk:hayashi-kogun:146",
-  "bk:hayashi-kogun:150"
+  "bk:hayashi-kogun:150",
+  "bk:senshi-050:554-555",
+  "bk:senshi-050:548-549",
+  "bk:senshi-050:646-647",
+  "bk:he-8years:235",
+  "bk:hayashi-kogun:149",
+  "bk:hata-jiten:503",
+  "bk:hata-jiten:339",
+  "bk:zh-atlas:254",
+  "bk:senshi-050:p0335"
  ],
  "uncertain": [
   "There is no English page in the cache and the Japanese page is brief.",
-  "The pressure from Communist troops at the surrender is from general knowledge.",
-  "Hayashi's account of the China Expeditionary Army's June 1945 plan puts the Shandong peninsula second after the lower Yangtze among the areas to be prepared against an American landing [[bk:hayashi-kogun:150]], and describes the early 1945 programme of three new combat divisions (131st-133rd), 12 mixed brigades and seven independent guard units, completed in March [[bk:hayashi-kogun:146]]; the books do not tie these units to the 43rd Army, which was also formed that March."
+  "The sources used here describe no Communist pressure on the army's garrisons at the surrender; the only Communist presence they mention is the Rizhao and Haiyang base areas on the coast [[bk:senshi-050:554-555]].",
+  "Hayashi's account of the China Expeditionary Army's June 1945 plan puts the Shandong peninsula second after the lower Yangtze among the areas to be prepared against an American landing [[bk:hayashi-kogun:150]], and describes the early 1945 programme of three new combat divisions (131st-133rd), 12 mixed brigades and seven independent guard units, completed in March [[bk:hayashi-kogun:146]]; the books do not tie these units to the 43rd Army, which was also formed that March.",
+  "Hata gives 10 March 1945 as the date the army was raised [[bk:hata-jiten:503]] and 31 March for its first commander and chief of staff [[bk:hata-jiten:339]]; the official chronology lists the army's order of battle on 22 March [[bk:senshi-050:646-647]]. The dates are different events and the site keeps 10 March for the formation, 22 March for the parent command and 31 March for the commander.",
+  "The Chinese atlas's surrender map labels the Jinan assembly point \"43rd Army, 43rd Division\" [[bk:zh-atlas:254]]; the 43rd Division is recorded elsewhere on this site as ended on Saipan in 1944, and Hata, Hayashi and He Yingqin name the 47th Division under the army [[bk:hayashi-kogun:149]]; [[bk:he-8years:235]]. The atlas label is not followed."
+ ],
+ "hqs": [
+  {
+   "from": "1945-03-10",
+   "place": null,
+   "note": "The sources used here do not place the army headquarters between its formation on 10 March 1945 and early June 1945."
+  },
+  {
+   "from": "1945-06",
+   "place": "Jinan",
+   "approx": true,
+   "note": "The area army's disposition map for early June 1945 puts the 43rd Army at Jinan [[bk:senshi-050:p0335]], and Hata gives Jinan as its last station [[bk:hata-jiten:503]]."
+  }
  ]
 }
