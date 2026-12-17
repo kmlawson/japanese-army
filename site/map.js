@@ -206,8 +206,8 @@ function viewMap(arg){cancelAnimationFrame(M.raf);M.play=false;tracks();evs();
       const p=posAt(id,t);if(!p)continue;all++;if(fm)shown++;if(!inV(p)&&own!==id)continue;here.push({id,u:tk.u,x:p[0],y:p[1],mv:p[2],on,c,dead:t>=0&&tk.u.fate==='destroyed'&&Math.min(t,D.end)>tk.end,weak:!!weakAt(tk.u,t),unk:(weakAt(tk.u,t)||[])[3]==='?',ap:tk.force&&!p[2]&&(tk.u.approx||(rowAt(tk.u,t)||{}).ap)})}
     if(doTr&&tr!==M.tr){M.tr=tr;R.innerHTML=tr}M.cnt=[shown,all];
     /* Chinese formations (the Chinese forces layer) are drawn as unit tags too, on the Allied side */
-    if((M.china||M.hq)&&t>=0&&M.CN){const CHQ=CHQL,cs=M.sel&&M.sel[0]==='cu'?M.sel[1]:null,CC={nra:'var(--ally)',ccp:'#b3122e',puppet:'#777'};
-      for(const u of M.CN.units){if(u.level==='warea')continue;const hf=M.hq&&CHQ[u.id];if(!M.china&&!hf)continue;const r=M.cRow(u,t);if(!r)continue;const p=XY(r.ll[0],r.ll[1]);if(!inV(p)&&cs!==u.id)continue;
+    if(M.china&&t>=0&&M.CN){const CHQ=CHQL,cs=M.sel&&M.sel[0]==='cu'?M.sel[1]:null,CC={nra:'var(--ally)',ccp:'#b3122e',puppet:'#777'};
+      for(const u of M.CN.units){if(u.level==='warea')continue;const hf=M.hq&&CHQ[u.id];const r=M.cRow(u,t);if(!r)continue;const p=XY(r.ll[0],r.ll[1]);if(!inV(p)&&cs!==u.id)continue;
         here.push({id:'cn:'+u.id,cu:u.id,u:hf?{id:u.id,name:u.name,sh:hf,kind:'cnhq',level:'army',cn:u.side}:{id:u.id,name:u.name,sh:M.cAbbr(u),kind:u.level==='div'?'division':'cn',cn:u.side||'nra',lv:u.level},x:p[0],y:p[1],on:cs?cs===u.id:!set,c:CC[u.side]||CC.nra,ap:r.q!=='sure'})}}
     /* spread units that stand in the same place */
     /* units standing close together are gathered into one block and laid out in rows sized to their labels, so no tag covers another */
