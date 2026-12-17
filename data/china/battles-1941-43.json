@@ -191,11 +191,26 @@
    ],
    "parents": [
     {
+     "id": "c-ac30",
+     "from": "1938-06",
+     "src": [
+      "bk:qi-nra-yange:478"
+     ]
+    },
+    {
      "id": "c-ag27",
      "from": "1939",
      "to": "1942-10",
      "src": [
       "bk:qi-nra-yange:574"
+     ]
+    },
+    {
+     "id": "c-ag19",
+     "from": "1939-09",
+     "to": "1939-10",
+     "src": [
+      "bk:qi-nra-yange:575"
      ]
     },
     {
@@ -2431,6 +2446,15 @@
    "note": "52nd Division; recorded here only for the battles in 1941-43 named in the rows.",
    "src": [
     "en:Zhejiang-Jiangxi campaign"
+   ],
+   "parents": [
+    {
+     "id": "c-a28",
+     "from": "1943",
+     "src": [
+      "bk:qi-nra-yange:533"
+     ]
+    }
    ]
   },
   {
@@ -2548,6 +2572,23 @@
    "src": [
     "en:Zhejiang-Jiangxi campaign",
     "bk:hsu-chang:246"
+   ],
+   "parents": [
+    {
+     "id": "c-ra20",
+     "from": "1930-12",
+     "src": [
+      "bk:qi-nra-yange:171"
+     ]
+    },
+    {
+     "id": "c-pac-fujian",
+     "from": "1937",
+     "to": "1938-09",
+     "src": [
+      "bk:qi-nra-yange:483"
+     ]
+    }
    ]
   },
   {
@@ -2583,6 +2624,13 @@
      "id": "c-a74",
      "from": "1938-06",
      "to": "1938-08-31",
+     "src": [
+      "bk:qi-nra-yange:472"
+     ]
+    },
+    {
+     "id": "c-a29",
+     "from": "1938-08-31",
      "src": [
       "bk:qi-nra-yange:472"
      ]
@@ -2990,6 +3038,14 @@
    ],
    "parents": [
     {
+     "id": "c-ac29",
+     "from": "1938-06",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:469"
+     ]
+    },
+    {
      "id": "c-ag12",
      "from": "1939",
      "to": "1940",
@@ -3097,6 +3153,14 @@
     "en:Battle of Changde"
    ],
    "parents": [
+    {
+     "id": "c-pac-fujian",
+     "from": "1938-09",
+     "to": "1939-01",
+     "src": [
+      "bk:qi-nra-yange:483"
+     ]
+    },
     {
      "id": "c-ag25",
      "from": "1939-01",
@@ -3257,6 +3321,14 @@
      "to": "1940-04",
      "src": [
       "bk:qi-nra-yange:556"
+     ]
+    },
+    {
+     "id": "c-ag19",
+     "from": "1939-03",
+     "to": "1939-06",
+     "src": [
+      "bk:qi-nra-yange:575"
      ]
     },
     {

@@ -86,7 +86,14 @@
   "bk:hayashi-kogun:107-108",
   "bk:hata-jiten:504",
   "bk:hata-jiten:349",
-  "bk:hata-jiten:362"
+  "bk:hata-jiten:362",
+  "bk:hata-jiten:363",
+  "bk:ness-1:144",
+  "bk:ness-1:193",
+  "bk:ness-1:195",
+  "bk:rottman-usmc:327",
+  "bk:rottman-usmc:333-334",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "Raising date: JA infobox 1 June 1943, text 10 June; order dated 14 May. EN 10 June.",
@@ -98,5 +105,45 @@
   "Dunnigan places the destruction in June 1944, whereas the stays here follow EN and JA to the final charge of 7 July and the end of organised resistance [[bk:dunnigan-encyc:330]].",
   "Hata's end-of-war table also dates the division's formation to 7 April 1944, at Nagoya [[bk:hata-jiten:504]], the day Ness gives. Hata's own commander table has Prince Kaya in command from 10 June 1943 [[bk:hata-jiten:349]]. The site keeps 10 June 1943, the raising at Nagoya, and treats April 1944 as the order that mobilised the division for the Marianas.",
   "Hata's regiment tables head the 118th Infantry as passing from the 29th Division to the 43rd, with its first colonel appointed on 1 April 1941, the day the 29th was raised [[bk:hata-jiten:362]]. The 29th Division's own page lists only the 18th, 38th and 50th Infantry."
+ ],
+ "roster": [
+  {
+   "name": "118th Infantry",
+   "ja": "歩兵第118連隊",
+   "arm": "inf",
+   "home": "Shizuoka",
+   "from": "1944-04-07",
+   "to": null,
+   "note": "In the 63rd Independent Infantry Group (118th, 135th, 136th), whose regiments formed the division when the group was broken up [[bk:ness-1:193]]; [[bk:ness-1:195]]. Hata and Ness give the division's raising as 7 April 1944 ([[bk:hata-jiten:504]]; [[bk:ness-1:54]]; Ness calls it an ocean division raised from scratch [[bk:ness-1:144]]), The division's first commander is dated 10 June 1943 in Hata's commander tables [[bk:hata-jiten:349]], which is earlier than the raising date and is not used here. No page read gives the date this regiment joined the division, so the date shown is the raising date, not a joining date. Listed in the division in Hata's end-of-war table [[bk:hata-jiten:504]]; the division was destroyed on Saipan in July 1944 [[bk:hata-jiten:504]]. Hata's commander table heads it '29D to 43D' [[bk:hata-jiten:362]], but the 29th Division's regiments in his own end-of-war table are the 18th, 38th and 50th [[bk:hata-jiten:504]]; the heading is not explained by any page read. Hata marks its commander as killed or dead on 18 July 1944 [[bk:hata-jiten:362]]. The division lost five of the seven transports carrying its second echelon to submarines, and the 118th Infantry lost 1,400 men and all its equipment [[bk:wood-strategy:109]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. Rottman gives the division's regiments as the 118th, 135th and 136th when it defended Saipan and Tinian as the Northern Marianas Army Group [[bk:rottman-usmc:327]].",
+   "approx": true
+  },
+  {
+   "name": "135th Infantry",
+   "ja": "歩兵第135連隊",
+   "arm": "inf",
+   "home": "Nagoya",
+   "from": "1944-04-07",
+   "to": null,
+   "note": "In the 63rd Independent Infantry Group (118th, 135th, 136th), whose regiments formed the division when the group was broken up [[bk:ness-1:193]]; [[bk:ness-1:195]]. Hata and Ness give the division's raising as 7 April 1944 ([[bk:hata-jiten:504]]; [[bk:ness-1:54]]; Ness calls it an ocean division raised from scratch [[bk:ness-1:144]]), The division's first commander is dated 10 June 1943 in Hata's commander tables [[bk:hata-jiten:349]], which is earlier than the raising date and is not used here. No page read gives the date this regiment joined the division, so the date shown is the raising date, not a joining date. Listed in the division in Hata's end-of-war table [[bk:hata-jiten:504]]; the division was destroyed on Saipan in July 1944 [[bk:hata-jiten:504]]. Hata's commander table heads it '43D' with no earlier division [[bk:hata-jiten:363]]; it marks its commander as killed or dead on 18 July 1944 [[bk:hata-jiten:363]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. Rottman gives the division's regiments as the 118th, 135th and 136th when it defended Saipan and Tinian as the Northern Marianas Army Group [[bk:rottman-usmc:327]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-07",
+     "to": null,
+     "place": "Tinian",
+     "note": "The 1st Battalion is listed among the army units on Tinian at the time of the American landing in July 1944, the regiment itself being on Saipan [[bk:rottman-usmc:333-334]]. No page read says when it crossed from Saipan or what became of it."
+    }
+   ]
+  },
+  {
+   "name": "136th Infantry",
+   "ja": "歩兵第136連隊",
+   "arm": "inf",
+   "home": "Gifu",
+   "from": "1944-04-07",
+   "to": null,
+   "note": "In the 63rd Independent Infantry Group (118th, 135th, 136th), whose regiments formed the division when the group was broken up [[bk:ness-1:193]]; [[bk:ness-1:195]]. Hata and Ness give the division's raising as 7 April 1944 ([[bk:hata-jiten:504]]; [[bk:ness-1:54]]; Ness calls it an ocean division raised from scratch [[bk:ness-1:144]]), The division's first commander is dated 10 June 1943 in Hata's commander tables [[bk:hata-jiten:349]], which is earlier than the raising date and is not used here. No page read gives the date this regiment joined the division, so the date shown is the raising date, not a joining date. Listed in the division in Hata's end-of-war table [[bk:hata-jiten:504]]; the division was destroyed on Saipan in July 1944 [[bk:hata-jiten:504]]. Hata's commander table heads it '109D to 43D' [[bk:hata-jiten:363]]; it marks its commander as killed or dead on 4 July 1944 [[bk:hata-jiten:363]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. Rottman gives the division's regiments as the 118th, 135th and 136th when it defended Saipan and Tinian as the Northern Marianas Army Group [[bk:rottman-usmc:327]].",
+   "approx": true
+  }
  ]
 }

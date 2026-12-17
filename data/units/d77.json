@@ -73,7 +73,8 @@
   "bk:hayashi-kogun:167",
   "bk:hayashi-kogun:188",
   "bk:pacific-companion:236",
-  "bk:ness-1:54"
+  "bk:ness-1:54",
+  "bk:hata-jiten:505"
  ],
  "uncertain": [
   "EN says the division came under 5th Area Army on '8 October 1945', evidently a slip for 1944; JA has it there from its formation.",
@@ -82,5 +83,37 @@
   "Ness's Table 1.4 gives 6 July 1944 for the activation of the 77th, with a 1,540-man mountain artillery regiment, against 27 March 1944 on this page, which follows the Japanese and English division pages [[bk:ness-1:54]].",
   "Immediate command in Kyushu: this page first had the 16th Area Army, following JA, which says the division was incorporated into that area army [[ja:第77師団 (日本軍)]]. Hayashi puts the 77th at Kajiki in the Fortieth Army, which came from Formosa in May 1945 [[bk:hayashi-kogun:167]], and the Pacific War Companion's Olympic table lists the 77th with the 146th, 206th and 303rd under the Fortieth Army for south-west Kyushu [[bk:pacific-companion:236]]. The stay now names the 40th Army (a40), itself under the 16th Area Army; the two readings are not strictly in conflict.",
   "Hayashi's chronology lists '77th Division ordered organized' under March 1944, among the last entries of the month, which agrees with 27 March; the exact day is not printed against it [[bk:hayashi-kogun:188]]."
+ ],
+ "roster": [
+  {
+   "name": "98th Infantry",
+   "ja": "歩兵第98連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists infantry regiments 98, 99 and 100 as the division's components, raised 6 July 1944 at Asahikawa [[bk:hata-jiten:505]]; Ness gives 6 July 1944 for the activation of the division [[bk:ness-1:54]]. No page read gives the regiment's own raising date; the date shown is the division's date in these two sources.",
+   "approx": true
+  },
+  {
+   "name": "99th Infantry",
+   "ja": "歩兵第99連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists infantry regiments 98, 99 and 100 as the division's components, raised 6 July 1944 at Asahikawa [[bk:hata-jiten:505]]; Ness gives 6 July 1944 for the activation of the division [[bk:ness-1:54]]. No page read gives the regiment's own raising date; the date shown is the division's date in these two sources.",
+   "approx": true
+  },
+  {
+   "name": "100th Infantry",
+   "ja": "歩兵第100連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists infantry regiments 98, 99 and 100 as the division's components, raised 6 July 1944 at Asahikawa [[bk:hata-jiten:505]]; Ness gives 6 July 1944 for the activation of the division [[bk:ness-1:54]]. No page read gives the regiment's own raising date; the date shown is the division's date in these two sources.",
+   "approx": true
+  }
  ]
 }

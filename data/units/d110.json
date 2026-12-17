@@ -227,7 +227,12 @@
   "bk:ness-1:83",
   "bk:ness-1:148",
   "bk:hsu-chang:456",
-  "bk:peattie-battle:390"
+  "bk:peattie-battle:390",
+  "bk:hata-jiten:362",
+  "bk:tm1944:26",
+  "bk:senshi-004:246-247",
+  "bk:ness-1:44",
+  "bk:hata-jiten:364"
  ],
  "uncertain": [
   "EN dates its formation and landing to 1937; JA and the colours ceremony show 1938. EN’s day for the landing is kept with the year corrected.",
@@ -244,5 +249,65 @@
   "Qingdao: the official history says part of the 110th Division and the 4th Independent Infantry Brigade relieved the 35th Division of guard duty at Qingdao on 8 March 1944 [[bk:senshi-050:490-491]]. This is not mapped; the page keeps the division in Hebei until it joined 12th Army on 5 April.",
   "Station until 1944: earlier versions placed the division at Baoding from July 1938. The official history has it taking over the Beijing-Tianjin zone in mid-July 1938 [[bk:senshi-089:212-213]] and at Baoding from early 1939 [[bk:senshi-089:404-405]]; the atlas and army maps put it at Shijiazhuang from 1940 [[bk:zh-atlas:110-111; bk:senshi-055:6-7]]. The dates of the moves are not recorded.",
   "Surrender: Hata and He Yingqin put the division at Luoyang [[bk:hata-jiten:506]], Hsu and the atlas assembly map put it at Zhengzhou [[bk:zh-atlas:254]]; Luoyang is kept [[bk:hsu-chang:567]]."
+ ],
+ "roster": [
+  {
+   "name": "110th Infantry",
+   "ja": "歩兵第110連隊",
+   "arm": "inf",
+   "home": "Okayama",
+   "from": "1938-06-16",
+   "to": null,
+   "note": "Hata dates the division 16 June 1938 [[bk:hata-jiten:506]] and heads the regiment '110D' [[bk:hata-jiten:362]]; no page read gives the regiment's own raising date, so the division's date is shown. The Senshi Sosho lists it among the three regiments kept after the reorganisation of April-May 1942 [[bk:senshi-050:124-125]], and Hata's table of August 1945 lists it [[bk:hata-jiten:506]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:26]].",
+   "approx": true
+  },
+  {
+   "name": "139th Infantry",
+   "ja": "歩兵第139連隊",
+   "arm": "inf",
+   "home": "Kobe (Himeji)",
+   "from": "1938-06-16",
+   "to": null,
+   "note": "Hata dates the division 16 June 1938 [[bk:hata-jiten:506]] and heads the regiment '110D' [[bk:hata-jiten:363]]; no page read gives the regiment's own raising date, so the division's date is shown. It was one of the three regiments kept in 1942 [[bk:senshi-050:124-125]]; the 139th gathered on Heights 530 and 540 north-west of Mixian on 24-25 April 1944 [[bk:senshi-004:246-247]]; Hata's table of August 1945 lists it [[bk:hata-jiten:506]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:26]].",
+   "approx": true
+  },
+  {
+   "name": "140th Infantry",
+   "ja": "歩兵第140連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1938-06-16",
+   "to": "1942-05-30",
+   "note": "Hata dates the division 16 June 1938 [[bk:hata-jiten:506]] and heads the regiment '110D to 71D' [[bk:hata-jiten:363]]; no page read gives the regiment's own raising date, so the division's date is shown. Ness's table of 7 December 1941 still lists the 110th Division with the 110th, 139th, 140th and 163rd Infantry [[bk:ness-1:44]]. The division was reorganised to three regiments on 16 April 1942, its 108th Brigade headquarters became the 71st Infantry Group headquarters on 7 May, and an order of 30 May 1942 put the group headquarters and the 140th Infantry into the new 71st Division under the Kwantung Army [[bk:senshi-050:124-125]]. The end date shown is that order's date; the Senshi Sosho does not give the day the regiment left.",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1942-05",
+     "to": null,
+     "place": null,
+     "note": "A 13th Army order of battle for the Zhejiang-Jiangxi campaign lists the 140th Infantry (Colonel Aoki) as attached from the 110th Division [[bk:senshi-055:98-99]]. No page read says how long it stayed or when it went to the Kwantung Army."
+    }
+   ]
+  },
+  {
+   "name": "163rd Infantry",
+   "ja": "歩兵第163連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1938-06-16",
+   "to": null,
+   "note": "Hata dates the division 16 June 1938 [[bk:hata-jiten:506]] and heads the regiment '110D' [[bk:hata-jiten:364]]; no page read gives the regiment's own raising date, so the division's date is shown. It was one of the three regiments kept in 1942 [[bk:senshi-050:124-125]]; on 19 April 1944 a battalion of it took Hanwangcheng [[bk:guo-zhengmian:p1252]] and it held Height 425 near Zhuyuan in late April [[bk:senshi-004:246-247]]; Hata's table of August 1945 lists it [[bk:hata-jiten:506]]. The existing list gives the depot as Matsue; the May 1944 US handbook prints no depot for it [[bk:tm1944:26]].",
+   "approx": true
+  },
+  {
+   "name": "108th Infantry Brigade",
+   "ja": "歩兵第108旅団",
+   "arm": "bde",
+   "home": null,
+   "from": null,
+   "to": "1942-05-07",
+   "note": "The reorganisation of 16 April 1942 made the division a three-regiment (triangular) division; its 108th Brigade headquarters was recast as the headquarters of the 71st Infantry Group, formed on 7 May [[bk:senshi-050:124-125]]. No page read dates the brigade's start or names its regiments, so no start date is shown.",
+   "approx": true
+  }
  ]
 }

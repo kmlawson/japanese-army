@@ -119,7 +119,7 @@ Leland Ness is rank B, but when a Japanese- or Chinese-language source contradic
 
 **Program so far**
 - Done: echelons, headquarters flags, command lines and Allied command links.
-- Done: the regiment roster pilot. Fixes and scale-up are still pending.
+- Done: regiment rosters for all 101 divisions (17 Dec 2026). Fourteen proposing agents (research/survey/ROSTER.md) each took about seven divisions; checkers read Hata's tables, the TM-E depot tables and orders of battle on page images and fixed about 60 entries (dates taken from snapshots or commanders' appointments, wrong pages, working wording). Every `from` that comes from a division's raising date is marked approx and says so.
 - Skipped: area-army boundaries.
 - Still to do: the survey resumes from the home islands, using the notes from the latest reading round.
 

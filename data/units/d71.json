@@ -111,7 +111,9 @@
   "bk:hata-jiten:361",
   "bk:hata-jiten:363",
   "bk:hata-jiten:505",
-  "bk:hayashi-kogun:77"
+  "bk:hayashi-kogun:77",
+  "bk:ness-1:124",
+  "bk:senshi-050:124-125"
  ],
  "uncertain": [
   "The 1st Area Army page lists the division under 2nd Army in 1943 [[ja:第1方面軍 (日本軍)]]. Senshi 073 puts it as the 2nd Army's own division from July 1942 [[bk:senshi-073:107]], Ness's mid-1942 order of battle agrees [[bk:ness-1:46]], and the 1943 eastern-front sketch shows it under 2nd Army [[bk:senshi-073:173]]; the 2nd Army left for the Pacific in October 1943 [[bk:hayashi-kogun:77]]. After that its intermediate command is not named in our sources, so Kwantung Army is used.",
@@ -127,5 +129,46 @@
    "",
    "Malaria: over 80 percent of the 88th Infantry fell ill, about 2 percent died (JACAR; [[ja:第71師団 (日本軍)]]). No strength figure for the division as a whole"
   ]
+ ],
+ "roster": [
+  {
+   "name": "71st Infantry Group",
+   "ja": "歩兵第71団",
+   "arm": "bde",
+   "home": null,
+   "from": "1942-05-30",
+   "to": null,
+   "note": "The 71st Infantry Group headquarters, with the 140th Infantry, was sent from China by Imperial order (Daikairei) 640 of 30 May 1942 to build the new division [[bk:senshi-073:106]]; Senshi Sosho gives its headquarters as the former 108th Brigade headquarters of the 110th Division, formed 7 May 1942 [[bk:senshi-050:124-125]]. The date shown is the order date, not an arrival date. No page read gives the end of the group headquarters.",
+   "approx": true
+  },
+  {
+   "name": "87th Infantry",
+   "ja": "歩兵第87連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1942-04-16",
+   "to": null,
+   "note": "Hata's regiment table heads it '琿春駐屯隊→71D', that is from the Hunchun Garrison Unit to the 71st Division [[bk:hata-jiten:361]]; Ness says two regiments of the new division were formed from Hunchun garrison personnel [[bk:ness-1:124]]. No page read gives the regiment's own date of joining; the date shown is the division's raising date as Hata gives it. Hata's table of units at the end of the war lists it with the 71st Division, raised 16 April 1942 [[bk:hata-jiten:505]].",
+   "approx": true
+  },
+  {
+   "name": "88th Infantry",
+   "ja": "歩兵第88連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1942-04-16",
+   "to": null,
+   "note": "Hata's regiment table heads it '琿春駐屯隊→71D' and notes that it was created on 21 April 1934 as the Independent Infantry Regiment 1 of the 1st Independent Mixed Brigade and renamed the 88th Infantry on 15 October 1938 [[bk:hata-jiten:361]]; Ness says two regiments of the new division were formed from Hunchun garrison personnel [[bk:ness-1:124]]. No page read gives the regiment's own date of joining; the date shown is the division's raising date as Hata gives it. Hata's table of units at the end of the war lists it with the 71st Division, raised 16 April 1942 [[bk:hata-jiten:505]].",
+   "approx": true
+  },
+  {
+   "name": "140th Infantry",
+   "ja": "歩兵第140連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1942-05-30",
+   "to": null,
+   "note": "Came from the 110th Division: Hata's regiment table heads it '110D→71D' [[bk:hata-jiten:363]], and Senshi Sosho says the 140th Infantry and the group headquarters were sent to the new division by Imperial order 640 of 30 May 1942 [[bk:senshi-073:106]]; Senshi 050 gives the same order [[bk:senshi-050:124-125]]. The date shown is the order date, not an arrival date. Hata's table of units at the end of the war lists it with the 71st Division, raised 16 April 1942 [[bk:hata-jiten:505]]."
+  }
  ]
 }

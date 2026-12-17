@@ -301,7 +301,19 @@
     "bk:senshi-090:352-353",
     "bk:senshi-090:362-363",
     "bk:senshi-090:408-409",
-    "bk:senshi-090:472-473"
+    "bk:senshi-090:472-473",
+    "bk:hata-jiten:357",
+    "bk:hata-jiten:359",
+    "bk:hata-jiten:360",
+    "bk:hata-jiten:361",
+    "bk:hata-jiten:504",
+    "bk:hata-jiten:509",
+    "bk:macarthur-2a:118",
+    "bk:ness-1:43",
+    "bk:senshi-025:161",
+    "bk:senshi-025:317",
+    "bk:senshi-025:480",
+    "bk:senshi-086:108-109"
   ],
   "uncertain": [
     "Move to Manchuria: EN dates the assignment to 10 February 1937 but has the division leaving Osaka in September 1937. JA says February and the 61st Infantry page April 1937, which is used.",
@@ -323,5 +335,85 @@
       "1943-09",
       "Stood down in Japan after the Philippines; no division existed until it was re-mobilised in September 1943 [[ja:第4師団 (日本軍)]]"
     ]
+  ],
+  "roster": [
+    {
+      "name": "8th Infantry",
+      "ja": "歩兵第8連隊",
+      "arm": "inf",
+      "home": "Osaka",
+      "from": "1931",
+      "to": null,
+      "note": "Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition) lists the 4th Division of Osaka with the 7th Brigade (8th and 70th Infantry) and the 32nd Brigade (37th and 61st) [[bk:hata-jiten:509]] (printed p.509). The division was one of four Kwantung Army divisions in July 1937, each of two brigades of two infantry regiments [[bk:senshi-086:108-109]]. Hata's table of August 1945 lists it with the division, last place Lampang [[bk:hata-jiten:504]]; his commander table heads it '4D' [[bk:hata-jiten:357]]. A battalion of the regiment was in the right flank force that landed on Corregidor on 6 May 1942 [[bk:macarthur-2a:118]].",
+      "approx": true
+    },
+    {
+      "name": "37th Infantry",
+      "ja": "歩兵第37連隊",
+      "arm": "inf",
+      "home": "Osaka",
+      "from": "1931",
+      "to": null,
+      "note": "Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition) lists the 4th Division of Osaka with the 7th Brigade (8th and 70th Infantry) and the 32nd Brigade (37th and 61st) [[bk:hata-jiten:509]] (printed p.509). The division was one of four Kwantung Army divisions in July 1937, each of two brigades of two infantry regiments [[bk:senshi-086:108-109]]. Hata's table of August 1945 lists it with the division [[bk:hata-jiten:504]]; his commander table heads it '4D' [[bk:hata-jiten:359]]. It was the main body of the right flank force landing on Corregidor on 6 May 1942 [[bk:macarthur-2a:118]].",
+      "approx": true
+    },
+    {
+      "name": "61st Infantry",
+      "ja": "歩兵第61連隊",
+      "arm": "inf",
+      "home": "Wakayama",
+      "from": "1931",
+      "to": null,
+      "note": "Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition) lists the 4th Division of Osaka with the 7th Brigade (8th and 70th Infantry) and the 32nd Brigade (37th and 61st) [[bk:hata-jiten:509]] (printed p.509). The division was one of four Kwantung Army divisions in July 1937, each of two brigades of two infantry regiments [[bk:senshi-086:108-109]]. Hata's table of August 1945 lists it with the division [[bk:hata-jiten:504]]; his commander table heads it '4D' with no transfer [[bk:hata-jiten:360]]. It led the landing on Corregidor on 5 May 1942 [[bk:macarthur-2a:118]]. It left Sumatra for Burma in May 1944 (see the detached entry); Hata's table does not show that.",
+      "approx": true,
+      "detached": [
+        {
+          "from": "1944-05-20",
+          "to": null,
+          "place": null,
+          "note": "Sent from Sumatra to Burma: the commander flew from Medan on 20 May 1944 and the main body landed at Port Swettenham on 26 May, passing to the 15th Army on 13 June and reaching Tamu on 23 July [[bk:senshi-025:161]]. It was then built into the 72nd Independent Mixed Brigade at Yenangyaung, ordered 4 November 1944 and completed 17 November on one page [[bk:senshi-025:480]], and dated December 1944 on another [[bk:senshi-025:317]]. No page read says it rejoined the 4th Division, although Hata's table of August 1945 lists it with that division [[bk:hata-jiten:504]]."
+        }
+      ]
+    },
+    {
+      "name": "70th Infantry",
+      "ja": "歩兵第70連隊",
+      "arm": "inf",
+      "home": "Sasayama",
+      "from": "1931",
+      "to": "1940-07-29",
+      "note": "Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition) lists the 4th Division of Osaka with the 7th Brigade (8th and 70th Infantry) and the 32nd Brigade (37th and 61st) [[bk:hata-jiten:509]] (printed p.509). The division was one of four Kwantung Army divisions in July 1937, each of two brigades of two infantry regiments [[bk:senshi-086:108-109]]. Hata's commander table heads it '4D to 25D' [[bk:hata-jiten:361]], and his table of August 1945 lists it in the 25th Division, raised 29 July 1940 [[bk:hata-jiten:504]]; Ness says the 25th took it from the 4th [[bk:ness-1:43]]. The date shown is the 25th Division's raising date, not a transfer date.",
+      "approx": true
+    },
+    {
+      "name": "7th Infantry Brigade",
+      "ja": "歩兵第7旅団",
+      "arm": "bde",
+      "home": "Osaka",
+      "from": "1931",
+      "to": "1942-02",
+      "note": "Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition) lists the 4th Division of Osaka with the 7th Brigade (8th and 70th Infantry) and the 32nd Brigade (37th and 61st) [[bk:hata-jiten:509]] (printed p.509). The division was one of four Kwantung Army divisions in July 1937, each of two brigades of two infantry regiments [[bk:senshi-086:108-109]]. The first page read that shows a single infantry group headquarters in place of two brigade headquarters is the February 1942 reinforcement order, with the 4th Infantry Group headquarters, 8th, 37th and 61st Infantry [[bk:macarthur-2a:111]]. No page read dates the change.",
+      "approx": true
+    },
+    {
+      "name": "32nd Infantry Brigade",
+      "ja": "歩兵第32旅団",
+      "arm": "bde",
+      "home": "Wakayama",
+      "from": "1931",
+      "to": "1942-02",
+      "note": "Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition) lists the 4th Division of Osaka with the 7th Brigade (8th and 70th Infantry) and the 32nd Brigade (37th and 61st) [[bk:hata-jiten:509]] (printed p.509). The division was one of four Kwantung Army divisions in July 1937, each of two brigades of two infantry regiments [[bk:senshi-086:108-109]]. See the 7th Brigade: the first page read that shows a single infantry group headquarters is the February 1942 order [[bk:macarthur-2a:111]], and no page read dates the change.",
+      "approx": true
+    },
+    {
+      "name": "4th Infantry Group",
+      "ja": "歩兵第4団",
+      "arm": "bde",
+      "home": null,
+      "from": "1942-02",
+      "to": "1942-05",
+      "note": "The 4th Infantry Group headquarters (Maj. Gen. Taniguchi Kureo) is in the February 1942 reinforcement order [[bk:macarthur-2a:111]] and commanded the right flank force that landed on Corregidor on 6 May 1942 [[bk:macarthur-2a:118]] [[bk:rottman-conquest:72]]. The dates are the first and last pages read that name it.",
+      "approx": true
+    }
   ]
 }

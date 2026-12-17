@@ -278,7 +278,20 @@
   "bk:drea-imperial:237",
   "bk:hata-jiten:348",
   "bk:senshi-089:384",
-  "en:Kalagon massacre"
+  "en:Kalagon massacre",
+  "bk:hata-jiten:364",
+  "bk:senshi-005:242",
+  "bk:senshi-005:346",
+  "bk:senshi-005:45",
+  "bk:senshi-005:91",
+  "bk:senshi-005:95",
+  "bk:senshi-015:178",
+  "bk:senshi-015:18",
+  "bk:senshi-015:20",
+  "bk:senshi-015:258",
+  "bk:senshi-015:304",
+  "bk:tm1942:28-29",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "Arrival in China: Senshi Sosho puts the 33rd and 34th Divisions under 11th Army from 15 March 1939 and has them arriving at Wuhan in mid-April; the exact day of arrival is not given [[bk:senshi-089:349;bk:senshi-089:363]].",
@@ -315,5 +328,45 @@
    "1945-08",
    "Down to about one regiment's strength by January 1945 [[ja:ビルマの戦い]]; medium confidence, see uncertain"
   ]
+ ],
+ "roster": [
+  {
+   "name": "213th Infantry",
+   "ja": "歩兵第213連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1939-03-25",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '33D' with no transfer shown, its first colonel appointed 25 March 1939 [[bk:hata-jiten:364]], and the end-of-war table lists it with the 33rd Division, raised 25 March 1939 [[bk:hata-jiten:504]]; Ness gives the same day [[bk:ness-1:34]]. The regiment is on a 1942 US list [[bk:tm1942:28-29]]. No page read gives the regiment's own raising date. In November 1941 it was under Colonel Miyawaki; it was left near Xuzhou when the rest of the division sailed in December 1941 and reached Burma in March and April 1942 [[bk:senshi-005:45; bk:senshi-005:242; bk:senshi-005:346]]. In March 1944 it stood north of Mawlaik [[bk:senshi-015:304]]. The 1944 US handbook marks the depots of this division's regiments as doubtful, so none is shown [[bk:tm1944:25]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1942-10-15",
+     "to": "1943-05",
+     "place": "Akyab",
+     "note": "Its main body went to Akyab in mid-September 1942 as the Miyawaki Detachment and arrived between 15 October and 2 November [[bk:senshi-015:18]]. On 3 January 1943 15th Army took the Akyab front from the division and put the detachment under its own command [[bk:senshi-015:20]]. The main body returned to the division at the end of the first Arakan campaign (shown as May 1943; the page gives no day) while its 1st Battalion stayed in Arakan [[bk:senshi-015:178; bk:senshi-015:258]]."
+    }
+   ]
+  },
+  {
+   "name": "214th Infantry",
+   "ja": "歩兵第214連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1939-03-25",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '33D' with no transfer shown, its first colonel appointed 9 March 1939 [[bk:hata-jiten:364]], and the end-of-war table lists it with the 33rd Division, raised 25 March 1939 [[bk:hata-jiten:504]]. The regiment is on a 1942 US list [[bk:tm1942:28-29]]. No page read gives its own raising date. It went to Thailand with the division in December 1941 and fought in Burma under Colonel Sakuma [[bk:senshi-005:45; bk:senshi-005:95]]. In March 1944 it stood south of Kalemyo [[bk:senshi-015:304]]. The 1944 US handbook marks the depots of this division's regiments as doubtful, so none is shown [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "215th Infantry",
+   "ja": "歩兵第215連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1939-03-25",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '33D' with no transfer shown, its first colonel appointed 9 March 1939 [[bk:hata-jiten:364]], and the end-of-war table lists it with the 33rd Division, raised 25 March 1939 [[bk:hata-jiten:504]]. The regiment is on a 1942 US list [[bk:tm1942:28-29]]. No page read gives its own raising date. It crossed to Thailand with the division in December 1941 and took Pa-an on 3-4 February 1942 under Colonel Harada [[bk:senshi-005:45; bk:senshi-005:91]]. In March 1944 it stood at Shwegyin [[bk:senshi-015:304]]. The 1944 US handbook marks the depots of this division's regiments as doubtful, so none is shown [[bk:tm1944:25]].",
+   "approx": true
+  }
  ]
 }

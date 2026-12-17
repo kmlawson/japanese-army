@@ -265,7 +265,17 @@
   "bk:peattie-battle:401",
   "bk:guo-zhengmian:p1297",
   "bk:guo-zhengmian:p1304",
-  "bk:hsu-chang:354"
+  "bk:hsu-chang:354",
+  "bk:hata-jiten:504",
+  "bk:ness-1:34",
+  "bk:hata-jiten:365",
+  "bk:peattie-battle:338",
+  "bk:ness-1:44",
+  "bk:tm1944:25",
+  "bk:senshi-055:102-103",
+  "bk:senshi-055:216-219",
+  "bk:senshi-050:194-195",
+  "bk:peattie-battle:342"
  ],
  "uncertain": [
   "The 1939-04-01 date is the order assigning the division to First Army [[bk:senshi-089:389]]; Senshi Sosho has it reaching Yuncheng in mid-May [[bk:senshi-089:408]], and EN says it was declared ready only on 2 July 1939.",
@@ -293,5 +303,45 @@
   "Losses in the Guilin fighting: Peattie's note 31 gives 1,722 and 637 for the two phases, but note 26 gives Fujita's figures of 1,776 for 14 June to 7 November 1944 and 992 for the second phase [[bk:peattie-battle:540]]; the strengthNote quotes the first pair.",
   "The Henan operation of April-June 1944 is dated 18 April to 12 June in one Peattie note [[bk:peattie-battle:540]] and 6 April to 13 June in the division's own lessons paper [[bk:peattie-battle:544]]; the stays follow JA and Senshi Sosho.",
   "Recruiting area: Peattie describes the privates as northern Kyushu conscripts [[bk:peattie-battle:337]], while the regimental stations on this page (Kumamoto, Miyakonojo, Kagoshima) are in southern Kyushu."
+ ],
+ "roster": [
+  {
+   "name": "225th Infantry",
+   "ja": "歩兵第225連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata dates the division 7 February 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]. Hata's commander table heads the regiment (37D), with a first commander from 19 March 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Peattie's table of the division gives each of the 225th, 226th and 227th an authorised strength of 3,105 men [[bk:peattie-battle:338]]. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table, which gives Bangkok as its last place [[bk:hata-jiten:504]]. The US handbook of May 1944 prints no depot for this division [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "226th Infantry",
+   "ja": "歩兵第226連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata dates the division 7 February 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]. Hata's commander table heads the regiment (37D), with a first commander from 19 March 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Peattie's table of the division gives each of the 225th, 226th and 227th an authorised strength of 3,105 men [[bk:peattie-battle:338]]. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table, which gives Bangkok as its last place [[bk:hata-jiten:504]]. The US handbook of May 1944 prints no depot for this division [[bk:tm1944:25]]. Part of it went to Zhejiang in 1942 (see the detachment).",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1942-05",
+     "to": null,
+     "place": null,
+     "note": "Listed among the forces attached to the 13th Army for the Zhejiang-Jiangxi operation: the 26th Infantry Group commander's composite brigade, with the 13th Independent Infantry Regiment, the 226th Infantry under Col. Yamaguchi Takeo, a mountain-gun battalion and engineers [[bk:senshi-055:102-103]]. The 26th Infantry Group, with the 226th, began its advance on Wenzhou on 7 July 1942, and the 226th's 3rd Battalion formed the Ruian Detachment [[bk:senshi-055:216-219]]. The month is that of the operation's start; no source consulted gives the day the regiment joined or the day it returned to Shanxi."
+    }
+   ]
+  },
+  {
+   "name": "227th Infantry",
+   "ja": "歩兵第227連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata dates the division 7 February 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]. Hata's commander table heads the regiment (37D), with a first commander from 25 March 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Peattie's table of the division gives each of the 225th, 226th and 227th an authorised strength of 3,105 men [[bk:peattie-battle:338]]. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table, which gives Bangkok as its last place [[bk:hata-jiten:504]]. The US handbook of May 1944 prints no depot for this division [[bk:tm1944:25]]. In 1942 it held Yuanqu in south Shanxi [[bk:senshi-050:194-195]]. A footnote on the creation of the 38th Army on 20 December 1944 has the 1st Battalion, 227th Regiment, attached to the 70th Mixed Brigade near Saigon, without dating the attachment [[bk:peattie-battle:540]].",
+   "approx": true
+  }
  ]
 }

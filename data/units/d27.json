@@ -257,7 +257,15 @@
   "bk:hata-jiten:504",
   "bk:he-8years:234",
   "bk:zh-atlas:254",
-  "bk:guo-zhengmian:p0784"
+  "bk:guo-zhengmian:p0784",
+  "bk:hata-jiten:366",
+  "bk:senshi-004:114-115",
+  "bk:senshi-004:182",
+  "bk:senshi-004:284",
+  "bk:senshi-016:242",
+  "bk:senshi-016:282",
+  "bk:senshi-050:232-233",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "JA and EN make the division directly subordinate to the China Expeditionary Army from September 1939, but the North China Area Army page lists it under that command at the end of 1939 and in December 1941; the latter is used.",
@@ -276,5 +284,37 @@
   "Move to Manchuria: Senshi 050 dates Army order 803 to 17 June 1943 and has the division moving to the Jinzhou area of Manchukuo from late July [[bk:senshi-050:345]]; Senshi 073 dates the same order to 1 June 1943 [[bk:senshi-073:227]]. The stay starts in July and keeps Jinzhou, as JA and EN give [[ja:第27師団 (日本軍)]].",
   "Last position: Hata's end-of-war table gives Ganzhou, Jiangxi as the division's last location in August 1945 [[bk:hata-jiten:504]]; the stay follows JA (Nanchang, then Wuxi), while He and the Chinese atlas list it under 13th Army at Shanghai at the surrender [[bk:he-8years:234;bk:zh-atlas:254]].",
   "Relief of the 106th Division in October 1938: a Chinese account says the force the 27th Division sent from Ruoxi (a brigade attached from the 101st Division) was held up by a Chinese regiment, and that the 106th's defences were broken in a night of fighting [[bk:guo-zhengmian:p0784]]; the Japanese official history says the relief force attacked the Chinese from behind and the 106th was out of danger by 17 October [[bk:senshi-089:174]]. The official history is followed in the story."
+ ],
+ "roster": [
+  {
+   "name": "1st China Garrison Infantry",
+   "ja": "支那駐屯歩兵第1連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1938-06-21",
+   "to": null,
+   "note": "Hata dates the division 21 June 1938 [[bk:hata-jiten:504]] (the official history says it was formed at the end of July [[bk:senshi-089:164]]); the regiment existed before it, in the China Garrison Army. When the division was formed its infantry were China Garrison Infantry Regiments 1, 2 and 3 [[bk:senshi-089:164]]; Ness says they were designated China Occupation Infantry [[bk:ness-1:83]]. Hata's commander table heads it '27D' and says it was created on 30 May 1936 with the 2nd Regiment [[bk:hata-jiten:366]]. In March 1944 it was part of the division's three-regiment order of battle at 4,098 men a regiment [[bk:senshi-004:114-115]]; on 16-20 April 1944 it was the right wing of the Mengjin feint opposite Luoyang [[bk:senshi-004:182]]. In Hata's table of August 1945 [[bk:hata-jiten:504]]. The May 1944 US handbook prints no depot town for it [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "2nd China Garrison Infantry",
+   "ja": "支那駐屯歩兵第2連隊",
+   "arm": "inf",
+   "home": "Tokyo",
+   "from": "1938-06-21",
+   "to": null,
+   "note": "Hata dates the division 21 June 1938 [[bk:hata-jiten:504]] (the official history says it was formed at the end of July [[bk:senshi-089:164]]); the regiment existed before it, in the China Garrison Army. When the division was formed its infantry were China Garrison Infantry Regiments 1, 2 and 3 [[bk:senshi-089:164]]; Ness says they were designated China Occupation Infantry [[bk:ness-1:83]]. Hata's commander table heads it '27D' and says it was created on 30 May 1936 with the 1st [[bk:hata-jiten:366]]. In September 1942 its main body formed the Jidong west district unit in the East Hebei operation [[bk:senshi-050:232-233]]. In April-May 1944 it was the left wing of the Mengjin feint and then crossed the Sha river under Col Matsui [[bk:senshi-004:182;bk:senshi-004:284]]; two of its battalions formed the Matsui Detachment north of Liuyang in June 1944 [[bk:senshi-016:242]]. In Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "3rd China Garrison Infantry",
+   "ja": "支那駐屯歩兵第3連隊",
+   "arm": "inf",
+   "home": "Tokyo",
+   "from": "1938-06-21",
+   "to": null,
+   "note": "Hata dates the division 21 June 1938 [[bk:hata-jiten:504]] (the official history says it was formed at the end of July [[bk:senshi-089:164]]); the regiment existed before it, in the China Garrison Army. When the division was formed its infantry were China Garrison Infantry Regiments 1, 2 and 3 [[bk:senshi-089:164]]; Ness says they were designated China Occupation Infantry [[bk:ness-1:83]]. Hata marks its first commander's appointment, 24 March 1938, as a new formation [[bk:hata-jiten:366]]. In September 1942 it served as the Jidong east district unit [[bk:senshi-050:232-233]]. On 1 July 1944 its Ono Detachment, the regiment less a battalion, was mopping up north of Liuyang [[bk:senshi-016:282]]. In Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  }
  ]
 }

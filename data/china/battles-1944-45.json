@@ -56,6 +56,14 @@
      "src": [
       "bk:qi-nra-yange:512"
      ]
+    },
+    {
+     "id": "c-fhq-hanzhong",
+     "from": "1945",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:518"
+     ]
     }
    ]
   },
@@ -1473,6 +1481,13 @@
      ]
     },
     {
+     "id": "c-cqg",
+     "from": "1943-02",
+     "src": [
+      "bk:qi-nra-yange:583"
+     ]
+    },
+    {
      "id": "c-ag19chen",
      "from": "1945",
      "to": "1945-09",
@@ -1700,6 +1715,14 @@
     "zh:第五戰區"
    ],
    "parents": [
+    {
+     "id": "c-a29",
+     "from": "1935",
+     "to": "1937-07",
+     "src": [
+      "bk:qi-nra-yange:344"
+     ]
+    },
     {
      "id": "c-a68",
      "from": "1939",
@@ -2090,6 +2113,13 @@
    ],
    "parents": [
     {
+     "id": "c-a86",
+     "from": "1938-04",
+     "src": [
+      "bk:qi-nra-yange:474"
+     ]
+    },
+    {
      "id": "c-a94",
      "from": "1939",
      "to": "1945",
@@ -2201,6 +2231,13 @@
    ],
    "parents": [
     {
+     "id": "c-ra4",
+     "from": "1930-01",
+     "src": [
+      "bk:qi-nra-yange:161"
+     ]
+    },
+    {
      "id": "c-a73",
      "from": "1939",
      "src": [
@@ -2297,6 +2334,20 @@
    "src": [
     "en:Battle of West Hunan",
     "bk:zh-atlas:253"
+   ],
+   "parents": [
+    {
+     "id": "c-a29",
+     "from": "1940-02",
+     "to": "1944",
+     "src": [
+      "bk:qi-nra-yange:520"
+     ]
+    },
+    {
+     "id": "c-a73",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {

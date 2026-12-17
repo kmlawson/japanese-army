@@ -67,7 +67,7 @@
     "49th Infantry (Kofu)",
     "57th Infantry (Sakura)"
   ],
-  "regimentNote": "3rd Infantry (Tokyo) went to the new 28th Division in August 1940, leaving three regiments.",
+  "regimentNote": "3rd Infantry (Tokyo) went to the new 28th Division, which was raised on 10 July 1940 [[bk:hata-jiten:504]], leaving three regiments. No page used gives the day of the transfer.",
   "commanders": [
     {
       "name": "Kawamura Kyosuke",
@@ -230,7 +230,16 @@
     "bk:senshi-027:332-333",
     "bk:smith-triumph:587-588",
     "bk:smith-triumph:609",
-    "bk:smith-triumph:616-617"
+    "bk:smith-triumph:616-617",
+    "bk:hata-jiten:356",
+    "bk:hata-jiten:357",
+    "bk:hata-jiten:359",
+    "bk:hata-jiten:360",
+    "bk:hata-jiten:504",
+    "bk:hata-jiten:508",
+    "bk:macarthur-2b:411",
+    "bk:ness-1:88",
+    "bk:senshi-086:108-109"
   ],
   "uncertain": [
     "The 1944 stop in China: the JA infobox lists \"North China\" between Manchuria and the Philippines, with no dates [[ja:第1師団 (日本軍)]]. Ness has the division assigned in late September from the Kwantung Army and arriving in October [[bk:ness-1:58]], while JA's Leyte article and Ness's later sentence say it came from Shanghai [[ja:レイテ島の戦い; bk:ness-1:58]]. The Shanghai stay follows the Leyte accounts; its August start date and the IGHQ status are not sourced.",
@@ -256,5 +265,47 @@
       "1945-09-02",
       "Retreated from Limon on 21 December; about 800 of over 10,000 men were left by January 1945, and the Cebu remnant was a nominal division of about 1,000, mostly sick [[ja:第1師団 (日本軍); ja:レイテ島の戦い; ja:ビサヤ諸島の戦い]]"
     ]
+  ],
+  "roster": [
+    {
+      "name": "1st Infantry",
+      "ja": "歩兵第1連隊",
+      "arm": "inf",
+      "home": "Tokyo",
+      "from": "1931",
+      "to": null,
+      "note": "Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition) lists the 1st Division of Tokyo with two infantry brigades of two regiments each [[bk:hata-jiten:508]] (printed p.508). In July 1937 the official history shows each of the four Kwantung Army divisions, the 1st among them, as two brigades of two infantry regiments [[bk:senshi-086:108-109]]. Hata's table of August 1945 lists it with the 1st Division, last place Cebu [[bk:hata-jiten:504]]; his commander table heads it '1D' with no transfer [[bk:hata-jiten:356]]. Landed at Ormoc on 1 November 1944 less its 2nd Battalion, held back as a second echelon [[bk:macarthur-2b:408]]; the division stood on northern Cebu from late April 1945 [[bk:macarthur-2b:546]].",
+      "approx": true
+    },
+    {
+      "name": "49th Infantry",
+      "ja": "歩兵第49連隊",
+      "arm": "inf",
+      "home": "Kofu",
+      "from": "1931",
+      "to": null,
+      "note": "Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition) lists the 1st Division of Tokyo with two infantry brigades of two regiments each [[bk:hata-jiten:508]] (printed p.508). In June 1937 the regiment supplied the force for the Ganchazi Island incident on the Amur [[bk:senshi-027:332-335]]. Hata's table of August 1945 lists it with the division [[bk:hata-jiten:504]]; his commander table heads it '1D' [[bk:hata-jiten:359]]. Landed at Ormoc on 1 November 1944 less its 3rd Battalion [[bk:macarthur-2b:408]].",
+      "approx": true
+    },
+    {
+      "name": "57th Infantry",
+      "ja": "歩兵第57連隊",
+      "arm": "inf",
+      "home": "Sakura",
+      "from": "1931",
+      "to": null,
+      "note": "Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition) lists the 1st Division of Tokyo with two infantry brigades of two regiments each [[bk:hata-jiten:508]] (printed p.508). Hata's table of August 1945 lists it with the division [[bk:hata-jiten:504]]; his commander table heads it '1D' [[bk:hata-jiten:360]]. Landed at Ormoc on 1 November 1944 less its 1st Battalion [[bk:macarthur-2b:408]]; it fought at Managasnas and Limon [[bk:macarthur-2b:411]] [[bk:macarthur-2b:422]].",
+      "approx": true
+    },
+    {
+      "name": "3rd Infantry",
+      "ja": "歩兵第3連隊",
+      "arm": "inf",
+      "home": "Tokyo",
+      "from": "1931",
+      "to": "1940-07-10",
+      "note": "Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition) lists the 1st Division of Tokyo with two infantry brigades of two regiments each [[bk:hata-jiten:508]] (printed p.508). Hata's commander table heads it '1D to 28D' [[bk:hata-jiten:357]], and his table of August 1945 lists it in the 28th Division, raised 10 July 1940 [[bk:hata-jiten:504]]; Ness has the 28th Division take a regiment from the 1st [[bk:ness-1:88]]. The date shown is the 28th Division's raising date, not a transfer date; no page read gives the day the regiment left. The existing regimentNote says August 1940, which no page read supports.",
+      "approx": true
+    }
   ]
 }

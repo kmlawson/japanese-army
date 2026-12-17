@@ -142,7 +142,7 @@
     },
     {
      "from": "1942-01",
-     "to": "1944-05-19",
+     "to": "1944-04-16",
      "place": "Henan, Luoyang area",
      "ll": [
       112.4,
@@ -166,6 +166,23 @@
       "bk:hsu-chang:418",
       "bk:hsu-chang:419",
       "bk:senshi-050:218-219"
+     ],
+     "ev": "ichigo1"
+    },
+    {
+     "from": "1944-04-17",
+     "to": "1944-05-19",
+     "place": "Luoyang, Henan",
+     "ll": [
+      112.437,
+      34.673
+     ],
+     "q": "approx",
+     "r": 0,
+     "hq": true,
+     "note": "Luoyang was the seat of the First War Area headquarters when the Japanese took it in the weeks after 17 April 1944 [[bk:guo-zhengmian:p0691]].",
+     "src": [
+      "bk:guo-zhengmian:p0691"
      ],
      "ev": "ichigo1"
     },
@@ -259,6 +276,16 @@
     "bk:hsu-chang:418",
     "bk:hsu-chang:438",
     "bk:guo-zhengmian:p0679"
+   ],
+   "parents": [
+    {
+     "id": "c-fhq-hanzhong",
+     "from": "1945-02-11",
+     "to": "1945-09",
+     "src": [
+      "bk:qi-nra-yange:511"
+     ]
+    }
    ]
   },
   {
@@ -271,7 +298,7 @@
    "rows": [
     {
      "from": "1937-08-20",
-     "to": "1937-11-08",
+     "to": "1937-11-04",
      "place": "Taiyuan, Shanxi",
      "ll": [
       112.5,
@@ -294,8 +321,24 @@
       "bk:guo-zhengmian:p0337",
       "bk:guo-zhengmian:p0340"
      ],
-     "ev": "taiyuan",
-     "hq": true
+     "ev": "taiyuan"
+    },
+    {
+     "from": "1937-11-05",
+     "to": "1937-11-08",
+     "place": "Jiaocheng, Shanxi",
+     "ll": [
+      112.161,
+      37.547
+     ],
+     "q": "approx",
+     "r": 0,
+     "hq": true,
+     "note": "The headquarters command post moved to Jiaocheng after the 4 November 1937 conference on giving up Taiyuan [[bk:guo-zhengmian:p0439]].",
+     "src": [
+      "bk:guo-zhengmian:p0439"
+     ],
+     "ev": "taiyuan"
     },
     {
      "from": "1937-11-09",
@@ -392,6 +435,16 @@
     "zh:抗日战争第二战区",
     "bk:hsu-chang:217",
     "bk:hsu-chang:541"
+   ],
+   "parents": [
+    {
+     "id": "c-fhq-tianshui",
+     "from": "1938-11-28",
+     "to": "1940-04",
+     "src": [
+      "bk:qi-nra-yange:510"
+     ]
+    }
    ]
   },
   {
@@ -404,7 +457,7 @@
    "rows": [
     {
      "from": "1937-08-20",
-     "to": "1937-12-31",
+     "to": "1937-11-18",
      "place": "Shanghai front, Jiangsu",
      "ll": [
       121.2,
@@ -433,6 +486,24 @@
       "bk:guo-zhengmian:p0553",
       "bk:guo-zhengmian:p0554",
       "bk:guo-zhengmian:p0555"
+     ],
+     "ev": "shanghai"
+    },
+    {
+     "from": "1937-11-19",
+     "to": "1937-12-31",
+     "place": "Tunxi, Anhui",
+     "ll": [
+      118.312,
+      29.711
+     ],
+     "q": "approx",
+     "r": 0,
+     "hq": true,
+     "note": "Headquarters moved from Changzhou to Tunxi in southern Anhui by 19 November 1937 [[bk:guo-zhengmian:p0571]]; the same book has Gu Zhutong and the war-area headquarters at Linhuaiguan on 13 December [[bk:guo-zhengmian:p0583]].",
+     "src": [
+      "bk:guo-zhengmian:p0571",
+      "bk:guo-zhengmian:p0583"
      ],
      "ev": "shanghai"
     },
@@ -467,7 +538,7 @@
     },
     {
      "from": "1939-01",
-     "to": "1942-06-13",
+     "to": "1942-05-27",
      "place": "Shangrao, Jiangxi (HQ; front in Zhejiang, southern Anhui and Fujian)",
      "ll": [
       117.9,
@@ -503,6 +574,24 @@
      ],
      "ev": "zhegan",
      "hq": true
+    },
+    {
+     "from": "1942-05-28",
+     "to": "1942-06-13",
+     "place": "Jianyang, Fujian",
+     "ll": [
+      118.073,
+      27.36
+     ],
+     "q": "approx",
+     "r": 0,
+     "hq": true,
+     "note": "Headquarters had moved to Jianyang, Fujian, with a command post at the Wuyi Palace in Chong'an, before the Quzhou battle; Shangrao is called the former headquarters site when the Japanese took it [[bk:guo-zhengmian:p1096]][[bk:guo-zhengmian:p1104]].",
+     "src": [
+      "bk:guo-zhengmian:p1096",
+      "bk:guo-zhengmian:p1104"
+     ],
+     "ev": "zhegan"
     },
     {
      "from": "1942-06-14",
@@ -579,8 +668,7 @@
       "bk:zh-atlas:57",
       "bk:hsu-chang:218",
       "bk:he-8years:p0055"
-     ],
-     "hq": true
+     ]
     },
     {
      "from": "1938-01",
@@ -718,6 +806,16 @@
     "zh:抗日战争第四战区",
     "bk:hsu-chang:218",
     "bk:hsu-chang:290"
+   ],
+   "parents": [
+    {
+     "id": "c-fhq-guilin",
+     "from": "1938-12-03",
+     "to": "1940-05-15",
+     "src": [
+      "bk:qi-nra-yange:510"
+     ]
+    }
    ]
   },
   {
@@ -852,6 +950,22 @@
      "ev": "wuhan"
     },
     {
+     "from": "1938-10-28",
+     "to": "1938-12-31",
+     "place": "Suixian, Hubei",
+     "ll": [
+      113.363,
+      31.711
+     ],
+     "q": "sure",
+     "r": 0,
+     "hq": true,
+     "note": "After Wuhan fell the area headquarters was ordered to move to Suixian [[bk:guo-zhengmian:p0799]].",
+     "src": [
+      "bk:guo-zhengmian:p0799"
+     ]
+    },
+    {
      "from": "1939-01",
      "to": "1940-05-07",
      "place": "Suixian-Zaoyang, Hubei",
@@ -961,6 +1075,16 @@
     "bk:he-8years:p0090",
     "bk:guo-zhengmian:p0799",
     "bk:guo-zhengmian:p0879"
+   ],
+   "parents": [
+    {
+     "id": "c-fhq-hanzhong",
+     "from": "1945-02-11",
+     "to": "1945-09",
+     "src": [
+      "bk:qi-nra-yange:511"
+     ]
+    }
    ]
   },
   {
@@ -1216,8 +1340,7 @@
       "bk:hsu-chang:434",
       "bk:hsu-chang:566",
       "bk:he-8years:208"
-     ],
-     "hq": true
+     ]
     }
    ],
    "note": "Two separate periods; the second covered Guangdong. Commanders: Liu Xiang (Nov 1937-Jan 1938), Yu Hanmou (from 1940) [[bk:guo-zhengmian:p0571]][[bk:hsu-chang:443]].",
@@ -1266,8 +1389,7 @@
       "bk:he-8years:p0091",
       "bk:he-8years:p0092",
       "bk:guo-zhengmian:p0715"
-     ],
-     "hq": true
+     ]
     },
     {
      "from": "1940-06",
@@ -1307,6 +1429,16 @@
    "note": "Northwest China war area.",
    "src": [
     "zh:抗日战争第八战区"
+   ],
+   "parents": [
+    {
+     "id": "c-fhq-tianshui",
+     "from": "1938-11-28",
+     "to": "1940-04",
+     "src": [
+      "bk:qi-nra-yange:510"
+     ]
+    }
    ]
   },
   {
@@ -1347,7 +1479,7 @@
     },
     {
      "from": "1938-07",
-     "to": "1938-10-27",
+     "to": "1938-07-21",
      "place": "Wuhan area / Jiangxi-Hubei",
      "ll": [
       114.8,
@@ -1375,29 +1507,37 @@
      "ev": "wuhan"
     },
     {
-     "from": "1938-10-28",
-     "to": "1939-03-16",
-     "place": "Hunan and Jiangxi, between campaigns",
+     "from": "1938-07-22",
+     "to": "1938-11-14",
+     "place": "Yangxin, Hubei",
      "ll": [
-      113.0,
-      28.2
+      115.222,
+      29.903
      ],
      "q": "approx",
-     "r": 200,
-     "cmd": "Chen Cheng 陳誠 (Xue Yue 薛岳 commanded the 1st Group)",
-     "provs": [
-      "Hunan",
-      "Jiangxi"
-     ],
-     "note": "The War Area existed continuously from early 1938 [[bk:peattie-battle:186]]; this row only bridges the gap between its campaign rows. Its headquarters town for these months is not stated in the sources used, so it is drawn roughly at Changsha. The early-1939 atlas map labels the 9th War Area over northern Hunan and northern Jiangxi, with Changsha and Nanchang inside it and Yueyang/Wuhan on its northern edge [[bk:zh-atlas:100]]. Order of battle, Nov 1938-Jan 1939 (52 infantry divisions): 19th AG Luo Zhuoying (79th, 49th, 70th, 78th, 32nd Armies), 31st AG Tang Enbo (13th, 18th, 92nd, 37th, 52nd), 74th Army directly, Hunan-Hubei-Jiangxi border guerrilla command Fan Songfu (8th, 73rd), 1st AG Long Yun (58th, New 3rd, 60th), 27th AG Yang Sen (20th Army), 30th AG Wang Lingji (72nd), 20th AG Shang Zhen (54th, 53rd, 87th); Chen Cheng commander with Xue Yue acting [[bk:hsu-chang:292]][[bk:hsu-chang:293]][[bk:he-8years:p0092]][[bk:he-8years:p0093]][[bk:he-8years:p0094]].",
+     "r": 0,
+     "hq": true,
+     "note": "Headquarters moved from Wuchang to Yangxin on 22 July 1938 [[bk:qi-nra-yange:468]].",
      "src": [
-      "bk:peattie-battle:186",
-      "bk:zh-atlas:100",
-      "bk:hsu-chang:292",
-      "bk:hsu-chang:293",
-      "bk:he-8years:p0092",
-      "bk:he-8years:p0093",
-      "bk:he-8years:p0094"
+      "bk:qi-nra-yange:468"
+     ],
+     "ev": "wuhan"
+    },
+    {
+     "from": "1938-11-15",
+     "to": "1939-03-16",
+     "place": "Changsha, Hunan",
+     "ll": [
+      112.971,
+      28.199
+     ],
+     "q": "approx",
+     "r": 0,
+     "hq": true,
+     "note": "Headquarters moved from Hubei to Changsha in mid-November 1938; the area headquarters was formally set up there on 26 December 1938 [[bk:qi-nra-yange:468]][[bk:qi-nra-yange:570]].",
+     "src": [
+      "bk:qi-nra-yange:468",
+      "bk:qi-nra-yange:570"
      ]
     },
     {
@@ -1630,6 +1770,16 @@
     "bk:guo-zhengmian:p0724",
     "bk:guo-zhengmian:p0889",
     "bk:he-8years:p0092"
+   ],
+   "parents": [
+    {
+     "id": "c-fhq-guilin",
+     "from": "1938-12-03",
+     "to": "1940-05-15",
+     "src": [
+      "bk:qi-nra-yange:510"
+     ]
+    }
    ]
   },
   {
@@ -1715,10 +1865,34 @@
    ],
    "parents": [
     {
+     "id": "c-fhq-tianshui",
+     "from": "1938-11-28",
+     "to": "1940-04",
+     "src": [
+      "bk:qi-nra-yange:510"
+     ]
+    },
+    {
      "id": "c-wa8",
      "from": "1940-05-15",
      "src": [
       "bk:qi-nra-yange:580"
+     ]
+    },
+    {
+     "id": "c-fhq-hanzhong",
+     "from": "1945-01",
+     "to": "1945-09",
+     "src": [
+      "bk:qi-nra-yange:581"
+     ]
+    },
+    {
+     "id": "c-fhq-hanzhong",
+     "from": "1945-02-11",
+     "to": "1945-09",
+     "src": [
+      "bk:qi-nra-yange:511"
      ]
     }
    ]
@@ -1823,6 +1997,16 @@
     "bk:hsu-chang:293",
     "bk:guo-zhengmian:p1380",
     "bk:he-8years:p0191"
+   ],
+   "parents": [
+    {
+     "id": "c-fhq-tianshui",
+     "from": "1938-11-28",
+     "to": "1940-04",
+     "src": [
+      "bk:qi-nra-yange:510"
+     ]
+    }
    ]
   },
   {
@@ -1835,6 +2019,52 @@
    "rows": [
     {
      "from": "1938-12",
+     "to": "1939-05-31",
+     "place": "Yimeng mountains, southern Shandong (HQ Zhuwei); 89th Army in northern Jiangsu",
+     "ll": [
+      118.4,
+      35.5
+     ],
+     "q": "approx",
+     "r": 100,
+     "cmd": "Yu Xuezhong 于學忠 (commander-in-chief); deputy Shen Honglie 沈鴻烈",
+     "provs": [
+      "Shandong",
+      "Jiangsu"
+     ],
+     "note": "Commander named: Yu Xuezhong, commander-in-chief of the Shandong-Jiangsu War Area, with the 51st Army (Yu), 89th Army Han Deqin and 57th Army Miao Chengliu, and Shen Honglie as guerrilla commander and deputy; 7 infantry divisions [[bk:hsu-chang:293]][[bk:he-8years:p0095]][[bk:guo-zhengmian:p0843]]. Guo dates the creating order to Jan 1939; the zone lay east of the Tianjin-Pukou line between the Old Yellow River and the Yangtze, with the 51st Army Mou Zhongheng, 57th Army Miao Chengliu and New 4th Division Wu Huawen around Linyi-Tancheng and the 89th Army and Han Deqin's Jiangsu forces around Baoying, Lianyungang and Yancheng [[bk:guo-zhengmian:p1381]]. HQ: Zhuwei (朱位) in the Yimeng hills and Shen Honglie's HQ at Dongliandian, both lost in the June 1939 Japanese sweep [[bk:guo-zhengmian:p1382]]. The zone held until spring 1943, when Wu Huawen went over to the Japanese; the Military Council then ordered its units out of Shandong into northern Anhui and the area was abolished [[bk:guo-zhengmian:p1381]]. Earlier reading kept: Han Deqin as vice commander, commander not named [[bk:peattie-battle:317]]. Guerrilla zone in the Japanese rear in northern Jiangsu and southern Shandong. Central and northern Jiangsu were Han Deqin's ground [[bk:peattie-battle:317]]; its guerrillas joined the Dec 1939 winter offensive [[bk:peattie-battle:315]]. Yu Xuezhong's Shandong base area was later destroyed by the Japanese [[bk:peattie-battle:316]].",
+     "src": [
+      "bk:peattie-battle:314",
+      "bk:peattie-battle:315",
+      "bk:peattie-battle:316",
+      "bk:peattie-battle:317",
+      "bk:vandeven-war:127",
+      "bk:hsu-chang:293",
+      "bk:he-8years:p0095",
+      "bk:guo-zhengmian:p0843",
+      "bk:guo-zhengmian:p1381",
+      "bk:guo-zhengmian:p1382"
+     ],
+     "ev": "winter"
+    },
+    {
+     "from": "1939-06-01",
+     "to": "1939-06-10",
+     "place": "Zhuwei, Yimeng mountains, Shandong",
+     "ll": [
+      118.265,
+      35.807
+     ],
+     "q": "approx",
+     "r": 0,
+     "hq": true,
+     "note": "Headquarters at Zhuwei, lost in the Japanese sweep of June 1939 [[bk:guo-zhengmian:p1382]].",
+     "src": [
+      "bk:guo-zhengmian:p1382"
+     ]
+    },
+    {
+     "from": "1939-06-11",
      "to": "1943-06",
      "place": "Yimeng mountains, southern Shandong (HQ Zhuwei); 89th Army in northern Jiangsu",
      "ll": [
@@ -1869,6 +2099,16 @@
     "bk:peattie-battle:314",
     "bk:peattie-battle:317",
     "bk:vandeven-war:127"
+   ],
+   "parents": [
+    {
+     "id": "c-fhq-tianshui",
+     "from": "1938-11-28",
+     "to": "1940-04",
+     "src": [
+      "bk:qi-nra-yange:510"
+     ]
+    }
    ]
   },
   {

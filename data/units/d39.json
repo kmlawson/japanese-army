@@ -164,7 +164,15 @@
   "bk:hayashi-kogun:171",
   "bk:hayashi-kogun:148",
   "bk:ness-1:145",
-  "bk:guo-zhengmian:p0009"
+  "bk:guo-zhengmian:p0009",
+  "bk:hata-jiten:504",
+  "bk:ness-1:34",
+  "bk:senshi-089:300",
+  "bk:hata-jiten:365",
+  "bk:ness-1:44",
+  "bk:tm1944:25",
+  "bk:senshi-055:414-417",
+  "bk:senshi-055:482-485"
  ],
  "uncertain": [
   "Arrival in Manchuria: EN says 30 July 1945, while JA gives that as the date of assignment to the new 30th Army; Senshi Sosho has the division crossing the Manchurian border on 21 July and the 30th Army formed on 31 July [[bk:senshi-073:274;bk:senshi-073:418]]. Hayashi dates the transfer order to 5 May on one page and to the late May orders on another [[bk:hayashi-kogun:171;bk:hayashi-kogun:148]]; Senshi Sosho dates the division's order 30 May [[bk:senshi-073:274]].",
@@ -184,5 +192,45 @@
    "",
    "Hardly engaged against the Soviets (the 231st Infantry lost about a dozen men at Fanjiatun on 19 August); the main body was disarmed at Siping on 28 August [[bk:senshi-073:471]] and sent to camps in Kazakhstan and Buryatia via Heihe. Its real strength is not known"
   ]
+ ],
+ "roster": [
+  {
+   "name": "231st Infantry",
+   "ja": "歩兵第231連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1939-06-30",
+   "to": null,
+   "note": "Hata dates the division 30 June 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]; the official history's table of new garrison divisions lists the 39th under October 1939 [[bk:senshi-089:300]]. Hata's commander table heads the regiment (39D), with a first commander from 1 August 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table, whose last place for the division is Siping [[bk:hata-jiten:504]]. The US handbook of May 1944 prints no depot against it [[bk:tm1944:25]]. In August 1945 it was assigned under the 30th Army to defend Xinjing, and was disarmed by Soviet armour at Fanjiatun on 19 August [[bk:senshi-073:471]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1945-08-10",
+     "to": "1945-08-19",
+     "place": null,
+     "note": "The 30th Army plan of 10 August 1945 put the 231st Infantry, with the 148th Division, the 133rd Independent Mixed Brigade and the 35th Tank Regiment, on the defence of Xinjing, while the 39th Division's main body and the Independent Tank 9th Brigade held the heights east of Siping; the regiment was disarmed at Fanjiatun, 30 km south of Xinjing, on 19 August [[bk:senshi-073:471]]."
+    }
+   ]
+  },
+  {
+   "name": "232nd Infantry",
+   "ja": "歩兵第232連隊",
+   "arm": "inf",
+   "home": "Matsue (Hamada)",
+   "from": "1939-06-30",
+   "to": null,
+   "note": "Hata dates the division 30 June 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]; the official history's table of new garrison divisions lists the 39th under October 1939 [[bk:senshi-089:300]]. Hata's commander table heads the regiment (39D), with a first commander from 1 August 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table, whose last place for the division is Siping [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. The Hamada unit, the 232nd, occupied Pianyan, west of Yichang, on 25 May 1943 [[bk:senshi-055:414-417]]. In March-April 1945 it advanced past the Ci River and fell back to Xiangyang [[bk:guo-zhengmian:p1316]].",
+   "approx": true
+  },
+  {
+   "name": "233rd Infantry",
+   "ja": "歩兵第233連隊",
+   "arm": "inf",
+   "home": "Yamaguchi",
+   "from": "1939-06-30",
+   "to": null,
+   "note": "Hata dates the division 30 June 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]; the official history's table of new garrison divisions lists the 39th under October 1939 [[bk:senshi-089:300]]. Hata's commander table heads the regiment (39D), with a first commander from 1 August 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table, whose last place for the division is Siping [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. Its Yoshitake unit took part in the division's advance on Zhijiang in November 1943 [[bk:senshi-055:482-485]]. It took Nanzhang on 3 April 1945 [[bk:guo-zhengmian:p1316]].",
+   "approx": true
+  }
  ]
 }

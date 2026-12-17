@@ -1,154 +1,250 @@
 {
- "id": "d7",
- "name": "7th Division",
- "ja": "第7師団",
- "callsign": "熊 Kuma (Bear)",
- "kind": "division",
- "cohort": "standing",
- "home": "Asahikawa, Hokkaido",
- "raised": "1896-05-12",
- "ended": "1945-09-22",
- "fate": "demobilised",
- "fateNote": "Stood down at Obihiro, Hokkaido, on 22 September 1945",
- "tag": "Hokkaido's guardian, which lost the Ichiki Detachment",
- "stays": [
-  {
-   "from": "1937-01",
-   "th": "JPN",
-   "army": "district",
-   "place": "Asahikawa",
-   "note": "Home station and northern defence."
-  },
-  {
-   "from": "1938-02",
-   "th": "MAN",
-   "army": "kwantung",
-   "place": "Qiqihar",
-   "note": "Alerted for the Lake Khasan fighting in July 1938 but not engaged. Drawn into Nomonhan from June 1939. Its station was Qiqihar, where the official history places it in July 1938 [[bk:senshi-027:404-405]] and Coox in 1939 [[bk:coox-nomonhan:354]]."
-  },
-  {
-   "from": "1940-08",
-   "th": "JPN",
-   "army": "ihq",
-   "place": "Asahikawa",
-   "note": "Brought home and kept directly under Imperial GHQ. Sent off the Ichiki and Hokkai detachments in 1942."
-  },
-  {
-   "from": "1944-03",
-   "th": "JPN",
-   "army": "aa5",
-   "place": "Obihiro, Kushiro, Kitami (eastern Hokkaido)",
-   "note": "Under 5th Area Army. Dug in to meet a landing on the Konsen plain that never came. Hayashi's list of August 1945 puts the 7th Division at Obihiro under Fifth Area Army (Higuchi, Sapporo) [[bk:hayashi-kogun:163]]."
-  }
- ],
- "regiments": [
-  "26th Infantry (Asahikawa)",
-  "27th Infantry (Asahikawa)",
-  "28th Infantry (Asahikawa)"
- ],
- "regimentNote": "25th Infantry (Sapporo) went to the Karafuto Mixed Brigade in 1940. The 28th Infantry was rebuilt after its loss on Guadalcanal.",
- "commanders": [
-  {
-   "name": "Mike Kazuo",
-   "ja": "三毛一夫",
-   "from": "1936-03"
-  },
-  {
-   "name": "Sonobe Waichiro",
-   "ja": "園部和一郎",
-   "from": "1937-08"
-  },
-  {
-   "name": "Kunisaki Noboru",
-   "ja": "国崎登",
-   "from": "1939-08"
-  },
-  {
-   "name": "Koito Gyoichi",
-   "ja": "鯉登行一",
-   "from": "1941-11"
-  }
- ],
- "strengthNote": "EN states that of about 2,500 men of the 28th Infantry sent to Guadalcanal only 140 came back to Japan. This counts the whole regiment; the Ichiki first echelon that was wiped out on 21 August 1942 was a smaller group (about 900 men). Rottman puts the Ichiki Force at about 2,000 men built around the 2nd Battalion, 28th Infantry, with light artillery and engineers, landing on 18 August far east of the Marine beachhead; about 800 Japanese dead at the Tenaru (Ilu) on 21 August [[bk:rottman-usmc:280]]. Hayashi says most of the detachment landed on the night of 18 August and attacked on the night of 20-21 August, and that about 100 men of it remained for the attack of 13 September [[bk:hayashi-kogun:59]].",
- "summary": "The Hokkaido division served in Manchuria from 1938 to 1940 and fought at Nomonhan. After that it stayed at home to guard the north, earning the nickname \"the division that does not move\". Its detachments were less fortunate: the Ichiki force was destroyed on Guadalcanal, and another occupied Attu.",
- "story": [
-  {
-   "date": "1938-02",
-   "title": "To Manchuria",
-   "text": "The whole division crossed to join the Kwantung Army."
-  },
-  {
-   "date": "1938-07",
-   "title": "Lake Khasan",
-   "text": "It was called out during the border battle, which ended before it was committed."
-  },
-  {
-   "date": "1939-06",
-   "title": "Nomonhan",
-   "text": "Sumi's 26th Infantry was attached to the 23rd Division and met Soviet armour with petrol bottles. The rest of the division had been sent up by September."
-  },
-  {
-   "date": "1940-08",
-   "title": "Back to Hokkaido",
-   "text": "With the north left almost undefended, the division was recalled and held under Imperial GHQ."
-  },
-  {
-   "date": "1942-05",
-   "title": "Ichiki Detachment",
-   "text": "The 28th Infantry was assigned to land on Midway. After the naval defeat it was redirected to Guadalcanal. Hayashi says Colonel Ichiki's force, centred on one infantry regiment, was ordered early in May to take Midway with naval landing troops on 7 June, fell back on Guam after the naval defeat and passed to IGHQ control [[bk:hayashi-kogun:55]]."
-  },
-  {
-   "date": "1942-06-08",
-   "title": "Attu",
-   "text": "A battalion group under Hozumi, drawn from the division, occupied the Aleutian island. It moved to Kiska later in the year. Hayashi dates the landings of Major Hozumi's Hokkai Detachment, built around one infantry battalion, to Kiska on 7 June and Attu on 8 June; the planned Adak landing was cancelled on 25 June [[bk:hayashi-kogun:56]]."
-  },
-  {
-   "date": "1942-08-21",
-   "title": "Disaster at the Ilu",
-   "text": "Ichiki's first echelon was wiped out attacking the Marine perimeter on Guadalcanal."
-  },
-  {
-   "date": "1944-03",
-   "title": "Moves east",
-   "text": "Headquarters shifted to Obihiro, and the new 77th Division took over at Asahikawa. The regiments built pillboxes along the coast from Nemuro to Tokachi."
-  },
-  {
-   "date": "1945-09-22",
-   "title": "Disbanded",
-   "text": "Headquarters was demobilised at Obihiro without having fought on home soil."
-  }
- ],
- "detached": [
-  "x-ichiki",
-  "x-hokkai"
- ],
- "sources": [
-  "en:7th Division (Imperial Japanese Army)",
-  "ja:第7師団 (日本軍)",
-  "ja:歩兵第28連隊",
-  "ja:第5方面軍 (日本軍)",
-  "ja:防衛総司令部",
-  "ja:アッツ島の戦い",
-  "en:Battles of Khalkhin Gol",
-  "bk:hayashi-kogun:55",
-  "bk:hayashi-kogun:56",
-  "bk:hayashi-kogun:59",
-  "bk:hayashi-kogun:163",
-  "bk:rottman-usmc:280",
-  "bk:dunnigan-encyc:329",
-  "bk:senshi-027:404-405",
-  "bk:coox-nomonhan:354",
-  "bk:ness-1:33"
- ],
- "uncertain": [
-  "JA dates transfer to 5th Area Army to 18 February 1944; the March move to Obihiro is used for the stay.",
-  "The General Defence Command table lists the division under Northern Army. JA and EN both say it was directly under Imperial GHQ, which is followed.",
-  "EN says the 26th Infantry halted Chinese Communist forces in 1939. This is an error for the Soviet forces at Nomonhan.",
-  "The division's station in Manchuria is Qiqihar: Senshi 027 puts it near Qiqihar in July 1938 [[bk:senshi-027:404-405]] and Coox has it at Tsitsihar in 1939 [[bk:coox-nomonhan:354]]. EN gives 1888 as the founding year, JA 1896.",
-  "The May 1942 date for forming the Ichiki Detachment comes from the project brief, not the division pages.",
-  "Ness says that by mid-1938 all but the Guards, 7th, 11th and 19th regular divisions were serving overseas [[bk:ness-1:33]], which does not place the 7th in Manchuria in 1938. JA and EN place it under the Kwantung Army from February 1938, and Senshi 027 has it near Qiqihar in July 1938 [[bk:senshi-027:404-405]]. EN says the division arrived too late for Lake Khasan; the stay says it was alerted.",
-  "The May 1942 date for forming the Ichiki Detachment is now supported by Hayashi, who dates its Midway order to early May [[bk:hayashi-kogun:55]].",
-  "Hayashi names the Hokkai (North Seas) Detachment under Major Hozumi but does not say it came from the 7th Division [[bk:hayashi-kogun:56]]; the link to the division stays from the earlier sources.",
-  "Dunnigan says the 7th Division remained in Japan throughout the war, with the 28th Infantry detached in early 1942 for Midway and first committed to Guadalcanal as the Ichiki Detachment [[bk:dunnigan-encyc:329]]; this disagrees with the 1938-40 Manchuria stay and Nomonhan on this page, though it fits the period after August 1940."
- ]
+  "id": "d7",
+  "name": "7th Division",
+  "ja": "第7師団",
+  "callsign": "熊 Kuma (Bear)",
+  "kind": "division",
+  "cohort": "standing",
+  "home": "Asahikawa, Hokkaido",
+  "raised": "1896-05-12",
+  "ended": "1945-09-22",
+  "fate": "demobilised",
+  "fateNote": "Stood down at Obihiro, Hokkaido, on 22 September 1945",
+  "tag": "Hokkaido's guardian, which lost the Ichiki Detachment",
+  "stays": [
+    {
+      "from": "1937-01",
+      "th": "JPN",
+      "army": "district",
+      "place": "Asahikawa",
+      "note": "Home station and northern defence."
+    },
+    {
+      "from": "1938-02",
+      "th": "MAN",
+      "army": "kwantung",
+      "place": "Qiqihar",
+      "note": "Alerted for the Lake Khasan fighting in July 1938 but not engaged. Drawn into Nomonhan from June 1939. Its station was Qiqihar, where the official history places it in July 1938 [[bk:senshi-027:404-405]] and Coox in 1939 [[bk:coox-nomonhan:354]]."
+    },
+    {
+      "from": "1940-08",
+      "th": "JPN",
+      "army": "ihq",
+      "place": "Asahikawa",
+      "note": "Brought home and kept directly under Imperial GHQ. Sent off the Ichiki and Hokkai detachments in 1942."
+    },
+    {
+      "from": "1944-03",
+      "th": "JPN",
+      "army": "aa5",
+      "place": "Obihiro, Kushiro, Kitami (eastern Hokkaido)",
+      "note": "Under 5th Area Army. Dug in to meet a landing on the Konsen plain that never came. Hayashi's list of August 1945 puts the 7th Division at Obihiro under Fifth Area Army (Higuchi, Sapporo) [[bk:hayashi-kogun:163]]."
+    }
+  ],
+  "regiments": [
+    "26th Infantry (Asahikawa)",
+    "27th Infantry (Asahikawa)",
+    "28th Infantry (Asahikawa)"
+  ],
+  "regimentNote": "25th Infantry (Sapporo) went to the Karafuto Mixed Brigade in July 1941 [[bk:ness-1:191]]. The 28th Infantry was rebuilt after its loss on Guadalcanal.",
+  "commanders": [
+    {
+      "name": "Mike Kazuo",
+      "ja": "三毛一夫",
+      "from": "1936-03"
+    },
+    {
+      "name": "Sonobe Waichiro",
+      "ja": "園部和一郎",
+      "from": "1937-08"
+    },
+    {
+      "name": "Kunisaki Noboru",
+      "ja": "国崎登",
+      "from": "1939-08"
+    },
+    {
+      "name": "Koito Gyoichi",
+      "ja": "鯉登行一",
+      "from": "1941-11"
+    }
+  ],
+  "strengthNote": "EN states that of about 2,500 men of the 28th Infantry sent to Guadalcanal only 140 came back to Japan. This counts the whole regiment; the Ichiki first echelon that was wiped out on 21 August 1942 was a smaller group (about 900 men). Rottman puts the Ichiki Force at about 2,000 men built around the 2nd Battalion, 28th Infantry, with light artillery and engineers, landing on 18 August far east of the Marine beachhead; about 800 Japanese dead at the Tenaru (Ilu) on 21 August [[bk:rottman-usmc:280]]. Hayashi says most of the detachment landed on the night of 18 August and attacked on the night of 20-21 August, and that about 100 men of it remained for the attack of 13 September [[bk:hayashi-kogun:59]].",
+  "summary": "The Hokkaido division served in Manchuria from 1938 to 1940 and fought at Nomonhan. After that it stayed at home to guard the north, earning the nickname \"the division that does not move\". Its detachments were less fortunate: the Ichiki force was destroyed on Guadalcanal, and another occupied Attu.",
+  "story": [
+    {
+      "date": "1938-02",
+      "title": "To Manchuria",
+      "text": "The whole division crossed to join the Kwantung Army."
+    },
+    {
+      "date": "1938-07",
+      "title": "Lake Khasan",
+      "text": "It was called out during the border battle, which ended before it was committed."
+    },
+    {
+      "date": "1939-06",
+      "title": "Nomonhan",
+      "text": "Sumi's 26th Infantry was attached to the 23rd Division and met Soviet armour with petrol bottles. The rest of the division had been sent up by September."
+    },
+    {
+      "date": "1940-08",
+      "title": "Back to Hokkaido",
+      "text": "With the north left almost undefended, the division was recalled and held under Imperial GHQ."
+    },
+    {
+      "date": "1942-05",
+      "title": "Ichiki Detachment",
+      "text": "The 28th Infantry was assigned to land on Midway. After the naval defeat it was redirected to Guadalcanal. Hayashi says Colonel Ichiki's force, centred on one infantry regiment, was ordered early in May to take Midway with naval landing troops on 7 June, fell back on Guam after the naval defeat and passed to IGHQ control [[bk:hayashi-kogun:55]]."
+    },
+    {
+      "date": "1942-06-08",
+      "title": "Attu",
+      "text": "A battalion group under Hozumi, drawn from the division, occupied the Aleutian island. It moved to Kiska later in the year. Hayashi dates the landings of Major Hozumi's Hokkai Detachment, built around one infantry battalion, to Kiska on 7 June and Attu on 8 June; the planned Adak landing was cancelled on 25 June [[bk:hayashi-kogun:56]]."
+    },
+    {
+      "date": "1942-08-21",
+      "title": "Disaster at the Ilu",
+      "text": "Ichiki's first echelon was wiped out attacking the Marine perimeter on Guadalcanal."
+    },
+    {
+      "date": "1944-03",
+      "title": "Moves east",
+      "text": "Headquarters shifted to Obihiro, and the new 77th Division took over at Asahikawa. The regiments built pillboxes along the coast from Nemuro to Tokachi."
+    },
+    {
+      "date": "1945-09-22",
+      "title": "Disbanded",
+      "text": "Headquarters was demobilised at Obihiro without having fought on home soil."
+    }
+  ],
+  "detached": [
+    "x-ichiki",
+    "x-hokkai"
+  ],
+  "sources": [
+    "en:7th Division (Imperial Japanese Army)",
+    "ja:第7師団 (日本軍)",
+    "ja:歩兵第28連隊",
+    "ja:第5方面軍 (日本軍)",
+    "ja:防衛総司令部",
+    "ja:アッツ島の戦い",
+    "en:Battles of Khalkhin Gol",
+    "bk:hayashi-kogun:55",
+    "bk:hayashi-kogun:56",
+    "bk:hayashi-kogun:59",
+    "bk:hayashi-kogun:163",
+    "bk:rottman-usmc:280",
+    "bk:dunnigan-encyc:329",
+    "bk:senshi-027:404-405",
+    "bk:coox-nomonhan:354",
+    "bk:ness-1:33",
+    "bk:hata-jiten:508",
+    "bk:hata-jiten:509-510",
+    "bk:liu-kangri-lunji:555-556",
+    "bk:senshi-027:669",
+    "bk:hata-jiten:358",
+    "bk:hata-jiten:504",
+    "bk:ness-1:191",
+    "bk:ness-1:36",
+    "bk:tm1942:24",
+    "bk:tm1944:24",
+    "bk:coox-nomonhan:263",
+    "bk:coox-nomonhan:290",
+    "bk:senshi-027:525",
+    "bk:senshi-027:613",
+    "bk:senshi-027:654",
+    "bk:senshi-027:490",
+    "bk:senshi-027:508",
+    "bk:ness-1:85"
+  ],
+  "uncertain": [
+    "JA dates transfer to 5th Area Army to 18 February 1944; the March move to Obihiro is used for the stay.",
+    "The General Defence Command table lists the division under Northern Army. JA and EN both say it was directly under Imperial GHQ, which is followed.",
+    "EN says the 26th Infantry halted Chinese Communist forces in 1939. This is an error for the Soviet forces at Nomonhan.",
+    "The division's station in Manchuria is Qiqihar: Senshi 027 puts it near Qiqihar in July 1938 [[bk:senshi-027:404-405]] and Coox has it at Tsitsihar in 1939 [[bk:coox-nomonhan:354]]. EN gives 1888 as the founding year, JA 1896.",
+    "The May 1942 date for forming the Ichiki Detachment comes from the project brief, not the division pages.",
+    "Ness says that by mid-1938 all but the Guards, 7th, 11th and 19th regular divisions were serving overseas [[bk:ness-1:33]], which does not place the 7th in Manchuria in 1938. JA and EN place it under the Kwantung Army from February 1938, and Senshi 027 has it near Qiqihar in July 1938 [[bk:senshi-027:404-405]]. EN says the division arrived too late for Lake Khasan; the stay says it was alerted.",
+    "The May 1942 date for forming the Ichiki Detachment is now supported by Hayashi, who dates its Midway order to early May [[bk:hayashi-kogun:55]].",
+    "Hayashi names the Hokkai (North Seas) Detachment under Major Hozumi but does not say it came from the 7th Division [[bk:hayashi-kogun:56]]; the link to the division stays from the earlier sources.",
+    "Dunnigan says the 7th Division remained in Japan throughout the war, with the 28th Infantry detached in early 1942 for Midway and first committed to Guadalcanal as the Ichiki Detachment [[bk:dunnigan-encyc:329]]; this disagrees with the 1938-40 Manchuria stay and Nomonhan on this page, though it fits the period after August 1940."
+  ],
+  "roster": [
+    {
+      "name": "25th Infantry",
+      "ja": "歩兵第25連隊",
+      "arm": "inf",
+      "home": "札幌",
+      "from": "1931",
+      "to": "1941-07",
+      "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:509-510]]. No page read gives the year it joined. In the 13th Brigade with the 26th. It went into Manchuria with the division, whose 13th and 14th Brigades held the 25th to 28th Regiments, on 20 January 1934 on a Chinese account [[bk:liu-kangri-lunji:555-556]]. At Nomonhan on 27 August 1939 the division's strength figure still counts the 13th Brigade headquarters and the 25th Infantry [[bk:senshi-027:669]]. Hata's table of regimental commanders heads the 25 Infantry (7D); the arrow shows it passed to the Karafuto Mixed Brigade [[bk:hata-jiten:358]]. The 7th Division is given only the 26th, 27th and 28th in Hata's end-of-war table [[bk:hata-jiten:504]]. Ness says the Karafuto Mixed Brigade was formed in July 1941 around the 25th Infantry split off the 7th Division [[bk:ness-1:191]] and that the regiment returned to its home territory when the division became triangular [[bk:ness-1:36]]. July 1941 is the brigade's formation date, not a transfer day. A 1942 US handbook still lists the 7th with the 25th, 27th and 28th [[bk:tm1942:24]], which disagrees with Hata and with the May 1944 handbook [[bk:tm1944:24]] and is not followed for the 26th.",
+      "approx": true
+    },
+    {
+      "name": "26th Infantry",
+      "ja": "歩兵第26連隊",
+      "arm": "inf",
+      "home": "Asahikawa",
+      "from": "1931",
+      "to": null,
+      "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:509-510]]. No page read gives the year it joined. In the 13th Brigade with the 25th. It was with the division in Manchuria from January 1934 [[bk:liu-kangri-lunji:555-556]] (the Chinese diary entry is dated 20 January 1934). Hata's table of regimental commanders heads the 26 Infantry (7D) with no transfer shown [[bk:hata-jiten:358]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 26, 27 and 28 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]]. Sumi's regiment was sent from Qiqihar to Nomonhan in June 1939; see the detached period.",
+      "approx": true,
+      "detached": [
+        {
+          "from": "1939-06",
+          "to": null,
+          "place": "Nomonhan",
+          "note": "Left Tsitsihar by train for Hailar, which it reached about 23 June 1939; it fought under the 23rd Division's Motorized Offensive Unit (Col. Sumi) on the left bank in early July and was the last unit to leave the left bank on 5 July [[bk:coox-nomonhan:263;bk:coox-nomonhan:290;bk:coox-nomonhan:354;bk:senshi-027:525]]. Its main body went into reserve behind the line from 1 August [[bk:senshi-027:613]], and it was in the left wing of the August counter-attack under the 14th Brigade commander [[bk:senshi-027:654]]. On the arrival of the 7th Division commander on the morning of 27 August the force under the 14th Brigade commander, with the main bodies of the 26th and 28th, was ordered back to its original command [[bk:senshi-027:669]]. No page read gives the day it returned to the division."
+        }
+      ]
+    },
+    {
+      "name": "27th Infantry",
+      "ja": "歩兵第27連隊",
+      "arm": "inf",
+      "home": "Asahikawa",
+      "from": "1931",
+      "to": null,
+      "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:509-510]]. No page read gives the year it joined. In the 14th Brigade with the 28th. It was with the division in Manchuria from January 1934 [[bk:liu-kangri-lunji:555-556]] (entry dated 20 January); one battalion of it is counted in the division's strength at Nomonhan on 27 August 1939 [[bk:senshi-027:669]]. Hata's table of regimental commanders heads the 27 Infantry (7D) with no transfer shown [[bk:hata-jiten:358]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 26, 27 and 28 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]].",
+      "approx": true
+    },
+    {
+      "name": "28th Infantry",
+      "ja": "歩兵第28連隊",
+      "arm": "inf",
+      "home": "Asahikawa",
+      "from": "1931",
+      "to": null,
+      "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:509-510]]. No page read gives the year it joined. In the 14th Brigade with the 27th. It was with the division in Manchuria from January 1934 [[bk:liu-kangri-lunji:555-556]] (entry dated 20 January). Its 2nd Battalion was out of touch with its parent force on 3 July 1939 [[bk:senshi-027:508]], and the main body advanced from Hailar with the 14th Brigade headquarters in early August [[bk:senshi-027:613]]. Hata's table of regimental commanders heads the 28 Infantry (7D) with no transfer shown [[bk:hata-jiten:358]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 26, 27 and 28 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]]. The regiment, under Col. Ichiki, supplied the Ichiki Detachment of 1942 (see x-ichiki).",
+      "approx": true,
+      "detached": [
+        {
+          "from": "1942-05",
+          "to": null,
+          "place": "Guadalcanal",
+          "note": "Hayashi says Col. Ichiki's force, built around one infantry regiment, was ordered in early May 1942 to take Midway and, after the naval defeat, passed to Imperial General Headquarters control [[bk:hayashi-kogun:55]]. Most of it landed at Guadalcanal on the night of 18 August and the first echelon was wiped out on 21 August [[bk:hayashi-kogun:59]]. Hata gives Ichiki as the regiment's commander from 25 July 1941, marked as killed on 21 August 1942 [[bk:hata-jiten:358]]. See x-ichiki. No page read gives when the survivors rejoined the division."
+        }
+      ]
+    },
+    {
+      "name": "13th Infantry Brigade",
+      "ja": "歩兵第13旅団",
+      "arm": "bde",
+      "home": "旭川",
+      "from": "1931",
+      "to": "1941-07",
+      "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:509-510]]. No page read gives the year it joined. It held the 25th and 26th Infantry. Named again as part of the division on 20 January 1934 [[bk:liu-kangri-lunji:555-556]]. Its headquarters is still counted in the division's strength at Nomonhan on 27 August 1939 [[bk:senshi-027:669]]. A triangular division kept one brigade headquarters and retitled it an infantry group headquarters [[bk:ness-1:85]]. No page read says which of the two stayed or on what day the change was made; the date shown is when the division lost its fourth regiment, and the entry is approximate.",
+      "approx": true
+    },
+    {
+      "name": "14th Infantry Brigade",
+      "ja": "歩兵第14旅団",
+      "arm": "bde",
+      "home": "旭川",
+      "from": "1931",
+      "to": "1941-07",
+      "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:509-510]]. No page read gives the year it joined. It held the 27th and 28th Infantry. Named again as part of the division on 20 January 1934 [[bk:liu-kangri-lunji:555-556]]. Its commander, Maj. Gen. Morita, brought the main body of the 28th Infantry and a field artillery battalion forward from Hailar in early August 1939 [[bk:senshi-027:613]]; the force that he led at the end of the month also held the main body of the 26th [[bk:senshi-027:669]]. A triangular division kept one brigade headquarters and retitled it an infantry group headquarters [[bk:ness-1:85]]. No page read says which of the two stayed or on what day the change was made; the date shown is when the division lost its fourth regiment, and the entry is approximate.",
+      "approx": true
+    }
+  ]
 }

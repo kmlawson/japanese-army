@@ -244,7 +244,16 @@
   "bk:tm1944:24",
   "bk:hayashi-kogun:134",
   "bk:guo-zhengmian:p0940",
-  "bk:guo-zhengmian:p1094"
+  "bk:guo-zhengmian:p1094",
+  "bk:hata-jiten:361",
+  "bk:he-8years:p0118",
+  "bk:senshi-030:252-253",
+  "bk:senshi-030:38",
+  "bk:senshi-030:39",
+  "bk:senshi-030:41",
+  "bk:senshi-030:42",
+  "bk:senshi-030:65",
+  "bk:senshi-055:98-99"
  ],
  "uncertain": [
   "The date of leaving Japan is not given. Senshi Sosho has the division landing at Shanghai about 20 August 1938 and guarding Hangzhou from 28 August [[bk:senshi-089:129]]; the first recorded action is at Fuyang in September 1938.",
@@ -266,5 +275,37 @@
   "September 1945: the PRC atlas lists part of the 22nd Division with the 38th Army in the Hanoi-Haiphong assembly [[bk:zh-atlas:254]], and He's surrender report has part of it with the 38th Army in northern Vietnam [[bk:he-8years:208]], while Ness and Hata put the division in Thailand [[bk:ness-1:63;bk:hata-jiten:504]]. A detachment may have stayed in Tonkin; the stay keeps Bangkok.",
   "He's account has the 22nd and 58th Divisions and part of the 13th still in Guangxi in April 1945, after the West Hunan defeat [[bk:he-8years:189]]; this does not fit the stays (Indochina from January 1945, per Ness and Hayashi [[bk:ness-1:62;bk:hayashi-kogun:134]]) and is not used.",
   "Raising place and recruiting area: TM-E 30-480 (1944) shows the 22nd recruited around Utsunomiya or Kanazawa, with the depots queried [[bk:tm1944:24]]; Hata's end-of-war table has Sendai as the place of raising [[bk:hata-jiten:504]]. The stay keeps Utsunomiya and the Sendai-district regiments."
+ ],
+ "roster": [
+  {
+   "name": "84th Infantry",
+   "ja": "歩兵第84連隊",
+   "arm": "inf",
+   "home": "Mito",
+   "from": "1938-04-04",
+   "to": null,
+   "note": "Hata dates the division 4 April 1938 [[bk:hata-jiten:504]]; no page read gives the regiment's own raising date, so that date is the division's. Hata's commander table heads the regiment '22D' with no transfer, and marks its first commander's appointment (15 July 1938) as a new formation [[bk:hata-jiten:361]]. Part of the division in March 1941, when He Yingqin's report has the 22nd Division's 84th Regiment, with cavalry and four field guns, moving from Changxing toward Linchengqiao and taking Siyan on 22 March [[bk:he-8years:p0118]]. In 1944 its commander led the division headquarters and first echelon from Kaohsiung to Hong Kong and Canton, 10-15 May [[bk:senshi-030:38]]; the Fukano Detachment, built on it, took Longmen on 3 July 1944 [[bk:senshi-030:65]]. In Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook, which marks some towns with a query [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "85th Infantry",
+   "ja": "歩兵第85連隊",
+   "arm": "inf",
+   "home": "Maebashi (Takasaki)",
+   "from": "1938-04-04",
+   "to": null,
+   "note": "Hata dates the division 4 April 1938 [[bk:hata-jiten:504]]; no page read gives the regiment's own raising date, so that date is the division's. Hata's commander table heads the regiment '22D' with no transfer, and marks its first commander's appointment (20 July 1938) as a new formation [[bk:hata-jiten:361]]. In 1944 it went with the second echelon: it left Jinhua on 7 May, embarked at Shanghai on 14 May and reached Canton by rail on 6 June [[bk:senshi-030:39]]. In September 1944 it was detached to cover the division's left during the Guangxi advance [[bk:senshi-030:252-253]]. In Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook, which marks some towns with a query [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "86th Infantry",
+   "ja": "歩兵第86連隊",
+   "arm": "inf",
+   "home": "Nagano (Matsumoto)",
+   "from": "1938-04-04",
+   "to": null,
+   "note": "Hata dates the division 4 April 1938 [[bk:hata-jiten:504]]; no page read gives the regiment's own raising date, so that date is the division's. Hata's commander table heads the regiment '22D' with no transfer, and marks its first commander's appointment (15 July 1938) as a new formation [[bk:hata-jiten:361]]. In the 1942 Zhejiang-Jiangxi order of battle its colonel is named with the 22nd Division [[bk:senshi-055:98-99]]. It formed the third echelon in 1944: less its 3rd Battalion it waited a month at Shanghai, and a convoy lost three of four ships to a torpedo attack before Hong Kong, costing the echelon (the regiment and its attached units) about 600 men and all its horses, weapons and equipment [[bk:senshi-030:41;bk:senshi-030:42]]. In Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook, which marks some towns with a query [[bk:tm1944:24]].",
+   "approx": true
+  }
  ]
 }

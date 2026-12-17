@@ -198,7 +198,13 @@
   "bk:macarthur-2a:303",
   "bk:macarthur-2a:272-273",
   "bk:senshi-089:300",
-  "bk:senshi-050:368"
+  "bk:senshi-050:368",
+  "bk:hata-jiten:365",
+  "bk:hata-jiten:504",
+  "bk:macarthur-2a:272",
+  "bk:macarthur-2a:273",
+  "bk:senshi-050:190-191",
+  "bk:tm1942:28-29"
  ],
  "uncertain": [
   "EN has the division initially in Shanxi as well as northern Henan; JA gives only Xinxiang.",
@@ -224,5 +230,59 @@
    "1945-08",
    "Take Ichi convoy losses left four of six infantry battalions; isolated in western New Guinea, the Sorong garrison lived on sago until the surrender [[en:35th Division (Imperial Japanese Army); ja:第35師団 (日本軍)]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "219th Infantry",
+   "ja": "歩兵第219連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '35D' with no transfer shown, its first colonel appointed 9 March 1939 [[bk:hata-jiten:365]], and the end-of-war table lists it with the 35th Division, raised 7 February 1939 [[bk:hata-jiten:504]]. A 1942 US list gives it [[bk:tm1942:28-29]]. No page read gives the regiment's own raising date. The division was formed in Japan in March 1939 and reached North China in late April [[bk:senshi-089:388-389]]. In April 1944 a directive detached the regiment for the St Andrew Islands; it sailed from Yokohama on 6 April for Palau with the division headquarters, and its main body went on to Western New Guinea [[bk:macarthur-2a:258]]. It moved from Palau to Sorong on 20-24 May and was assigned to Noemfoor [[bk:macarthur-2a:283]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-04-04",
+     "to": null,
+     "place": null,
+     "note": "A directive of 4 April 1944 detached the regiment for the St Andrew Islands; one battalion stayed there when the rest went on to Western New Guinea [[bk:macarthur-2a:258]]. No page read gives an end date."
+    },
+    {
+     "from": "1944-06-08",
+     "to": null,
+     "place": "Noemfoor",
+     "note": "Colonel Shimizu arrived on Noemfoor on 8 June 1944 with the headquarters and 3rd Battalion of the regiment [[bk:macarthur-2a:297]]. Part of its 2nd Battalion, about 700 men, reached Biak on 16 June [[bk:macarthur-2a:296]]. No page read gives an end date."
+    }
+   ]
+  },
+  {
+   "name": "220th Infantry",
+   "ja": "歩兵第220連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '35D' with no transfer shown, its first colonel appointed 9 March 1939 [[bk:hata-jiten:365]], and the end-of-war table lists it with the 35th Division, raised 7 February 1939 [[bk:hata-jiten:504]]. A 1942 US list gives it [[bk:tm1942:28-29]]. No page read gives the regiment's own raising date. In June 1942 it and the 221st struck the Chinese bridgehead in the Qin River area [[bk:senshi-050:190-191]]. It was with the 221st among the division's main body at Shanghai in April 1944 [[bk:macarthur-2a:272]], and moved from Halmahera to Sorong by 1 June [[bk:macarthur-2a:283]]. The Take convoy losses of 6 May cut the two regiments to four battalions between them [[bk:macarthur-2a:273]].",
+   "approx": true
+  },
+  {
+   "name": "221st Infantry",
+   "ja": "歩兵第221連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '35D' with no transfer shown, its first colonel appointed 9 March 1939 [[bk:hata-jiten:365]], and the end-of-war table lists it with the 35th Division, raised 7 February 1939 [[bk:hata-jiten:504]]. A 1942 US list gives it [[bk:tm1942:28-29]]. No page read gives the regiment's own raising date. In June 1942 it and the 220th struck the Chinese bridgehead in the Qin River area [[bk:senshi-050:190-191]]. It was with the main body at Shanghai in April 1944 [[bk:macarthur-2a:272]] and reached Manokwari from Halmahera in May 1944 [[bk:macarthur-2a:283]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-06-04",
+     "to": null,
+     "place": "Biak",
+     "note": "Second Army assigned the 221st to Biak; its headquarters and two companies of the 2nd Battalion landed at Korim Bay on 4 June 1944, too late to hold the island [[bk:macarthur-2a:283; bk:macarthur-2a:296]]. No page read gives an end date."
+    }
+   ]
+  }
  ]
 }

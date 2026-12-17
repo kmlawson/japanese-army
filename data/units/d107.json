@@ -102,7 +102,10 @@
   "bk:ness-1:154",
   "bk:hata-jiten:351",
   "bk:senshi-073:272",
-  "bk:glantz-august-storm:153"
+  "bk:glantz-august-storm:153",
+  "bk:hata-jiten:362",
+  "bk:senshi-073:272-273",
+  "bk:glantz-august-storm:155"
  ],
  "uncertain": [
   "The end of the fighting is dated differently: Senshi has the division disarmed at Yinduer on 27 August [[bk:senshi-073:471-472]], the used date; JA has it stopping on 29 August after an attack on the Soviets on 25 August [[ja:第107師団 (日本軍)]]; EN has contact re-established on 25 August and a formal surrender on 27 August [[en:107th Division (Imperial Japanese Army)]]; Glantz has Abe surrendering at Chalai on 30 August [[bk:glantz-august-storm:181]].",
@@ -119,5 +122,37 @@
    "",
    "Surrounded by Soviet armour on 15 August, it broke out into the mountains and lost contact with headquarters; about 1,500 men died in the fighting [[ja:第107師団 (日本軍); en:107th Division (Imperial Japanese Army)]]."
   ]
+ ],
+ "roster": [
+  {
+   "name": "90th Infantry",
+   "ja": "歩兵第90連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-05-16",
+   "to": null,
+   "note": "Hata's table heads the regiment '阿爾山駐屯隊 to 107D', that is from the Arshaan Garrison Unit [[bk:hata-jiten:362]]; Ness says the division was made by reorganising that unit [[bk:ness-1:154]]. Hata dates the division 16 May 1944 [[bk:hata-jiten:506]]; Senshi Sosho dates its new raising 13 June 1944 [[bk:senshi-073:272-273]]. No page read gives the regiment's own raising date, so the division's date is used. On 9 August 1945 the division was the 90th, 177th and 178th Infantry with its artillery, engineer, transport and signal regiments [[bk:glantz-august-storm:155]], and Hata's table lists the same three regiments [[bk:hata-jiten:506]]. In August 1945 its 1st Battalion held Iruse and Handagai, its 2nd Battalion the Halung-Arshaan region and its 3rd Battalion the Wuchakou fortified region [[bk:glantz-august-storm:156]].",
+   "approx": true
+  },
+  {
+   "name": "177th Infantry",
+   "ja": "歩兵第177連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-05-16",
+   "to": null,
+   "note": "Hata dates the division 16 May 1944 [[bk:hata-jiten:506]]; Senshi Sosho dates its new raising 13 June 1944 [[bk:senshi-073:272-273]]. No page read gives the regiment's own raising date, so the division's date is used. On 9 August 1945 the division was the 90th, 177th and 178th Infantry with its artillery, engineer, transport and signal regiments [[bk:glantz-august-storm:155]], and Hata's table lists the same three regiments [[bk:hata-jiten:506]]. In August 1945 it held the Wuchakou fortified region [[bk:glantz-august-storm:156]].",
+   "approx": true
+  },
+  {
+   "name": "178th Infantry",
+   "ja": "歩兵第178連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-05-16",
+   "to": null,
+   "note": "Hata dates the division 16 May 1944 [[bk:hata-jiten:506]]; Senshi Sosho dates its new raising 13 June 1944 [[bk:senshi-073:272-273]]. No page read gives the regiment's own raising date, so the division's date is used. On 9 August 1945 the division was the 90th, 177th and 178th Infantry with its artillery, engineer, transport and signal regiments [[bk:glantz-august-storm:155]], and Hata's table lists the same three regiments [[bk:hata-jiten:506]]. In August 1945 it held Solun, Wangyemiao and the points between [[bk:glantz-august-storm:156]].",
+   "approx": true
+  }
  ]
 }

@@ -249,7 +249,15 @@
   "bk:ness-1:199",
   "bk:ness-1:31",
   "bk:ness-1:32",
-  "bk:senshi-089:240-242"
+  "bk:senshi-089:240-242",
+  "bk:tm1942:353",
+  "bk:ness-1:83",
+  "bk:senshi-030:18",
+  "bk:senshi-030:19",
+  "bk:senshi-030:25",
+  "bk:senshi-030:62",
+  "bk:tm1944:26",
+  "bk:hata-jiten:364"
  ],
  "uncertain": [
   "JA says the division left the South China Area Army on 13 January 1941 and 'returned temporarily', with the 170th Infantry taken out, and that it joined 23rd Army on 5 July 1941 [[ja:第104師団 (日本軍)]]. Where it was in between is unclear, and the 170th Infantry page shows sister units still at Guangzhou that month [[ja:歩兵第170連隊]]. It is kept in South China, so the stays show no gap. EN has it in 23rd Army from January 1941, before that army existed [[en:104th Division (Imperial Japanese Army)]].",
@@ -264,5 +272,75 @@
   "August 1945 location: Hata's end-of-war table puts the division at Huizhou [[bk:hata-jiten:506]], one Chinese map of September 1945 rings it at Huiyang and Haifeng and another draws it at Canton, while the Chinese atlas has it assembled at Shantou [[bk:zh-atlas:254]]. The stays keep Shantou as the surrender assembly.",
   "Wengying losses: the story gives 302 killed and 735 wounded for the winter fighting, while the army's own record for the Wengying operation gives 293 killed and 1,281 wounded for all Japanese forces in it [[bk:senshi-090:82-83]]; the two figures cover different spans and are not reconciled.",
   "Guangzhou, October 1938: the Japanese division page has the 104th following the 18th Division into Guangzhou on 21 October, but the official history has it taking Huizhou and then Conghua (23 October) while the 18th entered the city [[bk:senshi-089:240-242]]. The stays follow the official history."
+ ],
+ "roster": [
+  {
+   "name": "107th Infantry Brigade",
+   "ja": "歩兵第107旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1938-06-16",
+   "to": "1941-01",
+   "note": "Held the 108th and 170th Infantry on a 1942 US handbook's table of unit numbers [[bk:tm1942:353]]. Hata dates the division 16 June 1938 [[bk:hata-jiten:506]] and Ness 15 June [[bk:ness-1:29]]; Ness says divisions raised in June 1938 had four infantry regiments [[bk:ness-1:83]]. No page read gives the regiment's own raising date, so the division's date is used. The official history says its headquarters was demobilised in January 1941, when the 170th Infantry went to the 21st Independent Mixed Brigade [[bk:senshi-030:18]]. The Nishiyama Detachment of the Wengying operation in December 1939 was this brigade with three infantry battalions [[bk:senshi-090:82-83]].",
+   "approx": true
+  },
+  {
+   "name": "132nd Infantry Brigade",
+   "ja": "歩兵第132旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1938-06-16",
+   "to": null,
+   "note": "Held the 137th and 161st Infantry on a 1942 US handbook's table [[bk:tm1942:353]]; the Goto Detachment of June 1939 was built on this brigade headquarters [[bk:senshi-089:344-346]]. Hata dates the division 16 June 1938 [[bk:hata-jiten:506]] and Ness 15 June [[bk:ness-1:29]]; Ness says divisions raised in June 1938 had four infantry regiments [[bk:ness-1:83]]. No page read gives the regiment's own raising date, so the division's date is used. No page read says when this headquarters ended. The official history says a 104th Infantry Group headquarters was demobilised on 20 January 1944 and became the headquarters of the 8th Independent Infantry Brigade [[bk:senshi-030:19;bk:senshi-030:25]]; no page read says whether it is this brigade.",
+   "approx": true
+  },
+  {
+   "name": "108th Infantry",
+   "ja": "歩兵第108連隊",
+   "arm": "inf",
+   "home": "Osaka",
+   "from": "1938-06-16",
+   "to": null,
+   "note": "Hata dates the division 16 June 1938 [[bk:hata-jiten:506]] and Ness 15 June [[bk:ness-1:29]]; Ness says divisions raised in June 1938 had four infantry regiments [[bk:ness-1:83]]. No page read gives the regiment's own raising date, so the division's date is used. In the 107th Brigade [[bk:tm1942:353]]. In the division's May 1943 structure [[bk:senshi-030:19]], as the Ue Unit in June 1944 [[bk:senshi-030:62]] and in Hata's table of August 1945 [[bk:hata-jiten:506]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:26]].",
+   "approx": true
+  },
+  {
+   "name": "137th Infantry",
+   "ja": "歩兵第137連隊",
+   "arm": "inf",
+   "home": "Osaka (Sakai)",
+   "from": "1938-06-16",
+   "to": null,
+   "note": "Hata dates the division 16 June 1938 [[bk:hata-jiten:506]] and Ness 15 June [[bk:ness-1:29]]; Ness says divisions raised in June 1938 had four infantry regiments [[bk:ness-1:83]]. No page read gives the regiment's own raising date, so the division's date is used. In the 132nd Brigade [[bk:tm1942:353]]; formed the core of the Goto Detachment that landed at Shantou on 21 June 1939 [[bk:senshi-089:344-346]]. In the May 1943 structure [[bk:senshi-030:19]], as the Kawa Unit of June 1944 [[bk:senshi-030:62]] and in Hata's table of August 1945 [[bk:hata-jiten:506]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:26]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1939-06-21",
+     "to": null,
+     "place": "Shantou",
+     "note": "Landed at Shantou with the Goto Detachment on 21 June 1939 and took Chaozhou on 27 June [[bk:senshi-089:344-346]]. No page read gives the date the regiment rejoined the division."
+    }
+   ]
+  },
+  {
+   "name": "161st Infantry",
+   "ja": "歩兵第161連隊",
+   "arm": "inf",
+   "home": "Wakayama",
+   "from": "1938-06-16",
+   "to": null,
+   "note": "Hata dates the division 16 June 1938 [[bk:hata-jiten:506]] and Ness 15 June [[bk:ness-1:29]]; Ness says divisions raised in June 1938 had four infantry regiments [[bk:ness-1:83]]. No page read gives the regiment's own raising date, so the division's date is used. In the 132nd Brigade [[bk:tm1942:353]]. Its rear echelon left eastern Manchukuo on 1 October 1938 and joined the division at Guangzhou in early November [[bk:senshi-089:249-250]]. In the May 1943 structure [[bk:senshi-030:19]], as the Kiyo Unit of June 1944 [[bk:senshi-030:62]] and in Hata's table of August 1945 [[bk:hata-jiten:506]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:26]].",
+   "approx": true
+  },
+  {
+   "name": "170th Infantry",
+   "ja": "歩兵第170連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1938-06-16",
+   "to": "1941-01",
+   "note": "Hata dates the division 16 June 1938 [[bk:hata-jiten:506]] and Ness 15 June [[bk:ness-1:29]]; Ness says divisions raised in June 1938 had four infantry regiments [[bk:ness-1:83]]. No page read gives the regiment's own raising date, so the division's date is used. In the 107th Brigade [[bk:tm1942:353]]. In January 1941 it went to the 21st Independent Mixed Brigade in northern French Indochina [[bk:senshi-030:18]]; Hata's table heads it '104D to 21BS' [[bk:hata-jiten:364]]. It is not in the division's May 1943 structure [[bk:senshi-030:19]]. See imb21.",
+   "approx": true
+  }
  ]
 }

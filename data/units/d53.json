@@ -131,7 +131,19 @@
   "bk:hata-jiten:505",
   "bk:hata-jiten:349",
   "bk:guo-zhengmian:1213",
-  "bk:ness-1:63"
+  "bk:ness-1:63",
+  "bk:hata-jiten:363",
+  "bk:hata-jiten:364",
+  "bk:senshi-015:384-385",
+  "bk:senshi-015:386-387",
+  "bk:senshi-015:526-527",
+  "bk:senshi-015:644-645",
+  "bk:senshi-015:660-661",
+  "bk:senshi-015:662-663",
+  "bk:senshi-025:198-199",
+  "bk:senshi-025:558-559",
+  "bk:senshi-086:292-293",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "First action in Burma: JA (Burma campaign) has the division's troops at Mawlu in early April 1944; EN dates assignment to 33rd Army to 29 April and arrival near Mandalay to 13 May.",
@@ -152,5 +164,97 @@
    "1945-08",
    "Down to about one regiment's strength by January 1945 [[ja:ビルマの戦い]]; the 151st Infantry was wrecked at Imphal [[en:53rd Division (Imperial Japanese Army)]]; overrun by tanks near Pyawbwe in April"
   ]
+ ],
+ "roster": [
+  {
+   "name": "119th Infantry",
+   "ja": "歩兵第119連隊",
+   "arm": "inf",
+   "home": "Fukui (Tsuruga)",
+   "from": "1941-09-16",
+   "to": null,
+   "note": "Hata's commander table gives the first commanders of the 128th and 151st as appointed on 5 and 11 September 1941 [[bk:hata-jiten:363]] [[bk:hata-jiten:364]], close to the 16 September 1941 raising date the Japanese article gives for the division [[ja:第53師団 (日本軍)]]; Hata's end-of-war table dates the division 19 November 1943 [[bk:hata-jiten:505]], the date Senshi gives for its entry into the Southern Army's order of battle [[bk:senshi-015:384-385]]. No page read gives the date this regiment joined it; the date shown is the article's raising date. Mobilised in November 1943 and complete in December, in the Kyoto divisional district [[bk:senshi-015:384-385]]. Hata's table heads it '109D to 53D'; in 1937 it was in the 109th Division's 118th Brigade with the 136th [[bk:senshi-086:292-293]] [[bk:hata-jiten:363]]. Kept in Malaya on guard duty under 29th Army; left Taiping on 4 May 1944 and reached Mandalay on 4 June [[bk:senshi-015:386-387]] [[bk:senshi-015:660-661]]. Listed in Hata's table of August 1945 [[bk:hata-jiten:505]]. Depot as in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-06",
+     "to": "1945-02-03",
+     "place": null,
+     "note": "Its 1st Battalion was lent to the 56th Division in Yunnan from mid-June 1944, came under the 18th Division in mid-October, and rejoined the regiment about 3 February 1945 [[bk:senshi-025:198-199]] [[bk:senshi-015:660-661]]."
+    }
+   ]
+  },
+  {
+   "name": "128th Infantry",
+   "ja": "歩兵第128連隊",
+   "arm": "inf",
+   "home": "Kyoto",
+   "from": "1941-09-16",
+   "to": null,
+   "note": "Hata's commander table gives the first commanders of the 128th and 151st as appointed on 5 and 11 September 1941 [[bk:hata-jiten:363]] [[bk:hata-jiten:364]], close to the 16 September 1941 raising date the Japanese article gives for the division [[ja:第53師団 (日本軍)]]; Hata's end-of-war table dates the division 19 November 1943 [[bk:hata-jiten:505]], the date Senshi gives for its entry into the Southern Army's order of battle [[bk:senshi-015:384-385]]. No page read gives the date this regiment joined it; the date shown is the article's raising date. Mobilised in November 1943 and complete in December, in the Kyoto divisional district [[bk:senshi-015:384-385]]. Hata's table heads it '53D' alone, no transfer [[bk:hata-jiten:363]]. Held Mogaung until 5 July 1944 [[bk:senshi-015:662-663]]; under the 31st Division at Myinmu from 16 February 1945 [[bk:senshi-025:558-559]]. Listed in Hata's table of August 1945 [[bk:hata-jiten:505]]. Depot as in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-04",
+     "to": "1944-05",
+     "place": null,
+     "note": "Its 2nd Battalion with a field-gun company went to Lashio under the 56th Division after the Chinese Salween offensive of 11 May 1944 and rejoined in late May; the months are as the page gives them [[bk:senshi-015:386-387]] [[bk:senshi-015:644-645]]."
+    }
+   ]
+  },
+  {
+   "name": "151st Infantry",
+   "ja": "歩兵第151連隊",
+   "arm": "inf",
+   "home": "Tsu",
+   "from": "1941-09-16",
+   "to": null,
+   "note": "Hata's commander table gives the first commanders of the 128th and 151st as appointed on 5 and 11 September 1941 [[bk:hata-jiten:363]] [[bk:hata-jiten:364]], close to the 16 September 1941 raising date the Japanese article gives for the division [[ja:第53師団 (日本軍)]]; Hata's end-of-war table dates the division 19 November 1943 [[bk:hata-jiten:505]], the date Senshi gives for its entry into the Southern Army's order of battle [[bk:senshi-015:384-385]]. No page read gives the date this regiment joined it; the date shown is the article's raising date. Mobilised in November 1943 and complete in December, in the Kyoto divisional district [[bk:senshi-015:384-385]]. Hata's table heads it '53D' alone [[bk:hata-jiten:364]]. Listed in Hata's table of August 1945 [[bk:hata-jiten:505]]. Depot as in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-05-14",
+     "to": "1944-08-28",
+     "place": null,
+     "note": "Less its 1st Battalion, diverted from 33rd Army on 14 May 1944 to Imphal and fought near Bishenpur under the 33rd Division [[bk:senshi-015:526-527]]. The end date is 15th Army's order of 28 August 1944 to return to the 53rd Division at Indaw; the 2nd Battalion followed in late October [[bk:senshi-025:198-199]]."
+    }
+   ]
+  },
+  {
+   "name": "53rd Reconnaissance Regiment",
+   "ja": "捜索第53連隊",
+   "arm": "cav",
+   "home": null,
+   "from": "1943-11",
+   "to": null,
+   "note": "Listed among the division's units when it was mobilised in November 1943 [[bk:senshi-015:384-385]]."
+  },
+  {
+   "name": "53rd Field Artillery",
+   "ja": "野砲兵第53連隊",
+   "arm": "art",
+   "home": null,
+   "from": "1943-11",
+   "to": null,
+   "note": "Listed among the division's units when it was mobilised in November 1943 [[bk:senshi-015:384-385]]."
+  },
+  {
+   "name": "53rd Engineers",
+   "ja": "工兵第53連隊",
+   "arm": "eng",
+   "home": null,
+   "from": "1943-11",
+   "to": null,
+   "note": "Listed among the division's units when it was mobilised in November 1943 [[bk:senshi-015:384-385]]."
+  },
+  {
+   "name": "53rd Transport",
+   "ja": "輜重兵第53連隊",
+   "arm": "trn",
+   "home": null,
+   "from": "1943-11",
+   "to": null,
+   "note": "Listed among the division's units when it was mobilised in November 1943 [[bk:senshi-015:384-385]]."
+  }
  ]
 }

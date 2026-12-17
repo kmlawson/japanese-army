@@ -74,7 +74,10 @@
   "bk:hata-jiten:157",
   "bk:macarthur-2b:657",
   "bk:ness-1:54",
-  "bk:ness-1:230"
+  "bk:ness-1:230",
+  "bk:hata-jiten:505",
+  "bk:macarthur-2b:583",
+  "bk:ness-1:160-161"
  ],
  "uncertain": [
   "The garrison at Miyakonojō before April 1945 is from EN only.",
@@ -82,5 +85,37 @@
   "Isa (伊佐一男) is named in kanji only, because no source used prints a reading. Yoshinaka Watarō is printed in Hata's biography [[bk:hata-jiten:157]] and as Lt. Gen. Wataro Yoshinaka, commanding the 86th Division, in the MacArthur Reports [[bk:macarthur-2b:657]].",
   "Ness's Table 1.4 gives 6 July 1944 for the activation of the 86th, against 4 April 1944 on this page, which follows the Japanese and English division pages [[bk:ness-1:54]]. Ness also says the division commanded the 765th to 767th Independent Infantry Battalions and had the 364th Infantry attached [[bk:ness-1:230]].",
   "The Companion's reinforcements (98th Independent Mixed Brigade, a separate infantry regiment, three separate battalions, 6th Tank Brigade) overlap with, but are not the same list as, Ness's 765th-767th Independent Battalions and attached 364th Infantry [[bk:pacific-companion:236; bk:ness-1:230]]; both are kept as stated."
+ ],
+ "roster": [
+  {
+   "name": "187th Infantry",
+   "ja": "歩兵第187連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists the 86th Division with the 187th, 188th and 189th Infantry, last at Shibushi in southern Kyushu, and gives its raising as 6 July 1944 [[bk:hata-jiten:505]]. Ness has the division activated on 6 July 1944 [[bk:ness-1:160-161]], and the Reports list it among the divisions activated in July 1944 [[bk:macarthur-2b:583]]. This page dates the division from 4 April 1944, which differs from the July dates of Hata, Ness and the Reports. No page read gives this regiment's own raising date or any transfer, so the date shown is Hata's raising date for the division, not a date for the regiment. No page read prints its depot town.",
+   "approx": true
+  },
+  {
+   "name": "188th Infantry",
+   "ja": "歩兵第188連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists the 86th Division with the 187th, 188th and 189th Infantry, last at Shibushi in southern Kyushu, and gives its raising as 6 July 1944 [[bk:hata-jiten:505]]. Ness has the division activated on 6 July 1944 [[bk:ness-1:160-161]], and the Reports list it among the divisions activated in July 1944 [[bk:macarthur-2b:583]]. This page dates the division from 4 April 1944, which differs from the July dates of Hata, Ness and the Reports. No page read gives this regiment's own raising date or any transfer, so the date shown is Hata's raising date for the division, not a date for the regiment. No page read prints its depot town.",
+   "approx": true
+  },
+  {
+   "name": "189th Infantry",
+   "ja": "歩兵第189連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists the 86th Division with the 187th, 188th and 189th Infantry, last at Shibushi in southern Kyushu, and gives its raising as 6 July 1944 [[bk:hata-jiten:505]]. Ness has the division activated on 6 July 1944 [[bk:ness-1:160-161]], and the Reports list it among the divisions activated in July 1944 [[bk:macarthur-2b:583]]. This page dates the division from 4 April 1944, which differs from the July dates of Hata, Ness and the Reports. No page read gives this regiment's own raising date or any transfer, so the date shown is Hata's raising date for the division, not a date for the regiment. No page read prints its depot town.",
+   "approx": true
+  }
  ]
 }

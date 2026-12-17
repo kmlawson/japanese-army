@@ -169,7 +169,13 @@
   "bk:senshi-055:99",
   "bk:ness-1:87",
   "bk:macarthur-2a:352",
-  "bk:macarthur-2a:312"
+  "bk:macarthur-2a:312",
+  "bk:hata-jiten:364",
+  "bk:hata-jiten:504",
+  "bk:macarthur-2a:349",
+  "bk:macarthur-2a:350",
+  "bk:senshi-055:98-99",
+  "bk:tm1942:28-29"
  ],
  "uncertain": [
   "JA places the division in Shanxi, EN in Shandong. Shandong is used because 12th Army held that province.",
@@ -187,5 +193,73 @@
    "1945-08",
    "Convoy sinkings in April-May 1944 left five infantry battalions and one and a half artillery battalions [[en:32nd Division (Imperial Japanese Army)]]; the 211th Infantry was largely destroyed on Morotai by mid-January 1945 and the troops there died of disease and starvation behind the blockade [[en:Battle of Morotai]]; the Halmahera main body was never attacked [[ja:第32師団 (日本軍)]]; lower confidence"
   ]
+ ],
+ "roster": [
+  {
+   "name": "210th Infantry",
+   "ja": "歩兵第210連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '32D' with no transfer shown, its first colonel appointed 6 February 1939 [[bk:hata-jiten:364]], and the end-of-war table lists it with the 32nd Division, raised 7 February 1939 [[bk:hata-jiten:504]]. A US handbook of 1942 also lists it [[bk:tm1942:28-29]]. No page read gives the regiment's own raising date; the date shown is the division's. In the spring of 1942 the division was lent to 13th Army for the Zhejiang-Jiangxi campaign, and this regiment was under Colonel Rembo until August [[bk:senshi-055:98-99]]. Its 3rd Battalion landed on Morotai on 9 October 1944 [[bk:macarthur-2a:350]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1943-12-11",
+     "to": null,
+     "place": null,
+     "note": "On 11 December 1943 three infantry battalions of the division, one from each regiment, were taken out of it and attached to 25th Army for the defence of the Andaman and Nicobar Islands [[bk:senshi-050:393]]. This regiment's share was one battalion. No page read says when it came back."
+    },
+    {
+     "from": "1944-10-09",
+     "to": null,
+     "place": "Morotai",
+     "note": "The 3rd Battalion landed on Morotai on 9 October 1944 as reinforcement [[bk:macarthur-2a:350]]. No page read gives an end date."
+    }
+   ]
+  },
+  {
+   "name": "211th Infantry",
+   "ja": "歩兵第211連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '32D' with no transfer shown, its first colonel appointed 25 March 1939 [[bk:hata-jiten:364]], and the end-of-war table lists it with the 32nd Division, raised 7 February 1939 [[bk:hata-jiten:504]]. A US handbook of 1942 also lists it [[bk:tm1942:28-29]]. No page read gives the regiment's own raising date; the date shown is the division's. Detachments from it went to Morotai on 25-27 September 1944 and Colonel Morita's main body of 1,900 men landed there on 16 November 1944 [[bk:macarthur-2a:350]]; the regiment had been withdrawn from Morotai in mid-July [[bk:macarthur-2a:349]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1943-12-11",
+     "to": null,
+     "place": null,
+     "note": "On 11 December 1943 three infantry battalions of the division, one from each regiment, were taken out of it and attached to 25th Army for the defence of the Andaman and Nicobar Islands [[bk:senshi-050:393]]. This regiment's share was one battalion. No page read says when it came back."
+    },
+    {
+     "from": "1944-09-25",
+     "to": null,
+     "place": "Morotai",
+     "note": "Detachments from the 211th and 212th were sent to Morotai on 25-27 September 1944 and the 211th landed 1,900 men on 16 November [[bk:macarthur-2a:350]]. No page read gives an end date."
+    }
+   ]
+  },
+  {
+   "name": "212th Infantry",
+   "ja": "歩兵第212連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '32D' with no transfer shown, its first colonel appointed 9 March 1939 [[bk:hata-jiten:364]], and the end-of-war table lists it with the 32nd Division, raised 7 February 1939 [[bk:hata-jiten:504]]. A US handbook of 1942 also lists it [[bk:tm1942:28-29]]. No page read gives the regiment's own raising date; the date shown is the division's. It was under Colonel Eto in the spring of 1942 [[bk:senshi-055:98-99]]. A detachment from it went to Morotai on 25-27 September 1944 [[bk:macarthur-2a:350]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1943-12-11",
+     "to": null,
+     "place": null,
+     "note": "On 11 December 1943 three infantry battalions of the division, one from each regiment, were taken out of it and attached to 25th Army for the defence of the Andaman and Nicobar Islands [[bk:senshi-050:393]]. This regiment's share was one battalion. No page read says when it came back."
+    }
+   ]
+  }
  ]
 }

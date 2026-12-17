@@ -236,7 +236,12 @@
   "bk:hata-jiten:343",
   "bk:hata-jiten:503",
   "bk:ness-1:38",
-  "bk:ness-1:144"
+  "bk:ness-1:144",
+  "bk:hata-jiten:356",
+  "bk:hata-jiten:508",
+  "bk:senshi-001:302-303",
+  "bk:senshi-001:398-399",
+  "bk:senshi-001:490-491"
  ],
  "uncertain": [
   "The 5th Guards Infantry is dated differently: Ness says it was formed in February 1940 to make the division triangular [[bk:ness-1:130]], while Rottman says the division gained it when it was rebuilt in mid-1941 [[bk:rottman-conquest:17]], and Rottman's other volume says June 1941 [[bk:rottman-south:18-19]]. No month is given in the story. The official history has the newly raised 5th Guards Infantry sent from Japan under an order of 30 November 1940 [[bk:senshi-001:128-129]], which the story and the stays follow.",
@@ -249,5 +254,118 @@
   "Commanders: Hayashi's biography gives Iida Shojiro the Imperial Guard Division from October 1939 [[bk:hayashi-kogun:225]], against 12 September 1939 here, and Muto Akira from April 1942, then the '2nd Imperial Guard Division' from June 1943 [[bk:hayashi-kogun:230]], which agrees. It also gives Teshima (Teshima) Fusataro the Imperial Guard Division from January 1942 [[bk:hayashi-kogun:237]], when this list has Nishimura Takuma (from June 1941) until Muto; Nishimura is not in Hayashi's digests. The official history names Nishimura Takuma as the division commander at Alor Star on 23 December 1941 and in its Singapore appendix [[bk:senshi-001:356-357; bk:senshi-001:646]], and Hata dates his command from 28 June 1941 to 20 April 1942 [[bk:hata-jiten:343]]; Hayashi's Teshima entry is not followed and the list is unchanged.",
   "Dunnigan has the division in Indochina in December 1941, in the Malaya campaign and the invasion of Sumatra, where it stayed to the end, renamed the 2nd Imperial Guards Division in June 1943 [[bk:dunnigan-encyc:328]], which agrees with the stays.",
   "Raising date: the page gives 14 December 1891, when the original Guards Division was set up [[bk:hata-jiten:342]], because this file follows that division through its renaming as the 2nd Guards Division in June 1943 [[bk:hata-jiten:343]]. Ness and Hata date the 2nd Guards Division itself to 3 June 1940 [[bk:ness-1:38; bk:hata-jiten:503]], and Hata's table gives the 1891 date to the 1st Guards Division [[bk:hata-jiten:503]]."
+ ],
+ "roster": [
+  {
+   "name": "3rd Guards Infantry",
+   "ja": "近衛歩兵第3連隊",
+   "arm": "inf",
+   "home": "Tokyo",
+   "from": "1931",
+   "to": null,
+   "note": "Listed in the division in Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition), 2nd Guards Infantry Brigade, depot Tokyo [[bk:hata-jiten:508]]. Hata's table of August 1945 lists it with the 2nd Guards Division, last place Medan [[bk:hata-jiten:503]]. Hata's commander table heads it 'GD to G2D' [[bk:hata-jiten:356]]. In December 1941 it was the part of the Guards left as Southern Army reserve in southern Indochina, and the division's army task organisation of February 1942 still shows it left at Saigon [[bk:senshi-001:398-399]] [[bk:senshi-001:490-491]]. No page read dates its arrival in Sumatra.",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1941-12",
+     "to": "1942-02",
+     "place": "Saigon",
+     "note": "Guarding southern Indochina as Southern Army reserve with one artillery battalion, while the rest of the division went into Thailand and Malaya [[bk:senshi-001:398-399]]; still shown as left at Saigon in the 25th Army task organisation for the Singapore attack, its 3rd Battalion joining later [[bk:senshi-001:490-491]]. The month shown for the end is the date of that order, not of the regiment's return."
+    }
+   ]
+  },
+  {
+   "name": "4th Guards Infantry",
+   "ja": "近衛歩兵第4連隊",
+   "arm": "inf",
+   "home": "Tokyo",
+   "from": "1931",
+   "to": null,
+   "note": "Listed in the division in Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition), 2nd Guards Infantry Brigade, depot Tokyo [[bk:hata-jiten:508]]. Hata's table of August 1945 lists it with the 2nd Guards Division [[bk:hata-jiten:503]]; his commander table heads it 'GD to G2D' [[bk:hata-jiten:356]]. Its commander Col. Masaki led the Masaki Detachment in Malaya [[bk:senshi-001:270-271]]; the regiment landed on the Perak and took Ipoh at the end of December 1941 [[bk:senshi-001:356-359]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1941-12-14",
+     "to": "1941-12-23",
+     "place": null,
+     "note": "The Masaki Detachment (4th Guards Infantry, a field artillery battalion and engineers) was made army troops on 14 December, put under the 5th Division from the border on 15 December, and taken back by the Guards commander at Alor Star on 23 December [[bk:senshi-001:270-271]] [[bk:senshi-001:302-303]] [[bk:senshi-001:356-357]]."
+    }
+   ]
+  },
+  {
+   "name": "5th Guards Infantry",
+   "ja": "近衛歩兵第5連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1940-11-30",
+   "to": null,
+   "note": "The official history has the newly raised 5th Guards Infantry join the division from Japan on 30 November 1940, making it triangular [[bk:senshi-001:128-129]]. Hata's commander table gives its first commander from 1 August 1939 under the table's sign for a new unit [[bk:hata-jiten:356]], Ness says it was formed in February 1940 [[bk:ness-1:130]]; those are earlier than the joining date, which is the date shown. Its first battalion crossed into Thailand on 8 December 1941 and the regiment stayed in Bangkok until early January 1942 [[bk:senshi-001:156-159]] [[bk:senshi-001:356-359]]. Hata's table of August 1945 lists it [[bk:hata-jiten:503]]. Ness has it become the amphibious regiment in 1944 [[bk:ness-1:144]]."
+  },
+  {
+   "name": "1st Guards Infantry",
+   "ja": "近衛歩兵第1連隊",
+   "arm": "inf",
+   "home": "Tokyo",
+   "from": "1931",
+   "to": "1940-11-30",
+   "note": "Listed in the division in Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition), 1st Guards Infantry Brigade, depot Tokyo [[bk:hata-jiten:508]]. With the Guards Mixed Brigade it went to South China in November 1939 [[bk:senshi-001:126-127]] and went home to Japan on 30 November 1940 [[bk:senshi-001:128-129]]. Hata's commander table heads it 'GD to G1D': it passed to the 1st Guards Division [[bk:hata-jiten:356]] (see gd1).",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1939-11-15",
+     "to": "1940-11-30",
+     "place": null,
+     "note": "Sent to South China in the Guards Mixed Brigade on 15 November 1939 [[bk:senshi-001:126-127]]; the regiment is not among the Indochina force of September 1940, and the official history has it go home on 30 November 1940 [[bk:senshi-001:128-129]]."
+    }
+   ]
+  },
+  {
+   "name": "2nd Guards Infantry",
+   "ja": "近衛歩兵第2連隊",
+   "arm": "inf",
+   "home": "Tokyo",
+   "from": "1931",
+   "to": "1941-01-13",
+   "note": "Listed in the division in Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition), 1st Guards Infantry Brigade, depot Tokyo [[bk:hata-jiten:508]]. It went to South China in the Guards Mixed Brigade in November 1939 [[bk:senshi-001:126-127]], was part of the Indochina Expeditionary Army formed on 5 September 1940 [[bk:senshi-001:128-129]], and went home by the order of 13 January 1941 when that army was dissolved [[bk:senshi-001:128-129]]. Hata's commander table heads it 'GD to G1D' [[bk:hata-jiten:356]] (see gd1).",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1939-11-15",
+     "to": "1941-01-13",
+     "place": null,
+     "note": "In the Guards Mixed Brigade from 15 November 1939 and then in the Indochina Expeditionary Army, formed 5 September 1940 and dissolved by the order of 13 January 1941 [[bk:senshi-001:126-127]] [[bk:senshi-001:128-129]]."
+    }
+   ]
+  },
+  {
+   "name": "1st Guards Infantry Brigade",
+   "ja": "近衛歩兵第1旅団",
+   "arm": "bde",
+   "home": "Tokyo",
+   "from": "1931",
+   "to": "1939-11-15",
+   "note": "Listed in the division in Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition): 1st and 2nd Guards Infantry, Tokyo [[bk:hata-jiten:508]]. In November 1939 the brigade headquarters with the 1st and 2nd Guards Infantry formed the Guards Mixed Brigade and was sent to South China on 15 November [[bk:senshi-001:126-127]]; the Indochina force of September 1940 was drawn from the Guards less this brigade headquarters and the 2nd Guards Infantry [[bk:senshi-001:128-129]]. No page read says what became of the headquarters afterwards.",
+   "approx": true
+  },
+  {
+   "name": "2nd Guards Infantry Brigade",
+   "ja": "近衛歩兵第2旅団",
+   "arm": "bde",
+   "home": "Tokyo",
+   "from": "1931",
+   "to": "1940-11-30",
+   "note": "Listed in the division in Hata's table of the peacetime deployment just before the Manchurian Incident (c.1931, not a 1937 composition): 3rd and 4th Guards Infantry, Tokyo [[bk:hata-jiten:508]]. On 30 November 1940 its headquarters became the Guards Infantry Group headquarters [[bk:senshi-001:128-129]]. Rottman has the brigade on Hainan before the division was rebuilt in 1941 [[bk:rottman-south:18-19]]; the official history does not say so.",
+   "approx": true
+  },
+  {
+   "name": "Guards Infantry Group",
+   "ja": "近衛歩兵団",
+   "arm": "bde",
+   "home": null,
+   "from": "1940-11-30",
+   "to": "1941-12",
+   "note": "The 2nd Guards Infantry Brigade headquarters became the Guards Infantry Group headquarters on 30 November 1940 [[bk:senshi-001:128-129]]. In December 1941 the group (Maj. Gen. Kobayashi Takashi) was in southern Indochina with the 3rd Guards Infantry [[bk:senshi-001:398-399]]. The end date is the last page read that names it; no page read dates its end.",
+   "approx": true
+  }
  ]
 }

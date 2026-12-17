@@ -456,7 +456,13 @@
   "bk:peattie-battle:224",
   "bk:peattie-battle:225",
   "bk:peattie-battle:226",
-  "bk:peattie-battle:217"
+  "bk:peattie-battle:217",
+  "bk:guo-zhengmian:548",
+  "bk:hata-jiten:357",
+  "bk:hata-jiten:509",
+  "bk:senshi-073:106",
+  "bk:senshi-086:270-271",
+  "bk:senshi-089:380-381"
  ],
  "uncertain": [
   "EN has the division disbanding in Zhejiang; JA places it at Zhenjiang, Jiangsu. JA followed.",
@@ -481,5 +487,67 @@
   "Liuzhou, November 1944: the stay starts on 4 November from the Japanese page, but Guo has the 13th Division 6 km north of Liuzhou and the 3rd on the Liu east bank on 8 November, the assault on 9 November and the airfield taken on 10 November [[bk:guo-zhengmian:1290]]. The start date is left.",
   "18th Infantry: Ness says the 29th Division was raised on 1 April 1941 from regiments shed by the 3rd, 14th and 16th Divisions [[bk:ness-1:116]], but his own table for 7 December 1941 still lists the 18th in the 3rd [[bk:ness-1:44]], and Guo has the 18th and 68th Regiments attacking Changsha with the 3rd in January 1942 [[bk:guo-zhengmian:1039]]. July 1942 is kept.",
   "Huai River, February to May 1938: the Senshi Sosho puts the 3rd Division at Zhenjiang, Danyang, Jintan and Changzhou at the end of January, and in April the division held part of the 13th Division's zone with four battalions until it went north in mid-May [[bk:senshi-089:17; bk:senshi-089:82]]. The stay keeps the Huai River place from the battle pages, and the division concentrated at Bengbu and Huaiyuan only in May [[bk:senshi-089:70]]."
+ ],
+ "roster": [
+  {
+   "name": "6th Infantry",
+   "ja": "歩兵第6連隊",
+   "arm": "inf",
+   "home": "Nagoya",
+   "from": "1937-08",
+   "to": null,
+   "note": "Senshi Sosho prints the composition of the 3rd Division for the August 1937 Shanghai dispatch: 5th Brigade with the 6th and 68th Infantry, 29th Brigade with the 18th and 34th [[bk:senshi-086:270-271]]; the Chinese table of 15 August 1937 agrees [[bk:guo-zhengmian:548]]. Hata's table of the peacetime deployment before the Manchurian Incident lists it in the 5th Brigade, depot Nagoya [[bk:hata-jiten:509]] (printed p.509; c.1931). Hata's table of August 1945 lists it with the division, last place Zhenjiang [[bk:hata-jiten:504]]; his commander table heads it '3D' [[bk:hata-jiten:357]].",
+   "approx": true
+  },
+  {
+   "name": "68th Infantry",
+   "ja": "歩兵第68連隊",
+   "arm": "inf",
+   "home": "Gifu",
+   "from": "1937-08",
+   "to": null,
+   "note": "Senshi Sosho prints the composition of the 3rd Division for the August 1937 Shanghai dispatch: 5th Brigade with the 6th and 68th Infantry, 29th Brigade with the 18th and 34th [[bk:senshi-086:270-271]]; the Chinese table of 15 August 1937 agrees [[bk:guo-zhengmian:548]]. Hata's table c.1931 lists it in the 5th Brigade, depot Gifu [[bk:hata-jiten:509]] (printed p.509). Hata's table of August 1945 lists it with the division [[bk:hata-jiten:504]]. It took Wusong from the river on 31 August 1937 [[bk:senshi-086:278]].",
+   "approx": true
+  },
+  {
+   "name": "34th Infantry",
+   "ja": "歩兵第34連隊",
+   "arm": "inf",
+   "home": "Shizuoka",
+   "from": "1937-08",
+   "to": null,
+   "note": "Senshi Sosho prints the composition of the 3rd Division for the August 1937 Shanghai dispatch: 5th Brigade with the 6th and 68th Infantry, 29th Brigade with the 18th and 34th [[bk:senshi-086:270-271]]; the Chinese table of 15 August 1937 agrees [[bk:guo-zhengmian:548]]. Hata's table c.1931 lists it in the 29th Brigade, depot Shizuoka [[bk:hata-jiten:509]] (printed p.509). Hata's table of August 1945 lists it with the division [[bk:hata-jiten:504]].",
+   "approx": true
+  },
+  {
+   "name": "18th Infantry",
+   "ja": "歩兵第18連隊",
+   "arm": "inf",
+   "home": "Toyohashi",
+   "from": "1937-08",
+   "to": "1942-07-04",
+   "note": "Senshi Sosho prints the composition of the 3rd Division for the August 1937 Shanghai dispatch: 5th Brigade with the 6th and 68th Infantry, 29th Brigade with the 18th and 34th [[bk:senshi-086:270-271]]; the Chinese table of 15 August 1937 agrees [[bk:guo-zhengmian:548]]. Hata's table c.1931 lists it in the 29th Brigade, depot Toyohashi [[bk:hata-jiten:509]] (printed p.509). It fought at Changsha with the 3rd Division on 1 January 1942 [[bk:guo-zhengmian:1039]]. The Imperial order of 4 July 1942 (Army Order 656) brought the 29th Infantry Group headquarters and the 18th Infantry from China to Manchuria to complete the 29th Division [[bk:senshi-073:106]]; Hata's commander table heads it '3D to 29D' [[bk:hata-jiten:357]] and his table of August 1945 lists it in the 29th Division [[bk:hata-jiten:504]]. The date shown is the date of the order, not of the move.",
+   "approx": true
+  },
+  {
+   "name": "5th Infantry Brigade",
+   "ja": "歩兵第5旅団",
+   "arm": "bde",
+   "home": "Nagoya",
+   "from": "1937-08",
+   "to": null,
+   "note": "Senshi Sosho prints the composition of the 3rd Division for the August 1937 Shanghai dispatch: 5th Brigade with the 6th and 68th Infantry, 29th Brigade with the 18th and 34th [[bk:senshi-086:270-271]]; the Chinese table of 15 August 1937 agrees [[bk:guo-zhengmian:548]]. The brigade is named again as the source of the Uemura Detachment in August 1939 [[bk:senshi-089:380-381]]. No page read dates the change from brigade to infantry group headquarters for the 3rd Division; Hata's table of August 1945 lists regiments only.",
+   "approx": true
+  },
+  {
+   "name": "29th Infantry Brigade",
+   "ja": "歩兵第29旅団",
+   "arm": "bde",
+   "home": "Shizuoka",
+   "from": "1937-08",
+   "to": "1942-07-04",
+   "note": "Senshi Sosho prints the composition of the 3rd Division for the August 1937 Shanghai dispatch: 5th Brigade with the 6th and 68th Infantry, 29th Brigade with the 18th and 34th [[bk:senshi-086:270-271]]; the Chinese table of 15 August 1937 agrees [[bk:guo-zhengmian:548]]. The same order of 4 July 1942 sent the 29th Infantry Group headquarters, with the 18th Infantry, to the 29th Division [[bk:senshi-073:106]]; the page read for the 1942 reorganisation calls the headquarters the 29th Infantry Group headquarters, so the change from brigade to group came with the move.",
+   "approx": true
+  }
  ]
 }

@@ -160,7 +160,12 @@
   "bk:senshi-089:408",
   "bk:guo-zhengmian:p0585",
   "bk:hata-jiten:352",
-  "bk:hata-jiten:506"
+  "bk:hata-jiten:506",
+  "bk:senshi-089:64-65",
+  "bk:hata-jiten:360",
+  "bk:hata-jiten:505",
+  "bk:hata-jiten:362",
+  "bk:hata-jiten:364"
  ],
  "uncertain": [
   "JA gives abolition on 22 July 1939 [[ja:第114師団 (日本軍)]]; EN says the division returned to Japan in September 1939 [[en:114th Division (Imperial Japanese Army)]], so `ended` is the order date and the actual return came later.",
@@ -174,5 +179,67 @@
   "Landing: the earlier version of this page dated the landing to 5 November over five days; the official history has the first-wave landing (6th, 18th) on 5 November and the 114th ashore only from about 10 November after delays [[bk:senshi-086:390-391;bk:senshi-086:402-403]].",
   "Move north: the earlier version of this page had the division in Shandong from 10 February; the official history has it at Baoding at the end of February [[bk:senshi-086:486-487]]. Its main body was attached to 2nd Army on 8 April [[bk:senshi-089:53]], which starts the Shandong stay.",
   "Hata's tables give 12 August 1939 as the end of Numata's term, mark it with the death sign, and note demobilisation in September [[bk:hata-jiten:352]]; his unit table gives 22 October 1937 for raising [[bk:hata-jiten:506]]. The site keeps the Senshi 089 home order of 22 July 1939 [[bk:senshi-089:408]] and the 12 October 1937 mobilisation order [[bk:senshi-086:388-389]]."
+ ],
+ "roster": [
+  {
+   "name": "127th Infantry Brigade",
+   "ja": "歩兵第127旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1937-10-22",
+   "to": "1939-07-22",
+   "note": "Listed in the division's order of battle of mid-May 1938 with the 66th and 102nd Infantry, under Major General Akiyama Mitsuzaburo [[bk:senshi-089:64-65]]. That table is the only page read that names the brigade, and no page read gives its own start, so the division's raising date of 22 October 1937 [[bk:hata-jiten:506]] is shown; the end date is the division's, which Hata dates 22 July 1939 [[bk:hata-jiten:506]].",
+   "approx": true
+  },
+  {
+   "name": "128th Infantry Brigade",
+   "ja": "歩兵第128旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1937-10-22",
+   "to": "1939-07-22",
+   "note": "Listed in the division's order of battle of mid-May 1938 with the 115th and 150th Infantry, under Major General Oku Yasuo; its Oku Detachment crossed the Grand Canal on 18 May [[bk:senshi-089:64-65]]. That table is the only page read that names the brigade, and no page read gives its own start, so the division's raising date of 22 October 1937 [[bk:hata-jiten:506]] is shown; the end date is the division's, which Hata dates 22 July 1939 [[bk:hata-jiten:506]].",
+   "approx": true
+  },
+  {
+   "name": "66th Infantry",
+   "ja": "歩兵第66連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1937-10-22",
+   "to": "1939-07-22",
+   "note": "Hata dates the division 22 October 1937 [[bk:hata-jiten:506]] and heads the regiment '114D to 51D' [[bk:hata-jiten:360]]; no page read gives the regiment's own raising date, so the division's date is shown. Senshi Sosho's order of battle of mid-May 1938 (names as of mid-May) gives the 114th Division two brigades, the 127th (66th and 102nd Infantry) and the 128th (115th and 150th) [[bk:senshi-089:64-65]]. Hata's end-of-war table lists it in the 51st Division, raised 1 September 1940 [[bk:hata-jiten:505]]. Hata dates the division's abolition 22 July 1939 [[bk:hata-jiten:506]], and Senshi gives the home order of the same date [[bk:senshi-089:408]]; the end date is the division's, not a date given for the regiment. The depot named in the existing list is not in any page read.",
+   "approx": true
+  },
+  {
+   "name": "102nd Infantry",
+   "ja": "歩兵第102連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1937-10-22",
+   "to": "1939-07-22",
+   "note": "Hata dates the division 22 October 1937 [[bk:hata-jiten:506]] and heads the regiment '114D to 51D' [[bk:hata-jiten:362]]; no page read gives the regiment's own raising date, so the division's date is shown. Senshi Sosho's order of battle of mid-May 1938 (names as of mid-May) gives the 114th Division two brigades, the 127th (66th and 102nd Infantry) and the 128th (115th and 150th) [[bk:senshi-089:64-65]]. Hata's end-of-war table lists it in the 51st Division, raised 1 September 1940 [[bk:hata-jiten:505]]. Hata dates the division's abolition 22 July 1939 [[bk:hata-jiten:506]], and Senshi gives the home order of the same date [[bk:senshi-089:408]]; the end date is the division's, not a date given for the regiment. The depot named in the existing list is not in any page read.",
+   "approx": true
+  },
+  {
+   "name": "115th Infantry",
+   "ja": "歩兵第115連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1937-10-22",
+   "to": "1939-07-22",
+   "note": "Hata dates the division 22 October 1937 [[bk:hata-jiten:506]] and heads the regiment '114D to 51D' [[bk:hata-jiten:362]]; no page read gives the regiment's own raising date, so the division's date is shown. Senshi Sosho's order of battle of mid-May 1938 (names as of mid-May) gives the 114th Division two brigades, the 127th (66th and 102nd Infantry) and the 128th (115th and 150th) [[bk:senshi-089:64-65]]. Hata's end-of-war table lists it in the 51st Division, raised 1 September 1940 [[bk:hata-jiten:505]]. Hata dates the division's abolition 22 July 1939 [[bk:hata-jiten:506]], and Senshi gives the home order of the same date [[bk:senshi-089:408]]; the end date is the division's, not a date given for the regiment. The depot named in the existing list is not in any page read.",
+   "approx": true
+  },
+  {
+   "name": "150th Infantry",
+   "ja": "歩兵第150連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1937-10-22",
+   "to": "1939-07-22",
+   "note": "Hata dates the division 22 October 1937 [[bk:hata-jiten:506]] and heads the regiment '114D to 52D' [[bk:hata-jiten:364]]; no page read gives the regiment's own raising date, so the division's date is shown. Senshi Sosho's order of battle of mid-May 1938 (names as of mid-May) gives the 114th Division two brigades, the 127th (66th and 102nd Infantry) and the 128th (115th and 150th) [[bk:senshi-089:64-65]]. Hata's table lists it in the 52nd Division, raised 10 August 1943 [[bk:hata-jiten:505]]. Hata dates the division's abolition 22 July 1939 [[bk:hata-jiten:506]], and Senshi gives the home order of the same date [[bk:senshi-089:408]]; the end date is the division's, not a date given for the regiment. The depot named in the existing list is not in any page read.",
+   "approx": true
+  }
  ]
 }

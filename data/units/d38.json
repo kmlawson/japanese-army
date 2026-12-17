@@ -247,7 +247,28 @@
   "bk:edgerton-warriors:286",
   "bk:senshi-089:300",
   "bk:ness-1:34",
-  "bk:hata-jiten:504"
+  "bk:hata-jiten:504",
+  "bk:rottman-conquest:77-78",
+  "bk:rottman-south:67",
+  "bk:senshi-084:342-343",
+  "bk:hata-jiten:365",
+  "bk:ness-1:44",
+  "bk:tm1944:25",
+  "bk:senshi-084:314-315",
+  "bk:rottman-conquest:78-80",
+  "bk:macarthur-2a:238",
+  "bk:senshi-084:448-449",
+  "bk:rottman-conquest:80",
+  "bk:macarthur-2a:174",
+  "bk:macarthur-2a:197",
+  "bk:macarthur-2a:209",
+  "bk:macarthur-2a:219",
+  "bk:macarthur-2a:244",
+  "bk:senshi-084:330-331",
+  "bk:ness-1:202",
+  "bk:rottman-conquest:81-82",
+  "bk:rottman-south:62",
+  "bk:rottman-south:61"
  ],
  "uncertain": [
   "Neither page gives a date for assembly between the Indies campaign and Rabaul. EN (Guadalcanal campaign) has transport starting 13 September 1942; JA has the 230th at Rabaul in October. The move to 17th Army is inferred from this.",
@@ -265,5 +286,117 @@
   "The number carried by the mid-November convoy: the story keeps about 7,000; Rottman has the eleven transports meant to deliver the remaining 10,000 men of the division, with four beaching at Tassafaronga and landing about 4,000 [[bk:rottman-south:64]], and Edgerton says about 2,000 of 12,000 reached the shore [[bk:edgerton-warriors:286]].",
   "Rottman's Guadalcanal volume has the 38th Infantry Group headquarters and the 228th Infantry (less one battalion) landing on the island between 28 October and 8 November [[bk:rottman-south:64]]; the stay keeps the arrival dates given in its note.",
   "The official history's table of new garrison divisions places the 38th with those raised in October 1939 [[bk:senshi-089:300]], against 30 June 1939 in Ness [[bk:ness-1:34]] and Hata [[bk:hata-jiten:504]]; the site keeps 30 June."
+ ],
+ "roster": [
+  {
+   "name": "38th Infantry Group",
+   "ja": "第38歩兵団",
+   "arm": "bde",
+   "home": null,
+   "from": "1939-06-30",
+   "to": "1944-07-25",
+   "note": "The group headquarters under Maj. Gen. Ito Takeo led the Ito Detachment in January 1942 [[bk:rottman-conquest:77-78]] and landed at Guadalcanal between 28 October and 8 November 1942 [[bk:rottman-south:64]]. Its commander in mid-1943, Maj. Gen. Sasaki Noboru, led the Southeast Detachment on New Georgia [[bk:rottman-south:67]]. On 25 July 1944 its headquarters on New Ireland became the headquarters of the 40th Independent Mixed Brigade [[bk:senshi-084:342-343]]. No source consulted dates the group's formation; the start date is the division's.",
+   "approx": true
+  },
+  {
+   "name": "228th Infantry",
+   "ja": "歩兵第228連隊",
+   "arm": "inf",
+   "home": "Nagoya",
+   "from": "1939-06-30",
+   "to": null,
+   "note": "Hata dates the division 30 June 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]; the official history's table of new garrison divisions puts the formation of the 38th to 41st Divisions in October 1939 [[bk:senshi-089:300]], a different month from Hata's and Ness's 30 June. Hata's commander table heads the regiment (38D), with a first commander from 1 August 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Listed with the division on 7 December 1941 [[bk:ness-1:44]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. Listed in Hata's end-of-war table with the 229th and the 3rd Mixed Regiment [[bk:hata-jiten:504]]. On 25 July 1944 parts of it went into the Independent Mixed 14th Regiment, the Yorke Detachment, on Yorke Island [[bk:senshi-084:314-315]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1942-01-30",
+     "to": null,
+     "place": "Ambon",
+     "note": "The Ito Detachment (38th Infantry Group headquarters, the 228th Infantry under Col. Doi, a mountain artillery battalion and an engineer company, drawn from the division after Hong Kong) landed on Ambon on the night of 30-31 January 1942 and then took Timor [[bk:rottman-conquest:77-78; bk:rottman-conquest:78-80]]. The regiment less its 2nd Battalion landed on Guadalcanal between 28 October and 8 November 1942 [[bk:rottman-south:64]], so it had left the detachment by then; no source consulted gives the day."
+    },
+    {
+     "from": "1944-02",
+     "to": null,
+     "place": null,
+     "note": "Its 2nd Battalion formed part of the Hirashima Detachment, with the 54th Infantry less its 2nd Battalion, of the 17th Division at Awio Bay in late February 1944 [[bk:macarthur-2a:238]]. No source consulted gives its dates."
+    }
+   ]
+  },
+  {
+   "name": "229th Infantry",
+   "ja": "歩兵第229連隊",
+   "arm": "inf",
+   "home": "Gifu",
+   "from": "1939-06-30",
+   "to": null,
+   "note": "Hata dates the division 30 June 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]; the official history's table of new garrison divisions puts the formation of the 38th to 41st Divisions in October 1939 [[bk:senshi-089:300]], a different month from Hata's and Ness's 30 June. Hata's commander table heads the regiment (38D), with a first commander from 1 August 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Listed with the division on 7 December 1941 [[bk:ness-1:44]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. In May-June 1940 it held Liangkou, north of Canton [[bk:senshi-090:218-219]]; in March 1941 its main body formed the Yoshitake Detachment for the Leizhou landing [[bk:senshi-090:340-341]]. Listed with the 228th and the 3rd Mixed Regiment in Hata's end-of-war table [[bk:hata-jiten:504]], and with the division headquarters in the Rabaul return of 24 November 1945 [[bk:senshi-084:448-449]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1942-02-20",
+     "to": null,
+     "place": "Timor",
+     "note": "Part of the regiment landed near Dili on 20 February 1942 [[bk:rottman-conquest:78-80]]. A battalion had taken Banka Island on 14 February [[bk:rottman-conquest:80]] in the division's own Sumatra operation. No source consulted says when the Timor part returned."
+    },
+    {
+     "from": "1942-11-17",
+     "to": null,
+     "place": "Buna",
+     "note": "Its 3rd Battalion (reinforced, 1,000 men, the Kenmotsu Battalion) was landed at Basabua on 17-21 November 1942 [[bk:macarthur-2a:174; bk:macarthur-2a:175]] and was virtually annihilated at Buna [[bk:macarthur-2a:220]]."
+    },
+    {
+     "from": "1943-04",
+     "to": null,
+     "place": "New Georgia",
+     "note": "The regiment, with two battalions of the 6th Division's 13th Infantry, reinforced New Georgia from April 1943 [[bk:macarthur-2a:197; bk:macarthur-2a:209]] and stood in the Southeast Detachment order of battle of 30 June 1943 [[bk:macarthur-2a:219]]. The month is that of the first reinforcement; no source consulted dates its withdrawal."
+    },
+    {
+     "from": "1944-01",
+     "to": null,
+     "place": null,
+     "note": "Its 1st Battalion was ordered by destroyer from Rabaul to the Admiralty Islands a week after the Area Army's order of 23 January 1944 (no day is given) and fought the Los Negros landing of 29 February [[bk:macarthur-2a:244; bk:macarthur-2a:245]]."
+    },
+    {
+     "from": "1944-10-05",
+     "to": null,
+     "place": null,
+     "note": "On 5 October 1944 about 250 men of the regiment under Maj. Naruse formed the Zungen Detachment on Wide Bay, joined by a company of the Composite 3rd Regiment [[bk:senshi-084:330-331]]. No source consulted gives its dates beyond November 1944."
+    }
+   ]
+  },
+  {
+   "name": "230th Infantry",
+   "ja": "歩兵第230連隊",
+   "arm": "inf",
+   "home": "Shizuoka",
+   "from": "1939-06-30",
+   "to": "1944-07-25",
+   "note": "Hata dates the division 30 June 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]; the official history's table of new garrison divisions puts the formation of the 38th to 41st Divisions in October 1939 [[bk:senshi-089:300]], a different month from Hata's and Ness's 30 June. Hata's commander table heads the regiment (38D to 40BS), with a first commander from 1 August 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Listed with the division on 7 December 1941 [[bk:ness-1:44]]. Hata's heading reads 38D to 40BS, that is to the 40th Independent Mixed Brigade [[bk:hata-jiten:365]], and the regiment is absent from his end-of-war list for the 38th [[bk:hata-jiten:504]]. Ness has the 40th Independent Mixed Brigade (about 8,000 men) built around the 230th and remnants of the 1st Independent Mixed Regiment for New Ireland, assigned to the 8th Area Army on 26 June 1944 [[bk:ness-1:202]]; on 25 July 1944 the 38th Infantry Group headquarters became the brigade headquarters, with the 230th holding the south of the island [[bk:senshi-084:342-343]]. The end date is that of the brigade's formation, not a transfer order for the regiment. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1942-01-16",
+     "to": null,
+     "place": "Java",
+     "note": "The Shoji Detachment, the 230th less its 3rd Battalion, was detached from the division and assigned to the 16th Army on 16 January 1942 and landed at Eretanwetan, east of Batavia [[bk:rottman-conquest:81-82]]. Its 3rd Battalion went up the Musi River with the 229th Infantry in the Sumatra operation [[bk:rottman-conquest:80]]. No source consulted gives the detachment's return."
+    },
+    {
+     "from": "1942-10-16",
+     "to": "1942-10-24",
+     "place": "Guadalcanal",
+     "note": "In Maruyama Force's attack of 16-24 October 1942 the Right Wing Unit under Maj. Gen. Kawaguchi was the 230th less its 2nd Battalion (Col. Shoji Toshinari) with the 3rd Battalion, 124th Infantry [[bk:rottman-south:62]]; the 230th less two companies numbered 2,300 on the island [[bk:rottman-south:61]]."
+    }
+   ]
+  },
+  {
+   "name": "3rd Mixed Regiment",
+   "ja": "混成第3連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-10",
+   "to": null,
+   "note": "Hata's end-of-war table lists the 38th Division as 228th, 229th and 混成3 [[bk:hata-jiten:504]]. The earliest page that names it in New Britain is the official history's account of the Zungen Detachment of October 1944, whose Kodama company came from the Composite 3rd Regiment [[bk:senshi-084:330-331]]; it is in the 38th Division's 1st Group (Gazelle) in the Rabaul return of 24 November 1945, with 2,265 men [[bk:senshi-084:448-449]]. No source consulted says when it was formed or joined the division; October 1944 is only the first date a page names it.",
+   "approx": true
+  }
  ]
 }

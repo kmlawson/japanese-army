@@ -154,6 +154,29 @@
      ]
     },
     {
+     "id": "c-ag19",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:534"
+     ]
+    },
+    {
+     "id": "c-ag19",
+     "from": "1939-03",
+     "to": "1939-06",
+     "src": [
+      "bk:qi-nra-yange:575"
+     ]
+    },
+    {
+     "id": "c-ag19",
+     "from": "1939-09",
+     "to": "1939-10",
+     "src": [
+      "bk:qi-nra-yange:575"
+     ]
+    },
+    {
      "id": "c-ag25",
      "from": "1943",
      "to": "1945",
@@ -806,6 +829,22 @@
      "to": "1940",
      "src": [
       "bk:qi-nra-yange:558"
+     ]
+    },
+    {
+     "id": "c-ag19",
+     "from": "1939-03",
+     "to": "1939-06",
+     "src": [
+      "bk:qi-nra-yange:575"
+     ]
+    },
+    {
+     "id": "c-ag19",
+     "from": "1939-09",
+     "to": "1939-10",
+     "src": [
+      "bk:qi-nra-yange:575"
      ]
     },
     {
@@ -3189,6 +3228,14 @@
    "parent": "c-ag23",
    "parents": [
     {
+     "id": "c-ag19",
+     "from": "1937-10",
+     "to": "1937-12",
+     "src": [
+      "bk:qi-nra-yange:455"
+     ]
+    },
+    {
      "id": "c-ag23",
      "from": "1939",
      "src": [
@@ -3307,7 +3354,20 @@
    "src": [
     "en:Battle of Zaoyang–Yichang"
    ],
-   "parent": "c-a21"
+   "parent": "c-a21",
+   "parents": [
+    {
+     "id": "c-a50",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:534"
+     ]
+    },
+    {
+     "id": "c-a21",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
+   ]
   },
   {
    "id": "c-a93",
@@ -3363,13 +3423,6 @@
    ],
    "parents": [
     {
-     "id": "c-ag14",
-     "to": "1942-08",
-     "src": [
-      "bk:qi-nra-yange:515"
-     ]
-    },
-    {
      "id": "c-wa1",
      "from": "1941",
      "src": [
@@ -3381,6 +3434,20 @@
      "from": "1944",
      "src": [
       "bk:qi-nra-yange:516"
+     ]
+    },
+    {
+     "id": "c-cqg",
+     "from": "1944",
+     "src": [
+      "bk:qi-nra-yange:516"
+     ]
+    },
+    {
+     "id": "c-ag14",
+     "to": "1942-08",
+     "src": [
+      "bk:qi-nra-yange:515"
      ]
     }
    ]
@@ -3636,6 +3703,14 @@
    ],
    "parents": [
     {
+     "id": "c-cqg",
+     "from": "1939-07",
+     "to": "1939-12",
+     "src": [
+      "bk:qi-nra-yange:563"
+     ]
+    },
+    {
      "id": "c-ag34",
      "from": "1940-05",
      "to": "1942-06",
@@ -3879,13 +3954,6 @@
    "parents": [
     {
      "id": "c-ag14",
-     "to": "1940-12",
-     "src": [
-      "bk:qi-nra-yange:515"
-     ]
-    },
-    {
-     "id": "c-ag14",
      "from": "1939-01",
      "to": "1940-12",
      "src": [
@@ -3914,6 +3982,21 @@
      "to": "1944",
      "src": [
       "bk:qi-nra-yange:523"
+     ]
+    },
+    {
+     "id": "c-wa1",
+     "from": "1944-04",
+     "to": "1944-05",
+     "src": [
+      "bk:qi-nra-yange:512"
+     ]
+    },
+    {
+     "id": "c-ag14",
+     "to": "1940-12",
+     "src": [
+      "bk:qi-nra-yange:515"
      ]
     }
    ]
@@ -3981,7 +4064,21 @@
    "src": [
     "en:Battle of South Shanxi"
    ],
-   "parent": "c-a80"
+   "parent": "c-a80",
+   "parents": [
+    {
+     "id": "c-ac21",
+     "from": "1937-10",
+     "to": "1938-09",
+     "src": [
+      "bk:qi-nra-yange:451"
+     ]
+    },
+    {
+     "id": "c-a80",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
+   ]
   },
   {
    "id": "c-d34",
@@ -4302,6 +4399,13 @@
      "src": [
       "bk:qi-nra-yange:524"
      ]
+    },
+    {
+     "id": "c-a97z",
+     "to": "1940-05",
+     "src": [
+      "bk:qi-nra-yange:523"
+     ]
     }
    ]
   },
@@ -4393,17 +4497,24 @@
    "parent": "c-a93",
    "parents": [
     {
-     "id": "c-a93",
-     "to": "1943",
+     "id": "c-a91",
+     "from": "1938-02",
+     "src": [
+      "bk:qi-nra-yange:472"
+     ]
+    },
+    {
+     "id": "c-a97",
+     "from": "1943",
      "src": [
       "bk:qi-nra-yange:516"
      ]
     },
     {
-     "id": "c-a91",
-     "from": "1938-02",
+     "id": "c-a93",
+     "to": "1943",
      "src": [
-      "bk:qi-nra-yange:472"
+      "bk:qi-nra-yange:516"
      ]
     }
    ]
@@ -4653,6 +4764,14 @@
      ]
     },
     {
+     "id": "c-ag7y",
+     "from": "1939-06",
+     "to": "1940",
+     "src": [
+      "bk:qi-nra-yange:527"
+     ]
+    },
+    {
      "id": "c-a17",
      "from": "1940-06",
      "src": [
@@ -4735,7 +4854,27 @@
    "src": [
     "en:Battle of South Shanxi"
    ],
-   "parent": "c-a93"
+   "parent": "c-a93",
+   "parents": [
+    {
+     "id": "c-a82",
+     "from": "1945",
+     "src": [
+      "bk:qi-nra-yange:516"
+     ]
+    },
+    {
+     "id": "c-a93",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:516"
+     ]
+    },
+    {
+     "id": "c-a93",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
+   ]
   },
   {
    "id": "c-rd8",

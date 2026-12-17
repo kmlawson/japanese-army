@@ -1,0 +1,545 @@
+{
+ "group": "nra-higher",
+ "units": [
+  {
+   "id": "c-ra4",
+   "name": "He Jian's 4th Route Army",
+   "zh": "第四路軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [],
+   "note": "A Nationalist force under He Jian in Hunan and Jiangxi in 1929-30, which the book lists as the parent of several divisions [[bk:qi-nra-yange:161]][[bk:qi-nra-yange:175]].",
+   "src": [
+    "bk:qi-nra-yange:161",
+    "bk:qi-nra-yange:175"
+   ]
+  },
+  {
+   "id": "c-ra20",
+   "name": "Zhang Fang's 20th Route Army",
+   "zh": "第二十路軍",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [],
+   "note": "The Henan force of Zhang Fang, listed as the parent of the 75th and 76th divisions in December 1930 [[bk:qi-nra-yange:171]][[bk:qi-nra-yange:172]].",
+   "src": [
+    "bk:qi-nra-yange:171",
+    "bk:qi-nra-yange:172"
+   ]
+  },
+  {
+   "id": "c-ac17",
+   "name": "17th Army Corps",
+   "zh": "第十七軍團",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [],
+   "note": "Formed in September 1937 from the 1st Army, with Hu Zongnan named its commander on the 13th; the 27th Army joined it in June 1938, under the 1st War Area [[bk:qi-nra-yange:439]].",
+   "src": [
+    "bk:qi-nra-yange:439"
+   ]
+  },
+  {
+   "id": "c-ac21",
+   "name": "21st Army Corps",
+   "zh": "第二十一軍團",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [],
+   "note": "Formed in October 1937 under Deng Baoshan; by November 1938 it held the New 1st Army, the Cavalry 2nd Army, the Northeast Advance Force and the 165th and 86th divisions [[bk:qi-nra-yange:450]].",
+   "src": [
+    "bk:qi-nra-yange:450"
+   ]
+  },
+  {
+   "id": "c-ac29",
+   "name": "29th Army Corps",
+   "zh": "第二十九軍團",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [],
+   "note": "Formed in early June 1938 under Li Hanhun, with Deng Longguang as deputy, from the 64th Army and other armies, under the 1st Army Corps [[bk:qi-nra-yange:469]].",
+   "src": [
+    "bk:qi-nra-yange:469"
+   ],
+   "parents": [
+    {
+     "id": "c-bt1",
+     "from": "1938-06",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:469"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-ac15",
+   "name": "15th Army Corps",
+   "zh": "第十五軍團",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [],
+   "note": "Formed in September 1937 from the 27th Army under Liu Xing and dissolved; re-formed in June 1938 from the 2nd and 75th armies under Wan Yaohuang, within the Wuhan Garrison Command [[bk:qi-nra-yange:477]].",
+   "src": [
+    "bk:qi-nra-yange:477"
+   ],
+   "parents": [
+    {
+     "id": "c-whg",
+     "from": "1938-06",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:477"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-ac30",
+   "name": "30th Army Corps",
+   "zh": "第三十軍團",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [],
+   "note": "Formed on 23 June 1938 under Lu Han from the 58th and 60th armies, within the 1st Army Group [[bk:qi-nra-yange:478]].",
+   "src": [
+    "bk:qi-nra-yange:478"
+   ],
+   "parents": [
+    {
+     "id": "c-ag1",
+     "from": "1938-06-23",
+     "src": [
+      "bk:qi-nra-yange:478"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-ac31",
+   "name": "31st Army Corps",
+   "zh": "第三十一軍團",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [],
+   "note": "Formed in June 1938 from the 38th and 96th armies under Sun Weiru, under the 2nd War Area, and attached to the Xi'an Field Headquarters at the end of 1938 [[bk:qi-nra-yange:482]].",
+   "src": [
+    "bk:qi-nra-yange:482"
+   ],
+   "parents": [
+    {
+     "id": "c-wa2",
+     "from": "1938-06",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:482"
+     ]
+    },
+    {
+     "id": "c-fhq-xian",
+     "from": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:482"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-ac11",
+   "name": "11th Army Corps",
+   "zh": "第十一軍團",
+   "side": "nra",
+   "level": "agroup",
+   "parent": null,
+   "rows": [],
+   "note": "Formed in March 1938 under Mao Bingwen with the 76th Army; Shangguan Yunxiang had been named its commander in September 1937 but that order lapsed in February 1938 [[bk:qi-nra-yange:481]].",
+   "src": [
+    "bk:qi-nra-yange:481"
+   ],
+   "parents": [
+    {
+     "id": "c-fhq-xian",
+     "from": "1938-03",
+     "to": "1938-11-28",
+     "src": [
+      "bk:qi-nra-yange:481"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-fhq-tianshui",
+   "name": "Tianshui Field Headquarters (Northwest Field Headquarters)",
+   "zh": "天水行營",
+   "side": "nra",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-11-28",
+     "to": "1940-04",
+     "place": "Tianshui, Gansu",
+     "ll": [
+      105.742,
+      34.58
+     ],
+     "q": "approx",
+     "r": 5,
+     "vs": [],
+     "note": "Set up at Tianshui; the book says it later moved its seat to Xi'an without giving the date [[bk:qi-nra-yange:510]].",
+     "src": [
+      "bk:qi-nra-yange:510"
+     ]
+    }
+   ],
+   "note": "Set up at Tianshui on 28 November 1938 under Cheng Qian to command the 1st, 2nd, 8th and 10th War Areas and the Hebei-Chahar and Shandong-Jiangsu War Areas; later moved to Xi'an on a date the book does not give, and abolished in April 1940 [[bk:qi-nra-yange:510]].",
+   "src": [
+    "bk:qi-nra-yange:510"
+   ]
+  },
+  {
+   "id": "c-fhq-guilin",
+   "name": "Guilin Field Headquarters (Southwest Field Headquarters)",
+   "zh": "桂林行營",
+   "side": "nra",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1938-12-03",
+     "to": "1940-05-15",
+     "place": "Guilin, Guangxi",
+     "ll": [
+      110.296,
+      25.28
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Seat of the field headquarters [[bk:qi-nra-yange:510]].",
+     "src": [
+      "bk:qi-nra-yange:510"
+     ]
+    }
+   ],
+   "note": "Set up at Guilin on 3 December 1938 under Bai Chongxi to command the 3rd, 4th and 9th War Areas; replaced on 15 May 1940 by a Military Commission office with no command duties [[bk:qi-nra-yange:510]].",
+   "src": [
+    "bk:qi-nra-yange:510"
+   ]
+  },
+  {
+   "id": "c-fhq-hanzhong",
+   "name": "Hanzhong Field Headquarters",
+   "zh": "漢中行營",
+   "side": "nra",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1945-02-11",
+     "to": "1945-09",
+     "place": "Hanzhong, Shaanxi",
+     "ll": [
+      107.022,
+      33.075
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Seat of the field headquarters [[bk:qi-nra-yange:511]].",
+     "src": [
+      "bk:qi-nra-yange:511"
+     ]
+    }
+   ],
+   "note": "Set up at Hanzhong on 11 February 1945 under Li Zongren to command the 1st, 5th and 10th War Areas; renamed the Beiping Field Headquarters after the war ended in September [[bk:qi-nra-yange:511]].",
+   "src": [
+    "bk:qi-nra-yange:511"
+   ]
+  },
+  {
+   "id": "c-fhq-xian",
+   "name": "Xi'an Field Headquarters",
+   "zh": "西安行營",
+   "side": "nra",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1937-11-17",
+     "to": "1938-11-28",
+     "place": "Xi'an, Shaanxi",
+     "ll": [
+      108.929,
+      34.258
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Jiang Dingwen took over as director on 17 November 1937 and the field headquarters was abolished on 28 November 1938 [[bk:qi-nra-yange:481]].",
+     "src": [
+      "bk:qi-nra-yange:481"
+     ]
+    }
+   ],
+   "note": "Directed by Gu Zhutong, then from 17 November 1937 by Jiang Dingwen, and responsible for Shaanxi apart from Yulin and Yan'an; abolished on 28 November 1938, when it became the base of the 10th War Area in January 1939 [[bk:qi-nra-yange:481]].",
+   "src": [
+    "bk:qi-nra-yange:481"
+   ]
+  },
+  {
+   "id": "c-fhq-kunming",
+   "name": "Kunming Field Headquarters",
+   "zh": "昆明行營",
+   "side": "nra",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-12-21",
+     "to": "1945-10-02",
+     "place": "Kunming, Yunnan",
+     "ll": [
+      102.718,
+      25.039
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Seat of the field headquarters [[bk:qi-nra-yange:511]].",
+     "src": [
+      "bk:qi-nra-yange:511"
+     ]
+    }
+   ],
+   "note": "Set up at Kunming on 21 December 1939 under Long Yun and abolished on 2 October 1945 [[bk:qi-nra-yange:511]].",
+   "src": [
+    "bk:qi-nra-yange:511"
+   ]
+  },
+  {
+   "id": "c-pac-fujian",
+   "name": "Fujian Pacification Office",
+   "zh": "駐閩綏靖公署",
+   "side": "nra",
+   "level": "hq",
+   "parent": null,
+   "rows": [],
+   "note": "Responsible for Fujian apart from the Zhangzhou and Tingzhou districts; directed by Jiang Dingwen, then from November 1937 by Chen Yi, and re-formed as the 25th Army Group in January 1939 [[bk:qi-nra-yange:482]].",
+   "src": [
+    "bk:qi-nra-yange:482"
+   ]
+  },
+  {
+   "id": "c-cqg",
+   "name": "Chongqing Garrison Command",
+   "zh": "重慶衛戍總司令部",
+   "side": "nra",
+   "level": "hq",
+   "parent": null,
+   "rows": [
+    {
+     "from": "1939-02",
+     "to": "1946-06",
+     "place": "Chongqing",
+     "ll": [
+      106.558,
+      29.56
+     ],
+     "q": "sure",
+     "r": 0,
+     "vs": [],
+     "note": "Seat of the garrison command [[bk:qi-nra-yange:511]].",
+     "src": [
+      "bk:qi-nra-yange:511"
+     ]
+    }
+   ],
+   "note": "Set up in February 1939 under Liu Zhi to keep order in Chongqing, taken over by Wang Zanxu in February 1945, and reorganised as the Chongqing Garrison Headquarters in June 1946 [[bk:qi-nra-yange:511]].",
+   "src": [
+    "bk:qi-nra-yange:511"
+   ]
+  },
+  {
+   "id": "c-rdc",
+   "name": "Yangtze River Defence Command (1937-38)",
+   "zh": "江防司令部",
+   "side": "nra",
+   "level": "hq",
+   "parent": null,
+   "rows": [],
+   "note": "Organised in autumn 1937 during the Songhu battle under Liu Xing to guard the river from Shanghai to Jiangyin; dissolved in November 1937 and re-formed in spring 1938, again under Liu Xing, to hold the Yangtze banks and command the Madang and Tianjiazhen fortresses [[bk:qi-nra-yange:471]].",
+   "src": [
+    "bk:qi-nra-yange:471"
+   ]
+  },
+  {
+   "id": "c-a50",
+   "name": "50th Army",
+   "zh": "第五十軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [],
+   "note": "Commanded by Guo Xunqi in 1939, when the 145th Division joined it, and part of the 23rd Army Group [[bk:qi-nra-yange:533]][[bk:qi-nra-yange:534]].",
+   "src": [
+    "bk:qi-nra-yange:533",
+    "bk:qi-nra-yange:534"
+   ],
+   "parents": [
+    {
+     "id": "c-ag23",
+     "from": "1937-09",
+     "to": "1938-03",
+     "src": [
+      "bk:qi-nra-yange:456"
+     ]
+    },
+    {
+     "id": "c-ag23",
+     "from": "1938-02",
+     "src": [
+      "bk:qi-nra-yange:456"
+     ]
+    },
+    {
+     "id": "c-ag23",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:533"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-a96",
+   "name": "96th Army",
+   "zh": "第九十六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [],
+   "note": "Formed in June 1938 from the 177th Division and Shaanxi garrison forces under Li Xingzhong, within the 31st Army Corps [[bk:qi-nra-yange:482]].",
+   "src": [
+    "bk:qi-nra-yange:482"
+   ],
+   "parents": [
+    {
+     "id": "c-ac31",
+     "from": "1938-06",
+     "src": [
+      "bk:qi-nra-yange:482"
+     ]
+    },
+    {
+     "id": "c-ag4",
+     "from": "1939-01",
+     "to": "1944-06",
+     "src": [
+      "bk:qi-nra-yange:514"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-a76",
+   "name": "76th Army",
+   "zh": "第七十六軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [],
+   "note": "Commanded by Li Tiejun; under the Military Commission until July 1939, the 1st War Area to April 1940, the 34th Army Group to 1942, then the Military Commission, and the 8th War Area from spring 1945 [[bk:qi-nra-yange:569]].",
+   "src": [
+    "bk:qi-nra-yange:569"
+   ],
+   "parents": [
+    {
+     "id": "c-wa1",
+     "from": "1939-07",
+     "to": "1940-04",
+     "src": [
+      "bk:qi-nra-yange:569"
+     ]
+    },
+    {
+     "id": "c-ag34",
+     "from": "1940-04",
+     "to": "1942-09",
+     "src": [
+      "bk:qi-nra-yange:569"
+     ]
+    },
+    {
+     "id": "c-ag34",
+     "from": "1941-05",
+     "to": "1941-12",
+     "src": [
+      "bk:qi-nra-yange:521"
+     ]
+    },
+    {
+     "id": "c-wa8",
+     "from": "1945-03",
+     "src": [
+      "bk:qi-nra-yange:569"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-n11a",
+   "name": "New 11th Army",
+   "zh": "新編第十一軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [],
+   "note": "Formed in September 1938 from the 200th Division and the New 22nd Division under Xu Tingyao, based at Xiangtan in Hunan [[bk:qi-nra-yange:483]].",
+   "src": [
+    "bk:qi-nra-yange:483"
+   ]
+  },
+  {
+   "id": "c-cav3",
+   "name": "Cavalry 3rd Army",
+   "zh": "騎兵第三軍",
+   "side": "nra",
+   "level": "army",
+   "parent": null,
+   "rows": [],
+   "note": "Formed in January 1941 from the Suidong Cavalry Command under Guo Xipeng with the 9th and 10th cavalry divisions, in the Shaan-Gan-Ning border region [[bk:qi-nra-yange:567]].",
+   "src": [
+    "bk:qi-nra-yange:567"
+   ],
+   "parents": [
+    {
+     "id": "c-ag34",
+     "from": "1942",
+     "to": "1942",
+     "src": [
+      "bk:qi-nra-yange:567"
+     ]
+    },
+    {
+     "id": "c-ag38f",
+     "from": "1942-08",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:567"
+     ]
+    }
+   ]
+  }
+ ],
+ "open": []
+}

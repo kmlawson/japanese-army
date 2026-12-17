@@ -200,7 +200,17 @@
   "bk:senshi-084:421",
   "bk:hayashi-kogun:104",
   "bk:ness-1:48",
-  "bk:hata-jiten:130"
+  "bk:hata-jiten:130",
+  "bk:macarthur-2a:201",
+  "bk:macarthur-2a:209",
+  "bk:macarthur-2a:211",
+  "bk:macarthur-2a:212",
+  "bk:senshi-084:12-13",
+  "bk:senshi-084:346-347",
+  "bk:senshi-084:386-387",
+  "bk:senshi-089:65",
+  "bk:tm1944:25",
+  "bk:senshi-084:388-389"
  ],
  "uncertain": [
   "Arrival at Rabaul: MacArthur's Reports put it in early December 1942 [[bk:macarthur-2a:189]]; the division joined 18th Army on 16 November and its 102nd Infantry got orders at Rabaul on 29 December.",
@@ -227,5 +237,45 @@
    "1945-08",
    "Cut off around Wewak; about 16,000 men at the Lae convoy, 2,754 after the Aitape fighting, and a struggle against hunger to the end [[ja:第51師団 (日本軍)]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "66th Infantry",
+   "ja": "歩兵第66連隊",
+   "arm": "inf",
+   "home": "Utsunomiya",
+   "from": "1940-09-01",
+   "to": null,
+   "note": "Listed in the 51st Division from its raising on 1 September 1940 [[bk:hata-jiten:505]]; [[bk:ness-1:38]]. Hata's commander tables show this regiment's commander appointed on 7 September 1940 [[bk:hata-jiten:360]], the week after, and its earlier commanders demobilised in September 1939 with the 114th Division [[bk:hata-jiten:360]]. No page read gives the date this regiment joined the 51st, so the date is the division's raising date. Hata's heading is '114D to 51D' [[bk:hata-jiten:360]]; the 114th Division's order of battle of May 1938 lists it [[bk:senshi-089:65]]. Listed with the division in Hata's end-of-war table, last place near Wewak [[bk:hata-jiten:505]]. Only the 66th (less its 3rd Battalion) stayed at Rabaul when the main strength of the division was shipped for Lae in late February 1943 [[bk:macarthur-2a:201]]; it reached Lae by barge by mid-June and attacked from Mubo on 20 June [[bk:macarthur-2a:209]]; [[bk:macarthur-2a:211]]. An order to reinforce Hollandia in the spring of 1944 named it under the 51st Infantry Group commander, who was to go ahead in early May [[bk:senshi-084:12-13]]; its main body reached Wewak in early September 1944 [[bk:senshi-084:346-347]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "102nd Infantry",
+   "ja": "歩兵第102連隊",
+   "arm": "inf",
+   "home": "Mito",
+   "from": "1940-09-01",
+   "to": null,
+   "note": "Listed in the 51st Division from its raising on 1 September 1940 [[bk:hata-jiten:505]]; [[bk:ness-1:38]]. Hata's commander tables show this regiment's commander appointed on 7 September 1940 [[bk:hata-jiten:362]], the week after, and its earlier commanders demobilised in September 1939 with the 114th Division [[bk:hata-jiten:362]]. No page read gives the date this regiment joined the 51st, so the date is the division's raising date. Hata's heading is '114D to 51D' [[bk:hata-jiten:362]]; the 114th Division's order of battle of May 1938 lists it [[bk:senshi-089:65]]. Listed with the division in Hata's end-of-war table, last place near Wewak [[bk:hata-jiten:505]]. As the Okabe Detachment (51st Infantry Group headquarters and this regiment) it sailed from Rabaul to Lae on 5 January 1943; most of its 3rd Battalion was lost with the Nichiryu Maru on 6 January [[bk:macarthur-2a:189]]; [[bk:macarthur-2a:190]]. At the end of August 1944 it was under the 51st Infantry Group in the Kaup district [[bk:senshi-084:346-347]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1943-01-05",
+     "to": null,
+     "place": "Lae",
+     "note": "Okabe Detachment from Rabaul to Lae and Salamaua, 5 to 16 January 1943 [[bk:macarthur-2a:190]]. The 51st Division headquarters followed in the late-February convoy [[bk:macarthur-2a:201]]; no page read says when the detachment was formally returned to the division."
+    }
+   ]
+  },
+  {
+   "name": "115th Infantry",
+   "ja": "歩兵第115連隊",
+   "arm": "inf",
+   "home": "Maebashi (Takasaki)",
+   "from": "1940-09-01",
+   "to": null,
+   "note": "Listed in the 51st Division from its raising on 1 September 1940 [[bk:hata-jiten:505]]; [[bk:ness-1:38]]. Hata's commander tables show this regiment's commander appointed on 7 September 1940 [[bk:hata-jiten:362]], the week after, and its earlier commanders demobilised in September 1939 with the 114th Division [[bk:hata-jiten:362]]. No page read gives the date this regiment joined the 51st, so the date is the division's raising date. Hata's heading is '114D to 51D' [[bk:hata-jiten:362]]; the 114th Division's order of battle of May 1938 lists it [[bk:senshi-089:65]]. Listed with the division in Hata's end-of-war table, last place near Wewak [[bk:hata-jiten:505]]. It was in the main-body shipment from Rabaul prepared in late February 1943 [[bk:macarthur-2a:201]] and the convoy was destroyed in the Bismarck Sea [[bk:macarthur-2a:204]]; a reorganised battalion reached Finschhafen on 20 March 1943 [[bk:macarthur-2a:204]]. It is on the division's list at the time of the Nassau Bay landing in June 1943 [[bk:macarthur-2a:212]], and its 8th Company, about 20 men, held Cape Hoom near Wewak when the Allies landed on 4-5 May 1945 [[bk:senshi-084:386-387]]; [[bk:senshi-084:388-389]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  }
  ]
 }

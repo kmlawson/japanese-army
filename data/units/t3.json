@@ -161,7 +161,11 @@
   "bk:ness-1:301",
   "bk:ness-1:298",
   "bk:ness-1:302",
-  "bk:ness-1:279"
+  "bk:ness-1:279",
+  "bk:senshi-004:112-113",
+  "bk:hata-jiten:508",
+  "bk:senshi-004:222-223",
+  "bk:senshi-004:170-171"
  ],
  "uncertain": [
   "The 8th Tank Regiment's transfer to Rabaul is dated September 1942 by JA and June 1944 by EN [[en:3rd Tank Division (Imperial Japanese Army)]]. Ness says it was already gone by February 1944 [[bk:ness-1:297]], which fits JA better. JA followed.",
@@ -176,5 +180,85 @@
   "Luoyang: the tanks broke in on 24 May by Guo's account [[bk:guo-zhengmian:p1257]], and the city fell on 25 May by the Japanese and Hsu accounts [[bk:hsu-chang:420]]; 25 May is kept.",
   "Guo says that a '3rd Tank Regiment', described as coming from the Kwantung Army's 3rd Tank Division, was lent to 11th Army before the Hunan offensive [[bk:guo-zhengmian:p1260]]. Senshi has the division's 6th Tank Brigade going south from July [[bk:senshi-050:502-503]]; these may be the same detachment under different names, and the Senshi reading is followed.",
   "Ness says the Cavalry Group headquarters and 1st Cavalry Brigade were demobilised in late 1942 to provide the division's personnel [[bk:ness-1:279]]; this fits Senshi's completion of formation on 14 December [[bk:senshi-050:226-227]], which is later than the June order."
+ ],
+ "roster": [
+  {
+   "name": "8th Tank Regiment",
+   "ja": "戦車第8連隊",
+   "arm": "tank",
+   "home": null,
+   "from": "1942-06-24",
+   "to": "1942-09",
+   "note": "In the 5th Tank Brigade with the 12th when the division was formed at Baotou from the Cavalry Group; the formation order is dated 24 June 1942 and formation was completed on 14 December 1942 [[bk:senshi-050:226-227]]. The Japanese article says it was transferred to Rabaul in September 1942 [[ja:戦車第3師団 (日本軍)]]. Ness says only that the division had already lost it to Rabaul by the time it was made triangular in February 1944 [[bk:ness-1:297]], and Senshi's account of the division in January 1944 names the 13th and 17th Tank Regiments but not the 8th [[bk:senshi-004:112-113]]. The English article's June 1944 date is not followed [[en:3rd Tank Division (Imperial Japanese Army)]]. No page read other than the Japanese article gives the month of the transfer.",
+   "approx": true
+  },
+  {
+   "name": "12th Tank Regiment",
+   "ja": "戦車第12連隊",
+   "arm": "tank",
+   "home": null,
+   "from": "1942-06-24",
+   "to": "1945-04",
+   "note": "In the 5th Tank Brigade with the 8th at the division's formation [[bk:senshi-050:226-227]]. Ness counts three tank regiments in the division in May 1944 (12th, 13th and 17th) [[bk:ness-1:301]], but Senshi's account of the division in January 1944 names only the 13th and 17th [[bk:senshi-004:112-113]], and Hata's table of divisions at the end of the war lists only the 13th and 17th [[bk:hata-jiten:508]]. The Japanese article says the 12th went to the 17th Area Army in Korea in April 1945 [[ja:戦車第3師団 (日本軍)]]; that month rests on the article alone. The sources are not reconciled.",
+   "approx": true
+  },
+  {
+   "name": "13th Tank Regiment",
+   "ja": "戦車第13連隊",
+   "arm": "tank",
+   "home": null,
+   "from": "1942-06-24",
+   "to": null,
+   "note": "In the 6th Tank Brigade with the 17th at the division's formation [[bk:senshi-050:226-227]]. Senshi shows it with the division in January 1944 [[bk:senshi-004:112-113]] and has it crossing the Yellow River bridge on the night of 21 April 1944 [[bk:senshi-004:222-223]]. Hata's table of divisions at the end of the war lists it [[bk:hata-jiten:508]].",
+   "approx": true
+  },
+  {
+   "name": "17th Tank Regiment",
+   "ja": "戦車第17連隊",
+   "arm": "tank",
+   "home": null,
+   "from": "1942-06-24",
+   "to": null,
+   "note": "In the 6th Tank Brigade with the 13th at the division's formation [[bk:senshi-050:226-227]]. Senshi shows it with the division in January 1944 [[bk:senshi-004:112-113]], and the advance force that crossed the Yellow River on 17 April 1944 was built on it [[bk:senshi-004:170-171]]. Hata's table of divisions at the end of the war lists it [[bk:hata-jiten:508]].",
+   "approx": true
+  },
+  {
+   "name": "6th Tank Brigade",
+   "ja": "戦車第6旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1942-06-24",
+   "to": null,
+   "note": "Formed with the 13th and 17th Tank Regiments at Baotou [[bk:senshi-050:226-227]]; its headquarters is the one tank-brigade headquarters Senshi lists in the division in January 1944 [[bk:senshi-004:112-113]]. Its commander, Major General Satake, led the advance force (17th Tank Regiment, a mobile infantry battalion and a mobile artillery battalion) that began crossing the Yellow River on 17 April 1944 [[bk:senshi-004:170-171]]. The Japanese article's list of the division's units at the end of the war has it with the 13th and 17th [[ja:戦車第3師団 (日本軍)]]. The 5th Tank Brigade (8th and 12th Regiments) is named at the formation [[bk:senshi-050:226-227]]; no page read says what became of its headquarters.",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-06",
+     "to": null,
+     "place": null,
+     "note": "When the order to move the division to Wuhan was changed in mid-June 1944, only a force built on the 6th Tank Brigade was formed and sent to the Hunan phase of Ichi-Go; the main body took over the 62nd Division's security area about 6 July [[bk:senshi-050:502-503]]. The month is that of the mid-June change of orders; no page read gives the day the force left or when it rejoined."
+    }
+   ]
+  },
+  {
+   "name": "3rd Mobile Infantry Regiment",
+   "ja": "機動歩兵第3連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1942-06-24",
+   "to": null,
+   "note": "Part of the division at its formation [[bk:senshi-050:226-227]] and in January 1944, when Senshi gives the regiment three battalions [[bk:senshi-004:112-113]]. Hata's table of divisions at the end of the war lists a 'tank infantry 3' with the division [[bk:hata-jiten:508]]. No page read gives the regiment's own date of joining.",
+   "approx": true
+  },
+  {
+   "name": "3rd Mobile Artillery Regiment",
+   "ja": "機動砲兵第3連隊",
+   "arm": "art",
+   "home": null,
+   "from": "1942-06-24",
+   "to": null,
+   "note": "Part of the division at its formation [[bk:senshi-050:226-227]] and in January 1944 [[bk:senshi-004:112-113]]; Senshi has it crossing the Yellow River bridge on the night of 22 April 1944 [[bk:senshi-004:222-223]]. The Japanese article lists it among the division's units at the end of the war [[ja:戦車第3師団 (日本軍)]]. No page read gives the regiment's own date of joining.",
+   "approx": true
+  }
  ]
 }

@@ -494,11 +494,34 @@
    ],
    "parents": [
     {
+     "id": "c-ac30",
+     "from": "1938-06-23",
+     "to": "1938-07",
+     "src": [
+      "bk:qi-nra-yange:478"
+     ]
+    },
+    {
      "id": "c-wa9",
      "from": "1938-07",
      "to": "1938-10",
      "src": [
       "bk:qi-nra-yange:479"
+     ]
+    },
+    {
+     "id": "c-ag19",
+     "from": "1939-09",
+     "to": "1939-10",
+     "src": [
+      "bk:qi-nra-yange:575"
+     ]
+    },
+    {
+     "id": "c-fhq-kunming",
+     "from": "1940-10",
+     "src": [
+      "bk:qi-nra-yange:574"
      ]
     },
     {
@@ -648,6 +671,14 @@
     "bk:he-8years:34"
    ],
    "parents": [
+    {
+     "id": "c-ac15",
+     "from": "1938-06",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:477"
+     ]
+    },
     {
      "id": "c-ag38f",
      "from": "1941-01",
@@ -955,6 +986,14 @@
    ],
    "parents": [
     {
+     "id": "c-ac15",
+     "from": "1938-06",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:477"
+     ]
+    },
+    {
      "id": "c-rdfuy",
      "from": "1939",
      "to": "1940-07",
@@ -1055,6 +1094,14 @@
     {
      "id": "c-ag26",
      "from": "1940",
+     "src": [
+      "bk:qi-nra-yange:518"
+     ]
+    },
+    {
+     "id": "c-ag15he",
+     "from": "1941",
+     "to": "1941",
      "src": [
       "bk:qi-nra-yange:518"
      ]
@@ -1840,6 +1887,14 @@
    ],
    "parents": [
     {
+     "id": "c-ac17",
+     "from": "1938-06",
+     "to": "1938-11",
+     "src": [
+      "bk:qi-nra-yange:440"
+     ]
+    },
+    {
      "id": "c-ag34",
      "from": "1939-01",
      "to": "1939-07",
@@ -1862,6 +1917,13 @@
      "to": "1941-06",
      "src": [
       "bk:qi-nra-yange:512"
+     ]
+    },
+    {
+     "id": "c-ag24p",
+     "from": "1942",
+     "src": [
+      "bk:qi-nra-yange:524"
      ]
     },
     {
@@ -2107,6 +2169,14 @@
    ],
    "parents": [
     {
+     "id": "c-ac29",
+     "from": "1938-06",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:469"
+     ]
+    },
+    {
      "id": "c-ag16",
      "from": "1939-01",
      "to": "1939-10",
@@ -2238,6 +2308,24 @@
    "note": "",
    "src": [
     "ja:徐州会戦"
+   ],
+   "parents": [
+    {
+     "id": "c-ac29",
+     "from": "1938-06",
+     "to": "1938-10",
+     "src": [
+      "bk:qi-nra-yange:469"
+     ]
+    },
+    {
+     "id": "c-ag19",
+     "from": "1939-09",
+     "to": "1939-10",
+     "src": [
+      "bk:qi-nra-yange:575"
+     ]
+    }
    ]
   },
   {
@@ -2525,18 +2613,19 @@
    ],
    "parents": [
     {
-     "id": "c-ag33",
-     "to": "1939-07",
-     "src": [
-      "bk:qi-nra-yange:576"
-     ]
-    },
-    {
      "id": "c-bt3",
      "from": "1938",
      "to": "1938-10",
      "src": [
       "bk:qi-nra-yange:476"
+     ]
+    },
+    {
+     "id": "c-rdf",
+     "from": "1939-07",
+     "to": "1941",
+     "src": [
+      "bk:qi-nra-yange:576"
      ]
     },
     {
@@ -2581,6 +2670,13 @@
      "id": "c-ag27",
      "from": "1944-07",
      "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:576"
+     ]
+    },
+    {
+     "id": "c-ag33",
+     "to": "1939-07",
      "src": [
       "bk:qi-nra-yange:576"
      ]
@@ -2920,6 +3016,13 @@
      ]
     },
     {
+     "id": "c-rdf",
+     "from": "1943-07",
+     "src": [
+      "bk:qi-nra-yange:545"
+     ]
+    },
+    {
      "id": "c-rdfuy",
      "note": "Also given as its parent in other accounts, dates not stated."
     }
@@ -3173,6 +3276,14 @@
      ]
     },
     {
+     "id": "c-fhq-kunming",
+     "from": "1941",
+     "to": "1943",
+     "src": [
+      "bk:qi-nra-yange:557"
+     ]
+    },
+    {
      "id": "c-ag5",
      "from": "1943",
      "to": "1943",
@@ -3370,6 +3481,33 @@
    "note": "",
    "src": [
     "en:Battle of Wuhan"
+   ],
+   "parents": [
+    {
+     "id": "c-ag32",
+     "from": "1939-03",
+     "to": "1940-05",
+     "src": [
+      "bk:qi-nra-yange:535"
+     ]
+    },
+    {
+     "id": "c-ag31",
+     "from": "1940-12",
+     "to": "1945",
+     "src": [
+      "bk:qi-nra-yange:520"
+     ]
+    },
+    {
+     "id": "c-ag4",
+     "from": "1943",
+     "to": "1943-10",
+     "src": [
+      "bk:qi-nra-yange:514",
+      "bk:qi-nra-yange:520"
+     ]
+    }
    ]
   },
   {
@@ -3715,8 +3853,9 @@
    ],
    "parents": [
     {
-     "id": "c-a85",
-     "to": "1938-12",
+     "id": "c-a29",
+     "from": "1940-02",
+     "to": "1945",
      "src": [
       "bk:qi-nra-yange:520"
      ]
@@ -3724,6 +3863,13 @@
     {
      "id": "c-a71",
      "from": "1945",
+     "src": [
+      "bk:qi-nra-yange:520"
+     ]
+    },
+    {
+     "id": "c-a85",
+     "to": "1938-12",
      "src": [
       "bk:qi-nra-yange:520"
      ]
@@ -3768,6 +3914,15 @@
    "note": "",
    "src": [
     "en:Battle of Wanjialing"
+   ],
+   "parents": [
+    {
+     "id": "c-a72",
+     "from": "1938-05",
+     "src": [
+      "bk:qi-nra-yange:478"
+     ]
+    }
    ]
   },
   {
@@ -3880,6 +4035,13 @@
    ],
    "parents": [
     {
+     "id": "c-pac-fujian",
+     "from": "1937",
+     "src": [
+      "bk:qi-nra-yange:483"
+     ]
+    },
+    {
      "id": "c-a2pc",
      "from": "1939-09",
      "src": [
@@ -3926,6 +4088,13 @@
     "bk:hsu-chang:237"
    ],
    "parents": [
+    {
+     "id": "c-ra4",
+     "from": "1929-03",
+     "src": [
+      "bk:qi-nra-yange:162"
+     ]
+    },
     {
      "id": "c-a70",
      "from": "1939",
@@ -4488,6 +4657,36 @@
      ]
     },
     {
+     "id": "c-ag19",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:535"
+     ]
+    },
+    {
+     "id": "c-ag19",
+     "from": "1939-03",
+     "to": "1939-06",
+     "src": [
+      "bk:qi-nra-yange:575"
+     ]
+    },
+    {
+     "id": "c-ag27",
+     "from": "1939-04",
+     "to": "1939-07",
+     "src": [
+      "bk:qi-nra-yange:575"
+     ]
+    },
+    {
+     "id": "c-ag15",
+     "from": "1939-10",
+     "src": [
+      "bk:qi-nra-yange:535"
+     ]
+    },
+    {
      "id": "c-ag25",
      "from": "1939-12",
      "to": "1942-03",
@@ -4499,6 +4698,13 @@
      "id": "c-ag32",
      "from": "1940-05",
      "to": "1940-08",
+     "src": [
+      "bk:qi-nra-yange:535"
+     ]
+    },
+    {
+     "id": "c-ag19",
+     "from": "1940-08",
      "src": [
       "bk:qi-nra-yange:535"
      ]

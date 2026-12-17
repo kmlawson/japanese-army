@@ -117,7 +117,9 @@
   "bk:ness-1:160",
   "bk:drea-service:6",
   "bk:ness-1:38",
-  "bk:hata-jiten:504"
+  "bk:hata-jiten:504",
+  "bk:ness-1:88",
+  "bk:tm1944:24"
  ],
  "uncertain": [
   "The division's own pages mention only 5th Army in Manchuria; Kwantung Army and 20th Army pages list it under 20th Army from late 1941.",
@@ -127,5 +129,37 @@
   "Akashiba Yaezo: Hayashi's digest dates his command of the 25th Division to October 1942 (after a post as Director of the Military Academy from October 1941), and his move to the 1st Guards Division to October 1943 [[bk:hayashi-kogun:221]]. The commander list here has him from 15 October 1941 [[ja:第25師団 (日本軍)]]. The October 1943 handover agrees; the start is a year apart and is not resolved. He was 53rd Army commander at the end [[bk:hayashi-kogun:165]].",
   "Raising date: Ness [[bk:ness-1:38]] and Hata [[bk:hata-jiten:504]] both give 29 July 1940, which is used; 10 July is the 28th Division's date.",
   "Final position in Kyushu: MacArthur's Reports list the 25th among the reserves at Kirishima in the 57th Army area [[bk:macarthur-2b:654]]; Hayashi has it at Kobayashi directly under 16th Area Army [[bk:hayashi-kogun:167]]; Hata gives Miyakonojo [[bk:hata-jiten:504]]. All three are in the same part of southern Miyazaki, and Kobayashi is kept."
+ ],
+ "roster": [
+  {
+   "name": "14th Infantry",
+   "ja": "歩兵第14連隊",
+   "arm": "inf",
+   "home": "Fukuoka (Kokura)",
+   "from": "1940-07-29",
+   "to": null,
+   "note": "Hata dates the division 29 July 1940 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:38]]. No page read gives the day the regiment moved, so the division's date is used. It came from the 12th Division: Hata's commander table heads it '12D to 25D' [[bk:hata-jiten:357]] and Ness has the 25th taking one regiment from the 12th [[bk:ness-1:88]]. In Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook, which marks some towns with a query [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "40th Infantry",
+   "ja": "歩兵第40連隊",
+   "arm": "inf",
+   "home": "Tottori",
+   "from": "1940-07-29",
+   "to": null,
+   "note": "Hata dates the division 29 July 1940 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:38]]. No page read gives the day the regiment moved, so the division's date is used. It came from the 10th Division: Hata's commander table heads it '10D to 25D' [[bk:hata-jiten:359]] and Ness has the 25th taking one regiment from the 10th [[bk:ness-1:88]]. In Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook, which marks some towns with a query [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "70th Infantry",
+   "ja": "歩兵第70連隊",
+   "arm": "inf",
+   "home": "Wakayama",
+   "from": "1940-07-29",
+   "to": null,
+   "note": "Hata dates the division 29 July 1940 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:38]]. No page read gives the day the regiment moved, so the division's date is used. It came from the 4th Division: Hata's commander table heads it '4D to 25D' [[bk:hata-jiten:361]] and Ness has the 25th taking one regiment from the 4th [[bk:ness-1:88]]. In Hata's table of August 1945 [[bk:hata-jiten:504]]. The May 1944 US handbook prints Wakayama with a query [[bk:tm1944:24]].",
+   "approx": true
+  }
  ]
 }

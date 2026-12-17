@@ -162,7 +162,13 @@
   "bk:terraced-hell:ch5",
   "bk:terraced-hell:ch6",
   "bk:terraced-hell:ch8",
-  "bk:terraced-hell:ch9"
+  "bk:terraced-hell:ch9",
+  "bk:hata-jiten:506",
+  "bk:macarthur-2b:490",
+  "bk:smith-triumph:679-681",
+  "bk:smith-triumph:675-676",
+  "bk:smith-triumph:675-681",
+  "bk:macarthur-2b:513"
  ],
  "uncertain": [
   "JA dates the change of plan only to the end of 1944; MacArthur's Reports give 23 December for the order to leave Bicol and 27 December for the order creating the Shimbu Group, effective 1 January [[bk:macarthur-2b:458;bk:macarthur-2b:459]].",
@@ -181,5 +187,123 @@
    "1945-08",
    "Main body beaten at Cagayan and Salacsac, chief of staff's suicide on 28 June, units split in three; effective strength about 20% by June [[ja:第105師団 (日本軍); ja:ルソン島の戦い]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "81st Infantry Brigade",
+   "ja": "歩兵第81旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1944-06-15",
+   "to": null,
+   "note": "Held battalions 181, 182, 183 and 185 [[bk:ness-1:160]]. Army Order 1029 of 15 June 1944 ordered the 33rd Independent Mixed Brigade expanded into the 105th Division, with two infantry brigades of four independent infantry battalions each [[bk:macarthur-2a:317]]; Ness lists the brigades and battalions [[bk:ness-1:160]] and Hata's table of August 1945 lists battalions 181 to 186, 358 and 359 under the division [[bk:hata-jiten:506]]. The date is the order date; no page read gives the day each battalion was raised or joined. On 23 December 1944 the units left in Bicol when the division was ordered north became the Noguchi Detachment, built on this brigade headquarters, the 182nd and 185th Battalions and the 26th Independent Mixed Regiment less its 3rd Battalion [[bk:macarthur-2b:458]]; it was ordered to the Manila area about 9 January [[bk:macarthur-2b:490]]. See x-ib81.",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-12-23",
+     "to": null,
+     "place": null,
+     "note": "Noguchi Detachment, then Noguchi Force under the Shimbu Group east and south-east of Manila [[bk:macarthur-2b:458;bk:smith-triumph:679-681]]. No page read gives a return to the division."
+    }
+   ]
+  },
+  {
+   "name": "82nd Infantry Brigade",
+   "ja": "歩兵第82旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1944-06-15",
+   "to": null,
+   "note": "Held battalions 184, 186, 358 and 359 [[bk:ness-1:160]]. Army Order 1029 of 15 June 1944 ordered the 33rd Independent Mixed Brigade expanded into the 105th Division, with two infantry brigades of four independent infantry battalions each [[bk:macarthur-2a:317]]; Ness lists the brigades and battalions [[bk:ness-1:160]] and Hata's table of August 1945 lists battalions 181 to 186, 358 and 359 under the division [[bk:hata-jiten:506]]. The date is the order date; no page read gives the day each battalion was raised or joined. In September 1944 the Kawashima Detachment, this brigade, was at Lamon Bay [[bk:macarthur-2a:335]]; it stood under the Shimbu Group from 1 January 1945 and held Ipo [[bk:macarthur-2b:458;bk:macarthur-2b:459]]. See x-ib82.",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1945-01-01",
+     "to": null,
+     "place": null,
+     "note": "Kawashima Force at Ipo under the Shimbu Group [[bk:macarthur-2b:459;bk:smith-triumph:675-676]]. No page read gives a return to the division."
+    }
+   ]
+  },
+  {
+   "name": "181st Independent Infantry Battalion",
+   "ja": "独立歩兵第181大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1944-06-15",
+   "to": null,
+   "note": "In the 81st Brigade [[bk:ness-1:160]]. In the Kuromiya Detachment of the Noguchi Force in February 1945 [[bk:smith-triumph:679-681]]. Army Order 1029 of 15 June 1944 ordered the 33rd Independent Mixed Brigade expanded into the 105th Division, with two infantry brigades of four independent infantry battalions each [[bk:macarthur-2a:317]]; Ness lists the brigades and battalions [[bk:ness-1:160]] and Hata's table of August 1945 lists battalions 181 to 186, 358 and 359 under the division [[bk:hata-jiten:506]]. The date is the order date; no page read gives the day each battalion was raised or joined.",
+   "approx": true
+  },
+  {
+   "name": "182nd Independent Infantry Battalion",
+   "ja": "独立歩兵第182大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1944-06-15",
+   "to": null,
+   "note": "In the 81st Brigade [[bk:ness-1:160]]. In the Noguchi Detachment from 23 December 1944 [[bk:macarthur-2b:458]]; in February 1945 less its 3rd Company in the Kimura Detachment of the Noguchi Force [[bk:smith-triumph:679-681]], while the 3rd Company went north with the division [[bk:smith-triumph:192]]. Army Order 1029 of 15 June 1944 ordered the 33rd Independent Mixed Brigade expanded into the 105th Division, with two infantry brigades of four independent infantry battalions each [[bk:macarthur-2a:317]]; Ness lists the brigades and battalions [[bk:ness-1:160]] and Hata's table of August 1945 lists battalions 181 to 186, 358 and 359 under the division [[bk:hata-jiten:506]]. The date is the order date; no page read gives the day each battalion was raised or joined.",
+   "approx": true
+  },
+  {
+   "name": "183rd Independent Infantry Battalion",
+   "ja": "独立歩兵第183大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1944-06-15",
+   "to": null,
+   "note": "In the 81st Brigade [[bk:ness-1:160]]. Less two and a half companies, it was in the 105th Division's first echelon sent north from the Shimbu area in January 1945 [[bk:smith-triumph:192]]; its three companies are also named as the Fujita Provisional Battalion of the Noguchi Force [[bk:smith-triumph:679-681]]. Army Order 1029 of 15 June 1944 ordered the 33rd Independent Mixed Brigade expanded into the 105th Division, with two infantry brigades of four independent infantry battalions each [[bk:macarthur-2a:317]]; Ness lists the brigades and battalions [[bk:ness-1:160]] and Hata's table of August 1945 lists battalions 181 to 186, 358 and 359 under the division [[bk:hata-jiten:506]]. The date is the order date; no page read gives the day each battalion was raised or joined.",
+   "approx": true
+  },
+  {
+   "name": "184th Independent Infantry Battalion",
+   "ja": "独立歩兵第184大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1944-06-15",
+   "to": null,
+   "note": "In the 82nd Brigade [[bk:ness-1:160]]. In the division's first echelon sent north in January 1945 [[bk:smith-triumph:192]]. The Smith order-of-battle appendix does not list it in the Shimbu forces [[bk:smith-triumph:675-681]]. Army Order 1029 of 15 June 1944 ordered the 33rd Independent Mixed Brigade expanded into the 105th Division, with two infantry brigades of four independent infantry battalions each [[bk:macarthur-2a:317]]; Ness lists the brigades and battalions [[bk:ness-1:160]] and Hata's table of August 1945 lists battalions 181 to 186, 358 and 359 under the division [[bk:hata-jiten:506]]. The date is the order date; no page read gives the day each battalion was raised or joined.",
+   "approx": true
+  },
+  {
+   "name": "185th Independent Infantry Battalion",
+   "ja": "独立歩兵第185大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1944-06-15",
+   "to": null,
+   "note": "In the 81st Brigade [[bk:ness-1:160]]. In the Noguchi Detachment from 23 December 1944 [[bk:macarthur-2b:458]] and the Sugiyama Detachment of the Noguchi Force in February 1945 [[bk:smith-triumph:679-681]]. Army Order 1029 of 15 June 1944 ordered the 33rd Independent Mixed Brigade expanded into the 105th Division, with two infantry brigades of four independent infantry battalions each [[bk:macarthur-2a:317]]; Ness lists the brigades and battalions [[bk:ness-1:160]] and Hata's table of August 1945 lists battalions 181 to 186, 358 and 359 under the division [[bk:hata-jiten:506]]. The date is the order date; no page read gives the day each battalion was raised or joined.",
+   "approx": true
+  },
+  {
+   "name": "186th Independent Infantry Battalion",
+   "ja": "独立歩兵第186大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1944-06-15",
+   "to": null,
+   "note": "In the 82nd Brigade [[bk:ness-1:160]]. Smith's order of battle puts it in the Okita Detachment of the Noguchi Force, not the Kawashima Force that held the 82nd Brigade's sector [[bk:smith-triumph:679-681]]. Army Order 1029 of 15 June 1944 ordered the 33rd Independent Mixed Brigade expanded into the 105th Division, with two infantry brigades of four independent infantry battalions each [[bk:macarthur-2a:317]]; Ness lists the brigades and battalions [[bk:ness-1:160]] and Hata's table of August 1945 lists battalions 181 to 186, 358 and 359 under the division [[bk:hata-jiten:506]]. The date is the order date; no page read gives the day each battalion was raised or joined.",
+   "approx": true
+  },
+  {
+   "name": "358th Independent Infantry Battalion",
+   "ja": "独立歩兵第358大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1944-06-15",
+   "to": null,
+   "note": "In the 82nd Brigade [[bk:ness-1:160]]. No page read follows this battalion separately. Army Order 1029 of 15 June 1944 ordered the 33rd Independent Mixed Brigade expanded into the 105th Division, with two infantry brigades of four independent infantry battalions each [[bk:macarthur-2a:317]]; Ness lists the brigades and battalions [[bk:ness-1:160]] and Hata's table of August 1945 lists battalions 181 to 186, 358 and 359 under the division [[bk:hata-jiten:506]]. The date is the order date; no page read gives the day each battalion was raised or joined.",
+   "approx": true
+  },
+  {
+   "name": "359th Independent Infantry Battalion",
+   "ja": "独立歩兵第359大隊",
+   "arm": "ib",
+   "home": null,
+   "from": "1944-06-15",
+   "to": null,
+   "note": "In the 82nd Brigade [[bk:ness-1:160]]. Less two and a half companies, in the division's first echelon sent north in January 1945 [[bk:smith-triumph:192]]; Reports of General MacArthur have a 359th Battalion between Digdig and Carranglan under the 10th Division in early February [[bk:macarthur-2b:513]]. Army Order 1029 of 15 June 1944 ordered the 33rd Independent Mixed Brigade expanded into the 105th Division, with two infantry brigades of four independent infantry battalions each [[bk:macarthur-2a:317]]; Ness lists the brigades and battalions [[bk:ness-1:160]] and Hata's table of August 1945 lists battalions 181 to 186, 358 and 359 under the division [[bk:hata-jiten:506]]. The date is the order date; no page read gives the day each battalion was raised or joined.",
+   "approx": true
+  }
  ]
 }

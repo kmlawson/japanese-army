@@ -95,7 +95,17 @@
   "bk:guo-zhengmian:p1319",
   "bk:guo-zhengmian:p1323",
   "bk:guo-zhengmian:p1329",
-  "bk:hsu-chang:457"
+  "bk:hsu-chang:457",
+  "bk:guo-zhengmian:p1322",
+  "bk:hata-jiten:349",
+  "bk:hata-jiten:362",
+  "bk:hata-jiten:363",
+  "bk:hata-jiten:504",
+  "bk:hata-jiten:505",
+  "bk:ness-1:195",
+  "bk:ness-1:238",
+  "bk:tm1944:25",
+  "bk:ness-1:239"
  ],
  "uncertain": [
   "EN says the division joined 43rd Army in December 1944, but JA dates that army to March 1945. North China Area Army is inferred for the interval.",
@@ -112,5 +122,47 @@
   "Where it ended the war: the Japanese and English division pages say the division stayed in North China and surrendered at Jinan. The official history of North China operations says the 47th was ordered to Jinan under 43rd Army from 27 June 1945 but, after the Zhijiang operation, its main body was still in the Wuhan area in mid-August [[bk:senshi-050:550-551]]. The stays follow the official history; the old Jinan reading is kept here.",
   "Dec 1944 to Mar 1945: Guo and Zheng's history says the division was brought from the Japanese homeland, with its 131st Infantry in Hunan before March 1945 and the main body still in Korea [[bk:guo-zhengmian:p1319]]. The earlier stay (Jinan from December 1944, from JA/EN) had no supporting detail, and Ness and Dunnigan date the move to September 1944 [[bk:ness-1:164]]; [[bk:dunnigan-encyc:330]]. The Korea stay is an inference from Guo and Zheng and its start date is the December transfer date of the earlier sources.",
   "Hsu and Chang's chart of the Japanese order of battle for western Hunan (early April 1945) lists the 47th under 20th Army, next to the 116th, 34th and 68th Divisions [[bk:hsu-chang:457]]; it spells the commander 'Nagashi Watanabe', which is the Chinese-book rendering of Watanabe Hiroshi."
+ ],
+ "roster": [
+  {
+   "name": "91st Infantry",
+   "ja": "歩兵第91連隊",
+   "arm": "inf",
+   "home": "Yamagata",
+   "from": "1944-07-10",
+   "to": null,
+   "note": "In the 67th Independent Infantry Group, which Ness lists as the 105th, 125th and 131st and says gave the division its infantry [[bk:ness-1:195]]; Hata's table and the 1944 handbook give the 91st, not the 125th, as the division's third regiment [[bk:hata-jiten:504]]; [[bk:tm1944:25]] (the 125th is listed under the 88th Division [[bk:hata-jiten:505]]). Ness and Hata date the division to 10 July 1944 [[bk:ness-1:54]]; [[bk:hata-jiten:504]], but Ness says IGHQ ordered a battalion group raised out of the division on 13 June 1944 [[bk:ness-1:238]], and Hata's commander tables show the division's first commander on 10 June 1943 [[bk:hata-jiten:349]]. Those dates are not reconciled, and no page read gives the date this regiment joined the division. The date shown is the raising date, not a joining date. Listed with the division in Hata's end-of-war table [[bk:hata-jiten:504]] and in the Chinese order of battle for western Hunan of March 1945 [[bk:guo-zhengmian:p1329]]. Hata's commander table heads it '47D' [[bk:hata-jiten:362]]; its first commander there is dated 10 June 1943 [[bk:hata-jiten:362]], the same day as the division's first commander. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. The existing regiments list puts it at Akita; the handbook prints Yamagata.",
+   "approx": true
+  },
+  {
+   "name": "105th Infantry",
+   "ja": "歩兵第105連隊",
+   "arm": "inf",
+   "home": "Akita",
+   "from": "1944-07-10",
+   "to": null,
+   "note": "In the 67th Independent Infantry Group, which Ness lists as the 105th, 125th and 131st and says gave the division its infantry [[bk:ness-1:195]]; Hata's table and the 1944 handbook give the 91st, not the 125th, as the division's third regiment [[bk:hata-jiten:504]]; [[bk:tm1944:25]] (the 125th is listed under the 88th Division [[bk:hata-jiten:505]]). Ness and Hata date the division to 10 July 1944 [[bk:ness-1:54]]; [[bk:hata-jiten:504]], but Ness says IGHQ ordered a battalion group raised out of the division on 13 June 1944 [[bk:ness-1:238]], and Hata's commander tables show the division's first commander on 10 June 1943 [[bk:hata-jiten:349]]. Those dates are not reconciled, and no page read gives the date this regiment joined the division. The date shown is the raising date, not a joining date. Listed with the division in Hata's end-of-war table [[bk:hata-jiten:504]] and in the Chinese order of battle for western Hunan of March 1945 [[bk:guo-zhengmian:p1329]]. Hata's commander table heads it '108D to 47D' [[bk:hata-jiten:362]] (a reserve division of 1937-39). Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "131st Infantry",
+   "ja": "歩兵第131連隊",
+   "arm": "inf",
+   "home": "Aomori (Hirosaki)",
+   "from": "1944-07-10",
+   "to": null,
+   "note": "In the 67th Independent Infantry Group, which Ness lists as the 105th, 125th and 131st and says gave the division its infantry [[bk:ness-1:195]]; Hata's table and the 1944 handbook give the 91st, not the 125th, as the division's third regiment [[bk:hata-jiten:504]]; [[bk:tm1944:25]] (the 125th is listed under the 88th Division [[bk:hata-jiten:505]]). Ness and Hata date the division to 10 July 1944 [[bk:ness-1:54]]; [[bk:hata-jiten:504]], but Ness says IGHQ ordered a battalion group raised out of the division on 13 June 1944 [[bk:ness-1:238]], and Hata's commander tables show the division's first commander on 10 June 1943 [[bk:hata-jiten:349]]. Those dates are not reconciled, and no page read gives the date this regiment joined the division. The date shown is the raising date, not a joining date. Listed with the division in Hata's end-of-war table [[bk:hata-jiten:504]] and in the Chinese order of battle for western Hunan of March 1945 [[bk:guo-zhengmian:p1329]]. Hata's commander table heads it '47D' [[bk:hata-jiten:363]]. It crossed the Zi on the night of 15 April 1945 and was held south of Xinhua [[bk:guo-zhengmian:p1322]]; the main body followed later [[bk:guo-zhengmian:p1323]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "12th Expeditionary Unit (3 infantry battalions, a mountain artillery battalion, an engineer company)",
+   "ja": null,
+   "arm": "other",
+   "home": null,
+   "from": "1944-06-13",
+   "to": "1944-06-13",
+   "note": "Ness: on 13 June 1944 IGHQ ordered this unit raised in Japan out of the 47th Division for the Philippines, taking whole units from it and leaving no cadre; it became the 58th Independent Mixed Brigade on arrival in the Philippines [[bk:ness-1:239]]. The date is the order, not the day the units left the division. The 58th Brigade named in the western Hunan order of battle is a different formation, the 58th Brigade of the 68th Division, with its 115th and 117th Independent Infantry Battalions [[bk:guo-zhengmian:p1329]].",
+   "approx": true
+  }
  ]
 }

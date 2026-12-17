@@ -91,7 +91,14 @@
   "bk:hata-jiten:349",
   "bk:hata-jiten:143",
   "bk:morton-strategy:554",
-  "bk:macarthur-2a:257"
+  "bk:macarthur-2a:257",
+  "bk:hata-jiten:360",
+  "bk:hata-jiten:362",
+  "bk:hata-jiten:364",
+  "bk:senshi-086:292-293",
+  "bk:senshi-089:64-65",
+  "bk:tm1944:25",
+  "ja:ミリ環礁"
  ],
  "uncertain": [
   "The army-level command between arrival in January and 18 February 1944 is not stated; the stay is shown under 31st Army throughout.",
@@ -110,5 +117,45 @@
    "1945-08",
    "Truk bypassed after the February 1944 carrier raids; the garrison lived on its own gardens for the rest of the war, with many men malnourished [[ja:第52師団 (日本軍)]] Dunnigan also says the division was bypassed by US forces [[bk:dunnigan-encyc:330]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "69th Infantry",
+   "ja": "歩兵第69連隊",
+   "arm": "inf",
+   "home": "Toyama",
+   "from": "1940-07-10",
+   "to": null,
+   "note": "Hata dates the division 10 August 1943 [[bk:hata-jiten:505]] and Ness the same [[bk:ness-1:38]], while the Japanese article gives 10 July 1940 [[ja:第52師団 (日本軍)]]; no page read gives the date this regiment joined it, and the date shown is the article's raising date. In the 109th Division's 31st Brigade with the 107th in 1937 [[bk:senshi-086:292-293]]. Hata's commander table heads it '109D to 52D', so it came from that division, with no date given [[bk:hata-jiten:360]]. Listed in Hata's table of August 1945 with the division at Truk [[bk:hata-jiten:505]]. Depot as in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "107th Infantry",
+   "ja": "歩兵第107連隊",
+   "arm": "inf",
+   "home": "Kanazawa",
+   "from": "1940-07-10",
+   "to": null,
+   "note": "Hata dates the division 10 August 1943 [[bk:hata-jiten:505]] and Ness the same [[bk:ness-1:38]], while the Japanese article gives 10 July 1940 [[ja:第52師団 (日本軍)]]; no page read gives the date this regiment joined it, and the date shown is the article's raising date. In the 109th Division's 31st Brigade with the 69th in 1937 [[bk:senshi-086:292-293]]. Ness has it as the division's amphibious regiment after the October 1943 conversion to an ocean division, in the Marshall Islands garrison [[bk:ness-1:142]] [[bk:ness-1:56]]. Hata's commander table heads it '109D to 52D', so it came from that division, with no date given [[bk:hata-jiten:362]]. Listed in Hata's table of August 1945 with the division at Truk [[bk:hata-jiten:505]]. Depot as in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1943-09",
+     "to": null,
+     "place": null,
+     "note": "Formed in 1943 as the Ko Detachment, built on this regiment with part of the division's artillery, and sent ahead of the division to be used for counter-landings [[ja:海上機動旅団]]. Morton's table of Japanese reinforcements shows a Ko Detachment at Mille (arriving September to November 1943), at Kusaie and, with its 2nd Battalion, at Ponape (November 1943 and January 1944) [[bk:morton-strategy:554]]; the Japanese article has it moved to Kusaie, Mille and Ponape after the Gilbert counter-landing was cancelled [[ja:ミリ環礁]]. No page read says when or whether it rejoined the division at Truk. Morton does not say the Ko Detachment was this regiment; the identification is the Japanese article's."
+    }
+   ]
+  },
+  {
+   "name": "150th Infantry",
+   "ja": "歩兵第150連隊",
+   "arm": "inf",
+   "home": "Nagano (Matsumoto)",
+   "from": "1940-07-10",
+   "to": null,
+   "note": "Hata dates the division 10 August 1943 [[bk:hata-jiten:505]] and Ness the same [[bk:ness-1:38]], while the Japanese article gives 10 July 1940 [[ja:第52師団 (日本軍)]]; no page read gives the date this regiment joined it, and the date shown is the article's raising date. In the 114th Division's 128th Brigade with the 115th in May 1938 [[bk:senshi-089:64-65]]. Its 3rd Battalion went to Truk in December 1943 or January 1944, ahead of the rest of the division [[bk:morton-strategy:554]]. Hata's commander table heads it '114D to 52D', so it came from that division, with no date given [[bk:hata-jiten:364]]. Listed in Hata's table of August 1945 with the division at Truk [[bk:hata-jiten:505]]. Depot as in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  }
  ]
 }

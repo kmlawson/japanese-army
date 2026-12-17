@@ -10,4 +10,7 @@ The round 9 books give 20-30 dated sweeps with places, but none names a Japanese
 - Visayas punitive expedition: November-December 1942 (Hartendorp vol. 1 p. 515; notes 275-h1-rule2).
 - Cebu: May 1943 (Hartendorp vol. 1 pp. 515-516), and again after the Koga papers were taken in April 1944 (Villanueva pp. 94-96).
 - North Luzon after the Itogon raid: October-December 1942 (Villanueva pp. 23-24; notes 304-villanueva-a).
-Each reader's .md in research/notes lists its sweeps (dates | area | Japanese units | page). Open question: whether to draw sweeps with no units named.
+Each reader's .md in research/notes lists its sweeps (dates | area | Japanese units | page). Done 17 Dec: nine are drawn as orange sweep events with no units (data/events.js, kind 'sweep'). Still to do: name the Japanese units when a Japanese source becomes available.
+
+## Notes survey: the home islands
+The notes survey (proposing and checking agents, research/survey/PROPOSE.md and CHECK.md) has covered Southeast Asia, China and the Philippines. Still to do: the home islands. Steps: split the oversized home-district page; targeted searches for the headquarters stations of the 12th, 15th and 11th Area Armies (aa12, aa15, aa11), which have few sourced headquarters; then the usual dossier batches for the home-island armies and divisions (rebuild the dossiers first with python3 scripts/survey_prep.py).

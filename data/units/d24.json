@@ -108,7 +108,9 @@
   "bk:senshi-027:166",
   "bk:macarthur-2b:598",
   "bk:senshi-073:278-279",
-  "bk:drea-service:200"
+  "bk:drea-service:200",
+  "bk:hata-jiten:361",
+  "bk:tm1944:24"
  ],
  "uncertain": [
   "EN says over 12,000 were lost by early June with about 3,000 left; JA says 12,000 remained including attached units, of whom under 3,000 were original trained men. JA followed.",
@@ -132,5 +134,37 @@
    "1945-06-30",
    "Fell back from Shuri to the south with 32nd Army; by early June fewer than 3,000 trained men were left of a command of about 12,000, with one rifle to three men and about a fifth of the machine guns [[ja:第24師団 (日本軍)]]."
   ]
+ ],
+ "roster": [
+  {
+   "name": "22nd Infantry",
+   "ja": "歩兵第22連隊",
+   "arm": "inf",
+   "home": "Matsuyama",
+   "from": "1939-10-06",
+   "to": null,
+   "note": "The division was ordered formed by Army Order Rikko 14 of 6 October 1939 [[bk:senshi-027:166]]; Hata and Ness give 7 October [[bk:hata-jiten:504;bk:ness-1:36]]. No page read dates the transfer itself, so the order date is used. It came from the 11th Division: Hata's commander table heads it '11D to 24D' [[bk:hata-jiten:358]] and Ness has the 24th taking the 22nd from the 11th [[bk:ness-1:88]]. In Hata's table of August 1945 [[bk:hata-jiten:504]]; on Okinawa in April 1945 the 24th Division comprised the 22nd, 32nd and 89th Infantry [[bk:rottman-usmc:374]]. Depot as printed in a May 1944 US handbook, which marks some towns with a query [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "32nd Infantry",
+   "ja": "歩兵第32連隊",
+   "arm": "inf",
+   "home": "Yamagata",
+   "from": "1939-10-06",
+   "to": null,
+   "note": "The division was ordered formed by Army Order Rikko 14 of 6 October 1939 [[bk:senshi-027:166]]; Hata and Ness give 7 October [[bk:hata-jiten:504;bk:ness-1:36]]. No page read dates the transfer itself, so the order date is used. It came from the 8th Division: Hata's commander table heads it '8D to 24D' [[bk:hata-jiten:358]] and Ness has the 24th taking the 32nd from the 8th [[bk:ness-1:88]]. In Hata's table of August 1945 [[bk:hata-jiten:504]] and in the Okinawa order of battle [[bk:rottman-usmc:374]]. Depot as printed in a May 1944 US handbook, which marks some towns with a query [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "89th Infantry",
+   "ja": "歩兵第89連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1939-10-06",
+   "to": null,
+   "note": "The division was ordered formed by Army Order Rikko 14 of 6 October 1939 [[bk:senshi-027:166]]; Hata and Ness give 7 October [[bk:hata-jiten:504;bk:ness-1:36]]. No page read dates the transfer itself, so the order date is used. Newly raised for the division: Ness has the 24th taking one new regiment besides the two transfers [[bk:ness-1:88]], and Hata marks its first commander's appointment, 10 October 1939, as a new formation [[bk:hata-jiten:361]]. Hata's heading is '24D' with no transfer [[bk:hata-jiten:361]]. In Hata's table of August 1945 [[bk:hata-jiten:504]] and in the Okinawa order of battle [[bk:rottman-usmc:374]]. The May 1944 US handbook prints only two depot towns for the three regiments and none for the 89th [[bk:tm1944:24]].",
+   "approx": true
+  }
  ]
 }

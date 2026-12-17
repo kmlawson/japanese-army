@@ -252,7 +252,25 @@
   "bk:senshi-086:278-279",
   "bk:senshi-086:404-405",
   "bk:hata-jiten:159",
-  "bk:ness-1:49"
+  "bk:ness-1:49",
+  "bk:hata-jiten:508",
+  "bk:hata-jiten:510",
+  "bk:guo-zhengmian:p0173",
+  "bk:guo-zhengmian:p0174",
+  "bk:senshi-086:270-271",
+  "bk:hata-jiten:357",
+  "bk:hata-jiten:504",
+  "bk:tm1944:24",
+  "bk:senshi-086:266",
+  "bk:senshi-086:271",
+  "bk:senshi-086:297",
+  "bk:senshi-086:423",
+  "bk:hata-jiten:358",
+  "bk:ness-1:36",
+  "bk:ness-1:88",
+  "bk:hata-jiten:359",
+  "bk:senshi-089:6",
+  "bk:ness-1:85"
  ],
  "uncertain": [
   "Assignment to 5th Army from May 1939 is inferred from that army's formation date; its order of battle shows the division in December 1941.",
@@ -270,5 +288,83 @@
   "Hsu and Chang's chart of the early May 1938 plan puts the 11th Division in the Canton force with the 18th and 104th [[bk:hsu-chang:246]]; the official history has it at home in Zentsuji from March 1938 [[bk:senshi-086:488]]. The chart is read as a plan and is not used.",
   "Takamori's command: Senshi Sosho vol.73 has him in command until May 1945 [[bk:senshi-073:165]]; Hata gives 7 April 1945 for the end, when Ono Koichi took over [[bk:hata-jiten:346]]. The list keeps Hata's date. Hata's own biographical entry prints no end date for Takamori [[bk:hata-jiten:81]].",
   "Ness likewise lists the 11th Division (Hankow) beside the 13th for the April 1942 order to destroy Chinese bases in Zhejiang and Jiangxi [[bk:ness-1:49]], as Hayashi does [[bk:hayashi-kogun:49]]. Senshi Sosho has the division in Manchuria in August 1942 [[bk:senshi-073:166]], so the entry is not used."
+ ],
+ "roster": [
+  {
+   "name": "12th Infantry",
+   "ja": "歩兵第12連隊",
+   "arm": "inf",
+   "home": "善通寺",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 10th Brigade with the 22nd. A Chinese-language order of battle of the Japanese force at Shanghai in 1932 gives the 11th Division's 10th Brigade the 12th and 22nd [[bk:guo-zhengmian:p0173;bk:guo-zhengmian:p0174]], and the division's order of August 1937 gives the same pairing [[bk:senshi-086:270-271]]. Hata's table of regimental commanders heads the 12 Infantry (11D) with no transfer shown [[bk:hata-jiten:357]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 12, 43 and 44 [[bk:hata-jiten:504]]. The May 1944 US handbook prints Takamatsu (Marugame) [[bk:tm1944:24]]; Hata's peacetime table has Zentsuji, so the depot is shown as Hata prints it.",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1937-08-15",
+     "to": null,
+     "place": null,
+     "note": "Formed with the 10th Brigade headquarters as the Amaya Detachment on 15 August 1937 to protect Qingdao; the Shanghai Expeditionary Army began as the 11th Division less this detachment [[bk:senshi-086:266;bk:senshi-086:271]]. It sailed from off Qingdao on 31 August and reached Wusong on 2 September [[bk:senshi-086:278-279]]. The detachment kept its own name and casualty count at Shanghai and again in December 1937 [[bk:senshi-086:297;bk:senshi-086:423]]. No page read says which units stayed in it after the Shanghai fighting."
+    }
+   ]
+  },
+  {
+   "name": "22nd Infantry",
+   "ja": "歩兵第22連隊",
+   "arm": "inf",
+   "home": "Matsuyama",
+   "from": "1931",
+   "to": "1939-10",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 10th Brigade with the 12th. It was in the division at Shanghai in August 1937 [[bk:senshi-086:270-271]]. Hata's table of regimental commanders heads the 22 Infantry (11D); the arrow shows it passed to the 24th Division [[bk:hata-jiten:358]]. Ness says the 24th Division, activated on 7 October 1939, took the 22nd Infantry from the 11th Division and the 32nd from the 8th [[bk:ness-1:36;bk:ness-1:88]], and Hata gives the 24th's raising as 7 October 1939 with regiments 22, 32 and 89 [[bk:hata-jiten:504]]. The date shown is the 24th's raising date, not a transfer day. Depot as the May 1944 US handbook prints it [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "43rd Infantry",
+   "ja": "歩兵第43連隊",
+   "arm": "inf",
+   "home": "Tokushima",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 22nd Brigade with the 44th. A Chinese-language order of battle of the Japanese force at Shanghai in 1932 gives the 11th Division's 22nd Brigade the 43rd and 44th [[bk:guo-zhengmian:p0173;bk:guo-zhengmian:p0174]], and the division's order of August 1937 gives the same pairing [[bk:senshi-086:270-271]]. Hata's table of regimental commanders heads the 43 Infantry (11D) with no transfer shown [[bk:hata-jiten:359]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 12, 43 and 44 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "44th Infantry",
+   "ja": "歩兵第44連隊",
+   "arm": "inf",
+   "home": "Kochi",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 22nd Brigade with the 43rd. See the 43rd Infantry for the 1932 and 1937 pages [[bk:guo-zhengmian:p0173;bk:senshi-086:270-271]]. Hata's table of regimental commanders heads the 44 Infantry (11D) with no transfer shown [[bk:hata-jiten:359]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 12, 43 and 44 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "10th Infantry Brigade",
+   "ja": "歩兵第10旅団",
+   "arm": "bde",
+   "home": "善通寺",
+   "from": "1931",
+   "to": "1939-10",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. It held the 12th and 22nd Infantry. In August 1937 it was under Maj. Gen. Amaya, whose name the detachment formed on 15 August carried; the headquarters, with the 12th Infantry, went to Shanghai separately from the rest of the division [[bk:senshi-086:270-271;bk:senshi-086:271]]. The Amaya Detachment, built on this brigade, entered Zhenjiang on 8 December 1937, crossed the Yangtze on 13 December and took Yangzhou on 14 December [[bk:senshi-086:423]]. The Central China Expeditionary Army's order of battle of 18 February 1938 still lists the 10th Brigade under Amaya, and an order of 26 February returned it to the 11th Division's command [[bk:senshi-089:6;bk:senshi-089:7]]. A triangular division kept one brigade headquarters and retitled it an infantry group headquarters [[bk:ness-1:85]]. No page read says which of the two stayed or on what day the change was made; the date shown is when the division lost its fourth regiment, and the entry is approximate.",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1937-08-15",
+     "to": "1938-02-26",
+     "place": null,
+     "note": "Formed as the Amaya Detachment on 15 August 1937 [[bk:senshi-086:271]]; it served under the Shanghai Expeditionary Army, then the Central China Expeditionary Army, until an order of 26 February 1938 returned it to the 11th Division's command [[bk:senshi-089:7]]. The same order sent the rest of the division home [[bk:senshi-086:488-489]]."
+    }
+   ]
+  },
+  {
+   "name": "22nd Infantry Brigade",
+   "ja": "歩兵第22旅団",
+   "arm": "bde",
+   "home": "徳島",
+   "from": "1931",
+   "to": "1939-10",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. It held the 43rd and 44th Infantry. Its commander in August 1937 was Maj. Gen. 黒岩義勝 (no reading is printed) [[bk:senshi-086:270-271]]. A triangular division kept one brigade headquarters and retitled it an infantry group headquarters [[bk:ness-1:85]]. No page read says which of the two stayed or on what day the change was made; the date shown is when the division lost its fourth regiment, and the entry is approximate.",
+   "approx": true
+  }
  ]
 }

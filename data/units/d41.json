@@ -236,7 +236,13 @@
   "bk:senshi-084:184-185",
   "bk:senshi-084:186-187",
   "bk:senshi-084:416-417",
-  "bk:senshi-089:300"
+  "bk:senshi-089:300",
+  "bk:ness-1:34",
+  "bk:hata-jiten:365",
+  "bk:tm1944:25",
+  "bk:rottman-south:83",
+  "bk:macarthur-2a:213",
+  "bk:macarthur-2a:229"
  ],
  "uncertain": [
   "Place of raising: both infoboxes and JA say Yongsan, Korea; the EN text says Utsunomiya. Hata's table of units at the end of the war also says Utsunomiya [[bk:hata-jiten:504]], while Drea says the 20th and 41st were recruited from the Seoul district [[bk:drea-service:124]].",
@@ -262,5 +268,53 @@
    "1945-08",
    "After the failed Driniumor offensive the division withdrew into the hills inland from Wewak, cut off, with further losses mostly to hunger and disease [[en:Battle of Aitape]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "237th Infantry",
+   "ja": "歩兵第237連隊",
+   "arm": "inf",
+   "home": "Mito?",
+   "from": "1939-06-30",
+   "to": null,
+   "note": "Hata dates the division 30 June 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]; the official history's table of new garrison divisions lists the 41st under October 1939 [[bk:senshi-089:300]]. Hata's commander table heads the regiment (41D), with a first commander from 1 August 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table, whose last place for the division is New Guinea [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. Its June 1943 order of battle at Wewak and Madang has the 41st Infantry Group under Maj. Gen. Shoge Ryoichi with the three regiments [[bk:rottman-south:83]]. Its commander led the Nara Detachment to Zhejiang in 1942 (see the detachment).",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1942-06",
+     "to": null,
+     "place": null,
+     "note": "The Nara Detachment, two battalions of the 41st Division under the 237th's commander Col. Nara Masahiko, joined the 13th Army's Zhejiang-Jiangxi operation from mid-June 1942 [[bk:senshi-055:102-103; bk:senshi-055:100-101]]. The month is that of joining; no source consulted dates its return to Shanxi."
+    }
+   ]
+  },
+  {
+   "name": "238th Infantry",
+   "ja": "歩兵第238連隊",
+   "arm": "inf",
+   "home": "Maebashi (Takasaki)",
+   "from": "1939-06-30",
+   "to": null,
+   "note": "Hata dates the division 30 June 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]; the official history's table of new garrison divisions lists the 41st under October 1939 [[bk:senshi-089:300]]. Hata's commander table heads the regiment (41D), with a first commander from 1 August 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table, whose last place for the division is New Guinea [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. Its June 1943 order of battle at Wewak and Madang has the 41st Infantry Group under Maj. Gen. Shoge Ryoichi with the three regiments [[bk:rottman-south:83]]. On 7 July 1943 18th Army commander Adachi sent the 238th, which had moved up from Wewak to Madang, on to Lae via Finschhafen [[bk:macarthur-2a:213]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1943-07-07",
+     "to": null,
+     "place": "Lae",
+     "note": "Adachi sent the regiment from Madang toward Lae via Finschhafen on 7 July 1943 [[bk:macarthur-2a:213]]; on 26 August its 2nd Battalion was held at Finschhafen [[bk:macarthur-2a:229]]. No source consulted gives the regiment's return to the division."
+    }
+   ]
+  },
+  {
+   "name": "239th Infantry",
+   "ja": "歩兵第239連隊",
+   "arm": "inf",
+   "home": "Utsunomiya",
+   "from": "1939-06-30",
+   "to": null,
+   "note": "Hata dates the division 30 June 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]; the official history's table of new garrison divisions lists the 41st under October 1939 [[bk:senshi-089:300]]. Hata's commander table heads the regiment (41D), with a first commander from 1 August 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table, whose last place for the division is New Guinea [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. Its June 1943 order of battle at Wewak and Madang has the 41st Infantry Group under Maj. Gen. Shoge Ryoichi with the three regiments [[bk:rottman-south:83]]. ",
+   "approx": true
+  }
  ]
 }

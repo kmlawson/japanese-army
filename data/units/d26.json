@@ -233,7 +233,16 @@
   "bk:ness-1:59",
   "bk:smith-triumph:99",
   "bk:smith-triumph:145",
-  "bk:smith-triumph:199"
+  "bk:smith-triumph:199",
+  "bk:hata-jiten:504",
+  "bk:hata-jiten:738",
+  "bk:ness-1:69",
+  "bk:senshi-004:401",
+  "bk:senshi-050:200-201",
+  "bk:senshi-050:514-515",
+  "bk:senshi-055:100-101",
+  "bk:senshi-055:102-103",
+  "bk:tm1944:24"
  ],
  "uncertain": [
   "Higher command between 30 September 1937 and 4 January 1938: the Senshi Sosho has the division under Kwantung Army command at first [[bk:senshi-089:9; bk:senshi-086:356-357]], so the Kwantung Army is shown. When it passed to the North China Area Army is not stated.",
@@ -260,5 +269,37 @@
    "1945-08",
    "Landed with most of its equipment and 80% of its supplies lost; the Burauen attack was abandoned after the 7 December Ormoc landing; destroyed, remnants at Kangipot [[ja:レイテ島の戦い; ja:第26師団 (日本軍); bk:ness-1:59]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "11th Independent Infantry",
+   "ja": "独立歩兵第11連隊",
+   "arm": "inf",
+   "home": "Nagoya",
+   "from": "1937-09-30",
+   "to": null,
+   "note": "Hata dates the division 30 September 1937 [[bk:hata-jiten:504]]; the official history has it ordered formed that day (Army Order Rikko 24) by reorganising the 11th Independent Mixed Brigade [[bk:senshi-086:372-373]]. Ness lists the 11th, 12th and 13th Independent Infantry among the regiments it was made of [[bk:ness-1:69]], and Hata says the 11th Independent Mixed Brigade had two independent infantry regiments [[bk:hata-jiten:738]]; no page read says which came from the brigade. In 1941-42 it was the regiment holding the Pinglu-Youyu security area in Shanxi [[bk:senshi-050:200-201]]. From 25 March 1944 it covered Baotou after the 3rd Tank Division left [[bk:senshi-050:514-515]]. A composite battalion of it went into the ad hoc Kami unit that reached Yuanqu on 11 May 1944 [[bk:senshi-004:401]]. On the move to Leyte on 8 November 1944 only its 3rd Battalion embarked [[bk:macarthur-2b:415]]; Smith has the regiment less its 2nd Battalion on Luzon instead, as the Tsuda Detachment [[bk:smith-triumph:99]]. In Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "12th Independent Infantry",
+   "ja": "独立歩兵第12連隊",
+   "arm": "inf",
+   "home": "Gifu",
+   "from": "1937-09-30",
+   "to": null,
+   "note": "Hata dates the division 30 September 1937 [[bk:hata-jiten:504]]; the official history has it ordered formed that day (Army Order Rikko 24) by reorganising the 11th Independent Mixed Brigade [[bk:senshi-086:372-373]]. Ness lists the 11th, 12th and 13th Independent Infantry among the regiments it was made of [[bk:ness-1:69]], and Hata says the 11th Independent Mixed Brigade had two independent infantry regiments [[bk:hata-jiten:738]]; no page read says which came from the brigade. A composite battalion of it went into the Kami unit of May 1944 [[bk:senshi-004:401]]. The Imabori Detachment, the 12th less its 2nd Battalion, landed at Ormoc on 1 November 1944, ahead of the division [[bk:macarthur-2b:408]]; its 2nd Battalion came on the convoy of 8 November [[bk:macarthur-2b:415]]. In Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook, which marks this town with a query [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "13th Independent Infantry",
+   "ja": "独立歩兵第13連隊",
+   "arm": "inf",
+   "home": "Shizuoka",
+   "from": "1937-09-30",
+   "to": null,
+   "note": "Hata dates the division 30 September 1937 [[bk:hata-jiten:504]]; the official history has it ordered formed that day (Army Order Rikko 24) by reorganising the 11th Independent Mixed Brigade [[bk:senshi-086:372-373]]. Ness lists the 11th, 12th and 13th Independent Infantry among the regiments it was made of [[bk:ness-1:69]], and Hata says the 11th Independent Mixed Brigade had two independent infantry regiments [[bk:hata-jiten:738]]; no page read says which came from the brigade. In May-June 1942 battalions of it, with the 226th Infantry, were in the mixed brigade of the 26th Infantry Group commander that went to Zhejiang for the Zhe-Gan campaign [[bk:senshi-055:100-101;bk:senshi-055:102-103]]. Its commander led the ad hoc Kami unit of May 1944, built on composite battalions of the 11th, 12th and 13th [[bk:senshi-004:401]]. It sailed to Leyte in the convoy of 8 November 1944 [[bk:macarthur-2b:415]]. In Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook, which marks this town with a query [[bk:tm1944:24]].",
+   "approx": true
+  }
  ]
 }

@@ -398,7 +398,12 @@
   "bk:ness-1:30",
   "bk:hata-jiten:504",
   "bk:senshi-089:408-409",
-  "bk:ness-1:135"
+  "bk:ness-1:135",
+  "bk:hata-jiten:508",
+  "bk:hata-jiten:511",
+  "bk:ness-1:43",
+  "bk:tm1944:24",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "EN says the division joined 18th Army in October 1943 and was in southern Manchuria in 1942. Landing dates and JA contradict the first; JA says only that its 1942 re-equipment pointed to service south of Manchuria.",
@@ -430,5 +435,47 @@
    "1945-09",
    "Cut off at Wewak after the Hollandia and Aitape landings; about 25,000 men were sent to New Guinea and 1,711 came home [[ja:第20師団 (日本軍)]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "77th Infantry",
+   "ja": "歩兵第77連隊",
+   "arm": "inf",
+   "home": "Heijo (Pyongyang)",
+   "from": "1931",
+   "to": "1942-12",
+   "note": "In the peacetime division, 39th Brigade, depot Heijo (平壌), in Hata's table of the peacetime army headed as the period just before the Manchurian Incident, that is c.1931 (heading [[bk:hata-jiten:508]], rows [[bk:hata-jiten:511]]); in the 39th Brigade with the 78th when the division was mobilized in July 1937 [[bk:senshi-086:190-191]], and sent to Langfang on 26 July [[bk:senshi-086:214-215]]. Hata's regimental table heads it \"20D to 30D\" [[bk:hata-jiten:361]] and shows the 30th Division, raised on 12 April 1944, with the 41st, 74th and 77th [[bk:hata-jiten:504]]. Ness lists it in the 20th on 7 December 1941 [[bk:ness-1:43]], and says the 5th, 19th and 20th Divisions each sent a regiment back to the depots in late 1942, where they stayed until used to form the 30th Division in 1944 [[bk:ness-1:36]]. No page read gives the month it left the 20th: Ness says only \"late 1942\", and the month shown is the end of that year. It is shown at Heijo in the 30th Division in a May 1944 US handbook [[bk:tm1944:25]]. The start date shown is c.1931, the date of Hata's table, not a joining date.",
+   "approx": true
+  },
+  {
+   "name": "78th Infantry",
+   "ja": "歩兵第78連隊",
+   "arm": "inf",
+   "home": "Ryuzan (Yongsan)",
+   "from": "1931",
+   "to": null,
+   "note": "In the peacetime division, 39th Brigade, depot Ryuzan (竜山), in Hata's table of the peacetime army headed as the period just before the Manchurian Incident, that is c.1931 (heading [[bk:hata-jiten:508]], rows [[bk:hata-jiten:511]]); in the 39th Brigade with the 77th in July 1937 [[bk:senshi-086:190-191]]. Hata's regimental table heads it \"20D\" [[bk:hata-jiten:361]]; Ness lists it in the 20th on 7 December 1941 [[bk:ness-1:43]] and Hata lists it in the division in August 1945 [[bk:hata-jiten:504]]. In May 1944 a composite force built on its third battalion reached Marujip, east of Aitape, ahead of the division [[bk:senshi-084:54-55]]. Depot as in a May 1944 US handbook [[bk:tm1944:24]]. The start date shown is c.1931, the date of Hata's table, not a joining date.",
+   "approx": true
+  },
+  {
+   "name": "79th Infantry",
+   "ja": "歩兵第79連隊",
+   "arm": "inf",
+   "home": "Ryuzan (Yongsan)",
+   "from": "1931",
+   "to": null,
+   "note": "In the peacetime division, 40th Brigade, depot Ryuzan (竜山), in Hata's table of the peacetime army headed as the period just before the Manchurian Incident, that is c.1931 (heading [[bk:hata-jiten:508]], rows [[bk:hata-jiten:511]]); in the 40th Brigade with the 80th in July 1937 [[bk:senshi-086:190-191]]. Hata's regimental table heads it \"20D\" [[bk:hata-jiten:361]]; Ness lists it in the 20th on 7 December 1941 [[bk:ness-1:43]] and Hata lists it in the division in August 1945 [[bk:hata-jiten:504]]. Depot as in a May 1944 US handbook [[bk:tm1944:24]]. The start date shown is c.1931, the date of Hata's table, not a joining date.",
+   "approx": true
+  },
+  {
+   "name": "80th Infantry",
+   "ja": "歩兵第80連隊",
+   "arm": "inf",
+   "home": "Taikyu (Daegu)",
+   "from": "1931",
+   "to": null,
+   "note": "In the peacetime division, 40th Brigade, depot Taikyu (大邱), in Hata's table of the peacetime army headed as the period just before the Manchurian Incident, that is c.1931 (heading [[bk:hata-jiten:508]], rows [[bk:hata-jiten:511]]); in the 40th Brigade with the 79th in July 1937 [[bk:senshi-086:190-191]]. Hata's regimental table heads it \"20D\" [[bk:hata-jiten:361]]; Ness lists it in the 20th on 7 December 1941 [[bk:ness-1:43]] and Hata lists it in the division in August 1945 [[bk:hata-jiten:504]]. Its main body reached Marujip, east of Aitape, on 4 May 1944, ahead of the division [[bk:senshi-084:54-55]]. Depot as in a May 1944 US handbook [[bk:tm1944:24]]. The start date shown is c.1931, the date of Hata's table, not a joining date.",
+   "approx": true
+  }
  ]
 }

@@ -121,7 +121,17 @@
   "bk:holland-burma44:chOOB",
   "bk:ness-1:132",
   "bk:ness-1:177",
-  "bk:peattie-battle:364"
+  "bk:peattie-battle:364",
+  "bk:hata-jiten:363",
+  "bk:hata-jiten:364",
+  "bk:hata-jiten:505",
+  "bk:senshi-015:144-145",
+  "bk:senshi-015:260-261",
+  "bk:senshi-015:262-263",
+  "bk:senshi-015:526-527",
+  "bk:senshi-025:206-207",
+  "bk:tm1944:25",
+  "bk:hata-jiten:362"
  ],
  "uncertain": [
   "The timing of the stay in Java is uncertain. JA says the division garrisoned Java; EN omits it and tracks the main convoy from Japan to Shanghai (23 April 1943) and Saigon (30 July), with the 154th Infantry at Singapore on 9 June. June 1943 is a marker for arrival.",
@@ -138,5 +148,45 @@
    "1945-08",
    "Cut off in the Pegu Yoma after Rangoon fell and starving; 28th Army went in with about 34,000 men and 15,000 got across the Sittang [[ja:ビルマの戦い]]; EN says over half were lost [[en:54th Division (Imperial Japanese Army)]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "111th Infantry",
+   "ja": "歩兵第111連隊",
+   "arm": "inf",
+   "home": "Kobe (Himeji)",
+   "from": "1940-07-10",
+   "to": null,
+   "note": "Hata dates the division 10 July 1940 [[bk:hata-jiten:505]]; its commander table heads this regiment '54D' alone, with the first commander appointed 1 August 1940 [[bk:hata-jiten:362]]. No page read gives the regiment's own raising date. The division was ordered mobilised for field service on 17 February 1943, placed in 16th Army's order of battle on 1 March and moved to the Burma Area Army's on 26 August 1943 [[bk:senshi-015:260-261]]. With the regimental group headquarters it stayed in Java as the East Java defence force until December 1943 [[bk:senshi-015:144-145]]. Listed in Hata's table of August 1945 [[bk:hata-jiten:505]]. Depot as in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "121st Infantry",
+   "ja": "歩兵第121連隊",
+   "arm": "inf",
+   "home": "Tottori",
+   "from": "1940-07-10",
+   "to": null,
+   "note": "Hata dates the division 10 July 1940 [[bk:hata-jiten:505]]; its commander table heads this regiment '54D' alone, with the first commander appointed 1 August 1940. No page read gives the regiment's own raising date. The division was ordered mobilised for field service on 17 February 1943, placed in 16th Army's order of battle on 1 March and moved to the Burma Area Army's on 26 August 1943 [[bk:senshi-015:260-261]]. Waiting at Shanghai in June 1943 with the infantry group headquarters [[bk:senshi-015:260-261]]; on Ramree and in the Taungup sector in 1943 to 1944 [[bk:senshi-015:262-263]]. Listed in Hata's table of August 1945 [[bk:hata-jiten:505]]. Depot as in a May 1944 US handbook [[bk:tm1944:25]]. Hata's commander table: [[bk:hata-jiten:363]].",
+   "approx": true
+  },
+  {
+   "name": "154th Infantry",
+   "ja": "歩兵第154連隊",
+   "arm": "inf",
+   "home": "Okayama",
+   "from": "1940-07-10",
+   "to": null,
+   "note": "Hata dates the division 10 July 1940 [[bk:hata-jiten:505]]; its commander table heads this regiment '54D' alone, with the first commander appointed 1 August 1940. No page read gives the regiment's own raising date. The division was ordered mobilised for field service on 17 February 1943, placed in 16th Army's order of battle on 1 March and moved to the Burma Area Army's on 26 August 1943 [[bk:senshi-015:260-261]]. At Singapore in June 1943 [[bk:senshi-015:260-261]]. Listed in Hata's table of August 1945 [[bk:hata-jiten:505]]. Depot as in a May 1944 US handbook [[bk:tm1944:25]]. Hata's commander table: [[bk:hata-jiten:364]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-04-30",
+     "to": "1944-10",
+     "place": null,
+     "note": "Its 2nd Battalion (Major Iwasaki) was taken from 28th Army on 30 April 1944 for Imphal and fought under the 33rd Division [[bk:senshi-015:526-527]]; it was released to return to its division in October 1944 after the Chindwin crossing [[bk:senshi-025:206-207]]."
+    }
+   ]
+  }
  ]
 }

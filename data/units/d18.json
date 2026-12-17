@@ -410,7 +410,16 @@
   "bk:senshi-086:298-299",
   "bk:senshi-086:390-391",
   "bk:senshi-086:402-403",
-  "bk:hsu-chang:408"
+  "bk:hsu-chang:408",
+  "bk:guo-zhengmian:p0549",
+  "bk:hata-jiten:360",
+  "bk:hata-jiten:362",
+  "bk:hata-jiten:363",
+  "bk:hata-jiten:504",
+  "bk:ness-1:36",
+  "bk:ness-1:44",
+  "bk:tm1944:24",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "EN says the division took part in the battle and massacre at Nanjing. JA says it crossed the Yangtze upstream and did not attack the city; the stay follows JA.",
@@ -443,5 +452,63 @@
    "1945-08",
    "Over 20,000 of the 31,444 men sent to Burma died [[en:18th Division (Imperial Japanese Army)]]; mauled in the Hukawng valley and at Myitkyina [[en:18th Division (Imperial Japanese Army)]], then broken again at Meiktila; medium confidence"
   ]
+ ],
+ "roster": [
+  {
+   "name": "55th Infantry",
+   "ja": "歩兵第55連隊",
+   "arm": "inf",
+   "home": "Nagasaki (Omura)",
+   "from": "1937-09-09",
+   "to": null,
+   "note": "Hata dates the division 9 September 1937 [[bk:hata-jiten:504]]; the official history says its mobilization was completed in the 12th divisional district in September 1937 [[bk:senshi-001:430-431]]. No page read gives the regiment's own raising date. In the 23rd Brigade with the 56th at the Hangzhou Bay landing in October 1937 on a Chinese-language order of battle of the Japanese 10th Army [[bk:guo-zhengmian:p0549]]. Hata's regimental table heads it \"18D\" with no transfer [[bk:hata-jiten:360]]; the division's composition in October 1941 lists it [[bk:senshi-001:430-431]]. Ness lists it in the 18th on 7 December 1941 [[bk:ness-1:44]]. Hata lists it in the division in August 1945 [[bk:hata-jiten:504]]. Depot as in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "56th Infantry",
+   "ja": "歩兵第56連隊",
+   "arm": "inf",
+   "home": "Fukuoka (Kurume)",
+   "from": "1937-09-09",
+   "to": null,
+   "note": "Hata dates the division 9 September 1937 [[bk:hata-jiten:504]]; the official history says its mobilization was completed in the 12th divisional district in September 1937 [[bk:senshi-001:430-431]]. No page read gives the regiment's own raising date. In the 23rd Brigade with the 55th on the same order of battle [[bk:guo-zhengmian:p0549]]. Hata's regimental table heads it \"18D\" with no transfer [[bk:hata-jiten:360]]; the division's composition in October 1941 lists it [[bk:senshi-001:430-431]]. Ness lists it in the 18th on 7 December 1941 [[bk:ness-1:44]]. Hata lists it in the division in August 1945 [[bk:hata-jiten:504]]. Depot as in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "114th Infantry",
+   "ja": "歩兵第114連隊",
+   "arm": "inf",
+   "home": "Fukuoka (Kokura)",
+   "from": "1937-09-09",
+   "to": null,
+   "note": "Hata dates the division 9 September 1937 [[bk:hata-jiten:504]]; the official history says its mobilization was completed in the 12th divisional district in September 1937 [[bk:senshi-001:430-431]]. No page read gives the regiment's own raising date. In the 35th Brigade, which landed at Jinshanwei on 5 November 1937 without it [[bk:senshi-086:400-401]]. A Chinese-language order of battle of the Japanese 10th Army of 20 October 1937 prints the 116th beside the 124th in this brigade [[bk:guo-zhengmian:p0549]]; the 116th belonged to the 13th Division [[bk:hata-jiten:504]], so that is read as a slip for the 114th. Hata's regimental table heads it \"18D\" with no transfer [[bk:hata-jiten:362]]; the division's composition in October 1941 lists it, at Tamsui near Canton [[bk:senshi-001:430-431]]. Ness lists it in the 18th on 7 December 1941 [[bk:ness-1:44]]. Hata lists it in the division in August 1945 [[bk:hata-jiten:504]]. Depot as in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-05-17",
+     "to": "1944-08-03",
+     "place": "Myitkyina",
+     "note": "Held Myitkyina under the 56th Infantry Group (see x-114inf) [[en:Siege of Myitkyina]]. Hayashi gives the Allied glider landing there on 17 May 1944 and says most of the trapped Japanese had been killed or wounded by 3 August [[bk:hayashi-kogun:98]]. The start is the day of the Allied landing; no page read dates the regiment's own arrival."
+    }
+   ]
+  },
+  {
+   "name": "124th Infantry",
+   "ja": "歩兵第124連隊",
+   "arm": "inf",
+   "home": "Fukuoka",
+   "from": "1937-09-09",
+   "to": "1943-03-22",
+   "note": "Hata dates the division 9 September 1937 [[bk:hata-jiten:504]]; the official history says its mobilization was completed in the 12th divisional district in September 1937 [[bk:senshi-001:430-431]]. No page read gives the regiment's own raising date. In the 35th Brigade with the 114th. Hata's regimental table heads it \"18D to 31D\" [[bk:hata-jiten:363]]; the division's composition in October 1941 lists it [[bk:senshi-001:430-431]]. It left Humen with the 35th Brigade headquarters on 3 December 1941 as the Kawaguchi Detachment (see x-kawaguchi) [[bk:senshi-001:16-17]], and Ness still counts it in the 18th on 7 December 1941 [[bk:ness-1:44]]. The 31st Division was raised on 22 March 1943 with the 58th, 124th and 138th [[bk:hata-jiten:504]] (Ness has May 1943 [[bk:ness-1:36]]). No page read gives the day the 124th left the 18th. The date shown is the 31st Division's raising date, not a transfer date. Depot as in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1941-12-03",
+     "to": null,
+     "place": null,
+     "note": "Kawaguchi Detachment: Borneo, then the central and southern Philippines, then Guadalcanal (see x-kawaguchi) [[bk:senshi-001:16-17]]. No page read gives the day the detachment ended; the 124th is shown with the 31st Division from its raising on 22 March 1943 [[bk:hata-jiten:504]]."
+    }
+   ]
+  }
  ]
 }

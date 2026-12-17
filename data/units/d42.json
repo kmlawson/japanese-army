@@ -76,10 +76,51 @@
   "en:42nd Division (Imperial Japanese Army)",
   "ja:第42師団 (日本軍)",
   "ja:第27軍 (日本軍)",
-  "bk:dunnigan-encyc:330"
+  "bk:dunnigan-encyc:330",
+  "bk:hata-jiten:504",
+  "bk:hayashi-kogun:188",
+  "bk:ness-1:54",
+  "bk:hata-jiten:363",
+  "bk:ness-1:193",
+  "bk:tm1944:25",
+  "bk:glantz-august-storm:267",
+  "bk:ness-1:152",
+  "bk:hata-jiten:364"
  ],
  "uncertain": [
   "Dates for the moves are those of assignment; actual arrival dates in the Kurils and Hokkaido are not given.",
   "Parent formation: this page (EN/JA) has the division raised with the 62nd Independent Infantry Group, but Dunnigan says it was formed from the 63rd [[bk:dunnigan-encyc:330]]; for the 43rd Division Dunnigan names the 62nd, the reverse of this project's sources, so Dunnigan may have swapped the two."
+ ],
+ "roster": [
+  {
+   "name": "129th Infantry",
+   "ja": "歩兵第129連隊",
+   "arm": "inf",
+   "home": "Fukushima (Wakamatsu)",
+   "from": "1944-02-01",
+   "to": null,
+   "note": "Hata dates the division 1 February 1944 and prints the regiments 129, 130 and 158 [[bk:hata-jiten:504]]; the mobilisation order of 1 February 1944 is in Hayashi's diary [[bk:hayashi-kogun:188]], and Ness's table has 1 February for the 42nd [[bk:ness-1:54]]. Dunnigan has the division formed in June 1943 [[bk:dunnigan-encyc:330]]. Hata's commander table heads the regiment (42D), but its first commander dates from 5 August 1941 [[bk:hata-jiten:363]], before the division, because the regiment already existed: Ness lists the 129th, 130th and 158th as the 62nd Independent Infantry Group, one of seven groups formed from reservist divisions' units between August 1940 and June 1941 [[bk:ness-1:193]]. No source gives the day the regiments joined the 42nd; the date shown is Hata's date for the division. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. The division stood at Wakkanai in August 1945 [[bk:glantz-august-storm:267]]; the source names the division only. Ness's account of the division names a 128th, 129th and 130th [[bk:ness-1:152]]; Hata and the US handbook have 129, 130 and 158.",
+   "approx": true
+  },
+  {
+   "name": "130th Infantry",
+   "ja": "歩兵第130連隊",
+   "arm": "inf",
+   "home": "Sendai",
+   "from": "1944-02-01",
+   "to": null,
+   "note": "Hata dates the division 1 February 1944 and prints the regiments 129, 130 and 158 [[bk:hata-jiten:504]]; the mobilisation order of 1 February 1944 is in Hayashi's diary [[bk:hayashi-kogun:188]], and Ness's table has 1 February for the 42nd [[bk:ness-1:54]]. Dunnigan has the division formed in June 1943 [[bk:dunnigan-encyc:330]]. Hata's commander table heads the regiment (42D), but its first commander dates from 15 August 1940 [[bk:hata-jiten:363]], before the division, because the regiment already existed: Ness lists the 129th, 130th and 158th as the 62nd Independent Infantry Group, one of seven groups formed from reservist divisions' units between August 1940 and June 1941 [[bk:ness-1:193]]. No source gives the day the regiments joined the 42nd; the date shown is Hata's date for the division. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. The division stood at Wakkanai in August 1945 [[bk:glantz-august-storm:267]]; the source names the division only. ",
+   "approx": true
+  },
+  {
+   "name": "158th Infantry",
+   "ja": "歩兵第158連隊",
+   "arm": "inf",
+   "home": "Niigata (Shibata)",
+   "from": "1944-02-01",
+   "to": null,
+   "note": "Hata dates the division 1 February 1944 and prints the regiments 129, 130 and 158 [[bk:hata-jiten:504]]; the mobilisation order of 1 February 1944 is in Hayashi's diary [[bk:hayashi-kogun:188]], and Ness's table has 1 February for the 42nd [[bk:ness-1:54]]. Dunnigan has the division formed in June 1943 [[bk:dunnigan-encyc:330]]. Hata's commander table heads the regiment (42D), but its first commander dates from 5 August 1941 [[bk:hata-jiten:364]], before the division, because the regiment already existed: Ness lists the 129th, 130th and 158th as the 62nd Independent Infantry Group, one of seven groups formed from reservist divisions' units between August 1940 and June 1941 [[bk:ness-1:193]]. No source gives the day the regiments joined the 42nd; the date shown is Hata's date for the division. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. The division stood at Wakkanai in August 1945 [[bk:glantz-august-storm:267]]; the source names the division only. The site's list gives its depot as Yamagata; the US handbook prints Niigata (Shibata).",
+   "approx": true
+  }
  ]
 }

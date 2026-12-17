@@ -111,7 +111,9 @@
   "bk:ness-1:142",
   "bk:wood-strategy:109",
   "bk:hata-jiten:362",
-  "bk:hata-jiten:364"
+  "bk:hata-jiten:364",
+  "bk:hata-jiten:504",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "EN has organised resistance on Guam ending 10 August and the division dissolved in September 1945; JA's 11 August 1944 is used as the end.",
@@ -125,5 +127,45 @@
   "Hayashi's digest confirms Uemura Toshimichi as division commander from April 1941, then the 5th Army from October 1943 [[bk:hayashi-kogun:238]].",
   "Sinking of the transport carrying the 18th Infantry: Wood says it lost more than half of its 3,000 men and all its weapons, and that about 600 survivors formed one battalion on Saipan [[bk:wood-strategy:109]]. This is close to the 2,358 lost in JA, but EN counts more than 4,000 troops aboard.",
   "Hata's regiment tables head the 118th and 153rd Infantry as passing from the 29th Division to the 43rd and 49th Divisions, each with its first colonel appointed on 1 April 1941, the day the 29th was raised [[bk:hata-jiten:362; bk:hata-jiten:364]]. Ness and Hata's other tables give the 29th as the 18th, 38th and 50th Infantry only, so the regiment list is not changed."
+ ],
+ "roster": [
+  {
+   "name": "18th Infantry",
+   "ja": "歩兵第18連隊",
+   "arm": "inf",
+   "home": "Toyohashi (Nagoya district)",
+   "from": "1942-07-04",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '3D to 29D' [[bk:hata-jiten:357]] and his end-of-war table lists it with the 29th Division [[bk:hata-jiten:504]]. The division was raised on 1 April 1941 without it: the regiment stayed in central China under the 3rd Division, and an order of 4 July 1942 brought the 29th Infantry Group headquarters and the 18th from China to complete the division [[bk:senshi-073:106]]. The date shown is that order, not an arrival date. Ness has the 29th built from regiments shed by the 3rd, 14th and 16th Divisions [[bk:ness-1:116]]. In 1944 it became the division's amphibious regiment [[bk:ness-1:142]]. On the way to Guam at the end of February 1944 its transport was torpedoed with heavy loss, and the survivors re-formed on Saipan [[bk:wood-strategy:109; ja:第29師団 (日本軍)]]; it was on Guam in July 1944 with the 38th [[bk:rottman-usmc:341]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "38th Infantry",
+   "ja": "歩兵第38連隊",
+   "arm": "inf",
+   "home": "Nara",
+   "from": "1941-04-01",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '16D to 29D' [[bk:hata-jiten:359]], and the end-of-war table lists it with the 29th Division [[bk:hata-jiten:504]]. The Japanese division page has it taken in from the 16th Division on 1 April 1941 [[ja:第29師団 (日本軍)]], the day Hata and Ness give for the raising of the division [[bk:hata-jiten:504; bk:ness-1:116]]; no page read gives a separate date for the regiment's own transfer, so the date shown is the division's. It landed on Guam on 4 March 1944 [[ja:第29師団 (日本軍)]] and fought there as the division's main regiment [[bk:rottman-usmc:341]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "50th Infantry",
+   "ja": "歩兵第50連隊",
+   "arm": "inf",
+   "home": "Nagano (Matsumoto)",
+   "from": "1941-04-01",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '14D to 29D' [[bk:hata-jiten:359]], and the end-of-war table lists it with the 29th Division [[bk:hata-jiten:504]]. The Japanese division page has it taken in from the 14th Division on 1 April 1941 [[ja:第29師団 (日本軍)]], the division's own raising date [[bk:hata-jiten:504; bk:ness-1:116]]; no page read gives a separate transfer date for the regiment. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-03",
+     "to": "1944-08-02",
+     "place": "Tinian",
+     "note": "Sent to Tinian instead of Guam, as the 18th was crippled at sea: the division page dates it 4 March 1944 and the regiment's own page 15 March [[ja:第29師団 (日本軍); ja:歩兵第50連隊]]. Rottman and Ness also put it on Tinian while the rest of the division was on Guam [[bk:rottman-usmc:341; bk:ness-1:144]]. The regiment's page has it destroyed on 2 August 1944 after the American landing of 24 July [[ja:歩兵第50連隊]]."
+    }
+   ]
+  }
  ]
 }

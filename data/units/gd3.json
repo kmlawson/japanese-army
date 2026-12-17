@@ -75,7 +75,9 @@
   "bk:hayashi-kogun:164",
   "bk:hayashi-kogun:229",
   "bk:rottman-usmc:380",
-  "bk:dunnigan-encyc:328"
+  "bk:dunnigan-encyc:328",
+  "bk:hata-jiten:356",
+  "bk:hata-jiten:503"
  ],
  "uncertain": [
   "The raising date is given as 18 July 1944 by JA [[ja:近衛師団]], 6 July 1944 by Ness's table [[bk:ness-1:54]], and April 1944 by Rottman [[bk:rottman-south:18-19]]. JA is used.",
@@ -83,5 +85,37 @@
   "The date of the move to Chiba is not given.",
   "Raising date: Dunnigan gives April 1944 at Tokyo [[bk:dunnigan-encyc:328]], which agrees with Rottman's April and not with JA's 18 July [[ja:近衛師団; bk:rottman-south:18-19]].",
   "Origin: Hayashi's biography of Kuribayashi has him commanding the 2nd Imperial Guard Depot Division from June 1943 until his move to the 109th Division in May 1944 [[bk:hayashi-kogun:229]]; if the 3rd Guards grew from that depot as the JA page says, he led its nucleus. Hayashi does not make the link."
+ ],
+ "roster": [
+  {
+   "name": "8th Guards Infantry",
+   "ja": "近衛歩兵第8連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of August 1945 raises the 3rd Guards Division on 6 July 1944 and lists the 8th, 9th and 10th Guards Infantry in it, last place Togane in Chiba [[bk:hata-jiten:503]], and his commander table heads the regiment 'G3D' with no transfer [[bk:hata-jiten:356]]. No page read gives the regiment's own raising or joining date; the date shown is Hata's raising date for the division, not a date for the regiment. Ness gives the division's date as well [[bk:ness-1:54]], while Rottman and Dunnigan say April 1944 [[bk:rottman-south:18-19]] [[bk:dunnigan-encyc:328]].",
+   "approx": true
+  },
+  {
+   "name": "9th Guards Infantry",
+   "ja": "近衛歩兵第9連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of August 1945 raises the 3rd Guards Division on 6 July 1944 and lists the 8th, 9th and 10th Guards Infantry in it, last place Togane in Chiba [[bk:hata-jiten:503]], and his commander table heads the regiment 'G3D' with no transfer [[bk:hata-jiten:356]]. No page read gives the regiment's own raising or joining date; the date shown is Hata's raising date for the division, not a date for the regiment. Ness gives the division's date as well [[bk:ness-1:54]], while Rottman and Dunnigan say April 1944 [[bk:rottman-south:18-19]] [[bk:dunnigan-encyc:328]].",
+   "approx": true
+  },
+  {
+   "name": "10th Guards Infantry",
+   "ja": "近衛歩兵第10連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of August 1945 raises the 3rd Guards Division on 6 July 1944 and lists the 8th, 9th and 10th Guards Infantry in it, last place Togane in Chiba [[bk:hata-jiten:503]], and his commander table heads the regiment 'G3D' with no transfer [[bk:hata-jiten:356]]. No page read gives the regiment's own raising or joining date; the date shown is Hata's raising date for the division, not a date for the regiment. Ness gives the division's date as well [[bk:ness-1:54]], while Rottman and Dunnigan say April 1944 [[bk:rottman-south:18-19]] [[bk:dunnigan-encyc:328]].",
+   "approx": true
+  }
  ]
 }

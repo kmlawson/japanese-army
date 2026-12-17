@@ -77,12 +77,45 @@
   "bk:hayashi-kogun:164",
   "bk:hayashi-kogun:234",
   "bk:hata-jiten:71",
-  "bk:ness-1:54"
+  "bk:ness-1:54",
+  "bk:hata-jiten:505"
  ],
  "uncertain": [
   "EN says the division was sent to Aomori by August 1945; JA describes Aomori only as a possible destination and gives Fukushima as its final position.",
   "Chiba (千葉熊治) is named in kanji only, because no source used prints a reading. Shigeta Tokumatsu is printed in Hata's biography [[bk:hata-jiten:71]] and by Hayashi [[bk:hayashi-kogun:234]].",
   "Ness's Table 1.4 gives 6 July 1944 for the activation of the 72nd, 77th and 84th Divisions and says they were all raised in the homeland [[bk:ness-1:54]]. The site keeps 4 April 1944 from the Japanese and English division pages [[ja:第72師団 (日本軍)]].",
   "Hayashi's biography of Shigeta Tokumatsu has him commanding the 72nd Division from July 1944 and 52nd Army from April 1945 [[bk:hayashi-kogun:234]]. The site has him from 8 July 1944 and 千葉熊治 from 7 April 1945, which agrees."
+ ],
+ "roster": [
+  {
+   "name": "134th Infantry",
+   "ja": "歩兵第134連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists infantry regiments 134, 152 and 155 as the division's components, raised 6 July 1944 at Sendai [[bk:hata-jiten:505]]; Ness gives 6 July 1944 for the activation of the division [[bk:ness-1:54]]. No page read gives the regiment's own raising date; the date shown is the division's date in these two sources.",
+   "approx": true
+  },
+  {
+   "name": "152nd Infantry",
+   "ja": "歩兵第152連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists infantry regiments 134, 152 and 155 as the division's components, raised 6 July 1944 at Sendai [[bk:hata-jiten:505]]; Ness gives 6 July 1944 for the activation of the division [[bk:ness-1:54]]. No page read gives the regiment's own raising date; the date shown is the division's date in these two sources.",
+   "approx": true
+  },
+  {
+   "name": "155th Infantry",
+   "ja": "歩兵第155連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists infantry regiments 134, 152 and 155 as the division's components, raised 6 July 1944 at Sendai [[bk:hata-jiten:505]]; Ness gives 6 July 1944 for the activation of the division [[bk:ness-1:54]]. No page read gives the regiment's own raising date; the date shown is the division's date in these two sources.",
+   "approx": true
+  }
  ]
 }

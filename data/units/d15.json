@@ -289,7 +289,15 @@
   "bk:senshi-090:104-107",
   "bk:senshi-090:376-377",
   "bk:senshi-090:378-379",
-  "bk:tm1942:25"
+  "bk:tm1942:25",
+  "bk:hata-jiten:359",
+  "bk:hata-jiten:360",
+  "bk:ness-1:44",
+  "bk:senshi-015:486-487",
+  "bk:senshi-055:174-175",
+  "bk:senshi-089:174-175",
+  "bk:senshi-089:4",
+  "bk:tm1944:24"
  ],
  "uncertain": [
   "JA has the division raised jointly by three depot districts, with the 3rd Division’s depot in charge; EN says it came from the 16th Division’s reserves.",
@@ -316,5 +324,53 @@
    "1945-08",
    "Shattered at Imphal and starving: over half of 15,000 lost by July 1944 [[ja:第15師団 (日本軍)]]; about 4,500 men in January 1945 [[en:15th Division (Imperial Japanese Army)]], under 4,000 men and fewer than 10 guns at the end of January [[ja:第15師団 (日本軍)]]; the survivors were ordered out through the Shan States to Thailand in May 1945 and no recovery is recorded [[ja:第15師団 (日本軍)]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "51st Infantry",
+   "ja": "歩兵第51連隊",
+   "arm": "inf",
+   "home": "Tsu",
+   "from": "1938-04-04",
+   "to": null,
+   "note": "Hata dates the division 4 April 1938 [[bk:hata-jiten:504]] and the official history prints the army order that formed it and four other divisions on that day [[bk:senshi-089:4]]. The division had three infantry regiments from the start. No page read gives the regiment's own raising date. Hata's table of regimental commanders heads it \"15D\" with no transfer [[bk:hata-jiten:359]]; Ness lists it in the 15th on 7 December 1941 [[bk:ness-1:44]] and Hata lists it in the division in August 1945 [[bk:hata-jiten:504]]. Its third battalion served in the Takashina Detachment in the Wuhan campaign from 30 September 1938 [[bk:senshi-089:174-175]]. In April 1944 its second battalion was still held back from the division by the 15th Army, and the regiment's commander led the division's left advance force at Imphal [[bk:senshi-015:486-487]]. Depot as a May 1944 US handbook prints it, which gives Tsu against the 51st only and no town for the 60th and 67th [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "60th Infantry",
+   "ja": "歩兵第60連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1938-04-04",
+   "to": null,
+   "note": "Hata dates the division 4 April 1938 [[bk:hata-jiten:504]] and the official history prints the army order that formed it and four other divisions on that day [[bk:senshi-089:4]]. The division had three infantry regiments from the start. No page read gives the regiment's own raising date. Hata's regimental table heads it \"15D\" with no transfer [[bk:hata-jiten:360]]; Ness lists it in the 15th on 7 December 1941 [[bk:ness-1:44]] and Hata lists it in the division in August 1945 [[bk:hata-jiten:504]]. In the Quzhou assault of June 1942 its three battalions under Col. 倉橋 (Kurahashi; no reading is printed) forded the Wuxi River and stormed the city [[bk:senshi-055:174-175]]. No page read names the regiment's depot town.",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1938-09-30",
+     "to": null,
+     "place": null,
+     "note": "Its commander, Col. Takashina Takeshi, led the Takashina Detachment, which the Central China Expeditionary Army attached to the 11th Army's Yangtze front: the regiment's first battalion and gun company, the third battalion of the 67th, the third battalion of the 51st and an artillery battalion; it began arriving at Jiujiang on 6 October [[bk:senshi-089:174-175]]. No page read says when the detachment ended."
+    }
+   ]
+  },
+  {
+   "name": "67th Infantry",
+   "ja": "歩兵第67連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1938-04-04",
+   "to": null,
+   "note": "Hata dates the division 4 April 1938 [[bk:hata-jiten:504]] and the official history prints the army order that formed it and four other divisions on that day [[bk:senshi-089:4]]. The division had three infantry regiments from the start. No page read gives the regiment's own raising date. Hata's regimental table heads it \"15D\" with no transfer [[bk:hata-jiten:360]]; Ness lists it in the 15th on 7 December 1941 [[bk:ness-1:44]] and Hata lists it in the division in August 1945 [[bk:hata-jiten:504]]. Its third battalion served in the Takashina Detachment from 30 September 1938 [[bk:senshi-089:174-175]]. In April 1944 its main body was still held back from the division by the 15th Army, which had it against the airborne landings [[bk:senshi-015:486-487]]. No page read names the regiment's depot town.",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1941-01-24",
+     "to": null,
+     "place": null,
+     "note": "In the southern Henan operation the 67th, detached from the 15th, was the regiment added to the 17th Division in the central column, with armored units; the three columns began the invasion on 24 January 1941 [[bk:hsu-chang:346]]. No page read says when the 67th rejoined the 15th."
+    }
+   ]
+  }
  ]
 }

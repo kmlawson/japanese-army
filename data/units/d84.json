@@ -71,7 +71,8 @@
   "ja:第9師団 (日本軍)",
   "bk:hayashi-kogun:140",
   "bk:hayashi-kogun:164",
-  "bk:ness-1:54"
+  "bk:ness-1:54",
+  "bk:hata-jiten:505"
  ],
  "uncertain": [
   "EN says the 62nd Division was chosen for Okinawa instead of the 84th, but the 62nd had landed there in August 1944; JA's account is followed.",
@@ -79,5 +80,37 @@
   "Ogura (小倉達次) and Sakuma (佐久間為人) are named in kanji only, because no source used prints a reading for either.",
   "Ness's Table 1.4 gives 6 July 1944 for the activation of the 84th, the same day as this page's date [[bk:ness-1:54]]. The fate note gives the 25 September demobilisation; `ended` follows the surrender month.",
   "Hayashi's account puts the Okinawa proposal after the creation of the Fortieth Army on 8 January 1945 and the move of the 9th Division to Formosa, and does not give a date for the decision; the story keeps December 1944 from JA [[bk:hayashi-kogun:140; ja:第84師団 (日本軍)]]."
+ ],
+ "roster": [
+  {
+   "name": "199th Infantry",
+   "ja": "歩兵第199連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists infantry regiments 199, 200 and 201 as the division's components, raised 6 July 1944 at Osaka [[bk:hata-jiten:505]]; Ness gives 6 July 1944 for the activation of the division [[bk:ness-1:54]]. No page read gives the regiment's own raising date; the date shown is the division's date in these two sources. Hata gives Osaka as the raising place.",
+   "approx": true
+  },
+  {
+   "name": "200th Infantry",
+   "ja": "歩兵第200連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists infantry regiments 199, 200 and 201 as the division's components, raised 6 July 1944 at Osaka [[bk:hata-jiten:505]]; Ness gives 6 July 1944 for the activation of the division [[bk:ness-1:54]]. No page read gives the regiment's own raising date; the date shown is the division's date in these two sources. Hata gives Osaka as the raising place.",
+   "approx": true
+  },
+  {
+   "name": "201st Infantry",
+   "ja": "歩兵第201連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists infantry regiments 199, 200 and 201 as the division's components, raised 6 July 1944 at Osaka [[bk:hata-jiten:505]]; Ness gives 6 July 1944 for the activation of the division [[bk:ness-1:54]]. No page read gives the regiment's own raising date; the date shown is the division's date in these two sources. Hata gives Osaka as the raising place.",
+   "approx": true
+  }
  ]
 }

@@ -359,7 +359,20 @@
   "bk:smith-triumph:520",
   "bk:smith-triumph:533",
   "bk:smith-triumph:535",
-  "bk:smith-triumph:564-566"
+  "bk:smith-triumph:564-566",
+  "bk:hata-jiten:508",
+  "bk:hata-jiten:510",
+  "bk:liu-kangri-lunji:544",
+  "bk:senshi-089:36-37",
+  "bk:hata-jiten:357",
+  "bk:hata-jiten:504",
+  "bk:tm1944:24",
+  "bk:hata-jiten:359",
+  "bk:macarthur-2b:442-444",
+  "bk:macarthur-2b:487",
+  "bk:ness-1:36",
+  "bk:hata-jiten:360",
+  "bk:ness-1:85"
  ],
  "uncertain": [
   "The return to North China is settled by the official history: Imperial order 238 of 29 November 1938 moved it to North China Area Army [[bk:senshi-089:208]], and it stood directly under the area army in January 1939 [[bk:senshi-089:388-389]].",
@@ -387,5 +400,75 @@
    "1945-08",
    "Balete Pass lost in mid-May, heavy weapons gone, close to destroyed; the Shobu Group's effective strength was about 20% by late June [[ja:ルソン島の戦い; ja:第10師団 (日本軍); bk:ness-1:28]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "10th Infantry",
+   "ja": "歩兵第10連隊",
+   "arm": "inf",
+   "home": "Okayama",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 33rd Brigade with the 63rd. Named with the division's brigades on its move into Manchuria in April 1932 [[bk:liu-kangri-lunji:544]]. In February 1938 the 33rd Brigade had the 10th and 63rd [[bk:senshi-089:27]]; the Seya Detachment (33rd Brigade headquarters, 10th and 63rd Infantry) fought at Teng County and Taierzhuang in March-April 1938 [[bk:senshi-089:30;bk:senshi-089:36-37]]. Hata's table of regimental commanders heads the 10 Infantry (10D) with no transfer shown [[bk:hata-jiten:357]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 10, 39 and 63 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "39th Infantry",
+   "ja": "歩兵第39連隊",
+   "arm": "inf",
+   "home": "Kobe (Himeji)",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 8th Brigade with the 40th. In February 1938 the 8th Brigade had the 39th and 40th [[bk:senshi-089:27]], and in August 1938 the Okada Detachment was built on the main bodies of the 39th and 40th [[bk:senshi-089:143]]. Hata's table of regimental commanders heads the 39 Infantry (10D) with no transfer shown [[bk:hata-jiten:359]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 10, 39 and 63 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]]. It crossed to Luzon ahead of the rest of the division in December 1944 and became the Nagayoshi Detachment; see the detached period (and x-nagayoshi).",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-12-10",
+     "to": null,
+     "place": "Bataan",
+     "note": "The 10th Division's first echelon, most of the 39th Infantry, reached Manila on 10 December 1944; the regiment became the Nagayoshi Detachment, first meant for the Leyte counter-landing [[bk:macarthur-2b:439]]. On 13-15 December, as the Mindoro landing came, the Nagayoshi Detachment and the 71st Infantry of the 23rd Division were moved to Bataan and Batangas [[bk:macarthur-2b:442-444]], and the 39th was held with the Manila Defense Force for Bataan instead of with the division on Highway 5 [[bk:macarthur-2b:475]]. At the end of January 1945 the detachment was the 39th less its 1st Battalion, responsible for Bataan [[bk:macarthur-2b:487]]. Its 1st Battalion went to Salacsac Pass under the division on 7 February [[bk:macarthur-2b:513]]. No page read gives a day for the rest returning to the division."
+    }
+   ]
+  },
+  {
+   "name": "40th Infantry",
+   "ja": "歩兵第40連隊",
+   "arm": "inf",
+   "home": "Tottori",
+   "from": "1931",
+   "to": "1940-07",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 8th Brigade with the 39th. In April 1932 and February 1938 it is named in the 8th Brigade [[bk:liu-kangri-lunji:544;bk:senshi-089:27]]. Hata's table of regimental commanders heads the 40 Infantry (10D); the arrow shows it passed to the 25th Division [[bk:hata-jiten:359]]. Ness says the 25th Division, raised 19 days after the 28th, took regiments from the 4th, 10th and 12th Divisions [[bk:ness-1:36]], and Hata gives the 25th's raising as 29 July 1940 with regiments 14, 40 and 70 [[bk:hata-jiten:504]]. The date shown is the 25th's raising date, not a transfer day. Depot as the May 1944 US handbook prints Tottori [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "63rd Infantry",
+   "ja": "歩兵第63連隊",
+   "arm": "inf",
+   "home": "松江",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 33rd Brigade with the 10th. Named in the division's brigades in April 1932 and February 1938 [[bk:liu-kangri-lunji:544;bk:senshi-089:27]]. Hata's table of regimental commanders heads the 63 Infantry (10D) with no transfer shown [[bk:hata-jiten:360]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 10, 39 and 63 [[bk:hata-jiten:504]]. The May 1944 US handbook prints no separate depot for it [[bk:tm1944:24]], so the town is Hata's.",
+   "approx": true
+  },
+  {
+   "name": "8th Infantry Brigade",
+   "ja": "歩兵第8旅団",
+   "arm": "bde",
+   "home": "姫路",
+   "from": "1931",
+   "to": "1940-07",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. It held the 39th and 40th Infantry. Maj. Gen. Nagase commanded it in February 1938 [[bk:senshi-089:27]]. A triangular division kept one brigade headquarters and retitled it an infantry group headquarters [[bk:ness-1:85]]. No page read says which of the two stayed or on what day the change was made; the date shown is when the division lost its fourth regiment, and the entry is approximate.",
+   "approx": true
+  },
+  {
+   "name": "33rd Infantry Brigade",
+   "ja": "歩兵第33旅団",
+   "arm": "bde",
+   "home": "岡山",
+   "from": "1931",
+   "to": "1940-07",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. It held the 10th and 63rd Infantry. Maj. Gen. Tajima commanded it in February 1938 and Maj. Gen. Seya from 1 March [[bk:senshi-089:27]]. A triangular division kept one brigade headquarters and retitled it an infantry group headquarters [[bk:ness-1:85]]. No page read says which of the two stayed or on what day the change was made; the date shown is when the division lost its fourth regiment, and the entry is approximate.",
+   "approx": true
+  }
  ]
 }

@@ -80,7 +80,10 @@
   "bk:ness-1:195",
   "bk:senshi-055:457",
   "bk:hata-jiten:362",
-  "bk:hata-jiten:364"
+  "bk:hata-jiten:364",
+  "bk:hata-jiten:505",
+  "bk:ness-1:193",
+  "bk:tm1944:26"
  ],
  "uncertain": [
   "Arrival in China: EN ties it to the 15th Division's departure in June 1943; JA gives no month. The 15th had moved from Nanjing to Shanghai in April 1943.",
@@ -88,5 +91,37 @@
   "The higher command during formation in Tokyo is inferred.",
   "Tanaka (田中勤) is named in kanji only, because no source used prints a reading.",
   "Cohort is 'late' on purpose. The 61st was raised in Japan with three regiments, unlike the 58th to 65th security divisions built from brigades in China [[ja:第61師団 (日本軍)]]."
+ ],
+ "roster": [
+  {
+   "name": "101st Infantry",
+   "ja": "歩兵第101連隊",
+   "arm": "inf",
+   "home": "Tokyo",
+   "from": "1943-03-13",
+   "to": null,
+   "note": "Hata dates the division 13 March 1943 and lists infantry regiments 101, 149 and 157 in it in August 1945 [[bk:hata-jiten:505]]. Hata's regiment commander table heads it '101D to 61D' [[bk:hata-jiten:362]], and Hata's end-of-war table lists the 101st Division (raised 11 September 1937, abolished 7 November 1939) with infantry regiments 101, 103, 149 and 157 [[bk:hata-jiten:505]]. Ness has it in the 61st Independent Infantry Group, one of the groups raised between August 1940 and June 1941 from regiments of the reservist divisions disbanded in 1939 [[bk:ness-1:193]], and says that group was the basis of the 61st Division [[bk:ness-1:195]]. No page read gives the day the regiment joined the division; the date shown is the division's raising date, not a transfer date. Depot as printed, with a query mark, in a May 1944 US handbook [[bk:tm1944:26]].",
+   "approx": true
+  },
+  {
+   "name": "149th Infantry",
+   "ja": "歩兵第149連隊",
+   "arm": "inf",
+   "home": "Kofu",
+   "from": "1943-03-13",
+   "to": null,
+   "note": "Hata dates the division 13 March 1943 and lists infantry regiments 101, 149 and 157 in it in August 1945 [[bk:hata-jiten:505]]. Hata's regiment commander table heads it '101D to 61D' [[bk:hata-jiten:364]], and Hata's end-of-war table lists the 101st Division (raised 11 September 1937, abolished 7 November 1939) with infantry regiments 101, 103, 149 and 157 [[bk:hata-jiten:505]]. Ness has it in the 61st Independent Infantry Group, one of the groups raised between August 1940 and June 1941 from regiments of the reservist divisions disbanded in 1939 [[bk:ness-1:193]], and says that group was the basis of the 61st Division [[bk:ness-1:195]]. No page read gives the day the regiment joined the division; the date shown is the division's raising date, not a transfer date. Depot as printed, with a query mark, in a May 1944 US handbook [[bk:tm1944:26]].",
+   "approx": true
+  },
+  {
+   "name": "157th Infantry",
+   "ja": "歩兵第157連隊",
+   "arm": "inf",
+   "home": "Chiba (Sakura)",
+   "from": "1943-03-13",
+   "to": null,
+   "note": "Hata dates the division 13 March 1943 and lists infantry regiments 101, 149 and 157 in it in August 1945 [[bk:hata-jiten:505]]. Hata's regiment commander table heads it '101D to 61D' [[bk:hata-jiten:364]], and Hata's end-of-war table lists the 101st Division (raised 11 September 1937, abolished 7 November 1939) with infantry regiments 101, 103, 149 and 157 [[bk:hata-jiten:505]]. Ness has it in the 61st Independent Infantry Group, one of the groups raised between August 1940 and June 1941 from regiments of the reservist divisions disbanded in 1939 [[bk:ness-1:193]], and says that group was the basis of the 61st Division [[bk:ness-1:195]]. No page read gives the day the regiment joined the division; the date shown is the division's raising date, not a transfer date. Depot as printed in a May 1944 US handbook [[bk:tm1944:26]].",
+   "approx": true
+  }
  ]
 }

@@ -297,7 +297,23 @@
   "bk:senshi-086:380-381",
   "ja:ペリリューの戦い",
   "ja:アンガウルの戦い",
-  "bk:senshi-086:326-327"
+  "bk:senshi-086:326-327",
+  "bk:hata-jiten:508",
+  "bk:hata-jiten:510",
+  "bk:guo-zhengmian:p0173",
+  "bk:guo-zhengmian:p0174",
+  "bk:senshi-089:66-67",
+  "bk:hata-jiten:356-357",
+  "bk:hata-jiten:504",
+  "bk:tm1944:24",
+  "bk:hata-jiten:357",
+  "bk:hata-jiten:359",
+  "bk:ness-1:36",
+  "bk:ness-1:116",
+  "bk:hata-jiten:360",
+  "bk:ness-1:85",
+  "bk:senshi-089:63",
+  "bk:macarthur-2a:348"
  ],
  "uncertain": [
   "Regimental pages give mobilisation in August 1937; the official history has the division landing at Tanggu between 3 and 11 September [[bk:senshi-086:266-267; bk:senshi-086:272-273]].",
@@ -328,5 +344,67 @@
    "1945-09",
    "Peleliu (2nd Infantry with the 3rd Battalion, 15th Infantry) and Angaur (1st Battalion, 59th Infantry) garrisons annihilated, Angaur on 19 October and Peleliu on 24 November 1944 [[ja:アンガウルの戦い; ja:ペリリューの戦い]]; the main body on Babeldaob was never invaded, but suffered heavy losses to air attack and starvation until the surrender [[ja:第14師団 (日本軍); en:14th Division (Imperial Japanese Army)]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "2nd Infantry",
+   "ja": "歩兵第2連隊",
+   "arm": "inf",
+   "home": "Mito",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 27th Brigade with the 59th. A Chinese-language order of battle of the Japanese force at Shanghai in 1932 gives the 14th Division's 27th Brigade the 2nd and 59th [[bk:guo-zhengmian:p0173;bk:guo-zhengmian:p0174]]. In August 1937 the 27th Brigade had the 2nd and 59th [[bk:senshi-086:272-273]], and in May 1938 for the Yellow River crossing the same [[bk:senshi-089:66-67]]. Hata's table of regimental commanders heads the 2 Infantry (14D) with no transfer shown [[bk:hata-jiten:356-357]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 2, 15 and 59 [[bk:hata-jiten:504]]. In September 1944 it held Peleliu in the Palau group, reinforced with a battalion of the 15th Infantry [[bk:macarthur-2a:347;bk:ness-1:143]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "15th Infantry",
+   "ja": "歩兵第15連隊",
+   "arm": "inf",
+   "home": "Maebashi (Takasaki)",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 28th Brigade with the 50th. A Chinese-language order of battle of the Japanese force at Shanghai in 1932 gives the 28th Brigade the 15th and 50th [[bk:guo-zhengmian:p0173;bk:guo-zhengmian:p0174]]; the same pairing is in the division's orders of August 1937 and May 1938 [[bk:senshi-086:272-273;bk:senshi-089:66-67]]. Hata's table of regimental commanders heads the 15 Infantry (14D) with no transfer shown [[bk:hata-jiten:357]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 2, 15 and 59 [[bk:hata-jiten:504]]. In September 1944 one battalion was on Peleliu with the 2nd Infantry [[bk:macarthur-2a:347]]; Ness has the 3rd Battalion there and the 2nd Battalion arriving a week after the landing [[bk:ness-1:143]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "50th Infantry",
+   "ja": "歩兵第50連隊",
+   "arm": "inf",
+   "home": "Nagano (Matsumoto)",
+   "from": "1931",
+   "to": "1941-04",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 28th Brigade with the 15th. See the 15th Infantry for the 1932, 1937 and 1938 pages that give the pairing [[bk:guo-zhengmian:p0173;bk:senshi-086:272-273;bk:senshi-089:66-67]]. Hata's table of regimental commanders heads the 50 Infantry (14D); the arrow shows it passed to the 29th Division [[bk:hata-jiten:359]]. Ness says the 29th Division was raised on 1 April 1941 from regiments shed by the 3rd, 14th and 16th Divisions [[bk:ness-1:36;bk:ness-1:116]], and Hata gives its raising as 1 April 1941 with regiments 18, 38 and 50 [[bk:hata-jiten:504]]. The date shown is the 29th's raising date, not a transfer day. The depot is as the May 1944 US handbook prints it, with a query [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "59th Infantry",
+   "ja": "歩兵第59連隊",
+   "arm": "inf",
+   "home": "Utsunomiya",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 27th Brigade with the 2nd. See the 2nd Infantry for the 1932, 1937 and 1938 pages [[bk:guo-zhengmian:p0173;bk:senshi-086:272-273;bk:senshi-089:66-67]]. Hata's table of regimental commanders heads the 59 Infantry (14D) with no transfer shown [[bk:hata-jiten:360]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 2, 15 and 59 [[bk:hata-jiten:504]]. In September 1944 its 1st Battalion was on Angaur [[bk:macarthur-2a:348]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "27th Infantry Brigade",
+   "ja": "歩兵第27旅団",
+   "arm": "bde",
+   "home": "宇都宮",
+   "from": "1931",
+   "to": "1941-04",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. It held the 2nd and 59th Infantry. Maj. Gen. 舘余惣 (no reading is printed) commanded it in August 1937 [[bk:senshi-086:272-273]] and Maj. Gen. Toyoshima in May 1938 [[bk:senshi-089:66-67]]. A triangular division kept one brigade headquarters and retitled it an infantry group headquarters [[bk:ness-1:85]]. No page read says which of the two stayed or on what day the change was made; the date shown is when the division lost its fourth regiment, and the entry is approximate.",
+   "approx": true
+  },
+  {
+   "name": "28th Infantry Brigade",
+   "ja": "歩兵第28旅団",
+   "arm": "bde",
+   "home": "高崎",
+   "from": "1931",
+   "to": "1941-04",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. It held the 15th and 50th Infantry. Maj. Gen. Sakai commanded it in August 1937 and May 1938 [[bk:senshi-086:272-273;bk:senshi-089:66-67]]; its Sakai Detachment, built on parts of the 15th and 50th, attacked toward Chengwu and Neihuang in May 1938 [[bk:senshi-089:63]]. A triangular division kept one brigade headquarters and retitled it an infantry group headquarters [[bk:ness-1:85]]. No page read says which of the two stayed or on what day the change was made; the date shown is when the division lost its fourth regiment, and the entry is approximate.",
+   "approx": true
+  }
  ]
 }

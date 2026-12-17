@@ -227,7 +227,18 @@
   "bk:hata-jiten:350",
   "bk:rottman-conquest:16",
   "bk:guo-zhengmian:p1075",
-  "bk:guo-zhengmian:p1228"
+  "bk:guo-zhengmian:p1228",
+  "bk:hata-jiten:362",
+  "bk:hata-jiten:364",
+  "bk:macarthur-2a:86",
+  "bk:rottman-conquest:82-83",
+  "bk:senshi-001:14-15",
+  "bk:senshi-005:238-239",
+  "bk:senshi-005:378-379",
+  "bk:senshi-005:464-465",
+  "bk:senshi-015:640-641",
+  "bk:senshi-089:360-361",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "The landing date at Rangoon is given only as March 1942; it must fall before the Toungoo link-up on 28 March.",
@@ -251,5 +262,45 @@
    "1945-08",
    "The 113th and 148th Infantry were annihilated at Songshan and Tengchong; 4,868 killed, 1,430 wounded and 11,081 sick from 6 July to 5 October 1944 [[en:Battle of Northern Burma and Western Yunnan]]; the remnants left the front line in October 1944 [[en:56th Division (Imperial Japanese Army)]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "113th Infantry",
+   "ja": "歩兵第113連隊",
+   "arm": "inf",
+   "home": "Fukuoka",
+   "from": "1940-07-10",
+   "to": null,
+   "note": "Hata dates the division 10 July 1940 [[bk:hata-jiten:505]]. No page read gives the regiment's own raising date. Hata's table heads it '106D to 56D'; with the 106th Division's 111th Brigade it was at Gao'an in 1939 [[bk:hata-jiten:362]] [[bk:senshi-089:360-361]]. Took Hsipaw on 28 April 1942 [[bk:senshi-005:378-379]] and held Songshan (Lameng) in 1942 [[bk:senshi-005:464-465]]. Listed in Hata's table of August 1945 [[bk:hata-jiten:505]]. Depot as in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "146th Infantry",
+   "ja": "歩兵第146連隊",
+   "arm": "inf",
+   "home": "Nagasaki (Omura)",
+   "from": "1940-07-10",
+   "to": null,
+   "note": "Hata dates the division 10 July 1940 [[bk:hata-jiten:505]]. No page read gives the regiment's own raising date. Hata's table heads it '56D' alone [[bk:hata-jiten:364]]. Its 3rd Battalion and the 1st Battalion of the 148th went to the 18th Division at Kamaing in April 1944 [[bk:senshi-015:640-641]]. Listed in Hata's table of August 1945 [[bk:hata-jiten:505]]. Depot as in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1941-11-19",
+     "to": null,
+     "place": null,
+     "note": "The infantry of the Sakaguchi Detachment (see x-sakaguchi): it left Moji for Palau on 19 November 1941 [[bk:senshi-001:14-15]], was the 146th Infantry reinforced at Davao [[bk:macarthur-2a:86]], and went on to Jolo, Borneo and Java. The detachment rejoined the 56th Division in Burma after Java [[bk:rottman-conquest:82-83]]; no page read gives the date of the return."
+    }
+   ]
+  },
+  {
+   "name": "148th Infantry",
+   "ja": "歩兵第148連隊",
+   "arm": "inf",
+   "home": "Fukuoka",
+   "from": "1940-07-10",
+   "to": null,
+   "note": "Hata dates the division 10 July 1940 [[bk:hata-jiten:505]]. No page read gives the regiment's own raising date. Hata's table heads it '56D' alone [[bk:hata-jiten:364]]. Embarked at Moji on 14 to 17 February 1942 in the division's first convoy [[bk:senshi-005:238-239]]; at Tengchong in 1942 [[bk:senshi-005:464-465]]. Listed in Hata's table of August 1945 [[bk:hata-jiten:505]]. Depot as in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  }
  ]
 }

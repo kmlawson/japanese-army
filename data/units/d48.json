@@ -251,7 +251,15 @@
   "bk:rottman-conquest:80",
   "bk:rottman-conquest:82-83",
   "bk:hata-jiten:504",
-  "bk:rottman-conquest:66"
+  "bk:rottman-conquest:66",
+  "bk:hata-jiten:359",
+  "bk:hata-jiten:366",
+  "bk:macarthur-2a:89",
+  "bk:macarthur-2a:91",
+  "bk:macarthur-2a:94",
+  "bk:ness-1:38",
+  "bk:ness-1:88",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "EN names Kuno Seiichi as the first commander; JA lists Nakagawa Hiroshi from 2 December 1940. JA followed.",
@@ -274,5 +282,66 @@
   "He Yingqin's report names a 'Yamada Regiment' of the 48th Division among about 4,000 men who landed on the Leizhou Peninsula from 16 February 1942 [[bk:he-8years:180]]; every other source has the division at Jolo and then Java at that time, so it is not used.",
   "The planned embarkation from the Philippines was 1 February in Southern Army's order of 2 January [[bk:macarthur-2a:104]]; JA gives 8 February as the sailing from Lingayen. The stay keeps 8 February.",
   "Transports at Lingayen: MacArthur's Reports count 76 in the three convoys that left Formosa and the Pescadores on 17-18 December [[bk:macarthur-2a:93-94]]; Rottman has 84 transports carrying the division [[bk:rottman-conquest:64]]. The story keeps 76."
+ ],
+ "roster": [
+  {
+   "name": "1st Formosa Infantry",
+   "ja": "台湾歩兵第1連隊",
+   "arm": "inf",
+   "home": "Taihoku",
+   "from": "1940-11-30",
+   "to": null,
+   "note": "One of the two regiments of the Formosa Mixed Brigade, which became the 48th Division on 30 November 1940 when the 47th Infantry was added [[bk:ness-1:38]]; [[bk:ness-1:191]]; Hata gives the same date for the division [[bk:hata-jiten:504]]. The regiment is older than the division, so the date shown is the division's raising date, not a raising date for the regiment; Hata's commander table heads it '48D', its commanders running from 1 March 1937 [[bk:hata-jiten:366]]. Listed in Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "detached": [
+    {
+     "from": "1941-03-03",
+     "to": "1941-03-15",
+     "place": null,
+     "note": "Its main body was the Fifth Detachment in the Leizhou Peninsula operation, leaving at dawn on 3 March 1941 and back at its station about 15 March [[bk:senshi-090:340-341]]."
+    },
+    {
+     "from": "1942-02-19",
+     "to": "1942-02-19",
+     "place": "Bali",
+     "note": "The Kanemura Detachment, 2,000 men from the 48th Division, included the regiment's 3rd Battalion and took Bali on 19 February 1942 [[bk:rottman-conquest:80]]."
+    }
+   ],
+   "approx": true
+  },
+  {
+   "name": "2nd Formosa Infantry",
+   "ja": "台湾歩兵第2連隊",
+   "arm": "inf",
+   "home": "Tainan",
+   "from": "1940-11-30",
+   "to": null,
+   "note": "One of the two regiments of the Formosa Mixed Brigade, which became the 48th Division on 30 November 1940 when the 47th Infantry was added [[bk:ness-1:38]]; [[bk:ness-1:191]]; Hata gives the same date for the division [[bk:hata-jiten:504]]. The regiment is older than the division, so the date shown is the division's raising date, not a raising date for the regiment; Hata's commander table heads it '48D', its commanders running from 7 March 1936 [[bk:hata-jiten:366]]. Listed in Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "detached": [
+    {
+     "from": "1941-12-10",
+     "to": "1941-12-10",
+     "place": "Vigan",
+     "note": "The Kanno Detachment (the 1st Battalion less two companies, and the 3rd Battalion) landed at Vigan on 10 December 1941 and the Tanaka Detachment, built on the 2nd Battalion, at Aparri the same day [[bk:macarthur-2a:91]]; [[bk:macarthur-2a:89]]."
+    }
+   ],
+   "approx": true
+  },
+  {
+   "name": "47th Infantry",
+   "ja": "歩兵第47連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1940-11-30",
+   "to": null,
+   "note": "Added to the Formosa Mixed Brigade on 30 November 1940, when it became the 48th Division [[bk:ness-1:38]]; [[bk:ness-1:191]]; Hata gives the same date for the division [[bk:hata-jiten:504]]. It came from the 6th Division as its surplus regiment [[bk:ness-1:38]]; [[bk:ness-1:88]]; Hata's commander table heads it '6D to 48D' [[bk:hata-jiten:359]]. The 1944 handbook prints no depot for it [[bk:tm1944:25]]; the existing regiments list's Oita has no page behind it. Listed in Hata's table of August 1945 [[bk:hata-jiten:504]]. The plan for the Lingayen landing of 22 December 1941 put it in the assault at Agoo, with the 1st Formosa at Caba [[bk:macarthur-2a:94]], and in Java it was in the Abe Unit that landed on 1 March 1942 [[bk:rottman-conquest:82-83]].",
+   "detached": [
+    {
+     "from": "1941-03-03",
+     "to": "1941-03-15",
+     "place": null,
+     "note": "Its main body was the Fourth Detachment in the Leizhou Peninsula operation, leaving at dawn on 3 March 1941 and back about 15 March [[bk:senshi-090:340-341]]."
+    }
+   ]
+  }
  ]
 }

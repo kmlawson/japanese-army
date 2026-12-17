@@ -212,7 +212,16 @@
   "bk:zh-atlas:199",
   "bk:guo-zhengmian:p1046",
   "bk:ness-1:145",
-  "bk:peattie-battle:399"
+  "bk:peattie-battle:399",
+  "bk:hata-jiten:365",
+  "bk:hata-jiten:504",
+  "bk:senshi-016:123",
+  "bk:senshi-016:58",
+  "bk:senshi-055:100-101",
+  "bk:senshi-055:106-107",
+  "bk:senshi-055:462-463",
+  "bk:senshi-055:494-497",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "EN gives 2 July 1939 as the raising date, which conflicts with its own April 1939 departure; JA's 7 February is used.",
@@ -229,5 +238,51 @@
   "Where the 34th Division stood at the surrender: the earlier reading has the Jiujiang area; the Chinese official history lists it at Nanjing with the 6th Army, 3rd and 40th Divisions [[bk:hsu-chang:567]]. Jiujiang (about 400 km upriver) is kept on the map as the last confirmed position; the Nanjing listing may reflect a later concentration or the Chinese listing of surrender zones, and no source gives a date either way. The Chinese Shangao casualty figure of 15,000 for the 34th Division and 20th Independent Brigade is a claim and was not checked against a Japanese count [[bk:hsu-chang:353]].",
   "Yichang relief of 15 October 1943: Japanese Wikipedia has the 34th Division relieving the 13th Division as the Yichang garrison [[ja:第34師団 (日本軍)]], but Senshi Sosho's order of battle for the Changde operation, issued on 27 September, lists the division headquarters at Nanchang, with only the Sasaki Detachment (the 216th Infantry less a battalion, with a battalion each of the 217th and 218th) lent to 11th Army [[bk:senshi-055:463]]. No Senshi page seen puts the headquarters at Yichang, and the Chinese atlas draws the 34th among the Japanese forces near Zhijiang and Shashi [[bk:zh-atlas:199]]. The stay is kept and the date left open.",
   "Gao'an and Wuning, 25 December 1941: Hsu has the main force of the division and the 14th Independent Brigade taking them [[bk:hsu-chang:374]]; Guo has only the 218th Infantry's 1st Battalion and the brigade's 65th Independent Battalion, back in garrison on 5-6 January [[bk:guo-zhengmian:p1046]]. Both sides are kept."
+ ],
+ "roster": [
+  {
+   "name": "216th Infantry",
+   "ja": "歩兵第216連隊",
+   "arm": "inf",
+   "home": "Osaka",
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '34D' with no transfer shown, its first colonel appointed 9 March 1939 [[bk:hata-jiten:365]], and the end-of-war table lists it with the 34th Division, raised 7 February 1939 [[bk:hata-jiten:504]]. Senshi Sosho describes the division as formed by temporary mobilisation at Osaka in March 1939 [[bk:senshi-016:58]], so the February date may be the order and March the mobilisation; no page read gives the regiment's own raising date. At Nanchang in the spring of 1942 it was under Colonel Sasaki [[bk:senshi-055:106-107]]; it reorganised with the division in May 1943 [[bk:senshi-016:58]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1942-05",
+     "to": null,
+     "place": null,
+     "note": "The 216th was one of the regiments of the Kono Mixed Brigade, formed from the 3rd, 34th, 39th and 40th Divisions for the Zhejiang-Jiangxi campaign [[bk:senshi-055:100-101]]. No page read gives the date it returned."
+    },
+    {
+     "from": "1943-09",
+     "to": null,
+     "place": "Changde",
+     "note": "As the Sasaki Detachment (the 216th less its 3rd Battalion, with the 3rd Battalions of the 217th and 218th) it was taken from the division for the Changde operation under 11th Army [[bk:senshi-055:462-463]], and took Xinguan in November 1943 [[bk:senshi-055:494-497]]. No page read gives the day it returned to the division."
+    }
+   ]
+  },
+  {
+   "name": "217th Infantry",
+   "ja": "歩兵第217連隊",
+   "arm": "inf",
+   "home": "Osaka (Sakai)",
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '34D' with no transfer shown, its first colonel appointed 25 March 1939 [[bk:hata-jiten:365]], and the end-of-war table lists it with the 34th Division, raised 7 February 1939 [[bk:hata-jiten:504]]; Senshi Sosho puts the formation in March 1939 [[bk:senshi-016:58]]. No page read gives the regiment's own raising date. At Nanchang in the spring of 1942 it was under Colonel Nagano [[bk:senshi-055:106-107]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "218th Infantry",
+   "ja": "歩兵第218連隊",
+   "arm": "inf",
+   "home": "Wakayama",
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '34D' with no transfer shown, its first colonel appointed 9 March 1939 [[bk:hata-jiten:365]], and the end-of-war table lists it with the 34th Division, raised 7 February 1939 [[bk:hata-jiten:504]]; Senshi Sosho puts the formation in March 1939 [[bk:senshi-016:58]]. No page read gives the regiment's own raising date. At Nanchang in the spring of 1942 it was under Colonel Sato [[bk:senshi-055:106-107]]. In May 1944 it formed the Hari detachment that crossed Dongting Lake from 27 May [[bk:senshi-016:123]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  }
  ]
 }

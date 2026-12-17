@@ -503,7 +503,17 @@
   "bk:senshi-086:2-3",
   "bk:senshi-086:8-9",
   "bk:senshi-090:192-193",
-  "bk:senshi-090:400-401"
+  "bk:senshi-090:400-401",
+  "bk:guo-zhengmian:901",
+  "bk:hata-jiten:357",
+  "bk:hata-jiten:359",
+  "bk:hata-jiten:504",
+  "bk:hata-jiten:509",
+  "bk:macarthur-2a:209",
+  "bk:macarthur-2a:219",
+  "bk:ness-1:88",
+  "bk:senshi-084:274-275",
+  "bk:senshi-089:50-51"
  ],
  "uncertain": [
   "EN says the division went back to Japan after Wuhan. 11th Army lists and the Changsha battle pages show it in central China until 1942.",
@@ -530,5 +540,75 @@
    "1945-08",
    "Bougainville supplies cut: weapons and ammunition short, hunger and disease; infantry regiments 4,923 (plus 1,787 wounded) after Torokina and 1,654 at the surrender [[ja:第6師団 (日本軍)]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "13th Infantry",
+   "ja": "歩兵第13連隊",
+   "arm": "inf",
+   "home": "Kumamoto",
+   "from": "1937-08",
+   "to": null,
+   "note": "Senshi Sosho prints the composition of the 6th Division for the August 1937 North China dispatch: 11th Brigade with the 13th and 47th Infantry, 36th Brigade with the 23rd and 45th [[bk:senshi-086:238-239]]; its make-up on 1 May 1938 has the same pairs [[bk:senshi-089:50-51]]. Hata's table c.1931 lists it in the 11th Brigade, depot Kumamoto [[bk:hata-jiten:509]] (printed p.509). Hata's table of August 1945 lists it with the division, last place Bougainville [[bk:hata-jiten:504]]; his commander table heads it '6D' [[bk:hata-jiten:357]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1943-06",
+     "to": null,
+     "place": "New Georgia",
+     "note": "Two battalions of the 13th Infantry were sent to New Georgia and Kolombangara in June 1943 [[bk:macarthur-2a:209]]; the Southeast Detachment's order of battle of 30 June 1943 has the regiment less one battalion [[bk:macarthur-2a:219]]. No page read gives the date the detachment returned to the division."
+    }
+   ]
+  },
+  {
+   "name": "23rd Infantry",
+   "ja": "歩兵第23連隊",
+   "arm": "inf",
+   "home": "Miyakonojo",
+   "from": "1937-08",
+   "to": null,
+   "note": "Senshi Sosho prints the composition of the 6th Division for the August 1937 North China dispatch: 11th Brigade with the 13th and 47th Infantry, 36th Brigade with the 23rd and 45th [[bk:senshi-086:238-239]]; its make-up on 1 May 1938 has the same pairs [[bk:senshi-089:50-51]]. Hata's table c.1931 lists it in the 36th Brigade, depot Miyakonojo [[bk:hata-jiten:509]] (printed p.509). Hata's table of August 1945 lists it with the division [[bk:hata-jiten:504]]. Its colonel was killed on Slater's Knoll on 5 April 1945 [[bk:senshi-084:248-249]].",
+   "approx": true
+  },
+  {
+   "name": "45th Infantry",
+   "ja": "歩兵第45連隊",
+   "arm": "inf",
+   "home": "Kagoshima",
+   "from": "1937-08",
+   "to": null,
+   "note": "Senshi Sosho prints the composition of the 6th Division for the August 1937 North China dispatch: 11th Brigade with the 13th and 47th Infantry, 36th Brigade with the 23rd and 45th [[bk:senshi-086:238-239]]; its make-up on 1 May 1938 has the same pairs [[bk:senshi-089:50-51]]. Hata's table c.1931 lists it in the 36th Brigade, depot Kagoshima [[bk:hata-jiten:509]] (printed p.509). Hata's table of August 1945 lists it with the division [[bk:hata-jiten:504]]; his commander table heads it '6D' [[bk:hata-jiten:359]]. Its main body stood at Kieta in 1944 and moved to Erventa by July 1945 [[bk:senshi-084:226-227]] [[bk:senshi-084:274-275]].",
+   "approx": true
+  },
+  {
+   "name": "47th Infantry",
+   "ja": "歩兵第47連隊",
+   "arm": "inf",
+   "home": "Oita",
+   "from": "1937-08",
+   "to": "1940-11-30",
+   "note": "Senshi Sosho prints the composition of the 6th Division for the August 1937 North China dispatch: 11th Brigade with the 13th and 47th Infantry, 36th Brigade with the 23rd and 45th [[bk:senshi-086:238-239]]; its make-up on 1 May 1938 has the same pairs [[bk:senshi-089:50-51]]. Hata's table c.1931 lists it in the 11th Brigade, depot Oita [[bk:hata-jiten:509]] (printed p.509). Hata's commander table heads it '6D to 48D' [[bk:hata-jiten:359]] and his table of August 1945 lists the 48th Division, raised 30 November 1940, with 'Formosa 1, 2 and 47th Infantry' [[bk:hata-jiten:504]]; Ness says the 48th was formed with the 47th, shed by the 6th [[bk:ness-1:88]]. The date shown is the 48th Division's raising date, not a transfer date.",
+   "approx": true
+  },
+  {
+   "name": "11th Infantry Brigade",
+   "ja": "歩兵第11旅団",
+   "arm": "bde",
+   "home": "Kumamoto",
+   "from": "1937-08",
+   "to": "1939-08",
+   "note": "Senshi Sosho prints the composition of the 6th Division for the August 1937 North China dispatch: 11th Brigade with the 13th and 47th Infantry, 36th Brigade with the 23rd and 45th [[bk:senshi-086:238-239]]; its make-up on 1 May 1938 has the same pairs [[bk:senshi-089:50-51]]. Its commander led the Sakai Detachment in the Anhui and Hubei fighting of 1938 [[bk:senshi-089:130-131]], and the Chinese table of August 1939 still shows it with the 13th and 47th [[bk:guo-zhengmian:901]]. The end date is the last page read that names it; no page read dates its end.",
+   "approx": true
+  },
+  {
+   "name": "36th Infantry Brigade",
+   "ja": "歩兵第36旅団",
+   "arm": "bde",
+   "home": "Kagoshima",
+   "from": "1937-08",
+   "to": "1939-08",
+   "note": "Senshi Sosho prints the composition of the 6th Division for the August 1937 North China dispatch: 11th Brigade with the 13th and 47th Infantry, 36th Brigade with the 23rd and 45th [[bk:senshi-086:238-239]]; its make-up on 1 May 1938 has the same pairs [[bk:senshi-089:50-51]]. Its commander Maj. Gen. Ushijima led the Ushijima Detachment west of Mentougou in August 1937 [[bk:senshi-086:238-239]] and the Inoue Detachment (36th Brigade, 45th Infantry) at Wuning in March 1939 [[bk:senshi-089:360-361]]; the Chinese table of August 1939 lists it [[bk:guo-zhengmian:901]]. The end date is the last page read that names it; no page read dates its end.",
+   "approx": true
+  }
  ]
 }

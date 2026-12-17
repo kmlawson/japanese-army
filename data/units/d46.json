@@ -110,7 +110,13 @@
   "bk:macarthur-2a:252",
   "bk:macarthur-2a:254",
   "bk:ness-1:142",
-  "bk:ness-1:51"
+  "bk:ness-1:51",
+  "bk:hata-jiten:363",
+  "bk:hata-jiten:364",
+  "bk:macarthur-2b:584",
+  "bk:ness-1:195",
+  "bk:rottman-usmc:357",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "EN lands the 123rd Infantry on Sumba in late November 1943; JA says Sumbawa, before or about two months ahead of the 147th.",
@@ -121,5 +127,45 @@
   "Where the division sat: EN and JA name Sumbawa and Sumba. Ness has it on Soemba from October 1943 and on Flores from January 1945 [[bk:ness-1:144]]. MacArthur's text has it on Soemba from February 1944 [[bk:macarthur-2a:252]], and Plate 64 shows it at Flores on 21 April 1944 [[bk:macarthur-2a:254]]. Neither book names Sumbawa.",
   "Order A-106: Ness dates the War Office order to 16 November 1943 on one page [[bk:ness-1:142]] and 18 November on another [[bk:ness-1:51]].",
   "End of the war: Hata's table of end-of-war units gives Taiping, Malaya, as the division's last location [[bk:hata-jiten:504]]; EN and JA, used here, say Kluang."
+ ],
+ "roster": [
+  {
+   "name": "123rd Infantry",
+   "ja": "歩兵第123連隊",
+   "arm": "inf",
+   "home": "Kumamoto",
+   "from": "1943-05-04",
+   "to": null,
+   "note": "In the 66th Independent Infantry Group (123rd, 145th, 147th), whose regiments went to form the division [[bk:ness-1:195]]. Ness and Hata both give the division's raising as 4 May 1943 [[bk:ness-1:38]]; [[bk:hata-jiten:504]]; the site uses 14 May. No page read gives the date this regiment joined it, so the date shown is the raising date, not a joining date. Hata's commander table heads it '106D to 46D' [[bk:hata-jiten:363]]. Listed with the division in Hata's end-of-war table, whose last place for the division is Taiping, Malaya [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "145th Infantry",
+   "ja": "歩兵第145連隊",
+   "arm": "inf",
+   "home": "Kagoshima",
+   "from": "1943-05-04",
+   "to": null,
+   "note": "In the 66th Independent Infantry Group (123rd, 145th, 147th), whose regiments went to form the division [[bk:ness-1:195]]. Ness and Hata both give the division's raising as 4 May 1943 [[bk:ness-1:38]]; [[bk:hata-jiten:504]]; the site uses 14 May. No page read gives the date this regiment joined it, so the date shown is the raising date, not a joining date. Hata's commander table heads it '106D to 46D' [[bk:hata-jiten:364]]. Ness says the 46th went to Soemba in October 1943 without it and that it was shipped to Iwo Jima and destroyed with the island garrison [[bk:ness-1:144]]. MacArthur's Reports say the 46th Division (less the 145th Infantry) reinforced the Banda-Flores sector in February 1944 [[bk:macarthur-2a:252]], and place the regiment under the 109th Division in the Ogasawara group [[bk:macarthur-2b:584]]; Rottman gives it 2,300 men on Iwo Jima [[bk:rottman-usmc:357]]. No page read dates the regiment's move to the Bonins; the existing regimentNote's 'June 1944' has no page behind it. Hata marks its commander as killed or dead on 22 March 1945 [[bk:hata-jiten:364]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-02",
+     "to": null,
+     "place": null,
+     "note": "Not with the division on Soemba by February 1944 [[bk:macarthur-2a:252]]; on Iwo Jima under the 109th Division by early 1945 [[bk:macarthur-2b:584]]; [[bk:rottman-usmc:357]]. No page read says when it left the division, and the February 1944 date is only the first page that shows it absent."
+    }
+   ]
+  },
+  {
+   "name": "147th Infantry",
+   "ja": "歩兵第147連隊",
+   "arm": "inf",
+   "home": "Miyazaki (Miyakonojo)",
+   "from": "1943-05-04",
+   "to": null,
+   "note": "In the 66th Independent Infantry Group (123rd, 145th, 147th), whose regiments went to form the division [[bk:ness-1:195]]. Ness and Hata both give the division's raising as 4 May 1943 [[bk:ness-1:38]]; [[bk:hata-jiten:504]]; the site uses 14 May. No page read gives the date this regiment joined it, so the date shown is the raising date, not a joining date. Hata's commander table heads it '106D to 46D' [[bk:hata-jiten:364]]. Listed with the division in Hata's end-of-war table [[bk:hata-jiten:504]]; the division's stay on Soemba, Flores and in Malaya follows Ness [[bk:ness-1:144]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. The handbook prints 'Miyazaki (Miyakonojo)'.",
+   "approx": true
+  }
  ]
 }

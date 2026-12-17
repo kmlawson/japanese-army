@@ -235,6 +235,13 @@
    ],
    "parents": [
     {
+     "id": "c-ac31",
+     "from": "1938-06",
+     "src": [
+      "bk:qi-nra-yange:482"
+     ]
+    },
+    {
      "id": "c-ag4",
      "from": "1939-01",
      "src": [
@@ -626,19 +633,20 @@
     {
      "from": "1942-08-15",
      "to": "1942-09-04",
-     "place": "North of the railway, Xindeng, Jiande and Shouchang, northern Zhejiang",
+     "place": "Chong'an, Fujian",
      "ll": [
-      119.4,
-      29.8
+      118.017,
+      27.767
      ],
      "q": "sure",
-     "r": 60,
+     "r": 0,
      "ev": "zhegan",
-     "note": "Its 28th Army (less the Reserve 5th Division) and the 1st Guerrilla Column operated north of the Zhejiang-Jiangxi railway; headquarters was at Chong'an in Fujian. It was ordered on 24 August to send a force toward Jinxian and Lijiadu. [[bk:guo-zhengmian:p1118]] [[bk:guo-zhengmian:p1119]]",
+     "note": "Its 28th Army (less the Reserve 5th Division) and the 1st Guerrilla Column operated north of the Zhejiang-Jiangxi railway; headquarters was at Chong'an in Fujian. It was ordered on 24 August to send a force toward Jinxian and Lijiadu. [[bk:guo-zhengmian:p1118]] [[bk:guo-zhengmian:p1119]] Headquarters at Chong'an in Fujian [[bk:guo-zhengmian:p1118]][[bk:guo-zhengmian:p1119]].",
      "src": [
       "bk:guo-zhengmian:p1118",
       "bk:guo-zhengmian:p1119"
-     ]
+     ],
+     "hq": true
     }
    ],
    "note": "Shangguan Yunxiang's army group, later under Li Mo'an; the 28th Army was its main force in northern Zhejiang in 1942.",
@@ -657,19 +665,20 @@
     {
      "from": "1942-08-15",
      "to": "1942-09-04",
-     "place": "Shexian to Shitai and north of the railway, southern Anhui and western Zhejiang",
+     "place": "Qiankou, west of Shexian, Anhui",
      "ll": [
-      117.9,
-      30.0
+      118.295,
+      29.871
      ],
      "q": "sure",
-     "r": 70,
+     "r": 0,
      "ev": "zhegan",
-     "note": "Its headquarters was at Qiankou west of Shexian; the 21st Army massed north of the railway at Qigong and Sanyaqiao and the 50th Army stood at Shitai and Qiuchuan. On 24 August the 21st Army was ordered to join the 49th in taking Quzhou. [[bk:guo-zhengmian:p1118]] [[bk:guo-zhengmian:p1119]]",
+     "note": "Its headquarters was at Qiankou west of Shexian; the 21st Army massed north of the railway at Qigong and Sanyaqiao and the 50th Army stood at Shitai and Qiuchuan. On 24 August the 21st Army was ordered to join the 49th in taking Quzhou. [[bk:guo-zhengmian:p1118]] [[bk:guo-zhengmian:p1119]] Headquarters at Qiankou, west of Shexian [[bk:guo-zhengmian:p1118]][[bk:guo-zhengmian:p1119]].",
      "src": [
       "bk:guo-zhengmian:p1118",
       "bk:guo-zhengmian:p1119"
-     ]
+     ],
+     "hq": true
     }
    ],
    "note": "Tang Shizun's army group in southern Anhui (21st, 28th and 50th Armies in winter 1944).",

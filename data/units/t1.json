@@ -102,7 +102,15 @@
   "bk:ness-1:65",
   "bk:drea-service:7",
   "bk:hayashi-kogun:45",
-  "bk:ness-1:184"
+  "bk:ness-1:184",
+  "bk:senshi-073:108",
+  "bk:hata-jiten:508",
+  "bk:macarthur-2b:479",
+  "bk:ness-1:308",
+  "bk:ness-1:306",
+  "bk:ness-1:316",
+  "bk:ness-1:305",
+  "bk:ness-1:307"
  ],
  "uncertain": [
   "There is no code for the Mechanised Army (Kikōgun), the division's first parent, so Kwantung Army is used for the first stay. Ness says it was disbanded in November 1943 and the division went to 3rd Army [[bk:ness-1:297]]; that stay is added from Ness.",
@@ -112,5 +120,74 @@
   "Hayashi gives two dates for the order to bring the 1st Tank Division home from Manchuria: 16 January 1945, together with the 11th, 25th and 57th Divisions [[bk:hayashi-kogun:171]], and March 1945 [[bk:hayashi-kogun:156]]. The stay starts in March 1945 as before; the arrival date itself is not given by either passage. Ness says April in one place [[bk:ness-1:65]] and March in another [[bk:ness-1:184]], and Senshi 073 gives 15 March for the 1st Tank Division [[bk:senshi-073:268]]; these are order dates, and no source gives the division's arrival.",
   "Dunnigan and Nofi say the division was activated in August 1942 from the 1st Tank Group and the 1st Cavalry Brigade Group [[bk:dunnigan-encyc:332]]; this page keeps 24 June 1942 and the 1st Tank Group alone. The two books also differ on its fate: Dunnigan has it disbanded at the end of the war, this page has it demobilised at Tochigi.",
   "Hayashi's mid-1942 redeployment plan puts the 1st Armoured Division at Mudanjiang and the 2nd at Poli [[bk:hayashi-kogun:45]]; the stay keeps Ning'an, the 1st Tank Group's station."
+ ],
+ "roster": [
+  {
+   "name": "1st Tank Regiment",
+   "ja": "戦車第1連隊",
+   "arm": "tank",
+   "home": null,
+   "from": "1942-06-24",
+   "to": null,
+   "note": "With the 5th in the 1st Tank Brigade from the division's formation on 24 June 1942 [[bk:ness-1:294]]. Senshi names it first among the regiments of the 1st Tank Division in the Mechanised Army's order of September 1942 [[bk:senshi-073:108]]. Hata's table of divisions at the end of the war lists it [[bk:hata-jiten:508]], and Ness shows it still in the division in March 1945 [[bk:ness-1:298]]."
+  },
+  {
+   "name": "5th Tank Regiment",
+   "ja": "戦車第5連隊",
+   "arm": "tank",
+   "home": null,
+   "from": "1942-06-24",
+   "to": null,
+   "note": "In the 1st Tank Brigade with the 1st from 24 June 1942 [[bk:ness-1:294]]; named with the 1st in Senshi's September 1942 order [[bk:senshi-073:108]]. Hata's table of divisions at the end of the war lists it [[bk:hata-jiten:508]], and Ness shows it still in the division in March 1945 [[bk:ness-1:298]]."
+  },
+  {
+   "name": "3rd Tank Regiment",
+   "ja": "戦車第3連隊",
+   "arm": "tank",
+   "home": null,
+   "from": "1942-06-24",
+   "to": "1944-04",
+   "note": "Ness puts it in the 2nd Tank Brigade with the 9th from 24 June 1942 [[bk:ness-1:294]] and says the division lost it to duty in China in April 1944, leaving two tank regiments [[bk:ness-1:298]]; Hata's table of divisions at the end of the war still lists it under the division [[bk:hata-jiten:508]], and the Japanese article puts it with the 11th Army in China from 1944 [[ja:戦車第1師団 (日本軍)]]. Senshi's order of September 1942 lists the 3rd and 9th Tank Regiments under the 2nd Tank Division instead [[bk:senshi-073:108]]. Ness, Hata and the Japanese article place them in the 1st, and the 2nd Tank Division's own regiments on Luzon were the 6th, 7th and 10th [[bk:macarthur-2b:479]], so the 1st is followed; no page read explains Senshi's list. The month is Ness's."
+  },
+  {
+   "name": "9th Tank Regiment",
+   "ja": "戦車第9連隊",
+   "arm": "tank",
+   "home": null,
+   "from": "1942-06-24",
+   "to": "1944-04",
+   "note": "In the 2nd Tank Brigade with the 3rd from 24 June 1942 [[bk:ness-1:294]]. The Japanese article has it joining the 31st Army for Saipan in April 1944 [[ja:戦車第1師団 (日本軍)]]; Ness dates its removal from the division to February 1944 [[bk:ness-1:297]] and elsewhere to May 1944, when it left for the Pacific [[bk:ness-1:308]]; its strength table is dated 15 May 1944 [[bk:ness-1:306]]. April is followed, as on the division's page. Senshi's order of September 1942 lists it under the 2nd Tank Division instead (see the 3rd Tank Regiment) [[bk:senshi-073:108]].",
+   "approx": true
+  },
+  {
+   "name": "1st Mobile Infantry Regiment",
+   "ja": "機動歩兵第1連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1942-06-24",
+   "to": null,
+   "note": "The division's single motorised infantry regiment: Ness lists a mechanised infantry regiment of 3,029 men in the 1942 establishment [[bk:ness-1:296]], and Senshi names the 1st Mobile Infantry in the Mechanised Army's order of September 1942, which completed the division's formation [[bk:senshi-073:108]]. No page read gives the regiment's own date of joining; 24 June is the division's date. Ness shows it with the division in March 1945 [[bk:ness-1:298]].",
+   "approx": true
+  },
+  {
+   "name": "1st Mobile Artillery Regiment",
+   "ja": "機動砲兵第1連隊",
+   "arm": "art",
+   "home": null,
+   "from": "1942-06-24",
+   "to": null,
+   "note": "Named with the 1st Mobile Infantry in Senshi's order of September 1942 [[bk:senshi-073:108]]; Ness says the 1st Independent Field Artillery Regiment was broken up in July 1942 to give cadres to the artillery of the 1st and 2nd Armored Divisions [[bk:ness-1:316]]. No page read gives its own date of joining. Ness's table of the division in March 1945 lists a mechanised field artillery regiment of 1,506 authorised men [[bk:ness-1:298]].",
+   "approx": true
+  },
+  {
+   "name": "1st Tank Division Reconnaissance Unit (later 26th Tank Regiment)",
+   "ja": "戦車第1師団捜索隊",
+   "arm": "cav",
+   "home": null,
+   "from": "1942-06-24",
+   "to": "1944-06",
+   "note": "A reconnaissance unit of 551 men was part of the 1942 establishment [[bk:ness-1:296]]. Ness says it was redesignated the 26th Tank Regiment when the Mechanized Army headquarters was dissolved [[bk:ness-1:305]], and that in June 1944 the 26th embarked for Saipan, was sent on to Iwo Jima and was destroyed there [[bk:ness-1:307]]. The Japanese article says it went to the 109th Division [[ja:戦車第1師団 (日本軍)]]. The end date is the month it sailed; no page read gives the day it left the division.",
+   "approx": true
+  }
  ]
 }

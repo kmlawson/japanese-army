@@ -179,7 +179,15 @@
     "bk:senshi-055:2",
     "bk:ness-1:83",
     "bk:ness-1:113",
-    "bk:guo-zhengmian:p1024"
+    "bk:guo-zhengmian:p1024",
+    "bk:hata-jiten:360",
+    "bk:hata-jiten:361",
+    "bk:hata-jiten:504",
+    "bk:macarthur-2a:111",
+    "bk:macarthur-2a:112",
+    "bk:ness-1:44",
+    "bk:senshi-005:198-199",
+    "bk:senshi-030:652-653"
   ],
   "uncertain": [
     "EN says the whole division landed at Lingayen on 26 February 1942 and reached Indochina only in December 1943. JA and the Philippines campaign pages show only the Nagano Detachment there; JA followed.",
@@ -193,5 +201,53 @@
     "Where the division stood in 1941: the stay list earlier had it back at Xuzhou from 20 June 1941 under 12th Army, and 'lent' to 1st Army for the Zhongtiao offensive [[ja:第21師団 (日本軍); en:Battle of South Shanxi]]. The Japanese official history has the 17th Division replacing the 21st in the Subei-Wanbei garrison (the printed text is garbled here and reads 'Jibei, Yubei'; Subei-Wanbei is taken from the Chinese account) and the 21st taken directly under the North China Area Army [[bk:senshi-090:370-371]]; the Chinese official histories put it at Wenxian-Qinyang from spring and list it under the Front Army, not 1st Army, in the May 1941 order of battle [[bk:guo-zhengmian:p0963]]; [[bk:hsu-chang:353]]. The stays now follow the Japanese and Chinese accounts; the exact date of the move (between February and May) is not given. Nothing read here shows it back at Xuzhou after June 1941.",
     "Commander: Chinese order-of-battle tables write the 21st's commander as 田中久一 (Tanaka Hisakazu) in 1941 and give 三國直福 (Mikuni Naotomi) for 1945 [[bk:guo-zhengmian:p0973]]; [[bk:guo-zhengmian:p1024]]; [[bk:guo-zhengmian:p1305]]. This supports the reading Hisakazu over Hayashi's Hisaichi.",
     "The Chinese history has the 83rd Infantry of the 21st Division (reinforced with an infantry battalion, artillery and engineers) advance from Langson on Longzhou, Ningming and Mingjiang and meet the 22nd Division at Suilu on 10 December 1944 [[bk:guo-zhengmian:p1291]], which fits the 10 December link-up in the story; the division is described there as stationed in Vietnam, not as the Ichinomiya Detachment of the Japanese account."
+  ],
+  "roster": [
+    {
+      "name": "62nd Infantry",
+      "ja": "歩兵第62連隊",
+      "arm": "inf",
+      "home": "富山",
+      "from": "1938-04-04",
+      "to": null,
+      "note": "Hata dates the division 4 April 1938, raised at Kanazawa [[bk:hata-jiten:504]], and the official history prints the army order that formed it and four other divisions on that day [[bk:senshi-089:4]]. The division had three infantry regiments from the start. No page read gives the regiment's own raising date. Hata's regimental table heads it \"21D\" with no transfer [[bk:hata-jiten:360]]; Ness lists it in the 21st on 7 December 1941 [[bk:ness-1:44]] and Hata lists it in the division in August 1945 [[bk:hata-jiten:504]]. It was the infantry of the Nagano Detachment, which Southern Army diverted to the Philippines in February 1942 [[bk:senshi-005:198-199]]. Depot as Japanese Wikipedia's list of the division's final composition prints it [[ja:第21師団 (日本軍)]]; the May 1944 US handbook gives none.",
+      "approx": true,
+      "detached": [
+        {
+          "from": "1942-02",
+          "to": null,
+          "place": "Luzon",
+          "note": "Nagano Detachment: the 21st Infantry Group headquarters and the 62nd Infantry reinforced, landed at Lingayen on 26 February 1942 (see x-nagano) [[bk:macarthur-2a:111]][[bk:macarthur-2a:112]]. The Japanese Wikipedia article says only that the division passed to the Indochina Dispatch Army in December 1942 [[ja:第21師団 (日本軍)]]; no page read says when the 62nd rejoined it."
+        }
+      ]
+    },
+    {
+      "name": "82nd Infantry",
+      "ja": "歩兵第82連隊",
+      "arm": "inf",
+      "home": "富山",
+      "from": "1938-04-04",
+      "to": null,
+      "note": "Hata dates the division 4 April 1938, raised at Kanazawa [[bk:hata-jiten:504]], and the official history prints the army order that formed it and four other divisions on that day [[bk:senshi-089:4]]. The division had three infantry regiments from the start. No page read gives the regiment's own raising date. Hata's regimental table heads it \"21D\" with no transfer [[bk:hata-jiten:361]]; Ness lists it in the 21st on 7 December 1941 [[bk:ness-1:44]] and Hata lists it in the division in August 1945 [[bk:hata-jiten:504]]. Its third battalion went with the Ichinomiya Detachment over the Indochina border on 28 November 1944 [[bk:senshi-030:652-653]]. Depot as Japanese Wikipedia's list of the division's final composition prints it [[ja:第21師団 (日本軍)]]; the May 1944 US handbook gives none.",
+      "approx": true
+    },
+    {
+      "name": "83rd Infantry",
+      "ja": "歩兵第83連隊",
+      "arm": "inf",
+      "home": "金沢",
+      "from": "1938-04-04",
+      "to": null,
+      "note": "Hata dates the division 4 April 1938, raised at Kanazawa [[bk:hata-jiten:504]], and the official history prints the army order that formed it and four other divisions on that day [[bk:senshi-089:4]]. The division had three infantry regiments from the start. No page read gives the regiment's own raising date. Hata's regimental table heads it \"21D\" with no transfer [[bk:hata-jiten:361]]; Ness lists it in the 21st on 7 December 1941 [[bk:ness-1:44]] and Hata lists it in the division in August 1945 [[bk:hata-jiten:504]]. Depot as Japanese Wikipedia's list of the division's final composition prints it [[ja:第21師団 (日本軍)]]; the May 1944 US handbook gives none.",
+      "approx": true,
+      "detached": [
+        {
+          "from": "1944-11-28",
+          "to": null,
+          "place": null,
+          "note": "The Ichinomiya Detachment, built on this regiment under its commander Col. Ichinomiya (一宮基; no reading is printed), crossed the Indochina border on 28 November 1944 for the Nanning operation [[bk:senshi-030:652-653]]. No page read says when it returned."
+        }
+      ]
+    }
   ]
 }

@@ -105,7 +105,17 @@
     "bk:dunnigan-encyc:332",
     "bk:dunnigan-encyc:359",
     "bk:hata-jiten:11",
-    "bk:hata-jiten:91"
+    "bk:hata-jiten:91",
+    "bk:ness-1:156",
+    "bk:hata-jiten:506",
+    "bk:ness-1:155",
+    "bk:ness-1:158",
+    "bk:ness-1:144",
+    "bk:hata-jiten:364",
+    "bk:ness-1:157",
+    "bk:macarthur-2b:584",
+    "bk:ness-1:307",
+    "bk:hata-jiten:108"
   ],
   "uncertain": [
     "JA says the division was placed under the Ogasawara Group, directly under Imperial Headquarters, when it was formed in May 1944 [[ja:第109師団 (日本軍)]]; EN says it was assigned to 31st Army [[en:109th Division (Imperial Japanese Army)]]. Both are shown in sequence. No source used here dates the change, so the second stay starts in July 1944 as an estimate, after the fall of Saipan, where the 31st Army's chief of staff was killed on 18 July [[bk:hata-jiten:11]].",
@@ -118,5 +128,197 @@
     "Dunnigan says the division was activated on Iwo Jima 'in late 1944' [[bk:dunnigan-encyc:332; bk:dunnigan-encyc:293]]; JA, EN and Hayashi's digest place its raising in May 1944 [[bk:hayashi-kogun:229]], which is kept.",
     "Rottman puts the Iwo Jima force under 31st Army headquarters, on Truk, with the 109th Division doubling as the Bonin District Group [[bk:rottman-usmc:357]]. That conflicts with the Imperial Headquarters stay from July 1944; Hayashi shows the Ogasawara District Group as a separate district group headed by the 109th Division commander [[bk:hayashi-kogun:106]]. The 31st Army reading is kept in the first stay only.",
     "Hayashi's garrison figure (17,500 army, 5,500 navy) [[bk:hayashi-kogun:137]] and Rottman's alternative (13,586 army, 7,347 navy) [[bk:rottman-usmc:357]] differ; see the strength note."
+  ],
+  "roster": [
+    {
+      "name": "1st Mixed Brigade",
+      "ja": null,
+      "arm": "bde",
+      "home": null,
+      "from": "1944-05-22",
+      "to": null,
+      "note": "Ness says the troops on Chichijima were reorganised into the 1st Mixed Brigade, those on Iwo Jima into the 2nd Mixed Brigade and those on Hahajima into the 1st Mixed Regiment, as a consolidation of command of the Bonin troops [[bk:ness-1:156]]. Rottman's list heads the division with the 1st Mixed Brigade on Chichijima [[bk:rottman-usmc:357]]. Hata dates the division 22 May 1944 [[bk:hata-jiten:506]]; no page read gives the brigade's own date, so the division's raising date is shown. Tachibana, who led it, took over the division after Kuribayashi [[bk:hata-jiten:91]].",
+      "approx": true
+    },
+    {
+      "name": "2nd Mixed Brigade",
+      "ja": null,
+      "arm": "bde",
+      "home": null,
+      "from": "1944-05-22",
+      "to": "1945-03-26",
+      "note": "Troops on Iwo Jima formed the 2nd Mixed Brigade [[bk:ness-1:156]]. Rottman lists it with the 309th to 312th and 314th Independent Infantry Battalions and the 313th, and gives it 5,200 men with its artillery battalion [[bk:rottman-usmc:357]]. The date shown is the division's raising date [[bk:hata-jiten:506]], not the brigade's own. Organised resistance on Iwo Jima ended on 26 March 1945 [[bk:rottman-usmc:357]]; no page read gives the brigade's own end date.",
+      "approx": true
+    },
+    {
+      "name": "1st Mixed Regiment",
+      "ja": null,
+      "arm": "inf",
+      "home": null,
+      "from": "1944-05-22",
+      "to": null,
+      "note": "Troops on Hahajima became the 1st Mixed Regiment, of two infantry battalions [[bk:ness-1:155;bk:ness-1:156]]. It is not in Hata's table of independent infantry battalions [[bk:hata-jiten:506]]. The date shown is the division's raising date, not the regiment's own.",
+      "approx": true
+    },
+    {
+      "name": "303rd Independent Infantry Battalion",
+      "ja": "独立歩兵第303大隊",
+      "arm": "ib",
+      "home": null,
+      "from": "1944-05-22",
+      "to": null,
+      "note": "Hata lists independent infantry battalions 303 to 314 as the division's components, raised 22 May 1944, with Chichijima as its last place in August 1945 [[bk:hata-jiten:506]]. He does not split the battalions between the two mixed brigades, and no page read says which brigade this battalion served in. The division's raising date is shown, not the battalion's own.",
+      "approx": true
+    },
+    {
+      "name": "304th Independent Infantry Battalion",
+      "ja": "独立歩兵第304大隊",
+      "arm": "ib",
+      "home": null,
+      "from": "1944-05-22",
+      "to": null,
+      "note": "Hata lists independent infantry battalions 303 to 314 as the division's components, raised 22 May 1944, with Chichijima as its last place in August 1945 [[bk:hata-jiten:506]]. He does not split the battalions between the two mixed brigades, and no page read says which brigade this battalion served in. The division's raising date is shown, not the battalion's own.",
+      "approx": true
+    },
+    {
+      "name": "305th Independent Infantry Battalion",
+      "ja": "独立歩兵第305大隊",
+      "arm": "ib",
+      "home": null,
+      "from": "1944-05-22",
+      "to": null,
+      "note": "Hata lists independent infantry battalions 303 to 314 as the division's components, raised 22 May 1944, with Chichijima as its last place in August 1945 [[bk:hata-jiten:506]]. He does not split the battalions between the two mixed brigades, and no page read says which brigade this battalion served in. The division's raising date is shown, not the battalion's own.",
+      "approx": true
+    },
+    {
+      "name": "306th Independent Infantry Battalion",
+      "ja": "独立歩兵第306大隊",
+      "arm": "ib",
+      "home": null,
+      "from": "1944-05-22",
+      "to": null,
+      "note": "Hata lists independent infantry battalions 303 to 314 as the division's components, raised 22 May 1944, with Chichijima as its last place in August 1945 [[bk:hata-jiten:506]]. He does not split the battalions between the two mixed brigades, and no page read says which brigade this battalion served in. The division's raising date is shown, not the battalion's own.",
+      "approx": true
+    },
+    {
+      "name": "307th Independent Infantry Battalion",
+      "ja": "独立歩兵第307大隊",
+      "arm": "ib",
+      "home": null,
+      "from": "1944-05-22",
+      "to": null,
+      "note": "Hata lists independent infantry battalions 303 to 314 as the division's components, raised 22 May 1944, with Chichijima as its last place in August 1945 [[bk:hata-jiten:506]]. He does not split the battalions between the two mixed brigades, and no page read says which brigade this battalion served in. The division's raising date is shown, not the battalion's own.",
+      "approx": true
+    },
+    {
+      "name": "308th Independent Infantry Battalion",
+      "ja": "独立歩兵第308大隊",
+      "arm": "ib",
+      "home": null,
+      "from": "1944-05-22",
+      "to": null,
+      "note": "Hata lists independent infantry battalions 303 to 314 as the division's components, raised 22 May 1944, with Chichijima as its last place in August 1945 [[bk:hata-jiten:506]]. He does not split the battalions between the two mixed brigades, and no page read says which brigade this battalion served in. The division's raising date is shown, not the battalion's own.",
+      "approx": true
+    },
+    {
+      "name": "309th Independent Infantry Battalion",
+      "ja": "独立歩兵第309大隊",
+      "arm": "ib",
+      "home": null,
+      "from": "1944-05-22",
+      "to": "1945-03-26",
+      "note": "Hata lists independent infantry battalions 303 to 314 as the division's components, raised 22 May 1944, with Chichijima as its last place in August 1945 [[bk:hata-jiten:506]]. Rottman puts the 309th to 314th in the 2nd Mixed Brigade on Iwo Jima [[bk:rottman-usmc:357]]. No page read gives a battalion's own raising date; the division's date is shown. Hata's table still lists the battalion in August 1945 although the Iwo Jima garrison was destroyed; the end date shown is the end of organised resistance on 26 March 1945 [[bk:rottman-usmc:357]], not a date given for this battalion. Ness mentions a fourth company of 202 men raised in January 1945 in this battalion [[bk:ness-1:158]].",
+      "approx": true
+    },
+    {
+      "name": "310th Independent Infantry Battalion",
+      "ja": "独立歩兵第310大隊",
+      "arm": "ib",
+      "home": null,
+      "from": "1944-05-22",
+      "to": "1945-03-26",
+      "note": "Hata lists independent infantry battalions 303 to 314 as the division's components, raised 22 May 1944, with Chichijima as its last place in August 1945 [[bk:hata-jiten:506]]. Rottman puts the 309th to 314th in the 2nd Mixed Brigade on Iwo Jima [[bk:rottman-usmc:357]]. No page read gives a battalion's own raising date; the division's date is shown. Hata's table still lists the battalion in August 1945 although the Iwo Jima garrison was destroyed; the end date shown is the end of organised resistance on 26 March 1945 [[bk:rottman-usmc:357]], not a date given for this battalion.",
+      "approx": true
+    },
+    {
+      "name": "311th Independent Infantry Battalion",
+      "ja": "独立歩兵第311大隊",
+      "arm": "ib",
+      "home": null,
+      "from": "1944-05-22",
+      "to": "1945-03-26",
+      "note": "Hata lists independent infantry battalions 303 to 314 as the division's components, raised 22 May 1944, with Chichijima as its last place in August 1945 [[bk:hata-jiten:506]]. Rottman puts the 309th to 314th in the 2nd Mixed Brigade on Iwo Jima [[bk:rottman-usmc:357]]. No page read gives a battalion's own raising date; the division's date is shown. Hata's table still lists the battalion in August 1945 although the Iwo Jima garrison was destroyed; the end date shown is the end of organised resistance on 26 March 1945 [[bk:rottman-usmc:357]], not a date given for this battalion.",
+      "approx": true
+    },
+    {
+      "name": "312th Independent Infantry Battalion",
+      "ja": "独立歩兵第312大隊",
+      "arm": "ib",
+      "home": null,
+      "from": "1944-05-22",
+      "to": "1945-03-26",
+      "note": "Hata lists independent infantry battalions 303 to 314 as the division's components, raised 22 May 1944, with Chichijima as its last place in August 1945 [[bk:hata-jiten:506]]. Rottman puts the 309th to 314th in the 2nd Mixed Brigade on Iwo Jima [[bk:rottman-usmc:357]]. No page read gives a battalion's own raising date; the division's date is shown. Hata's table still lists the battalion in August 1945 although the Iwo Jima garrison was destroyed; the end date shown is the end of organised resistance on 26 March 1945 [[bk:rottman-usmc:357]], not a date given for this battalion.",
+      "approx": true
+    },
+    {
+      "name": "313th Independent Infantry Battalion",
+      "ja": "独立歩兵第313大隊",
+      "arm": "ib",
+      "home": null,
+      "from": "1944-05-22",
+      "to": "1945-03-26",
+      "note": "Hata lists independent infantry battalions 303 to 314 as the division's components, raised 22 May 1944, with Chichijima as its last place in August 1945 [[bk:hata-jiten:506]]. Rottman puts the 309th to 314th in the 2nd Mixed Brigade on Iwo Jima [[bk:rottman-usmc:357]]. No page read gives a battalion's own raising date; the division's date is shown. Hata's table still lists the battalion in August 1945 although the Iwo Jima garrison was destroyed; the end date shown is the end of organised resistance on 26 March 1945 [[bk:rottman-usmc:357]], not a date given for this battalion.",
+      "approx": true
+    },
+    {
+      "name": "314th Independent Infantry Battalion",
+      "ja": "独立歩兵第314大隊",
+      "arm": "ib",
+      "home": null,
+      "from": "1944-05-22",
+      "to": "1945-03-26",
+      "note": "Hata lists independent infantry battalions 303 to 314 as the division's components, raised 22 May 1944, with Chichijima as its last place in August 1945 [[bk:hata-jiten:506]]. Rottman puts the 309th to 314th in the 2nd Mixed Brigade on Iwo Jima [[bk:rottman-usmc:357]]. No page read gives a battalion's own raising date; the division's date is shown. Hata's table still lists the battalion in August 1945 although the Iwo Jima garrison was destroyed; the end date shown is the end of organised resistance on 26 March 1945 [[bk:rottman-usmc:357]], not a date given for this battalion.",
+      "approx": true
+    },
+    {
+      "name": "145th Infantry",
+      "ja": "歩兵第145連隊",
+      "arm": "inf",
+      "home": null,
+      "from": null,
+      "to": "1945-03-26",
+      "note": "The regiment belonged to the 46th Division. Ness says the 46th went to Sumba in October 1943 without it and the 145th was shipped to Iwo Jima to strengthen the defences [[bk:ness-1:144]]; Hata's regiment table heads it '106D to 46D' [[bk:hata-jiten:364]]. Ness lists it, with the 26th Tank Regiment, among the units that brought Iwo Jima up to division strength [[bk:ness-1:157]], and the MacArthur Reports name it among units attached to the 109th Division [[bk:macarthur-2b:584]]. Rottman gives it 2,300 men [[bk:rottman-usmc:357]]. No page read gives the date it joined; the end date shown is the end of organised resistance [[bk:rottman-usmc:357]]. The depot named in the existing list is not in any page read.",
+      "approx": true
+    },
+    {
+      "name": "26th Tank Regiment",
+      "ja": "戦車第26連隊",
+      "arm": "tank",
+      "home": null,
+      "from": null,
+      "to": "1945-03-26",
+      "note": "Ness says the regiment embarked in June 1944 for Saipan and was rerouted to Iwo Jima on hearing of Saipan's fall, and was destroyed there [[bk:ness-1:307]]. Hata's biography has Nishi Takeichi taking command in March 1944 [[bk:hata-jiten:108]]. The MacArthur Reports list it with the Ogasawara Group [[bk:macarthur-2b:584]]; Rottman counts 19 tanks [[bk:rottman-usmc:357]]. Embarkation in June 1944 is not a joining date and no page read gives one, so none is shown; the end date is the end of organised resistance.",
+      "approx": true
+    },
+    {
+      "name": "12th Independent Mixed Regiment",
+      "ja": "独立混成第12連隊",
+      "arm": "inf",
+      "home": null,
+      "from": "1945-01",
+      "to": "1945-01",
+      "note": "A footnote of the MacArthur Reports on the perimeter forces of January 1945 says the Ogasawara Group was built around the 109th Division with the 145th Infantry, the 12th and 17th Independent Mixed Regiments and the 26th Tank Regiment [[bk:macarthur-2b:584]]. Rottman shows a battalion of the 17th on Chichijima [[bk:rottman-usmc:357]]. Only that one listing dates it; no joining or leaving date is given.",
+      "approx": true
+    },
+    {
+      "name": "17th Independent Mixed Regiment",
+      "ja": "独立混成第17連隊",
+      "arm": "inf",
+      "home": null,
+      "from": "1945-01",
+      "to": "1945-01",
+      "note": "A footnote of the MacArthur Reports on the perimeter forces of January 1945 says the Ogasawara Group was built around the 109th Division with the 145th Infantry, the 12th and 17th Independent Mixed Regiments and the 26th Tank Regiment [[bk:macarthur-2b:584]]. Rottman shows a battalion of the 17th on Chichijima [[bk:rottman-usmc:357]]. Only that one listing dates it; no joining or leaving date is given.",
+      "approx": true
+    }
   ]
 }

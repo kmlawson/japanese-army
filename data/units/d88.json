@@ -75,7 +75,13 @@
   "ja:キスカ島撤退作戦",
   "bk:ness-1:191",
   "bk:ness-1:62",
-  "bk:ness-1:180"
+  "bk:ness-1:180",
+  "bk:glantz-august-storm:232",
+  "bk:glantz-august-storm:233",
+  "bk:hata-jiten:358",
+  "bk:hata-jiten:363",
+  "bk:hata-jiten:505",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "EN says over 500 soldiers were killed trying to surrender; JA gives over 100 soldiers and over 500 civilians. JA followed.",
@@ -86,5 +92,37 @@
   "Ness's table of the division sums to about 20,000 men [[bk:ness-1:180]]; JA gives 20,388 on formation.",
   "Commander's given name: 峯木十一郎 is read Jūichirō here. Hayashi romanises the same family name as 'Juichiro Mineki' for the major general who commanded the Hokkai Garrison Unit in the Aleutians [[bk:hayashi-kogun:57]], and JA gives 峯木十一郎 both as Hokkai Garrison commander at Kiska and as 88th Division commander from 19 March 1945 [[ja:キスカ島撤退作戦; ja:第88師団 (日本軍)]]. Hata's biography prints といちろう for the same kanji [[bk:hata-jiten:141]]; the page follows Hayashi.",
   "Hayashi's list of the Fifth Area Army at the end of the war has the 88th at Toyohara, Sakhalin, with the 42nd, 91st, 89th and 7th Divisions, and says the Soviets invaded southern Sakhalin as well as Manchuria, North Korea and the Kurils [[bk:hayashi-kogun:163; bk:hayashi-kogun:175]]; no figures for the fighting there."
+ ],
+ "roster": [
+  {
+   "name": "25th Infantry",
+   "ja": "歩兵第25連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1945-02-28",
+   "to": null,
+   "note": "Split off from the 7th Division in July 1941 to form the core of the Karafuto Mixed Brigade [[bk:ness-1:191]]; Hata's regiment table heads it '7th Division, then Karafuto Mixed Brigade' [[bk:hata-jiten:358]]. In the 88th Division when the brigade was expanded into it in February 1945 [[bk:ness-1:180]], and with the 125th and 306th in Hata's table at the end of the war, last at Toyohara [[bk:hata-jiten:505]]. On 9 August 1945 it had two battalions at Maoka and one at Honto [[bk:glantz-august-storm:232]]. This page dates the division's raising 28 February 1945, as does Japanese Wikipedia [[ja:第88師団 (日本軍)]]; Hata's table has 19 March 1945 [[bk:hata-jiten:505]] and Ness has 15 February 1945 [[bk:ness-1:62]]. No page read gives the date this regiment joined it, so the date shown is this page's raising date.",
+   "approx": true
+  },
+  {
+   "name": "125th Infantry",
+   "ja": "歩兵第125連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1945-02-28",
+   "to": null,
+   "note": "Hata's regiment table heads it '57th Division, then 88th Division', with a first commander dated 1 August 1940 [[bk:hata-jiten:363]]. His own table of the end of the war, however, gives the 57th Division the 52nd, 117th and 132nd [[bk:hata-jiten:505]], and the US handbook of May 1944 lists the same three for it [[bk:tm1944:25]], so the heading does not show that the 125th ever served in the 57th. Ness has it a separate regiment holding southern Karafuto before the war and added to the Karafuto Mixed Brigade in May 1943 [[bk:ness-1:191]]; the page read does not date the move more closely. In Hata's table of the end of the war with the 25th and 306th [[bk:hata-jiten:505]]. On 9 August 1945 its three battalions held the Koton (Haramitog) fortified region [[bk:glantz-august-storm:232]]. This page dates the division's raising 28 February 1945, as does Japanese Wikipedia [[ja:第88師団 (日本軍)]]; Hata's table has 19 March 1945 [[bk:hata-jiten:505]] and Ness has 15 February 1945 [[bk:ness-1:62]]. No page read gives the date this regiment joined it, so the date shown is this page's raising date.",
+   "approx": true
+  },
+  {
+   "name": "306th Infantry",
+   "ja": "歩兵第306連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1945-02-28",
+   "to": null,
+   "note": "Ness has the 306th moved to Sakhalin in February 1945 so that the brigade could be strengthened and redesignated the 88th Division [[bk:ness-1:180]]. With the 25th and 125th in Hata's table of the end of the war, last at Toyohara [[bk:hata-jiten:505]]. On 9 August 1945 its battalions were at Haihoro, Sakahama and Odomari; Glantz's map places two of them differently [[bk:glantz-august-storm:233]]. This page dates the division's raising 28 February 1945, as does Japanese Wikipedia [[ja:第88師団 (日本軍)]]; Hata's table has 19 March 1945 [[bk:hata-jiten:505]] and Ness has 15 February 1945 [[bk:ness-1:62]]. No page read gives the date this regiment joined it, so the date shown is this page's raising date.",
+   "approx": true
+  }
  ]
 }

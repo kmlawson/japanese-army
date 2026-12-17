@@ -191,7 +191,13 @@
   "bk:hayashi-kogun:193",
   "bk:senshi-089:4",
   "bk:ness-1:28",
-  "bk:guo-zhengmian:p0691"
+  "bk:guo-zhengmian:p0691",
+  "bk:hata-jiten:360",
+  "bk:hata-jiten:361",
+  "bk:hata-jiten:504",
+  "bk:ness-1:202",
+  "bk:ness-1:276",
+  "bk:tm1944:24"
  ],
  "uncertain": [
   "The official history has the division landing at Shanghai on 2 August 1938, after joining the Central China order of battle on 15 July [[bk:senshi-089:114;bk:senshi-089:128]]. Chinese charts that list it at Wuhan in mid-July 1938 [[bk:hsu-chang:236]] are not followed; they are jumbled.",
@@ -204,5 +210,37 @@
   "Rottman describes the Torokina counter-landing of 7 November 1943 as a mixed 850-man unit from the 17th Division's 53rd and 54th Infantry, and the attack of 8-9 November as the 6th Division's, with the 17th Division named among the major units of 17th Army [[bk:rottman-usmc:299]]. The 'about a third to Bougainville' in the stay note is not tested by Rottman.",
   "The Chinese official account has the 17th taking over the Xuzhou garrison from the 21st Division just before the May 1941 Zhongtiaoshan campaign [[bk:guo-zhengmian:p0963]]; the official history has it lent from February and the main body leaving 11th Army in mid-March [[bk:senshi-090:352-353]], so the stay is dated March 1941. A Chinese book places the '17th Division' crossing the Yellow River at Zhongmou on 17 April 1944 [[bk:guo-zhengmian:p0691]]; the 17th had left China by then, so the 37th Division is probably meant and the claim is ignored.",
   "The \"raised\" date of 4 April 1938 is the date of the new formation [[bk:senshi-089:4;bk:ness-1:28]]. Hata also prints an earlier 17th Division from 30 November 1907 (first commander Ichinohe Hyoe), which garrisoned Manchuria from April 1915 to May 1917 and was abolished on 1 May 1925 in the Ugaki reduction [[bk:hata-jiten:347;bk:senshi-027:15;bk:hayashi-kogun:193]]."
+ ],
+ "roster": [
+  {
+   "name": "53rd Infantry",
+   "ja": "歩兵第53連隊",
+   "arm": "inf",
+   "home": "Tottori",
+   "from": "1938-04-04",
+   "to": null,
+   "note": "Hata dates the division 4 April 1938, raised at Himeji [[bk:hata-jiten:504]], and the official history prints the army order that formed it and four other divisions on that day [[bk:senshi-089:4]]. The division had three infantry regiments from the start. No page read gives the regiment's own raising date. Hata's regimental table heads it \"17D\" with no transfer [[bk:hata-jiten:360]]; Ness lists it in the 17th on 7 December 1941 [[bk:ness-1:44]] and Hata lists it in the division in August 1945 [[bk:hata-jiten:504]]. Depot as in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "54th Infantry",
+   "ja": "歩兵第54連隊",
+   "arm": "inf",
+   "home": "Okayama",
+   "from": "1938-04-04",
+   "to": null,
+   "note": "Hata dates the division 4 April 1938, raised at Himeji [[bk:hata-jiten:504]], and the official history prints the army order that formed it and four other divisions on that day [[bk:senshi-089:4]]. The division had three infantry regiments from the start. No page read gives the regiment's own raising date. Hata's regimental table heads it \"17D\" with no transfer [[bk:hata-jiten:360]]; Ness lists it in the 17th on 7 December 1941 [[bk:ness-1:44]] and Hata lists it in the division in August 1945 [[bk:hata-jiten:504]]. Depot as in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "81st Infantry",
+   "ja": "歩兵第81連隊",
+   "arm": "inf",
+   "home": "Kobe (Himeji)",
+   "from": "1938-04-04",
+   "to": "1944-07",
+   "note": "Hata dates the division 4 April 1938, raised at Himeji [[bk:hata-jiten:504]], and the official history prints the army order that formed it and four other divisions on that day [[bk:senshi-089:4]]. The division had three infantry regiments from the start. No page read gives the regiment's own raising date. Hata's regimental table heads it \"17D to 38BS\" [[bk:hata-jiten:361]]; Ness lists it in the 17th on 7 December 1941 [[bk:ness-1:44]]. Ness says the 38th Independent Mixed Brigade was activated on Bougainville in July 1944 around the 81st, then on detached duty from the 17th Division [[bk:ness-1:202]], and that the division received the 2nd and 6th Mixed Regiments in compensation [[bk:ness-1:276]]. No page read from a Japanese source dates the change; July 1944 is the brigade's activation date in Ness, not a transfer date. Hata's table of August 1945 still lists the 81st with the 17th [[bk:hata-jiten:504]], which does not fit his own \"to 38BS\" heading; both are shown here. Depot as in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  }
  ]
 }

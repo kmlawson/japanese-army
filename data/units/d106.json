@@ -182,7 +182,12 @@
   "bk:guo-zhengmian:p0751",
   "bk:guo-zhengmian:p0850",
   "bk:peattie-battle:161",
-  "bk:peattie-battle:210"
+  "bk:peattie-battle:210",
+  "bk:guo-zhengmian:p0739",
+  "bk:senshi-089:360-361",
+  "bk:guo-zhengmian:p0901",
+  "bk:senshi-089:386-387",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "EN says it was held on the Yangtze between Wuhu and Hukou in the winter of 1939-40 under 21st Army [[en:106th Division (Imperial Japanese Army)]]; JA sends it to Shantou under 21st Army from 29 December [[ja:第106師団 (日本軍)]]. JA's 13th Army page lists it at the end of 1939 [[ja:第13軍 (日本軍)]], so the 13th Army stay is kept and the November start is a guess. EN's 21st Army link for the Yangtze line looks garbled.",
@@ -210,5 +215,67 @@
    "1940-04",
    "Ordered demobilised on 9 March 1940 and abolished in April: a paper unit [[ja:第106師団 (日本軍)]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "111th Infantry Brigade",
+   "ja": "歩兵第111旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1938-05-20",
+   "to": "1940-04",
+   "note": "Followed the Hata Detachment at Madang on the Yangzi from 29 June 1938 [[bk:guo-zhengmian:p0739]]; held the 113th Infantry, and as the Yamachi Brigade took Gao'an on 2 April 1939 with the 147th [[bk:senshi-089:360-361]]. The 1939 Chinese table prints it as the 12th Brigade [[bk:guo-zhengmian:p0901]]; the official history's 111th is used. In September 1939 it formed the left column with the 113th Infantry [[bk:senshi-089:386-387]]. Hata dates the division 20 May 1938 and its abolition April 1940 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's, not the regiment's.",
+   "approx": true
+  },
+  {
+   "name": "136th Infantry Brigade",
+   "ja": "歩兵第136旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1938-05-20",
+   "to": "1940-04",
+   "note": "Held the 123rd and 145th Infantry on a Chinese table of the August 1939 Japanese order of battle [[bk:guo-zhengmian:p0901]]; no Japanese page read names it. Hata dates the division 20 May 1938 and its abolition April 1940 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's, not the regiment's.",
+   "approx": true
+  },
+  {
+   "name": "113th Infantry",
+   "ja": "歩兵第113連隊",
+   "arm": "inf",
+   "home": "Fukuoka",
+   "from": "1938-05-20",
+   "to": "1940-04",
+   "note": "Hata dates the division 20 May 1938 and its abolition April 1940 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's, not the regiment's. Its commander Col. Tanaka was killed on 6 August 1938 in the Lushan hills [[bk:senshi-089:133]]. Hata's table heads it '106D to 56D' [[bk:hata-jiten:362]]; the 56th Division was raised on 10 July 1940, and no page read dates the move. Depot as printed under the 56th Division in a May 1944 US handbook [[bk:tm1944:25]]; the existing page gives Kumamoto.",
+   "approx": true
+  },
+  {
+   "name": "123rd Infantry",
+   "ja": "歩兵第123連隊",
+   "arm": "inf",
+   "home": "Kumamoto",
+   "from": "1938-05-20",
+   "to": "1940-04",
+   "note": "Hata dates the division 20 May 1938 and its abolition April 1940 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's, not the regiment's. In September 1939 it was sent as a brigade group to Wuning and took Sandu on 4 October [[bk:senshi-089:386-387]]. Hata's table heads it '106D to 46D' [[bk:hata-jiten:363]]; the 46th Division's raising date is not a transfer date. Depot as printed under the 46th Division in a May 1944 US handbook, where the order of towns follows the regiment numbers [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "145th Infantry",
+   "ja": "歩兵第145連隊",
+   "arm": "inf",
+   "home": "Kagoshima",
+   "from": "1938-05-20",
+   "to": "1940-04",
+   "note": "Hata dates the division 20 May 1938 and its abolition April 1940 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's, not the regiment's. Its commander was wounded on 9 August 1938 [[bk:senshi-089:133]]; it was the right column at Jiuling in September 1939 [[bk:senshi-089:386-387]]. Hata's table heads it '106D to 46D' [[bk:hata-jiten:364]]. Depot as printed under the 46th Division in a May 1944 US handbook, by the order of the towns against the regiment numbers [[bk:tm1944:25]]; the existing page gives Oita.",
+   "approx": true
+  },
+  {
+   "name": "147th Infantry",
+   "ja": "歩兵第147連隊",
+   "arm": "inf",
+   "home": "Miyazaki (Miyakonojo)",
+   "from": "1938-05-20",
+   "to": "1940-04",
+   "note": "Hata dates the division 20 May 1938 and its abolition April 1940 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's, not the regiment's. With the Yamachi Brigade it took Gao'an on 2 April 1939 [[bk:senshi-089:360-361]]. Hata's table heads it '106D to 46D' [[bk:hata-jiten:364]]. Depot as printed under the 46th Division in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  }
  ]
 }

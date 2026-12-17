@@ -137,7 +137,18 @@
   "bk:pacific-companion:109",
   "bk:dunnigan-encyc:330",
   "bk:ness-1:125",
-  "bk:drea-imperial:238"
+  "bk:drea-imperial:238",
+  "bk:hata-jiten:360",
+  "bk:hata-jiten:363",
+  "bk:hata-jiten:504",
+  "bk:senshi-015:177",
+  "bk:senshi-015:224",
+  "bk:senshi-015:430",
+  "bk:senshi-015:446-447",
+  "bk:senshi-015:456",
+  "bk:senshi-015:458",
+  "bk:senshi-015:83",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "Ness lists the 31st among the reinforcements sent to Burma in August 1943 [[bk:ness-1:53]]; that month is used for the move from Thailand. No Japanese or English page gives a date.",
@@ -162,5 +173,37 @@
    "1945-08",
    "About one regiment's strength by January 1945 [[ja:ビルマの戦い]]; medium confidence"
   ]
+ ],
+ "roster": [
+  {
+   "name": "58th Infantry",
+   "ja": "歩兵第58連隊",
+   "arm": "inf",
+   "home": "Niigata (Shibata)",
+   "from": "1943-03-22",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '13D to 31D' [[bk:hata-jiten:360]], and the end-of-war table lists it with the 31st Division, raised 22 March 1943 [[bk:hata-jiten:504]]. The division was put into 15th Army on 22 March 1943 and completed in late May; it was built on the 26th Infantry Brigade (58th and 138th Infantry), which had moved from central China to southern Malaya in January 1943, together with the 124th [[bk:senshi-015:83; bk:senshi-015:177]]. Ness says the 58th and 138th were regiments shed by divisions that went triangular [[bk:ness-1:125]]. At the end of May 1943 the regiment and the infantry group headquarters were in Malaya [[bk:senshi-015:177]]. It led the division's left column at Sangshak and Kohima in 1944 [[bk:senshi-015:430; bk:senshi-015:456]]. No page read gives the regiment's own transfer date; the date shown is the division's order. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "124th Infantry",
+   "ja": "歩兵第124連隊",
+   "arm": "inf",
+   "home": "Fukuoka",
+   "from": "1943-03-22",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '18D to 31D' [[bk:hata-jiten:363]], and the end-of-war table lists it with the 31st Division [[bk:hata-jiten:504]]. It had belonged to the 18th Division and, as the core of the Kawaguchi Detachment, fought on Guadalcanal (see x-kawaguchi); it left the island on 8 February 1943 and landed at Saigon on 15 June [[bk:senshi-015:224]]. It is named among the units forming the 31st Division when the division was put into 15th Army on 22 March 1943, and at the end of May it was still rebuilding in the Saigon area [[bk:senshi-015:83; bk:senshi-015:177]]. No page read gives the day it joined the division; the date shown is the division's order, not a transfer date. Ness says it was rebuilt from Guadalcanal remnants moved by way of Rabaul and Saigon [[bk:ness-1:125]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "138th Infantry",
+   "ja": "歩兵第138連隊",
+   "arm": "inf",
+   "home": "Nara",
+   "from": "1943-03-22",
+   "to": null,
+   "note": "Hata's commander table heads the regiment '116D to 31D' [[bk:hata-jiten:363]], and the end-of-war table lists it with the 31st Division [[bk:hata-jiten:504]]. It was in the 26th Infantry Brigade that moved from central China to southern Malaya in January 1943 and formed the base of the division, and at the end of May 1943 its headquarters were round Bangkok [[bk:senshi-015:177]]. Ness says it was shed by a division that went triangular [[bk:ness-1:125]]. In March 1944 its 3rd Battalion led the right column and the main body the centre column of the attack on Kohima [[bk:senshi-015:446-447; bk:senshi-015:458]]. No page read gives the regiment's own transfer date; the date shown is the division's order. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  }
  ]
 }

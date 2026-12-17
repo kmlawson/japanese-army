@@ -194,7 +194,13 @@
   "bk:macarthur-2a:278",
   "bk:macarthur-2a:280",
   "bk:macarthur-2a:282",
-  "bk:macarthur-2a:281"
+  "bk:macarthur-2a:281",
+  "bk:hata-jiten:504",
+  "bk:ness-1:34",
+  "bk:hata-jiten:365",
+  "bk:ness-1:44",
+  "bk:tm1944:25",
+  "bk:hata-jiten:54"
  ],
  "uncertain": [
   "Army Order 279 of 1 April 1939 put the division in 1st Army; it completed formation in Japan in late March and reached North China in late April or early May [[bk:senshi-089:388-389]]. The official history has it at Taiyuan at the end of April, so April 1939 is the arrival [[bk:senshi-089:408]].",
@@ -218,5 +224,53 @@
    "1945-08",
    "Biak garrison destroyed (about 4,700 killed of some 11,400); most of the rest died later of hunger and disease; the main body at Sarmi lived through minor clashes and a struggle against starvation [[en:Battle of Biak; ja:第36師団 (日本軍)]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "222nd Infantry",
+   "ja": "歩兵第222連隊",
+   "arm": "inf",
+   "home": "Aomori (Hirosaki)",
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata dates the division 7 February 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]. Hata's commander table heads the regiment (36D), with a first commander from 9 March 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. In the April 1943 South Taihang operation it was one of the two regiments of the main force under the infantry group commander [[bk:senshi-050:362-363]]. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table [[bk:hata-jiten:504]]. A Chinese account has the 36th Infantry Group holding the three regiments in April 1941 [[bk:guo-zhengmian:p0972]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. The regiment was split off for Biak (see the detachment) and was destroyed there [[bk:ness-1:142]]; Hata's table still lists it with the division.",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1943-12",
+     "to": null,
+     "place": "Biak",
+     "note": "The division's main elements reached New Guinea on 25 December 1943 and were stationed at Sarmi less the 222nd Infantry, which went to Biak [[bk:macarthur-2a:253]]. The Second Army plan of 8 January 1944 had the reinforced 222nd at Biak [[bk:macarthur-2a:255]]. The Biak garrison of 27 May 1944 was built on the regiment under Col. Kuzume Naoyuki [[bk:macarthur-2a:284]], who was killed on 2 July 1944 [[bk:hata-jiten:54]]. Second Army Order 53 of 29 March 1944 detached two companies from Biak to Noemfoor and Sorong [[bk:macarthur-2a:257]]. The month shown is that of the division's arrival; no source consulted gives the day the regiment left it."
+    }
+   ]
+  },
+  {
+   "name": "223rd Infantry",
+   "ja": "歩兵第223連隊",
+   "arm": "inf",
+   "home": "Akita",
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata dates the division 7 February 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]. Hata's commander table heads the regiment (36D), with a first commander from 25 March 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. With the 222nd in the main force of the April 1943 South Taihang operation [[bk:senshi-050:362-363]]. At Sarmi in April-June 1944 as the central sector force, with its 2nd Battalion on the left [[bk:macarthur-2a:277; bk:macarthur-2a:278]]. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table [[bk:hata-jiten:504]]. A Chinese account has the 36th Infantry Group holding the three regiments in April 1941 [[bk:guo-zhengmian:p0972]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "224th Infantry",
+   "ja": "歩兵第224連隊",
+   "arm": "inf",
+   "home": "Yamagata",
+   "from": "1939-02-07",
+   "to": null,
+   "note": "Hata dates the division 7 February 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]. Hata's commander table heads the regiment (36D), with a first commander from 9 March 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. In May 1942 it pursued an enemy cadre group during the 1st Army's May-June 1942 operation [[bk:senshi-050:188-189]]. At Sarmi in April 1944 [[bk:macarthur-2a:277]]. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table [[bk:hata-jiten:504]]. A Chinese account has the 36th Infantry Group holding the three regiments in April 1941 [[bk:guo-zhengmian:p0972]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. The site's list puts its depot at Akita; the US handbook prints Yamagata.",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-05-06",
+     "to": "1944-05-17",
+     "place": null,
+     "note": "The official history has the regiment's main body under Col. Matsuyama leave Sarmi overland for Hollandia on 6 May 1944 [[bk:senshi-084:44-45]]; the MacArthur Reports give 8 May for two battalions and half the regimental artillery battalion, when the Allies already held Hollandia [[bk:macarthur-2a:270]], and Ness gives 4 May [[bk:ness-1:142]]. The start date follows the official history. It was caught on the east bank of the Tor River on 17 May and turned back when the Allies landed at Wakde and the Tor mouth [[bk:senshi-084:44-45]]."
+    }
+   ]
+  }
  ]
 }

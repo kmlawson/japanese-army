@@ -90,6 +90,22 @@
     },
     {
      "from": "1941-09-01",
+     "to": "1941-09-17",
+     "place": "Shanggao, Jiangxi",
+     "ll": [
+      114.876,
+      28.182
+     ],
+     "q": "approx",
+     "r": 0,
+     "hq": true,
+     "note": "Headquarters at Shanggao before the third Changsha battle [[bk:guo-zhengmian:p0980]].",
+     "src": [
+      "bk:guo-zhengmian:p0980"
+     ]
+    },
+    {
+     "from": "1941-09-18",
      "to": "1941-12-23",
      "place": "Liangjiadu, Shitougang and Jing'an line, northern Jiangxi",
      "ll": [
@@ -180,7 +196,7 @@
     },
     {
      "from": "1940-07-01",
-     "to": "1941-09-17",
+     "to": "1941-08-31",
      "place": "Wuning to Jiugongshan line, northwest Jiangxi",
      "ll": [
       115.0,
@@ -191,6 +207,22 @@
      "note": "In September 1941 the army group held the line from Wuning to Jiugongshan, with the 72nd Army in reserve near Sandu. [[bk:hsu-chang:359]]",
      "src": [
       "bk:hsu-chang:359"
+     ]
+    },
+    {
+     "from": "1941-09-01",
+     "to": "1941-09-17",
+     "place": "Xiushui, Jiangxi",
+     "ll": [
+      114.395,
+      29.002
+     ],
+     "q": "approx",
+     "r": 0,
+     "hq": true,
+     "note": "Headquarters at Xiushui before the third Changsha battle [[bk:guo-zhengmian:p0980]].",
+     "src": [
+      "bk:guo-zhengmian:p0980"
      ]
     },
     {
@@ -702,6 +734,46 @@
    "note": "A Jiangxi reserve division on the Poyang Lake and Nanchang front.",
    "src": [
     "bk:hsu-chang:365"
+   ],
+   "parents": [
+    {
+     "id": "c-a70",
+     "from": "1940-06",
+     "to": "1940-07",
+     "src": [
+      "bk:qi-nra-yange:533"
+     ]
+    },
+    {
+     "id": "c-a49",
+     "from": "1940-07",
+     "to": "1941-05",
+     "src": [
+      "bk:qi-nra-yange:533"
+     ]
+    },
+    {
+     "id": "c-ag19",
+     "from": "1941-05",
+     "to": "1942",
+     "src": [
+      "bk:qi-nra-yange:533"
+     ]
+    },
+    {
+     "id": "c-a28",
+     "from": "1942",
+     "src": [
+      "bk:qi-nra-yange:533"
+     ]
+    },
+    {
+     "id": "c-a49",
+     "from": "1943",
+     "src": [
+      "bk:qi-nra-yange:534"
+     ]
+    }
    ]
   },
   {

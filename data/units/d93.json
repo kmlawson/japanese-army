@@ -71,11 +71,47 @@
   "bk:hayashi-kogun:164",
   "bk:ness-1:59-60",
   "bk:ness-1:130",
-  "bk:ness-1:160-161"
+  "bk:ness-1:160-161",
+  "bk:hata-jiten:505",
+  "bk:hayashi-kogun:114",
+  "bk:ness-1:163",
+  "bk:ness-1:38"
  ],
  "uncertain": [
   "Neither source dates the move from Gotemba to Chiba, so it is kept within one stay; the year 1945 is inferred.",
   "The commander 末藤知文 is named in kanji only, because no source used prints a reading.",
   "Ness dates the raising to 6 July 1943 and says it stayed in Japan to the end [[bk:ness-1:130]]. The site follows the Japanese and English division pages for 6 July 1944 [[ja:第93師団 (日本軍)]]; Ness's Table 1.4 gives 10 July 1944 in another place [[bk:ness-1:160-161]]. Ness gives it 18,628 men [[bk:ness-1:130]]."
+ ],
+ "roster": [
+  {
+   "name": "202nd Infantry",
+   "ja": "歩兵第202連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists the 93rd Division with the 202nd, 203rd and 204th Infantry, last at Kashiwa in Chiba, and gives its raising as 6 July 1944 [[bk:hata-jiten:505]]. Hayashi has the 93rd mobilised on 6 July 1944 [[bk:hayashi-kogun:114]]. Ness's text has the raising in July 1943 [[bk:ness-1:130]] and his table of activations gives 6 July 1943 [[bk:ness-1:38]], while his account of the 1944 homeland divisions has it activated on 10 July 1944, four days after the first group [[bk:ness-1:160-161]]; he and Hayashi say it was raised from school units, with four rifle companies in each battalion [[bk:ness-1:163;bk:hayashi-kogun:114]]. No page read gives this regiment's own raising date or any transfer, so the date shown is Hata's raising date for the division, not a date for the regiment. No page read prints its depot town.",
+   "approx": true
+  },
+  {
+   "name": "203rd Infantry",
+   "ja": "歩兵第203連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists the 93rd Division with the 202nd, 203rd and 204th Infantry, last at Kashiwa in Chiba, and gives its raising as 6 July 1944 [[bk:hata-jiten:505]]. Hayashi has the 93rd mobilised on 6 July 1944 [[bk:hayashi-kogun:114]]. Ness's text has the raising in July 1943 [[bk:ness-1:130]] and his table of activations gives 6 July 1943 [[bk:ness-1:38]], while his account of the 1944 homeland divisions has it activated on 10 July 1944, four days after the first group [[bk:ness-1:160-161]]; he and Hayashi say it was raised from school units, with four rifle companies in each battalion [[bk:ness-1:163;bk:hayashi-kogun:114]]. No page read gives this regiment's own raising date or any transfer, so the date shown is Hata's raising date for the division, not a date for the regiment. No page read prints its depot town.",
+   "approx": true
+  },
+  {
+   "name": "204th Infantry",
+   "ja": "歩兵第204連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table of units at the end of the war lists the 93rd Division with the 202nd, 203rd and 204th Infantry, last at Kashiwa in Chiba, and gives its raising as 6 July 1944 [[bk:hata-jiten:505]]. Hayashi has the 93rd mobilised on 6 July 1944 [[bk:hayashi-kogun:114]]. Ness's text has the raising in July 1943 [[bk:ness-1:130]] and his table of activations gives 6 July 1943 [[bk:ness-1:38]], while his account of the 1944 homeland divisions has it activated on 10 July 1944, four days after the first group [[bk:ness-1:160-161]]; he and Hayashi say it was raised from school units, with four rifle companies in each battalion [[bk:ness-1:163;bk:hayashi-kogun:114]]. No page read gives this regiment's own raising date or any transfer, so the date shown is Hata's raising date for the division, not a date for the regiment. No page read prints its depot town.",
+   "approx": true
+  }
  ]
 }

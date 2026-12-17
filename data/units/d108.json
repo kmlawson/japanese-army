@@ -171,7 +171,9 @@
   "bk:senshi-086:320-321",
   "bk:senshi-086:332-333",
   "bk:senshi-086:362-363",
-  "bk:senshi-086:378-379"
+  "bk:senshi-086:378-379",
+  "bk:hata-jiten:506",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "Unit pages put it in 1st Army. The JA North China Area Army and 2nd Army pages list it under 2nd Army at first; the date of any change is not given.",
@@ -185,5 +187,67 @@
   "Linfen: the earlier version of this page, after the JA division page, had the 108th take Linfen in February 1938 [[ja:第108師団 (日本軍)]]. The official history has it take Changzhi on 20 February and only send a detachment towards Linfen, which the 20th Division reached on 28 February [[bk:senshi-086:490-491;bk:senshi-086:492-493]].",
   "Higher command: the official history lists the 108th in 2nd Army on 31 August [[bk:senshi-086:290-291]], moved to 1st Army on 24 September [[bk:senshi-086:326-327]]; the earlier 'unit pages put it in 1st Army' reading dates from that move.",
   "Dates of raising: Hata gives 24 August 1937 for the order. The official history has the General Staff deciding on 21 August, the cabinet approving on 24 August and mobilisation day one on 26 August in one place [[bk:senshi-086:288-289]] and on 30 August in its chronology [[bk:senshi-086:522-523]]; Ness gives 11 September [[bk:ness-1:28]]. These are order, mobilisation and activation dates; the page keeps 24 August as the date of the order."
+ ],
+ "roster": [
+  {
+   "name": "25th Infantry Brigade",
+   "ja": "歩兵第25旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1937-08-24",
+   "to": "1940-02-21",
+   "note": "Held the 117th and 132nd Infantry in the division's formation table [[bk:senshi-086:292-293]]. Hata dates the division 24 August 1937 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's abolition (21 February 1940), not the regiment's.",
+   "approx": true
+  },
+  {
+   "name": "104th Infantry Brigade",
+   "ja": "歩兵第104旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1937-08-24",
+   "to": "1940-02-21",
+   "note": "Held the 52nd and 105th Infantry in the division's formation table [[bk:senshi-086:292-293]]; its commander at formation was Maj. Gen. Tomabechi, whose Tomabechi group went to Changzhi in February 1938 [[bk:senshi-086:490-491]]. Hata dates the division 24 August 1937 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's abolition (21 February 1940), not the regiment's.",
+   "approx": true
+  },
+  {
+   "name": "52nd Infantry",
+   "ja": "歩兵第52連隊",
+   "arm": "inf",
+   "home": "Aomori (Hirosaki)",
+   "from": "1937-08-24",
+   "to": "1940-02-21",
+   "note": "In the 104th Brigade [[bk:senshi-086:292-293]]. Hata dates the division 24 August 1937 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's abolition (21 February 1940), not the regiment's. Hata's table heads it with the 57th Division [[bk:hata-jiten:359]]; the 57th was raised on 10 July 1940, which is not a transfer date. Depot as printed under the 57th Division in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "105th Infantry",
+   "ja": "歩兵第105連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1937-08-24",
+   "to": "1940-02-21",
+   "note": "In the 104th Brigade [[bk:senshi-086:292-293]]; named at Changzhi, Lucheng and Tunliu in April 1938 on a Chinese atlas map [[bk:zh-atlas:069]]. Hata dates the division 24 August 1937 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's abolition (21 February 1940), not the regiment's. Hata's table heads it with the 47th Division [[bk:hata-jiten:362]]. The existing page gives Aomori; the May 1944 US handbook lists Yamagata, Akita and Aomori for the 47th Division's regiments 91, 105 and 131 in a way that cannot be matched to the numbers [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "117th Infantry",
+   "ja": "歩兵第117連隊",
+   "arm": "inf",
+   "home": "Akita",
+   "from": "1937-08-24",
+   "to": "1940-02-21",
+   "note": "In the 25th Brigade [[bk:senshi-086:292-293]]; named in south-east Shanxi in April 1938 [[bk:zh-atlas:069]]. Hata dates the division 24 August 1937 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's abolition (21 February 1940), not the regiment's. Hata's table heads it with the 57th Division [[bk:hata-jiten:362]]. Depot as printed under the 57th Division in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "132nd Infantry",
+   "ja": "歩兵第132連隊",
+   "arm": "inf",
+   "home": "Yamagata",
+   "from": "1937-08-24",
+   "to": "1940-02-21",
+   "note": "In the 25th Brigade [[bk:senshi-086:292-293]]. Hata dates the division 24 August 1937 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's abolition (21 February 1940), not the regiment's. Hata's table heads it with the 57th Division [[bk:hata-jiten:363]]. Depot as printed under the 57th Division in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  }
  ]
 }

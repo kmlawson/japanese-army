@@ -161,7 +161,11 @@
   "bk:senshi-086:442-443",
   "bk:senshi-086:368-369",
   "bk:senshi-086:372-373",
-  "bk:senshi-086:488-489"
+  "bk:senshi-086:488-489",
+  "bk:hata-jiten:506",
+  "bk:tm1944:25",
+  "bk:guo-zhengmian:p0410",
+  "bk:guo-zhengmian:p0433"
  ],
  "uncertain": [
   "JA says it was first under the North China Area Army and last under 1st Army; the date of the change is not given and February 1938 is a placeholder tied to the Linfen operation.",
@@ -174,5 +178,75 @@
   "The Niangziguan attack: the earlier version of this page had the division's arrival on 27 October allowing a two-pronged attack; the official history says only a detachment (31st Brigade) had joined the 20th Division by 21 October and the main body reached Yuanshi on 29 October [[bk:senshi-086:368-369;bk:senshi-086:370-371]].",
   "Departure: Senshi says the 109th was ordered home on 19 September 1939 [[bk:senshi-089:422-423]] and Ness says it was demobilised in September [[bk:ness-1:88]], yet the official history has it attacking at Yincheng on 7-10 October [[bk:senshi-089:432-433]]. The page keeps November for the departure and 24 December for the end of the unit.",
   "Dates of raising: Hata gives 24 August 1937 for the order. The official history has the General Staff deciding on 21 August, the cabinet approving on 24 August and mobilisation day one on 26 August in one place [[bk:senshi-086:288-289]] and on 30 August in its chronology [[bk:senshi-086:522-523]]; Ness gives 11 September [[bk:ness-1:28]]. The page keeps 24 August as the date of the order."
+ ],
+ "roster": [
+  {
+   "name": "31st Infantry Brigade",
+   "ja": "歩兵第31旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1937-08-24",
+   "to": "1939-12",
+   "note": "Held the 69th and 107th Infantry; Maj. Gen. Tanifuji commanded it at mobilisation [[bk:senshi-086:292-293]]. Its Xiyang detachment, the brigade less a battalion, entered Xiyang on 3 November 1937 [[bk:senshi-086:370-371]]. Hata dates the division 24 August 1937 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's abolition (December 1939), not the regiment's.",
+   "approx": true
+  },
+  {
+   "name": "118th Infantry Brigade",
+   "ja": "歩兵第118旅団",
+   "arm": "bde",
+   "home": null,
+   "from": "1937-08-24",
+   "to": "1939-12",
+   "note": "Held the 119th and 136th Infantry; Maj. Gen. Motokawa commanded it at mobilisation [[bk:senshi-086:292-293]]. As the Honkawa Brigade it stayed with the 2nd Army in Shandong, was ordered back to the division on 8 January 1938 and left for Shanxi on 25 January [[bk:senshi-086:438-439;bk:senshi-086:442-443]]. Hata dates the division 24 August 1937 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's abolition (December 1939), not the regiment's.",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1937-11",
+     "to": "1938-01-25",
+     "place": null,
+     "note": "With the 2nd Army in Shandong from late October 1937 [[bk:senshi-086:438-439]], ordered back on 8 January 1938 and leaving for Shanxi on 25 January [[bk:senshi-086:442-443]]."
+    }
+   ]
+  },
+  {
+   "name": "69th Infantry",
+   "ja": "歩兵第69連隊",
+   "arm": "inf",
+   "home": "Toyama",
+   "from": "1937-08-24",
+   "to": "1939-12",
+   "note": "In the 31st Brigade [[bk:senshi-086:292-293]]. Hata dates the division 24 August 1937 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's abolition (December 1939), not the regiment's. Hata's table heads it '109D to 52D' [[bk:hata-jiten:360]]. Depot as printed under the 52nd Division in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "107th Infantry",
+   "ja": "歩兵第107連隊",
+   "arm": "inf",
+   "home": "Kanazawa",
+   "from": "1937-08-24",
+   "to": "1939-12",
+   "note": "In the 31st Brigade [[bk:senshi-086:292-293]]. Hata dates the division 24 August 1937 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's abolition (December 1939), not the regiment's. Hata's table heads it '109D to 52D' [[bk:hata-jiten:362]]. Depot as printed under the 52nd Division in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "119th Infantry",
+   "ja": "歩兵第119連隊",
+   "arm": "inf",
+   "home": "Fukui (Tsuruga)",
+   "from": "1937-08-24",
+   "to": "1939-12",
+   "note": "In the 118th Brigade [[bk:senshi-086:292-293]]. Hata dates the division 24 August 1937 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's abolition (December 1939), not the regiment's. Hata's table heads it '109D to 53D' [[bk:hata-jiten:363]]. Depot as printed under the 53rd Division in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "136th Infantry",
+   "ja": "歩兵第136連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1937-08-24",
+   "to": "1939-12",
+   "note": "In the 118th Brigade [[bk:senshi-086:292-293]]. Two of its battalions were sent from the Beijing-Tianjin garrison to reinforce the 5th Division at Xinkou in late October 1937 on a Chinese account [[bk:guo-zhengmian:p0410]], which also has the regiment hit by the Chinese 129th Division east of Xiyang on 2 November [[bk:guo-zhengmian:p0433]]. Hata dates the division 24 August 1937 [[bk:hata-jiten:506]]. No page read gives the regiment's own raising date, so the division's date is used; the end date is the division's abolition (December 1939), not the regiment's. Hata's table heads it '109D to 43D' [[bk:hata-jiten:363]]. A May 1944 US handbook prints Gifu for it under the 43rd Division [[bk:tm1944:25]]; the existing page gives Sabae.",
+   "approx": true
+  }
  ]
 }

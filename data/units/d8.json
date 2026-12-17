@@ -241,7 +241,23 @@
   "bk:smith-triumph:674",
   "bk:smith-triumph:672",
   "bk:smith-triumph:369",
-  "bk:smith-triumph:96-97"
+  "bk:smith-triumph:96-97",
+  "bk:hata-jiten:508",
+  "bk:hata-jiten:510",
+  "bk:liu-kangri-lunji:544",
+  "bk:hata-jiten:504",
+  "bk:tm1944:24",
+  "bk:macarthur-2b:534",
+  "bk:smith-triumph:223",
+  "bk:hata-jiten:358",
+  "bk:ness-1:36",
+  "bk:ness-1:88",
+  "bk:liu-kangri-lunji:548",
+  "bk:guo-zhengmian:p0183",
+  "bk:ness-1:109-111",
+  "bk:ness-1:85",
+  "bk:liu-kangri-lunji:66-67",
+  "bk:guo-zhengmian:p0187"
  ],
  "uncertain": [
   "EN implies the division remained in Manchuria after 1931. JA shows it at home in 1936 and due to leave in autumn 1937; October 1937 is an estimate.",
@@ -266,5 +282,75 @@
    "1945-09",
    "The Shimbu Group was cut in three in April and organised combat was impossible by June; about 60,000 of 105,000 men were killed and 15,000 died of hunger or disease [[ja:ルソン島の戦い; ja:第8師団 (日本軍)]]"
   ]
+ ],
+ "roster": [
+  {
+   "name": "5th Infantry",
+   "ja": "歩兵第5連隊",
+   "arm": "inf",
+   "home": "Aomori",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 4th Brigade with the 31st. Liu names it with the 8th Division's 4th and 16th Brigades on its move into Manchuria on 5 April 1932 [[bk:liu-kangri-lunji:544]]. Hata's table of regimental commanders heads the 5 Infantry (8D) with no transfer shown [[bk:hata-jiten:357]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 5, 17 and 31 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]]. In December 1944 it went to Leyte as the Takahashi Detachment; see the detached period.",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1944-12-09",
+     "to": null,
+     "place": "Leyte",
+     "note": "The 14th Area Army sent the 5th Infantry as the Takahashi Detachment, the 8th Division's regimental combat team, to reinforce Leyte; it sailed for Palompon late on 9 December and landed there on 11 December after a ship carrying a whole battalion was lost to air attack [[bk:macarthur-2b:430;bk:macarthur-2b:431]]. The 8th Division is shown on Luzon without the 5th Infantry from January 1945 [[bk:smith-triumph:96-97]]. The 35th Army's plan of 8 January 1945 sent it to northern Cebu [[bk:macarthur-2b:534]]. No page read gives a day it returned to the division."
+    }
+   ]
+  },
+  {
+   "name": "17th Infantry",
+   "ja": "歩兵第17連隊",
+   "arm": "inf",
+   "home": "Akita",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 16th Brigade with the 32nd. Named with the division's brigades on its move into Manchuria in April 1932 [[bk:liu-kangri-lunji:544]]. Hata's table of regimental commanders heads the 17 Infantry (8D) with no transfer shown [[bk:hata-jiten:357]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 5, 17 and 31 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]]. Its commander also led the composite Fuji Force in Batangas in January 1945 [[bk:smith-triumph:223]].",
+   "approx": true
+  },
+  {
+   "name": "31st Infantry",
+   "ja": "歩兵第31連隊",
+   "arm": "inf",
+   "home": "Hirosaki",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 4th Brigade with the 5th. Named with the division's brigades in April 1932 [[bk:liu-kangri-lunji:544]]. Hata's table of regimental commanders heads the 31 Infantry (8D) with no transfer shown [[bk:hata-jiten:358]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 5, 17 and 31 [[bk:hata-jiten:504]]. The May 1944 US handbook prints it as Aomori (Hirosaki) [[bk:tm1944:24]]. In January 1945 its headquarters led the Kobayashi Unit of the Shimbu Group reserve [[bk:smith-triumph:674-675]].",
+   "approx": true
+  },
+  {
+   "name": "32nd Infantry",
+   "ja": "歩兵第32連隊",
+   "arm": "inf",
+   "home": "Yamagata",
+   "from": "1931",
+   "to": "1939-10",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 16th Brigade with the 17th. Named with the division's brigades in April 1932 [[bk:liu-kangri-lunji:544]]. Hata's table of regimental commanders heads the 32 Infantry (8D); the arrow shows it passed to the 24th Division [[bk:hata-jiten:358]]. Ness says the 24th Division, activated on 7 October 1939, took the 32nd Infantry from the 8th Division and the 22nd from the 11th [[bk:ness-1:36;bk:ness-1:88]], and Hata gives the 24th Division's raising as 7 October 1939 with regiments 22, 32 and 89 [[bk:hata-jiten:504]]. The date shown is the 24th's raising date, not a transfer day. The depot is as Hata prints it in the peacetime table and as the May 1944 US handbook prints it [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "4th Infantry Brigade",
+   "ja": "歩兵第4旅団",
+   "arm": "bde",
+   "home": "弘前",
+   "from": "1931",
+   "to": "1939-10",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. It held the 5th and 31st Infantry. The division's attack on Shanhaiguan in January 1933 is described as a brigade operation [[bk:liu-kangri-lunji:548]]; for the Rehe attack in March 1933 the division's order of battle gave it the 4th Brigade under Suzuki Yoshimichi and the 16th under Kawahara [[bk:guo-zhengmian:p0183]]. Ness shows an infantry group headquarters in the division's nominal organisation of October 1940 [[bk:ness-1:109-111]]. A triangular division kept one brigade headquarters and retitled it an infantry group headquarters [[bk:ness-1:85]]. No page read says which of the two stayed or on what day the change was made; the date shown is when the division lost its fourth regiment, and the entry is approximate.",
+   "approx": true
+  },
+  {
+   "name": "16th Infantry Brigade",
+   "ja": "歩兵第16旅団",
+   "arm": "bde",
+   "home": "秋田",
+   "from": "1931",
+   "to": "1939-10",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. It held the 17th and 32nd Infantry. In March 1933 the brigade under Kawahara fought at Gubeikou in the Great Wall campaign [[bk:liu-kangri-lunji:66-67]] and was sent toward Luanping after Chengde fell [[bk:guo-zhengmian:p0187]]. A triangular division kept one brigade headquarters and retitled it an infantry group headquarters [[bk:ness-1:85]]. No page read says which of the two stayed or on what day the change was made; the date shown is when the division lost its fourth regiment, and the entry is approximate.",
+   "approx": true
+  }
  ]
 }

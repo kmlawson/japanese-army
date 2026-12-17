@@ -72,7 +72,10 @@
   "bk:hayashi-kogun:145",
   "bk:hayashi-kogun:182",
   "bk:dunnigan-encyc:332",
-  "bk:hata-jiten:48"
+  "bk:hata-jiten:48",
+  "bk:hata-jiten:508",
+  "bk:ness-1:308-309",
+  "bk:ness-1:305"
  ],
  "uncertain": [
   "EN says the division was based at Fukuoka on Kyushu [[en:4th Tank Division (Imperial Japanese Army)]], but also describes it as formed at Chiba; JA gives Chiba as its final position and is followed [[ja:戦車第4師団 (日本軍)]].",
@@ -80,5 +83,37 @@
   "Prince Kan'in Haruhito is printed in Hata's biography, with the reading かんいんのみや はるひとおう [[bk:hata-jiten:48]].",
   "Dunnigan and Nofi say the 4th Tank Division was raised in Manchuria in mid-1944 and committed to the south China offensive before going to Japan [[bk:dunnigan-encyc:332]]. That contradicts this page, which follows JA and Ness: formed in Japan from school demonstration units in July 1944 [[bk:ness-1:302]] and never in China. Hayashi counts only one tank division in China at the end of 1944 [[bk:hayashi-kogun:145]] and places the 4th at Chiba [[bk:hayashi-kogun:164]], so Dunnigan is not followed.",
   "Hayashi counts four tank divisions in the army at the surrender [[bk:hayashi-kogun:182]], matching Dunnigan and Nofi [[bk:dunnigan-encyc:332]]."
+ ],
+ "roster": [
+  {
+   "name": "28th Tank Regiment",
+   "ja": "戦車第28連隊",
+   "arm": "tank",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table lists it with the division, which it dates 6 July 1944 [[bk:hata-jiten:508]]; that is the division's date, not the regiment's. Ness says the 28th and 29th were formed from training elements of the Chiba Tank School in the late spring of 1944 and became the core of the division [[bk:ness-1:308-309]], and shows the division with a 1,200-man regiment of that number [[bk:ness-1:305]].",
+   "approx": true
+  },
+  {
+   "name": "29th Tank Regiment",
+   "ja": "戦車第29連隊",
+   "arm": "tank",
+   "home": null,
+   "from": "1944-07-06",
+   "to": null,
+   "note": "Hata's table lists it with the division, which it dates 6 July 1944 [[bk:hata-jiten:508]]; that is the division's date, not the regiment's. Formed from Chiba Tank School training elements with the 28th [[bk:ness-1:308-309]]; Ness's table of the division shows it on the 1,200-man establishment [[bk:ness-1:305]].",
+   "approx": true
+  },
+  {
+   "name": "30th Tank Regiment",
+   "ja": "戦車第30連隊",
+   "arm": "tank",
+   "home": null,
+   "from": "1945",
+   "to": null,
+   "note": "Ness says the 30th was raised in Manchuria and moved to Chiba in 1945, adopting the 1945 organisation of the two regiments already there [[bk:ness-1:308-309]], and that the division began to take shape only when it arrived to join the 28th and 29th [[bk:ness-1:302]]. Hata's table lists it with the division at the end of the war and dates the division itself 6 July 1944 [[bk:hata-jiten:508]], so the two accounts differ on when the division was complete. No page read gives the month the regiment arrived.",
+   "approx": true
+  }
  ]
 }

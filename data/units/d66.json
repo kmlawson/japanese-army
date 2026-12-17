@@ -94,7 +94,9 @@
   "bk:ness-1:167-168",
   "bk:hata-jiten:350",
   "bk:hata-jiten:505",
-  "bk:zh-atlas:254"
+  "bk:zh-atlas:254",
+  "bk:ness-1:203",
+  "bk:ness-1:167"
  ],
  "uncertain": [
   "EN says the division also came under 40th Army while that army was on Taiwan (January-May 1945); JA mentions only 10th Area Army. The stays follow EN [[en:66th Division (Imperial Japanese Army)]]; Ness also lists the 66th in the 40th Army order of battle [[bk:ness-1:63-64]]. The June 1945 return to 10th Area Army is inferred from EN's May end date.",
@@ -103,5 +105,37 @@
   "Ness describes the division as a China-type triangular division with an added anti-tank battalion, and says IGHQ cut 784 men from its infantry regiments on activation [[bk:ness-1:167-168]].",
   "Hayashi lists the 66th with the 10th and 50th as the divisions on Formosa in January 1945, and says the new 40th Army (set up on 8 January 1945 at Kagi) was given the 9th and 71st Divisions [[bk:hayashi-kogun:140]]. That leaves the 66th outside 40th Army, against EN and Ness [[en:66th Division (Imperial Japanese Army)]]; [[bk:ness-1:63-64]]. The stays keep EN and Ness and record both readings.",
   "Hata's table of units at the end of the war puts the 66th at Hualien port in August 1945 [[bk:hata-jiten:505]]. The Chinese atlas groups the Taiwan divisions at Tamsui and Taipei [[bk:zh-atlas:254]], and the page has Taipei and Keelung. No two sources agree on one place, so the stays stay as they are."
+ ],
+ "roster": [
+  {
+   "name": "249th Infantry",
+   "ja": "歩兵第249連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-12",
+   "to": null,
+   "note": "Hata dates the division 12 July 1944 on Taiwan and lists infantry regiments 249, 304 and 305 in it in August 1945 [[bk:hata-jiten:505]]. Ness says the division was formed from the 46th Independent Mixed Brigade, raised on Formosa in May 1944 [[bk:ness-1:203]], with three infantry regiments (numbers not given) [[bk:ness-1:167]]. No page read gives this regiment's own raising date or origin; the date shown is the division's raising date.",
+   "approx": true
+  },
+  {
+   "name": "304th Infantry",
+   "ja": "歩兵第304連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-12",
+   "to": null,
+   "note": "Hata dates the division 12 July 1944 on Taiwan and lists infantry regiments 249, 304 and 305 in it in August 1945 [[bk:hata-jiten:505]]. Ness says the division was formed from the 46th Independent Mixed Brigade, raised on Formosa in May 1944 [[bk:ness-1:203]], with three infantry regiments (numbers not given) [[bk:ness-1:167]]. No page read gives this regiment's own raising date or origin; the date shown is the division's raising date.",
+   "approx": true
+  },
+  {
+   "name": "305th Infantry",
+   "ja": "歩兵第305連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1944-07-12",
+   "to": null,
+   "note": "Hata dates the division 12 July 1944 on Taiwan and lists infantry regiments 249, 304 and 305 in it in August 1945 [[bk:hata-jiten:505]]. Ness says the division was formed from the 46th Independent Mixed Brigade, raised on Formosa in May 1944 [[bk:ness-1:203]], with three infantry regiments (numbers not given) [[bk:ness-1:167]]. No page read gives this regiment's own raising date or origin; the date shown is the division's raising date.",
+   "approx": true
+  }
  ]
 }

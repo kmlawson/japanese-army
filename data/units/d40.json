@@ -292,7 +292,16 @@
   "bk:guo-zhengmian:p1270",
   "bk:guo-zhengmian:p1274",
   "bk:senshi-055:329",
-  "bk:senshi-055:380-383"
+  "bk:senshi-055:380-383",
+  "bk:hata-jiten:365",
+  "bk:ness-1:44",
+  "bk:tm1944:25",
+  "bk:guo-zhengmian:p1034",
+  "bk:senshi-055:328-331",
+  "bk:senshi-055:360-363",
+  "bk:guo-zhengmian:p1044",
+  "bk:senshi-055:434-435",
+  "bk:senshi-055:266-267"
  ],
  "uncertain": [
   "EN has the division stop at \"coastal Haojiang District\" on 9 July 1944; JA has Jinlansi, in Hunan, which fits the campaign.",
@@ -312,5 +321,45 @@
   "Raised date: Ness and Hata's list of units give 30 June 1939 [[bk:ness-1:34;bk:hata-jiten:504]], which the site uses; the table on p.300 of the official history lists the 38th to 41st Divisions under October 1939 [[bk:senshi-089:300]], the month the division reached China.",
   "April to July 1945: Chinese accounts put part of the 40th Division in the west Hunan campaign between Hengyang and Hengshan and at Heitianpu [[bk:he-8years:203;bk:zh-atlas:253]], and parts of the 40th in the Ganzhou pursuit of June and July [[bk:he-8years:213]], while JA has the main body at Jiangmen in April and marching north in June. The stays follow JA; the Chinese accounts may describe the 234th Infantry and other parts left behind.",
   "Surrender: Hata's list of units at the end of the war gives Nanchang as the 40th's last location in August 1945 [[bk:hata-jiten:504]], while He Yingqin's surrender districts place it with the 6th Army at Nanjing [[bk:he-8years:234]], as the Chinese official history does [[bk:hsu-chang:567]]."
+ ],
+ "roster": [
+  {
+   "name": "234th Infantry",
+   "ja": "歩兵第234連隊",
+   "arm": "inf",
+   "home": "Takamatsu (Marugame)?",
+   "from": "1939-06-30",
+   "to": null,
+   "note": "Hata dates the division 30 June 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]; the official history's table of new garrison divisions lists the 40th under October 1939 [[bk:senshi-089:300]]. Hata's commander table heads the regiment (40D), with a first commander from 1 August 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table, whose last place for the division is Nanchang [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. On 22-25 December 1941 it and the 235th cleared the south bank of the Youhe at Changsha [[bk:guo-zhengmian:p1034]]. As the Toda unit it crossed the Yangtze with the division in February 1943 [[bk:senshi-055:328-331]] and took Shishou on 10 March [[bk:senshi-055:360-363]]; at Hengyang in August 1944 it fought the Chinese 62nd Army [[bk:guo-zhengmian:p1274]]. The Japanese Wikipedia article puts it at Pingshi and Lechang when the main body went south in April 1945 [[ja:第40師団 (日本軍)]].",
+   "approx": true
+  },
+  {
+   "name": "235th Infantry",
+   "ja": "歩兵第235連隊",
+   "arm": "inf",
+   "home": "Tokushima",
+   "from": "1939-06-30",
+   "to": null,
+   "note": "Hata dates the division 30 June 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]; the official history's table of new garrison divisions lists the 40th under October 1939 [[bk:senshi-089:300]]. Hata's commander table heads the regiment (40D), with a first commander from 1 August 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table, whose last place for the division is Nanchang [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. On 22-25 December 1941 it and the 234th cleared the south bank of the Youhe at Changsha [[bk:guo-zhengmian:p1034]].",
+   "approx": true
+  },
+  {
+   "name": "236th Infantry",
+   "ja": "歩兵第236連隊",
+   "arm": "inf",
+   "home": "Kochi",
+   "from": "1939-06-30",
+   "to": null,
+   "note": "Hata dates the division 30 June 1939 [[bk:hata-jiten:504]] and Ness the same [[bk:ness-1:34]]; the official history's table of new garrison divisions lists the 40th under October 1939 [[bk:senshi-089:300]]. Hata's commander table heads the regiment (40D), with a first commander from 1 August 1939 [[bk:hata-jiten:365]]. No source gives the regiment's own raising date; the date shown is the division's. Listed with the division on 7 December 1941 [[bk:ness-1:44]] and in Hata's end-of-war table, whose last place for the division is Nanchang [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]]. At Changsha in January 1942 it was badly hurt at Chunhuashan [[bk:guo-zhengmian:p1044]]. As the Koshiba Detachment (the 236th with a mountain-gun battalion and other attached units) it was credited in the 11th Army's commendation with destroying the main force of the Chinese 163rd Division near Huangshan in the early summer of 1943 [[bk:senshi-055:434-435]].",
+   "approx": true,
+   "detached": [
+    {
+     "from": "1942-05-31",
+     "to": "1942-09-30",
+     "place": "Nanchang",
+     "note": "The Japanese Wikipedia article names the Imai Detachment, the 236th Infantry with attached units, under the 11th Army east of Nanchang from 31 May to 30 September 1942 [[ja:第40師団 (日本軍)]]. The official history lists the Imai Detachment as four battalions of the division and has it supporting the crossing of the Fu River on the night of 31 May [[bk:senshi-055:266-267]]; the Chinese account has an Imai column of three battalions in the Hangzhou area [[bk:hsu-chang:379]]. The regiment's identity with the detachment rests on the Wikipedia article alone."
+    }
+   ]
+  }
  ]
 }

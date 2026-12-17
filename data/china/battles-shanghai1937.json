@@ -356,6 +356,13 @@
    ],
    "parents": [
     {
+     "id": "c-ac29",
+     "from": "1938-06",
+     "src": [
+      "bk:qi-nra-yange:470"
+     ]
+    },
+    {
      "id": "c-ag32",
      "from": "1939-10",
      "to": "1943",
@@ -575,6 +582,28 @@
    "src": [
     "en:Order of battle of the Battle of Shanghai#Order of battle soon after August 13, 1937",
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ],
+   "parents": [
+    {
+     "id": "c-rdc",
+     "from": "1937-10",
+     "to": "1937-11",
+     "src": [
+      "bk:qi-nra-yange:462"
+     ]
+    },
+    {
+     "id": "c-ag24",
+     "from": "1938",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:462"
+     ]
+    },
+    {
+     "id": "c-ag15-37",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1329,6 +1358,21 @@
    ],
    "parents": [
     {
+     "id": "c-ra4",
+     "from": "1929-12",
+     "src": [
+      "bk:qi-nra-yange:161"
+     ]
+    },
+    {
+     "id": "c-a28",
+     "from": "1939",
+     "to": "1939-07",
+     "src": [
+      "bk:qi-nra-yange:533"
+     ]
+    },
+    {
      "id": "c-a75",
      "from": "1943",
      "to": "1945",
@@ -1375,6 +1419,19 @@
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937",
     "en:Battle of Shanghai",
     "bk:guo-zhengmian:p0552"
+   ],
+   "parents": [
+    {
+     "id": "c-a76",
+     "from": "1937-09",
+     "src": [
+      "bk:qi-nra-yange:482"
+     ]
+    },
+    {
+     "id": "c-ag15-37",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -1778,6 +1835,19 @@
    "note": "Chen Pei's division. Separate id from c-d60 (1938).",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ],
+   "parents": [
+    {
+     "id": "c-a18",
+     "from": "1937",
+     "src": [
+      "bk:qi-nra-yange:454"
+     ]
+    },
+    {
+     "id": "c-a18",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -2403,6 +2473,14 @@
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
    ],
    "parents": [
+    {
+     "id": "c-a29",
+     "from": "1939",
+     "to": "1940-11",
+     "src": [
+      "bk:qi-nra-yange:534"
+     ]
+    },
     {
      "id": "c-a49",
      "from": "1940-11",
@@ -3361,10 +3439,10 @@
    ],
    "parents": [
     {
-     "id": "c-a90",
-     "to": "1940",
+     "id": "c-ac31",
+     "from": "1938-03",
      "src": [
-      "bk:qi-nra-yange:522"
+      "bk:qi-nra-yange:482"
      ]
     },
     {
@@ -3377,6 +3455,13 @@
     {
      "id": "c-a16",
      "from": "1940",
+     "src": [
+      "bk:qi-nra-yange:522"
+     ]
+    },
+    {
+     "id": "c-a90",
+     "to": "1940",
      "src": [
       "bk:qi-nra-yange:522"
      ]
@@ -3461,6 +3546,19 @@
    "note": "Division of the Central Force.",
    "src": [
     "en:Order of battle of the Battle of Shanghai#Chinese forces after late September, 1937"
+   ],
+   "parents": [
+    {
+     "id": "c-a83",
+     "from": "1937-09",
+     "src": [
+      "bk:qi-nra-yange:469"
+     ]
+    },
+    {
+     "id": "c-ag9-37",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -3811,6 +3909,19 @@
    "note": "Sichuan division of the 23rd Army Group.",
    "src": [
     "en:Battle of Nanking"
+   ],
+   "parents": [
+    {
+     "id": "c-a50",
+     "from": "1939",
+     "src": [
+      "bk:qi-nra-yange:533"
+     ]
+    },
+    {
+     "id": "c-ag23",
+     "note": "Also given as its parent in other accounts, dates not stated."
+    }
    ]
   },
   {
@@ -3850,6 +3961,13 @@
      "id": "c-a21",
      "from": "1939-02",
      "to": "1939-03",
+     "src": [
+      "bk:qi-nra-yange:533"
+     ]
+    },
+    {
+     "id": "c-a50",
+     "from": "1939-03",
      "src": [
       "bk:qi-nra-yange:533"
      ]
@@ -4120,7 +4238,24 @@
      ]
     }
    ],
-   "note": "Guangdong army in Nanjing garrison."
+   "note": "Guangdong army in Nanjing garrison.",
+   "parents": [
+    {
+     "id": "c-ag9-37",
+     "from": "1937-10",
+     "src": [
+      "bk:qi-nra-yange:458"
+     ]
+    },
+    {
+     "id": "c-ag12",
+     "from": "1938",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:458"
+     ]
+    }
+   ]
   },
   {
    "id": "c-d155",

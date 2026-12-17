@@ -218,6 +218,22 @@
    "parent": null,
    "rows": [
     {
+     "from": "1938-02-06",
+     "to": "1938-02-11",
+     "place": "Caoxian, Shandong",
+     "ll": [
+      115.533,
+      34.817
+     ],
+     "q": "approx",
+     "r": 0,
+     "hq": true,
+     "note": "Headquarters at Caoxian while the army group held south-west Shandong, early February 1938 [[bk:guo-zhengmian:p0625]].",
+     "src": [
+      "bk:guo-zhengmian:p0625"
+     ]
+    },
+    {
      "from": "1938-11-15",
      "to": "1939-11-30",
      "place": "East of Kaifeng along the flood zone, Henan-Anhui border",
@@ -1241,6 +1257,14 @@
     "bk:guo-zhengmian:p0962"
    ],
    "parents": [
+    {
+     "id": "c-rdc",
+     "from": "1938-03",
+     "to": "1938-12",
+     "src": [
+      "bk:qi-nra-yange:471"
+     ]
+    },
     {
      "id": "c-ag8s",
      "from": "1940-10",

@@ -184,7 +184,18 @@
   "bk:he-8years:45",
   "bk:he-8years:140",
   "bk:peattie-battle:149",
-  "bk:senshi-086:108"
+  "bk:senshi-086:108",
+  "bk:hata-jiten:508",
+  "bk:hata-jiten:510",
+  "bk:guo-zhengmian:p0173",
+  "bk:guo-zhengmian:p0174",
+  "bk:hata-jiten:357",
+  "bk:ness-1:36",
+  "bk:tm1944:24",
+  "bk:hata-jiten:358",
+  "bk:jowett-1:15",
+  "bk:hata-jiten:359",
+  "bk:ness-1:85"
  ],
  "uncertain": [
   "EN's infobox places the division under the Central China Expeditionary Army in 1937-40. JA and the army pages show it in Manchuria throughout.",
@@ -196,5 +207,67 @@
   "Last station on Taiwan: the site has Hsinchu. Hata's table gives Tainan as its last location in August 1945 [[bk:hata-jiten:504]], while the PRC atlas lists it among the divisions assembling at Tamsui and Taipei [[bk:zh-atlas:254]]. These disagree, so Hsinchu is kept.",
   "He Yingqin has the 12th Division at Xinkou in October 1937 [[bk:he-8years:37]], at Nanjing in December 1937 [[bk:he-8years:45]] and in Burma in 1942 [[bk:he-8years:140]], and Peattie has the 12th from Kurume reaching Shanghai on 1 September 1937 [[bk:peattie-battle:149]]. Senshi Sosho [[bk:senshi-086:108]], Drea [[bk:drea-service:20]] and Peattie's own Map 2 put it at Dongning in Manchuria through 1937 and 1945, so these are not used.",
   "The expeditionary unit to the Carolines: the story says it left in April 1944; Ness gives February 1944 for the order to the 12th and four other divisions to form expeditionary units [[bk:ness-1:171]]. Order and sailing may differ."
+ ],
+ "roster": [
+  {
+   "name": "14th Infantry",
+   "ja": "歩兵第14連隊",
+   "arm": "inf",
+   "home": "Fukuoka (Kokura)",
+   "from": "1931",
+   "to": "1940-07",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 12th Brigade with the 24th. A Chinese-language order of battle of the Japanese force at Shanghai in 1932 has one battalion each of the 14th, 24th, 46th and 48th Infantry in the 24th Mixed Brigade [[bk:guo-zhengmian:p0173;bk:guo-zhengmian:p0174]]. Hata's table of regimental commanders heads the 14 Infantry (12D); the arrow shows it passed to the 25th Division [[bk:hata-jiten:357]]. Ness says the 25th Division, raised 19 days after the 28th, took regiments from the 4th, 10th and 12th Divisions [[bk:ness-1:36]], and Hata gives the 25th's raising as 29 July 1940 with regiments 14, 40 and 70 [[bk:hata-jiten:504]]. The date shown is the 25th's raising date, not a transfer day. The depot is as the May 1944 US handbook prints it [[bk:tm1944:24]]; Hata's peacetime table has Kokura.",
+   "approx": true
+  },
+  {
+   "name": "24th Infantry",
+   "ja": "歩兵第24連隊",
+   "arm": "inf",
+   "home": "Fukuoka",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 12th Brigade with the 14th. See the 14th Infantry for the 1932 Shanghai page [[bk:guo-zhengmian:p0173]]. Hata's table of regimental commanders heads the 24 Infantry (12D) with no transfer shown [[bk:hata-jiten:358]]. Jowett's table of 7 December 1941 gives the 12th Division infantry regiments 24, 46 and 48 [[bk:jowett-1:15]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 24, 46 and 48 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "46th Infantry",
+   "ja": "歩兵第46連隊",
+   "arm": "inf",
+   "home": "Nagasaki (Omura)",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 24th Brigade with the 48th. See the 14th Infantry for the 1932 Shanghai page [[bk:guo-zhengmian:p0173]]. Hata's table of regimental commanders heads the 46 Infantry (12D) with no transfer shown [[bk:hata-jiten:359]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 24, 46 and 48 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "48th Infantry",
+   "ja": "歩兵第48連隊",
+   "arm": "inf",
+   "home": "Fukuoka (Kurume)",
+   "from": "1931",
+   "to": null,
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. In the 24th Brigade with the 46th. See the 14th Infantry for the 1932 Shanghai page [[bk:guo-zhengmian:p0173]]. Hata's table of regimental commanders heads the 48 Infantry (12D) with no transfer shown [[bk:hata-jiten:359]]. In Hata's table of units at the end of the war, which gives the division infantry regiments 24, 46 and 48 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:24]].",
+   "approx": true
+  },
+  {
+   "name": "12th Infantry Brigade",
+   "ja": "歩兵第12旅団",
+   "arm": "bde",
+   "home": "福岡",
+   "from": "1931",
+   "to": "1940-07",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. It held the 14th and 24th Infantry. No wartime page read names it. A triangular division kept one brigade headquarters and retitled it an infantry group headquarters [[bk:ness-1:85]]. No page read says which of the two stayed or on what day the change was made; the date shown is when the division lost its fourth regiment, and the entry is approximate.",
+   "approx": true
+  },
+  {
+   "name": "24th Infantry Brigade",
+   "ja": "歩兵第24旅団",
+   "arm": "bde",
+   "home": "久留米",
+   "from": "1931",
+   "to": "1940-07",
+   "note": "Listed with the division in Hata's peacetime table, which he heads as the deployment just before the Manchurian Incident, so c.1931 [[bk:hata-jiten:508;bk:hata-jiten:510]]. No page read gives the year it joined. It held the 46th and 48th Infantry. No wartime page read names it; a 24th Mixed Brigade at Shanghai in 1932 is a different formation made of battalions of the division's four regiments [[bk:guo-zhengmian:p0173;bk:guo-zhengmian:p0174]]. A triangular division kept one brigade headquarters and retitled it an infantry group headquarters [[bk:ness-1:85]]. No page read says which of the two stayed or on what day the change was made; the date shown is when the division lost its fourth regiment, and the entry is approximate.",
+   "approx": true
+  }
  ]
 }

@@ -121,7 +121,11 @@
   "bk:hata-jiten:359",
   "bk:senshi-073:86",
   "bk:hata-jiten:357",
-  "bk:hata-jiten:358"
+  "bk:hata-jiten:358",
+  "bk:hata-jiten:504",
+  "bk:ness-1:169",
+  "bk:senshi-073:268-269",
+  "bk:tm1944:25"
  ],
  "uncertain": [
   "First Area Army control is taken from that army's order of battle headed '1943'; July 1942, when 20th Army joined the area army, is used as a start. Third Area Army dates from October 1943.",
@@ -141,5 +145,37 @@
    "",
    "Cut off on Miyako. Hunger, malnutrition and malaria: some 2,400–2,600 army dead, over 90 percent from disease, among about 24,600 army troops on the island with the attached brigades (JACAR; Senaha, 先島群島作戦)"
   ]
+ ],
+ "roster": [
+  {
+   "name": "3rd Infantry",
+   "ja": "歩兵第3連隊",
+   "arm": "inf",
+   "home": "Tokyo",
+   "from": "1940-07-10",
+   "to": null,
+   "note": "Hata dates the division 10 July 1940 [[bk:hata-jiten:504]]. It came from the 1st Division: Hata's commander table heads it '1D to 28D' [[bk:hata-jiten:357]]. No page read gives the day it moved, so the division's date is used. In Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "30th Infantry",
+   "ja": "歩兵第30連隊",
+   "arm": "inf",
+   "home": "Niigata (Takata)",
+   "from": "1940-07-10",
+   "to": null,
+   "note": "Hata dates the division 10 July 1940 [[bk:hata-jiten:504]]. It came from the 2nd Division: Hata's commander table heads it '2D to 28D' [[bk:hata-jiten:358]]. Ness says the 28th took regiments from the 1st, 2nd and 7th Divisions [[bk:ness-1:88]]; Hata's tables, which are followed, give the 3rd Infantry from the 1st, the 30th from the 2nd and the 36th from the 9th. In Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  },
+  {
+   "name": "36th Infantry",
+   "ja": "歩兵第36連隊",
+   "arm": "inf",
+   "home": "Fukui (Sabae)",
+   "from": "1940-07-10",
+   "to": null,
+   "note": "Hata dates the division 10 July 1940 [[bk:hata-jiten:504]]. It came from the 9th Division: Hata's commander table heads it '9D to 28D' [[bk:hata-jiten:359]]. When the division went to the Ryukyus on 26 June 1944 the regiment was missing from it; it was at first not with the division and later rejoined it at Miyako-jima [[bk:senshi-073:266-267;bk:senshi-073:268-269]]. Ness has the division leaving without it [[bk:ness-1:169]], and a Japanese article says it was sent toward Saipan and returned when that relief was cancelled [[ja:第28師団 (日本軍)]]. In Hata's table of August 1945 [[bk:hata-jiten:504]]. Depot as printed in a May 1944 US handbook [[bk:tm1944:25]].",
+   "approx": true
+  }
  ]
 }

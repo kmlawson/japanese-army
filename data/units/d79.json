@@ -82,7 +82,8 @@
   "bk:senshi-073:429",
   "bk:macarthur-2b:591",
   "bk:ness-1:180",
-  "bk:senshi-073:377"
+  "bk:senshi-073:377",
+  "bk:hata-jiten:505"
  ],
  "uncertain": [
   "The first higher command is the 17th Area Army: MacArthur's Reports say the 79th was activated for it on 28 February 1945 [[bk:macarthur-2b:591]], and Senshi 073 has it passing in May from the 17th Area Army, formerly the Korea Army, to the Kwantung Army [[bk:senshi-073:274-275;bk:senshi-073:377]].",
@@ -92,5 +93,37 @@
   "The summary's remark that the 19th and 20th Divisions had gone to New Guinea and the Philippines is now supported: 20th Division Seoul to New Guinea in January 1943 and 19th Division Ranan to the Philippines in December 1944 [[bk:hayashi-kogun:171]]. The Dunnigan entry's 'Formed on Luzon in 1944', lightly engaged in January 1945 and retiring into the eastern mountains, is rejected as a confusion with the 19th Division: Hayashi has the 79th activated in Korea from the 19th's remainder and in the Third Army in Manchuria at the surrender [[bk:dunnigan-encyc:331; bk:hayashi-kogun:172; bk:hayashi-kogun:174]].",
   "Hayashi, like Ness, says the 79th was built around the 19th Division's remainder alone [[bk:hayashi-kogun:172; bk:ness-1:180]], where EN and JA name the depots of both the 19th and 20th Divisions; Hayashi does not name an area army for it.",
   "The battalion hit in August 1945: EN and JA name the 3rd Battalion of the 291st Infantry [[en:79th Division (Imperial Japanese Army)]]; Senshi 073 names the 1st Battalion, with 140 casualties [[bk:senshi-073:429]]. Senshi is followed."
+ ],
+ "roster": [
+  {
+   "name": "289th Infantry",
+   "ja": "歩兵第289連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1945-02-06",
+   "to": null,
+   "note": "Marked on the Third Army sketch map of August 1945 as a regiment (the 289i, 290i and 291i labels) of the 79th Division [[bk:senshi-073:430]]; Ness gives the division three infantry regiments [[bk:ness-1:180]]. Hata's table of units at the end of the war prints the components as '独歩289-291大隊' (independent infantry battalions) and dates the division 6 February 1945 [[bk:hata-jiten:505]]; Senshi Sosho and Ness are followed for the regiment form. No page read gives the regiment's own raising date; the date shown is Hata's raising date of the division, and Senshi Sosho says only that the division was raised in February 1945 [[bk:senshi-073:274-275]].",
+   "approx": true
+  },
+  {
+   "name": "290th Infantry",
+   "ja": "歩兵第290連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1945-02-06",
+   "to": null,
+   "note": "Marked on the Third Army sketch map of August 1945 as a regiment (the 289i, 290i and 291i labels) of the 79th Division [[bk:senshi-073:430]]; Ness gives the division three infantry regiments [[bk:ness-1:180]]. Hata's table of units at the end of the war prints the components as '独歩289-291大隊' (independent infantry battalions) and dates the division 6 February 1945 [[bk:hata-jiten:505]]; Senshi Sosho and Ness are followed for the regiment form. No page read gives the regiment's own raising date; the date shown is Hata's raising date of the division, and Senshi Sosho says only that the division was raised in February 1945 [[bk:senshi-073:274-275]].",
+   "approx": true
+  },
+  {
+   "name": "291st Infantry",
+   "ja": "歩兵第291連隊",
+   "arm": "inf",
+   "home": null,
+   "from": "1945-02-06",
+   "to": null,
+   "note": "Marked on the Third Army sketch map of August 1945 as a regiment (the 289i, 290i and 291i labels) of the 79th Division [[bk:senshi-073:430]]; Ness gives the division three infantry regiments [[bk:ness-1:180]]. Hata's table of units at the end of the war prints the components as '独歩289-291大隊' (independent infantry battalions) and dates the division 6 February 1945 [[bk:hata-jiten:505]]; Senshi Sosho and Ness are followed for the regiment form. No page read gives the regiment's own raising date; the date shown is Hata's raising date of the division, and Senshi Sosho says only that the division was raised in February 1945 [[bk:senshi-073:274-275]]. Its 1st Battalion lost 140 men in the fighting against the Soviet offensive in August 1945 [[bk:senshi-073:429]].",
+   "approx": true
+  }
  ]
 }
