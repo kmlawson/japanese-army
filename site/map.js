@@ -212,7 +212,7 @@ function viewMap(arg){cancelAnimationFrame(M.raf);M.play=false;tracks();evs();
     if(doTr&&tr!==M.tr){M.tr=tr;R.innerHTML=tr}M.cnt=[shown,all];
     /* Chinese formations (the Chinese forces layer) are drawn as unit tags too, on the Allied side */
     if((M.china||M.puppet||M.pguer)&&t>=0&&M.CN){const CHQ=CHQL,cs=M.sel&&M.sel[0]==='cu'?M.sel[1]:null,CC={nra:'var(--ally)',ccp:'#b3122e',puppet:'var(--puppet)',pgu:'var(--ally)',huk:'#b3122e'};
-      for(const u of M.CN.units){if(!cShow(u))continue;const r=M.cRow(u,t);if(!r)continue;/* War Areas, and army groups at a cited headquarters town, are flags when the Headquarters layer is on */const hf=M.hq&&(CHQ[u.id]||(r.hq&&(u.level==='warea'?u.name.replace(/^(\d+)\w*\s+War Area$/,'$1WA'):M.cAbbr(u))));if(u.level==='warea'&&!hf)continue;const p=XY(r.ll[0],r.ll[1]);if(!inV(p)&&cs!==u.id)continue;
+      for(const u of M.CN.units){if(!cShow(u))continue;const r=M.cRow(u,t);if(!r)continue;/* War Areas, and army groups at a cited headquarters town, are flags when the Headquarters layer is on */const hf=M.hq&&(CHQ[u.id]||(r.hq&&(u.level==='warea'?u.short||u.name.replace(/^(\d+)\w*\s+War Area$/,'$1WA'):M.cAbbr(u))));if(u.level==='warea'&&!hf)continue;const p=XY(r.ll[0],r.ll[1]);if(!inV(p)&&cs!==u.id)continue;
         here.push({id:'cn:'+u.id,cu:u.id,u:hf?{id:u.id,name:u.name,sh:hf,kind:'cnhq',level:u.level==='warea'?'front':'army',cn:u.side}:{id:u.id,name:u.name,sh:M.cAbbr(u),kind:u.level==='div'?'division':'cn',cn:u.side||'nra',lv:u.level},x:p[0],y:p[1],on:cs?cs===u.id:!set,c:CC[u.side]||CC.nra,ap:r.q!=='sure'})}}
     /* spread units that stand in the same place */
     /* units standing close together are gathered into one block and laid out in rows sized to their labels, so no tag covers another */
